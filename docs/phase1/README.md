@@ -42,6 +42,6 @@ packwiz curseforge export                           # CurseForge zip (run inside
 | Phase 1 mod list | Done (this folder); `cf_id` column pins projects packwiz can't find by slug |
 | Mods pinned | Done, CurseForge only. MOR 6.6.0 and Icarus 2.13.2 are pinned on purpose: don't `packwiz update --all` |
 | Dedicated server boots clean | **Done**: PASS on 2026-12-01 ([report](../playtests/2026-12-01-phase1-boot.md)) |
-| Client boots < 3 min | Needs a human: launch the CurseForge export and time it |
+| Client boots < 3 min | **Launches** (marko, 2026-12-01, 0.1.1-alpha via CurseForge app); boot time not yet measured |
 | 2-player Essential session | Needs humans |
 | Git tag `v0.1` | After the above |
