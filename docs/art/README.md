@@ -8,6 +8,8 @@ Specs for the art team (models, textures, animations). Start with the guide, the
 | [specs/squires-steel-armor.md](specs/squires-steel-armor.md) | **Asset 1.** T1 Squire's Steel armor set (vanilla-style armor layers + 4 item icons). Pure pixel art, the warm-up |
 | [specs/bandit.md](specs/bandit.md) | **Asset 2.** T1 Bandit mob: one GeckoLib model, 4 texture variants (raider, archer, rogue, brute), 11 animations |
 | [specs/bandit-lord.md](specs/bandit-lord.md) | **Asset 3.** T1 story boss: GeckoLib model with knees, 2 phases, 15 animations including the death scene |
+| [specs/squires-steel-weapons.md](specs/squires-steel-weapons.md) | **Asset 4.** The 6 T1 Squire's Steel weapons: 16×16 icons, 4 bow frames, 3D held models for the longsword and spear, Better Combat notes |
+| [specs/bandit-fort.md](specs/bandit-fort.md) | **Asset 5 (builders).** The Bandit Fort: 6 structure pieces, site plan, block palette, markers, boss-arena rules, structure-block saving steps |
 | [templates/](templates/) | UV guide images for the armor layers (real size + labelled large) |
 
 Source files (`.bbmodel`) go in `art/blockbench/`, concept images in `art/concepts/<name>/`. Exported files go in `custom-mod/src/main/resources/assets/crownfall/` as listed in each spec.

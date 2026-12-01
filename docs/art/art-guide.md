@@ -130,7 +130,7 @@ AI is a **sketchbook**, not a factory. Each spec has a concept prompt. The workf
 ### 6.3 Cubes
 
 - **Whole numbers only** for size and position (Box UV needs this). Sizes like 4×12×4 are fine; 4.5×12×4 is not.
-- To make a layer that sits just outside another (a hood over a head, a jerkin over a body), use the cube's **Inflate** value (0.25, 0.5, 0.75, 1.0). Inflate grows the cube without changing its texture size, so the pixel density stays right.
+- To make a layer that sits just outside another (a hood over a head, a jerkin over a body), use the cube's **Inflate** value. **Only these steps: 0.25, 0.5, 0.75, 1.0** (1.5 only for the vanilla helmet shell). Odd values like 0.55 look fine alone but make layers flicker against each other and break the matching between models. Inflate grows the cube without changing its texture size, so the pixel density stays right.
 - **Cube rotation:** only on cubes that never move on their own, and only in steps of **22.5°** (0, ±22.5, ±45). If something needs to swing, give it its own bone and rotate the bone.
 - **Mirror UV** for left/right pairs: build the right arm, duplicate it, move it, tick **Mirror UV** on the copy. A duplicate keeps the same UV offset, so both sides share one painted area and you paint it once. The specs say which parts share; parts that must look different (e.g. one arm has a buckler strap) get their own UV offset.
 - **Cube budgets:** human-sized mob **≤ 70 cubes**, boss **≤ 150 cubes**. More cubes cost frame rate in big fights.
@@ -167,6 +167,7 @@ All animations are made in Blockbench's **Animate** tab and saved in one animati
 | **Loop mode** | Set in the animation's properties: **Loop** (idle, walk), **Play once** (attacks, hurt), **Hold on last frame** (death, bow draw). The spec says which. |
 | **Seamless loops** | In a looping animation, the **last keyframe equals the first** (copy and paste it). Otherwise it pops every loop. |
 | **In place** | Walk and run animations **don't move `root` forward**. The game moves the mob; the animation only moves its limbs. Same for attacks: no big `root` slides. Small `root` bobs (up/down 0.5 to 1 px) are fine. |
+| **Key poses, not baked** | Put keyframes **only at the times the spec lists** (the key poses) and let Blockbench interpolate between them. Don't bake (a keyframe on every tick): baked animations play the same but nobody can fix one later, because changing a pose means editing 20 keyframes instead of 1. If a tool bakes for you, re-key it by hand before handing over. |
 | **Interpolation** | **Smooth** (Catmull-Rom) for idle, walk and cloth. **Linear** for the strike of an attack so it snaps. |
 | **Telegraphs** | Every attack has three parts: **wind-up** (slow, big, readable: the warning), **strike** (fast: 0.1 to 0.2 s), **recovery** (the punish window). Boss wind-ups at T1 are **at least 0.6 s**. Never make a strike without a wind-up. |
 | **Hit time** | Each attack in a spec has a **hit time**. That is the moment the code deals damage. The weapon must be in the middle of its swing at exactly that time. Don't change it without updating the spec. |
@@ -196,6 +197,8 @@ The mod code reads the exported files from fixed folders. All paths start at the
 | Entity textures | `custom-mod/src/main/resources/assets/crownfall/textures/entity/` | `<texture_name>.png` |
 | Armor layers | `custom-mod/src/main/resources/assets/crownfall/textures/models/armor/` | `<material>_layer_1.png`, `<material>_layer_2.png` |
 | Item icons | `custom-mod/src/main/resources/assets/crownfall/textures/item/` | `<item_name>.png` |
+| 3D item models (held weapons) | `custom-mod/src/main/resources/assets/crownfall/models/item/` | `<item_name>_held.json` |
+| Structures (builds) | `custom-mod/src/main/resources/data/crownfall/structures/<dungeon>/` | `<piece>.nbt` |
 
 **How to hand files over:** the easiest way without learning git is GitHub's website. Open the target folder on GitHub, click *Add file → Upload files*, drag the files in, choose *"Create a new branch for this commit and start a pull request"*, and name the branch `art/<name>` (e.g. `art/bandit-lord`). Or send them to marko and he uploads them.
 
