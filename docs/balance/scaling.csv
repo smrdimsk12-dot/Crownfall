@@ -1,0 +1,21 @@
+parameter,adventurer,crownfall,nightmare,unit,notes
+base_level_overworld,1,1,3,level,T0-T2 dimension base
+base_level_tier3,20,22,26,level,Twilight Forest / Verdant Reach
+base_level_tier4,32,34,38,level,Nether / Emberforge
+base_level_tier5,44,46,50,level,Aether / Blue Skies / Sunken Kingdom
+base_level_tier6,56,58,62,level,Otherside / Undergarden / Necropolis / Shattered Sky
+base_level_tier7,68,70,74,level,End
+base_level_tier8,82,84,88,level,Throne Realm
+distance_factor,1.5,2.0,2.5,levels per 1000 blocks,overworld only
+distance_cap,10,14,18,levels,per tier
+time_factor,0.5,1.0,1.5,levels per 10 world days,
+time_cap,5,8,12,levels,
+random_min,-2,-2,-1,levels,
+random_max,3,3,4,levels,
+elite_bonus,3,5,7,levels,
+hp_per_level,0.035,0.045,0.055,fraction,mobHP = baseHP*(1+hpPerLevel*level)*partyMult
+damage_per_level,0.02,0.028,0.035,fraction,mobDamage = baseDamage*(1+damagePerLevel*level)
+armor_per_level,0.08,0.12,0.15,armor points,mobArmor = baseArmor + armorPerLevel*level
+party_multiplier_per_player,0.30,0.35,0.45,fraction,bosses/elites only: 1 + x*(players-1)
+elite_chance_base,0.02,0.04,0.07,probability,
+elite_chance_per_level,0.0006,0.0008,0.0012,probability,
