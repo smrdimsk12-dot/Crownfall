@@ -248,6 +248,11 @@ hash = "6b6606cba629513b93efc3785208566165ae53eef400f1767f959af4ba9c901e"
 metafile = true
 
 [[files]]
+file = "mods/better-village-forge.pw.toml"
+hash = "ec58995b4ee6e5610447daa2996e46fafd87b25888f072e7593bb3103a26dabc"
+metafile = true
+
+[[files]]
 file = "mods/biome-music.pw.toml"
 hash = "70338eff651a315ddb54beb36e32000b7885af3f643445cae688b3edc72854e2"
 metafile = true
@@ -373,6 +378,11 @@ hash = "e3173aaa4e9078ad7ace2b9ef43ce15ce9919c0b566d8830cea87264f92b3a6a"
 metafile = true
 
 [[files]]
+file = "mods/cobweb.pw.toml"
+hash = "bc5bde51620622b9f415bcc3dfea4dca5bd17171383cf4290e1075b7352adbe0"
+metafile = true
+
+[[files]]
 file = "mods/cofh-core.pw.toml"
 hash = "20fcd633516ef654e4a1546ab7e1cd4e22bc96a087544ae583f85df9b7a65468"
 metafile = true
@@ -420,6 +430,11 @@ metafile = true
 [[files]]
 file = "mods/cooking-for-blockheads.pw.toml"
 hash = "1459b2a63922452154e301f74275d6eeeb34ccdfc5b4f8bb98e1f4377eea3293"
+metafile = true
+
+[[files]]
+file = "mods/corgilib.pw.toml"
+hash = "aee69b2371df6a915ddf731db3a84065f05c754b66a18416f55522067103244d"
 metafile = true
 
 [[files]]
@@ -478,6 +493,11 @@ hash = "689ba1a4ca881c8e36cd7e0dead6e513bb3ac7f81e86162ab05aefabe530962e"
 metafile = true
 
 [[files]]
+file = "mods/data-anchor.pw.toml"
+hash = "fe9176ee4372ed6ed2e4f1b80a20efcd444689de438eca4b29831a15daf9b7dd"
+metafile = true
+
+[[files]]
 file = "mods/decorative-blocks.pw.toml"
 hash = "02e3f47ff5a2fa074996387e14c81718e5c4df16dbe75ba1e1021157352f7815"
 metafile = true
@@ -520,6 +540,11 @@ metafile = true
 [[files]]
 file = "mods/dramatic-doors.pw.toml"
 hash = "c4bb3e4ea76603fca7b1bf7b7aeebdee6f53d766c90d18de35db9acbc055b196"
+metafile = true
+
+[[files]]
+file = "mods/duckling.pw.toml"
+hash = "5f40df92e498c4ad7e74115a2f232f8860a3f32b856fddd9a226dee4fbb991c1"
 metafile = true
 
 [[files]]
@@ -595,6 +620,11 @@ metafile = true
 [[files]]
 file = "mods/ends-delight.pw.toml"
 hash = "67f9ba9e62279606317c876fba0fe05750e1e5fd50fcbf1c46ba713049a3f344"
+metafile = true
+
+[[files]]
+file = "mods/enhanced-celestials.pw.toml"
+hash = "966f55caeff6cf21db6cf8a9d9e233802fc91a0d738e022095718909e8b787cc"
 metafile = true
 
 [[files]]
@@ -708,6 +738,11 @@ hash = "a19c5f63487150c1ac691692d11a1ecb9e13eb854c0031498be2f8cf9a0f781f"
 metafile = true
 
 [[files]]
+file = "mods/fruits-delight.pw.toml"
+hash = "5bd2a289d7e9331b32376762c2610fb29d435d049770ac9c07a5871d149afbae"
+metafile = true
+
+[[files]]
 file = "mods/ftb-chunks-forge.pw.toml"
 hash = "3e76939f890545ba722d145aee2e44bbac1c658b5e907d9f69d6e8299fe73127"
 metafile = true
@@ -793,6 +828,11 @@ hash = "f2e8f184c0927e06f66d36fd6806120a94173fdfa8f364ddc7021abc1afc3906"
 metafile = true
 
 [[files]]
+file = "mods/harvest-with-ease.pw.toml"
+hash = "7b67b9d65c5d2077116dec0f40ed853f6b0c17b82308331f037c74eea23d4291"
+metafile = true
+
+[[files]]
 file = "mods/hexerei.pw.toml"
 hash = "79bfdf5bd4e7cc009b4ae84ab27b1f358bf2da1aa8f30102e77e1aae66aed688"
 metafile = true
@@ -815,6 +855,11 @@ metafile = true
 [[files]]
 file = "mods/illager-invasion.pw.toml"
 hash = "0c58c78ba5f4b93e96211bf29c7334923f91024e731b128336ef6f53af36ba72"
+metafile = true
+
+[[files]]
+file = "mods/illagers-wear-armor.pw.toml"
+hash = "811ed49bf4f139eb55af359f5f4d10d553442c2d3764ee0678f0a2c6eed69ee9"
 metafile = true
 
 [[files]]
@@ -850,6 +895,11 @@ metafile = true
 [[files]]
 file = "mods/incendium.pw.toml"
 hash = "8da51e31d146df07a51fa173d5c1d3f99affb78e478945e2c19f6af412212cd6"
+metafile = true
+
+[[files]]
+file = "mods/inventory-hud-forge.pw.toml"
+hash = "9928c8f1f67cdc3ccdddef9fe63831a328b44dca1f6be9ebc086fc7d25747826"
 metafile = true
 
 [[files]]
@@ -1298,6 +1348,11 @@ hash = "ff455d3439b8e4ffbf78dc1e8998c1b59200bd10c74c77f9fe90e98f606e0f0d"
 metafile = true
 
 [[files]]
+file = "mods/pick-up-notifier.pw.toml"
+hash = "0fd5b27087ffe34d22dbdbdec6cae53f0a58b839ab8e4c423a5255f2b406e27b"
+metafile = true
+
+[[files]]
 file = "mods/placebo.pw.toml"
 hash = "045d582e2c534c5bb96d7336b4ae2cd12692c6de29b19ae5f1dbfd8759c03b03"
 metafile = true
@@ -1533,6 +1588,11 @@ hash = "89bc267ca3dbbe78af8a69fe6716e8058b4783778f0c10bb960cc52c4612714c"
 metafile = true
 
 [[files]]
+file = "mods/starbunclemania.pw.toml"
+hash = "5db8d594f2f22b256379bd0a9880c86016d0e83f2dff486ea4143ff8e676eab5"
+metafile = true
+
+[[files]]
 file = "mods/storage-drawers.pw.toml"
 hash = "2d3b7210b4502d0e2acd6158b8a0282debd681aa8558c2237859eeaf43fa24cd"
 metafile = true
@@ -1738,8 +1798,18 @@ hash = "56a0e43641cba3147dccfd27ca72564b9a42e36252cacb1ad8ca6b371eba0f81"
 metafile = true
 
 [[files]]
+file = "mods/visual-workbench.pw.toml"
+hash = "c1bf8d194ef2c39c6046fa53861571b7c569277923b35e6d95a58ee4644eedb6"
+metafile = true
+
+[[files]]
 file = "mods/visuality-reforged.pw.toml"
 hash = "92ec52e6b531a10ff6f6726c4fe6b0d4d2876aa266fcfce06c0d9a9b2300d7a0"
+metafile = true
+
+[[files]]
+file = "mods/wans-ancient-beasts.pw.toml"
+hash = "e0fe7c010624ea346c851348001af391f28a8c7221f2cb3c5e25b118c8c935a4"
 metafile = true
 
 [[files]]

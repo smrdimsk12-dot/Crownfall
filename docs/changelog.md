@@ -19,4 +19,5 @@
 - 2026-12-01: Batch 10 (research round 1, 0.2.0-alpha.10): 14 picks + GTBC's SpellLib, server boot PASS. Every Compat tried and removed (block count and load time).
 - 2026-12-01: Batch 11 (research round 2, 0.2.0-alpha.11): 12 picks + CoFH Core, Modonomicon, SmartBrainLib, server boot PASS. Occultism's Dragon Familiar ritual removed by KubeJS (no-dragons rule).
 - 2026-12-01: Batch 12 (research round 3, 0.2.0-alpha.12): 11 picks + Kambrik, Mysterious Mountain Lib, server boot PASS. Corn Delight chest loot fixed via KubeJS data.
+- 2026-12-01: Batch 13 (research round 4, 0.2.0-alpha.13): 11 picks + Cobweb, CorgiLib, Data Anchor, server boot PASS. `boot-test.sh` now kills the whole server process tree after a crash.
 - 2026-12-01: Tools: `dragon-audit.py` (no-dragon check on lang files), `update-modlist.py`, `server-test-skip.txt` for download-opt-out mods; boot test now fails fast on datapack load errors.

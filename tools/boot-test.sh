@@ -133,6 +133,10 @@ if kill -0 $SERVER_PID 2>/dev/null; then
   for _ in $(seq 60); do kill -0 $SERVER_PID 2>/dev/null || break; sleep 1; done
   kill $SERVER_PID 2>/dev/null
 fi
+# After a crash the JVM (a grandchild of SERVER_PID) can linger and keep
+# 4–8 GB of heap; kill the whole tree so repeated runs don't run out of memory.
+kill_tree() { local c; for c in $(pgrep -P "$1"); do kill_tree "$c"; done; kill "$1" 2>/dev/null; }
+kill_tree $SERVER_PID
 exec 4>&-
 rm -f console.in
 

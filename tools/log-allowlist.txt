@@ -60,3 +60,6 @@ Failed parsing gems file traveloptics:
 Parsing error loading recipe crabbersdelight:lanternfish_
 # KI-48: Moonlight can't pair Ars Elemental's yellow archwood leaves with a log (WARN level, its text contains "ERROR")
 Failed to find child for LeavesType: ars_elemental:yellow_archwood
+# KI-52: batch 13 data noise: one Starbunclemania block loot table; Better Village compat notices (informational, logged as ERROR)
+Couldn't parse element loot_tables:starbunclemania:blocks/crucible_wixie_cauldron
+compatibility is not enabled for Better Village and
