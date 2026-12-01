@@ -138,8 +138,8 @@ Nullscape,570354,nullscape,Nullscape_1.20.x_v1.2.8.jar,5759138,both,worldgen,,En
 YUNG's Better Caves,340583,yungs-better-caves,YungsBetterCaves-1.20.1-Forge-2.0.7.jar,8806070,both,worldgen,,Better cave shapes,,,LGPL-3.0,,p2-batch01,server PASS 2026-12-01,latest 1.20.1 Forge file 2026-09-04,available,KEEP,2026-12-01
 YUNG's Cave Biomes,,yungs-cave-biomes,1.20.1-Forge-2.0.5,,,worldgen,,,,,ARR,,,N,latest 1.20.1 Forge file 2025-06-02,available,TBD,2026-12-01
 Biome Music,840873,,biomemusic-1.20.1-4.1.jar,8318253,client,worldgen,,Per-biome music,,,,,p2-batch01,server PASS 2026-12-01,Modrinth only has Fabric; CF has 1.20.1 Forge,available,KEEP,2026-12-01
-When Dungeons Arise,,when-dungeons-arise,2.1.58-1.20.x,,,struct,,,,,ARR,,,N,latest 1.20.1 Forge file 2025-06-07,available,KEEP,2026-12-01
-When Dungeons Arise: Seven Seas,,when-dungeons-arise-seven-seas,1.0.2,,,struct,,,,,ARR,,,N,latest 1.20.1 Forge file 2024-01-19,available,KEEP,2026-12-01
+When Dungeons Arise,442508,when-dungeons-arise,DungeonsArise-1.20.x-2.1.58-release.jar,4983862,both,struct,,Huge T2-T5 dungeons (distance-tiered),,,ARR,,p2-batch02,server PASS 2026-12-01,latest 1.20.1 Forge file 2025-06-07,available,KEEP,2026-12-01
+When Dungeons Arise: Seven Seas,953637,when-dungeons-arise-seven-seas,DungeonsAriseSevenSeas-1.20.x-1.0.2-forge.jar,4981380,both,struct,,Ship and sea dungeons,,,ARR,,p2-batch02,server PASS 2026-12-01,latest 1.20.1 Forge file 2024-01-19,available,KEEP,2026-12-01
 YUNG's Better Dungeons,510089,yungs-better-dungeons,YungsBetterDungeons-1.20-Forge-4.0.4.jar,5271360,both,struct,,Dungeon overhaul,,,LGPL-3.0,,p2-batch01,server PASS 2026-12-01,latest 1.20.1 Forge file 2024-04-18,available,KEEP,2026-12-01
 YUNG's Better Mineshafts,389665,yungs-better-mineshafts,YungsBetterMineshafts-1.20-Forge-4.0.4.jar,4769063,both,struct,,Mineshaft overhaul,,,LGPL-3.0,,p2-batch01,server PASS 2026-12-01,latest 1.20.1 Forge file 2023-09-25,available,KEEP,2026-12-01
 YUNG's Better Strongholds,465575,yungs-better-strongholds,YungsBetterStrongholds-1.20-Forge-4.0.3.jar,4769083,both,struct,,Stronghold overhaul,,,LGPL-3.0,,p2-batch01,server PASS 2026-12-01,latest 1.20.1 Forge file 2023-09-25,available,KEEP,2026-12-01
@@ -154,29 +154,29 @@ YUNG's Extras,480006,yungs-extras,YungsExtras-1.20-Forge-4.0.3.jar,4769514,both,
 YUNG's API,,yungs-api,1.20-Forge-4.0.6,,,struct,,,,,LGPL-3.0,,,N,latest 1.20.1 Forge file 2024-09-30,available,LIB,2026-12-01
 Integrated Dungeons and Structures,,idas,1.13.0+1.20.1,,,struct,,,,,ARR,,,N,latest 1.20.1 Forge file 2026-03-25,available,KEEP,2026-12-01
 Integrated API,,integrated-api,1.10.0,,,struct,,,,,AGPL-3.0,,,N,latest 1.20.1 Forge file 2026-11-25,available,LIB,2026-12-01
-Dungeons Enhanced,,dungeons-enhanced,5.4.3,,,struct,,,,,ARR,,,N,latest 1.20.1 Forge file 2025-10-05,available,KEEP,2026-12-01
-Dungeons Plus,,dungeons-plus,1.5.0,,,struct,,,,,ARR,,,N,latest 1.20.1 Forge file 2024-01-12,available,KEEP,2026-12-01
-Dungeon Crawl,,dungeoncrawl,2.3.15,,,struct,,,,,GPL-3.0,,,N,latest 1.20.1 Forge file 2025-01-02,available,KEEP,2026-12-01
-Dungeons and Taverns,,dungeons-and-taverns,3.0.3.f+mod,,,struct,,,,,ARR,,,N,latest 1.20.1 Forge file 2024-03-23,available,KEEP,2026-12-01
-Explorify,,explorify,v1.6.6,,,struct,,,,,ARR,,,N,latest 1.20.1 Forge file 2026-11-08,available,KEEP,2026-12-01
-Repurposed Structures,repurposed-structures,,,,,struct,,,,,,,,N,Forge edition on CF,available,KEEP,2026-12-01
-Towns and Towers,,towns-and-towers,1.12,,,struct,,,,,CC-BY-NC-SA-4.0,,,N,latest 1.20.1 Forge file 2023-12-03,available,KEEP,2026-12-01
-ChoiceTheorem's Overhauled Village,,ct-overhaul-village,3.4.14,,,struct,,,,,CC-BY-NC-ND-4.0,,,N,latest 1.20.1 Forge file 2025-04-24,available,KEEP,2026-12-01
-Structory,,structory,1.3.5,,,struct,,,,,Stardust,,,N,latest 1.20.1 Forge file 2024-09-16,available,KEEP,2026-12-01
-Structory: Towers,,structory-towers,1.0.7,,,struct,,,,,Stardust,,,N,latest 1.20.1 Forge file 2024-09-16,available,KEEP,2026-12-01
-MVS - Moog's Voyager Structures,,moogs-voyager-structures,5.1.3,,,struct,,,,,MIT,,,N,latest 1.20.1 Forge file 2026-09-25,available,KEEP,2026-12-01
-MES - Moog's End Structures,,mes-moogs-end-structures,2.1.0,,,struct,,,,,LGPL-3.0,,,N,latest 1.20.1 Forge file 2026-09-07,available,KEEP,2026-12-01
+Dungeons Enhanced,480715,dungeons-enhanced,dungeons_enhanced-1.20.1-5.4.3.jar,7069098,both,struct,,Varied dungeons,,,ARR,,p2-batch02,server PASS 2026-12-01,latest 1.20.1 Forge file 2025-10-05,available,KEEP,2026-12-01
+Dungeons Plus,377794,dungeons-plus,dungeons_plus-1.20.1-1.5.0.jar,5026070,both,struct,,Bigger vanilla-style dungeons,,,ARR,,p2-batch02,server PASS 2026-12-01,latest 1.20.1 Forge file 2024-01-12,available,KEEP,2026-12-01
+Dungeon Crawl,324973,dungeoncrawl,Dungeon Crawl-1.20.1-2.3.15.jar,6047153,both,struct,,Deep multi-floor dungeons,,,GPL-3.0,,p2-batch02,server PASS 2026-12-01,latest 1.20.1 Forge file 2025-01-02,available,KEEP,2026-12-01
+Dungeons and Taverns,853794,dungeons-and-taverns,dungeons-and-taverns-3.0.3.f[Forge].jar,5206484,both,struct,,Taverns and small dungeons,,,ARR,,p2-batch02,server PASS 2026-12-01,latest 1.20.1 Forge file 2024-03-23,available,KEEP,2026-12-01
+Explorify,698309,explorify,Explorify-v1.6.6.mod.jar,9509145,both,struct,,Small vanilla-style ruins,,,ARR,,p2-batch02,server PASS 2026-12-01,latest 1.20.1 Forge file 2026-11-08,available,KEEP,2026-12-01
+Repurposed Structures,368293,,repurposed_structures-7.1.25+1.20.1-forge.jar,8688287,both,struct,,Biome variants of vanilla structures,,,,,p2-batch02,server PASS 2026-12-01,Forge edition on CF,available,KEEP,2026-12-01
+Towns and Towers,626761,towns-and-towers,Towns-and-Towers-1.12-Fabric+Forge.jar,4923828,both,struct,,Medieval towns and outposts,,,CC-BY-NC-SA-4.0,,p2-batch02,server PASS 2026-12-01,latest 1.20.1 Forge file 2023-12-03,available,KEEP,2026-12-01
+ChoiceTheorem's Overhauled Village,623908,ct-overhaul-village,[forge]ctov-3.4.14.jar,6459777,both,struct,,Village overhaul,,,CC-BY-NC-ND-4.0,,p2-batch02,server PASS 2026-12-01,latest 1.20.1 Forge file 2025-04-24,available,KEEP,2026-12-01
+Structory,636540,structory,Structory_1.20.x_v1.3.5.jar,5351581,both,struct,,Small atmospheric ruins,,,Stardust,,p2-batch02,server PASS 2026-12-01,latest 1.20.1 Forge file 2024-09-16,available,KEEP,2026-12-01
+Structory: Towers,783522,structory-towers,Structory_Towers_1.20.x_v1.0.7.jar,5351596,both,struct,,Towers,,,Stardust,,p2-batch02,server PASS 2026-12-01,latest 1.20.1 Forge file 2024-09-16,available,KEEP,2026-12-01
+MVS - Moog's Voyager Structures,656977,moogs-voyager-structures,MoogsVoyagerStructures-universal-1.20-5.1.3.jar,8970331,both,struct,,Overworld structures,,,MIT,,p2-batch02,server PASS 2026-12-01,latest 1.20.1 Forge file 2026-09-25,available,KEEP,2026-12-01
+MES - Moog's End Structures,892382,mes-moogs-end-structures,MoogsEndStructures-universal-1.20-2.1.0.jar,8832557,both,struct,,End structures (T7),,,LGPL-3.0,,p2-batch02,server PASS 2026-12-01,latest 1.20.1 Forge file 2026-09-07,available,KEEP,2026-12-01
 Stalwart Dungeons,,stalwart-dungeons,1.2.8,,,struct,,,,,MIT,,,N,Stale since 2023 | latest 1.20.1 Forge file 2023-08-19,available,TBD,2026-12-01
-The Lost Castle,,the-lost-castle,1.0.3,,,struct,,,,,LGPL-3.0,,,N,latest 1.20.1 Forge file 2023-06-28,available,KEEP,2026-12-01
-Valhelsia Structures,,valhelsia-structures,1.1.2,,,struct,,,,,Custom,,,N,latest 1.20.1 Forge file 2024-03-19,available,KEEP,2026-12-01
+The Lost Castle,687118,the-lost-castle,tlc_forge-1.0.3-R-1.20.X.jar,4614797,both,struct,,Castle dungeon,,,LGPL-3.0,,p2-batch02,server PASS 2026-12-01,latest 1.20.1 Forge file 2023-06-28,available,KEEP,2026-12-01
+Valhelsia Structures,347488,valhelsia-structures,valhelsia_structures-forge-1.20.1-1.1.2.jar,5195707,both,struct,,Medieval structures,,,Custom,,p2-batch02,server PASS 2026-12-01,latest 1.20.1 Forge file 2024-03-19,available,KEEP,2026-12-01
 Mo' Structures,-,,,,,struct,,,,,,,,N,Only NeoForge/Fabric 1.21; CF only has a loot addon on 1.20.1,not ported,CUT,2026-12-01
-Medieval Buildings,,medieval-buildings,1.1.3,,,struct,,,,,ARR,,,N,latest 1.20.1 Forge file 2025-11-22,available,KEEP,2026-12-01
-Medieval Buildings [End Edition],,medieval-buildings-end-edition,1.0.1,,,struct,,,,,ARR,,,N,latest 1.20.1 Forge file 2024-04-17,available,KEEP,2026-12-01
+Medieval Buildings,924590,medieval-buildings,medieval_buildings-1.20.1-1.1.3-forge.jar,7251122,both,struct,,Medieval structures,,,ARR,,p2-batch02,server PASS 2026-12-01,latest 1.20.1 Forge file 2025-11-22,available,KEEP,2026-12-01
+Medieval Buildings [End Edition],976817,medieval-buildings-end-edition,forge-medievalend-1.0.1.jar,5270720,both,struct,,End medieval structures,,,ARR,,p2-batch02,server PASS 2026-12-01,latest 1.20.1 Forge file 2024-04-17,available,KEEP,2026-12-01
 Wabi-Sabi Structures,,wabi-sabi-structures,2.0.0,,,struct,,,,,CC-BY-NC-SA-4.0,,,N,Japanese theme: check fit | latest 1.20.1 Forge file 2024-04-19,available,TBD,2026-12-01
-Towers of the Wild Modded,,totw-modded,1.0.5,,,struct,,,,,ARR,,,N,latest 1.20.1 Forge file 2024-04-11,available,KEEP,2026-12-01
+Towers of the Wild Modded,859365,totw-modded,totw_modded-forge-1.20.1-1.0.6.jar,6353903,both,struct,,Towers,,,ARR,,p2-batch02,server PASS 2026-12-01,latest 1.20.1 Forge file 2024-04-11,available,KEEP,2026-12-01
 Sky Villages [Forge],sky-villages-forge,,,,,struct,,,,,,,,N,,available,TBD,2026-12-01
-Hopo Better Ruined Portals,,hopo-better-ruined-portals,1.3.7c,,,struct,,,,,LGPL-3.0,,,N,latest 1.20.1 Forge file 2026-02-15,available,KEEP,2026-12-01
-Awesome Dungeon,,awesome-dungeon,3.2.0,,,struct,,,,,ARR,,,N,Check Nether/End editions separately | latest 1.20.1 Forge file 2025-03-03,available,KEEP,2026-12-01
+Hopo Better Ruined Portals,632624,hopo-better-ruined-portals,HopoBetterRuinedPortals-[1.20-1.20.2]-1.3.7c.jar,7628972,both,struct,,Ruined portal overhaul,,,LGPL-3.0,,p2-batch02,server PASS 2026-12-01,latest 1.20.1 Forge file 2026-02-15,available,KEEP,2026-12-01
+Awesome Dungeon,531320,awesome-dungeon,awesomedungeon-forge-1.20.1-3.2.0.jar,4601241,both,struct,,Dungeons,,,ARR,,p2-batch02,server PASS 2026-12-01,Check Nether/End editions separately | latest 1.20.1 Forge file 2025-03-03,available,KEEP,2026-12-01
 Better Archeology,,better-archeology,1.2.1-1.20.1,,,struct,,,,,MIT,,,N,latest 1.20.1 Forge file 2024-09-04,available,TBD,2026-12-01
 Sparse Structures,911437,sparsestructures,sparsestructures-forge-1.20.1-3.0.jar,6453956,both,struct,,Global structure spacing multiplier (start x1.8),,,MIT,,p2-batch01,server PASS 2026-12-01,Global spacing (see worldgen-decision.md) | latest 1.20.1 Forge file 2025-04-22,available,KEEP,2026-12-01
 Structure Essentials,structure-essentials-forge-fabric,,,,,struct,,,,,,,,N,Alternative spacing tool,available,OPTION,2026-12-01
@@ -224,12 +224,12 @@ Macaw's Stairs,macaws-stairs,,,,,build,,,,,,,,N,,available,KEEP,2026-12-01
 Macaw's Trapdoors,,macaws-trapdoors,1.1.5,,,build,,,,,MIT,,,N,latest 1.20.1 Forge file 2025-11-24,available,KEEP,2026-12-01
 Chipped,,chipped,3.0.7,,,build,,,,,ARR,,,N,Pick one chiseling mod | latest 1.20.1 Forge file 2024-10-15,available,OPTION,2026-12-01
 Rechiseled,,rechiseled,1.2.6-forge-mc1.20.1,,,build,,,,,ARR,,,N,Pick one chiseling mod | latest 1.20.1 Forge file 2026-09-13,available,OPTION,2026-12-01
-Supplementaries,,supplementaries,1.20-3.1.45-forge,,,build,,,,,Custom,,,N,latest 1.20.1 Forge file 2026-11-15,available,KEEP,2026-12-01
+Supplementaries,412082,supplementaries,supplementaries-1.20-3.1.45-forge.jar,9635391,both,build,,,,,Custom,,p2-batch02,server PASS 2026-12-01,latest 1.20.1 Forge file 2026-11-15,available,KEEP,2026-12-01
 Decorative Blocks,,decorative-blocks,4.1.3+forge,,,build,,,,,MIT,,,N,latest 1.20.1 Forge file 2024-02-08,available,KEEP,2026-12-01
 Handcrafted,,handcrafted,3.0.6,,,build,,,,,Custom,,,N,latest 1.20.1 Forge file 2024-02-18,available,KEEP,2026-12-01
 Fantasy's Furniture,,fantasy-furniture,9.0.0,,,build,,,,,ARR,,,N,latest 1.20.1 Forge file 2023-08-13,available,KEEP,2026-12-01
 Twigs,,twigs,1.20.1-3.1.1,,,build,,,,,ARR,,,N,latest 1.20.1 Forge file 2024-06-05,available,KEEP,2026-12-01
-Quark,,quark,1.20.1-4.0-462,,,build,,,,,CC-BY-NC-SA-3.0,,,N,Configure heavily | latest 1.20.1 Forge file 2025-04-16,available,KEEP,2026-12-01
+Quark,243121,quark,Quark-4.0-462.jar,6427817,both,build,,,,,CC-BY-NC-SA-3.0,,p2-batch02,server PASS 2026-12-01,Configure heavily | latest 1.20.1 Forge file 2025-04-16,available,KEEP,2026-12-01
 Dramatic Doors,,dramatic-doors,1.20.1-3.3.3,,,build,,,,,MIT,,,N,latest 1.20.1 Forge file 2026-02-15,available,KEEP,2026-12-01
 Medieval Paintings,,medieval-paintings,7.0,,,build,,,,,MIT,,,N,latest 1.20.1 Forge file 2023-06-22,available,KEEP,2026-12-01
 Immersive Paintings,,immersive-paintings,0.6.13+1.20.1,,,build,,,,,GPL-3.0,,,N,latest 1.20.1 Forge file 2026-05-24,available,KEEP,2026-12-01
@@ -358,3 +358,9 @@ Sophisticated Core,618298,,sophisticatedcore-1.20.1-1.5.42.2509.jar,9893429,both
 YUNG's API (Forge/NeoForge),421850,,YungsApi-1.20-Forge-4.0.6.jar,5769971,both,lib,,Required dependency (added by packwiz),,,,,phase1,server 2026-12-01,,,LIB,2026-12-01
 libIPN,679177,,libIPN-forge-1.20-4.0.2.jar,5208511,both,lib,,Required dependency (added by packwiz),,,,,phase1,server 2026-12-01,,,LIB,2026-12-01
 Lithostitched,936015,,lithostitched-forge-1.20.1-1.4.12.jar,9486341,both,lib,,Required by Tectonic 3 (not declared on CurseForge),,,,,p2-batch01,server PASS 2026-12-01,Dependency pulled in by p2-batch01,available,LIB,2026-12-01
+Cristel Lib,856996,,cristellib-1.1.6-forge.jar,5869180,both,lib,,,,,,,p2-batch02,server PASS 2026-12-01,Dependency pulled in by p2-batch02,available,LIB,2026-12-01
+Library Ferret - Forge,532727,,libraryferret-forge-1.20.1-4.0.0.jar,4601234,both,lib,,,,,,,p2-batch02,server PASS 2026-12-01,Dependency pulled in by p2-batch02,available,LIB,2026-12-01
+Moog's Structure Lib (moogs_structures),1337167,,MoogsStructureLib-forge-1.20-3.4.2.jar,9047285,both,lib,,,,,,,p2-batch02,server PASS 2026-12-01,Dependency pulled in by p2-batch02,available,LIB,2026-12-01
+Structure Gel API,378802,,structure_gel-1.20.1-2.16.2.jar,5278429,both,lib,,,,,,,p2-batch02,server PASS 2026-12-01,Dependency pulled in by p2-batch02,available,LIB,2026-12-01
+Valhelsia Core,416935,,valhelsia_core-forge-1.20.1-1.1.2.jar,5189548,both,lib,,,,,,,p2-batch02,server PASS 2026-12-01,Dependency pulled in by p2-batch02,available,LIB,2026-12-01
+Zeta,968868,,Zeta-1.0-31.jar,7335229,both,lib,,,,,,,p2-batch02,server PASS 2026-12-01,Dependency pulled in by p2-batch02,available,LIB,2026-12-01

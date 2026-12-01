@@ -1,0 +1,7 @@
+# Mods excluded from the CurseForge API (author opted out of third-party downloads).
+# packwiz-installer can't fetch them, so the server boot test leaves them out.
+# They still ship in the CurseForge pack; the client launch covers them.
+# Format: <metadata path inside pack/>  <mod name>
+mods/structory.pw.toml  Structory
+mods/structory-towers.pw.toml  Structory: Towers
+mods/towers-of-the-wild-modded.pw.toml  Towers of the Wild Modded

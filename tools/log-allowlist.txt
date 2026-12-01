@@ -9,3 +9,7 @@ Loading for all instances of power medievalorigins:revenant/summon_scaling faile
 galosphere:block_comparator
 galosphere:blocks/block_comparator
 Parsing error loading custom advancement galosphere:
+# KI-11: CTOV ships optional tags for the Wares mod, which we don't use
+Couldn't load tag ctov:wares/
+# KI-12: Supplementaries advancement for a Farmer's Delight item; goes away once Farmer's Delight is in (batch 6)
+supplementaries:recipes/planter_rich: Unknown item id 'farmersdelight:rich_soil'

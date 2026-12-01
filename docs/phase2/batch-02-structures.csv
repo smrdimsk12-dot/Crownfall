@@ -1,14 +1,12 @@
 name,cf_slug,category,side,why,cf_id
 When Dungeons Arise,when-dungeons-arise,struct,both,Huge T2-T5 dungeons (distance-tiered),
 When Dungeons Arise: Seven Seas,when-dungeons-arise-seven-seas,struct,both,Ship and sea dungeons,
-Integrated API,integrated-api,lib,both,Library for IDAS,
-Integrated Dungeons and Structures,integrated-dungeons-and-structures,struct,both,Medieval dungeons and towns,
-Dungeons Enhanced,dungeons-enhanced,struct,both,Varied dungeons,
+Dungeons Enhanced,dungeonsenhanced,struct,both,Varied dungeons,480715
 Dungeons Plus,dungeons-plus,struct,both,Bigger vanilla-style dungeons,
-Dungeon Crawl,dungeon-crawl,struct,both,Deep multi-floor dungeons,
-Dungeons and Taverns,dungeons-and-taverns,struct,both,Taverns and small dungeons,
-Explorify,explorify,struct,both,Small vanilla-style ruins,
-Repurposed Structures,repurposed-structures-forge,struct,both,Biome variants of vanilla structures,
+Dungeon Crawl,dungeon-crawl,struct,both,Deep multi-floor dungeons,324973
+Dungeons and Taverns,dungeon-and-taverns,struct,both,Taverns and small dungeons,
+Explorify,explorify,struct,both,Small vanilla-style ruins,698309
+Repurposed Structures,repurposed-structures,struct,both,Biome variants of vanilla structures,368293
 Towns and Towers,towns-and-towers,struct,both,Medieval towns and outposts,
 ChoiceTheorem's Overhauled Village,choicetheorems-overhauled-village,struct,both,Village overhaul,
 Structory,structory,struct,both,Small atmospheric ruins,
