@@ -8,7 +8,7 @@ Shield Expansion,583318,shield-expansion,shieldexp-forge-1.20.1-1.3.7.jar,774203
 Meet Your Fight,409371,meet-your-fight,meetyourfight-1.20.1-1.6.2.jar,8955468,both,combat,,Boss fights,,,ARR,,p2-batch03,server PASS 2026-12-01,Bosses | latest 1.20.1 Forge file 2026-09-23,available,KEEP,2026-12-01
 MmmMmmMmmMmm,225738,mmmmmmmmmmmm,dummmmmmy-1.20-2.0.12-forge.jar,7963208,both,combat,,,,,CC0-1.0,,phase1,server 2026-12-01,Target dummy for balance testing | latest 1.20.1 Forge file 2026-04-21,available,KEEP,2026-12-01
 ParCool!,,parcool,1.20.1-4.0.2.0,,,combat,,,,,LGPL-3.0,,,N,Test balance vs bosses/anti-cheese | latest 1.20.1 Forge file 2026-11-03,available,TBD,2026-12-01
-Immersive Melodies,,immersive-melodies,0.8.5+1.20.1,,,combat,,,,,GPL-3.0,,,N,Fun | latest 1.20.1 Forge file 2026-11-28,available,KEEP,2026-12-01
+Immersive Melodies,904471,immersive-melodies,immersive_melodies-0.8.5-1.20.1-forge.jar,9866539,both,combat,,Playable instruments,,,GPL-3.0,,p2-batch05,server PASS 2026-12-01,Fun | latest 1.20.1 Forge file 2026-11-28,available,KEEP,2026-12-01
 Epic Fight,,epic-fight,20.15.2-mc1.20.1-forge,,,combat,,,,,GPL-3.0+,,,N,Rejected in favour of Better Combat | latest 1.20.1 Forge file 2026-11-02,available,CUT,2026-12-01
 Passive Skill Trees,850298,,PassiveSkillTree-1.20.1-BETA-0.7.6e-all.jar,8483796,both,rpg,,,,,ARR?,,phase1,server 2026-12-01,Default skill tree (one tree system only),available,KEEP,2026-12-01
 Origins (Forge),474438,origins,origins-forge-1.20.1-1.10.0.9-all.jar,5314209,both,rpg,,,,,MIT,,phase1,server 2026-12-01,Phase A races | latest 1.20.1 Forge file 2025-10-25,available,KEEP,2026-12-01
@@ -39,17 +39,17 @@ PlayerRevive,,playerrevive,2.0.31,,,difficulty,,,,,LGPL-2.1,,,N,Pick one revive 
 Hardcore Revival,274036,hardcore-revival,hardcorerevival-forge-1.20.1-20.1.19.jar,8849484,both,difficulty,,Downed state so friends can revive (picked over PlayerRevive: updated 2026),,,ARR,,p2-batch04,server PASS 2026-12-01,Pick one revive mod | latest 1.20.1 Forge file 2026-09-08,available,OPTION,2026-12-01
 Corpse,316582,corpse,corpse-forge-1.20.1-1.0.23.jar,7018272,both,difficulty,,,,,ARR,,phase1,server 2026-12-01,Graves | latest 1.20.1 Forge file 2025-09-21,available,KEEP,2026-12-01
 Enhanced AI,,enhanced-ai,3.3.7.5,,,difficulty,,,,,ARR,,,N,Backup to Improved Mobs (AI) | latest 1.20.1 Forge file 2026-09-22,available,OPTION,2026-12-01
-Apotheosis,,apotheosis,7.4.8,,,gear,,,,,ARR,,,N,Central loot/affix system; random boss spawns off; tier-gated | latest 1.20.1 Forge file 2026-06-19,available,KEEP,2026-12-01
+Apotheosis,313970,apotheosis,Apotheosis-1.20.1-7.4.8.jar,6461960,both,gear,,Central loot/affix/gem system (random boss spawns off),,,ARR,,p2-batch05,server PASS 2026-12-01,Central loot/affix system; random boss spawns off; tier-gated | latest 1.20.1 Forge file 2026-06-19,available,KEEP,2026-12-01
 Apothic Attributes,898963,apothic-attributes,ApothicAttributes-1.20.1-1.3.7.jar,5634071,both,gear,,,,,ARR,,p2-batch03,server PASS 2026-12-01,Apotheosis dependency | latest 1.20.1 Forge file 2026-06-19,available,LIB,2026-12-01
 Apotheotic Additions,apotheotic-additions,,,,,gear,,,,,,,,N,Balance check,available,TBD,2026-12-01
 Apothic Curios,apothic-curios,,,,,gear,,,,,,,,N,Balance check,available,TBD,2026-12-01
 ApothSB,,apothsb,1.0.3,,,gear,,,,,MIT,,,N,Apotheosis x Sophisticated Backpacks compat | latest 1.20.1 Forge file 2026-06-10,available,TBD,2026-12-01
-Simply Swords,,simply-swords,1.70.2-1.20.1,,,gear,,,,,Custom,,,N,latest 1.20.1 Forge file 2026-08-27,available,KEEP,2026-12-01
-Immersive Armors,,immersive-armors,1.7.3+1.20.1,,,gear,,,,,GPL-3.0,,,N,Re-tier sets | latest 1.20.1 Forge file 2026-11-27,available,KEEP,2026-12-01
+Simply Swords,659887,simply-swords,simplyswords-forge-neoforge-1.70.2-1.20.1.jar,8746028,both,gear,,Weapon variety (Better Combat movesets),,,Custom,,p2-batch05,server PASS 2026-12-01,latest 1.20.1 Forge file 2026-08-27,available,KEEP,2026-12-01
+Immersive Armors,580681,immersive-armors,immersive_armors-1.7.3-1.20.1-forge.jar,9853080,both,gear,,Armor sets to re-tier,,,GPL-3.0,,p2-batch05,server PASS 2026-12-01,Re-tier sets | latest 1.20.1 Forge file 2026-11-27,available,KEEP,2026-12-01
 MC Story Mode Armors,olivers-minecraft-story-mode-armors,,,,,gear,,,,,,,,N,Several unofficial mods; licensed-franchise theme (spec §15),unclear,CUT,2026-12-01
 Upgraded Netherite,,upgraded-netherite,,,,gear,,,,,,,,N,No 1.20.1 Forge + power creep,not ported,CUT,2026-12-01
 Dreadsteel,dreadsteel,,,,,gear,,,,,,,,N,Power creep; our T8 gear replaces it,available,CUT,2026-12-01
-Relics,,relics-mod,0.8.0.13,,,gear,,,,,ARR,,,N,latest 1.20.1 Forge file 2026-03-04,available,KEEP,2026-12-01
+Relics,445274,relics-mod,relics-1.20.1-0.8.0.13.jar,7708970,both,gear,,Exploration relics,,,ARR,,p2-batch05,server PASS 2026-12-01,latest 1.20.1 Forge file 2026-03-04,available,KEEP,2026-12-01
 Rings of Ascension,,rings-of-ascension,2.0.2,,,gear,,,,,MIT,,,N,latest 1.20.1 Forge file 2024-03-08,available,TBD,2026-12-01
 Majrusz's Accessories,,majruszs-accessories,1.5.3,,,gear,,,,,MIT,,,N,Stale since 2024 | latest 1.20.1 Forge file 2024-04-26,available,TBD,2026-12-01
 Majrusz's Enchantments,,majruszs-enchantments,1.10.8,,,gear,,,,,MIT,,,N,Stale since 2024; overlap with Apotheosis enchants | latest 1.20.1 Forge file 2024-04-26,available,TBD,2026-12-01
@@ -57,29 +57,29 @@ Dragon Enchants,,dragon-enchants,,,,gear,,,,,,,,N,No dragons; and no 1.20.1 Forg
 Enigmatic Legacy,,enigmatic-legacy,2.30.1,,,gear,,,,,Custom,,,N,Heavy rebalancing needed | latest 1.20.1 Forge file 2024-08-05,available,TBD,2026-12-01
 Enigmatic Addons,,enigmatic-addons,1.2.7,,,gear,,,,,ARR,,,N,latest 1.20.1 Forge file 2026-10-25,available,TBD,2026-12-01
 Curios API,309927,curios,curios-forge-5.14.1+1.20.1.jar,6418456,both,gear,,,,,LGPL-3.0,,phase1,server 2026-12-01,latest 1.20.1 Forge file 2025-04-13,available,LIB,2026-12-01
-Elytra Slot,,elytra-slot,6.4.4+1.20.1,,,gear,,,,,LGPL-3.0,,,N,Elytra gated to T7 | latest 1.20.1 Forge file 2024-10-03,available,KEEP,2026-12-01
-Transmog,,transmog,forge-1.3.0+1.20,,,gear,,,,,MIT,,,N,latest 1.20.1 Forge file 2024-04-23,available,KEEP,2026-12-01
+Elytra Slot,317716,elytra-slot,elytraslot-forge-6.4.4+1.20.1.jar,5778734,both,gear,,Elytra in a Curios slot (gated to T7),,,LGPL-3.0,,p2-batch05,server PASS 2026-12-01,Elytra gated to T7 | latest 1.20.1 Forge file 2024-10-03,available,KEEP,2026-12-01
+Transmog,848032,transmog,transmog-forge-1.3.0+1.20.jar,5285008,both,gear,,Cosmetic look override,,,MIT,,p2-batch05,server PASS 2026-12-01,latest 1.20.1 Forge file 2024-04-23,available,KEEP,2026-12-01
 Celestisynth,,celestisynth,1.20.1-1.3.4,,,gear,,,,,MIT,,,N,latest 1.20.1 Forge file 2026-02-27,available,TBD,2026-12-01
-Loot Integrations,loot-integrations,,,,,gear,,,,,,,,N,Plus per-mod addons,available,KEEP,2026-12-01
+Loot Integrations,580689,,lootintegrations-1.20.1-4.9.jar,9579491,both,gear,,Mod loot in structure chests,,,,,p2-batch05,server PASS 2026-12-01,Plus per-mod addons,available,KEEP,2026-12-01
 Lootr,361276,lootr,lootr-forge-1.20-0.7.35.94.jar,7263076,both,gear,,,,,ARR,,phase1,server 2026-12-01,Per-player loot | latest 1.20.1 Forge file 2025-11-26,available,KEEP,2026-12-01
-Item Obliterator,,item-obliterator,2.3.1,,,gear,,,,,AGNYA,,,N,Remove items | latest 1.20.1 Forge file 2024-06-27,available,KEEP,2026-12-01
-Epic Knights: Shields Armor and Weapons,,epic-knights-shields-armor-and-weapons,10.15,,,gear,,,,,ARR,,,N,Medieval core | latest 1.20.1 Forge file 2026-09-20,available,KEEP,2026-12-01
+Item Obliterator,835861,item-obliterator,Item-Obliterator-NeoForge-MC1.20.1-2.3.1.jar,5479898,both,gear,,Remove or hide items (no-dragon cleanup),,,AGNYA,,p2-batch05,server PASS 2026-12-01,Remove items | latest 1.20.1 Forge file 2024-06-27,available,KEEP,2026-12-01
+Epic Knights: Shields Armor and Weapons,509041,epic-knights-shields-armor-and-weapons,epic-knights-1.20.1-forge-10.15.jar,8931670,both,gear,,Medieval core gear,,,ARR,,p2-batch05,server PASS 2026-12-01,Medieval core | latest 1.20.1 Forge file 2026-09-20,available,KEEP,2026-12-01
 Spartan Weaponry,,spartan-weaponry,1.20.1-3.2.1,,,gear,,,,,Apache-2.0,,,N,Overlaps Epic Knights | latest 1.20.1 Forge file 2025-08-03,available,TBD,2026-12-01
 Spartan Shields,,spartan-shields,1.20.1-3.1.1,,,gear,,,,,Apache-2.0,,,N,latest 1.20.1 Forge file 2024-06-18,available,TBD,2026-12-01
 Marium's Soulslike Weaponry,,mariums-soulslike-weaponry,1.4.10-1.20.1-forge,,,gear,,,,,CC0-1.0,,,N,Audit for dragon content | latest 1.20.1 Forge file 2026-09-22,available,TBD,2026-12-01
-Artifacts,,artifacts,9.5.20,,,gear,,,,,MIT,,,N,latest 1.20.1 Forge file 2026-11-23,available,KEEP,2026-12-01
+Artifacts,312353,artifacts,artifacts-forge-9.5.20.jar,9773756,both,gear,,Trinkets,,,MIT,,p2-batch05,server PASS 2026-12-01,latest 1.20.1 Forge file 2026-11-23,available,KEEP,2026-12-01
 Mythic Upgrades,,mythic-upgrades,5.1.1,,,gear,,,,,MIT,,,N,Balance check | latest 1.20.1 Forge file 2026-09-28,available,TBD,2026-12-01
 Tetra,,tetra,6.17.0,,,gear,,,,,ARR,,,N,Conflicts with Apotheosis affixes + Better Combat | latest 1.20.1 Forge file 2026-08-03,available,CUT,2026-12-01
 AttributeFix,280510,attributefix,AttributeFix-Forge-1.20.1-21.0.5.jar,7612291,both,gear,,,,,LGPL-2.1,,phase1,server 2026-12-01,latest 1.20.1 Forge file 2026-02-12,available,LIB,2026-12-01
-Ars Nouveau,,ars-nouveau,4.12.7,,,magic,,,,,ARR,,,N,latest 1.20.1 Forge file 2025-06-23,available,KEEP,2026-12-01
-Ars Elemental,ars-elemental,,,,,magic,,,,,,,,N,,available,KEEP,2026-12-01
-Ars Additions,,ars-additions,1.6.7,,,magic,,,,,LGPL-3.0,,,N,latest 1.20.1 Forge file 2024-10-22,available,KEEP,2026-12-01
+Ars Nouveau,401955,ars-nouveau,ars_nouveau-1.20.1-4.12.7-all.jar,6688854,both,magic,,Spell-crafting magic school,,,ARR,,p2-batch05,server PASS 2026-12-01,latest 1.20.1 Forge file 2025-06-23,available,KEEP,2026-12-01
+Ars Elemental,561470,,ars_elemental-1.20.1-0.6.8.0.jar,8399870,both,magic,,Ars elemental schools,,,,,p2-batch05,server PASS 2026-12-01,,available,KEEP,2026-12-01
+Ars Additions,974408,ars-additions,ars_additions-1.20.1-1.6.7.jar,5834672,both,magic,,Ars QoL,,,LGPL-3.0,,p2-batch05,server PASS 2026-12-01,latest 1.20.1 Forge file 2024-10-22,available,KEEP,2026-12-01
 Too Many Glyphs,too-many-glyphs,,,,,magic,,,,,,,,N,,available,TBD,2026-12-01
 Ars Creo,,ars-creo,4.3.0,,,magic,,,,,ARR,,,N,Create compat; no Create by default | latest 1.20.1 Forge file 2026-01-26,available,CUT,2026-12-01
 Iron's Spells 'n Spellbooks,855414,irons-spells-n-spellbooks,irons_spellbooks-1.20.1-3.16.4.jar,9702213,both,magic,,,,,ARR,,phase1,server 2026-12-01,Disable dragon spells/items by config | latest 1.20.1 Forge file 2026-11-19,available,KEEP,2026-12-01
 Forbidden and Arcanus,,forbidden-arcanus,1.20.1-2.2.6,,,magic,,,,,ARR,,,N,latest 1.20.1 Forge file 2024-03-28,available,TBD,2026-12-01
-Eccentric Tome,,eccentric-tome,1.20.1,,,magic,,,,,LGPL-3.0,,,N,latest 1.20.1 Forge file 2025-01-10,available,KEEP,2026-12-01
-Patchouli,,patchouli,1.20.1-85-forge,,,magic,,,,,CC-BY-NC-SA-3.0,,,N,Chronicle of the Realm | latest 1.20.1 Forge file 2026-03-08,available,LIB,2026-12-01
+Eccentric Tome,597522,eccentric-tome,eccentrictome-1.20.1-1.10.4.jar,7285203,both,magic,,One book for all guides,,,LGPL-3.0,,p2-batch05,server PASS 2026-12-01,latest 1.20.1 Forge file 2025-01-10,available,KEEP,2026-12-01
+Patchouli,306770,patchouli,Patchouli-1.20.1-85-FORGE.jar,7731017,both,magic,,Guide books (Chronicle of the Realm),,,CC-BY-NC-SA-3.0,,p2-batch05,server PASS 2026-12-01,Chronicle of the Realm | latest 1.20.1 Forge file 2026-03-08,available,LIB,2026-12-01
 Alex's Mobs,426558,alexs-mobs,alexsmobs-1.22.9.jar,5698791,both,mobs,,Large wildlife roster (dragon audit after boot),,,GPL-3.0,,p2-batch04,server PASS 2026-12-01,Audit for dragon-like mobs | latest 1.20.1 Forge file 2024-09-06,available,KEEP,2026-12-01
 Mowzie's Mobs,250498,mowzies-mobs,mowziesmobs-1.8.2.jar,7815705,both,mobs,,Ferrous Wroughtnaut and other bosses,,,Custom,,p2-batch03,server PASS 2026-12-01,latest 1.20.1 Forge file 2026-04-02,available,KEEP,2026-12-01
 Mutant Monsters,852665,mutant-monsters,MutantMonsters-v8.0.8-1.20.1-Forge.jar,7232503,both,mobs,,Mutant mini-bosses,,,AGPL-3.0,,p2-batch03,server PASS 2026-12-01,latest 1.20.1 Forge file 2025-11-17,available,KEEP,2026-12-01
@@ -373,3 +373,7 @@ Platform,997634,,Platform-forge-1.20.1-1.4.2.jar,9318515,both,lib,,Required by R
 Resourceful Lib,570073,,resourcefullib-forge-1.20.1-2.1.29.jar,5659871,both,lib,,,,,,,p2-batch04,server PASS 2026-12-01,Dependency pulled in by p2-batch04,available,LIB,2026-12-01
 TenshiLib (Forge/NeoForge),312040,,tenshilib-1.20.1-1.7.6-forge.jar,5240455,both,lib,,,,,,,p2-batch04,server PASS 2026-12-01,Dependency pulled in by p2-batch04,available,LIB,2026-12-01
 VillagersTradingPlus,1635301,,villagertradingplus-forge-mc1.20.1-1.1.1.jar,9346742,both,lib,,,,,,,p2-batch04,server PASS 2026-12-01,Dependency pulled in by p2-batch04,available,LIB,2026-12-01
+Fzzy Config,1005914,,fzzy_config-0.7.7+1.20.1+forge.jar,8883366,both,lib,,,,,,,p2-batch05,server PASS 2026-12-01,Dependency pulled in by p2-batch05,available,LIB,2026-12-01
+Necronomicon API,586157,,Necronomicon-Forge-1.6.0+1.20.1.jar,5772681,both,lib,,,,,,,p2-batch05,server PASS 2026-12-01,Dependency pulled in by p2-batch05,available,LIB,2026-12-01
+ShatterLib | OctoLib,916747,,OctoLib-FORGE-0.5.0.2-1.20.1.jar,9588804,both,lib,,,,,,,p2-batch05,server PASS 2026-12-01,Dependency pulled in by p2-batch05,available,LIB,2026-12-01
+Simply Tooltips,1475755,,SimplyTooltips-forge-0.1.5-1.20.1.jar,8715158,both,lib,,,,,,,p2-batch05,server PASS 2026-12-01,Dependency pulled in by p2-batch05,available,LIB,2026-12-01

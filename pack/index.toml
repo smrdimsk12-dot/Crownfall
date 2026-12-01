@@ -1,6 +1,10 @@
 hash-format = "sha256"
 
 [[files]]
+file = "config/apotheosis/adventure.cfg"
+hash = "66ead43511b83bba05d8736aa1e881529f61e077e63ec5da924b51ade5195bc5"
+
+[[files]]
 file = "config/incontrol/areas.json"
 hash = "37517e5f3dc66819f61f5a7bb8ace1921282415f10551d2defa5c3eb0985b570"
 
@@ -54,6 +58,11 @@ hash = "32cf4b9e9f90cb1ccdba20ff12179efa05f86b03de7f9ad59f8a99aad4ea4488"
 metafile = true
 
 [[files]]
+file = "mods/apotheosis.pw.toml"
+hash = "c281ef574be46e4df3f7ed04b0a4b5f6d1b2a836b7d1d94c4a30be9c85d3adcb"
+metafile = true
+
+[[files]]
 file = "mods/apothic-attributes.pw.toml"
 hash = "5f3996f32795f87086cd2e34ac1d7cc281411fe0c8799cb589706680107171ee"
 metafile = true
@@ -71,6 +80,26 @@ metafile = true
 [[files]]
 file = "mods/architectury-api.pw.toml"
 hash = "5e9edd1fd2395f14a0c8a4acbdbdd61e1047be1f0033deb3140d2ce0d093e9d8"
+metafile = true
+
+[[files]]
+file = "mods/ars-additions.pw.toml"
+hash = "0bc8fe3b019589fd473d9c1aacd1b5108fa7b2ee8bf9d0521158f950291c3dee"
+metafile = true
+
+[[files]]
+file = "mods/ars-elemental.pw.toml"
+hash = "75f86a754e146de4246da9efa839bab8a0becd9d637567bafd2d02ca813a7f48"
+metafile = true
+
+[[files]]
+file = "mods/ars-nouveau.pw.toml"
+hash = "44505ec6c8d7ac5948b3f192cff3db191b07c4d39d501ce3af916006cda3c5a6"
+metafile = true
+
+[[files]]
+file = "mods/artifacts.pw.toml"
+hash = "2f982c0cb4438a7a9e8506a44383cd051efefd342f3d339a4b3ef7077c34b2f3"
 metafile = true
 
 [[files]]
@@ -309,8 +338,18 @@ hash = "6c910a1b60b4b4b8446c1f9bf728e0846342a797b53b98f63d6c5dd69a868264"
 metafile = true
 
 [[files]]
+file = "mods/eccentric-tome.pw.toml"
+hash = "d32a59a3c1484b9573c16b6f5b29fbcbf2abf43230ea8efcaf650ff8dcb3c4ae"
+metafile = true
+
+[[files]]
 file = "mods/ecologics.pw.toml"
 hash = "cdd939deed6fd9fd965cb73a3930514af62cf016858c5725cb9d89d7f37760ce"
+metafile = true
+
+[[files]]
+file = "mods/elytra-slot.pw.toml"
+hash = "c94b9427a8d7f0e6aa0a1779c68bde63b98b4adc1968b48adad521f51bde84f3"
 metafile = true
 
 [[files]]
@@ -336,6 +375,11 @@ metafile = true
 [[files]]
 file = "mods/entityculling.pw.toml"
 hash = "b244849c0635a722f067940381bd5d515bed8b003ee10d28122d784160764b78"
+metafile = true
+
+[[files]]
+file = "mods/epic-knights-armor-and-weapons.pw.toml"
+hash = "fee4af8493b885a973114c6d9ac33cb15016f7b4e6acee154d4e287994985dbf"
 metafile = true
 
 [[files]]
@@ -409,6 +453,11 @@ hash = "95b3a27eadc2854462de996ddce5ff2468771e13ac97c46ed96d41a6edaa056e"
 metafile = true
 
 [[files]]
+file = "mods/fzzy-config.pw.toml"
+hash = "a8ef024a2cbf9641d81eee63a2cf40e3d5d0bffb5f094ff7935257bfa91ba34b"
+metafile = true
+
+[[files]]
 file = "mods/galosphere.pw.toml"
 hash = "b907a9e54828d1e7c4816b8d704fcb487106cac39a11c6192c632ba3b996e4ab"
 metafile = true
@@ -464,6 +513,16 @@ hash = "e339ce21a2fcda8c6bdd7183edc37bb1c6e85a1c5a59eca26cbfb7a1b37dd548"
 metafile = true
 
 [[files]]
+file = "mods/immersive-armors.pw.toml"
+hash = "4426a0b1a79bc03d0e5b6a40814d24dec82649a6906d3727079707191c4b5c63"
+metafile = true
+
+[[files]]
+file = "mods/immersive-melodies.pw.toml"
+hash = "82706d5ecddcdadef88ea6a2a22612609e5fcbf109c57c315110879378d7b962"
+metafile = true
+
+[[files]]
 file = "mods/improved-mobs.pw.toml"
 hash = "fffe0cee903750d5d8316f3c8d46f5eea2d55ea613a95bc607f83f84312fe437"
 metafile = true
@@ -511,6 +570,11 @@ metafile = true
 [[files]]
 file = "mods/item-highlighter.pw.toml"
 hash = "478ff227e20253431c06972dfd947b0e67d560547486b87a30029e6af0d8bb59"
+metafile = true
+
+[[files]]
+file = "mods/item-obliterator.pw.toml"
+hash = "07fc40541ee106402ce9eb26888d7d078e5fd28cd01a00cbc04dd57839c6aeeb"
 metafile = true
 
 [[files]]
@@ -576,6 +640,11 @@ metafile = true
 [[files]]
 file = "mods/lithostitched.pw.toml"
 hash = "be2898a941566e0de7efa048536aadebf24b4bd15533b4a9b671cd0bedb68a3a"
+metafile = true
+
+[[files]]
+file = "mods/loot-integrations.pw.toml"
+hash = "6399d0613c9d8a23f732ad79048f10c1b3e44f60c0181223251d05b37c9965e1"
 metafile = true
 
 [[files]]
@@ -669,6 +738,11 @@ hash = "36c7a0537a5ef00212f97da34bc6cb3bb7e05f62732981ed12a45e85ce8f58d4"
 metafile = true
 
 [[files]]
+file = "mods/necronomicon.pw.toml"
+hash = "318a137293d0919ddeb5e25c3facd5bc83de60366ac6cd5707d28ee650330f62"
+metafile = true
+
+[[files]]
 file = "mods/nether-depths-upgrade.pw.toml"
 hash = "19bcecfa3d942e4dddda2f84987b10718809ee9b09ee8461d993b951b538810d"
 metafile = true
@@ -711,6 +785,11 @@ metafile = true
 [[files]]
 file = "mods/passive-skill-tree.pw.toml"
 hash = "2ce53a704e67995bb5e9fbd42e59004e47ffc6487e2867131500dafd355b6b3e"
+metafile = true
+
+[[files]]
+file = "mods/patchouli.pw.toml"
+hash = "b2cb681aaf3e6085148392a06d40899239dc299aaf5ce0adf168fc225d922c97"
 metafile = true
 
 [[files]]
@@ -769,6 +848,11 @@ hash = "4eb683644ee4e38e00b06df946b71ad8fedaa860fcabbd91ec6ceb71c65b8d81"
 metafile = true
 
 [[files]]
+file = "mods/relics-mod.pw.toml"
+hash = "fa3c0a19b839ec89df408368ae4886ffa36179c1973335ce7cd4654f2fa842ca"
+metafile = true
+
+[[files]]
 file = "mods/repurposed-structures.pw.toml"
 hash = "f4f8689cf079b6372bfbb380b9d0ae325163704c5a4655c80a43a8a56d3f32bc"
 metafile = true
@@ -824,6 +908,11 @@ hash = "7f073e56ebad4ad34119c1502b62f9e70526bbe6e8a8550a6bffdaebcda45aa1"
 metafile = true
 
 [[files]]
+file = "mods/shatterbyte-lib.pw.toml"
+hash = "faa9f1ca876873f4b68a9ce423013e68fb51328ba4b7068cca6fe93794f67569"
+metafile = true
+
+[[files]]
 file = "mods/shield-expansion.pw.toml"
 hash = "6e5b575ffd8552257fd4d5ce5ba14d58a5ad9a237892746892a839f57b36194a"
 metafile = true
@@ -831,6 +920,16 @@ metafile = true
 [[files]]
 file = "mods/shoulder-surfing-reloaded.pw.toml"
 hash = "beedf01c10baa0f6f525159c93c63e47602874fbe77cdedb1f669bf0bd6bfdbd"
+metafile = true
+
+[[files]]
+file = "mods/simply-swords.pw.toml"
+hash = "77659065f31306cb231bd15c2cb02d2412b44aeaa84a6a039624530960b05386"
+metafile = true
+
+[[files]]
+file = "mods/simply-tooltips.pw.toml"
+hash = "60c59e7cfc6f8c29f13a674fd227688d76c81655c62c2926c0a3863a9711e597"
 metafile = true
 
 [[files]]
@@ -956,6 +1055,11 @@ metafile = true
 [[files]]
 file = "mods/towns-and-towers.pw.toml"
 hash = "00a0cba74675174812eea16aca533adfe9bac7b30a81a7e33dd81bd9343b45c4"
+metafile = true
+
+[[files]]
+file = "mods/transmog.pw.toml"
+hash = "db4b2b5b71221804c3238b8a06445f4baefcce589fbdd77348a7ff5435a1436e"
 metafile = true
 
 [[files]]

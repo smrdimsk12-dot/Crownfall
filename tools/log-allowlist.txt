@@ -19,3 +19,5 @@ Mixin config yacl.mixins.json does not specify "minVersion" property
 Error occurred applying transform of coremod coremods/field_to_method.js function biome
 # KI-17: Brutal Bosses' sample rabbit boss uses a horse-only attribute
 Bad attribute id:minecraft:generic.jump_strength in:brutalbosses:rabbitboss
+# KI-20: Relics declares a client-screen mixin as common; on a dedicated server it is skipped
+Attempted to load class net/minecraft/client/gui/screens/Screen for invalid dist DEDICATED_SERVER
