@@ -280,7 +280,7 @@ Throughout: `right_arm` swings ±8° (the cleaver is heavy), `left_arm` ±15° o
 | 1.0 | Faster, angrier breathing: `body` up 0.5 px, `mantle` up 0.5 px, arms 3° up. |
 | 2.0 | Same as 0.0. |
 
-**`walk_phase2`** (loop 1.1 s, in place): like `walk` at 0.0 / 0.275 / 0.55 / 0.825 / 1.1, but `body` stays 8° forward and **both arms keep the two-handed grip** (they only move ±5° together).
+**`walk_phase2`** (loop 1.1 s, in place): like `walk` at 0.0 / 0.3 / 0.55 / 0.85 / 1.1, but `body` stays 8° forward and **both arms keep the two-handed grip** (they only move ±5° together).
 
 **`attack_combo`** (once 2.6 s, hits 0.70, 1.30, 2.00): three swings, the third is the big one.
 | Time | Pose |
@@ -307,9 +307,9 @@ Throughout: `right_arm` swings ±8° (the cleaver is heavy), `left_arm` ±15° o
 | Time | Pose |
 |---|---|
 | 0.0 | Charge pose, `right_leg` 55° forward, `left_leg` 55° back with `left_shin` 40° bent. Tabards and `mantle` streaming 20° back. |
-| 0.125 | Legs pass, `root` down 1.5 px. |
+| 0.10 | Legs pass, `root` down 1.5 px. |
 | 0.25 | Mirrored. |
-| 0.375 | Legs pass, `root` down 1.5 px. |
+| 0.35 | Legs pass, `root` down 1.5 px. |
 | 0.5 | Same as 0.0. |
 
 **`charge_crash`** (once 1.8 s): if he hits a wall or pillar he stuns himself. The player's big chance.

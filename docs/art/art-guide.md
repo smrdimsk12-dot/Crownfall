@@ -163,6 +163,7 @@ All animations are made in Blockbench's **Animate** tab and saved in one animati
 |---|---|
 | **Names** | `animation.<model>.<name>`, e.g. `animation.bandit_lord.attack_cleave`. The `<name>` part comes from the spec. |
 | **Length** | Set exactly as in the spec (right-click the animation → Properties → Length). Times are in seconds; 1 tick = 0.05 s. |
+| **Tick grid** | Every keyframe sits on the 20 fps grid (multiples of 0.05 s). Lengths and hit times in the specs are always exact; if a spec ever gives an in-between pose off the grid, snap that pose to the nearest tick. |
 | **Loop mode** | Set in the animation's properties: **Loop** (idle, walk), **Play once** (attacks, hurt), **Hold on last frame** (death, bow draw). The spec says which. |
 | **Seamless loops** | In a looping animation, the **last keyframe equals the first** (copy and paste it). Otherwise it pops every loop. |
 | **In place** | Walk and run animations **don't move `root` forward**. The game moves the mob; the animation only moves its limbs. Same for attacks: no big `root` slides. Small `root` bobs (up/down 0.5 to 1 px) are fine. |
