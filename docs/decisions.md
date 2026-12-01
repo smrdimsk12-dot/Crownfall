@@ -20,3 +20,8 @@ Format: date · decision · why · alternatives rejected. Decisions marked **(de
 | 2026-12-01 | Art and builds (Blockbench models, textures, NBT dungeons) are made by marko and a few friends from our written specs; this is their first modpack, so specs must be step-by-step | marko | Licensed packs |
 | 2026-12-01 | More custom mobs, creatures and bosses: the world must feel alive and challenging | marko | — |
 | 2026-12-01 | **Design bible and progression ladder approved** (Phase 0 Definition of Done) | marko | — |
+| 2026-12-01 | Phase 1 mods are pinned from **CurseForge** with packwiz (`packwiz curseforge add`), not Modrinth | CurseForge-only distribution: a CurseForge export can only reference CurseForge files; Modrinth files would have to be bundled, which ARR licences forbid | Modrinth-first pinning |
+| 2026-12-01 | Phase 1 OPTION picks: Shoulder Surfing Reloaded, Xaero's Minimap + World Map, FTB Chunks, no Iron Chests | Maintained; Xaero's is lighter and has the waypoint sharing parties want; FTB Chunks keeps the FTB suite together | Better Third Person, JourneyMap, Open Parties and Claims |
+| 2026-12-01 | Scaling (Auto Leveling, Champions, In Control), revive mod and voice chat wait for Phase 2 | They belong with the mobs and multiplayer tests they affect | Adding them to the skeleton |
+| 2026-12-01 | Forge **47.4.0** in `pack.toml` as a placeholder; bump to the newest 47.4.x when the build machine can reach the Forge maven | Version list could not be fetched offline | — |
+| 2026-12-01 | Boot test fails on **any** ERROR not in `tools/log-allowlist.txt`; each allowlist entry needs a known-issues row | Spec §16: zero unexplained errors | Ignoring ERROR lines |

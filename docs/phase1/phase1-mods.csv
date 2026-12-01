@@ -1,0 +1,101 @@
+name,cf_slug,category,side,why
+GeckoLib,geckolib,lib,both,Animation library used by most mob and boss mods
+Architectury API,architectury-api,lib,both,Cross-loader library (many Phase 2 mods need it)
+Balm,balm,lib,both,Library for Waystones and other BlayTheNinth mods
+Citadel,citadel,lib,both,Library for Alex's mods (Phase 2)
+Moonlight Lib,selene,lib,both,Library for MehVahdJukaar mods
+Cloth Config API,cloth-config,lib,both,Config screens
+Collective,collective,lib,both,Library for Serilum mods
+Rhino,rhino,lib,both,JavaScript engine for KubeJS
+FTB Library,ftb-library-forge,lib,both,Library for the FTB suite
+Embeddium,embeddium,perf,client,Renderer (replaces Rubidium)
+Embeddium Extra,rubidium-extra,perf,client,Extra video options for Embeddium
+ModernFix,modernfix,perf,both,Faster launch and lower memory
+FerriteCore,ferritecore,perf,both,Lower memory use
+ImmediatelyFast,immediatelyfast,perf,client,Faster immediate-mode rendering
+Entity Culling,entityculling,perf,client,Skips rendering hidden entities
+Canary,canary,perf,both,Server tick optimisations (Lithium port)
+Saturn,saturn,perf,both,Memory optimisations
+AI Improvements,ai-improvements,perf,both,Cheaper mob AI
+Let Me Despawn,let-me-despawn,perf,both,Mobs that picked up items can still despawn
+Fast Async World Save,fast-async-world-save-forge-fabric,perf,both,Saves the world off the main thread
+Smooth Boot (Reloaded),smooth-boot-reloaded,perf,both,Smoother launch thread use
+Memory Leak Fix,memoryleakfix,perf,both,Fixes known vanilla and mod leaks
+BadOptimizations,badoptimizations,perf,client,Small client render optimisations
+Packet Fixer,packet-fixer,perf,both,Raises packet size limits (big modpacks)
+Connectivity,connectivity,perf,both,Fixes common disconnect and packet errors
+Chunky,chunky-pregenerator-forge,perf,both,World pregeneration for hosts
+spark,spark,perf,both,Profiler for performance reports
+Crash Assistant,crash-assistant,perf,client,Readable crash help for players
+Chunk Sending,chunk-sending-forge-fabric,perf,both,Smoother chunk sending
+Too Fast,too-fast,perf,both,Fixes 'moved too quickly' kicks on mounts and elytra
+Origins (Forge),origins-forge,rpg,both,Phase A races
+Origins: Classes (Forge),origins-classes-forge,rpg,both,Phase A classes
+Medieval Origins Revival,medieval-origins-revival,rpg,both,Medieval races (audit for dragon origins)
+Project MMO,project-mmo,rpg,both,Action-based skills
+Passive Skill Trees,passive-skill-tree,rpg,both,One skill tree
+Game Stages,game-stages,rpg,both,Tier stages (gating in Phase 4)
+Item Stages,item-stages,rpg,both,Item gating (Phase 4)
+XP Tome,xp-tome,rpg,both,Store vanilla XP
+Better Combat,better-combat-by-daedelus,combat,both,Core combat
+Combat Roll,combat-roll,combat,both,Dodge roll
+playerAnimator,playeranimator,combat,both,Required by Better Combat
+Shoulder Surfing Reloaded,shoulder-surfing-reloaded,combat,client,Third-person camera (chosen over Better Third Person: maintained)
+Shield Expansion,shield-expansion,combat,both,Parry and shield stamina
+MmmMmmMmmMmm,mmmmmmmmmmmm,combat,both,Target dummy for balance tests
+Just Enough Items,jei,ui,both,Recipes
+Jade,jade,ui,both,Block and mob info
+Just Enough Resources,just-enough-resources-jer,ui,both,Loot and ore info in JEI
+Xaero's Minimap,xaeros-minimap,ui,client,Minimap (chosen over JourneyMap)
+Xaero's World Map,xaeros-world-map,ui,client,World map
+Legendary Tooltips,legendary-tooltips,ui,client,Tier-coloured tooltips
+Enchantment Descriptions,enchantment-descriptions,ui,client,Explains enchantments
+Traveler's Titles,travelers-titles,ui,client,Biome and dimension titles
+Advancement Plaques,advancement-plaques,ui,client,Nicer advancement popups
+Catalogue,catalogue,ui,client,Mod list screen
+Configured,configured,ui,client,In-game config screens
+Better Ping Display,better-ping-display,ui,client,Ping in tab list
+Overflowing Bars,overflowing-bars,ui,client,Readable health and armour above 20
+Neat,neat,ui,client,Mob health bars
+Item Highlighter,item-highlighter,ui,client,Marks new items
+Toast Control,toast-control,ui,client,Fewer toast popups
+Sophisticated Backpacks,sophisticated-backpacks,qol,both,Backpacks
+Sophisticated Storage,sophisticated-storage,qol,both,Chests and barrels (Iron Chests left out: overlap)
+Tom's Simple Storage,toms-simple-storage-mod,qol,both,Simple storage network
+Storage Drawers,storage-drawers,qol,both,Drawers
+Iron Furnaces,iron-furnaces,qol,both,Faster furnaces
+Construction Wand,construction-wand,qol,both,Building
+Carry On,carry-on,qol,both,Carry blocks (spawners and boss blocks blacklisted in config)
+Waystones,waystones,qol,both,Fast travel (costs and tier limits in config)
+FTB Teams,ftb-teams-forge,qol,both,Parties
+FTB Chunks,ftb-chunks-forge,qol,both,Claims (chosen over Open Parties and Claims to stay in the FTB suite)
+FTB Ultimine,ftb-ultimine-forge,qol,both,Vein mining (skill-gated later)
+Polymorph,polymorph,qol,both,Recipe conflicts
+Mouse Tweaks,mouse-tweaks,qol,client,Inventory handling
+Inventory Profiles Next,inventory-profiles-next,qol,client,Sorting
+AppleSkin,appleskin,qol,both,Food info
+Clumps,clumps,qol,both,XP orb merging
+Controlling,controlling,qol,client,Keybind search
+Searchables,searchables,qol,client,Library for Controlling
+Trash Slot,trashslot,qol,both,Trash slot
+Item Borders,item-borders,qol,client,Tier colours on items
+Better Advancements,better-advancements,qol,client,Advancement screen
+Default Options,default-options,qol,client,Ships our default keybinds and options
+Corpse,corpse,qol,both,Graves on death
+Lootr,lootr,loot,both,Per-player loot chests
+KubeJS,kubejs,script,both,Scripting
+LootJS,lootjs,script,both,Loot table scripting
+Almost Unified,almost-unified,script,both,Unifies duplicate ores and ingots
+Paxi,paxi,script,both,Loads our datapacks and resource packs
+FTB Quests,ftb-quests-forge,script,both,Quest book
+Essential,essential-mod,mp,client,Multiplayer hosting (terms check open)
+Sound Physics Remastered,sound-physics-remastered,audio,client,Reverb and occlusion
+AmbientSounds,ambientsounds,audio,client,Ambient sound
+Presence Footsteps (Forge),presence-footsteps-forge,audio,client,Footstep sounds
+Medieval Music,medieval-music,audio,client,Medieval soundtrack
+Falling Leaves (Forge),falling-leaves-forge,audio,client,Leaf particles
+Particle Rain,particle-rain,audio,client,Weather particles
+Visuality: Reforged,visuality-reforged,audio,client,Small particles
+Oculus,oculus,audio,client,Shader loader
+Entity Model Features,entity-model-features,audio,client,Custom mob models (for our resource pack)
+Entity Texture Features,entity-texture-features,audio,client,Custom mob textures

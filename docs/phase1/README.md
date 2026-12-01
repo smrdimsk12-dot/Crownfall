@@ -1,0 +1,47 @@
+# Phase 1: skeleton pack (~150 mods)
+
+Spec §18. Goal: libraries, performance, core RPG, combat, JEI/Jade/maps, Lootr, FTB suite, KubeJS and Essential, booting clean.
+
+## The list
+
+`phase1-mods.csv` holds the **100 mods we pick directly**, all taken from `docs/modlist.csv` rows marked KEEP or LIB (plus the OPTION picks below). Their required libraries are added automatically by packwiz, which should bring the pack to roughly 140–150 jars. Content mods (worldgen, structures, mobs, bosses, dimensions, magic, gear, food, building, kingdom) wait for Phase 2 batches of ≤25.
+
+| Category | Mods | Notes |
+|---|---|---|
+| Libraries | 9 | More arrive as dependencies |
+| Performance | 21 | Embeddium stack, ModernFix, FerriteCore, Canary, spark, Chunky … |
+| Core RPG | 8 | Origins + Origins: Classes + Medieval Origins Revival, Project MMO, Passive Skill Trees, Game/Item Stages, XP Tome |
+| Combat | 6 | Better Combat, Combat Roll, playerAnimator, Shoulder Surfing Reloaded, Shield Expansion, target dummy |
+| UI | 16 | JEI, Jade, JER, Xaero's maps, tooltips, mob health bars … |
+| QoL | 23 | Storage, Waystones, FTB Teams/Chunks/Ultimine, Corpse … |
+| Loot + scripting | 6 | Lootr, KubeJS, LootJS, Almost Unified, Paxi, FTB Quests |
+| Multiplayer | 1 | Essential |
+| Atmosphere (client) | 10 | Sound Physics, AmbientSounds, Oculus, EMF/ETF … |
+
+**OPTION picks made for Phase 1** (also in `docs/decisions.md`): Shoulder Surfing Reloaded over Better Third Person, Xaero's maps over JourneyMap, FTB Chunks over Open Parties and Claims, Sophisticated Storage without Iron Chests.
+
+**Held back to Phase 2:** revive mod (PlayerRevive vs Hardcore Revival), Auto Leveling/Champions/In Control (scaling goes in with the mobs it scales), Simple Voice Chat (check against Essential first), FancyMenu (Phase 10), Small Ships, ParCool (balance test).
+
+## How to build it
+
+Everything comes from CurseForge (the team chose CurseForge-only distribution), so each mod is pinned to an exact CurseForge file ID.
+
+```bash
+go install github.com/packwiz/packwiz@latest        # or a release binary
+tools/add-mods.sh docs/phase1/phase1-mods.csv       # pins every mod + its dependencies
+tools/boot-test.sh                                  # dedicated server boot + strict log scan
+packwiz curseforge export                           # CurseForge zip (run inside pack/)
+```
+
+## Definition of done (spec §18) and where we are
+
+| Item | Status |
+|---|---|
+| packwiz pack (`pack/pack.toml`, `index.toml`) | Done, empty mod index |
+| `tools/boot-test.sh`, `tools/log-scan.py`, `tools/add-mods.sh` | Written. log-scan tested on a sample log; boot-test and add-mods **not run yet** (no network to mod hosts) |
+| Phase 1 mod list | Done (this folder) |
+| Mods pinned | Not yet: needs a session on the new cloud environment |
+| Dedicated server boots clean | Not yet |
+| Client boots < 3 min | Needs a human: launch the CurseForge export and time it |
+| 2-player Essential session | Needs humans |
+| Git tag `v0.1` | After the above |

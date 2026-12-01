@@ -1,0 +1,3 @@
+# Regexes (one per line) for ERROR lines that are known to be harmless.
+# Every entry needs a matching row in docs/known-issues.md saying why it is safe.
+# Empty until the first real boot test.
