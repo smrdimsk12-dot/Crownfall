@@ -222,7 +222,7 @@ Throughout: `right_arm` swings ±8° (the cleaver is heavy), `left_arm` ±15° o
 | 0.0 | Idle pose (or phase-2 stance; the code blends it). |
 | 0.40 | Staggers: `body` 15° back, `head` 10° up, arms 20° out. |
 | 0.90 | The cleaver slips: the `cleaver` bone falls out of the hand, turning until it lies flat on the ground in front of him (about 14 px down). Sound: cleaver_drop at 1.0. |
-| 1.60 | **Kneels on the right knee:** `root` down 9 px, `right_leg` 0°, `right_shin` 90° back (lying on the ground), `left_leg` 90° forward, `left_shin` 90° back (foot flat on the ground). `body` 10° forward, `head` 20° down, arms hanging. |
+| 1.60 | **Kneels on the right knee:** `root` down 5 px, `right_leg` 0°, `right_shin` 90° back (lying on the ground), `left_leg` 67° forward, `left_shin` 67° back (foot flat on the ground). (Revised 2026-12-01: the first numbers, 9 px and 90°, sank the knee into the floor.) `body` 10° forward, `head` 20° down, arms hanging. |
 | 2.20 | `left_arm` rises to the helmet (about 160° forward, hand at the head). |
 | 3.00 | Lifts the helmet: `helmet` moves up 3 px. |
 | 3.80 | Lowers the helmet with the hand: `left_arm` back down to 40° forward, `helmet` moving down and forward with it. |

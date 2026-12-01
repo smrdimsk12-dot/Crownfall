@@ -1,223 +1,911 @@
 {
-	"format_version": "1.12.0",
-	"minecraft:geometry": [
-		{
-			"description": {
-				"identifier": "geometry.bandit",
-				"texture_width": 128,
-				"texture_height": 64,
-				"visible_bounds_width": 3,
-				"visible_bounds_height": 3.5,
-				"visible_bounds_offset": [0, 1.25, 0]
-			},
-			"bones": [
-				{
-					"name": "root",
-					"pivot": [0, 0, 0]
-				},
-				{
-					"name": "right_leg",
-					"parent": "root",
-					"pivot": [-2, 12, 0],
-					"cubes": [
-						{"origin": [-4, 0, -2], "size": [4, 12, 4], "uv": [112, 0]},
-						{"origin": [-4, 0, -2], "size": [4, 5, 4], "inflate": 0.25, "uv": [112, 27]}
-					]
-				},
-				{
-					"name": "left_leg",
-					"parent": "root",
-					"pivot": [2, 12, 0],
-					"cubes": [
-						{"origin": [0, 0, -2], "size": [4, 12, 4], "uv": [112, 0], "mirror": true},
-						{"origin": [0, 0, -2], "size": [4, 5, 4], "inflate": 0.25, "uv": [112, 27], "mirror": true}
-					]
-				},
-				{
-					"name": "body",
-					"parent": "root",
-					"pivot": [0, 12, 0],
-					"cubes": [
-						{"origin": [-4, 12, -2], "size": [8, 12, 4], "uv": [64, 0]},
-						{"origin": [-4, 12, -2], "size": [8, 12, 4], "inflate": 0.25, "uv": [88, 0]},
-						{"origin": [-4, 12, -2], "size": [8, 2, 4], "inflate": 0.5, "uv": [90, 36]}
-					]
-				},
-				{
-					"name": "pouch",
-					"parent": "body",
-					"pivot": [0, 13, 3],
-					"cubes": [
-						{"origin": [-2, 11, 2], "size": [4, 3, 2], "uv": [114, 36]}
-					]
-				},
-				{
-					"name": "quiver",
-					"parent": "body",
-					"pivot": [0, 18, 3],
-					"rotation": [0, 0, -22.5],
-					"cubes": [
-						{"origin": [-2, 12, 2], "size": [4, 11, 3], "uv": [32, 16]},
-						{"origin": [-1, 23, 3], "size": [2, 3, 1], "uv": [18, 40]}
-					]
-				},
-				{
-					"name": "head",
-					"parent": "body",
-					"pivot": [0, 24, 0],
-					"cubes": [
-						{"origin": [-4, 24, -4], "size": [8, 8, 8], "uv": [0, 0]}
-					]
-				},
-				{
-					"name": "hood",
-					"parent": "head",
-					"pivot": [0, 24, 0],
-					"cubes": [
-						{"origin": [-4, 24, -4], "size": [8, 8, 8], "inflate": 0.5, "uv": [32, 0]},
-						{"origin": [-2, 26, 4], "size": [4, 3, 2], "uv": [34, 37]}
-					]
-				},
-				{
-					"name": "scarf",
-					"parent": "head",
-					"pivot": [0, 24, 0],
-					"cubes": [
-						{"origin": [-4, 24, -4], "size": [8, 3, 8], "inflate": 0.75, "uv": [94, 16]},
-						{"origin": [-4, 23, -2], "size": [8, 2, 4], "inflate": 0.55, "uv": [64, 37]}
-					]
-				},
-				{
-					"name": "scarf_tail",
-					"parent": "head",
-					"pivot": [0, 26, 5],
-					"cubes": [
-						{"origin": [-1, 20, 5], "size": [2, 6, 1], "uv": [64, 29]}
-					]
-				},
-				{
-					"name": "right_arm",
-					"parent": "body",
-					"pivot": [-5, 22, 0],
-					"cubes": [
-						{"origin": [-8, 12, -2], "size": [4, 12, 4], "uv": [0, 16]},
-						{"origin": [-8, 12, -2], "size": [4, 12, 4], "inflate": 0.25, "uv": [16, 16]}
-					]
-				},
-				{
-					"name": "right_hand",
-					"parent": "right_arm",
-					"pivot": [-6, 13, 0]
-				},
-				{
-					"name": "weapon_shortsword",
-					"parent": "right_hand",
-					"pivot": [-6, 13, 0],
-					"cubes": [
-						{"origin": [-6.5, 12.5, -2], "size": [1, 1, 4], "uv": [46, 38]},
-						{"origin": [-6.5, 11, -3], "size": [1, 4, 1], "uv": [90, 28]},
-						{"origin": [-6.5, 12, -13], "size": [1, 2, 10], "uv": [72, 16]}
-					]
-				},
-				{
-					"name": "weapon_club",
-					"parent": "right_hand",
-					"pivot": [-6, 13, 0],
-					"cubes": [
-						{"origin": [-7, 12, -4], "size": [2, 2, 6], "uv": [18, 32]},
-						{"origin": [-7.5, 11.5, -10], "size": [3, 3, 6], "uv": [94, 27]}
-					]
-				},
-				{
-					"name": "weapon_dagger_right",
-					"parent": "right_hand",
-					"pivot": [-6, 13, 0],
-					"cubes": [
-						{"origin": [-6.5, 12.5, -1], "size": [1, 1, 2], "uv": [28, 40]},
-						{"origin": [-6.5, 11.5, -2], "size": [1, 3, 1], "uv": [24, 40]},
-						{"origin": [-6.5, 12, -7], "size": [1, 2, 5], "uv": [34, 30]}
-					]
-				},
-				{
-					"name": "arrow",
-					"parent": "right_hand",
-					"pivot": [-6, 13, 0],
-					"cubes": [
-						{"origin": [-6.5, 12.5, -10], "size": [1, 1, 12], "uv": [46, 16]}
-					]
-				},
-				{
-					"name": "left_arm",
-					"parent": "body",
-					"pivot": [5, 22, 0],
-					"cubes": [
-						{"origin": [4, 12, -2], "size": [4, 12, 4], "uv": [0, 16], "mirror": true},
-						{"origin": [4, 12, -2], "size": [4, 12, 4], "inflate": 0.25, "uv": [16, 16], "mirror": true}
-					]
-				},
-				{
-					"name": "left_hand",
-					"parent": "left_arm",
-					"pivot": [6, 13, 0]
-				},
-				{
-					"name": "weapon_bow",
-					"parent": "left_hand",
-					"pivot": [6, 13, 0],
-					"cubes": [
-						{"origin": [5.5, 11.5, -1], "size": [1, 3, 2], "uv": [56, 38]}
-					]
-				},
-				{
-					"name": "bow_upper",
-					"parent": "weapon_bow",
-					"pivot": [6, 13.5, -1],
-					"rotation": [-22.5, 0, 0],
-					"cubes": [
-						{"origin": [5.5, 13, -9], "size": [1, 1, 8], "uv": [72, 28]}
-					]
-				},
-				{
-					"name": "bow_lower",
-					"parent": "weapon_bow",
-					"pivot": [6, 13.5, 1],
-					"rotation": [22.5, 0, 0],
-					"cubes": [
-						{"origin": [5.5, 13, 1], "size": [1, 1, 8], "uv": [46, 29]}
-					]
-				},
-				{
-					"name": "bow_string",
-					"parent": "weapon_bow",
-					"pivot": [6, 13, 0]
-				},
-				{
-					"name": "bow_string_upper",
-					"parent": "bow_string",
-					"pivot": [6, 16.5, 0],
-					"cubes": [
-						{"origin": [5.5, 16, -8], "size": [1, 1, 8], "uv": [0, 32]}
-					]
-				},
-				{
-					"name": "bow_string_lower",
-					"parent": "bow_string",
-					"pivot": [6, 16.5, 0],
-					"cubes": [
-						{"origin": [5.5, 16, 0], "size": [1, 1, 8], "uv": [0, 32], "mirror": true}
-					]
-				},
-				{
-					"name": "weapon_dagger_left",
-					"parent": "left_hand",
-					"pivot": [6, 13, 0],
-					"cubes": [
-						{"origin": [5.5, 12.5, -1], "size": [1, 1, 2], "uv": [28, 40], "mirror": true},
-						{"origin": [5.5, 11.5, -2], "size": [1, 3, 1], "uv": [24, 40], "mirror": true},
-						{"origin": [5.5, 12, -7], "size": [1, 2, 5], "uv": [34, 30], "mirror": true}
-					]
-				}
-			]
-		}
-	]
+  "format_version": "1.12.0",
+  "minecraft:geometry": [
+    {
+      "description": {
+        "identifier": "geometry.bandit",
+        "texture_width": 128,
+        "texture_height": 64,
+        "visible_bounds_width": 3,
+        "visible_bounds_height": 3.5,
+        "visible_bounds_offset": [
+          0,
+          1.25,
+          0
+        ]
+      },
+      "bones": [
+        {
+          "name": "root",
+          "pivot": [
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "name": "right_leg",
+          "parent": "root",
+          "pivot": [
+            -2,
+            12,
+            0
+          ],
+          "cubes": [
+            {
+              "origin": [
+                -4,
+                0,
+                -2
+              ],
+              "size": [
+                4,
+                12,
+                4
+              ],
+              "uv": [
+                112,
+                0
+              ]
+            },
+            {
+              "origin": [
+                -4,
+                0,
+                -2
+              ],
+              "size": [
+                4,
+                5,
+                4
+              ],
+              "inflate": 0.25,
+              "uv": [
+                112,
+                27
+              ]
+            }
+          ]
+        },
+        {
+          "name": "left_leg",
+          "parent": "root",
+          "pivot": [
+            2,
+            12,
+            0
+          ],
+          "cubes": [
+            {
+              "origin": [
+                0,
+                0,
+                -2
+              ],
+              "size": [
+                4,
+                12,
+                4
+              ],
+              "uv": [
+                112,
+                0
+              ],
+              "mirror": true
+            },
+            {
+              "origin": [
+                0,
+                0,
+                -2
+              ],
+              "size": [
+                4,
+                5,
+                4
+              ],
+              "inflate": 0.25,
+              "uv": [
+                112,
+                27
+              ],
+              "mirror": true
+            }
+          ]
+        },
+        {
+          "name": "body",
+          "parent": "root",
+          "pivot": [
+            0,
+            12,
+            0
+          ],
+          "cubes": [
+            {
+              "origin": [
+                -4,
+                12,
+                -2
+              ],
+              "size": [
+                8,
+                12,
+                4
+              ],
+              "uv": [
+                64,
+                0
+              ]
+            },
+            {
+              "origin": [
+                -4,
+                12,
+                -2
+              ],
+              "size": [
+                8,
+                12,
+                4
+              ],
+              "inflate": 0.25,
+              "uv": [
+                88,
+                0
+              ]
+            },
+            {
+              "origin": [
+                -4,
+                12,
+                -2
+              ],
+              "size": [
+                8,
+                2,
+                4
+              ],
+              "inflate": 0.5,
+              "uv": [
+                90,
+                36
+              ]
+            }
+          ]
+        },
+        {
+          "name": "pouch",
+          "parent": "body",
+          "pivot": [
+            0,
+            13,
+            3
+          ],
+          "cubes": [
+            {
+              "origin": [
+                -2,
+                11,
+                2
+              ],
+              "size": [
+                4,
+                3,
+                2
+              ],
+              "uv": [
+                114,
+                36
+              ]
+            }
+          ]
+        },
+        {
+          "name": "quiver",
+          "parent": "body",
+          "pivot": [
+            0,
+            18,
+            3
+          ],
+          "rotation": [
+            0,
+            0,
+            -22.5
+          ],
+          "cubes": [
+            {
+              "origin": [
+                -2,
+                12,
+                2
+              ],
+              "size": [
+                4,
+                11,
+                3
+              ],
+              "uv": [
+                32,
+                16
+              ]
+            },
+            {
+              "origin": [
+                -1,
+                23,
+                3
+              ],
+              "size": [
+                2,
+                3,
+                1
+              ],
+              "uv": [
+                18,
+                40
+              ]
+            }
+          ]
+        },
+        {
+          "name": "head",
+          "parent": "body",
+          "pivot": [
+            0,
+            24,
+            0
+          ],
+          "cubes": [
+            {
+              "origin": [
+                -4,
+                24,
+                -4
+              ],
+              "size": [
+                8,
+                8,
+                8
+              ],
+              "uv": [
+                0,
+                0
+              ]
+            }
+          ]
+        },
+        {
+          "name": "hood",
+          "parent": "head",
+          "pivot": [
+            0,
+            24,
+            0
+          ],
+          "cubes": [
+            {
+              "origin": [
+                -4,
+                24,
+                -4
+              ],
+              "size": [
+                8,
+                8,
+                8
+              ],
+              "inflate": 0.5,
+              "uv": [
+                32,
+                0
+              ]
+            },
+            {
+              "origin": [
+                -2,
+                26,
+                4
+              ],
+              "size": [
+                4,
+                3,
+                2
+              ],
+              "uv": [
+                34,
+                37
+              ]
+            }
+          ]
+        },
+        {
+          "name": "scarf",
+          "parent": "head",
+          "pivot": [
+            0,
+            24,
+            0
+          ],
+          "cubes": [
+            {
+              "origin": [
+                -4,
+                24,
+                -4
+              ],
+              "size": [
+                8,
+                3,
+                8
+              ],
+              "inflate": 0.75,
+              "uv": [
+                94,
+                16
+              ]
+            },
+            {
+              "origin": [
+                -4,
+                23,
+                -2
+              ],
+              "size": [
+                8,
+                2,
+                4
+              ],
+              "inflate": 0.5,
+              "uv": [
+                64,
+                37
+              ]
+            }
+          ]
+        },
+        {
+          "name": "scarf_tail",
+          "parent": "head",
+          "pivot": [
+            0,
+            26,
+            5
+          ],
+          "cubes": [
+            {
+              "origin": [
+                -1,
+                20,
+                5
+              ],
+              "size": [
+                2,
+                6,
+                1
+              ],
+              "uv": [
+                64,
+                29
+              ]
+            }
+          ]
+        },
+        {
+          "name": "right_arm",
+          "parent": "body",
+          "pivot": [
+            -5,
+            22,
+            0
+          ],
+          "cubes": [
+            {
+              "origin": [
+                -8,
+                12,
+                -2
+              ],
+              "size": [
+                4,
+                12,
+                4
+              ],
+              "uv": [
+                0,
+                16
+              ]
+            },
+            {
+              "origin": [
+                -8,
+                12,
+                -2
+              ],
+              "size": [
+                4,
+                12,
+                4
+              ],
+              "inflate": 0.25,
+              "uv": [
+                16,
+                16
+              ]
+            }
+          ]
+        },
+        {
+          "name": "right_hand",
+          "parent": "right_arm",
+          "pivot": [
+            -6,
+            13,
+            0
+          ]
+        },
+        {
+          "name": "weapon_shortsword",
+          "parent": "right_hand",
+          "pivot": [
+            -6,
+            13,
+            0
+          ],
+          "cubes": [
+            {
+              "origin": [
+                -6.5,
+                12.5,
+                -2
+              ],
+              "size": [
+                1,
+                1,
+                4
+              ],
+              "uv": [
+                46,
+                38
+              ]
+            },
+            {
+              "origin": [
+                -6.5,
+                11,
+                -3
+              ],
+              "size": [
+                1,
+                4,
+                1
+              ],
+              "uv": [
+                90,
+                28
+              ]
+            },
+            {
+              "origin": [
+                -6.5,
+                12,
+                -13
+              ],
+              "size": [
+                1,
+                2,
+                10
+              ],
+              "uv": [
+                72,
+                16
+              ]
+            }
+          ]
+        },
+        {
+          "name": "weapon_club",
+          "parent": "right_hand",
+          "pivot": [
+            -6,
+            13,
+            0
+          ],
+          "cubes": [
+            {
+              "origin": [
+                -7,
+                12,
+                -4
+              ],
+              "size": [
+                2,
+                2,
+                6
+              ],
+              "uv": [
+                18,
+                32
+              ]
+            },
+            {
+              "origin": [
+                -7.5,
+                11.5,
+                -10
+              ],
+              "size": [
+                3,
+                3,
+                6
+              ],
+              "uv": [
+                94,
+                27
+              ]
+            }
+          ]
+        },
+        {
+          "name": "weapon_dagger_right",
+          "parent": "right_hand",
+          "pivot": [
+            -6,
+            13,
+            0
+          ],
+          "cubes": [
+            {
+              "origin": [
+                -6.5,
+                12.5,
+                -1
+              ],
+              "size": [
+                1,
+                1,
+                2
+              ],
+              "uv": [
+                28,
+                40
+              ]
+            },
+            {
+              "origin": [
+                -6.5,
+                11.5,
+                -2
+              ],
+              "size": [
+                1,
+                3,
+                1
+              ],
+              "uv": [
+                24,
+                40
+              ]
+            },
+            {
+              "origin": [
+                -6.5,
+                12,
+                -7
+              ],
+              "size": [
+                1,
+                2,
+                5
+              ],
+              "uv": [
+                34,
+                30
+              ]
+            }
+          ]
+        },
+        {
+          "name": "arrow",
+          "parent": "right_hand",
+          "pivot": [
+            -6,
+            13,
+            0
+          ],
+          "cubes": [
+            {
+              "origin": [
+                -6.5,
+                12.5,
+                -10
+              ],
+              "size": [
+                1,
+                1,
+                12
+              ],
+              "uv": [
+                46,
+                16
+              ]
+            }
+          ]
+        },
+        {
+          "name": "left_arm",
+          "parent": "body",
+          "pivot": [
+            5,
+            22,
+            0
+          ],
+          "cubes": [
+            {
+              "origin": [
+                4,
+                12,
+                -2
+              ],
+              "size": [
+                4,
+                12,
+                4
+              ],
+              "uv": [
+                0,
+                16
+              ],
+              "mirror": true
+            },
+            {
+              "origin": [
+                4,
+                12,
+                -2
+              ],
+              "size": [
+                4,
+                12,
+                4
+              ],
+              "inflate": 0.25,
+              "uv": [
+                16,
+                16
+              ],
+              "mirror": true
+            }
+          ]
+        },
+        {
+          "name": "left_hand",
+          "parent": "left_arm",
+          "pivot": [
+            6,
+            13,
+            0
+          ]
+        },
+        {
+          "name": "weapon_bow",
+          "parent": "left_hand",
+          "pivot": [
+            6,
+            13,
+            0
+          ],
+          "cubes": [
+            {
+              "origin": [
+                5.5,
+                11.5,
+                -1
+              ],
+              "size": [
+                1,
+                3,
+                2
+              ],
+              "uv": [
+                56,
+                38
+              ]
+            }
+          ]
+        },
+        {
+          "name": "bow_upper",
+          "parent": "weapon_bow",
+          "pivot": [
+            6,
+            13.5,
+            -1
+          ],
+          "rotation": [
+            -22.5,
+            0,
+            0
+          ],
+          "cubes": [
+            {
+              "origin": [
+                5.5,
+                13,
+                -9
+              ],
+              "size": [
+                1,
+                1,
+                8
+              ],
+              "uv": [
+                72,
+                28
+              ]
+            }
+          ]
+        },
+        {
+          "name": "bow_lower",
+          "parent": "weapon_bow",
+          "pivot": [
+            6,
+            13.5,
+            1
+          ],
+          "rotation": [
+            22.5,
+            0,
+            0
+          ],
+          "cubes": [
+            {
+              "origin": [
+                5.5,
+                13,
+                1
+              ],
+              "size": [
+                1,
+                1,
+                8
+              ],
+              "uv": [
+                46,
+                29
+              ]
+            }
+          ]
+        },
+        {
+          "name": "bow_string",
+          "parent": "weapon_bow",
+          "pivot": [
+            6,
+            13,
+            0
+          ]
+        },
+        {
+          "name": "bow_string_upper",
+          "parent": "bow_string",
+          "pivot": [
+            6,
+            16.5,
+            0
+          ],
+          "cubes": [
+            {
+              "origin": [
+                5.5,
+                16,
+                -8
+              ],
+              "size": [
+                1,
+                1,
+                8
+              ],
+              "uv": [
+                0,
+                32
+              ]
+            }
+          ]
+        },
+        {
+          "name": "bow_string_lower",
+          "parent": "bow_string",
+          "pivot": [
+            6,
+            16.5,
+            0
+          ],
+          "cubes": [
+            {
+              "origin": [
+                5.5,
+                16,
+                0
+              ],
+              "size": [
+                1,
+                1,
+                8
+              ],
+              "uv": [
+                0,
+                32
+              ],
+              "mirror": true
+            }
+          ]
+        },
+        {
+          "name": "weapon_dagger_left",
+          "parent": "left_hand",
+          "pivot": [
+            6,
+            13,
+            0
+          ],
+          "cubes": [
+            {
+              "origin": [
+                5.5,
+                12.5,
+                -1
+              ],
+              "size": [
+                1,
+                1,
+                2
+              ],
+              "uv": [
+                28,
+                40
+              ],
+              "mirror": true
+            },
+            {
+              "origin": [
+                5.5,
+                11.5,
+                -2
+              ],
+              "size": [
+                1,
+                3,
+                1
+              ],
+              "uv": [
+                24,
+                40
+              ],
+              "mirror": true
+            },
+            {
+              "origin": [
+                5.5,
+                12,
+                -7
+              ],
+              "size": [
+                1,
+                2,
+                5
+              ],
+              "uv": [
+                34,
+                30
+              ],
+              "mirror": true
+            }
+          ]
+        }
+      ]
+    }
+  ]
 }
