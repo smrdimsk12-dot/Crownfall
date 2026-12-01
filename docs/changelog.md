@@ -9,3 +9,4 @@
 ## Unreleased (Phase 1)
 - 2026-12-01: packwiz pack initialised (Minecraft 1.20.1, Forge 47.4.0 placeholder). Phase 1 mod list (100 mods + dependencies) in `docs/phase1/`. Tools: `add-mods.sh`, `boot-test.sh`, `log-scan.py`. No mods pinned yet.
 - 2026-12-01: Phase 1 mods pinned from CurseForge: 121 jars (101 picks + 21 dependencies, Iron's Spells pulled forward) + Medieval Music resource pack. Forge 47.4.29. Dedicated server boot test PASS (Done in 19 s, strict log scan clean with 2 allowlisted MOR issues). Client not yet tested. Report: docs/playtests/2026-12-01-phase1-boot.md
+- 2026-12-01: 0.1.1-alpha: Kotlin for Forge pinned to 4.12.0 (4.13.0 crashed the client at launch, KI-7).
