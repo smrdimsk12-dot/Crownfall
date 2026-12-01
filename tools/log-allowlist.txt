@@ -5,3 +5,7 @@ Removed \d+ missing powers from medievalorigins:
 # KI-4: Medieval Origins Revival 6.6.0 data bug in revenant/summon_scaling (Origins Forge codec)
 Error loading power "medievalorigins:revenant/summon_scaling"
 Loading for all instances of power medievalorigins:revenant/summon_scaling failed
+# KI-8: Galosphere 1.5.x ships 1.21-style advancement icons and a disabled experimental block (block_comparator); those advancements and that recipe just don't load
+galosphere:block_comparator
+galosphere:blocks/block_comparator
+Parsing error loading custom advancement galosphere:

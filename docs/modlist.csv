@@ -116,41 +116,41 @@ The Undergarden,,the-undergarden,0.8.14,,,dims,,,,,ARR,,,N,latest 1.20.1 Forge f
 The Bumblezone,the-bumblezone-forge,,,,,dims,,,,,,,,N,Optional bright dimension,available,TBD,2026-12-01
 Atum 2,-,,,,,dims,,,,,,,,N,No 1.20.1 Forge result,not ported,CUT,2026-12-01
 Oh The Biomes You'll Go,,biomesyougo,,,,worldgen,,,,,,,,N,Renamed: Oh The Biomes We've Gone (CF) has 1.20.1 Forge; not chosen (see worldgen-decision.md),replaced,CUT,2026-12-01
-TerraBlender,,terrablender,3.0.1.11,,,worldgen,,,,,LGPL-3.0,,,N,latest 1.20.1 Forge file 2026-10-04,available,LIB,2026-12-01
+TerraBlender,563928,terrablender,TerraBlender-forge-1.20.1-3.0.1.10.jar,6290448,both,worldgen,,Biome region API used by Terralith-era biome mods,,,LGPL-3.0,,p2-batch01,server PASS 2026-12-01,latest 1.20.1 Forge file 2026-10-04,available,LIB,2026-12-01
 Atmospheric,,atmospheric,6.1.1,,,worldgen,,,,,Abnormals,,,N,latest 1.20.1 Forge file 2025-04-06,available,TBD,2026-12-01
-Ecologics,,ecologics,2.2.7-Forge,,,worldgen,,,,,Multiple,,,N,latest 1.20.1 Forge file 2026-07-01,available,KEEP,2026-12-01
-Whisperwoods,,whisperwoods,1.20.1-2.1.2,,,worldgen,,,,,CC-BY-NC-SA-4.0,,,N,latest 1.20.1 Forge file 2024-12-07,available,KEEP,2026-12-01
-Galosphere,,galosphere,1.20.1-1.5.2,,,worldgen,,,,,ARR,,,N,latest 1.20.1 Forge file 2026-06-07,available,KEEP,2026-12-01
+Ecologics,570463,ecologics,ecologics-forge-1.20.1-2.2.7.jar,8350221,both,worldgen,,Small biome flavour (coconut beaches and flowering forests),,,Multiple,,p2-batch01,server PASS 2026-12-01,latest 1.20.1 Forge file 2026-07-01,available,KEEP,2026-12-01
+Whisperwoods,349597,whisperwoods,whisperwoods-1.20.1-2.1.2-forge.jar,5695203,both,worldgen,,Spooky-but-fun forest mobs and features,,,CC-BY-NC-SA-4.0,,p2-batch01,server PASS 2026-12-01,latest 1.20.1 Forge file 2024-12-07,available,KEEP,2026-12-01
+Galosphere,631098,galosphere,Galosphere-1.20.1-1.5.2-Forge.jar,8211153,both,worldgen,,Bright crystal caves,,,ARR,,p2-batch01,server PASS 2026-12-01,latest 1.20.1 Forge file 2026-06-07,available,KEEP,2026-12-01
 Darker Depths,,darker-depths,2.1.5-1.20.1,,,worldgen,,,,,CC-BY-4.0,,,N,latest 1.20.1 Forge file 2026-08-06,available,TBD,2026-12-01
 Bygone Nether,,bygone-nether,1.3.2-1.20.x,,,worldgen,,,,,MIT,,,N,Nether set | latest 1.20.1 Forge file 2023-09-10,available,OPTION,2026-12-01
-Incendium,,incendium,5.3.5,,,worldgen,,,,,Stardust,,,N,Nether set | latest 1.20.1 Forge file 2024-05-17,available,OPTION,2026-12-01
+Incendium,591388,incendium,Incendium_1.20.x_v5.3.5.jar,5351562,both,worldgen,,Nether biomes and big T4 castles,,,Stardust,,p2-batch01,server PASS 2026-12-01,Nether set | latest 1.20.1 Forge file 2024-05-17,available,OPTION,2026-12-01
 End Remastered,,endrem,5.3.3-R-1.20.1,,,worldgen,,,,,LGPL-3.0,,,N,Eyes conflict with our End gate; evaluate | latest 1.20.1 Forge file 2024-08-05,available,TBD,2026-12-01
 Unusual End,,unusual_end,2.3.1c,,,worldgen,,,,,GPL-3.0+,,,N,End set | latest 1.20.1 Forge file 2026-05-07,available,OPTION,2026-12-01
 End's Phantasm,,ends-phantasm,1.4-forge,,,worldgen,,,,,AGNYA,,,N,End set | latest 1.20.1 Forge file 2026-07-18,available,OPTION,2026-12-01
 Endless Biomes,,endless-biomes,1.6.0,,,worldgen,,,,,ARR,,,N,End set | latest 1.20.1 Forge file 2024-08-31,available,OPTION,2026-12-01
 AeroBlender,,aeroblender,1.20.1-1.0.1,,,worldgen,,,,,LGPL-3.0,,,N,Aether biome API | latest 1.20.1 Forge file 2023-10-09,available,LIB,2026-12-01
-Terralith,,terralith,2.5.4,,,worldgen,,,,,Stardust,,,N,Main biome set | latest 1.20.1 Forge file 2024-07-07,available,KEEP,2026-12-01
-Tectonic,,tectonic,3.0.17,,,worldgen,,,,,MIT,,,N,Terrain | latest 1.20.1 Forge file 2025-11-08,available,KEEP,2026-12-01
+Terralith,513688,terralith,Terralith_1.20.x_v2.5.4.jar,5512076,both,worldgen,,Main overworld biome set (worldgen-decision.md),,,Stardust,,p2-batch01,server PASS 2026-12-01,Main biome set | latest 1.20.1 Forge file 2024-07-07,available,KEEP,2026-12-01
+Tectonic,686836,tectonic,tectonic-3.0.17-forge-1.20.1.jar,7197834,both,worldgen,,Dramatic terrain that pairs with Terralith,,,MIT,,p2-batch01,server PASS 2026-12-01,Terrain | latest 1.20.1 Forge file 2025-11-08,available,KEEP,2026-12-01
 Regions Unexplored,,regions-unexplored,F-0.5.6+1.20.1,,,worldgen,,,,,MIT,,,N,Second biome mod: only if needed | latest 1.20.1 Forge file 2024-07-23,available,TBD,2026-12-01
 Biomes O' Plenty,,biomes-o-plenty,19.0.0.96,,,worldgen,,,,,ARR,,,N,One biome philosophy (Terralith) | latest 1.20.1 Forge file 2025-03-29,available,CUT,2026-12-01
-Nether Depths Upgrade,,nether-depths-upgrade,3.1.5-1.20,,,worldgen,,,,,MIT,,,N,latest 1.20.1 Forge file 2024-05-13,available,KEEP,2026-12-01
-Nullscape,,nullscape,1.2.8,,,worldgen,,,,,Stardust,,,N,End set | latest 1.20.1 Forge file 2024-09-26,available,OPTION,2026-12-01
-YUNG's Better Caves,,yungs-better-caves,1.20.1-Forge-2.0.7,,,worldgen,,,,,LGPL-3.0,,,N,latest 1.20.1 Forge file 2026-09-04,available,KEEP,2026-12-01
+Nether Depths Upgrade,670011,nether-depths-upgrade,netherdepthsupgrade-3.1.5-1.20.jar,5340329,both,worldgen,,Lava ocean life,,,MIT,,p2-batch01,server PASS 2026-12-01,latest 1.20.1 Forge file 2024-05-13,available,KEEP,2026-12-01
+Nullscape,570354,nullscape,Nullscape_1.20.x_v1.2.8.jar,5759138,both,worldgen,,End outer-island terrain (keeps the main island for the vanilla dragon),,,Stardust,,p2-batch01,server PASS 2026-12-01,End set | latest 1.20.1 Forge file 2024-09-26,available,OPTION,2026-12-01
+YUNG's Better Caves,340583,yungs-better-caves,YungsBetterCaves-1.20.1-Forge-2.0.7.jar,8806070,both,worldgen,,Better cave shapes,,,LGPL-3.0,,p2-batch01,server PASS 2026-12-01,latest 1.20.1 Forge file 2026-09-04,available,KEEP,2026-12-01
 YUNG's Cave Biomes,,yungs-cave-biomes,1.20.1-Forge-2.0.5,,,worldgen,,,,,ARR,,,N,latest 1.20.1 Forge file 2025-06-02,available,TBD,2026-12-01
-Biome Music,biome-music,,,,,worldgen,,,,,,,,N,Modrinth only has Fabric; CF has 1.20.1 Forge,available,KEEP,2026-12-01
+Biome Music,840873,,biomemusic-1.20.1-4.1.jar,8318253,client,worldgen,,Per-biome music,,,,,p2-batch01,server PASS 2026-12-01,Modrinth only has Fabric; CF has 1.20.1 Forge,available,KEEP,2026-12-01
 When Dungeons Arise,,when-dungeons-arise,2.1.58-1.20.x,,,struct,,,,,ARR,,,N,latest 1.20.1 Forge file 2025-06-07,available,KEEP,2026-12-01
 When Dungeons Arise: Seven Seas,,when-dungeons-arise-seven-seas,1.0.2,,,struct,,,,,ARR,,,N,latest 1.20.1 Forge file 2024-01-19,available,KEEP,2026-12-01
-YUNG's Better Dungeons,,yungs-better-dungeons,1.20-Forge-4.0.4,,,struct,,,,,LGPL-3.0,,,N,latest 1.20.1 Forge file 2024-04-18,available,KEEP,2026-12-01
-YUNG's Better Mineshafts,,yungs-better-mineshafts,1.20-Forge-4.0.4,,,struct,,,,,LGPL-3.0,,,N,latest 1.20.1 Forge file 2023-09-25,available,KEEP,2026-12-01
-YUNG's Better Strongholds,,yungs-better-strongholds,1.20-Forge-4.0.3,,,struct,,,,,LGPL-3.0,,,N,latest 1.20.1 Forge file 2023-09-25,available,KEEP,2026-12-01
-YUNG's Better Nether Fortresses,,yungs-better-nether-fortresses,1.20-Forge-2.0.6,,,struct,,,,,LGPL-3.0,,,N,latest 1.20.1 Forge file 2024-03-18,available,KEEP,2026-12-01
-YUNG's Better Desert Temples,,yungs-better-desert-temples,1.20-Forge-3.0.3,,,struct,,,,,LGPL-3.0,,,N,latest 1.20.1 Forge file 2023-09-26,available,KEEP,2026-12-01
-YUNG's Better Jungle Temples,,yungs-better-jungle-temples,1.20-Forge-2.0.5,,,struct,,,,,LGPL-3.0,,,N,latest 1.20.1 Forge file 2024-05-10,available,KEEP,2026-12-01
-YUNG's Better Ocean Monuments,,yungs-better-ocean-monuments,1.20-Forge-3.0.4,,,struct,,,,,LGPL-3.0,,,N,latest 1.20.1 Forge file 2023-11-20,available,KEEP,2026-12-01
-YUNG's Better Witch Huts,,yungs-better-witch-huts,1.20-Forge-3.0.3,,,struct,,,,,LGPL-3.0,,,N,latest 1.20.1 Forge file 2023-09-26,available,KEEP,2026-12-01
+YUNG's Better Dungeons,510089,yungs-better-dungeons,YungsBetterDungeons-1.20-Forge-4.0.4.jar,5271360,both,struct,,Dungeon overhaul,,,LGPL-3.0,,p2-batch01,server PASS 2026-12-01,latest 1.20.1 Forge file 2024-04-18,available,KEEP,2026-12-01
+YUNG's Better Mineshafts,389665,yungs-better-mineshafts,YungsBetterMineshafts-1.20-Forge-4.0.4.jar,4769063,both,struct,,Mineshaft overhaul,,,LGPL-3.0,,p2-batch01,server PASS 2026-12-01,latest 1.20.1 Forge file 2023-09-25,available,KEEP,2026-12-01
+YUNG's Better Strongholds,465575,yungs-better-strongholds,YungsBetterStrongholds-1.20-Forge-4.0.3.jar,4769083,both,struct,,Stronghold overhaul,,,LGPL-3.0,,p2-batch01,server PASS 2026-12-01,latest 1.20.1 Forge file 2023-09-25,available,KEEP,2026-12-01
+YUNG's Better Nether Fortresses,817651,yungs-better-nether-fortresses,YungsBetterNetherFortresses-1.20-Forge-2.0.6.jar,5193465,both,struct,,Fortress overhaul,,,LGPL-3.0,,p2-batch01,server PASS 2026-12-01,latest 1.20.1 Forge file 2024-03-18,available,KEEP,2026-12-01
+YUNG's Better Desert Temples,631016,yungs-better-desert-temples,YungsBetterDesertTemples-1.20-Forge-3.0.3.jar,4769439,both,struct,,Desert temple overhaul,,,LGPL-3.0,,p2-batch01,server PASS 2026-12-01,latest 1.20.1 Forge file 2023-09-26,available,KEEP,2026-12-01
+YUNG's Better Jungle Temples,897669,yungs-better-jungle-temples,YungsBetterJungleTemples-1.20-Forge-2.0.5.jar,5331760,both,struct,,Jungle temple overhaul,,,LGPL-3.0,,p2-batch01,server PASS 2026-12-01,latest 1.20.1 Forge file 2024-05-10,available,KEEP,2026-12-01
+YUNG's Better Ocean Monuments,689238,yungs-better-ocean-monuments,YungsBetterOceanMonuments-1.20-Forge-3.0.4.jar,4883003,both,struct,,Monument overhaul,,,LGPL-3.0,,p2-batch01,server PASS 2026-12-01,latest 1.20.1 Forge file 2023-11-20,available,KEEP,2026-12-01
+YUNG's Better Witch Huts,631401,yungs-better-witch-huts,YungsBetterWitchHuts-1.20-Forge-3.0.3.jar,4769489,both,struct,,Witch hut overhaul,,,LGPL-3.0,,p2-batch01,server PASS 2026-12-01,latest 1.20.1 Forge file 2023-09-26,available,KEEP,2026-12-01
 YUNG's Better End Island,,yungs-better-end-island,1.20-Forge-2.0.6,,,struct,,,,,LGPL-3.0,,,N,Must work with Void Sovereign replacing the dragon | latest 1.20.1 Forge file 2024-03-19,available,TBD,2026-12-01
-YUNG's Bridges,,yungs-bridges,1.20-Forge-4.0.3,,,struct,,,,,LGPL-3.0,,,N,latest 1.20.1 Forge file 2023-09-26,available,KEEP,2026-12-01
-YUNG's Extras,,yungs-extras,1.20-Forge-4.0.3,,,struct,,,,,LGPL-3.0,,,N,latest 1.20.1 Forge file 2023-09-26,available,KEEP,2026-12-01
+YUNG's Bridges,536660,yungs-bridges,YungsBridges-1.20-Forge-4.0.3.jar,4769518,both,struct,,Bridges over rivers,,,LGPL-3.0,,p2-batch01,server PASS 2026-12-01,latest 1.20.1 Forge file 2023-09-26,available,KEEP,2026-12-01
+YUNG's Extras,480006,yungs-extras,YungsExtras-1.20-Forge-4.0.3.jar,4769514,both,struct,,Small decorative structures,,,LGPL-3.0,,p2-batch01,server PASS 2026-12-01,latest 1.20.1 Forge file 2023-09-26,available,KEEP,2026-12-01
 YUNG's API,,yungs-api,1.20-Forge-4.0.6,,,struct,,,,,LGPL-3.0,,,N,latest 1.20.1 Forge file 2024-09-30,available,LIB,2026-12-01
 Integrated Dungeons and Structures,,idas,1.13.0+1.20.1,,,struct,,,,,ARR,,,N,latest 1.20.1 Forge file 2026-03-25,available,KEEP,2026-12-01
 Integrated API,,integrated-api,1.10.0,,,struct,,,,,AGPL-3.0,,,N,latest 1.20.1 Forge file 2026-11-25,available,LIB,2026-12-01
@@ -178,10 +178,10 @@ Sky Villages [Forge],sky-villages-forge,,,,,struct,,,,,,,,N,,available,TBD,2026-
 Hopo Better Ruined Portals,,hopo-better-ruined-portals,1.3.7c,,,struct,,,,,LGPL-3.0,,,N,latest 1.20.1 Forge file 2026-02-15,available,KEEP,2026-12-01
 Awesome Dungeon,,awesome-dungeon,3.2.0,,,struct,,,,,ARR,,,N,Check Nether/End editions separately | latest 1.20.1 Forge file 2025-03-03,available,KEEP,2026-12-01
 Better Archeology,,better-archeology,1.2.1-1.20.1,,,struct,,,,,MIT,,,N,latest 1.20.1 Forge file 2024-09-04,available,TBD,2026-12-01
-Sparse Structures,,sparsestructures,3.0,,,struct,,,,,MIT,,,N,Global spacing (see worldgen-decision.md) | latest 1.20.1 Forge file 2025-04-22,available,KEEP,2026-12-01
+Sparse Structures,911437,sparsestructures,sparsestructures-forge-1.20.1-3.0.jar,6453956,both,struct,,Global structure spacing multiplier (start x1.8),,,MIT,,p2-batch01,server PASS 2026-12-01,Global spacing (see worldgen-decision.md) | latest 1.20.1 Forge file 2025-04-22,available,KEEP,2026-12-01
 Structure Essentials,structure-essentials-forge-fabric,,,,,struct,,,,,,,,N,Alternative spacing tool,available,OPTION,2026-12-01
-Explorer's Compass,,explorers-compass,1.20.1-1.4.0-forge,,,struct,,,,,CC-BY-NC-SA-4.0,,,N,latest 1.20.1 Forge file 2026-04-08,available,KEEP,2026-12-01
-Nature's Compass,,natures-compass,1.20.1-1.12.0-forge,,,struct,,,,,CC-BY-NC-SA-4.0,,,N,latest 1.20.1 Forge file 2026-04-08,available,KEEP,2026-12-01
+Explorer's Compass,491794,explorers-compass,ExplorersCompass-1.20.1-1.4.0-forge.jar,7892927,both,struct,,Find structures,,,CC-BY-NC-SA-4.0,,p2-batch01,server PASS 2026-12-01,latest 1.20.1 Forge file 2026-04-08,available,KEEP,2026-12-01
+Nature's Compass,252848,natures-compass,NaturesCompass-1.20.1-1.12.0-forge.jar,7892948,both,struct,,Find biomes,,,CC-BY-NC-SA-4.0,,p2-batch01,server PASS 2026-12-01,latest 1.20.1 Forge file 2026-04-08,available,KEEP,2026-12-01
 MineColonies,minecolonies,,,,,kingdom,,,,,,,,N,CurseForge (Modrinth listing is old),available,KEEP,2026-12-01
 Structurize,structurize,,,,,kingdom,,,,,,,,N,,available,LIB,2026-12-01
 BlockUI,blockui,,,,,kingdom,,,,,,,,N,,available,LIB,2026-12-01
@@ -347,7 +347,7 @@ Cupboard,326652,,cupboard-1.20.1-4.2.jar,8889041,both,lib,,Required dependency (
 Icarus,428151,,Icarus-Forge-2.13.2.jar,7898608,both,lib,,Required dependency (added by packwiz),,,,,phase1,server 2026-12-01,,,LIB,2026-12-01
 Iceberg [Neo/Forge],520110,,Iceberg-1.20.1-forge-1.1.25.jar,5838149,both,lib,,Required dependency (added by packwiz),,,,,phase1,server 2026-12-01,,,LIB,2026-12-01
 Iron's Lib,1492763,,irons_lib-1.20.1-2.4.0.jar,9687937,both,lib,,Required dependency (added by packwiz),,,,,phase1,server 2026-12-01,,,LIB,2026-12-01
-Kotlin for Forge,351264,,kotlinforforge-4.13.0-all.jar,9695363,both,lib,,Required dependency (added by packwiz),,,,,phase1,server 2026-12-01,,,LIB,2026-12-01
+Kotlin for Forge,351264,,kotlinforforge-4.12.0-all.jar,7291067,both,lib,,Required dependency (added by packwiz),,,,,phase1,server PASS 2026-12-01,,,LIB,2026-12-01
 MezzConfig,1689768,,mezz_config-1.20.1-forge-0.7.1.jar,9527933,both,lib,,Required dependency (added by packwiz),,,,,phase1,server 2026-12-01,,,LIB,2026-12-01
 Pehkui,319596,,Pehkui-3.8.2+1.20.1-forge.jar,5393101,both,lib,,Required dependency (added by packwiz),,,,,phase1,server 2026-12-01,,,LIB,2026-12-01
 Placebo,283644,,Placebo-1.20.1-8.6.3.jar,6274231,both,lib,,Required dependency (added by packwiz),,,,,phase1,server 2026-12-01,,,LIB,2026-12-01
@@ -357,3 +357,4 @@ Resourceful Config,714059,,resourcefulconfig-forge-1.20.1-2.1.3.jar,6231176,both
 Sophisticated Core,618298,,sophisticatedcore-1.20.1-1.5.42.2509.jar,9893429,both,lib,,Required dependency (added by packwiz),,,,,phase1,server 2026-12-01,,,LIB,2026-12-01
 YUNG's API (Forge/NeoForge),421850,,YungsApi-1.20-Forge-4.0.6.jar,5769971,both,lib,,Required dependency (added by packwiz),,,,,phase1,server 2026-12-01,,,LIB,2026-12-01
 libIPN,679177,,libIPN-forge-1.20-4.0.2.jar,5208511,both,lib,,Required dependency (added by packwiz),,,,,phase1,server 2026-12-01,,,LIB,2026-12-01
+Lithostitched,936015,,lithostitched-forge-1.20.1-1.4.12.jar,9486341,both,lib,,Required by Tectonic 3 (not declared on CurseForge),,,,,p2-batch01,server PASS 2026-12-01,Dependency pulled in by p2-batch01,available,LIB,2026-12-01
