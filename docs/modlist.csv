@@ -26,17 +26,17 @@ Knight Lib,,knight-lib,2.1.0,,,rpg,,,,,GPL-3.0,,,N,Library for Knight Quest | la
 Project MMO,353935,project-mmo,pmmo-1.20.1-1.7.43.jar,8925387,both,rpg,,,,,ARR,,phase1,server 2026-12-01,Skills | latest 1.20.1 Forge file 2026-09-19,available,KEEP,2026-12-01
 Pufferfish's Skills,,skills,0.19.2,,,rpg,,,,,Custom,,,N,Alternative to Passive Skill Trees; pick one | latest 1.20.1 Forge file 2026-10-08,available,OPTION,2026-12-01
 Level Up HP,,level-up-hp,,,,rpg,,,,,,,,N,Fabric 1.21 only,not ported,CUT,2026-12-01
-Auto Leveling,auto-leveling,,,,,difficulty,,,,,,,,N,Interim level engine (see scaling-mods-decision.md),available,KEEP,2026-12-01
+Auto Leveling,616126,,AutoLeveling-1.20-1.19b.jar,4899526,both,difficulty,,Mob levels until the Crownfall engine (scaling-mods-decision.md),,,,,p2-batch04,server PASS 2026-12-01,Interim level engine (see scaling-mods-decision.md),available,KEEP,2026-12-01
 Majrusz's Progressive Difficulty,,majruszs-progressive-difficulty,1.9.10,,,difficulty,,,,,MIT,,,N,Second stat owner | latest 1.20.1 Forge file 2024-04-26,available,CUT,2026-12-01
 AtomicStryker's Infernal Mobs,atomicstrykers-infernal-mobs,,,,,difficulty,,,,,,,,N,Second elite system; Champions chosen,available,CUT,2026-12-01
 Progressive Bosses,,progressive-bosses,4.3.12,,,difficulty,,,,,MIT,,,N,Conflicts with fixed tier boss stats | latest 1.20.1 Forge file 2026-03-07,available,CUT,2026-12-01
 Brutal Bosses,557999,,brutalbosses-1.20.1-8.7.jar,9815512,both,difficulty,,Themed boss rooms,,,,,p2-batch03,server PASS 2026-12-01,Themed bosses,available,KEEP,2026-12-01
 Bad Mobs,,bad-mobs,,,,difficulty,,,,,,,,N,In Control! covers it,not ported,CUT,2026-12-01
-Champions-Unofficial,,champions-unofficial,20.1.1.6-forge,,,difficulty,,,,,LGPL-3.0,,,N,Elite affixes | latest 1.20.1 Forge file 2026-09-06,available,KEEP,2026-12-01
-Improved Mobs,,improved-mobs,1.20.1-1.13.7-forge,,,difficulty,,,,,ARR,,,N,AI only; stat options off | latest 1.20.1 Forge file 2026-06-19,available,KEEP,2026-12-01
-In Control!,,in-control,1.20-9.5.1,,,difficulty,,,,,MIT,,,N,Spawn rules | latest 1.20.1 Forge file 2026-10-25,available,KEEP,2026-12-01
+Champions-Unofficial,1074990,champions-unofficial,champions-forge-20.1.1.6.jar,8825005,both,difficulty,,Elite affixes,,,LGPL-3.0,,p2-batch04,server PASS 2026-12-01,Elite affixes | latest 1.20.1 Forge file 2026-09-06,available,KEEP,2026-12-01
+Improved Mobs,282639,improved-mobs,improvedmobs-1.20.1-1.13.7-forge.jar,8282565,both,difficulty,,Smarter AI (stat options off),,,ARR,,p2-batch04,server PASS 2026-12-01,AI only; stat options off | latest 1.20.1 Forge file 2026-06-19,available,KEEP,2026-12-01
+In Control!,257356,in-control,incontrol-1.20-9.5.1.jar,9321498,both,difficulty,,Spawn rules,,,MIT,,p2-batch04,server PASS 2026-12-01,Spawn rules | latest 1.20.1 Forge file 2026-10-25,available,KEEP,2026-12-01
 PlayerRevive,,playerrevive,2.0.31,,,difficulty,,,,,LGPL-2.1,,,N,Pick one revive mod | latest 1.20.1 Forge file 2025-01-03,available,OPTION,2026-12-01
-Hardcore Revival,,hardcore-revival,20.1.19+forge-1.20.1,,,difficulty,,,,,ARR,,,N,Pick one revive mod | latest 1.20.1 Forge file 2026-09-08,available,OPTION,2026-12-01
+Hardcore Revival,274036,hardcore-revival,hardcorerevival-forge-1.20.1-20.1.19.jar,8849484,both,difficulty,,Downed state so friends can revive (picked over PlayerRevive: updated 2026),,,ARR,,p2-batch04,server PASS 2026-12-01,Pick one revive mod | latest 1.20.1 Forge file 2026-09-08,available,OPTION,2026-12-01
 Corpse,316582,corpse,corpse-forge-1.20.1-1.0.23.jar,7018272,both,difficulty,,,,,ARR,,phase1,server 2026-12-01,Graves | latest 1.20.1 Forge file 2025-09-21,available,KEEP,2026-12-01
 Enhanced AI,,enhanced-ai,3.3.7.5,,,difficulty,,,,,ARR,,,N,Backup to Improved Mobs (AI) | latest 1.20.1 Forge file 2026-09-22,available,OPTION,2026-12-01
 Apotheosis,,apotheosis,7.4.8,,,gear,,,,,ARR,,,N,Central loot/affix system; random boss spawns off; tier-gated | latest 1.20.1 Forge file 2026-06-19,available,KEEP,2026-12-01
@@ -80,28 +80,28 @@ Iron's Spells 'n Spellbooks,855414,irons-spells-n-spellbooks,irons_spellbooks-1.
 Forbidden and Arcanus,,forbidden-arcanus,1.20.1-2.2.6,,,magic,,,,,ARR,,,N,latest 1.20.1 Forge file 2024-03-28,available,TBD,2026-12-01
 Eccentric Tome,,eccentric-tome,1.20.1,,,magic,,,,,LGPL-3.0,,,N,latest 1.20.1 Forge file 2025-01-10,available,KEEP,2026-12-01
 Patchouli,,patchouli,1.20.1-85-forge,,,magic,,,,,CC-BY-NC-SA-3.0,,,N,Chronicle of the Realm | latest 1.20.1 Forge file 2026-03-08,available,LIB,2026-12-01
-Alex's Mobs,,alexs-mobs,1.22.9,,,mobs,,,,,GPL-3.0,,,N,Audit for dragon-like mobs | latest 1.20.1 Forge file 2024-09-06,available,KEEP,2026-12-01
+Alex's Mobs,426558,alexs-mobs,alexsmobs-1.22.9.jar,5698791,both,mobs,,Large wildlife roster (dragon audit after boot),,,GPL-3.0,,p2-batch04,server PASS 2026-12-01,Audit for dragon-like mobs | latest 1.20.1 Forge file 2024-09-06,available,KEEP,2026-12-01
 Mowzie's Mobs,250498,mowzies-mobs,mowziesmobs-1.8.2.jar,7815705,both,mobs,,Ferrous Wroughtnaut and other bosses,,,Custom,,p2-batch03,server PASS 2026-12-01,latest 1.20.1 Forge file 2026-04-02,available,KEEP,2026-12-01
 Mutant Monsters,852665,mutant-monsters,MutantMonsters-v8.0.8-1.20.1-Forge.jar,7232503,both,mobs,,Mutant mini-bosses,,,AGPL-3.0,,p2-batch03,server PASS 2026-12-01,latest 1.20.1 Forge file 2025-11-17,available,KEEP,2026-12-01
 L_Ender's Cataclysm,551586,l_enders-cataclysm,L_Enders_Cataclysm-3.31.jar,8246047,both,mobs,,Big structure bosses,,,CC-BY-NC-ND-4.0,,p2-batch03,server PASS 2026-12-01,Bosses; audit for dragon content | latest 1.20.1 Forge file 2026-06-14,available,KEEP,2026-12-01
 Bosses of Mass Destruction,941573,,BOMD-Forge-1.20.1-1.1.2.jar,5067728,both,mobs,,Four structure bosses (Forge port),,,,,p2-batch03,server PASS 2026-12-01,Forge port (original is Fabric),available,KEEP,2026-12-01
 Aquamirae,536254,aquamirae,aquamirae-forge-1.20.1-7.1.14.jar,8921983,both,mobs,,Ice maze and sea bosses,,,Custom,,p2-batch03,server PASS 2026-12-01,latest 1.20.1 Forge file 2026-09-19,available,KEEP,2026-12-01
-Undead Unleashed,,undead-unleashed,2.0.6,,,mobs,,,,,ARR,,,N,"""Continued"" edition | latest 1.20.1 Forge file 2026-08-28",available,KEEP,2026-12-01
+Undead Unleashed,817279,undead-unleashed,undead_unleashed-2.0.6-forge-1.20.1.jar,8755536,both,mobs,,Undead dungeon mobs,,,ARR,,p2-batch04,server PASS 2026-12-01,"""Continued"" edition | latest 1.20.1 Forge file 2026-08-28",available,KEEP,2026-12-01
 Sons of Sins,,sons-of-sins,2.2.1,,,mobs,,,,,ARR,,,N,latest 1.20.1 Forge file 2026-08-24,available,TBD,2026-12-01
-Savage & Ravage,,savage-and-ravage,6.0.1,,,mobs,,,,,Abnormals,,,N,latest 1.20.1 Forge file 2025-10-17,available,KEEP,2026-12-01
+Savage & Ravage,381736,savage-and-ravage,savage_and_ravage-1.20.1-6.0.1.jar,7115735,both,mobs,,Illager and creeper variety,,,Abnormals,,p2-batch04,server PASS 2026-12-01,latest 1.20.1 Forge file 2025-10-17,available,KEEP,2026-12-01
 Mythic Mounts,mythic-mounts-forge,,,,,mobs,,,,,,,,N,Dragon mounts are core content; cut unless they can all be disabled,available,CUT,2026-12-01
-Goblin Traders,goblin-traders,,,,,mobs,,,,,,,,N,,available,KEEP,2026-12-01
-Born in Chaos,,borninchaos,1.7.5,,,mobs,,,,,ARR,,,N,latest 1.20.1 Forge file 2026-04-12,available,KEEP,2026-12-01
+Goblin Traders,363703,,goblintraders-forge-1.20.1-1.11.5.jar,6891922,both,mobs,,Rare traders,,,,,p2-batch04,server PASS 2026-12-01,,available,KEEP,2026-12-01
+Born in Chaos,686437,borninchaos,born_in_chaos_[Forge]1.20.1_1.7.5.jar,7917933,both,mobs,,Dark-night mobs and mini-bosses,,,ARR,,p2-batch04,server PASS 2026-12-01,latest 1.20.1 Forge file 2026-04-12,available,KEEP,2026-12-01
 Enemy Expansion,enemy-expansion,,,,,mobs,,,,,,,,N,,available,TBD,2026-12-01
-Friends&Foes,friends-and-foes-forge,,,,,mobs,,,,,,,,N,Forge edition,available,KEEP,2026-12-01
-Illager Invasion,,illager-invasion,v8.0.7-1.20.1-Forge,,,mobs,,,,,MIT,,,N,Pick one illager expansion | latest 1.20.1 Forge file 2025-02-14,available,OPTION,2026-12-01
+Friends&Foes,602059,,friendsandfoes-forge-5.0.6-mc1.20.1.jar,9928832,both,mobs,,Mob vote mobs,,,,,p2-batch04,server PASS 2026-12-01,Forge edition,available,KEEP,2026-12-01
+Illager Invasion,891324,illager-invasion,IllagerInvasion-v8.0.7-1.20.1-Forge.jar,6192869,both,mobs,,Illager expansion (picked over Respillaged),,,MIT,,p2-batch04,server PASS 2026-12-01,Pick one illager expansion | latest 1.20.1 Forge file 2025-02-14,available,OPTION,2026-12-01
 Illage and Spillage: Respillaged,,illage-and-spillage-respillaged,1.2.8,,,mobs,,,,,ARR,,,N,Pick one illager expansion | latest 1.20.1 Forge file 2025-02-04,available,OPTION,2026-12-01
-It Takes a Pillage,,it-takes-a-pillage,1.0.3,,,mobs,,,,,MIT,,,N,latest 1.20.1 Forge file 2024-07-17,available,KEEP,2026-12-01
-Rotten Creatures,,rottencreatures,1.20.1-1.1.0,,,mobs,,,,,ARR,,,N,latest 1.20.1 Forge file 2025-03-23,available,KEEP,2026-12-01
-The Graveyard (Forge),the-graveyard-forge,,,,,mobs,,,,,,,,N,Forge edition,available,KEEP,2026-12-01
+It Takes a Pillage,635843,it-takes-a-pillage,takesapillage-1.0.3-1.20.1.jar,4981343,both,mobs,,Pillager bases and battles,,,MIT,,p2-batch04,server PASS 2026-12-01,latest 1.20.1 Forge file 2024-07-17,available,KEEP,2026-12-01
+Rotten Creatures,371033,rottencreatures,rottencreatures-forge-1.20.1-1.1.0.jar,6336745,both,mobs,,Zombie variants,,,ARR,,p2-batch04,server PASS 2026-12-01,latest 1.20.1 Forge file 2025-03-23,available,KEEP,2026-12-01
+The Graveyard (Forge),531188,,graveyard-FORGE-4.0.1+mc1.20.1.jar,9346774,both,mobs,,Graveyards and undead,,,,,p2-batch04,server PASS 2026-12-01,Forge edition,available,KEEP,2026-12-01
 Guard Villagers,,guard-villagers,1.6.19,,,mobs,,,,,Custom,,,N,Overlaps Villager Recruits | latest 1.20.1 Forge file 2026-08-23,available,OPTION,2026-12-01
-Ribbits,,ribbits,3.0.5,,,mobs,,,,,LGPL-3.0,,,N,latest 1.20.1 Forge file 2025-12-19,available,KEEP,2026-12-01
-Naturalist,,naturalist,2.0.9+1.20.1-forge,,,mobs,,,,,Custom,,,N,latest 1.20.1 Forge file 2026-10-22,available,KEEP,2026-12-01
+Ribbits,622967,ribbits,Ribbits-1.20.1-Forge-3.0.5.jar,7354928,both,mobs,,Friendly swamp village,,,LGPL-3.0,,p2-batch04,server PASS 2026-12-01,latest 1.20.1 Forge file 2025-12-19,available,KEEP,2026-12-01
+Naturalist,627986,naturalist,naturalist-2.0.9-forge-1.20.1.jar,9289192,both,mobs,,Wildlife,,,Custom,,p2-batch04,server PASS 2026-12-01,latest 1.20.1 Forge file 2026-10-22,available,KEEP,2026-12-01
 Kobolds,,kobolds,2.12.0,,,mobs,,,,,MIT,,,N,latest 1.20.1 Forge file 2024-08-07,available,TBD,2026-12-01
 Bosses'Rise,,bossesrise,2.1.2,,,bosses,,,,,ARR,,,N,latest 1.20.1 Forge file 2026-05-21,available,TBD,2026-12-01
 Block Factory's Bosses,-,,,,,bosses,,,,,,,,N,No 1.20.1 Forge result on CurseForge,not found,CUT,2026-12-01
@@ -367,3 +367,9 @@ Zeta,968868,,Zeta-1.0-31.jar,7335229,both,lib,,,,,,,p2-batch02,server PASS 2026-
 CERBON's API [Forge | Fabric | NeoForge],955605,,CerbonsAPI-Forge-1.20.1-1.1.0.jar,5050080,both,lib,,,,,,,p2-batch03,server PASS 2026-12-01,Dependency pulled in by p2-batch03,available,LIB,2026-12-01
 Fragmentum 🧩 Forge,1123970,,fragmentum-5.5.0-1.20.1-forge.jar,9938076,both,lib,,,,,,,p2-batch03,server PASS 2026-12-01,Dependency pulled in by p2-batch03,available,LIB,2026-12-01
 Lionfish API,1001614,,lionfishapi-3.0.jar,8095554,both,lib,,,,,,,p2-batch03,server PASS 2026-12-01,Dependency pulled in by p2-batch03,available,LIB,2026-12-01
+Blueprint,382216,,blueprint-1.20.1-7.1.5.jar,8827009,both,lib,,,,,,,p2-batch04,server PASS 2026-12-01,Dependency pulled in by p2-batch04,available,LIB,2026-12-01
+Framework,549225,,framework-forge-1.20.1-0.8.0.jar,7573740,both,lib,,,,,,,p2-batch04,server PASS 2026-12-01,Dependency pulled in by p2-batch04,available,LIB,2026-12-01
+Platform,997634,,Platform-forge-1.20.1-1.4.2.jar,9318515,both,lib,,Required by Rotten Creatures (not declared on CurseForge),,,,,p2-batch04,server PASS 2026-12-01,Dependency pulled in by p2-batch04,available,LIB,2026-12-01
+Resourceful Lib,570073,,resourcefullib-forge-1.20.1-2.1.29.jar,5659871,both,lib,,,,,,,p2-batch04,server PASS 2026-12-01,Dependency pulled in by p2-batch04,available,LIB,2026-12-01
+TenshiLib (Forge/NeoForge),312040,,tenshilib-1.20.1-1.7.6-forge.jar,5240455,both,lib,,,,,,,p2-batch04,server PASS 2026-12-01,Dependency pulled in by p2-batch04,available,LIB,2026-12-01
+VillagersTradingPlus,1635301,,villagertradingplus-forge-mc1.20.1-1.1.1.jar,9346742,both,lib,,,,,,,p2-batch04,server PASS 2026-12-01,Dependency pulled in by p2-batch04,available,LIB,2026-12-01
