@@ -17,12 +17,13 @@ Spec §18. Mods go in as batches of 25 or fewer. After each batch we run a serve
 | 9 | batch-09-extras.csv | 15 | Aether Redux, Enigmatic Legacy, Bakery/Brewery, Moog's Nether/Soaring, Tidal Towns, Stoneholm | PASS, Done 139 s | Apotheotic Additions removed (KI-39) |
 | 10 | batch-10-research-1.csv | 14 | Aether add-ons, Doggy Talents, Exotic Birds, Critters, Domestication Innovation, T.O Magic 'n Extras, Another Furniture, Supplementaries Squared, Miner's/Ocean's Delight, Dungeon Now Loading, Grimoire of Gaia, Not Enough Animations | PASS, Done 163 s | Every Compat removed (KI-44); Traveloptics gem data allowlisted (KI-43); Gaia is an alpha (KI-45) |
 | 11 | batch-11-research-2.csv | 12 | Formations + Formations Nether, ATi Structures, Guard Villagers, Enderman Overhaul, Hexerei, Occultism, Archer's Paradox, Crabber's Delight, Easy Anvils, Trade Cycling, Jade Addons | PASS, Done 178 s | Occultism Dragon Familiar ritual removed via KubeJS (KI-47); Hexerei opted out (server-test skip) |
+| 12 | batch-12-research-3.csv | 11 | The Conjurer, Bountiful, Corn/Rustic Delight, Cooking for Blockheads, Ars Instrumentum, Ars Ocultas, Armor of the Ages, Leaves Be Gone, Dynamic FPS, Chat Heads | PASS, Done 184 s | Corn Delight loot fix (KI-49); Armor of the Ages opted out (KI-50) |
 
-**Total: 352 mod jars + 2 resource packs** (Phase 1 had 121). Batches 1–11 picked 203 mods; the rest are dependencies.
+**Total: 365 mod jars + 2 resource packs** (Phase 1 had 121). Batches 1–12 picked 214 mods; the rest are dependencies.
 
 ## Client-side mods to check by launching the client
 
-The server test can't see client-only problems (KI-7), so a client launch on marko's PC runs every few batches. Client-only picks in Phase 2: Biome Music (batch 1), Medieval Paintings resource pack (batch 7), Not Enough Animations (batch 10). Every other Phase 2 mod is `both`, so the client launch also covers their renderers, models and animations (GeckoLib errors seen at batch 7 are cosmetic).
+The server test can't see client-only problems (KI-7), so a client launch on marko's PC runs every few batches. Client-only picks in Phase 2: Biome Music (batch 1), Medieval Paintings resource pack (batch 7), Not Enough Animations (batch 10), Dynamic FPS and Chat Heads (batch 12). Every other Phase 2 mod is `both`, so the client launch also covers their renderers, models and animations (GeckoLib errors seen at batch 7 are cosmetic).
 
 ## Rules we apply while adding mods
 
@@ -33,6 +34,6 @@ The server test can't see client-only problems (KI-7), so a client launch on mar
 
 ## Still to do for the Phase 2 Definition of Done
 
-- About 50 more mods to reach ~400. Research rounds 1–2 became batches 10–11; next rounds: structures, mobs, weapons, magic add-ons, QoL.
+- About 35 more mods to reach ~400. Research rounds 1–3 became batches 10–12; next rounds: structures, mobs, weapons, magic add-ons, QoL.
 - Configure scaling to spec §8.2 (Auto Leveling, Champions tiers, In Control! safe radius) and structure distance tiers (worldgen-decision.md §6).
 - Every mod dimension reachable (portal test), structure tour on the test seed, 2 h soak test, then tag `v0.2`.

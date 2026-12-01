@@ -7,3 +7,4 @@ mods/structory-towers.pw.toml  Structory: Towers
 mods/towers-of-the-wild-modded.pw.toml  Towers of the Wild Modded
 mods/fish-of-thieves.pw.toml  Fish of Thieves
 mods/hexerei.pw.toml
+mods/armor-of-the-ages.pw.toml

@@ -58,3 +58,5 @@ Failed parsing gems file traveloptics:
 \[Apotheosis : Adventure/\]: Underlying Exception:\s*$
 # KI-46: Crabber's Delight lanternfish recipes need Sully's Mod (not in the pack)
 Parsing error loading recipe crabbersdelight:lanternfish_
+# KI-48: Moonlight can't pair Ars Elemental's yellow archwood leaves with a log (WARN level, its text contains "ERROR")
+Failed to find child for LeavesType: ars_elemental:yellow_archwood

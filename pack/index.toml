@@ -17,6 +17,18 @@ file = "config/sparsestructures.json5"
 hash = "32b98347326e7ca7d11b3dba6031f97147c614869628d890c6d1c2d7c8585a17"
 
 [[files]]
+file = "kubejs/data/corn_delight/loot_modifiers/readme.txt"
+hash = "39fc4a300903b12b933e1169157d2b3e8386f168fccd2d5083236e7b7a20a139"
+
+[[files]]
+file = "kubejs/data/corn_delight/loot_modifiers/shipwreck_loot.json"
+hash = "1c2503a5390dc8a0e251a02dec5b9c08fb8ae0af3645947a35a01a84786c77c8"
+
+[[files]]
+file = "kubejs/data/corn_delight/loot_modifiers/village_house.json"
+hash = "ca39b9a991dedecb2b7ab28bea16cfc82e9c735971e245b47aadda5bc9c23797"
+
+[[files]]
 file = "kubejs/server_scripts/no_dragons.js"
 hash = "d16915724564da4d134bc0af36c2332766a615ed2e067e76477be0447c5cde60"
 
@@ -146,6 +158,11 @@ hash = "5e9edd1fd2395f14a0c8a4acbdbdd61e1047be1f0033deb3140d2ce0d093e9d8"
 metafile = true
 
 [[files]]
+file = "mods/armor-of-the-ages.pw.toml"
+hash = "929920a2315fa900e97f8fc86f9e2948de5d503901121c33069304ba7e3f7474"
+metafile = true
+
+[[files]]
 file = "mods/ars-additions.pw.toml"
 hash = "0bc8fe3b019589fd473d9c1aacd1b5108fa7b2ee8bf9d0521158f950291c3dee"
 metafile = true
@@ -156,8 +173,18 @@ hash = "75f86a754e146de4246da9efa839bab8a0becd9d637567bafd2d02ca813a7f48"
 metafile = true
 
 [[files]]
+file = "mods/ars-instrumentum.pw.toml"
+hash = "a21b070c85af000dd4385876cfda648205de70079f7c9bd8bd2b66e4b4b1d83c"
+metafile = true
+
+[[files]]
 file = "mods/ars-nouveau.pw.toml"
 hash = "44505ec6c8d7ac5948b3f192cff3db191b07c4d39d501ce3af916006cda3c5a6"
+metafile = true
+
+[[files]]
+file = "mods/ars-ocultas.pw.toml"
+hash = "4ae74554aeb63b9c955755fde32e8d0123b213c0dbd803fe9c5135be6fbe11c4"
 metafile = true
 
 [[files]]
@@ -256,6 +283,11 @@ hash = "87260d15b05d7cba793c9ddbebae06dc22e042fe747120db9b5b8f441d875524"
 metafile = true
 
 [[files]]
+file = "mods/bountiful.pw.toml"
+hash = "2798fc9c61947e92e1e43c8b031429b811e45aa79a421b7fba9fe81754e319a2"
+metafile = true
+
+[[files]]
 file = "mods/brewin-and-chewin.pw.toml"
 hash = "dc45e2a3431d818f9bb2b7217a62e62ec8f455ca37b9f4f35947d2c442bad42b"
 metafile = true
@@ -298,6 +330,11 @@ metafile = true
 [[files]]
 file = "mods/champions-unofficial.pw.toml"
 hash = "11a379eceabbe6a04cda2bb6859610aa2da8995ff7733e8526ee65f452fcc64c"
+metafile = true
+
+[[files]]
+file = "mods/chat-heads.pw.toml"
+hash = "ebcc4d25891c6fcf456064ca2591b02c0cb4c4f03aee96290f94dfea97d5275c"
 metafile = true
 
 [[files]]
@@ -378,6 +415,16 @@ metafile = true
 [[files]]
 file = "mods/controlling.pw.toml"
 hash = "cf8c5f2a139a2571d0d4b8be2b7463255cca721ae4a5741ec71595b7ab530e71"
+metafile = true
+
+[[files]]
+file = "mods/cooking-for-blockheads.pw.toml"
+hash = "1459b2a63922452154e301f74275d6eeeb34ccdfc5b4f8bb98e1f4377eea3293"
+metafile = true
+
+[[files]]
+file = "mods/corn-delight.pw.toml"
+hash = "46825e471dad02e385c6f9ee32762db042ba77ec1ad67ca50489e5d15add8a7a"
 metafile = true
 
 [[files]]
@@ -498,6 +545,11 @@ metafile = true
 [[files]]
 file = "mods/dungeonsenhanced.pw.toml"
 hash = "6c910a1b60b4b4b8446c1f9bf728e0846342a797b53b98f63d6c5dd69a868264"
+metafile = true
+
+[[files]]
+file = "mods/dynamic-fps.pw.toml"
+hash = "70eb6e1674e173285168b5b5e4a44bc2a6d588033585c66fecb5e496b734c88c"
 metafile = true
 
 [[files]]
@@ -866,6 +918,11 @@ hash = "2f4dd47f2ac99a55c332638116596bbdc38a06ac86336bb662e42c604c3a96e6"
 metafile = true
 
 [[files]]
+file = "mods/kambrik.pw.toml"
+hash = "b7d3d553250955d3b3a669647e66ef6c4c7a31ee07f04e308432acdebb87adb0"
+metafile = true
+
+[[files]]
 file = "mods/knight-lib.pw.toml"
 hash = "521ba2dae833feac421a71ce1144f871cea83b5a08300ad5fad9c425e4ac39b0"
 metafile = true
@@ -888,6 +945,11 @@ metafile = true
 [[files]]
 file = "mods/kubejs.pw.toml"
 hash = "ed086cdfde6ba4bb175468a76f3df3b9517aea3fe95b09bed0f1fa70f7caeb6a"
+metafile = true
+
+[[files]]
+file = "mods/leaves-be-gone.pw.toml"
+hash = "de05b89fa3dcbba78114f1616a1852310873858de33671ba0ec5127c5dd88135"
 metafile = true
 
 [[files]]
@@ -1121,6 +1183,11 @@ hash = "22e247ae9d30f9cbe247f370a29968684ff426c6b06f8ccffec0bf72a4f6ceaf"
 metafile = true
 
 [[files]]
+file = "mods/mysterious-mountain-lib.pw.toml"
+hash = "d9137b72bc26bc45a9010da6a06cad48d20bd0463e9c70a977a28416836b0eab"
+metafile = true
+
+[[files]]
 file = "mods/mythic-upgrades.pw.toml"
 hash = "7161e2349b5bc2bda799b986f69cc225e3207393d014a94fd9016ac3f02c8512"
 metafile = true
@@ -1346,6 +1413,11 @@ hash = "b6c84acc6f32d012f1bf0da41c8ebda66e26f2d70614a96779e9d6139b186532"
 metafile = true
 
 [[files]]
+file = "mods/rustic-delight.pw.toml"
+hash = "41bc4d4530e563c0a56c0363f1e23c088ab8590ec9bb867132e3f7032e66393b"
+metafile = true
+
+[[files]]
 file = "mods/saturn.pw.toml"
 hash = "f9be8361c39f91dce80420324ac45290a990e8178b83df6bdaa8d69f2c7aa8d4"
 metafile = true
@@ -1533,6 +1605,11 @@ metafile = true
 [[files]]
 file = "mods/the-bumblezone-forge.pw.toml"
 hash = "23b27f2141b4c6495b8f6fef337697c5b63ae11912b0cd521b07659084ee22fc"
+metafile = true
+
+[[files]]
+file = "mods/the-conjurer.pw.toml"
+hash = "067cd6fc07e46ebe6c74858b3d14123af8e010082d1331fe489f4f212ac273f9"
 metafile = true
 
 [[files]]

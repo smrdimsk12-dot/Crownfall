@@ -18,4 +18,5 @@
 - 2026-12-01: Configs: Sparse Structures spread 1.8, Apotheosis natural boss spawns off, In Control! empty areas.json, ModernFix dynamic DFU off (Structurize schematics).
 - 2026-12-01: Batch 10 (research round 1, 0.2.0-alpha.10): 14 picks + GTBC's SpellLib, server boot PASS. Every Compat tried and removed (block count and load time).
 - 2026-12-01: Batch 11 (research round 2, 0.2.0-alpha.11): 12 picks + CoFH Core, Modonomicon, SmartBrainLib, server boot PASS. Occultism's Dragon Familiar ritual removed by KubeJS (no-dragons rule).
+- 2026-12-01: Batch 12 (research round 3, 0.2.0-alpha.12): 11 picks + Kambrik, Mysterious Mountain Lib, server boot PASS. Corn Delight chest loot fixed via KubeJS data.
 - 2026-12-01: Tools: `dragon-audit.py` (no-dragon check on lang files), `update-modlist.py`, `server-test-skip.txt` for download-opt-out mods; boot test now fails fast on datapack load errors.
