@@ -46,7 +46,7 @@ Rule of thumb: **a T1 thing never uses T5 gold or T7 purple.** If a bandit has a
 
 ### 3.2 Colour ramps (shades of one colour)
 
-Each material is painted with a **ramp of 5 shades**: darkest shadow → shadow → base → light → highlight. Use these ramps for the first three assets; new ramps get added here.
+Each material is painted with a **ramp of 5 shades**: darkest shadow → shadow → base → light → highlight. New ramps get added here as new specs need them (deer: spec 6; copper, wood and flame: spec 7; Knightsteel, heraldic blue and cursed tarnish: spec 8).
 
 | Ramp | 1 darkest | 2 shadow | 3 base | 4 light | 5 highlight |
 |---|---|---|---|---|---|
@@ -64,6 +64,16 @@ Each material is painted with a **ramp of 5 shades**: darkest shadow → shadow 
 | Skin B | `#5E3A22` | `#83532F` | `#A8703F` | `#C48D58` | `#DCAA78` |
 | Skin C | `#3A2318` | `#553324` | `#704632` | `#8C5E44` | `#A87A5C` |
 | Hair grey (Bandit Lord) | `#4F4B47` | `#6E6964` | `#8F8A84` | `#B0ABA5` | `#CFCAC4` |
+| Deer coat | `#4A2E1C` | `#6E4529` | `#9A6338` | `#B98250` | `#D4A46E` |
+| Deer cream | `#8C7656` | `#B39C76` | `#D8C49C` | `#E8D8B4` | `#F4EAD0` |
+| Antler | `#5C4A36` | `#7E6A50` | `#A08C6C` | `#C2AE8C` | `#DCCCAC` |
+| Copper | `#4A2418` | `#7A3E24` | `#A85A34` | `#CC7E4E` | `#E8A878` |
+| Verdigris (old copper green) | `#1E3B36` | `#2F5A50` | `#46806F` | `#66A38E` | `#8EC4AE` |
+| Carved wood (pale) | `#5C4128` | `#7E5B39` | `#A3794D` | `#C49A68` | `#DDBB8C` |
+| Candle flame | `#8A4A14` | `#C46E1E` | `#E89A30` | `#F7C45A` | `#FDE6A0` |
+| Knightsteel (T2) | `#4C525C` | `#7A818C` | `#A3AAB5` | `#C9CED6` | `#EEF1F5` |
+| Heraldic blue (T2) | `#142A52` | `#1F3F7A` | `#2F5DA8` | `#4A7CC4` | `#7AA3DA` |
+| Cursed tarnish | `#1B1D1A` | `#2A2E28` | `#3E443A` | `#58604F` | `#757E69` |
 
 Use all three skin ramps across the bandit textures so the bandits are a mixed crowd.
 
