@@ -1,6 +1,6 @@
 # Crownfall — Progression Ladder
 
-> Status: **DRAFT v0.1 (2026-12-01), awaiting team sign-off.**
+> Status: **v1.0, approved by marko on 2026-12-01.**
 > This is the spine of the pack (spec §4). Gear, mobs, structures, quests, scaling and dimensions all hang on it.
 > Mod bosses below are slotted provisionally. Each mod's 1.20.1 Forge status is in `research/mod-availability.md`; anything not available gets its slot reassigned.
 
@@ -167,4 +167,4 @@ Main story ~80–120 h. With optional bosses, dimensions, kingdom, collections: 
 
 | Team member | Approved? | Date | Notes |
 |---|---|---|---|
-| marko | | | |
+| marko | Yes | 2026-12-01 | Approved in the project thread |

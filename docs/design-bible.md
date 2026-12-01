@@ -1,6 +1,6 @@
 # Crownfall — Design Bible
 
-> Status: **DRAFT v0.1 (2026-12-01), awaiting team sign-off.** This is the Phase 0 Definition of Done item together with `progression.md`.
+> Status: **v1.0, approved by marko on 2026-12-01.** This is the Phase 0 Definition of Done item together with `progression.md`.
 > Everything marked *(working)* is a placeholder name the team can change.
 
 ---
@@ -279,4 +279,4 @@ Tools: **Blockbench** (free) with the **GeckoLib Animation Utils** plugin for mo
 
 | Team member | Approved? | Date | Notes |
 |---|---|---|---|
-| marko | | | |
+| marko | Yes | 2026-12-01 | Approved in the project thread |

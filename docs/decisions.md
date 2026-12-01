@@ -19,3 +19,4 @@ Format: date · decision · why · alternatives rejected. Decisions marked **(de
 | 2026-12-01 | Combat: Better Combat + Combat Roll (team confirmed: "we can try") | | Epic Fight |
 | 2026-12-01 | Art and builds (Blockbench models, textures, NBT dungeons) are made by marko and a few friends from our written specs; this is their first modpack, so specs must be step-by-step | marko | Licensed packs |
 | 2026-12-01 | More custom mobs, creatures and bosses: the world must feel alive and challenging | marko | — |
+| 2026-12-01 | **Design bible and progression ladder approved** (Phase 0 Definition of Done) | marko | — |
