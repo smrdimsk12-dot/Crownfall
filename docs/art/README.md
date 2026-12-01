@@ -13,6 +13,17 @@ Specs for the art team (models, textures, animations). Start with the guide, the
 | [specs/forest-deer.md](specs/forest-deer.md) | **Asset 6.** Forest deer herd (ambient animal): one four-legged GeckoLib model, stag/doe/fawn textures, 9 animations |
 | [specs/t1-trinkets.md](specs/t1-trinkets.md) | **Asset 7.** Six T1 trinkets (Curios), the Squire's Spurs and the Bandit Lord's Keepsake: eight 16×16 icons |
 | [specs/fallen-paladin.md](specs/fallen-paladin.md) | **Asset 8.** T2 story boss: GeckoLib model with knees, visor and cape tails, cursed + cleansed textures, 14 animations with parry cues |
-| [templates/](templates/) | UV guide images for the armor layers (real size + labelled large) |
+| [specs/pack3-fixes.md](specs/pack3-fixes.md) | **Pack 3 fix list.** Fallen Paladin shield size and grip, deer graze neck, simpler spurs icon, longsword grip, upright held-model display numbers |
+| [specs/goblin.md](specs/goblin.md) | **Asset 9.** T1 Goblin warband mob: cutter, slinger, drummer (one model, 3 textures), 10 animations |
+| [specs/cursed-templar.md](specs/cursed-templar.md) | **Asset 10.** T2 cathedral mob: empty cursed armor, shieldbearer and halberdier, collapses into a pile and rises again |
+| [specs/knightsteel-armor.md](specs/knightsteel-armor.md) | **Asset 11.** T2 Knightsteel armor set (vanilla armor layers + 4 icons) |
+| [specs/knightsteel-weapons.md](specs/knightsteel-weapons.md) | **Asset 12.** T2 weapons: 5 icons, 6 crossbow frames, 3D longsword and spear, the Knight's kite shield texture |
+| [specs/ruined-cathedral.md](specs/ruined-cathedral.md) | **Asset 13 (builders).** The Ruined Cathedral: 8 structure pieces, the Fallen Paladin's arena rules, prop stand-ins |
+| [specs/cathedral-props.md](specs/cathedral-props.md) | **Asset 14.** Six decorative block models: sun shrine, candelabrum, reliquary, knight's effigy, cracked bell, sunglass |
+| [specs/t2-trinkets.md](specs/t2-trinkets.md) | **Asset 15.** Six T2 trinkets, the Knight's Seal and the Fallen Paladin's Keepsake: eight 16×16 icons |
+| [specs/glowmoth.md](specs/glowmoth.md) | **Asset 16.** Glowmoth: tiny ambient flyer, 2 variants with glow textures, 5 animations |
+| [specs/thornling.md](specs/thornling.md) | **Asset 17.** T3 Verdant Reach mob: bramble creature that burrows and emerges, 2 variants, 9 animations; Verdant Reach ramps |
+| [specs/thornmother.md](specs/thornmother.md) | **Asset 18.** T3 story boss, first Pentarch: rooted and uprooted phases, vine whip, living bow, 12 animations and her death scene |
+| [templates/](templates/) | UV guide images for the armor layers and the shield (real size + labelled large) |
 
 Source files (`.bbmodel`) go in `art/blockbench/`, concept images in `art/concepts/<name>/`. Exported files go in `custom-mod/src/main/resources/assets/crownfall/` as listed in each spec.

@@ -157,7 +157,7 @@ Gait basics (walk and run): a deer's **diagonal pairs** move together: front-rig
 **`graze`** (loop 3.0 s)
 | Time | Pose |
 |---|---|
-| 0.0 | Head down: `neck` 75° forward-down, `head` 20° up relative to the neck so the snout touches the grass (snout bottom at y ≈ 0). Front legs 5° apart. |
+| 0.0 | Head down: `neck` **95° forward-down** (aim for 90–100°, never more), `head` **25° further down** relative to the neck so the face points at the grass with the eyes above the snout. `body` tipped 8° nose-down, `front_right_leg` 12° forward and `front_left_leg` 8° back (legs spread to reach). Snout bottom at y 0 to 3 (grass hides the gap). **Check from the side: the head must be right side up, never upside down under the chest.** |
 | 0.6 | Chew: `head` 4° up. |
 | 0.9 | `head` back down (bite). |
 | 1.5 | Chew again (4° up), `right_ear` flicks. |

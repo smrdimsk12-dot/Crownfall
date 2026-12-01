@@ -46,7 +46,7 @@ Rule of thumb: **a T1 thing never uses T5 gold or T7 purple.** If a bandit has a
 
 ### 3.2 Colour ramps (shades of one colour)
 
-Each material is painted with a **ramp of 5 shades**: darkest shadow → shadow → base → light → highlight. New ramps get added here as new specs need them (deer: spec 6; copper, wood and flame: spec 7; Knightsteel, heraldic blue and cursed tarnish: spec 8).
+Each material is painted with a **ramp of 5 shades**: darkest shadow → shadow → base → light → highlight. New ramps get added here as new specs need them (deer: spec 6; copper, wood and flame: spec 7; Knightsteel, heraldic blue and cursed tarnish: spec 8; goblin: spec 9; holy stone: spec 14; moth: spec 16; Verdant Reach: specs 17–18).
 
 | Ramp | 1 darkest | 2 shadow | 3 base | 4 light | 5 highlight |
 |---|---|---|---|---|---|
@@ -74,6 +74,20 @@ Each material is painted with a **ramp of 5 shades**: darkest shadow → shadow 
 | Knightsteel (T2) | `#4C525C` | `#7A818C` | `#A3AAB5` | `#C9CED6` | `#EEF1F5` |
 | Heraldic blue (T2) | `#142A52` | `#1F3F7A` | `#2F5DA8` | `#4A7CC4` | `#7AA3DA` |
 | Cursed tarnish | `#1B1D1A` | `#2A2E28` | `#3E443A` | `#58604F` | `#757E69` |
+| Goblin skin | `#2F3A1E` | `#48572B` | `#66783A` | `#86984F` | `#A8B86C` |
+| Goblin cloth (mustard) | `#4A3A14` | `#6E5620` | `#94762E` | `#B8963E` | `#D4B45A` |
+| Moth dust (meadow) | `#5C4E3A` | `#7E6C50` | `#A38E6A` | `#C4AE88` | `#E0CCA8` |
+| Moth dust (reach) | `#2E4440` | `#3F5E58` | `#587C74` | `#7A9E94` | `#A2C2B8` |
+| Moth glow (meadow) | `#C49A3C` | `#DDB452` | `#F0CC6C` | `#FAE096` | `#FFF2C8` |
+| Glowcap (Reach glowmoth glow; also normal paint for Verdant Reach mobs) | `#2E5C5A` | `#3F8A84` | `#5CB8AA` | `#86D8C8` | `#B6F0E2` |
+| Ancientwood bark | `#3A2A1C` | `#55402A` | `#725838` | `#91744C` | `#B09468` |
+| Vine green | `#1F3A1A` | `#2E5426` | `#437035` | `#5E8E48` | `#82AE62` |
+| Thorn red | `#4A2018` | `#6B3022` | `#8C4430` | `#AD5E44` | `#C87E62` |
+| Blossom | `#9A5A6E` | `#C07A8E` | `#E0A2B2` | `#F0C6D0` | `#FAE6EA` |
+| Elf skin (green-gold) | `#5A5A30` | `#7E7E45` | `#A3A262` | `#C2C084` | `#DCDAA8` |
+| Moss | `#2A3C1A` | `#3E5626` | `#557336` | `#70904A` | `#8EAE62` |
+| Willow leaf | `#3C4A22` | `#566A30` | `#728A40` | `#92A858` | `#B4C47A` |
+| Holy stone (white calcite) | `#8E8A80` | `#B3AEA3` | `#D2CDC1` | `#E6E2D8` | `#F4F1EA` |
 
 Use all three skin ramps across the bandit textures so the bandits are a mixed crowd.
 

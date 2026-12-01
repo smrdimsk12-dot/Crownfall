@@ -102,7 +102,7 @@ root                        pivot 0, 0, 0
     └── left_arm            pivot L9, 30, 0
         ├── left_pauldron   pivot L9, 30, 0
         └── left_hand       pivot L9, 15, 0
-            └── shield      pivot L13, 21, 0
+            └── shield      pivot L10, 18, -5    (the grip behind the shield)
 ```
 
 The tabard hangs from `root` (heavy cloth, like the Lord's). The cape hangs from `body` so it follows his turns, and its **three tails are their own bones** so they can flutter and trail in the leap.
@@ -136,13 +136,14 @@ The tabard hangs from `root` (heavy cloth, like the Lord's). The cape hangs from
 | sword | pommel | 2×2×2 | R8..R10, 14..16, 2..4 | 0.25 | Brass sun disc |
 | sword | guard | 8×2×1 | R5..R13, 14..16, −6..−5 | 0 | Cross guard, sun-disc ends (paint) |
 | sword | blade | 1×2×22 | R8.5..R9.5, 14..16, −28..−6 | 0 | Points forward; edge highlights on top and bottom |
-| shield | shield | 2×14×8 | L12..L14, 12..26, −4..4 | 0 | Kite shield on the outside of the forearm, facing out |
-| shield | point | 2×3×4 | L12..L14, 9..12, −2..2 | 0 | The kite's pointed bottom (paint a V, outer corners transparent) |
-| shield | rim_top | 2×1×8 | L12..L14, 26..27, −4..4 | 0.25 | Steel rim |
+| shield | board | 12×19×2 | L4..L16, 10..29, −7..−5 | 0 | Kite shield **in front of the left hand, facing forward** (its outer face is the −Z face). Covers him from the knee to the chest in the rest pose |
+| shield | point | 6×4×2 | L7..L13, 6..10, −7..−5 | 0 | The kite's pointed bottom (paint a V, outer corners transparent) |
+| shield | rim_top | 12×1×2 | L4..L16, 29..30, −7..−5 | 0.25 | Steel rim |
+| shield | boss | 4×4×1 | L8..L12, 18..22, −8..−7 | 0 | Brass centre of the sun |
 
 That's **about 30 cubes** (budget 150). Add up to ~50 detail cubes if you want: rivets on the pauldrons, a second belt strap, a scabbard on the left hip, the two snapped crest rays as stubs. Keep them inside the bones above.
 
-**Rest pose:** standing straight, legs 4° apart, arms down, sword pointing forward out of the right fist, shield on the left forearm, visor closed. The crest's top (y 44) is the highest point.
+**Rest pose:** standing straight, legs 4° apart, arms down, sword pointing forward out of the right fist, shield hanging in front of the left hand and facing forward, visor closed. The crest's top (y 44) is the highest point.
 
 ## 6. Texture (`fallen_paladin_cleansed.png` first, then `fallen_paladin.png`; 128×128 each)
 
@@ -165,7 +166,7 @@ Create the Box UV template (art guide §6.4) once the cubes are final.
 | cape | Outside heraldic blue, a ramp-4 fold line every 3 px. Inside linen. Tails: bottom edges ragged even when cleansed (it's old cloth). |
 | legs | Knightsteel plates, shine lines, brass rivet on each knee plate. |
 | sword | Blade Knightsteel with a ramp-5 edge line and a ramp-2 fuller down the middle. Guard Knightsteel with **brass sun discs** at the ends. Grip blue leather (heraldic blue ramps 1–2). Pommel brass. |
-| shield | Heraldic blue field, a **big brass sun** (9×9 disc + rays) in the centre of the outer face, a 1-px Knightsteel rim. |
+| shield | Heraldic blue field, a **big brass sun** (a 7×7 disc with 1-px rays, 11×11 in all) centred on the outer face around the boss, a 1-px Knightsteel rim. The inside face: wood (leather ramps 3–4) with two leather straps. |
 
 ### 6.2 Cursed (duplicate the cleansed file, then paint over)
 
@@ -215,6 +216,24 @@ File: `fallen_paladin.animation.json`. All names start with `animation.fallen_pa
 
 Sounds (optional keyframes; names the code will register): `crownfall:entity.fallen_paladin.windup`, `.swing`, `.glint`, `.thrust`, `.shield_up`, `.shield_bash`, `.stagger`, `.chant`, `.leap`, `.slam`, `.armor_step`, `.curse_flare`, `.visor`.
 
+### Holding the shield (applies to every animation)
+
+The shield is strapped to his left forearm and held by the grip, like a real kite shield. **In every pose it stays within 15° of upright and faces forward** (turning in across his body is fine; tipping flat is not).
+
+- When `left_arm` rotates forward by some angle, **rotate `shield` back by about the same angle** on X. Example: `left_arm` 50° forward → `shield` 50° back, and it stands upright again.
+- Let the shield follow the arm's **inward or outward** turn, so it angles across his body.
+- The shield never goes through his body, legs or the sword. Check from the top view.
+
+| Animation and moment | `left_arm` | `shield` | Notes |
+|---|---|---|---|
+| `idle`, `walk` | 25° forward, 15° in | 25° back | Across the front of his body |
+| `guard` | 50° forward, 25° in | 50° back, up 4 px | Rim at the eye slit |
+| `guard_bash` wind-up (0.20) | 30° forward, 35° in | 30° back | Pulled in to the chest |
+| `guard_bash` hit (0.45) | 85° forward | 60° back | Punched out, face tipped 25° up |
+| `cast_beams` (0.40–1.30) | 20° forward, 20° out | 20° back, down 6 px | Point resting on the ground (y = 0) |
+| `death`, `phase_transition` kneel | 0° | 0° | Hangs at his side, point on the ground |
+| everything else | as written | about minus the arm's forward angle | Upright, facing forward |
+
 ### Keyframes
 
 Angles are from the rest pose. Smooth interpolation unless the row says linear. "Guard pose" is the first keyframe of `guard`. "Phase-2 stance" is the first keyframe of `idle_phase2`.
@@ -259,7 +278,7 @@ Throughout: the shield arm stays in its idle position (±3° only: he never drop
 **`guard`** (loop 1.0 s): shield raised, he walks or waits behind it.
 | Time | Pose |
 |---|---|
-| 0.0 | **Guard pose:** `left_arm` 80° forward and 20° in (shield covers his chest and helm, only the crest and eye slit peek over), `right_arm` 30° back (sword cocked behind the shield), `body` 10° forward, `root` down 1 px, `right_leg` 10° back. Sound: shield_up (only on the first loop; the coder handles it). |
+| 0.0 | **Guard pose:** `left_arm` 50° forward and 25° in, `shield` counter-rotated 50° back so it stands upright, and moved up 4 px so its rim reaches the eye slit (shield covers his chest and helm, only the crest and eye slit peek over), `right_arm` 30° back (sword cocked behind the shield), `body` 10° forward, `root` down 1 px, `right_leg` 10° back. Sound: shield_up (only on the first loop; the coder handles it). |
 | 0.5 | `body` up 0.5 px, shield 2° down: he's watching over the rim. |
 | 1.0 | Same as 0.0. |
 

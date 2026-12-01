@@ -131,18 +131,23 @@ Units are pixels. The weapon stands **upright along Y**, centred on X = 8, Z = 8
 
 ### 6.3 Display (how it sits in the hand)
 
-In the Display tab, set these slots. Start from the numbers below (vanilla's "handheld" values), then nudge **translation** until the grip point sits in the fist. Check with the preview model in each slot.
+In the Display tab, set these slots, then nudge **translation** until the grip point sits in the fist. Check with the preview model in each slot.
+
+**Why these numbers (corrected in Pack 3):** vanilla's "handheld" values (0, −90, 55) are made for a **flat icon whose blade runs diagonally**. Our 3D models stand **upright**, so those values tip the blade down and backwards. The values below are vanilla's, turned by the 45° difference, so the blade points **forward and up** like a vanilla sword in third person.
 
 | Slot | Rotation | Translation | Scale |
 |---|---|---|---|
-| thirdperson_righthand | 0, −90, 55 | 0, 4, 0.5 | 0.85 |
-| thirdperson_lefthand | 0, 90, −55 | 0, 4, 0.5 | 0.85 |
-| firstperson_righthand | 0, −90, 25 | 1.13, 3.2, 1.13 | 0.68 |
-| firstperson_lefthand | 0, 90, −25 | 1.13, 3.2, 1.13 | 0.68 |
+| thirdperson_righthand | 0, −90, 10 | 0, 4, 0.5 | 0.85 |
+| thirdperson_lefthand | 0, 90, −10 | 0, 4, 0.5 | 0.85 |
+| firstperson_righthand | 0, −90, −20 | 1.13, 3.2, 1.13 | 0.68 |
+| firstperson_lefthand | 0, 90, 20 | 1.13, 3.2, 1.13 | 0.68 |
 | ground | 0, 0, 0 | 0, 2, 0 | 0.5 |
-| fixed (item frame) | 0, 0, 45 | 0, 0, 0 | 0.5 |
+| fixed (item frame) | 0, 0, −45 | 0, 0, 0 | 0.5 |
+| gui (inventory, only if the coder ever uses the 3D model there) | 0, 0, −45 | 0, 0, 0 | 0.5 |
 
-Because these weapons are long, the translation's Y will need to go **down** (negative) so the grip point, not the middle of the weapon, sits in the hand. Take a screenshot of third-person right hand and first-person right hand and include them with the delivery.
+How to check: in third person the tip must point **forward and up**, about where a vanilla iron sword points. If the tip points backwards, flip the sign of the last rotation number (Z) on that slot. Left-hand slots are always the right-hand values with the Y and Z rotation signs flipped.
+
+Because these weapons are long, the grip point is not the middle of the model: nudge translation (usually less than 3 px) so the **grip point**, not the middle of the weapon, sits in the fist. Take a screenshot of third-person right hand and first-person right hand and include them with the delivery.
 
 ## 7. Notes for the coder (Better Combat)
 
