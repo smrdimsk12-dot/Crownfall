@@ -46,7 +46,7 @@ Rule of thumb: **a T1 thing never uses T5 gold or T7 purple.** If a bandit has a
 
 ### 3.2 Colour ramps (shades of one colour)
 
-Each material is painted with a **ramp of 5 shades**: darkest shadow → shadow → base → light → highlight. New ramps get added here as new specs need them (deer: spec 6; copper, wood and flame: spec 7; Knightsteel, heraldic blue and cursed tarnish: spec 8; goblin: spec 9; holy stone: spec 14; moth: spec 16; Verdant Reach: specs 17–18).
+Each material is painted with a **ramp of 5 shades**: darkest shadow → shadow → base → light → highlight. New ramps get added here as new specs need them (deer: spec 6; copper, wood and flame: spec 7; Knightsteel, heraldic blue and cursed tarnish: spec 8; goblin: spec 9; holy stone: spec 14; moth: spec 16; Verdant Reach: specs 17–18; Pack 4: specs 20–31).
 
 | Ramp | 1 darkest | 2 shadow | 3 base | 4 light | 5 highlight |
 |---|---|---|---|---|---|
@@ -88,6 +88,21 @@ Each material is painted with a **ramp of 5 shades**: darkest shadow → shadow 
 | Moss | `#2A3C1A` | `#3E5626` | `#557336` | `#70904A` | `#8EAE62` |
 | Willow leaf | `#3C4A22` | `#566A30` | `#728A40` | `#92A858` | `#B4C47A` |
 | Holy stone (white calcite) | `#8E8A80` | `#B3AEA3` | `#D2CDC1` | `#E6E2D8` | `#F4F1EA` |
+| Twilight silver (T3) | `#6E7C84` | `#95A3AA` | `#B8C6CC` | `#D8E3E8` | `#F0F6F8` |
+| Autumn leaf | `#6B2A14` | `#94401C` | `#B85E26` | `#D88236` | `#EEAA52` |
+| Troll skin | `#2C3A34` | `#3E5248` | `#566E60` | `#728C7A` | `#94AA98` |
+| Swamp mud | `#2A2418` | `#3E3422` | `#54482E` | `#6E5E3E` | `#8A7852` |
+| Hex green | `#3A4214` | `#5A661C` | `#7E8C26` | `#A6B43A` | `#CCD866` |
+| Spirit coat (silver) | `#5E626A` | `#80858C` | `#A4A9AF` | `#C8CCD0` | `#E8EBEE` |
+| Spirit glow | `#7C9AA8` | `#9CBAC6` | `#BCD6E0` | `#DAEEF4` | `#F2FAFC` |
+| Otter fur | `#2E1E14` | `#4A3020` | `#6A4630` | `#8C6444` | `#B08A62` |
+| Otter cream | `#8A7458` | `#AE9878` | `#CCB896` | `#E2D2B4` | `#F2E8D4` |
+| Tide blue | `#14384A` | `#1E5470` | `#2E7896` | `#4E9CB8` | `#86C4D8` |
+| Deep stone | `#2A2830` | `#3E3B46` | `#57535F` | `#74707C` | `#96929C` |
+| Sky pale | `#5C7A9A` | `#7E9CBC` | `#A4C0DA` | `#C8DCEE` | `#E8F2FA` |
+| End violet | `#2A1838` | `#44285A` | `#643C80` | `#8A5AA6` | `#B286CC` |
+| Elven marble | `#7A867C` | `#A0AC9E` | `#C4CEBE` | `#DEE5D6` | `#F0F4EA` |
+| Heartwood (the wood inside ancientwood) | `#5A3E1E` | `#7E5A2C` | `#A27A3E` | `#C29A56` | `#DCBC78` |
 
 Use all three skin ramps across the bandit textures so the bandits are a mixed crowd.
 

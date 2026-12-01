@@ -24,6 +24,23 @@ Specs for the art team (models, textures, animations). Start with the guide, the
 | [specs/glowmoth.md](specs/glowmoth.md) | **Asset 16.** Glowmoth: tiny ambient flyer, 2 variants with glow textures, 5 animations |
 | [specs/thornling.md](specs/thornling.md) | **Asset 17.** T3 Verdant Reach mob: bramble creature that burrows and emerges, 2 variants, 9 animations; Verdant Reach ramps |
 | [specs/thornmother.md](specs/thornmother.md) | **Asset 18.** T3 story boss, first Pentarch: rooted and uprooted phases, vine whip, living bow, 12 animations and her death scene |
+| [specs/pack4-fixes.md](specs/pack4-fixes.md) | **Pack 4 fix list.** Knightsteel longsword icon grip to 3 px; optional curved crossbow arms |
+| [specs/bandit-captain.md](specs/bandit-captain.md) | **Asset 19.** T1 elite: Bandit Captain and Warlord variant, coat tails, warhorn, 9 animations |
+| [specs/wild-elf.md](specs/wild-elf.md) | **Asset 20.** T3 mob: hostile elves, archer and dancer variants, 10 animations; Twilight silver ramp |
+| [specs/treant.md](specs/treant.md) | **Asset 21.** T3 big mob: walking tree that rises from the ground and topples when it dies |
+| [specs/bog-troll.md](specs/bog-troll.md) | **Asset 22.** Swamp big mob: troll with an armored variant, knuckle run, regenerate |
+| [specs/mire-hag.md](specs/mire-hag.md) | **Asset 23.** Swamp caster: hag with a lantern, sinks into and emerges from the bog |
+| [specs/grey-stag.md](specs/grey-stag.md) | **Asset 24.** Wandering mini-boss: a copy of the deer with crown antlers, glow texture, 5 new animations |
+| [specs/river-otter.md](specs/river-otter.md) | **Asset 25.** Ambient tameable animal: bending body, swim, float on its back, juggle a pebble |
+| [specs/pilgrim-merchant.md](specs/pilgrim-merchant.md) | **Asset 26.** Friendly NPCs: one `traveller` model, pilgrim and merchant gear, 8 animations |
+| [specs/wildwood-armor.md](specs/wildwood-armor.md) | **Asset 27.** T3 Wildwood-Bound armor set (vanilla armor layers + 4 icons) |
+| [specs/wildwood-weapons.md](specs/wildwood-weapons.md) | **Asset 28.** T3 weapons: 5 icons, 4 longbow frames, 3D longsword and glaive |
+| [specs/named-weapons.md](specs/named-weapons.md) | **Asset 29.** Named uniques: the Bandit Lord's Cleaver, Oathkeeper, Thornmother's Embrace (icons + 3D held models) |
+| [specs/story-items.md](specs/story-items.md) | **Asset 30.** 19 story icons: five Crown shards, the Heart of the End, the Crown of Dawn, five Keepsakes, six Oath tokens, the Chronicle |
+| [specs/verdant-blocks.md](specs/verdant-blocks.md) | **Asset 31.** 17 Verdant Reach block textures: ancientwood, elven marble, glowcap moss |
+| [specs/verdant-flora.md](specs/verdant-flora.md) | **Asset 32.** 11 Verdant Reach plant textures: leaves, sapling, starbloom, glowcaps, willow vines, silverfern |
+| [specs/heartwood-glade.md](specs/heartwood-glade.md) | **Asset 33 (builders).** The Heartwood Glade: 3 pieces, the Thornmother's arena rules, stand-in blocks |
+| [specs/goblin-warrens.md](specs/goblin-warrens.md) | **Asset 34 (builders).** The Goblin Warrens: 14 random-dungeon pieces, doorway rules, the Big Heap arena |
 | [templates/](templates/) | UV guide images for the armor layers and the shield (real size + labelled large) |
 
 Source files (`.bbmodel`) go in `art/blockbench/`, concept images in `art/concepts/<name>/`. Exported files go in `custom-mod/src/main/resources/assets/crownfall/` as listed in each spec.
