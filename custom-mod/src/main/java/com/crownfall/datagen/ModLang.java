@@ -31,7 +31,7 @@ public class ModLang extends LanguageProvider {
         add(ModEntities.BANDIT.get(), "Bandit");
         add(ModEntities.BANDIT_LORD.get(), "The Bandit Lord");
         add("boss.crownfall.bandit_lord.subtitle", "Once a Knight of the Crown");
-        // DRAFT: the Lord's last line is not final (docs/art/specs/bandit-lord.md §7, design-bible.md rule 2).
+        // The Lord's last line, approved by marko 2026-12-01.
         add("boss.crownfall.bandit_lord.last_words", "\"Tell the village... I'm sorry. I only wanted them fed.\"");
 
         add("hud.crownfall.level", "Lv %s");

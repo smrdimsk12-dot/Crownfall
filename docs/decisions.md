@@ -43,3 +43,5 @@ Format: date · decision · why · alternatives rejected. Decisions marked **(de
 | 2026-12-01 | **Bandit Fort placeholder:** a generated 31×31 Lord's Hall (`/crownfall arena bandit_lord`) for playtests; no worldgen until the builders' NBT arrives | Placeholder forts must not spawn in players' worlds | Generating placeholder forts in worldgen |
 | 2026-12-01 | **Placeholder weapon icons** (plain line drawings) ship until the designer's Squire's Steel weapon art lands; same file names, so their files replace them | Weapons can be tested now; nothing else changes when art arrives | Missing-texture icons |
 | 2026-12-01 | Crownfall sound events **borrow vanilla sounds** in sounds.json until the team records its own | Animation keyframes already name the events | Silent events |
+| 2026-12-01 | Bandit Lord's last line kept: *"Tell the village... I'm sorry. I only wanted them fed."* | marko approved the draft | Rewriting it |
+| 2026-12-01 | **Open (side note):** remove Auto Leveling so the Crownfall engine owns mob levels? marko will decide later; until then the engine stays off while Auto Leveling is installed | Recommended yes after the boss playtest | — |
