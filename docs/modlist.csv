@@ -99,7 +99,7 @@ Illage and Spillage: Respillaged,,illage-and-spillage-respillaged,1.2.8,,,mobs,,
 It Takes a Pillage,635843,it-takes-a-pillage,takesapillage-1.0.3-1.20.1.jar,4981343,both,mobs,,Pillager bases and battles,,,MIT,,p2-batch04,server PASS 2026-12-01,latest 1.20.1 Forge file 2024-07-17,available,KEEP,2026-12-01
 Rotten Creatures,371033,rottencreatures,rottencreatures-forge-1.20.1-1.1.0.jar,6336745,both,mobs,,Zombie variants,,,ARR,,p2-batch04,server PASS 2026-12-01,latest 1.20.1 Forge file 2025-03-23,available,KEEP,2026-12-01
 The Graveyard (Forge),531188,,graveyard-FORGE-4.0.1+mc1.20.1.jar,9346774,both,mobs,,Graveyards and undead,,,,,p2-batch04,server PASS 2026-12-01,Forge edition,available,KEEP,2026-12-01
-Guard Villagers,,guard-villagers,1.6.19,,,mobs,,,,,Custom,,,N,Overlaps Villager Recruits | latest 1.20.1 Forge file 2026-08-23,available,OPTION,2026-12-01
+Guard Villagers,360203,guard-villagers,guardvillagers-1.20.1-1.6.19.jar,8719057,both,mobs,,Village guards for a living kingdom,,,Custom,,batch11,server boot PASS 2026-12-01,Overlaps Villager Recruits | latest 1.20.1 Forge file 2026-08-23,available,OPTION,2026-12-01
 Ribbits,622967,ribbits,Ribbits-1.20.1-Forge-3.0.5.jar,7354928,both,mobs,,Friendly swamp village,,,LGPL-3.0,,p2-batch04,server PASS 2026-12-01,latest 1.20.1 Forge file 2025-12-19,available,KEEP,2026-12-01
 Naturalist,627986,naturalist,naturalist-2.0.9-forge-1.20.1.jar,9289192,both,mobs,,Wildlife,,,Custom,,p2-batch04,server PASS 2026-12-01,latest 1.20.1 Forge file 2026-10-22,available,KEEP,2026-12-01
 Kobolds,484967,kobolds,Kobolds-2.12.0.jar,5605622,both,mobs,,Kobold villages and traders,,,MIT,,p2-batch08,server PASS 2026-12-01,latest 1.20.1 Forge file 2024-08-07,available,TBD,2026-12-01
@@ -407,3 +407,17 @@ Not Enough Animations,433760,,notenoughanimations-forge-1.12.7-mc1.20.1.jar,9396
 Ocean's Delight,841262,,oceansdelight-1.0.2-1.20.jar,4652060,both,food,,Seafood,,,,,batch10,server boot PASS 2026-12-01,Picked in batch10,available,KEEP,2026-12-01
 Supplementaries Squared,838411,,suppsquared-1.20-1.1.29.jar,7440331,both,build,,Supplementaries add-on,,,,,batch10,server boot PASS 2026-12-01,Picked in batch10,available,KEEP,2026-12-01
 T.O Magic 'n Extras - Iron's Spells Addon,1046916,,traveloptics-7.2.0-1.20.1.jar,9588270,both,magic,,Iron's Spells add-on with bosses (filename traveloptics),,,,,batch10,server boot PASS 2026-12-01,Picked in batch10,available,KEEP,2026-12-01
+Archer's Paradox,353399,,archers_paradox-1.20.1-5.0.0.17.jar,4970684,both,gear,,Special arrows,,,,,batch11,server boot PASS 2026-12-01,Picked in batch11,available,KEEP,2026-12-01
+ATi Structures,964608,,ATi Structures V1.4.7.jar,8984311,both,struct,,Varied overworld structures,,,,,batch11,server boot PASS 2026-12-01,Picked in batch11,available,KEEP,2026-12-01
+CoFH Core,69162,,cofh_core-1.20.1-11.0.2.56.jar,5374122,both,lib,,,,,,,batch11,server boot PASS 2026-12-01,Dependency pulled in by batch11,available,LIB,2026-12-01
+Crabber's Delight,892827,,crabbersdelight-1.20.1-1.2.3.jar,8006125,both,food,,Crabs and seafood,,,,,batch11,server boot PASS 2026-12-01,Picked in batch11,available,KEEP,2026-12-01
+Easy Anvils,682567,,EasyAnvils-v8.0.2-1.20.1-Forge.jar,5156621,both,qol,,Anvil fixes (no Too Expensive),,,,,batch11,server boot PASS 2026-12-01,Picked in batch11,available,KEEP,2026-12-01
+Enderman Overhaul,574409,,endermanoverhaul-forge-1.20.1-1.0.4.jar,5019620,both,mobs,,Biome-specific Endermen,,,,,batch11,server boot PASS 2026-12-01,Picked in batch11,available,KEEP,2026-12-01
+Formations Nether,918840,,formationsnether-1.0.5.jar,5550420,both,struct,,Nether ruins and features,,,,,batch11,server boot PASS 2026-12-01,Picked in batch11,available,KEEP,2026-12-01
+Formations (Structure Library),915115,,formations-1.0.4-forge-mc1.20.2.jar,6789339,both,struct,,Small natural and ruined structures,,,,,batch11,server boot PASS 2026-12-01,Picked in batch11,available,KEEP,2026-12-01
+Hexerei,548599,,hexerei-0.4.2.3.jar,6314111,both,magic,,Witchcraft and herbalism,,,,,batch11,server boot PASS 2026-12-01,Picked in batch11,available,KEEP,2026-12-01
+Jade Addons (Neo/Forge),583345,,JadeAddons-1.20.1-Forge-5.5.1.jar,8203724,both,qol,,More Jade tooltips,,,,,batch11,server boot PASS 2026-12-01,Picked in batch11,available,KEEP,2026-12-01
+Modonomicon,538392,,modonomicon-1.20.1-forge-1.79.3.jar,7446143,both,lib,,,,,,,batch11,server boot PASS 2026-12-01,Dependency pulled in by batch11,available,LIB,2026-12-01
+Occultism,361026,,occultism-1.20.1-1.158.0.jar,8194681,both,magic,,"Ritual magic and spirits (Dragon Familiar ritual removed, KI-47)",,,,,batch11,server boot PASS 2026-12-01,Picked in batch11,available,KEEP,2026-12-01
+SmartBrainLib (Forge/Fabric/Quilt),661293,,SmartBrainLib-forge-1.20.1-1.15.jar,5654964,both,lib,,,,,,,batch11,server boot PASS 2026-12-01,Dependency pulled in by batch11,available,LIB,2026-12-01
+Trade Cycling,570431,,trade-cycling-forge-1.20.1-1.0.18.jar,6497870,both,qol,,Reroll villager trades,,,,,batch11,server boot PASS 2026-12-01,Picked in batch11,available,KEEP,2026-12-01

@@ -1,0 +1,13 @@
+name,cf_slug,category,side,why,cf_id
+Formations,formations,struct,both,Small natural and ruined structures,
+Formations Nether,formations-nether,struct,both,Nether ruins and features,
+ATi Structures,ati-structures,struct,both,Varied overworld structures,
+Guard Villagers,guard-villagers,kingdom,both,Village guards for a living kingdom,
+Enderman Overhaul,enderman-overhaul,mobs,both,Biome-specific Endermen,
+Hexerei,hexerei,magic,both,Witchcraft and herbalism,
+Occultism,occultism,magic,both,"Ritual magic and spirits (Dragon Familiar ritual removed, KI-47)",
+Easy Anvils,easy-anvils,qol,both,Anvil fixes (no Too Expensive),
+Trade Cycling,trade-cycling,qol,both,Reroll villager trades,
+Jade Addons,jade-addons-forge,qol,both,More Jade tooltips,
+Archer's Paradox,archers-paradox,gear,both,Special arrows,
+Crabber's Delight,crabbers-delight,food,both,Crabs and seafood,

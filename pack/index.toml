@@ -17,6 +17,10 @@ file = "config/sparsestructures.json5"
 hash = "32b98347326e7ca7d11b3dba6031f97147c614869628d890c6d1c2d7c8585a17"
 
 [[files]]
+file = "kubejs/server_scripts/no_dragons.js"
+hash = "d16915724564da4d134bc0af36c2332766a615ed2e067e76477be0447c5cde60"
+
+[[files]]
 file = "mods/additional-structures.pw.toml"
 hash = "e701ccbeaed53c7724a88ff832f02e197356146ae2b7506f037b08b341d8314e"
 metafile = true
@@ -132,6 +136,11 @@ hash = "bdb0ac814a3a80afc2bb8a52485def63115b9017a67b3811c887c6d4e08feae2"
 metafile = true
 
 [[files]]
+file = "mods/archers-paradox.pw.toml"
+hash = "5c8166a9631989ec71b25ab10d990c350bbec79078b63f892b5f67bdc5a93c19"
+metafile = true
+
+[[files]]
 file = "mods/architectury-api.pw.toml"
 hash = "5e9edd1fd2395f14a0c8a4acbdbdd61e1047be1f0033deb3140d2ce0d093e9d8"
 metafile = true
@@ -154,6 +163,11 @@ metafile = true
 [[files]]
 file = "mods/artifacts.pw.toml"
 hash = "2f982c0cb4438a7a9e8506a44383cd051efefd342f3d339a4b3ef7077c34b2f3"
+metafile = true
+
+[[files]]
+file = "mods/ati-structures.pw.toml"
+hash = "005af99c3e9c5af370c1b161258ef80c508d17e011bb0b3e13397c773087c6d4"
 metafile = true
 
 [[files]]
@@ -322,6 +336,11 @@ hash = "e3173aaa4e9078ad7ace2b9ef43ce15ce9919c0b566d8830cea87264f92b3a6a"
 metafile = true
 
 [[files]]
+file = "mods/cofh-core.pw.toml"
+hash = "20fcd633516ef654e4a1546ab7e1cd4e22bc96a087544ae583f85df9b7a65468"
+metafile = true
+
+[[files]]
 file = "mods/collective.pw.toml"
 hash = "9b8e612105802801c05bb029a54d7727482fc3a331afc5eb9aafc916c28d4d5e"
 metafile = true
@@ -364,6 +383,11 @@ metafile = true
 [[files]]
 file = "mods/corpse.pw.toml"
 hash = "d62480bc696affd0a714d4cd74b5dc64a072b9d67d505b52df87ebcdf9650a79"
+metafile = true
+
+[[files]]
+file = "mods/crabbers-delight.pw.toml"
+hash = "99b021bd7c20e1b0f99196942b1a32cd7ccc5e86981bf1207815d261ad0a63a1"
 metafile = true
 
 [[files]]
@@ -477,6 +501,11 @@ hash = "6c910a1b60b4b4b8446c1f9bf728e0846342a797b53b98f63d6c5dd69a868264"
 metafile = true
 
 [[files]]
+file = "mods/easy-anvils.pw.toml"
+hash = "546a2e07dfe2ef19c83779b3a4123d49fa83d803a2873cb1d0d946bbb25b88ea"
+metafile = true
+
+[[files]]
 file = "mods/easy-villagers.pw.toml"
 hash = "a2ba44dc9807e684a92b909bd1f199fd7bcbfa663ab9ee164753f5d6d7b4a91a"
 metafile = true
@@ -504,6 +533,11 @@ metafile = true
 [[files]]
 file = "mods/enchantment-descriptions.pw.toml"
 hash = "56c544cdc2b83db53cf6f582de307283896cbf2fef148abcd06a22732c91273c"
+metafile = true
+
+[[files]]
+file = "mods/enderman-overhaul.pw.toml"
+hash = "f29e468a2aa1801bc8d9fdb0608b148d3e6eca97b25ef146a3e5d26bdff03f89"
 metafile = true
 
 [[files]]
@@ -597,6 +631,16 @@ hash = "edeefca9053ee0da1511185568d0241798273fb7d03ed09f7b5fd3dbbbc582bb"
 metafile = true
 
 [[files]]
+file = "mods/formations-nether.pw.toml"
+hash = "a13d15f2efbb6ec441dd59bcdc47342abe004035254156d1c31675436bb92ff8"
+metafile = true
+
+[[files]]
+file = "mods/formations.pw.toml"
+hash = "9ee68d3b3b1a727f1ed19a704fc137db3f825a989057c2d9a6ba95fda33f5f2b"
+metafile = true
+
+[[files]]
 file = "mods/fragmentum.pw.toml"
 hash = "9058b4a478876981b3cb8414f6b5e5afee88deb14992b2a97be45b01c6949674"
 metafile = true
@@ -682,6 +726,11 @@ hash = "04ad69a084ff8f1c567e10d10c98737188531f75466d69a2a40ff559da8d20e1"
 metafile = true
 
 [[files]]
+file = "mods/guard-villagers.pw.toml"
+hash = "cfd6e4b9eb13eb30b49a629c7ed92e87d16b700589e95af795e9a7bfe2854998"
+metafile = true
+
+[[files]]
 file = "mods/handcrafted.pw.toml"
 hash = "b9a7e71472f5f88229bf2f9e214b223b3900052bdc56075906d7a22acf74568c"
 metafile = true
@@ -689,6 +738,11 @@ metafile = true
 [[files]]
 file = "mods/hardcore-revival.pw.toml"
 hash = "f2e8f184c0927e06f66d36fd6806120a94173fdfa8f364ddc7021abc1afc3906"
+metafile = true
+
+[[files]]
+file = "mods/hexerei.pw.toml"
+hash = "79bfdf5bd4e7cc009b4ae84ab27b1f358bf2da1aa8f30102e77e1aae66aed688"
 metafile = true
 
 [[files]]
@@ -789,6 +843,11 @@ metafile = true
 [[files]]
 file = "mods/item-stages.pw.toml"
 hash = "e7088f7c568d00cc695b8556a13976d16455ab6dba683eccf3fca67355c5d05a"
+metafile = true
+
+[[files]]
+file = "mods/jade-addons.pw.toml"
+hash = "b567b36a696b3b1a63b3306727440fcb047bc1cbeafa836579f87dc7284513bf"
 metafile = true
 
 [[files]]
@@ -1012,6 +1071,11 @@ hash = "9e8fba78a17a6da29b34fd576270a305edf567a0b8de316e27d0157add52ac99"
 metafile = true
 
 [[files]]
+file = "mods/modonomicon.pw.toml"
+hash = "80124bd3e7bc9917e41ee22534baddfd0578f1cad90906e4c5f0c8966ce1367a"
+metafile = true
+
+[[files]]
 file = "mods/moogs-end-structures.pw.toml"
 hash = "c3ac9266b85d8d4d236ba99c7093df61b049d963a2535be8286b5d9a625502dd"
 metafile = true
@@ -1104,6 +1168,11 @@ metafile = true
 [[files]]
 file = "mods/nullscape.pw.toml"
 hash = "215cb5123319ccd019db178b94ab2ab70db66a11c1b0ae722afefea885396e7a"
+metafile = true
+
+[[files]]
+file = "mods/occultism.pw.toml"
+hash = "ee562f88df4b86480af109887921f13fdbca9bbf89b7f590c43be41448d77117"
 metafile = true
 
 [[files]]
@@ -1332,6 +1401,11 @@ hash = "19692262f3fd8fd33ea2eba5c408c41941304afa2c0f84c47e88732604f3c838"
 metafile = true
 
 [[files]]
+file = "mods/smartbrainlib.pw.toml"
+hash = "8d3e9ef52ac3b65fb976629b55652ca30f9ad8b7ff37925c3111ae78386e1a97"
+metafile = true
+
+[[files]]
 file = "mods/smooth-boot-reloaded.pw.toml"
 hash = "8b001d223c2458eed8970eb699974cb73d93b75c6ceee62b5f61be85913b98ac"
 metafile = true
@@ -1524,6 +1598,11 @@ metafile = true
 [[files]]
 file = "mods/towntalk.pw.toml"
 hash = "32e0f6bce7adc5b09ba3350110ac4be7ee04e556db35ba1db97bacfabd31e4dc"
+metafile = true
+
+[[files]]
+file = "mods/trade-cycling.pw.toml"
+hash = "7e1a756df25f645bc5e3dd434d0c673ca30c70c1482a84b11b0065e08cf51e6d"
 metafile = true
 
 [[files]]

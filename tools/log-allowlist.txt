@@ -56,3 +56,5 @@ Couldn't parse element loot_tables:traveloptics:chests/abyssal_ruins_additions
 Failed parsing gems file traveloptics:
 # Apotheosis prints this right after each failed file; the file name line above is what names the cause
 \[Apotheosis : Adventure/\]: Underlying Exception:\s*$
+# KI-46: Crabber's Delight lanternfish recipes need Sully's Mod (not in the pack)
+Parsing error loading recipe crabbersdelight:lanternfish_

@@ -16,8 +16,9 @@ Spec §18. Mods go in as batches of 25 or fewer. After each batch we run a serve
 | 8 | batch-08-more-content.csv | 20 | Alex's Caves, Bumblezone, End Island, Unusual End, Forbidden & Arcanus, Knight Quest… | PASS, Done 88 s | Bosses'Rise removed (dragon boss); Enemy Expansion removed (KI-32) |
 | 9 | batch-09-extras.csv | 15 | Aether Redux, Enigmatic Legacy, Bakery/Brewery, Moog's Nether/Soaring, Tidal Towns, Stoneholm | PASS, Done 139 s | Apotheotic Additions removed (KI-39) |
 | 10 | batch-10-research-1.csv | 14 | Aether add-ons, Doggy Talents, Exotic Birds, Critters, Domestication Innovation, T.O Magic 'n Extras, Another Furniture, Supplementaries Squared, Miner's/Ocean's Delight, Dungeon Now Loading, Grimoire of Gaia, Not Enough Animations | PASS, Done 163 s | Every Compat removed (KI-44); Traveloptics gem data allowlisted (KI-43); Gaia is an alpha (KI-45) |
+| 11 | batch-11-research-2.csv | 12 | Formations + Formations Nether, ATi Structures, Guard Villagers, Enderman Overhaul, Hexerei, Occultism, Archer's Paradox, Crabber's Delight, Easy Anvils, Trade Cycling, Jade Addons | PASS, Done 178 s | Occultism Dragon Familiar ritual removed via KubeJS (KI-47); Hexerei opted out (server-test skip) |
 
-**Total: 337 mod jars + 2 resource packs** (Phase 1 had 121). Batches 1–10 picked 191 mods; the rest are dependencies.
+**Total: 352 mod jars + 2 resource packs** (Phase 1 had 121). Batches 1–11 picked 203 mods; the rest are dependencies.
 
 ## Client-side mods to check by launching the client
 
@@ -32,6 +33,6 @@ The server test can't see client-only problems (KI-7), so a client launch on mar
 
 ## Still to do for the Phase 2 Definition of Done
 
-- About 60 more mods to reach ~400. Research round 1 became batch 10; next rounds: structures, mobs, weapons, magic add-ons, QoL.
+- About 50 more mods to reach ~400. Research rounds 1–2 became batches 10–11; next rounds: structures, mobs, weapons, magic add-ons, QoL.
 - Configure scaling to spec §8.2 (Auto Leveling, Champions tiers, In Control! safe radius) and structure distance tiers (worldgen-decision.md §6).
 - Every mod dimension reachable (portal test), structure tour on the test seed, 2 h soak test, then tag `v0.2`.
