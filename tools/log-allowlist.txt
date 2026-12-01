@@ -13,3 +13,9 @@ Parsing error loading custom advancement galosphere:
 Couldn't load tag ctov:wares/
 # KI-12: Supplementaries advancement for a Farmer's Delight item; goes away once Farmer's Delight is in (batch 6)
 supplementaries:recipes/planter_rich: Unknown item id 'farmersdelight:rich_soil'
+# KI-15: YACL mixin config has no minVersion (cosmetic)
+Mixin config yacl.mixins.json does not specify "minVersion" property
+# KI-16: Aquamirae's access transformer makes Biome.climateSettings public, so Forge's field_to_method biome coremod can't redirect it
+Error occurred applying transform of coremod coremods/field_to_method.js function biome
+# KI-17: Brutal Bosses' sample rabbit boss uses a horse-only attribute
+Bad attribute id:minecraft:generic.jump_strength in:brutalbosses:rabbitboss

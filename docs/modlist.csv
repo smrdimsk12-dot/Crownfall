@@ -5,7 +5,7 @@ playerAnimator,658587,playeranimator,player-animation-lib-forge-1.0.2-rc1+1.20.j
 Better Third Person,,better-third-person,1.9.0,,,combat,,,,,ARR,,,N,Pick one: this or Shoulder Surfing Reloaded | latest 1.20.1 Forge file 2023-09-25,available,OPTION,2026-12-01
 Shoulder Surfing Reloaded,243190,shoulder-surfing-reloaded,ShoulderSurfing-Forge-1.20.1-5.3.1.jar,9547189,client,combat,,,,,MIT,,phase1,client launch OK 2026-12-01,Recommended over Better Third Person (actively maintained) | latest 1.20.1 Forge file 2026-11-10,available,OPTION,2026-12-01
 Shield Expansion,583318,shield-expansion,shieldexp-forge-1.20.1-1.3.7.jar,7742039,both,combat,,,,,Apache-2.0,,phase1,server 2026-12-01,Parry + shield stamina | latest 1.20.1 Forge file 2026-03-11,available,KEEP,2026-12-01
-Meet Your Fight,,meet-your-fight,1.6.2,,,combat,,,,,ARR,,,N,Bosses | latest 1.20.1 Forge file 2026-09-23,available,KEEP,2026-12-01
+Meet Your Fight,409371,meet-your-fight,meetyourfight-1.20.1-1.6.2.jar,8955468,both,combat,,Boss fights,,,ARR,,p2-batch03,server PASS 2026-12-01,Bosses | latest 1.20.1 Forge file 2026-09-23,available,KEEP,2026-12-01
 MmmMmmMmmMmm,225738,mmmmmmmmmmmm,dummmmmmy-1.20-2.0.12-forge.jar,7963208,both,combat,,,,,CC0-1.0,,phase1,server 2026-12-01,Target dummy for balance testing | latest 1.20.1 Forge file 2026-04-21,available,KEEP,2026-12-01
 ParCool!,,parcool,1.20.1-4.0.2.0,,,combat,,,,,LGPL-3.0,,,N,Test balance vs bosses/anti-cheese | latest 1.20.1 Forge file 2026-11-03,available,TBD,2026-12-01
 Immersive Melodies,,immersive-melodies,0.8.5+1.20.1,,,combat,,,,,GPL-3.0,,,N,Fun | latest 1.20.1 Forge file 2026-11-28,available,KEEP,2026-12-01
@@ -30,7 +30,7 @@ Auto Leveling,auto-leveling,,,,,difficulty,,,,,,,,N,Interim level engine (see sc
 Majrusz's Progressive Difficulty,,majruszs-progressive-difficulty,1.9.10,,,difficulty,,,,,MIT,,,N,Second stat owner | latest 1.20.1 Forge file 2024-04-26,available,CUT,2026-12-01
 AtomicStryker's Infernal Mobs,atomicstrykers-infernal-mobs,,,,,difficulty,,,,,,,,N,Second elite system; Champions chosen,available,CUT,2026-12-01
 Progressive Bosses,,progressive-bosses,4.3.12,,,difficulty,,,,,MIT,,,N,Conflicts with fixed tier boss stats | latest 1.20.1 Forge file 2026-03-07,available,CUT,2026-12-01
-Brutal Bosses,brutal-bosses-dungeon,,,,,difficulty,,,,,,,,N,Themed bosses,available,KEEP,2026-12-01
+Brutal Bosses,557999,,brutalbosses-1.20.1-8.7.jar,9815512,both,difficulty,,Themed boss rooms,,,,,p2-batch03,server PASS 2026-12-01,Themed bosses,available,KEEP,2026-12-01
 Bad Mobs,,bad-mobs,,,,difficulty,,,,,,,,N,In Control! covers it,not ported,CUT,2026-12-01
 Champions-Unofficial,,champions-unofficial,20.1.1.6-forge,,,difficulty,,,,,LGPL-3.0,,,N,Elite affixes | latest 1.20.1 Forge file 2026-09-06,available,KEEP,2026-12-01
 Improved Mobs,,improved-mobs,1.20.1-1.13.7-forge,,,difficulty,,,,,ARR,,,N,AI only; stat options off | latest 1.20.1 Forge file 2026-06-19,available,KEEP,2026-12-01
@@ -40,7 +40,7 @@ Hardcore Revival,,hardcore-revival,20.1.19+forge-1.20.1,,,difficulty,,,,,ARR,,,N
 Corpse,316582,corpse,corpse-forge-1.20.1-1.0.23.jar,7018272,both,difficulty,,,,,ARR,,phase1,server 2026-12-01,Graves | latest 1.20.1 Forge file 2025-09-21,available,KEEP,2026-12-01
 Enhanced AI,,enhanced-ai,3.3.7.5,,,difficulty,,,,,ARR,,,N,Backup to Improved Mobs (AI) | latest 1.20.1 Forge file 2026-09-22,available,OPTION,2026-12-01
 Apotheosis,,apotheosis,7.4.8,,,gear,,,,,ARR,,,N,Central loot/affix system; random boss spawns off; tier-gated | latest 1.20.1 Forge file 2026-06-19,available,KEEP,2026-12-01
-Apothic Attributes,,apothic-attributes,1.3.7,,,gear,,,,,ARR,,,N,Apotheosis dependency | latest 1.20.1 Forge file 2026-06-19,available,LIB,2026-12-01
+Apothic Attributes,898963,apothic-attributes,ApothicAttributes-1.20.1-1.3.7.jar,5634071,both,gear,,,,,ARR,,p2-batch03,server PASS 2026-12-01,Apotheosis dependency | latest 1.20.1 Forge file 2026-06-19,available,LIB,2026-12-01
 Apotheotic Additions,apotheotic-additions,,,,,gear,,,,,,,,N,Balance check,available,TBD,2026-12-01
 Apothic Curios,apothic-curios,,,,,gear,,,,,,,,N,Balance check,available,TBD,2026-12-01
 ApothSB,,apothsb,1.0.3,,,gear,,,,,MIT,,,N,Apotheosis x Sophisticated Backpacks compat | latest 1.20.1 Forge file 2026-06-10,available,TBD,2026-12-01
@@ -81,11 +81,11 @@ Forbidden and Arcanus,,forbidden-arcanus,1.20.1-2.2.6,,,magic,,,,,ARR,,,N,latest
 Eccentric Tome,,eccentric-tome,1.20.1,,,magic,,,,,LGPL-3.0,,,N,latest 1.20.1 Forge file 2025-01-10,available,KEEP,2026-12-01
 Patchouli,,patchouli,1.20.1-85-forge,,,magic,,,,,CC-BY-NC-SA-3.0,,,N,Chronicle of the Realm | latest 1.20.1 Forge file 2026-03-08,available,LIB,2026-12-01
 Alex's Mobs,,alexs-mobs,1.22.9,,,mobs,,,,,GPL-3.0,,,N,Audit for dragon-like mobs | latest 1.20.1 Forge file 2024-09-06,available,KEEP,2026-12-01
-Mowzie's Mobs,,mowzies-mobs,1.8.2,,,mobs,,,,,Custom,,,N,latest 1.20.1 Forge file 2026-04-02,available,KEEP,2026-12-01
-Mutant Monsters,,mutant-monsters,v8.0.8-1.20.1-Forge,,,mobs,,,,,AGPL-3.0,,,N,latest 1.20.1 Forge file 2025-11-17,available,KEEP,2026-12-01
-L_Ender's Cataclysm,,l_enders-cataclysm,3.31,,,mobs,,,,,CC-BY-NC-ND-4.0,,,N,Bosses; audit for dragon content | latest 1.20.1 Forge file 2026-06-14,available,KEEP,2026-12-01
-Bosses of Mass Destruction,bosses-of-mass-destruction-forge,,,,,mobs,,,,,,,,N,Forge port (original is Fabric),available,KEEP,2026-12-01
-Aquamirae,,aquamirae,7.1.14,,,mobs,,,,,Custom,,,N,latest 1.20.1 Forge file 2026-09-19,available,KEEP,2026-12-01
+Mowzie's Mobs,250498,mowzies-mobs,mowziesmobs-1.8.2.jar,7815705,both,mobs,,Ferrous Wroughtnaut and other bosses,,,Custom,,p2-batch03,server PASS 2026-12-01,latest 1.20.1 Forge file 2026-04-02,available,KEEP,2026-12-01
+Mutant Monsters,852665,mutant-monsters,MutantMonsters-v8.0.8-1.20.1-Forge.jar,7232503,both,mobs,,Mutant mini-bosses,,,AGPL-3.0,,p2-batch03,server PASS 2026-12-01,latest 1.20.1 Forge file 2025-11-17,available,KEEP,2026-12-01
+L_Ender's Cataclysm,551586,l_enders-cataclysm,L_Enders_Cataclysm-3.31.jar,8246047,both,mobs,,Big structure bosses,,,CC-BY-NC-ND-4.0,,p2-batch03,server PASS 2026-12-01,Bosses; audit for dragon content | latest 1.20.1 Forge file 2026-06-14,available,KEEP,2026-12-01
+Bosses of Mass Destruction,941573,,BOMD-Forge-1.20.1-1.1.2.jar,5067728,both,mobs,,Four structure bosses (Forge port),,,,,p2-batch03,server PASS 2026-12-01,Forge port (original is Fabric),available,KEEP,2026-12-01
+Aquamirae,536254,aquamirae,aquamirae-forge-1.20.1-7.1.14.jar,8921983,both,mobs,,Ice maze and sea bosses,,,Custom,,p2-batch03,server PASS 2026-12-01,latest 1.20.1 Forge file 2026-09-19,available,KEEP,2026-12-01
 Undead Unleashed,,undead-unleashed,2.0.6,,,mobs,,,,,ARR,,,N,"""Continued"" edition | latest 1.20.1 Forge file 2026-08-28",available,KEEP,2026-12-01
 Sons of Sins,,sons-of-sins,2.2.1,,,mobs,,,,,ARR,,,N,latest 1.20.1 Forge file 2026-08-24,available,TBD,2026-12-01
 Savage & Ravage,,savage-and-ravage,6.0.1,,,mobs,,,,,Abnormals,,,N,latest 1.20.1 Forge file 2025-10-17,available,KEEP,2026-12-01
@@ -105,14 +105,14 @@ Naturalist,,naturalist,2.0.9+1.20.1-forge,,,mobs,,,,,Custom,,,N,latest 1.20.1 Fo
 Kobolds,,kobolds,2.12.0,,,mobs,,,,,MIT,,,N,latest 1.20.1 Forge file 2024-08-07,available,TBD,2026-12-01
 Bosses'Rise,,bossesrise,2.1.2,,,bosses,,,,,ARR,,,N,latest 1.20.1 Forge file 2026-05-21,available,TBD,2026-12-01
 Block Factory's Bosses,-,,,,,bosses,,,,,,,,N,No 1.20.1 Forge result on CurseForge,not found,CUT,2026-12-01
-Gateways to Eternity,,gateways-to-eternity,4.2.6,,,bosses,,,,,ARR,,,N,latest 1.20.1 Forge file 2026-06-19,available,KEEP,2026-12-01
-The Aether,,aether,1.20.1-1.5.2,,,dims,,,,,Custom,,,N,latest 1.20.1 Forge file 2025-01-28,available,KEEP,2026-12-01
-Deep Aether,,deep-aether,1.20.1-1.1.7,,,dims,,,,,LGPL-3.0,,,N,latest 1.20.1 Forge file 2025-08-02,available,KEEP,2026-12-01
+Gateways to Eternity,417802,gateways-to-eternity,GatewaysToEternity-1.20.1-4.2.6.jar,5703251,both,bosses,,Wave arenas,,,ARR,,p2-batch03,server PASS 2026-12-01,latest 1.20.1 Forge file 2026-06-19,available,KEEP,2026-12-01
+The Aether,255308,aether,aether-1.20.1-1.5.2-neoforge.jar,6134920,both,dims,,T3 sky dimension,,,Custom,,p2-batch03,server PASS 2026-12-01,latest 1.20.1 Forge file 2025-01-28,available,KEEP,2026-12-01
+Deep Aether,852465,deep-aether,deep_aether-1.20.1-1.1.7.jar,6839617,both,dims,,Aether expansion,,,LGPL-3.0,,p2-batch03,server PASS 2026-12-01,latest 1.20.1 Forge file 2025-08-02,available,KEEP,2026-12-01
 The Aether: Redux,,the-aether-redux,2.0.19-1.20.1,,,dims,,,,,ARR,,,N,Only if stable with Deep Aether | latest 1.20.1 Forge file 2025-05-29,available,TBD,2026-12-01
-The Twilight Forest,the-twilight-forest,,,,,dims,,,,,,,,N,CurseForge only on Forge,available,KEEP,2026-12-01
-Blue Skies,,blue-skies,1.3.31,,,dims,,,,,ARR,,,N,Reviewers reported friction in Cisco's; test | latest 1.20.1 Forge file 2024-01-05,available,KEEP,2026-12-01
-Deeper and Darker,,deeperdarker,1.3.3-forge+1.20.1,,,dims,,,,,AGPL-3.0,,,N,latest 1.20.1 Forge file 2024-11-16,available,KEEP,2026-12-01
-The Undergarden,,the-undergarden,0.8.14,,,dims,,,,,ARR,,,N,latest 1.20.1 Forge file 2024-03-14,available,KEEP,2026-12-01
+The Twilight Forest,227639,,twilightforest-1.20.1-4.3.2508-universal.jar,5468648,both,dims,,T2-T3 dimension with progression bosses (Hydra kept),,,,,p2-batch03,server PASS 2026-12-01,CurseForge only on Forge,available,KEEP,2026-12-01
+Blue Skies,312918,blue-skies,blue_skies-1.20.1-1.3.31.jar,5010316,both,dims,,Everbright and Everdawn dimensions,,,ARR,,p2-batch03,server PASS 2026-12-01,Reviewers reported friction in Cisco's; test | latest 1.20.1 Forge file 2024-01-05,available,KEEP,2026-12-01
+Deeper and Darker,659011,deeperdarker,deeperdarker-forge-1.20.1-1.3.3.jar,5906086,both,dims,,Otherside dimension behind the ancient city,,,AGPL-3.0,,p2-batch03,server PASS 2026-12-01,latest 1.20.1 Forge file 2024-11-16,available,KEEP,2026-12-01
+The Undergarden,379849,the-undergarden,The_Undergarden-1.20.1-0.8.14.jar,5182632,both,dims,,Underground dimension,,,ARR,,p2-batch03,server PASS 2026-12-01,latest 1.20.1 Forge file 2024-03-14,available,KEEP,2026-12-01
 The Bumblezone,the-bumblezone-forge,,,,,dims,,,,,,,,N,Optional bright dimension,available,TBD,2026-12-01
 Atum 2,-,,,,,dims,,,,,,,,N,No 1.20.1 Forge result,not ported,CUT,2026-12-01
 Oh The Biomes You'll Go,,biomesyougo,,,,worldgen,,,,,,,,N,Renamed: Oh The Biomes We've Gone (CF) has 1.20.1 Forge; not chosen (see worldgen-decision.md),replaced,CUT,2026-12-01
@@ -128,7 +128,7 @@ End Remastered,,endrem,5.3.3-R-1.20.1,,,worldgen,,,,,LGPL-3.0,,,N,Eyes conflict 
 Unusual End,,unusual_end,2.3.1c,,,worldgen,,,,,GPL-3.0+,,,N,End set | latest 1.20.1 Forge file 2026-05-07,available,OPTION,2026-12-01
 End's Phantasm,,ends-phantasm,1.4-forge,,,worldgen,,,,,AGNYA,,,N,End set | latest 1.20.1 Forge file 2026-07-18,available,OPTION,2026-12-01
 Endless Biomes,,endless-biomes,1.6.0,,,worldgen,,,,,ARR,,,N,End set | latest 1.20.1 Forge file 2024-08-31,available,OPTION,2026-12-01
-AeroBlender,,aeroblender,1.20.1-1.0.1,,,worldgen,,,,,LGPL-3.0,,,N,Aether biome API | latest 1.20.1 Forge file 2023-10-09,available,LIB,2026-12-01
+AeroBlender,879879,aeroblender,aeroblender-1.20.1-1.0.1-neoforge.jar,4789008,both,worldgen,,Aether biome API (Deep Aether),,,LGPL-3.0,,p2-batch03,server PASS 2026-12-01,Aether biome API | latest 1.20.1 Forge file 2023-10-09,available,LIB,2026-12-01
 Terralith,513688,terralith,Terralith_1.20.x_v2.5.4.jar,5512076,both,worldgen,,Main overworld biome set (worldgen-decision.md),,,Stardust,,p2-batch01,server PASS 2026-12-01,Main biome set | latest 1.20.1 Forge file 2024-07-07,available,KEEP,2026-12-01
 Tectonic,686836,tectonic,tectonic-3.0.17-forge-1.20.1.jar,7197834,both,worldgen,,Dramatic terrain that pairs with Terralith,,,MIT,,p2-batch01,server PASS 2026-12-01,Terrain | latest 1.20.1 Forge file 2025-11-08,available,KEEP,2026-12-01
 Regions Unexplored,,regions-unexplored,F-0.5.6+1.20.1,,,worldgen,,,,,MIT,,,N,Second biome mod: only if needed | latest 1.20.1 Forge file 2024-07-23,available,TBD,2026-12-01
@@ -364,3 +364,6 @@ Moog's Structure Lib (moogs_structures),1337167,,MoogsStructureLib-forge-1.20-3.
 Structure Gel API,378802,,structure_gel-1.20.1-2.16.2.jar,5278429,both,lib,,,,,,,p2-batch02,server PASS 2026-12-01,Dependency pulled in by p2-batch02,available,LIB,2026-12-01
 Valhelsia Core,416935,,valhelsia_core-forge-1.20.1-1.1.2.jar,5189548,both,lib,,,,,,,p2-batch02,server PASS 2026-12-01,Dependency pulled in by p2-batch02,available,LIB,2026-12-01
 Zeta,968868,,Zeta-1.0-31.jar,7335229,both,lib,,,,,,,p2-batch02,server PASS 2026-12-01,Dependency pulled in by p2-batch02,available,LIB,2026-12-01
+CERBON's API [Forge | Fabric | NeoForge],955605,,CerbonsAPI-Forge-1.20.1-1.1.0.jar,5050080,both,lib,,,,,,,p2-batch03,server PASS 2026-12-01,Dependency pulled in by p2-batch03,available,LIB,2026-12-01
+Fragmentum 🧩 Forge,1123970,,fragmentum-5.5.0-1.20.1-forge.jar,9938076,both,lib,,,,,,,p2-batch03,server PASS 2026-12-01,Dependency pulled in by p2-batch03,available,LIB,2026-12-01
+Lionfish API,1001614,,lionfishapi-3.0.jar,8095554,both,lib,,,,,,,p2-batch03,server PASS 2026-12-01,Dependency pulled in by p2-batch03,available,LIB,2026-12-01
