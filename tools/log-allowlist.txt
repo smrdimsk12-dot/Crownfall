@@ -26,3 +26,7 @@ Couldn't parse data file minecraft:(beetroot_soup|mushroom_stew|rabbit_stew_from
 Couldn't parse element loot_tables:culturaldelights:blocks/
 # KI-24: Alex's Delight compat recipe for a mod we don't ship
 alexsdelight:barbecue_on_a_stick: .*Unknown item 'amfd:
+# KI-26: an anti-reupload check (TrustManager) can't read where a jar was downloaded from on a server install; it then trusts the jar
+Could not determine mod trust worthiness, Assuming Jar was downloaded from trusted source!
+# KI-27: a woodcutter compat recipe for a Decorative Blocks beam that doesn't exist
+conditional:decorative_blocks/wood_cutter/pine_beam_woodcutter

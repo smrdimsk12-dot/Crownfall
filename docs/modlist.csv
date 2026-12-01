@@ -212,30 +212,30 @@ End's Delight,662675,ends-delight,ends_delight-2.6.1+forge.1.20.1.jar,8675193,bo
 Spice of Life: Apple Pie Edition,,spice-of-life-apple-pie-edition,2.3.1,,,food,,,,,LGPL-2.1,,,N,Pick one Spice of Life | latest 1.20.1 Forge file 2023-06-19,available,OPTION,2026-12-01
 Spice of Life: Carrot Edition,277616,,solcarrot-1.20.1-1.15.1.jar,4888575,both,food,,Food variety gives hearts,,,,,p2-batch06,server PASS 2026-12-01,"Recommended (rewards variety with hearts, fits leveling)",available,OPTION,2026-12-01
 Aquaculture 2,60028,aquaculture,Aquaculture-1.20.1-2.5.7.jar,7331172,both,food,,Fishing,,,ARR,,p2-batch06,server PASS 2026-12-01,latest 1.20.1 Forge file 2025-12-14,available,KEEP,2026-12-01
-Macaw's Doors,,macaws-doors,1.1.5,,,build,,,,,MIT,,,N,latest 1.20.1 Forge file 2026-02-13,available,KEEP,2026-12-01
-Macaw's Windows,,macaws-windows,2.4.2,,,build,,,,,ARR,,,N,latest 1.20.1 Forge file 2025-12-10,available,KEEP,2026-12-01
-Macaw's Bridges,,macaws-bridges,3.1.2,,,build,,,,,ARR,,,N,latest 1.20.1 Forge file 2026-02-15,available,KEEP,2026-12-01
-Macaw's Roofs,,macaws-roofs,2.3.2,,,build,,,,,ARR,,,N,latest 1.20.1 Forge file 2025-05-04,available,KEEP,2026-12-01
-Macaw's Fences and Walls,,macaws-fences-and-walls,1.2.1,,,build,,,,,MIT,,,N,latest 1.20.1 Forge file 2025-12-08,available,KEEP,2026-12-01
-Macaw's Furniture,,macaws-furniture,3.4.1,,,build,,,,,ARR,,,N,latest 1.20.1 Forge file 2025-11-24,available,KEEP,2026-12-01
-Macaw's Lights and Lamps,,macaws-lights-and-lamps,1.1.5,,,build,,,,,ARR,,,N,latest 1.20.1 Forge file 2025-12-07,available,KEEP,2026-12-01
-Macaw's Paths and Pavings,,macaws-paths-and-pavings,1.1.1,,,build,,,,,MIT,,,N,latest 1.20.1 Forge file 2025-09-24,available,KEEP,2026-12-01
-Macaw's Stairs,macaws-stairs,,,,,build,,,,,,,,N,,available,KEEP,2026-12-01
-Macaw's Trapdoors,,macaws-trapdoors,1.1.5,,,build,,,,,MIT,,,N,latest 1.20.1 Forge file 2025-11-24,available,KEEP,2026-12-01
+Macaw's Doors,378646,macaws-doors,mcw-doors-1.1.5-mc1.20.1forge.jar,7618714,both,build,,Medieval building set,,,MIT,,p2-batch07,server PASS 2026-12-01,latest 1.20.1 Forge file 2026-02-13,available,KEEP,2026-12-01
+Macaw's Windows,363569,macaws-windows,mcw-mcwwindows-2.4.2-mc1.20.1forge.jar,7317714,both,build,,Medieval building set,,,ARR,,p2-batch07,server PASS 2026-12-01,latest 1.20.1 Forge file 2025-12-10,available,KEEP,2026-12-01
+Macaw's Bridges,351725,macaws-bridges,mcw-bridges-3.1.2-mc1.20.1forge.jar,7627954,both,build,,Medieval building set,,,ARR,,p2-batch07,server PASS 2026-12-01,latest 1.20.1 Forge file 2026-02-15,available,KEEP,2026-12-01
+Macaw's Roofs,352039,macaws-roofs,mcw-roofs-2.3.2-mc1.20.1forge.jar,6494466,both,build,,Medieval building set,,,ARR,,p2-batch07,server PASS 2026-12-01,latest 1.20.1 Forge file 2025-05-04,available,KEEP,2026-12-01
+Macaw's Fences and Walls,453925,macaws-fences-and-walls,mcw-mcwfences-1.2.1-mc1.20.1forge.jar,7308423,both,build,,Medieval building set,,,MIT,,p2-batch07,server PASS 2026-12-01,latest 1.20.1 Forge file 2025-12-08,available,KEEP,2026-12-01
+Macaw's Furniture,359540,macaws-furniture,mcw-furniture-3.4.1-mc1.20.1forge.jar,7255630,both,build,,Medieval building set,,,ARR,,p2-batch07,server PASS 2026-12-01,latest 1.20.1 Forge file 2025-11-24,available,KEEP,2026-12-01
+Macaw's Lights and Lamps,502372,macaws-lights-and-lamps,mcw-lights-1.1.5-mc1.20.1forge.jar,7304117,both,build,,Medieval building set,,,ARR,,p2-batch07,server PASS 2026-12-01,latest 1.20.1 Forge file 2025-12-07,available,KEEP,2026-12-01
+Macaw's Paths and Pavings,629153,macaws-paths-and-pavings,mcw-mcwpaths-1.1.1-mc1.20.1forge.jar,7029554,both,build,,Medieval building set,,,MIT,,p2-batch07,server PASS 2026-12-01,latest 1.20.1 Forge file 2025-09-24,available,KEEP,2026-12-01
+Macaw's Stairs,1119394,,mcw-mcwstairs-1.0.2-mc1.20.1forge.jar,7317580,both,build,,Medieval building set,,,,,p2-batch07,server PASS 2026-12-01,,available,KEEP,2026-12-01
+Macaw's Trapdoors,400933,macaws-trapdoors,mcw-trapdoors-1.1.5-mc1.20.1forge.jar,7256186,both,build,,Medieval building set,,,MIT,,p2-batch07,server PASS 2026-12-01,latest 1.20.1 Forge file 2025-11-24,available,KEEP,2026-12-01
 Chipped,,chipped,3.0.7,,,build,,,,,ARR,,,N,Pick one chiseling mod | latest 1.20.1 Forge file 2024-10-15,available,OPTION,2026-12-01
-Rechiseled,,rechiseled,1.2.6-forge-mc1.20.1,,,build,,,,,ARR,,,N,Pick one chiseling mod | latest 1.20.1 Forge file 2026-09-13,available,OPTION,2026-12-01
+Rechiseled,558998,rechiseled,rechiseled-1.2.6-forge-mc1.20.1.jar,8875661,both,build,,Chiseling (picked over Chipped: updated 2026),,,ARR,,p2-batch07,server PASS 2026-12-01,Pick one chiseling mod | latest 1.20.1 Forge file 2026-09-13,available,OPTION,2026-12-01
 Supplementaries,412082,supplementaries,supplementaries-1.20-3.1.45-forge.jar,9635391,both,build,,,,,Custom,,p2-batch02,server PASS 2026-12-01,latest 1.20.1 Forge file 2026-11-15,available,KEEP,2026-12-01
-Decorative Blocks,,decorative-blocks,4.1.3+forge,,,build,,,,,MIT,,,N,latest 1.20.1 Forge file 2024-02-08,available,KEEP,2026-12-01
-Handcrafted,,handcrafted,3.0.6,,,build,,,,,Custom,,,N,latest 1.20.1 Forge file 2024-02-18,available,KEEP,2026-12-01
-Fantasy's Furniture,,fantasy-furniture,9.0.0,,,build,,,,,ARR,,,N,latest 1.20.1 Forge file 2023-08-13,available,KEEP,2026-12-01
-Twigs,,twigs,1.20.1-3.1.1,,,build,,,,,ARR,,,N,latest 1.20.1 Forge file 2024-06-05,available,KEEP,2026-12-01
+Decorative Blocks,362528,decorative-blocks,decorative_blocks-forge-1.20.1-4.1.3.jar,5089406,both,build,,Beams and braziers,,,MIT,,p2-batch07,server PASS 2026-12-01,latest 1.20.1 Forge file 2024-02-08,available,KEEP,2026-12-01
+Handcrafted,538214,handcrafted,handcrafted-forge-1.20.1-3.0.6.jar,5118729,both,build,,Furniture,,,Custom,,p2-batch07,server PASS 2026-12-01,latest 1.20.1 Forge file 2024-02-18,available,KEEP,2026-12-01
+Fantasy's Furniture,579564,fantasy-furniture,fantasyfurniture-1.20.1-9.0.0.jar,4702176,both,build,,Medieval furniture,,,ARR,,p2-batch07,server PASS 2026-12-01,latest 1.20.1 Forge file 2023-08-13,available,KEEP,2026-12-01
+Twigs,496913,twigs,Twigs-1.20.1-3.1.0.jar,4998195,both,build,,Small building blocks,,,ARR,,p2-batch07,server PASS 2026-12-01,latest 1.20.1 Forge file 2024-06-05,available,KEEP,2026-12-01
 Quark,243121,quark,Quark-4.0-462.jar,6427817,both,build,,,,,CC-BY-NC-SA-3.0,,p2-batch02,server PASS 2026-12-01,Configure heavily | latest 1.20.1 Forge file 2025-04-16,available,KEEP,2026-12-01
-Dramatic Doors,,dramatic-doors,1.20.1-3.3.3,,,build,,,,,MIT,,,N,latest 1.20.1 Forge file 2026-02-15,available,KEEP,2026-12-01
-Medieval Paintings,,medieval-paintings,7.0,,,build,,,,,MIT,,,N,latest 1.20.1 Forge file 2023-06-22,available,KEEP,2026-12-01
-Immersive Paintings,,immersive-paintings,0.6.13+1.20.1,,,build,,,,,GPL-3.0,,,N,latest 1.20.1 Forge file 2026-05-24,available,KEEP,2026-12-01
-Comforts,,comforts,6.4.0+1.20.1,,,build,,,,,LGPL-3.0,,,N,latest 1.20.1 Forge file 2024-07-05,available,KEEP,2026-12-01
-Woodworks,,woodworks,3.0.2,,,build,,,,,Abnormals,,,N,latest 1.20.1 Forge file 2025-02-02,available,KEEP,2026-12-01
-Clayworks,,clayworks,3.0.4,,,build,,,,,Abnormals,,,N,latest 1.20.1 Forge file 2025-03-19,available,KEEP,2026-12-01
+Dramatic Doors,380617,dramatic-doors,DramaticDoors-QuiFabrge-1.20.1-3.3.3.jar,7445417,both,build,,Tall doors,,,MIT,,p2-batch07,server PASS 2026-12-01,latest 1.20.1 Forge file 2026-02-15,available,KEEP,2026-12-01
+Medieval Paintings,592086,medieval-paintings,Medieval_Paintings-1.19.3-2.0.zip,4057808,client,build,,Medieval-style painting textures (resource pack),,,MIT,,p2-batch07,server PASS 2026-12-01,latest 1.20.1 Forge file 2023-06-22,available,KEEP,2026-12-01
+Immersive Paintings,639584,immersive-paintings,immersive_paintings-0.6.13+1.20.1-forge.jar,8140573,both,build,,Custom paintings,,,GPL-3.0,,p2-batch07,server PASS 2026-12-01,latest 1.20.1 Forge file 2026-05-24,available,KEEP,2026-12-01
+Comforts,276951,comforts,comforts-forge-6.4.0+1.20.1.jar,5503516,both,build,,Sleeping bags and hammocks,,,LGPL-3.0,,p2-batch07,server PASS 2026-12-01,latest 1.20.1 Forge file 2024-07-05,available,KEEP,2026-12-01
+Woodworks,543610,woodworks,woodworks-1.20.1-3.0.2.jar,6151448,both,build,,Wood variants,,,Abnormals,,p2-batch07,server PASS 2026-12-01,latest 1.20.1 Forge file 2025-02-02,available,KEEP,2026-12-01
+Clayworks,592162,clayworks,clayworks-1.20.1-3.0.4.jar,6321200,both,build,,Terracotta and brick variants,,,Abnormals,,p2-batch07,server PASS 2026-12-01,latest 1.20.1 Forge file 2025-03-19,available,KEEP,2026-12-01
 Sophisticated Backpacks,422301,sophisticated-backpacks,sophisticatedbackpacks-1.20.1-3.26.22.2264.jar,9758729,both,qol,,,,,ARR,,phase1,server 2026-12-01,latest 1.20.1 Forge file 2026-11-22,available,KEEP,2026-12-01
 Sophisticated Storage,619320,sophisticated-storage,sophisticatedstorage-1.20.1-1.5.25.2254.jar,9922509,both,qol,,,,,ARR,,phase1,server 2026-12-01,latest 1.20.1 Forge file 2026-11-30,available,KEEP,2026-12-01
 Tom's Simple Storage,378609,,toms_storage-1.20-1.7.1.jar,6418133,both,qol,,,,,,,phase1,server 2026-12-01,,available,KEEP,2026-12-01
@@ -379,3 +379,6 @@ ShatterLib | OctoLib,916747,,OctoLib-FORGE-0.5.0.2-1.20.1.jar,9588804,both,lib,,
 Simply Tooltips,1475755,,SimplyTooltips-forge-0.1.5-1.20.1.jar,8715158,both,lib,,,,,,,p2-batch05,server PASS 2026-12-01,Dependency pulled in by p2-batch05,available,LIB,2026-12-01
 [Let's Do] API ,864599,,letsdo-API-forge-1.2.15-forge.jar,5468182,both,lib,,,,,,,p2-batch06,server PASS 2026-12-01,Dependency pulled in by p2-batch06,available,LIB,2026-12-01
 Multi-Piston,303278,,multipiston-1.20-0.0.47-snapshot.jar,7097889,both,lib,,,,,,,p2-batch06,server PASS 2026-12-01,Dependency pulled in by p2-batch06,available,LIB,2026-12-01
+Fusion (Connected Textures),854949,,fusion-1.3.16-forge-mc1.20.1.jar,9070201,both,lib,,,,,,,p2-batch07,server PASS 2026-12-01,Dependency pulled in by p2-batch07,available,LIB,2026-12-01
+SuperMartijn642's Config Lib,438332,,supermartijn642configlib-1.1.8-forge-mc1.20.jar,4715408,both,lib,,,,,,,p2-batch07,server PASS 2026-12-01,Dependency pulled in by p2-batch07,available,LIB,2026-12-01
+SuperMartijn642's Core Lib,454372,,supermartijn642corelib-1.1.26b-forge-mc1.20.1.jar,9689182,both,lib,,,,,,,p2-batch07,server PASS 2026-12-01,Dependency pulled in by p2-batch07,available,LIB,2026-12-01
