@@ -4,7 +4,7 @@ Spec §18. Goal: libraries, performance, core RPG, combat, JEI/Jade/maps, Lootr,
 
 ## The list
 
-`phase1-mods.csv` holds the **100 mods we pick directly**, all taken from `docs/modlist.csv` rows marked KEEP or LIB (plus the OPTION picks below). Their required libraries are added automatically by packwiz, which should bring the pack to roughly 140–150 jars. Content mods (worldgen, structures, mobs, bosses, dimensions, magic, gear, food, building, kingdom) wait for Phase 2 batches of ≤25.
+`phase1-mods.csv` holds the **101 mods we pick directly** (100 + Iron's Spells, pulled forward), all taken from `docs/modlist.csv` rows marked KEEP or LIB (plus the OPTION picks below). Their required libraries are added automatically by packwiz, which should bring the pack to roughly 140–150 jars. Content mods (worldgen, structures, mobs, bosses, dimensions, magic, gear, food, building, kingdom) wait for Phase 2 batches of ≤25.
 
 | Category | Mods | Notes |
 |---|---|---|
@@ -28,8 +28,8 @@ Everything comes from CurseForge (the team chose CurseForge-only distribution), 
 
 ```bash
 go install github.com/packwiz/packwiz@latest        # or a release binary
-tools/add-mods.sh docs/phase1/phase1-mods.csv       # pins every mod + its dependencies
-tools/boot-test.sh                                  # dedicated server boot + strict log scan
+tools/add-mods.sh docs/phase1/phase1-mods.csv       # pins every mod + its dependencies (fresh pack only)
+JAVA=/path/to/java17 tools/boot-test.sh             # dedicated server boot + strict log scan
 packwiz curseforge export                           # CurseForge zip (run inside pack/)
 ```
 
@@ -37,11 +37,11 @@ packwiz curseforge export                           # CurseForge zip (run inside
 
 | Item | Status |
 |---|---|
-| packwiz pack (`pack/pack.toml`, `index.toml`) | Done, empty mod index |
-| `tools/boot-test.sh`, `tools/log-scan.py`, `tools/add-mods.sh` | Written. log-scan tested on a sample log; boot-test and add-mods **not run yet** (no network to mod hosts) |
-| Phase 1 mod list | Done (this folder) |
-| Mods pinned | Not yet: needs a session on the new cloud environment |
-| Dedicated server boots clean | Not yet |
+| packwiz pack (`pack/pack.toml`, `index.toml`) | Done: Forge 47.4.29, 121 mod jars + 1 resource pack |
+| `tools/boot-test.sh`, `tools/log-scan.py`, `tools/add-mods.sh` | Run for real on 2026-12-01 and fixed (see report) |
+| Phase 1 mod list | Done (this folder); `cf_id` column pins projects packwiz can't find by slug |
+| Mods pinned | Done, CurseForge only. MOR 6.6.0 and Icarus 2.13.2 are pinned on purpose: don't `packwiz update --all` |
+| Dedicated server boots clean | **Done**: PASS on 2026-12-01 ([report](../playtests/2026-12-01-phase1-boot.md)) |
 | Client boots < 3 min | Needs a human: launch the CurseForge export and time it |
 | 2-player Essential session | Needs humans |
 | Git tag `v0.1` | After the above |

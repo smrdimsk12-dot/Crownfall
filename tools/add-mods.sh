@@ -15,18 +15,26 @@ FAIL="$OUT/add-failures.txt"; : > "$FAIL"
 PACKWIZ="${PACKWIZ:-packwiz}"
 
 cd "$ROOT/pack"
-tail -n +2 "$ROOT/$LIST" | while IFS=, read -r name slug category side why; do
+# Columns: name,cf_slug,category,side,why[,cf_id]
+# cf_id (CurseForge project ID) is used when set: packwiz's slug lookup can
+# resolve to the wrong project (e.g. "project-mmo", "entityculling"), and the
+# "why" text must not contain commas.
+tail -n +2 "$ROOT/$LIST" | while IFS=, read -r name slug category side why cfid; do
   [ -z "$slug" ] && continue
-  echo "== $name ($slug)"
-  if ! "$PACKWIZ" curseforge add "$slug" -y </dev/null >"$OUT/add-$slug.log" 2>&1; then
+  cfid="${cfid//[$'\r ']/}"
+  echo "== $name ($slug${cfid:+ #$cfid})"
+  if [ -n "$cfid" ]; then args=(--addon-id "$cfid"); else args=("$slug"); fi
+  if ! "$PACKWIZ" curseforge add "${args[@]}" -y </dev/null >"$OUT/add-$slug.log" 2>&1; then
     echo "$name,$slug,add failed (see tools/out/add-$slug.log)" | tee -a "$FAIL"
     continue
   fi
   if [ "$side" = "client" ]; then
-    # packwiz names the metadata file after the CurseForge slug
-    meta="mods/$slug.pw.toml"
-    if [ -f "$meta" ]; then sed -i 's/^side = "both"/side = "client"/' "$meta"
-    else echo "$name,$slug,added but $meta not found: set side = client by hand" | tee -a "$FAIL"; fi
+    # Find the metadata file: by project ID if known, else by slug (mods/ or resourcepacks/)
+    meta=""
+    if [ -n "$cfid" ]; then meta="$(grep -l "project-id = $cfid\$" mods/*.pw.toml resourcepacks/*.pw.toml 2>/dev/null | head -1)"; fi
+    for d in mods resourcepacks; do [ -z "$meta" ] && [ -f "$d/$slug.pw.toml" ] && meta="$d/$slug.pw.toml"; done
+    if [ -n "$meta" ]; then sed -i 's/^side = "both"/side = "client"/' "$meta"
+    else echo "$name,$slug,added but no metadata file found: set side = client by hand" | tee -a "$FAIL"; fi
   fi
 done
 "$PACKWIZ" refresh >/dev/null

@@ -1,29 +1,29 @@
 name,curseforge_id,modrinth_id,version,file_id,side,category,tier_relevance,why_included,replaces,conflicts,license,redistributable,added_in_batch,boot_tested,notes,status_1201_forge,phase0_decision,checked_on
-Better Combat,,better-combat,1.9.0+1.20.1-forge,,,combat,,,,,ARR,,,N,Core combat (see combat-system-decision.md) | latest 1.20.1 Forge file 2025-12-02,available,KEEP,2026-12-01
-Combat Roll,,combat-roll,1.3.3+1.20.1-forge,,,combat,,,,,GPL-3.0,,,N,Dodge roll | latest 1.20.1 Forge file 2024-08-13,available,KEEP,2026-12-01
-playerAnimator,,playeranimator,1.0.2-rc1+1.20-forge,,,combat,,,,,MIT,,,N,Required by Better Combat; test with Essential emotes | latest 1.20.1 Forge file 2023-06-14,available,LIB,2026-12-01
+Better Combat,639842,better-combat,bettercombat-forge-1.9.0+1.20.1.jar,7287334,both,combat,,,,,ARR,,phase1,server 2026-12-01,Core combat (see combat-system-decision.md) | latest 1.20.1 Forge file 2025-12-02,available,KEEP,2026-12-01
+Combat Roll,678036,combat-roll,combatroll-forge-1.3.3+1.20.1.jar,5625925,both,combat,,,,,GPL-3.0,,phase1,server 2026-12-01,Dodge roll | latest 1.20.1 Forge file 2024-08-13,available,KEEP,2026-12-01
+playerAnimator,658587,playeranimator,player-animation-lib-forge-1.0.2-rc1+1.20.jar,4587214,both,combat,,,,,MIT,,phase1,server 2026-12-01,Required by Better Combat; test with Essential emotes | latest 1.20.1 Forge file 2023-06-14,available,LIB,2026-12-01
 Better Third Person,,better-third-person,1.9.0,,,combat,,,,,ARR,,,N,Pick one: this or Shoulder Surfing Reloaded | latest 1.20.1 Forge file 2023-09-25,available,OPTION,2026-12-01
-Shoulder Surfing Reloaded,,shoulder-surfing-reloaded,1.20.1-5.3.1+forge,,,combat,,,,,MIT,,,N,Recommended over Better Third Person (actively maintained) | latest 1.20.1 Forge file 2026-11-10,available,OPTION,2026-12-01
-Shield Expansion,,shield-expansion,1.3.7,,,combat,,,,,Apache-2.0,,,N,Parry + shield stamina | latest 1.20.1 Forge file 2026-03-11,available,KEEP,2026-12-01
+Shoulder Surfing Reloaded,243190,shoulder-surfing-reloaded,ShoulderSurfing-Forge-1.20.1-5.3.1.jar,9547189,client,combat,,,,,MIT,,phase1,client-only: not tested yet,Recommended over Better Third Person (actively maintained) | latest 1.20.1 Forge file 2026-11-10,available,OPTION,2026-12-01
+Shield Expansion,583318,shield-expansion,shieldexp-forge-1.20.1-1.3.7.jar,7742039,both,combat,,,,,Apache-2.0,,phase1,server 2026-12-01,Parry + shield stamina | latest 1.20.1 Forge file 2026-03-11,available,KEEP,2026-12-01
 Meet Your Fight,,meet-your-fight,1.6.2,,,combat,,,,,ARR,,,N,Bosses | latest 1.20.1 Forge file 2026-09-23,available,KEEP,2026-12-01
-MmmMmmMmmMmm,,mmmmmmmmmmmm,1.20-2.0.12-forge,,,combat,,,,,CC0-1.0,,,N,Target dummy for balance testing | latest 1.20.1 Forge file 2026-04-21,available,KEEP,2026-12-01
+MmmMmmMmmMmm,225738,mmmmmmmmmmmm,dummmmmmy-1.20-2.0.12-forge.jar,7963208,both,combat,,,,,CC0-1.0,,phase1,server 2026-12-01,Target dummy for balance testing | latest 1.20.1 Forge file 2026-04-21,available,KEEP,2026-12-01
 ParCool!,,parcool,1.20.1-4.0.2.0,,,combat,,,,,LGPL-3.0,,,N,Test balance vs bosses/anti-cheese | latest 1.20.1 Forge file 2026-11-03,available,TBD,2026-12-01
 Immersive Melodies,,immersive-melodies,0.8.5+1.20.1,,,combat,,,,,GPL-3.0,,,N,Fun | latest 1.20.1 Forge file 2026-11-28,available,KEEP,2026-12-01
 Epic Fight,,epic-fight,20.15.2-mc1.20.1-forge,,,combat,,,,,GPL-3.0+,,,N,Rejected in favour of Better Combat | latest 1.20.1 Forge file 2026-11-02,available,CUT,2026-12-01
-Passive Skill Trees,passive-skill-tree,,,,,rpg,,,,,ARR?,,,N,Default skill tree (one tree system only),available,KEEP,2026-12-01
-Origins (Forge),,origins,1.10.2+mc.1.20.1,,,rpg,,,,,MIT,,,N,Phase A races | latest 1.20.1 Forge file 2025-10-25,available,KEEP,2026-12-01
-Origins: Classes (Forge),origins-classes-forge,,,,,rpg,,,,,,,,N,Phase A classes; Modrinth only has the Fabric original,available,KEEP,2026-12-01
+Passive Skill Trees,850298,,PassiveSkillTree-1.20.1-BETA-0.7.6e-all.jar,8483796,both,rpg,,,,,ARR?,,phase1,server 2026-12-01,Default skill tree (one tree system only),available,KEEP,2026-12-01
+Origins (Forge),474438,origins,origins-forge-1.20.1-1.10.0.9-all.jar,5314209,both,rpg,,,,,MIT,,phase1,server 2026-12-01,Phase A races | latest 1.20.1 Forge file 2025-10-25,available,KEEP,2026-12-01
+Origins: Classes (Forge),610127,,origins-classes-forge-1.2.1.jar,4965453,both,rpg,,,,,,,phase1,server 2026-12-01,Phase A classes; Modrinth only has the Fabric original,available,KEEP,2026-12-01
 Origins: Accessibilities,,origins-accessibilities,,,,rpg,,,,,,,,N,Forge only up to 1.19.2,not ported,CUT,2026-12-01
 Strictly Origins,,strictly-origins,3,,,rpg,,,,,ARR,,,N,Check content fits (no dragon origins) | latest 1.20.1 Forge file 2024-05-03,available,TBD,2026-12-01
-Medieval Origins Revival,,medieval-origins-revival,Forge-6.7.9+1.20.1,,,rpg,,,,,MIT,,,N,Replaces Medieval Origins; audit for dragon origins | latest 1.20.1 Forge file 2026-07-11,available,KEEP,2026-12-01
-Game Stages,,game-stages,15.0.2,,,rpg,,,,,LGPL-2.1,,,N,Tier stages | latest 1.20.1 Forge file 2024-10-07,available,KEEP,2026-12-01
-Item Stages,,item-stages,8.0.3,,,rpg,,,,,LGPL-2.1,,,N,Item gating | latest 1.20.1 Forge file 2024-03-26,available,KEEP,2026-12-01
+Medieval Origins Revival,897171,medieval-origins-revival,Medieval Origins Revival-6.6.0+1.20.1-forge.jar,6524155,both,rpg,,,,,MIT,,phase1,server 2026-12-01,Replaces Medieval Origins; audit for dragon origins | latest 1.20.1 Forge file 2026-07-11,available,KEEP,2026-12-01
+Game Stages,268655,game-stages,GameStages-Forge-1.20.1-15.0.2.jar,5790361,both,rpg,,,,,LGPL-2.1,,phase1,server 2026-12-01,Tier stages | latest 1.20.1 Forge file 2024-10-07,available,KEEP,2026-12-01
+Item Stages,280316,item-stages,ItemStages-Forge-1.20.1-8.0.3.jar,5214094,both,rpg,,,,,LGPL-2.1,,phase1,server 2026-12-01,Item gating | latest 1.20.1 Forge file 2024-03-26,available,KEEP,2026-12-01
 Dimension Stages,,dimension-stages,,,,rpg,,,,,,,,N,Use KubeJS dimension gating (Re-Dimension Stages on CF is a possible alternative),not ported,CUT,2026-12-01
-XP Tome,,xp-tome,v2.2.1,,,rpg,,,,,MIT,,,N,latest 1.20.1 Forge file 2024-06-23,available,KEEP,2026-12-01
+XP Tome,344787,xp-tome,xptome-1.20.1-2.2.1.jar,5465675,both,rpg,,,,,MIT,,phase1,server 2026-12-01,latest 1.20.1 Forge file 2024-06-23,available,KEEP,2026-12-01
 Iter RPG,iter-rpg,,,,,rpg,,,,,,,,N,Check overlap with Apotheosis/PMMO,available,TBD,2026-12-01
 Knight Quest [Reforged],knight-quest-reforged,,,,,rpg,,,,,,,,N,Check balance vs our tier ladder,available,TBD,2026-12-01
 Knight Lib,,knight-lib,2.1.0,,,rpg,,,,,GPL-3.0,,,N,Library for Knight Quest | latest 1.20.1 Forge file 2026-11-22,available,LIB,2026-12-01
-Project MMO,,project-mmo,1.20.1-1.7.43,,,rpg,,,,,ARR,,,N,Skills | latest 1.20.1 Forge file 2026-09-19,available,KEEP,2026-12-01
+Project MMO,353935,project-mmo,pmmo-1.20.1-1.7.43.jar,8925387,both,rpg,,,,,ARR,,phase1,server 2026-12-01,Skills | latest 1.20.1 Forge file 2026-09-19,available,KEEP,2026-12-01
 Pufferfish's Skills,,skills,0.19.2,,,rpg,,,,,Custom,,,N,Alternative to Passive Skill Trees; pick one | latest 1.20.1 Forge file 2026-10-08,available,OPTION,2026-12-01
 Level Up HP,,level-up-hp,,,,rpg,,,,,,,,N,Fabric 1.21 only,not ported,CUT,2026-12-01
 Auto Leveling,auto-leveling,,,,,difficulty,,,,,,,,N,Interim level engine (see scaling-mods-decision.md),available,KEEP,2026-12-01
@@ -37,7 +37,7 @@ Improved Mobs,,improved-mobs,1.20.1-1.13.7-forge,,,difficulty,,,,,ARR,,,N,AI onl
 In Control!,,in-control,1.20-9.5.1,,,difficulty,,,,,MIT,,,N,Spawn rules | latest 1.20.1 Forge file 2026-10-25,available,KEEP,2026-12-01
 PlayerRevive,,playerrevive,2.0.31,,,difficulty,,,,,LGPL-2.1,,,N,Pick one revive mod | latest 1.20.1 Forge file 2025-01-03,available,OPTION,2026-12-01
 Hardcore Revival,,hardcore-revival,20.1.19+forge-1.20.1,,,difficulty,,,,,ARR,,,N,Pick one revive mod | latest 1.20.1 Forge file 2026-09-08,available,OPTION,2026-12-01
-Corpse,,corpse,forge-1.20.1-1.0.23,,,difficulty,,,,,ARR,,,N,Graves | latest 1.20.1 Forge file 2025-09-21,available,KEEP,2026-12-01
+Corpse,316582,corpse,corpse-forge-1.20.1-1.0.23.jar,7018272,both,difficulty,,,,,ARR,,phase1,server 2026-12-01,Graves | latest 1.20.1 Forge file 2025-09-21,available,KEEP,2026-12-01
 Enhanced AI,,enhanced-ai,3.3.7.5,,,difficulty,,,,,ARR,,,N,Backup to Improved Mobs (AI) | latest 1.20.1 Forge file 2026-09-22,available,OPTION,2026-12-01
 Apotheosis,,apotheosis,7.4.8,,,gear,,,,,ARR,,,N,Central loot/affix system; random boss spawns off; tier-gated | latest 1.20.1 Forge file 2026-06-19,available,KEEP,2026-12-01
 Apothic Attributes,,apothic-attributes,1.3.7,,,gear,,,,,ARR,,,N,Apotheosis dependency | latest 1.20.1 Forge file 2026-06-19,available,LIB,2026-12-01
@@ -56,12 +56,12 @@ Majrusz's Enchantments,,majruszs-enchantments,1.10.8,,,gear,,,,,MIT,,,N,Stale si
 Dragon Enchants,,dragon-enchants,,,,gear,,,,,,,,N,No dragons; and no 1.20.1 Forge,not ported,CUT,2026-12-01
 Enigmatic Legacy,,enigmatic-legacy,2.30.1,,,gear,,,,,Custom,,,N,Heavy rebalancing needed | latest 1.20.1 Forge file 2024-08-05,available,TBD,2026-12-01
 Enigmatic Addons,,enigmatic-addons,1.2.7,,,gear,,,,,ARR,,,N,latest 1.20.1 Forge file 2026-10-25,available,TBD,2026-12-01
-Curios API,,curios,5.14.1+1.20.1,,,gear,,,,,LGPL-3.0,,,N,latest 1.20.1 Forge file 2025-04-13,available,LIB,2026-12-01
+Curios API,309927,curios,curios-forge-5.14.1+1.20.1.jar,6418456,both,gear,,,,,LGPL-3.0,,phase1,server 2026-12-01,latest 1.20.1 Forge file 2025-04-13,available,LIB,2026-12-01
 Elytra Slot,,elytra-slot,6.4.4+1.20.1,,,gear,,,,,LGPL-3.0,,,N,Elytra gated to T7 | latest 1.20.1 Forge file 2024-10-03,available,KEEP,2026-12-01
 Transmog,,transmog,forge-1.3.0+1.20,,,gear,,,,,MIT,,,N,latest 1.20.1 Forge file 2024-04-23,available,KEEP,2026-12-01
 Celestisynth,,celestisynth,1.20.1-1.3.4,,,gear,,,,,MIT,,,N,latest 1.20.1 Forge file 2026-02-27,available,TBD,2026-12-01
 Loot Integrations,loot-integrations,,,,,gear,,,,,,,,N,Plus per-mod addons,available,KEEP,2026-12-01
-Lootr,,lootr,0.7.35.94,,,gear,,,,,ARR,,,N,Per-player loot | latest 1.20.1 Forge file 2025-11-26,available,KEEP,2026-12-01
+Lootr,361276,lootr,lootr-forge-1.20-0.7.35.94.jar,7263076,both,gear,,,,,ARR,,phase1,server 2026-12-01,Per-player loot | latest 1.20.1 Forge file 2025-11-26,available,KEEP,2026-12-01
 Item Obliterator,,item-obliterator,2.3.1,,,gear,,,,,AGNYA,,,N,Remove items | latest 1.20.1 Forge file 2024-06-27,available,KEEP,2026-12-01
 Epic Knights: Shields Armor and Weapons,,epic-knights-shields-armor-and-weapons,10.15,,,gear,,,,,ARR,,,N,Medieval core | latest 1.20.1 Forge file 2026-09-20,available,KEEP,2026-12-01
 Spartan Weaponry,,spartan-weaponry,1.20.1-3.2.1,,,gear,,,,,Apache-2.0,,,N,Overlaps Epic Knights | latest 1.20.1 Forge file 2025-08-03,available,TBD,2026-12-01
@@ -70,13 +70,13 @@ Marium's Soulslike Weaponry,,mariums-soulslike-weaponry,1.4.10-1.20.1-forge,,,ge
 Artifacts,,artifacts,9.5.20,,,gear,,,,,MIT,,,N,latest 1.20.1 Forge file 2026-11-23,available,KEEP,2026-12-01
 Mythic Upgrades,,mythic-upgrades,5.1.1,,,gear,,,,,MIT,,,N,Balance check | latest 1.20.1 Forge file 2026-09-28,available,TBD,2026-12-01
 Tetra,,tetra,6.17.0,,,gear,,,,,ARR,,,N,Conflicts with Apotheosis affixes + Better Combat | latest 1.20.1 Forge file 2026-08-03,available,CUT,2026-12-01
-AttributeFix,,attributefix,21.0.5,,,gear,,,,,LGPL-2.1,,,N,latest 1.20.1 Forge file 2026-02-12,available,LIB,2026-12-01
+AttributeFix,280510,attributefix,AttributeFix-Forge-1.20.1-21.0.5.jar,7612291,both,gear,,,,,LGPL-2.1,,phase1,server 2026-12-01,latest 1.20.1 Forge file 2026-02-12,available,LIB,2026-12-01
 Ars Nouveau,,ars-nouveau,4.12.7,,,magic,,,,,ARR,,,N,latest 1.20.1 Forge file 2025-06-23,available,KEEP,2026-12-01
 Ars Elemental,ars-elemental,,,,,magic,,,,,,,,N,,available,KEEP,2026-12-01
 Ars Additions,,ars-additions,1.6.7,,,magic,,,,,LGPL-3.0,,,N,latest 1.20.1 Forge file 2024-10-22,available,KEEP,2026-12-01
 Too Many Glyphs,too-many-glyphs,,,,,magic,,,,,,,,N,,available,TBD,2026-12-01
 Ars Creo,,ars-creo,4.3.0,,,magic,,,,,ARR,,,N,Create compat; no Create by default | latest 1.20.1 Forge file 2026-01-26,available,CUT,2026-12-01
-Iron's Spells 'n Spellbooks,,irons-spells-n-spellbooks,1.20.1-3.16.4,,,magic,,,,,ARR,,,N,Disable dragon spells/items by config | latest 1.20.1 Forge file 2026-11-19,available,KEEP,2026-12-01
+Iron's Spells 'n Spellbooks,855414,irons-spells-n-spellbooks,irons_spellbooks-1.20.1-3.16.4.jar,9702213,both,magic,,,,,ARR,,phase1,server 2026-12-01,Disable dragon spells/items by config | latest 1.20.1 Forge file 2026-11-19,available,KEEP,2026-12-01
 Forbidden and Arcanus,,forbidden-arcanus,1.20.1-2.2.6,,,magic,,,,,ARR,,,N,latest 1.20.1 Forge file 2024-03-28,available,TBD,2026-12-01
 Eccentric Tome,,eccentric-tome,1.20.1,,,magic,,,,,LGPL-3.0,,,N,latest 1.20.1 Forge file 2025-01-10,available,KEEP,2026-12-01
 Patchouli,,patchouli,1.20.1-85-forge,,,magic,,,,,CC-BY-NC-SA-3.0,,,N,Chronicle of the Realm | latest 1.20.1 Forge file 2026-03-08,available,LIB,2026-12-01
@@ -236,105 +236,124 @@ Immersive Paintings,,immersive-paintings,0.6.13+1.20.1,,,build,,,,,GPL-3.0,,,N,l
 Comforts,,comforts,6.4.0+1.20.1,,,build,,,,,LGPL-3.0,,,N,latest 1.20.1 Forge file 2024-07-05,available,KEEP,2026-12-01
 Woodworks,,woodworks,3.0.2,,,build,,,,,Abnormals,,,N,latest 1.20.1 Forge file 2025-02-02,available,KEEP,2026-12-01
 Clayworks,,clayworks,3.0.4,,,build,,,,,Abnormals,,,N,latest 1.20.1 Forge file 2025-03-19,available,KEEP,2026-12-01
-Sophisticated Backpacks,,sophisticated-backpacks,1.20.1-3.26.22.2264,,,qol,,,,,ARR,,,N,latest 1.20.1 Forge file 2026-11-22,available,KEEP,2026-12-01
-Sophisticated Storage,,sophisticated-storage,1.20.1-1.5.25.2254,,,qol,,,,,ARR,,,N,latest 1.20.1 Forge file 2026-11-30,available,KEEP,2026-12-01
-Tom's Simple Storage,toms-storage,,,,,qol,,,,,,,,N,,available,KEEP,2026-12-01
-Storage Drawers,,storagedrawers,1.20.1-12.15.1,,,qol,,,,,MIT,,,N,latest 1.20.1 Forge file 2026-09-28,available,KEEP,2026-12-01
+Sophisticated Backpacks,422301,sophisticated-backpacks,sophisticatedbackpacks-1.20.1-3.26.22.2264.jar,9758729,both,qol,,,,,ARR,,phase1,server 2026-12-01,latest 1.20.1 Forge file 2026-11-22,available,KEEP,2026-12-01
+Sophisticated Storage,619320,sophisticated-storage,sophisticatedstorage-1.20.1-1.5.25.2254.jar,9922509,both,qol,,,,,ARR,,phase1,server 2026-12-01,latest 1.20.1 Forge file 2026-11-30,available,KEEP,2026-12-01
+Tom's Simple Storage,378609,,toms_storage-1.20-1.7.1.jar,6418133,both,qol,,,,,,,phase1,server 2026-12-01,,available,KEEP,2026-12-01
+Storage Drawers,223852,storagedrawers,StorageDrawers-forge-1.20.1-12.15.1.jar,8997897,both,qol,,,,,MIT,,phase1,server 2026-12-01,latest 1.20.1 Forge file 2026-09-28,available,KEEP,2026-12-01
 Iron Chests,,iron-chests,1.20.1-14.4.4,,,qol,,,,,GPL-3.0,,,N,Overlaps Sophisticated Storage | latest 1.20.1 Forge file 2023-12-09,available,TBD,2026-12-01
-Iron Furnaces,,iron-furnaces,4.1.8,,,qol,,,,,Apache-2.0,,,N,latest 1.20.1 Forge file 2026-04-07,available,KEEP,2026-12-01
-Construction Wand,,construction-wand,1.20.1-2.11,,,qol,,,,,MIT,,,N,latest 1.20.1 Forge file 2023-08-05,available,KEEP,2026-12-01
-Carry On,,carry-on,2.1.2.7,,,qol,,,,,LGPL-3.0,,,N,Blacklist spawners/boss blocks | latest 1.20.1 Forge file 2023-11-19,available,KEEP,2026-12-01
-Waystones,,waystones,14.1.21+forge-1.20.1,,,qol,,,,,ARR,,,N,Costs + tier limits | latest 1.20.1 Forge file 2026-09-08,available,KEEP,2026-12-01
-FTB Teams,ftb-teams-forge,,,,,qol,,,,,,,,N,,available,KEEP,2026-12-01
-FTB Chunks,ftb-chunks-forge,,,,,qol,,,,,,,,N,Or Open Parties and Claims,available,OPTION,2026-12-01
+Iron Furnaces,237664,iron-furnaces,ironfurnaces-1.20.1-4.1.8.jar,7888952,both,qol,,,,,Apache-2.0,,phase1,server 2026-12-01,latest 1.20.1 Forge file 2026-04-07,available,KEEP,2026-12-01
+Construction Wand,399558,construction-wand,constructionwand-1.20.1-2.11.jar,4684054,both,qol,,,,,MIT,,phase1,server 2026-12-01,latest 1.20.1 Forge file 2023-08-05,available,KEEP,2026-12-01
+Carry On,274259,carry-on,carryon-forge-1.20.1-2.1.2.7.jar,4882500,both,qol,,,,,LGPL-3.0,,phase1,server 2026-12-01,Blacklist spawners/boss blocks | latest 1.20.1 Forge file 2023-11-19,available,KEEP,2026-12-01
+Waystones,245755,waystones,waystones-forge-1.20.1-14.1.21.jar,8849482,both,qol,,,,,ARR,,phase1,server 2026-12-01,Costs + tier limits | latest 1.20.1 Forge file 2026-09-08,available,KEEP,2026-12-01
+FTB Teams,404468,,ftb-teams-forge-2001.3.2.jar,7499810,both,qol,,,,,,,phase1,server 2026-12-01,,available,KEEP,2026-12-01
+FTB Chunks,314906,,ftb-chunks-forge-2001.3.8.jar,8216874,both,qol,,,,,,,phase1,server 2026-12-01,Or Open Parties and Claims,available,OPTION,2026-12-01
 Open Parties and Claims,,open-parties-and-claims,forge-1.20.1-0.34.1,,,qol,,,,,LGPL-3.0,,,N,Or FTB Chunks | latest 1.20.1 Forge file 2026-11-30,available,OPTION,2026-12-01
-FTB Ultimine,ftb-ultimine-forge,,,,,qol,,,,,,,,N,Skill-gated,available,KEEP,2026-12-01
-Polymorph,,polymorph,0.49.11+1.20.1,,,qol,,,,,LGPL-3.0,,,N,latest 1.20.1 Forge file 2026-09-11,available,KEEP,2026-12-01
-Mouse Tweaks,,mouse-tweaks,1.20.1-2.25.1-forge,,,qol,,,,,BSD-3,,,N,latest 1.20.1 Forge file 2024-05-12,available,KEEP,2026-12-01
-Inventory Profiles Next,,inventory-profiles-next,forge-1.20.1-1.10.20,,,qol,,,,,AGPL-3.0,,,N,latest 1.20.1 Forge file 2026-02-02,available,KEEP,2026-12-01
-AppleSkin,,appleskin,2.5.1+mc1.20.1,,,qol,,,,,Unlicense,,,N,latest 1.20.1 Forge file 2023-09-27,available,KEEP,2026-12-01
-Clumps,,clumps,12.0.0.4,,,qol,,,,,MIT,,,N,latest 1.20.1 Forge file 2024-04-21,available,KEEP,2026-12-01
-Controlling,,controlling,12.0.2,,,qol,,,,,MIT,,,N,latest 1.20.1 Forge file 2023-07-16,available,KEEP,2026-12-01
-Searchables,,searchables,1.0.3,,,qol,,,,,MIT,,,N,latest 1.20.1 Forge file 2024-04-23,available,LIB,2026-12-01
-Trash Slot,,trash-slot,2.0.4,,,qol,,,,,OUFL,,,N,latest 1.20.1 Forge file 2026-11-17,available,KEEP,2026-12-01
+FTB Ultimine,386134,,ftb-ultimine-forge-2001.1.8.jar,7880472,both,qol,,,,,,,phase1,server 2026-12-01,Skill-gated,available,KEEP,2026-12-01
+Polymorph,388800,polymorph,polymorph-forge-0.49.11+1.20.1.jar,8854504,both,qol,,,,,LGPL-3.0,,phase1,server 2026-12-01,latest 1.20.1 Forge file 2026-09-11,available,KEEP,2026-12-01
+Mouse Tweaks,60089,mouse-tweaks,MouseTweaks-forge-mc1.20.1-2.25.1.jar,5338457,client,qol,,,,,BSD-3,,phase1,client-only: not tested yet,latest 1.20.1 Forge file 2024-05-12,available,KEEP,2026-12-01
+Inventory Profiles Next,495267,inventory-profiles-next,InventoryProfilesNext-forge-1.20-1.10.20.jar,7565992,client,qol,,,,,AGPL-3.0,,phase1,client-only: not tested yet,latest 1.20.1 Forge file 2026-02-02,available,KEEP,2026-12-01
+AppleSkin,248787,appleskin,appleskin-forge-mc1.20.1-2.5.1.jar,4770828,both,qol,,,,,Unlicense,,phase1,server 2026-12-01,latest 1.20.1 Forge file 2023-09-27,available,KEEP,2026-12-01
+Clumps,256717,clumps,Clumps-forge-1.20.1-12.0.0.4.jar,5278538,both,qol,,,,,MIT,,phase1,server 2026-12-01,latest 1.20.1 Forge file 2024-04-21,available,KEEP,2026-12-01
+Controlling,250398,controlling,Controlling-forge-1.20.1-12.0.2.jar,4646682,client,qol,,,,,MIT,,phase1,client-only: not tested yet,latest 1.20.1 Forge file 2023-07-16,available,KEEP,2026-12-01
+Searchables,858542,searchables,Searchables-forge-1.20.1-1.0.3.jar,5284015,client,qol,,,,,MIT,,phase1,client-only: not tested yet,latest 1.20.1 Forge file 2024-04-23,available,LIB,2026-12-01
+Trash Slot,235577,trash-slot,trashslot-forge-1.20.1-15.1.5.jar,8019497,both,qol,,,,,OUFL,,phase1,server 2026-12-01,latest 1.20.1 Forge file 2026-11-17,available,KEEP,2026-12-01
 Small Ships,,small-ships,2.0.2-forge-1.20.1,,,qol,,,,,ARR,,,N,latest 1.20.1 Forge file 2026-10-16,available,KEEP,2026-12-01
-Item Borders,,item-borders,1.2.2,,,qol,,,,,CC-BY-NC-ND-4.0,,,N,latest 1.20.1 Forge file 2024-11-14,available,KEEP,2026-12-01
-Better Advancements,,better-advancements,0.6.0.73,,,qol,,,,,Custom,,,N,latest 1.20.1 Forge file 2026-08-03,available,KEEP,2026-12-01
-Default Options,,default-options,18.0.5+forge-1.20.1,,,qol,,,,,ARR,,,N,latest 1.20.1 Forge file 2026-06-20,available,KEEP,2026-12-01
-Just Enough Items,,jei,15.75.0.244,,,ui,,,,,MIT,,,N,latest 1.20.1 Forge file 2026-11-29,available,KEEP,2026-12-01
-Jade,,jade,11.13.3+forge,,,ui,,,,,CC-BY-NC-SA-4.0,,,N,latest 1.20.1 Forge file 2026-07-21,available,KEEP,2026-12-01
-Just Enough Resources,,just-enough-resources-jer,1.4.0.247,,,ui,,,,,Custom,,,N,latest 1.20.1 Forge file 2024-01-24,available,KEEP,2026-12-01
-Xaero's Minimap,,xaeros-minimap,forge-1.20.1-26.6.0,,,ui,,,,,ARR,,,N,Map family: Xaero's (recommended) or JourneyMap | latest 1.20.1 Forge file 2026-10-05,available,OPTION,2026-12-01
-Xaero's World Map,,xaeros-world-map,forge-1.20.1-1.47.0,,,ui,,,,,ARR,,,N,latest 1.20.1 Forge file 2026-10-05,available,OPTION,2026-12-01
+Item Borders,513769,item-borders,ItemBorders-1.20.1-forge-1.2.2.jar,5903326,client,qol,,,,,CC-BY-NC-ND-4.0,,phase1,client-only: not tested yet,latest 1.20.1 Forge file 2024-11-14,available,KEEP,2026-12-01
+Better Advancements,272515,better-advancements,BetterAdvancements-Forge-1.20.1-0.6.0.73.jar,8569648,client,qol,,,,,Custom,,phase1,client-only: not tested yet,latest 1.20.1 Forge file 2026-08-03,available,KEEP,2026-12-01
+Default Options,232131,default-options,defaultoptions-forge-1.20.1-18.0.5.jar,8286304,client,qol,,,,,ARR,,phase1,client-only: not tested yet,latest 1.20.1 Forge file 2026-06-20,available,KEEP,2026-12-01
+Just Enough Items,238222,jei,jei-1.20.1-forge-15.75.0.244.jar,9882487,both,ui,,,,,MIT,,phase1,server 2026-12-01,latest 1.20.1 Forge file 2026-11-29,available,KEEP,2026-12-01
+Jade,324717,jade,Jade-1.20.1-Forge-11.13.3.jar,8479276,both,ui,,,,,CC-BY-NC-SA-4.0,,phase1,server 2026-12-01,latest 1.20.1 Forge file 2026-07-21,available,KEEP,2026-12-01
+Just Enough Resources,240630,just-enough-resources-jer,JustEnoughResources-1.20.1-1.4.0.247.jar,5057220,both,ui,,,,,Custom,,phase1,server 2026-12-01,latest 1.20.1 Forge file 2024-01-24,available,KEEP,2026-12-01
+Xaero's Minimap,263420,xaeros-minimap,xaerominimap-forge-1.20.1-26.6.0.jar,9067172,client,ui,,,,,ARR,,phase1,client-only: not tested yet,Map family: Xaero's (recommended) or JourneyMap | latest 1.20.1 Forge file 2026-10-05,available,OPTION,2026-12-01
+Xaero's World Map,317780,xaeros-world-map,xaeroworldmap-forge-1.20.1-1.47.0.jar,9067273,client,ui,,,,,ARR,,phase1,client-only: not tested yet,latest 1.20.1 Forge file 2026-10-05,available,OPTION,2026-12-01
 JourneyMap,,journeymap,1.20.1-6.0.8+forge,,,ui,,,,,ARR,,,N,latest 1.20.1 Forge file 2026-11-22,available,OPTION,2026-12-01
-Legendary Tooltips,,legendary-tooltips,1.4.5,,,ui,,,,,CC-BY-NC-ND-4.0,,,N,latest 1.20.1 Forge file 2023-07-24,available,KEEP,2026-12-01
-Enchantment Descriptions,,enchantment-descriptions,17.1.21,,,ui,,,,,LGPL-2.1,,,N,latest 1.20.1 Forge file 2026-02-12,available,KEEP,2026-12-01
-Traveler's Titles,,travelers-titles,1.20-Forge-4.0.2,,,ui,,,,,LGPL-3.0,,,N,latest 1.20.1 Forge file 2024-01-28,available,KEEP,2026-12-01
-Advancement Plaques,,advancement-plaques,1.6.9,,,ui,,,,,CC-BY-NC-ND-4.0,,,N,latest 1.20.1 Forge file 2025-02-12,available,KEEP,2026-12-01
+Legendary Tooltips,532127,legendary-tooltips,LegendaryTooltips-1.20.1-forge-1.4.5.jar,4662781,client,ui,,,,,CC-BY-NC-ND-4.0,,phase1,client-only: not tested yet,latest 1.20.1 Forge file 2023-07-24,available,KEEP,2026-12-01
+Enchantment Descriptions,250419,enchantment-descriptions,EnchantmentDescriptions-Forge-1.20.1-17.1.21.jar,7612607,client,ui,,,,,LGPL-2.1,,phase1,client-only: not tested yet,latest 1.20.1 Forge file 2026-02-12,available,KEEP,2026-12-01
+Traveler's Titles,504908,travelers-titles,TravelersTitles-1.20-Forge-4.0.2.jar,5065825,client,ui,,,,,LGPL-3.0,,phase1,client-only: not tested yet,latest 1.20.1 Forge file 2024-01-28,available,KEEP,2026-12-01
+Advancement Plaques,499826,advancement-plaques,AdvancementPlaques-1.20.1-forge-1.6.9.jar,6186385,client,ui,,,,,CC-BY-NC-ND-4.0,,phase1,client-only: not tested yet,latest 1.20.1 Forge file 2025-02-12,available,KEEP,2026-12-01
 FancyMenu,,fancymenu,3.11.0-1.20.1-forge,,,ui,,,,,Custom,,,N,latest 1.20.1 Forge file 2026-11-23,available,KEEP,2026-12-01
-Catalogue,catalogue,,,,,ui,,,,,,,,N,,available,KEEP,2026-12-01
-Configured,configured,,,,,ui,,,,,,,,N,,available,KEEP,2026-12-01
-Better Ping Display,better-ping-display,,,,,ui,,,,,,,,N,,available,KEEP,2026-12-01
-Overflowing Bars,,overflowing-bars,v8.0.1-1.20.1-Forge,,,ui,,,,,MPL-2.0,,,N,latest 1.20.1 Forge file 2024-09-28,available,KEEP,2026-12-01
-Neat,,neat,1.20.1-41-forge,,,ui,,,,,CC-BY-NC-SA-3.0,,,N,Mob HP bars + levels | latest 1.20.1 Forge file 2024-10-23,available,KEEP,2026-12-01
-Item Highlighter,,item-highlighter,1.1.9,,,ui,,,,,CC-BY-NC-ND-4.0,,,N,latest 1.20.1 Forge file 2023-12-26,available,KEEP,2026-12-01
-Toast Control,,toast-control,8.0.3,,,ui,,,,,ARR,,,N,latest 1.20.1 Forge file 2026-06-19,available,KEEP,2026-12-01
-Sound Physics Remastered,,sound-physics-remastered,forge-1.20.1-1.5.1,,,audio,,,,,GPL-3.0,,,N,latest 1.20.1 Forge file 2025-09-25,available,KEEP,2026-12-01
-AmbientSounds,,ambientsounds,6.3.11,,,audio,,,,,LGPL-3.0,,,N,latest 1.20.1 Forge file 2026-10-19,available,KEEP,2026-12-01
-Presence Footsteps (Forge),presence-footsteps-forge,,,,,audio,,,,,,,,N,Forge port,available,KEEP,2026-12-01
-Medieval Music,medieval-music,,,,,audio,,,,,,,,N,,available,KEEP,2026-12-01
-Falling Leaves (Forge),falling-leaves-forge,,,,,audio,,,,,,,,N,Forge port,available,KEEP,2026-12-01
-Particle Rain,,particle-rain,v4.0.4+1.20.1-forge,,,audio,,,,,MIT,,,N,latest 1.20.1 Forge file 2026-11-19,available,KEEP,2026-12-01
-Visuality: Reforged,visuality-reforged,,,,,audio,,,,,,,,N,Forge port,available,KEEP,2026-12-01
+Catalogue,459701,,catalogue-forge-1.20.1-1.8.0.jar,4766090,client,ui,,,,,,,phase1,client-only: not tested yet,,available,KEEP,2026-12-01
+Configured,457570,,configured-forge-1.20.1-2.2.3.jar,5180900,client,ui,,,,,,,phase1,client-only: not tested yet,,available,KEEP,2026-12-01
+Better Ping Display,292038,,BetterPingDisplay-1.20.1-1.1.jar,4594106,client,ui,,,,,,,phase1,client-only: not tested yet,,available,KEEP,2026-12-01
+Overflowing Bars,852662,overflowing-bars,OverflowingBars-v8.0.1-1.20.1-Forge.jar,5763974,client,ui,,,,,MPL-2.0,,phase1,client-only: not tested yet,latest 1.20.1 Forge file 2024-09-28,available,KEEP,2026-12-01
+Neat,238372,neat,Neat-1.20.1-41-FORGE.jar,5838485,client,ui,,,,,CC-BY-NC-SA-3.0,,phase1,client-only: not tested yet,Mob HP bars + levels | latest 1.20.1 Forge file 2024-10-23,available,KEEP,2026-12-01
+Item Highlighter,521590,item-highlighter,Highlighter-1.20.1-forge-1.1.9.jar,4985588,client,ui,,,,,CC-BY-NC-ND-4.0,,phase1,client-only: not tested yet,latest 1.20.1 Forge file 2023-12-26,available,KEEP,2026-12-01
+Toast Control,271740,toast-control,ToastControl-1.20.1-8.0.3.jar,4711316,client,ui,,,,,ARR,,phase1,client-only: not tested yet,latest 1.20.1 Forge file 2026-06-19,available,KEEP,2026-12-01
+Sound Physics Remastered,535489,sound-physics-remastered,sound-physics-remastered-forge-1.20.1-1.5.1.jar,7032235,client,audio,,,,,GPL-3.0,,phase1,client-only: not tested yet,latest 1.20.1 Forge file 2025-09-25,available,KEEP,2026-12-01
+AmbientSounds,254284,ambientsounds,AmbientSounds_FORGE_v6.3.11_mc1.20.1.jar,9254806,client,audio,,,,,LGPL-3.0,,phase1,client-only: not tested yet,latest 1.20.1 Forge file 2026-10-19,available,KEEP,2026-12-01
+Presence Footsteps (Forge),433068,,PresenceFootsteps-1.20.1-1.9.1-beta.1.jar,5015286,client,audio,,,,,,,phase1,client-only: not tested yet,Forge port,available,KEEP,2026-12-01
+Medieval Music,396541,,MedievalMusic.zip,4680101,client,audio,,,,,,,phase1,client-only: not tested yet,,available,KEEP,2026-12-01
+Falling Leaves (Forge),463155,,fallingleaves-1.20.1-2.1.2.jar,6241090,client,audio,,,,,,,phase1,client-only: not tested yet,Forge port,available,KEEP,2026-12-01
+Particle Rain,421897,particle-rain,particlerain-4.0.4-1.20.1-forge.jar,9707381,client,audio,,,,,MIT,,phase1,client-only: not tested yet,latest 1.20.1 Forge file 2026-11-19,available,KEEP,2026-12-01
+Visuality: Reforged,704256,,visuality-forge-2.2.0.jar,8558855,client,audio,,,,,,,phase1,client-only: not tested yet,Forge port,available,KEEP,2026-12-01
 Dynamic Lights,,dynamic-lights,1.9+mod,,,audio,,,,,Custom,,,N,Check Embeddium compatibility | latest 1.20.1 Forge file 2025-10-01,available,TBD,2026-12-01
-Oculus,,oculus,1.20.1-1.8.0,,,audio,,,,,LGPL-3.0,,,N,latest 1.20.1 Forge file 2024-12-24,available,KEEP,2026-12-01
+Oculus,581495,oculus,oculus-mc1.20.1-1.8.0.jar,6020952,client,audio,,,,,LGPL-3.0,,phase1,client-only: not tested yet,latest 1.20.1 Forge file 2024-12-24,available,KEEP,2026-12-01
 Complementary Reimagined,,complementary-reimagined,,,,audio,,,,,,,,N,Shader pack; version-independent; ref only,available (shader),KEEP,2026-12-01
-Entity Model Features,,entity-model-features,3.3.15-forge-1.20.1,,,audio,,,,,LGPL-3.0,,,N,latest 1.20.1 Forge file 2026-11-29,available,KEEP,2026-12-01
-Entity Texture Features,,entitytexturefeatures,7.2.8-forge-1.20.1,,,audio,,,,,LGPL-3.0,,,N,latest 1.20.1 Forge file 2026-11-29,available,KEEP,2026-12-01
-Embeddium,,embeddium,0.3.31+mc1.20.1,,,perf,,,,,LGPL-3.0,,,N,Renderer | latest 1.20.1 Forge file 2024-08-31,available,KEEP,2026-12-01
+Entity Model Features,844662,entity-model-features,entity_model_features-3.3.15-1.20.1-forge.jar,9921703,client,audio,,,,,LGPL-3.0,,phase1,client-only: not tested yet,latest 1.20.1 Forge file 2026-11-29,available,KEEP,2026-12-01
+Entity Texture Features,568563,entitytexturefeatures,entity_texture_features-7.2.8-1.20.1-forge.jar,9883828,client,audio,,,,,LGPL-3.0,,phase1,client-only: not tested yet,latest 1.20.1 Forge file 2026-11-29,available,KEEP,2026-12-01
+Embeddium,908741,embeddium,embeddium-0.3.31+mc1.20.1.jar,5681725,client,perf,,,,,LGPL-3.0,,phase1,client-only: not tested yet,Renderer | latest 1.20.1 Forge file 2024-08-31,available,KEEP,2026-12-01
 Rubidium,,rubidium,,,,perf,,,,,,,,N,Replaced by Embeddium,replaced,CUT,2026-12-01
-Embeddium (Rubidium) Extra,rubidium-extra,,,,,perf,,,,,,,,N,,available,KEEP,2026-12-01
-ModernFix,,modernfix,5.28.9+mc1.20.1,,,perf,,,,,LGPL-3.0,,,N,latest 1.20.1 Forge file 2026-11-28,available,KEEP,2026-12-01
-FerriteCore,,ferrite-core,6.0.1,,,perf,,,,,MIT,,,N,latest 1.20.1 Forge file 2023-10-22,available,KEEP,2026-12-01
-ImmediatelyFast,,immediatelyfast,1.5.5,,,perf,,,,,LGPL-3.0,,,N,latest 1.20.1 Forge file 2026-06-30,available,KEEP,2026-12-01
-Entity Culling,,entityculling,1.12.2,,,perf,,,,,Custom,,,N,latest 1.20.1 Forge file 2026-11-22,available,KEEP,2026-12-01
-Canary,,canary,mc1.20.1-0.3.3,,,perf,,,,,LGPL-3.0,,,N,latest 1.20.1 Forge file 2024-02-08,available,KEEP,2026-12-01
-Saturn,,saturn,mc1.20.1-0.1.3,,,perf,,,,,LGPL-3.0,,,N,latest 1.20.1 Forge file 2024-02-09,available,KEEP,2026-12-01
+Embeddium (Rubidium) Extra,654373,,rubidium-extra-0.5.4.4+mc1.20.1-build.131.jar,6101745,client,perf,,,,,,,phase1,client-only: not tested yet,,available,KEEP,2026-12-01
+ModernFix,790626,modernfix,modernfix-forge-5.28.9-mc1.20.1.jar,9861334,both,perf,,,,,LGPL-3.0,,phase1,server 2026-12-01,latest 1.20.1 Forge file 2026-11-28,available,KEEP,2026-12-01
+FerriteCore,429235,ferrite-core,ferritecore-6.0.1-forge.jar,4810975,both,perf,,,,,MIT,,phase1,server 2026-12-01,latest 1.20.1 Forge file 2023-10-22,available,KEEP,2026-12-01
+ImmediatelyFast,686911,immediatelyfast,ImmediatelyFast-Forge-1.5.5+1.20.4.jar,8348481,client,perf,,,,,LGPL-3.0,,phase1,client-only: not tested yet,latest 1.20.1 Forge file 2026-06-30,available,KEEP,2026-12-01
+Entity Culling,448233,entityculling,entityculling-forge-1.12.2-mc1.20.1.jar,9752253,client,perf,,,,,Custom,,phase1,client-only: not tested yet,latest 1.20.1 Forge file 2026-11-22,available,KEEP,2026-12-01
+Canary,665658,canary,canary-mc1.20.1-0.3.3.jar,5089991,both,perf,,,,,LGPL-3.0,,phase1,server 2026-12-01,latest 1.20.1 Forge file 2024-02-08,available,KEEP,2026-12-01
+Saturn,670986,saturn,saturn-mc1.20.1-0.1.3.jar,5093785,both,perf,,,,,LGPL-3.0,,phase1,server 2026-12-01,latest 1.20.1 Forge file 2024-02-09,available,KEEP,2026-12-01
 Noisium,,noisium-unofficial-forge-port,,,,perf,,,,,,,,N,Forge port stops at 1.19.2,not ported,CUT,2026-12-01
 Radon,,radon,,,,perf,,,,,,,,N,Stops at 1.19.4; Embeddium covers it,not ported,CUT,2026-12-01
 Starlight (Forge),starlight-forge,,,,,perf,,,,,,,,N,1.20 vanilla light engine rewrite makes it unnecessary,available (obsolete),CUT,2026-12-01
-AI Improvements,,ai-improvements,0.5.2,,,perf,,,,,ARR,,,N,latest 1.20.1 Forge file 2023-06-10,available,KEEP,2026-12-01
-Let Me Despawn,,lmd,1.26.11.1,,,perf,,,,,LGPL-3.0,,,N,latest 1.20.1 Forge file 2026-11-03,available,KEEP,2026-12-01
-Fast Async World Save,fast-async-world-save-forge-fabric,,,,,perf,,,,,,,,N,,available,KEEP,2026-12-01
-Smooth Boot (Reloaded),,smooth-boot-reloaded,mc1.20.1-0.0.4,,,perf,,,,,MIT,,,N,latest 1.20.1 Forge file 2024-01-08,available,KEEP,2026-12-01
-Memory Leak Fix,,memoryleakfix,v1.1.5,,,perf,,,,,LGPL-2.1,,,N,latest 1.20.1 Forge file 2024-01-06,available,KEEP,2026-12-01
-BadOptimizations,,badoptimizations,3.0.1,,,perf,,,,,ISC,,,N,latest 1.20.1 Forge file 2026-11-28,available,KEEP,2026-12-01
-Packet Fixer,,packet-fixer,3.3.2,,,perf,,,,,MIT,,,N,latest 1.20.1 Forge file 2026-04-04,available,KEEP,2026-12-01
-Connectivity,connectivity,,,,,perf,,,,,,,,N,,available,KEEP,2026-12-01
-Chunky,,chunky,1.3.146,,,perf,,,,,GPL-3.0,,,N,Pregen for hosts | latest 1.20.1 Forge file 2024-05-06,available,KEEP,2026-12-01
-spark,,spark,1.10.53-forge,,,perf,,,,,GPL-3.0,,,N,latest 1.20.1 Forge file 2023-09-05,available,KEEP,2026-12-01
-Crash Assistant,,crash-assistant,1.11.12,,,perf,,,,,Custom,,,N,latest 1.20.1 Forge file 2026-08-13,available,KEEP,2026-12-01
+AI Improvements,233019,ai-improvements,AI-Improvements-1.20-0.5.2.jar,4578262,both,perf,,,,,ARR,,phase1,server 2026-12-01,latest 1.20.1 Forge file 2023-06-10,available,KEEP,2026-12-01
+Let Me Despawn,663477,lmd,letmedespawn-forge-1.20.1-1.26.11.1.jar,9415973,both,perf,,,,,LGPL-3.0,,phase1,server 2026-12-01,latest 1.20.1 Forge file 2026-11-03,available,KEEP,2026-12-01
+Fast Async World Save,951499,,fastasyncworldsave-1.20.1-2.6.jar,6935203,both,perf,,,,,,,phase1,server 2026-12-01,,available,KEEP,2026-12-01
+Smooth Boot (Reloaded),633412,smooth-boot-reloaded,smoothboot(reloaded)-mc1.20.1-0.0.4.jar,5016280,both,perf,,,,,MIT,,phase1,server 2026-12-01,latest 1.20.1 Forge file 2024-01-08,available,KEEP,2026-12-01
+AllTheLeaks (Memory Leak Fix),1091339,memoryleakfix,alltheleaks-1.1.6-1.20.1-forge.jar,9640602,both,perf,,,,,,,phase1,server 2026-12-01,Replaces fxmorin Memory Leak Fix (left CurseForge in v1.1.0). latest 1.20.1 Forge file 2024-01-06,available,KEEP,2026-12-01
+BadOptimizations,949555,badoptimizations,BadOptimizations-3.0.1-1.20.1.jar,9858836,client,perf,,,,,ISC,,phase1,client-only: not tested yet,latest 1.20.1 Forge file 2026-11-28,available,KEEP,2026-12-01
+Packet Fixer,689467,packet-fixer,packetfixer-3.3.2-1.18-1.20.4-merged.jar,7872374,both,perf,,,,,MIT,,phase1,server 2026-12-01,latest 1.20.1 Forge file 2026-04-04,available,KEEP,2026-12-01
+Connectivity,470193,,connectivity-1.20.1-7.7.jar,8957366,both,perf,,,,,,,phase1,server 2026-12-01,,available,KEEP,2026-12-01
+Chunky,485681,chunky,Chunky-1.3.146.jar,5320028,both,perf,,,,,GPL-3.0,,phase1,server 2026-12-01,Pregen for hosts | latest 1.20.1 Forge file 2024-05-06,available,KEEP,2026-12-01
+spark,361579,spark,spark-1.10.53-forge.jar,4738952,both,perf,,,,,GPL-3.0,,phase1,server 2026-12-01,latest 1.20.1 Forge file 2023-09-05,available,KEEP,2026-12-01
+Crash Assistant,1154099,crash-assistant,CrashAssistant-forge-1.19-1.20.1-1.11.12.jar,8636649,client,perf,,,,,Custom,,phase1,client-only: not tested yet,latest 1.20.1 Forge file 2026-08-13,available,KEEP,2026-12-01
 ServerCore,,servercore,1.5.2+1.20.1,,,perf,,,,,MIT,,,N,Server pack only; verify Forge build | latest 1.20.1 Forge file 2024-11-22,available,TBD,2026-12-01
-Chunk Sending,chunk-sending-forge-fabric,,,,,perf,,,,,,,,N,,available,KEEP,2026-12-01
-Too Fast,,too-fast,0.4.3.5,,,perf,,,,,ARR,,,N,latest 1.20.1 Forge file 2024-05-25,available,KEEP,2026-12-01
-KubeJS,,kubejs,2001.6.5-build.26+forge,,,script,,,,,LGPL-3.0,,,N,latest 1.20.1 Forge file 2026-05-01,available,KEEP,2026-12-01
-Rhino,,rhino,2001.2.3-build.10+forge,,,script,,,,,MPL-2.0,,,N,latest 1.20.1 Forge file 2025-02-12,available,LIB,2026-12-01
-LootJS,,lootjs,1.20.1-2.13.1+forge,,,script,,,,,LGPL-3.0,,,N,latest 1.20.1 Forge file 2026-01-30,available,KEEP,2026-12-01
+Chunk Sending,831663,,chunksending-1.20.1-4.1.jar,9051333,both,perf,,,,,,,phase1,server 2026-12-01,,available,KEEP,2026-12-01
+Too Fast,550678,too-fast,toofast-1.20-0.4.3.5.jar,4627738,both,perf,,,,,ARR,,phase1,server 2026-12-01,latest 1.20.1 Forge file 2024-05-25,available,KEEP,2026-12-01
+KubeJS,238086,kubejs,kubejs-forge-2001.6.5-build.26.jar,8020595,both,script,,,,,LGPL-3.0,,phase1,server 2026-12-01,latest 1.20.1 Forge file 2026-05-01,available,KEEP,2026-12-01
+Rhino,416294,rhino,rhino-forge-2001.2.3-build.10.jar,6186971,both,script,,,,,MPL-2.0,,phase1,server 2026-12-01,latest 1.20.1 Forge file 2025-02-12,available,LIB,2026-12-01
+LootJS,570630,lootjs,lootjs-forge-1.20.1-2.13.1.jar,7551186,both,script,,,,,LGPL-3.0,,phase1,server 2026-12-01,latest 1.20.1 Forge file 2026-01-30,available,KEEP,2026-12-01
 ProbeJS,,probejs,7.0.0,,,script,,,,,LGPL-2.1,,,N,"Dev only, not shipped | latest 1.20.1 Forge file 2024-06-18",available,DEV,2026-12-01
 CraftTweaker,,crafttweaker,14.0.60,,,script,,,,,MIT,,,N,Only if a mod requires it | latest 1.20.1 Forge file 2026-03-17,available,TBD,2026-12-01
-Almost Unified,,almostunified,1.20.1-0.11.0+forge,,,script,,,,,ARR,,,N,latest 1.20.1 Forge file 2026-01-07,available,KEEP,2026-12-01
-Paxi,,paxi,1.20-Forge-4.0,,,script,,,,,LGPL-3.0,,,N,latest 1.20.1 Forge file 2023-09-12,available,KEEP,2026-12-01
-FTB Quests,ftb-quests-forge,,,,,script,,,,,,,,N,,available,KEEP,2026-12-01
-FTB Library,ftb-library-forge,,,,,script,,,,,,,,N,,available,LIB,2026-12-01
-Essential,,essential,1.5.2,,,mp,,,,,ARR,,,N,Verify modpack inclusion terms (spec §14) | latest 1.20.1 Forge file 2026-11-02,available,TBD,2026-12-01
+Almost Unified,633823,almostunified,almostunified-forge-1.20.1-0.11.0.jar,7430993,both,script,,,,,ARR,,phase1,server 2026-12-01,latest 1.20.1 Forge file 2026-01-07,available,KEEP,2026-12-01
+Paxi,515708,paxi,Paxi-1.20-Forge-4.0.jar,4749994,both,script,,,,,LGPL-3.0,,phase1,server 2026-12-01,latest 1.20.1 Forge file 2023-09-12,available,KEEP,2026-12-01
+FTB Quests,289412,,ftb-quests-forge-2001.4.22.jar,8078538,both,script,,,,,,,phase1,server 2026-12-01,,available,KEEP,2026-12-01
+FTB Library,404465,,ftb-library-forge-2001.2.13.jar,8226927,both,script,,,,,,,phase1,server 2026-12-01,,available,LIB,2026-12-01
+Essential,546670,essential,Essential_1-5-2_forge_1-20-1.jar,9408319,client,mp,,,,,ARR,,phase1,client-only: not tested yet,Verify modpack inclusion terms (spec §14) | latest 1.20.1 Forge file 2026-11-02,available,TBD,2026-12-01
 Simple Voice Chat,,simple-voice-chat,forge-1.20.1-2.6.27,,,mp,,,,,ARR,,,N,Check over Essential P2P | latest 1.20.1 Forge file 2026-10-28,available,TBD,2026-12-01
-GeckoLib,,geckolib,4.8.6,,,lib,,,,,MIT,,,N,latest 1.20.1 Forge file 2026-11-27,available,LIB,2026-12-01
-Architectury API,,architectury-api,9.2.14+forge,,,lib,,,,,LGPL-3.0,,,N,latest 1.20.1 Forge file 2024-02-26,available,LIB,2026-12-01
-Balm,,balm,7.3.44+forge-1.20.1,,,lib,,,,,ARR,,,N,latest 1.20.1 Forge file 2026-09-25,available,LIB,2026-12-01
-Citadel,,citadel,2.6.3,,,lib,,,,,LGPL-3.0,,,N,latest 1.20.1 Forge file 2026-01-17,available,LIB,2026-12-01
-Moonlight Lib,,moonlight,1.20-2.16.39-forge,,,lib,,,,,Custom,,,N,latest 1.20.1 Forge file 2026-11-07,available,LIB,2026-12-01
-Cloth Config API,,cloth-config,11.1.136+forge,,,lib,,,,,LGPL-3.0,,,N,latest 1.20.1 Forge file 2024-09-16,available,LIB,2026-12-01
-Collective,,collective,1.20.1-8.88,,,lib,,,,,ARR,,,N,latest 1.20.1 Forge file 2026-11-22,available,LIB,2026-12-01
+GeckoLib,388172,geckolib,geckolib-forge-1.20.1-4.8.6.jar,9842853,both,lib,,,,,MIT,,phase1,server 2026-12-01,latest 1.20.1 Forge file 2026-11-27,available,LIB,2026-12-01
+Architectury API,419699,architectury-api,architectury-9.2.14-forge.jar,5137938,both,lib,,,,,LGPL-3.0,,phase1,server 2026-12-01,latest 1.20.1 Forge file 2024-02-26,available,LIB,2026-12-01
+Balm,531761,balm,balm-forge-1.20.1-7.3.44.jar,8969708,both,lib,,,,,ARR,,phase1,server 2026-12-01,latest 1.20.1 Forge file 2026-09-25,available,LIB,2026-12-01
+Citadel,331936,citadel,citadel-2.6.3-1.20.1.jar,7476570,both,lib,,,,,LGPL-3.0,,phase1,server 2026-12-01,latest 1.20.1 Forge file 2026-01-17,available,LIB,2026-12-01
+Moonlight Lib,499980,moonlight,moonlight-1.20-2.16.39-forge.jar,9493250,both,lib,,,,,Custom,,phase1,server 2026-12-01,latest 1.20.1 Forge file 2026-11-07,available,LIB,2026-12-01
+Cloth Config API,348521,cloth-config,cloth-config-11.1.136-forge.jar,5729105,both,lib,,,,,LGPL-3.0,,phase1,server 2026-12-01,latest 1.20.1 Forge file 2024-09-16,available,LIB,2026-12-01
+Collective,342584,collective,collective-1.20.1-8.88.jar,9754850,both,lib,,,,,ARR,,phase1,server 2026-12-01,latest 1.20.1 Forge file 2026-11-22,available,LIB,2026-12-01
 Alex's Caves,alexs-caves,,,,,extra,,,,,,,,N,New candidate (not in spec); bright cave biomes; audit for dragon-like mobs,available,TBD,2026-12-01
 Ice and Fire,-,,,,,avoid,,,,,,,,N,Dragons,avoid,CUT,2026-12-01
 Dragon Mounts / Dragon Survival,,,,,,avoid,,,,,,,,N,Dragons,avoid,CUT,2026-12-01
+Almanac Lib,1115285,,almanac-forge-1.20.1-1.26.11.1.jar,9415971,both,lib,,Required dependency (added by packwiz),,,,,phase1,server 2026-12-01,,,LIB,2026-12-01
+Bookshelf,228525,,Bookshelf-Forge-1.20.1-20.2.15.jar,7612389,both,lib,,Required dependency (added by packwiz),,,,,phase1,server 2026-12-01,,,LIB,2026-12-01
+Caelus API,308989,,caelus-forge-3.2.0+1.20.1.jar,5281700,both,lib,,Required dependency (added by packwiz),,,,,phase1,server 2026-12-01,,,LIB,2026-12-01
+Common Network,806044,,common-networking-forge-1.0.6-1.20.1.jar,8357966,both,lib,,Required dependency (added by packwiz),,,,,phase1,server 2026-12-01,,,LIB,2026-12-01
+CreativeCore,257814,,CreativeCore_FORGE_v2.12.42_mc1.20.1.jar,9542632,both,lib,,Required dependency (added by packwiz),,,,,phase1,server 2026-12-01,,,LIB,2026-12-01
+Cupboard,326652,,cupboard-1.20.1-4.2.jar,8889041,both,lib,,Required dependency (added by packwiz),,,,,phase1,server 2026-12-01,,,LIB,2026-12-01
+Icarus,428151,,Icarus-Forge-2.13.2.jar,7898608,both,lib,,Required dependency (added by packwiz),,,,,phase1,server 2026-12-01,,,LIB,2026-12-01
+Iceberg [Neo/Forge],520110,,Iceberg-1.20.1-forge-1.1.25.jar,5838149,both,lib,,Required dependency (added by packwiz),,,,,phase1,server 2026-12-01,,,LIB,2026-12-01
+Iron's Lib,1492763,,irons_lib-1.20.1-2.4.0.jar,9687937,both,lib,,Required dependency (added by packwiz),,,,,phase1,server 2026-12-01,,,LIB,2026-12-01
+Kotlin for Forge,351264,,kotlinforforge-4.13.0-all.jar,9695363,both,lib,,Required dependency (added by packwiz),,,,,phase1,server 2026-12-01,,,LIB,2026-12-01
+MezzConfig,1689768,,mezz_config-1.20.1-forge-0.7.1.jar,9527933,both,lib,,Required dependency (added by packwiz),,,,,phase1,server 2026-12-01,,,LIB,2026-12-01
+Pehkui,319596,,Pehkui-3.8.2+1.20.1-forge.jar,5393101,both,lib,,Required dependency (added by packwiz),,,,,phase1,server 2026-12-01,,,LIB,2026-12-01
+Placebo,283644,,Placebo-1.20.1-8.6.3.jar,6274231,both,lib,,Required dependency (added by packwiz),,,,,phase1,server 2026-12-01,,,LIB,2026-12-01
+Prism [Neo/Forge],638111,,Prism-1.20.1-forge-1.0.5.jar,4650325,both,lib,,Required dependency (added by packwiz),,,,,phase1,server 2026-12-01,,,LIB,2026-12-01
+Puzzles Lib,495476,,PuzzlesLib-v8.1.36-1.20.1-Forge.jar,9130247,both,lib,,Required dependency (added by packwiz),,,,,phase1,server 2026-12-01,,,LIB,2026-12-01
+Resourceful Config,714059,,resourcefulconfig-forge-1.20.1-2.1.3.jar,6231176,both,lib,,Required dependency (added by packwiz),,,,,phase1,server 2026-12-01,,,LIB,2026-12-01
+Sophisticated Core,618298,,sophisticatedcore-1.20.1-1.5.42.2509.jar,9893429,both,lib,,Required dependency (added by packwiz),,,,,phase1,server 2026-12-01,,,LIB,2026-12-01
+YUNG's API (Forge/NeoForge),421850,,YungsApi-1.20-Forge-4.0.6.jar,5769971,both,lib,,Required dependency (added by packwiz),,,,,phase1,server 2026-12-01,,,LIB,2026-12-01
+libIPN,679177,,libIPN-forge-1.20-4.0.2.jar,5208511,both,lib,,Required dependency (added by packwiz),,,,,phase1,server 2026-12-01,,,LIB,2026-12-01

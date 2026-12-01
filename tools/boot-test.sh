@@ -67,8 +67,13 @@ for _ in $(seq 30); do curl -fs "http://localhost:$PORT/pack.toml" >/dev/null &&
 [ -f packwiz-installer-bootstrap.jar ] || curl -fsSL -o packwiz-installer-bootstrap.jar \
   "https://github.com/packwiz/packwiz-installer-bootstrap/releases/download/$INSTALLER_VER/packwiz-installer-bootstrap.jar" \
   || die "cannot download packwiz-installer-bootstrap"
+# Fetch packwiz-installer directly: the bootstrap's self-update calls api.github.com,
+# which is rate-limited or blocked in some CI/cloud networks.
+[ -f packwiz-installer.jar ] || curl -fsSL -o packwiz-installer.jar \
+  "https://github.com/packwiz/packwiz-installer/releases/latest/download/packwiz-installer.jar" \
+  || die "cannot download packwiz-installer"
 log "installing server-side mods"
-"$JAVA" -jar packwiz-installer-bootstrap.jar -g -s server "http://localhost:$PORT/pack.toml" > "$OUT/packwiz-install.log" 2>&1 \
+"$JAVA" -jar packwiz-installer-bootstrap.jar --bootstrap-no-update -g -s server "http://localhost:$PORT/pack.toml" > "$OUT/packwiz-install.log" 2>&1 \
   || { log "packwiz-installer failed; manual downloads needed? see tools/out/packwiz-install.log"; grep -i -A40 'manual' "$OUT/packwiz-install.log" | head -60; exit 1; }
 [ -d "$ROOT/tools/manual-mods" ] && cp -n "$ROOT/tools/manual-mods/"*.jar mods/ 2>/dev/null
 log "mods installed: $(ls mods/*.jar 2>/dev/null | wc -l)"

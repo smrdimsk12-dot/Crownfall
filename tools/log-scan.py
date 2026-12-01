@@ -28,7 +28,7 @@ LINE = re.compile(
 )
 
 HARD_FAILURES = [
-    ("mixin failure", re.compile(r"Mixin apply (?:for mod \S+ )?failed|MixinApplyError|InvalidMixinException|"
+    ("mixin failure", re.compile(r"Mixin apply (?:for mod \S+ )?failed|MixinApplyError|MixinTransformerError|ClassMetadataNotFoundException|InvalidMixinException|"
                                  r"Mixin transformation of \S+ failed|Critical injection failure", re.I)),
     ("missing dependency", re.compile(r"Missing or unsupported mandatory dependencies|"
                                       r"requires \S+ .*which is missing|ModResolutionException", re.I)),
