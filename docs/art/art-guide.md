@@ -1,0 +1,231 @@
+# Crownfall Art Guide (global rules)
+
+> Status: v1.0, 2026-12-01. Applies to every model, texture and animation made for Crownfall.
+> Read this once fully before your first asset. The asset specs in `specs/` only list what is *different* for that asset.
+> Source of truth for style: `docs/design-bible.md` §3 (art direction) and §6 (content rules).
+
+---
+
+## 1. The look in one paragraph
+
+Crownfall is **bright, heroic and readable**. Think a classic storybook adventure in Minecraft's own pixel style: blue skies, warm sunlight, saturated (not neon) colours, clean blocky shapes. Every mob and boss must be **recognisable from 20 blocks away by its silhouette alone**. Darkness is a mood, never a wall: even undead things glow in colour. No gore, no blood splatter, no torture imagery.
+
+Three questions to ask about every asset:
+
+1. **Heroic?** Does it look like something from an adventure, not a horror game?
+2. **Readable?** Can you tell what it is and what it is about to do from far away?
+3. **Fits its tier?** Does its colour and material say which tier it belongs to (see §3)?
+
+## 2. Hard rules (break these and the asset is sent back)
+
+1. **No dragons.** No dragons, wyverns, drakes or anything dragon-like: no dragon heads on helmets, no dragon-scale armor, no wings on reptiles, no dragon motifs on shields or banners. The only dragon in the pack is vanilla's Ender Dragon, which we don't touch.
+2. **Original only.** Never copy, trace or recolour art from another mod, modpack, game or artist. Using an AI image or Tripo3D model **as a concept** is fine; pasting AI pixels into a texture is not.
+3. **Cubes only.** Minecraft models are made of boxes (cubes). No triangles, no imported meshes (`.obj`, `.fbx`, `.glb` from Tripo3D or anywhere else).
+4. **One pixel density everywhere: 16 texture pixels per block** (1 texture pixel = 1 Blockbench unit). Never scale a texture to make it fit.
+5. **Names are lowercase `snake_case`** for files, bones and animations. No spaces, no capitals, no dashes.
+6. **Medieval fantasy only.** No guns, no modern tech, no sci-fi, no copyrighted characters.
+
+## 3. Colour
+
+### 3.1 Tier palette (from the design bible)
+
+Every piece of gear and every enemy belongs to a tier. Its main colours come from that tier's row.
+
+| Tier | Material | Primary | Accent | Feel |
+|---|---|---|---|---|
+| T1 Squire | Squire's Steel | Dull grey `#8A8D91` | Leather brown `#7A5232` | Humble, practical |
+| T2 Knight | Knightsteel | Polished steel `#C9CED6` | Heraldic blue `#2F5DA8` | Proud, knightly |
+| T3 Templar | Wildwood-Bound / Twilight Silver | Moss green `#4E8A3E` | Silver `#D8E3E8` | Ancient, natural |
+| T4 Champion | Emberforged Steel | Dark steel `#3C3A3A` | Ember orange `#FF7A1A` (glow) | Heat, power |
+| T5 Paladin | Sunforged Gold / Skyglass | Gold `#E9B949` | Sky cyan `#7FD8F2` | Radiant, holy |
+| T6 Warlord | Abyssal Iron | Deep iron `#2A2E3A` | Crypt-teal `#3FE0C5` (glow) | Grave, eerie but colourful |
+| T7 Crownbearer | Crownsteel | Royal purple `#5A2E8A` | Crown gold `#F2C94C` | Regal |
+| T8 Legend | Eternium | Pale white-gold `#F5EBD0` | Prismatic shimmer | Legendary |
+
+Rule of thumb: **a T1 thing never uses T5 gold or T7 purple.** If a bandit has a "gold" chain, paint it brass.
+
+### 3.2 Colour ramps (shades of one colour)
+
+Each material is painted with a **ramp of 5 shades**: darkest shadow → shadow → base → light → highlight. Use these ramps for the first three assets; new ramps get added here.
+
+| Ramp | 1 darkest | 2 shadow | 3 base | 4 light | 5 highlight |
+|---|---|---|---|---|---|
+| Squire steel | `#3F4247` | `#5E6268` | `#8A8D91` | `#B3B6BA` | `#D9DBDD` |
+| Leather | `#3B2516` | `#5A3A22` | `#7A5232` | `#9C6C44` | `#BE8C5E` |
+| Linen / gambeson | `#6E5F45` | `#9A8862` | `#C8B68A` | `#E0D2AA` | `#F2E8CC` |
+| Brass | `#6B4A1E` | `#96692B` | `#B88A3E` | `#D8AE5A` | `#F0D27E` |
+| Rust | `#4A2412` | `#6B3519` | `#8A4A24` | `#A9633A` | `#C98556` |
+| Bandit red (faction colour) | `#4A1414` | `#7A1F1F` | `#A8322A` | `#C9503E` | `#E07A5E` |
+| Hood green | `#26331C` | `#3B4D2A` | `#566B3A` | `#73884E` | `#95A86A` |
+| Rogue cloth | `#1E1E26` | `#2E2E3A` | `#444455` | `#5E5E72` | `#7C7C90` |
+| Fur | `#3A2F26` | `#53443A` | `#6B5A4A` | `#8A7764` | `#AA9682` |
+| Faded crown blue | `#1F2E4A` | `#2E4470` | `#4A6A99` | `#6B8AB8` | `#94AFD4` |
+| Skin A | `#8C5A3C` | `#B97C55` | `#E0A57A` | `#F0C29A` | `#F8DCBC` |
+| Skin B | `#5E3A22` | `#83532F` | `#A8703F` | `#C48D58` | `#DCAA78` |
+| Skin C | `#3A2318` | `#553324` | `#704632` | `#8C5E44` | `#A87A5C` |
+| Hair grey (Bandit Lord) | `#4F4B47` | `#6E6964` | `#8F8A84` | `#B0ABA5` | `#CFCAC4` |
+
+Use all three skin ramps across the bandit textures so the bandits are a mixed crowd.
+
+### 3.3 Shading rules
+
+1. **Light comes from the top-left-front.** Top faces are lightest, the bottom faces darkest, the left side lighter than the right.
+2. **Use the ramp, not the brush.** Every pixel is one of the ramp colours. No soft brushes, no gradients, no blur, no noise filters, no "dodge/burn" tools.
+3. **No pure black `#000000` and no pure white `#FFFFFF`.** The darkest shade is ramp 1, the brightest is ramp 5.
+4. **Edges:** where two materials meet (cloth against steel), put ramp-1 pixels on the darker material's edge so the shapes separate. Don't draw a black outline around the whole thing.
+5. **Detail at 16 px/block is chunky.** A rivet is 1 pixel. A strap is 1 to 2 pixels wide. If a detail needs half a pixel, it can't exist; leave it out.
+6. **Leave calm areas.** Not every pixel needs texture. Big flat steel plates read as "steel" with a highlight line and a shadow line, not with noise.
+7. **Glow** (T4+ only, not needed for the first three assets): glowing parts go in a separate `_glow.png` with the same layout. Ignore for now.
+
+## 4. Textures
+
+| Thing | Size | Notes |
+|---|---|---|
+| Items (icons in the inventory) | **16×16** | Like vanilla icons. Transparent background. |
+| Blocks | **16×16** per face | Not needed for the first three assets. |
+| Vanilla-style armor | **64×32** per layer (two layers) | Fixed vanilla layout; see the Squire's Steel spec. |
+| Normal mobs (human-sized) | **64×64 to 128×128** | Whatever Blockbench's template generator picks; see §6.4. |
+| Bosses | **128×128** (up to **256×256** for giants) | Same rule: 1 pixel per unit. |
+
+All textures are **PNG, RGBA** (with transparency), sizes are **powers of two** (16, 32, 64, 128, 256). Transparent pixels are fully transparent (alpha 0), never half-transparent: Minecraft entity textures use cut-out transparency, so half-transparent pixels turn into ugly holes or solid blocks.
+
+## 5. Tools and setup
+
+### 5.1 What to install
+
+1. **Blockbench** (free): https://www.blockbench.net. Use the desktop app, not the web version, so plugins and saving work properly.
+2. **The GeckoLib plugin.** In Blockbench: *File → Plugins → Available*, search **GeckoLib**, install **GeckoLib Models & Animations** (older Blockbench versions call it *GeckoLib Animation Utils*). Restart Blockbench.
+3. **A pixel art editor** (optional; Blockbench can paint too): **LibreSprite** (free) or **Aseprite** (paid).
+
+### 5.2 Blockbench settings (do once)
+
+- *File → Preferences → Settings → Snapping*: keep **grid snapping on** and **move/resize snapping at 1** (whole pixels). Use 0.5 only for pivots that need it.
+- *Animation timeline*: set the **snapping to 20 frames per second** (the timeline's settings button, "Snapping": 20). Minecraft runs at 20 ticks per second, so every keyframe lands on a tick.
+
+### 5.3 Using AI concept tools (image generators and Tripo3D)
+
+AI is a **sketchbook**, not a factory. Each spec has a concept prompt. The workflow:
+
+1. Paste the spec's prompt into an image generator (or Tripo3D's text-to-3D). Make 4 to 8 versions.
+2. Pick the one that best matches the spec. Change the prompt and repeat if none fit. **The spec wins over the AI**: if the AI adds a dragon on a shield or a modern belt, ignore it.
+3. With **Tripo3D**, rotate the 3D result and take **screenshots from the front, side and back**. These are reference images. **Never import the Tripo3D mesh** into Blockbench or the game: it is made of triangles, and auto-voxelised meshes look bad and break the 1 px rule.
+4. In Blockbench, load the screenshots as **reference images** (*View → Reference Images*, or drag the image into the viewport and choose "Reference Image") and build cubes over them by hand.
+5. Save the chosen concept images in the repo under `art/concepts/<asset_name>/` so the team remembers the target look.
+
+## 6. Models (Blockbench + GeckoLib)
+
+### 6.1 Starting a model
+
+1. *File → New → **GeckoLib Animated Model***.
+2. In the dialog: **Model Type: Entity**. **Model Identifier**: the asset's name, e.g. `bandit_lord`. **Box UV: on**. Texture width/height: leave the default; you set it at the end (§6.4).
+3. Save the project right away as `art/blockbench/<asset_name>.bbmodel`. Save often. The `.bbmodel` is the **master file**; everything else is exported from it.
+
+### 6.2 Orientation and scale
+
+- **1 Blockbench unit = 1 pixel = 1/16 of a block.** A player is 32 units tall (2 blocks).
+- **Feet stand on Y = 0**, the model is **centred on X = 0 and Z = 0**.
+- **The model faces north** (the "N" side of Blockbench's compass, the side you see in the default front view). If the model shows up backwards in game, the whole model was built facing the wrong way.
+- **Left and right are the character's own.** `right_arm` is the arm the character holds its weapon in. When the model faces you, its right arm is on *your* left.
+
+### 6.3 Cubes
+
+- **Whole numbers only** for size and position (Box UV needs this). Sizes like 4×12×4 are fine; 4.5×12×4 is not.
+- To make a layer that sits just outside another (a hood over a head, a jerkin over a body), use the cube's **Inflate** value (0.25, 0.5, 0.75, 1.0). Inflate grows the cube without changing its texture size, so the pixel density stays right.
+- **Cube rotation:** only on cubes that never move on their own, and only in steps of **22.5°** (0, ±22.5, ±45). If something needs to swing, give it its own bone and rotate the bone.
+- **Mirror UV** for left/right pairs: build the right arm, duplicate it, move it, tick **Mirror UV** on the copy. A duplicate keeps the same UV offset, so both sides share one painted area and you paint it once. The specs say which parts share; parts that must look different (e.g. one arm has a buckler strap) get their own UV offset.
+- **Cube budgets:** human-sized mob **≤ 70 cubes**, boss **≤ 150 cubes**. More cubes cost frame rate in big fights.
+- **Name cubes** after what they are (`blade`, `grip`, `hood_tip`). Bones matter more (§6.5), but named cubes make the model easy to fix later.
+
+### 6.4 Texture creation (Box UV template)
+
+Make the texture **after** the model's cubes are final (changing cubes later moves the UV layout).
+
+1. *Textures panel → Create Texture* (the "+" button).
+2. Name: the texture file name from the spec (e.g. `bandit_lord`). **Template: on**. **Resolution: 16** (pixels per block). Leave "Compress" off for your first models, it makes the layout harder to read.
+3. Blockbench packs every cube's faces into the texture and picks the size. **Check it's a power of two** (64, 128, 256). If it's not (e.g. 96), set it to the next power of two in *Texture → Properties*, **without** resizing the image content.
+4. Paint in Blockbench's **Paint** tab or export the PNG and paint it in LibreSprite/Aseprite, then reload it in Blockbench (it updates live if you use *Texture → Open in external editor*).
+
+### 6.5 Bones
+
+Bones are the "groups" in Blockbench's outliner. Animation moves bones, never single cubes.
+
+1. **Every model has a `root` bone** with its pivot at **0, 0, 0**. Everything else goes inside `root`. No cube sits directly in `root`.
+2. **Names are fixed by the spec.** The code looks bones up by name: `head` (turns to look at the player), `right_arm`, `left_arm`, `right_leg`, `left_leg`, and any bone the spec lists for weapons or items. Misspell `head` and the mob will stare straight ahead forever.
+3. **The pivot is the joint.** Put each bone's pivot where the real joint is: neck for `head`, top of the shoulder for arms, top of the thigh for legs, the hand's grip for a weapon. Wrong pivots are the number one beginner bug: the arm swings around its elbow or the head rolls off its neck.
+4. **Parent bones to what they ride on.** A helmet is a child of `head`; a sword is a child of the hand it's held in; a quiver is a child of the torso. Then they move along for free.
+5. **Bones that the code shows or hides** (variant gear, weapons) are listed in each spec. Put their cubes in their own bone so the code can toggle them.
+
+### 6.6 Animations
+
+All animations are made in Blockbench's **Animate** tab and saved in one animation file per model.
+
+| Rule | Detail |
+|---|---|
+| **Names** | `animation.<model>.<name>`, e.g. `animation.bandit_lord.attack_cleave`. The `<name>` part comes from the spec. |
+| **Length** | Set exactly as in the spec (right-click the animation → Properties → Length). Times are in seconds; 1 tick = 0.05 s. |
+| **Tick grid** | Every keyframe sits on the 20 fps grid (multiples of 0.05 s). Lengths and hit times in the specs are always exact; if a spec ever gives an in-between pose off the grid, snap that pose to the nearest tick. |
+| **Loop mode** | Set in the animation's properties: **Loop** (idle, walk), **Play once** (attacks, hurt), **Hold on last frame** (death, bow draw). The spec says which. |
+| **Seamless loops** | In a looping animation, the **last keyframe equals the first** (copy and paste it). Otherwise it pops every loop. |
+| **In place** | Walk and run animations **don't move `root` forward**. The game moves the mob; the animation only moves its limbs. Same for attacks: no big `root` slides. Small `root` bobs (up/down 0.5 to 1 px) are fine. |
+| **Interpolation** | **Smooth** (Catmull-Rom) for idle, walk and cloth. **Linear** for the strike of an attack so it snaps. |
+| **Telegraphs** | Every attack has three parts: **wind-up** (slow, big, readable: the warning), **strike** (fast: 0.1 to 0.2 s), **recovery** (the punish window). Boss wind-ups at T1 are **at least 0.6 s**. Never make a strike without a wind-up. |
+| **Hit time** | Each attack in a spec has a **hit time**. That is the moment the code deals damage. The weapon must be in the middle of its swing at exactly that time. Don't change it without updating the spec. |
+| **`head` in idle/walk** | Keep `head` rotation small (±10°) in idle and walk: the code also turns the head to look at the player and big animated head turns fight with that. |
+| **Sounds** (optional) | You may add *sound keyframes* in the Animate tab's effects track using the names in the spec (e.g. `crownfall:entity.bandit.swing`). If you skip them, the coder adds the sounds in code. |
+| **Angles** | Specs describe rotations in words and degrees ("swing forward 70°"). Blockbench shows signed numbers; whichever sign moves the limb the described way is the right one. |
+
+### 6.7 Exporting from Blockbench
+
+Do this every time you hand over a version:
+
+1. **Model:** *File → Export → Export GeckoLib Model* → save as `<name>.geo.json`.
+2. **Animations:** in the **Animate** tab, *Animation → Export Animations* (or *File → Export → Export Animations*), tick all of them → save as `<name>.animation.json`.
+3. **Texture:** *Texture → Save As* → `<texture_name>.png`.
+4. **Project:** *File → Save Project* → `<name>.bbmodel`.
+
+## 7. Files and folders in the repo
+
+The mod code reads the exported files from fixed folders. All paths start at the repo root (`github.com/smrdimsk12-dot/Crownfall`).
+
+| What | Folder | File name |
+|---|---|---|
+| Blockbench project (master) | `art/blockbench/` | `<name>.bbmodel` |
+| Concept images | `art/concepts/<name>/` | anything, e.g. `front.png` |
+| GeckoLib model | `custom-mod/src/main/resources/assets/crownfall/geo/` | `<name>.geo.json` |
+| GeckoLib animations | `custom-mod/src/main/resources/assets/crownfall/animations/` | `<name>.animation.json` |
+| Entity textures | `custom-mod/src/main/resources/assets/crownfall/textures/entity/` | `<texture_name>.png` |
+| Armor layers | `custom-mod/src/main/resources/assets/crownfall/textures/models/armor/` | `<material>_layer_1.png`, `<material>_layer_2.png` |
+| Item icons | `custom-mod/src/main/resources/assets/crownfall/textures/item/` | `<item_name>.png` |
+
+**How to hand files over:** the easiest way without learning git is GitHub's website. Open the target folder on GitHub, click *Add file → Upload files*, drag the files in, choose *"Create a new branch for this commit and start a pull request"*, and name the branch `art/<name>` (e.g. `art/bandit-lord`). Or send them to marko and he uploads them.
+
+**Licence:** all Crownfall art is **All Rights Reserved**, owned by the team that made it. Write your name next to each asset in `docs/credits.md` (it will be created with the first asset).
+
+## 8. Hand-off checklist (every asset)
+
+Copy this list into your pull request description and tick it.
+
+**Style**
+- [ ] Matches the spec's concept and silhouette; readable from 20 blocks (zoom Blockbench out until the model is tiny: can you still tell what it is?)
+- [ ] Colours come from the tier palette and ramps in §3; no pure black or pure white
+- [ ] No dragon anything; nothing copied from other art
+
+**Model**
+- [ ] Facing north, feet on Y = 0, centred on X/Z = 0
+- [ ] All cubes whole-number sizes, Box UV, 1 px per unit; cube count within budget
+- [ ] Bone names and pivots exactly as in the spec; everything inside `root`
+
+**Texture**
+- [ ] PNG, power-of-two size, no half-transparent pixels
+- [ ] Every face painted (spin the model: no forgotten grey faces underneath)
+- [ ] Every variant texture listed in the spec exists with the same layout
+
+**Animations**
+- [ ] Every animation from the spec exists with the exact name, length and loop mode
+- [ ] Loops are seamless; walk/run are in place
+- [ ] Attacks hit at the spec's hit time; wind-ups are readable
+
+**Files**
+- [ ] `.bbmodel`, `.geo.json`, `.animation.json`, `.png` files exported and named as in §7, in the right folders
+- [ ] Concept images in `art/concepts/<name>/`
+- [ ] Name added to `docs/credits.md`
