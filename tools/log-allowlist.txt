@@ -1,0 +1,7 @@
+# Regexes (one per line) for ERROR lines that are known to be harmless.
+# Every entry needs a matching row in docs/known-issues.md saying why it is safe.
+# KI-3: Medieval Origins Revival compat powers for mods we don't ship (Ars Nouveau, Apotheosis, Spell Power...)
+Removed \d+ missing powers from medievalorigins:
+# KI-4: Medieval Origins Revival 6.6.0 data bug in revenant/summon_scaling (Origins Forge codec)
+Error loading power "medievalorigins:revenant/summon_scaling"
+Loading for all instances of power medievalorigins:revenant/summon_scaling failed
