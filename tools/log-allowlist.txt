@@ -30,3 +30,11 @@ alexsdelight:barbecue_on_a_stick: .*Unknown item 'amfd:
 Could not determine mod trust worthiness, Assuming Jar was downloaded from trusted source!
 # KI-27: a woodcutter compat recipe for a Decorative Blocks beam that doesn't exist
 conditional:decorative_blocks/wood_cutter/pine_beam_woodcutter
+# KI-28: Celestisynth mixin config has no minVersion (cosmetic)
+Mixin config celestisynth.mixins.json does not specify "minVersion" property
+# KI-29: Unusual End ships tags pointing at items/structures it doesn't register
+Couldn't load tag (blueprint:generates_overrides|minecraft:void_tracker_located|unusualend:void_tracker_located) as it is missing following references: .*unusualend
+# KI-30: Forbidden and Arcanus 2.2.6: 9 wood fence/gate/chest-boat recipes and one pixie recipe don't load
+Parsing error loading recipe forbidden_arcanus:
+# KI-31: Spartan Shields compat advancements for Ender IO / Mekanism (not shipped)
+Parsing error loading custom advancement spartanshields:recipes/.*Unknown item id '(enderio|mekanism):

@@ -37,6 +37,11 @@ hash = "855a8aed204e15e2c3f26d8cd4c567547620fb1cbe60a3a0b2803fae11a6611d"
 metafile = true
 
 [[files]]
+file = "mods/alexs-caves.pw.toml"
+hash = "6f864eef65f9a38f57eb0cc6fc71469b36ea70444a10c3e27502d617c5eaf917"
+metafile = true
+
+[[files]]
 file = "mods/alexs-delight.pw.toml"
 hash = "99f6d4e46f784953d16aa1ce5f72327b21487dc0e27d3143c8a6b60c6d02381a"
 metafile = true
@@ -64,6 +69,11 @@ metafile = true
 [[files]]
 file = "mods/ambientsounds.pw.toml"
 hash = "32cf4b9e9f90cb1ccdba20ff12179efa05f86b03de7f9ad59f8a99aad4ea4488"
+metafile = true
+
+[[files]]
+file = "mods/amendments.pw.toml"
+hash = "4327ca177fdbd9cfc0c2f442bec68899b6c8e8eb46f0e6b04548178c244b6a84"
 metafile = true
 
 [[files]]
@@ -117,6 +127,11 @@ hash = "2f982c0cb4438a7a9e8506a44383cd051efefd342f3d339a4b3ef7077c34b2f3"
 metafile = true
 
 [[files]]
+file = "mods/atmospheric.pw.toml"
+hash = "f0bff16ef9b04e0bec1c925be8bdfe3373bd44a53e2406d58ecb2003fa647bfa"
+metafile = true
+
+[[files]]
 file = "mods/attributefix.pw.toml"
 hash = "828d571a91296e2ee3be1ec509619ea01f6a61a03958461fbe543bd377daa194"
 metafile = true
@@ -144,6 +159,11 @@ metafile = true
 [[files]]
 file = "mods/better-advancements.pw.toml"
 hash = "14b7188a4e46222ddfacb8fb91c4266c5b2e639b3af7502c74d54ece24a986eb"
+metafile = true
+
+[[files]]
+file = "mods/better-archeology.pw.toml"
+hash = "2adb8c4c9a368dac1980d99180bec4ff1ec51d8c01d73093bcc2610e95803cd9"
 metafile = true
 
 [[files]]
@@ -219,6 +239,11 @@ metafile = true
 [[files]]
 file = "mods/catalogue.pw.toml"
 hash = "a7ba514a40fce692ccd896b49727ff1db3975aa284a2adf3c04f9dd7b6fdc82f"
+metafile = true
+
+[[files]]
+file = "mods/celestisynth.pw.toml"
+hash = "9ac7838e2ce8b883ebe49ef5778aa273705f89b77e2e36aaa3ff0b2fac2e7541"
 metafile = true
 
 [[files]]
@@ -492,6 +517,11 @@ hash = "5bd0506bc0be25116b234f2b5af9447f60d82ae1cb6c5be4e12d8841f6c2501c"
 metafile = true
 
 [[files]]
+file = "mods/forbidden-arcanus.pw.toml"
+hash = "edeefca9053ee0da1511185568d0241798273fb7d03ed09f7b5fd3dbbbc582bb"
+metafile = true
+
+[[files]]
 file = "mods/fragmentum.pw.toml"
 hash = "9058b4a478876981b3cb8414f6b5e5afee88deb14992b2a97be45b01c6949674"
 metafile = true
@@ -692,6 +722,21 @@ hash = "2f4dd47f2ac99a55c332638116596bbdc38a06ac86336bb662e42c604c3a96e6"
 metafile = true
 
 [[files]]
+file = "mods/knight-lib.pw.toml"
+hash = "521ba2dae833feac421a71ce1144f871cea83b5a08300ad5fad9c425e4ac39b0"
+metafile = true
+
+[[files]]
+file = "mods/knight-quest-reforged.pw.toml"
+hash = "7770c6648df0061baa5198d06c57f4532644665d19f6c96a39cedcd0034fa1ef"
+metafile = true
+
+[[files]]
+file = "mods/kobolds.pw.toml"
+hash = "6f794b39d1a212235889ec0bd428097e49e97967e9ab2bb72c386c7432e6abde"
+metafile = true
+
+[[files]]
 file = "mods/kotlin-for-forge.pw.toml"
 hash = "59ea83a5ed1164d1be33466465ceb1cc696ad2afe4e0583d6ceef6507bdd5083"
 metafile = true
@@ -817,6 +862,11 @@ hash = "8ee3776430187fb4d69278e645e10fefb7fe7342caee0a5861479ce25956713a"
 metafile = true
 
 [[files]]
+file = "mods/mariums-soulslike-weaponry.pw.toml"
+hash = "888b829252e01a4ca1d584731303b09e41eba89f73b120a015db4468081eb18a"
+metafile = true
+
+[[files]]
 file = "mods/medieval-buildings-end-edition.pw.toml"
 hash = "d843060f702489955954f83c254bd27eea1488d5e577f43abc0fcf88a5fd59a4"
 metafile = true
@@ -872,6 +922,11 @@ hash = "a874ad656ec174e8b1e14906f2477eeec898e20d6f2da1485ebb2f16a79ff3d2"
 metafile = true
 
 [[files]]
+file = "mods/more-villagers.pw.toml"
+hash = "c482f82b6ed128451c78e37c9347a907fc35f5e8b12e0347e2bbd8a3eec175fa"
+metafile = true
+
+[[files]]
 file = "mods/mouse-tweaks.pw.toml"
 hash = "c17b9de2050b52f12368cea16836e8c6ac43be9683b2fc4755a9b3d4a60fa67b"
 metafile = true
@@ -889,6 +944,11 @@ metafile = true
 [[files]]
 file = "mods/mutant-monsters.pw.toml"
 hash = "22e247ae9d30f9cbe247f370a29968684ff426c6b06f8ccffec0bf72a4f6ceaf"
+metafile = true
+
+[[files]]
+file = "mods/mythic-upgrades.pw.toml"
+hash = "7161e2349b5bc2bda799b986f69cc225e3207393d014a94fd9016ac3f02c8512"
 metafile = true
 
 [[files]]
@@ -1027,6 +1087,11 @@ hash = "629e5fe153d93add88d656874b03fd0a9c8c64368fef2b99b14af4d457378e86"
 metafile = true
 
 [[files]]
+file = "mods/ranged-weapon-api.pw.toml"
+hash = "677838eb83c920c29505de0c25f12e4c842a29f759866e841711c28a0dfc8077"
+metafile = true
+
+[[files]]
 file = "mods/rechiseled.pw.toml"
 hash = "8575c870f0ac69dd32c179478a9760cc2a8ff734aa3a84343e177d856da9ad31"
 metafile = true
@@ -1064,6 +1129,11 @@ metafile = true
 [[files]]
 file = "mods/ribbits.pw.toml"
 hash = "70acbe76903121faa88da57c77a8a1eada9c0e4b58143abb8ccd57b766b14148"
+metafile = true
+
+[[files]]
+file = "mods/rings-of-ascension.pw.toml"
+hash = "137957bde0c3e10e5ec3354212a0d661e5c77424cb2710ff17aabbbb38a43fd0"
 metafile = true
 
 [[files]]
@@ -1127,6 +1197,11 @@ hash = "60c59e7cfc6f8c29f13a674fd227688d76c81655c62c2926c0a3863a9711e597"
 metafile = true
 
 [[files]]
+file = "mods/sky-villages-forge.pw.toml"
+hash = "8a2bb37831521a06e723796797baa606c121a721f9e86f4aae4c7ce4ba8a8ea1"
+metafile = true
+
+[[files]]
 file = "mods/small-ships.pw.toml"
 hash = "19692262f3fd8fd33ea2eba5c408c41941304afa2c0f84c47e88732604f3c838"
 metafile = true
@@ -1134,6 +1209,11 @@ metafile = true
 [[files]]
 file = "mods/smooth-boot-reloaded.pw.toml"
 hash = "8b001d223c2458eed8970eb699974cb73d93b75c6ceee62b5f61be85913b98ac"
+metafile = true
+
+[[files]]
+file = "mods/sons-of-sins.pw.toml"
+hash = "b5d10b7d49188b91bc88e250643abb547ceea9ac11e7644359fa0ad76af27073"
 metafile = true
 
 [[files]]
@@ -1167,8 +1247,18 @@ hash = "a642b95cbba5f2c1ed3d964dac5ed5d7f897ce147795f6d68bf5f468ebd8c82e"
 metafile = true
 
 [[files]]
+file = "mods/spartan-shields.pw.toml"
+hash = "866baca6c0bd619c207a372afb52b4ea99dc06f435f02fdf3363ddb7eef8342e"
+metafile = true
+
+[[files]]
 file = "mods/spice-of-life-carrot-edition.pw.toml"
 hash = "08faa8239705d280e41d353888bf717906fe71b1d5b9278bac9f5cd87b07efb3"
+metafile = true
+
+[[files]]
+file = "mods/stalwart-dungeons.pw.toml"
+hash = "89bc267ca3dbbe78af8a69fe6716e8058b4783778f0c10bb960cc52c4612714c"
 metafile = true
 
 [[files]]
@@ -1237,6 +1327,11 @@ hash = "b0978cb7ae7b79c5be89b323ca1bd038f693ff6d11c43dfcbd63953964149af2"
 metafile = true
 
 [[files]]
+file = "mods/the-bumblezone-forge.pw.toml"
+hash = "23b27f2141b4c6495b8f6fef337697c5b63ae11912b0cd521b07659084ee22fc"
+metafile = true
+
+[[files]]
 file = "mods/the-graveyard-forge.pw.toml"
 hash = "5c0eb7a3c8802713ccde2dddbc386f4f58e9511f23055011a8271ae84251d52c"
 metafile = true
@@ -1269,6 +1364,11 @@ metafile = true
 [[files]]
 file = "mods/too-fast.pw.toml"
 hash = "8fa597b487ad567a8d1f552bd70a6ed1e23e101630e0a993f354e8e4e7b8fc8e"
+metafile = true
+
+[[files]]
+file = "mods/too-many-glyphs.pw.toml"
+hash = "e43574704d93b276e187589628a23ef9ff60a4080ec44341fc13207098165f21"
 metafile = true
 
 [[files]]
@@ -1309,6 +1409,11 @@ metafile = true
 [[files]]
 file = "mods/undead-unleashed.pw.toml"
 hash = "31b7328b50b1177856f4374523628a07037b772142961093488372e66919defe"
+metafile = true
+
+[[files]]
+file = "mods/unusual-end.pw.toml"
+hash = "d9453ddd09c867e180bed8bdee4c11db907eec4d43a62552168de6b172c01bf4"
 metafile = true
 
 [[files]]
@@ -1394,6 +1499,11 @@ metafile = true
 [[files]]
 file = "mods/yungs-better-dungeons.pw.toml"
 hash = "31fca121c5b55c624ed203937c8f9b4d13cfe32f80bb85405aa4c65238378b15"
+metafile = true
+
+[[files]]
+file = "mods/yungs-better-end-island.pw.toml"
+hash = "24876f77eefbda53cbeb1b3261dadd63e37f46389d184380e1e3f1f04d1f93f3"
 metafile = true
 
 [[files]]
