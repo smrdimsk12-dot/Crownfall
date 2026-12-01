@@ -38,3 +38,13 @@ Couldn't load tag (blueprint:generates_overrides|minecraft:void_tracker_located|
 Parsing error loading recipe forbidden_arcanus:
 # KI-31: Spartan Shields compat advancements for Ender IO / Mekanism (not shipped)
 Parsing error loading custom advancement spartanshields:recipes/.*Unknown item id '(enderio|mekanism):
+# KI-34: Enigmatic Legacy can't fetch its supporter list from GitHub on this network
+\[Enigmatic Legacy/(ERROR|CATCHING)\]: (Encountered exception when trying to fetch devoted believers|Catching|No backup found\.)
+# KI-35: Aether Redux and the Aether family ship compat data for Aether add-ons we don't ship
+Couldn't load tag aether_redux:|Unknown item '(aether_genesis|aether_treasure_reforging|ancient_aether|lost_aether_content):|loot_tables:(lost_aether_content|ancient_aether):|aether_redux:recipes/genesis_dark_gummy_swet
+# KI-36: Underground Villages (Stoneholm) worker loot tables reference Create items
+Couldn't parse element loot_tables:stoneholm:
+# KI-37: Enigmatic Addons advancement for an item gated off in Enigmatic Legacy
+enigmaticaddons:recipes/generic/the_bless
+# KI-38: Bumblezone trade data for optional mods (rats, thermal, Apotheosis vials)
+Trade result entry is set to required but .* item does not exist\.

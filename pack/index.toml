@@ -17,6 +17,11 @@ file = "config/sparsestructures.json5"
 hash = "32b98347326e7ca7d11b3dba6031f97147c614869628d890c6d1c2d7c8585a17"
 
 [[files]]
+file = "mods/additional-structures.pw.toml"
+hash = "e701ccbeaed53c7724a88ff832f02e197356146ae2b7506f037b08b341d8314e"
+metafile = true
+
+[[files]]
 file = "mods/advancement-plaques.pw.toml"
 hash = "91edae34d0492d62b36ede35169520a3d3ca5d56298fe91ba724d367d18157c3"
 metafile = true
@@ -24,6 +29,11 @@ metafile = true
 [[files]]
 file = "mods/aeroblender.pw.toml"
 hash = "7885154390b9961ed757a8f2178a09ab00f20a90d53fa9ba13851474a3d6fbe8"
+metafile = true
+
+[[files]]
+file = "mods/aether-redux.pw.toml"
+hash = "d048f98d10417b021af855c88f294939ea01967aa34ae5f7fb4acab99142388c"
 metafile = true
 
 [[files]]
@@ -84,6 +94,11 @@ metafile = true
 [[files]]
 file = "mods/apothic-attributes.pw.toml"
 hash = "5f3996f32795f87086cd2e34ac1d7cc281411fe0c8799cb589706680107171ee"
+metafile = true
+
+[[files]]
+file = "mods/apothic-curios.pw.toml"
+hash = "3126b524500c6d02b5b27b3cf37507a5ffc27944f893435605fb012cec815396"
 metafile = true
 
 [[files]]
@@ -367,6 +382,11 @@ hash = "55d77d596c2d805f28b47ea53725ccaa220d2857177cad3909e48d8c12b2a2cb"
 metafile = true
 
 [[files]]
+file = "mods/darker-depths.pw.toml"
+hash = "689ba1a4ca881c8e36cd7e0dead6e513bb3ac7f81e86162ab05aefabe530962e"
+metafile = true
+
+[[files]]
 file = "mods/decorative-blocks.pw.toml"
 hash = "02e3f47ff5a2fa074996387e14c81718e5c4df16dbe75ba1e1021157352f7815"
 metafile = true
@@ -457,6 +477,16 @@ hash = "67f9ba9e62279606317c876fba0fe05750e1e5fd50fcbf1c46ba713049a3f344"
 metafile = true
 
 [[files]]
+file = "mods/enigmatic-addons.pw.toml"
+hash = "aaec0bac464b11ec0568276dddd3c41c604a3719af02e43c56a6737d9b2d3e75"
+metafile = true
+
+[[files]]
+file = "mods/enigmatic-legacy.pw.toml"
+hash = "76700218b9a2e6ca8854512ca7c90511c756ae7f76a93fa81518d9d0e81ef084"
+metafile = true
+
+[[files]]
 file = "mods/entity-model-features.pw.toml"
 hash = "0ce9878512e00584b7c9da44af2676835af49684bdfeb3025a78ceb364fb73f4"
 metafile = true
@@ -514,6 +544,11 @@ metafile = true
 [[files]]
 file = "mods/ferritecore.pw.toml"
 hash = "5bd0506bc0be25116b234f2b5af9447f60d82ae1cb6c5be4e12d8841f6c2501c"
+metafile = true
+
+[[files]]
+file = "mods/fish-of-thieves.pw.toml"
+hash = "586a7c3a1c947140332705255c2df02fb64bef3d9f7165ef10d05e543ad4abc7"
 metafile = true
 
 [[files]]
@@ -762,6 +797,16 @@ hash = "1b715f52cff358cfb1043c9ac1bdda3ea694df8c729a728ba6ed0c75f359d7dd"
 metafile = true
 
 [[files]]
+file = "mods/lets-do-bakery.pw.toml"
+hash = "ba86833f11d5d7277005e612295c5af2831319d0f99f7384278bd05db37803ee"
+metafile = true
+
+[[files]]
+file = "mods/lets-do-brewery.pw.toml"
+hash = "6432819826de08392ee4fb077aceb79c62a909b9d1dab33e55fa9aa682e9ecd9"
+metafile = true
+
+[[files]]
 file = "mods/lets-do-meadow.pw.toml"
 hash = "9be21c61dc9f770591e243de2bed12deb6f9d8c7a64d2b1d6e78e3c3df06b8fd"
 metafile = true
@@ -902,6 +947,11 @@ hash = "230b5d280d6d121701c8f275ae47dca348e806738d03767aa8e450e7267ef908"
 metafile = true
 
 [[files]]
+file = "mods/mns-moogs-nether-structures.pw.toml"
+hash = "ada61fe15a0f92cb2f76e61b32d09dc16f9437545a469abd7906bd6102385d25"
+metafile = true
+
+[[files]]
 file = "mods/modernfix.pw.toml"
 hash = "9e8fba78a17a6da29b34fd576270a305edf567a0b8de316e27d0157add52ac99"
 metafile = true
@@ -934,6 +984,11 @@ metafile = true
 [[files]]
 file = "mods/mowzies-mobs.pw.toml"
 hash = "69c100deb9011e828b3f11a0df754316829b751833ac30bc4726710c082f9808"
+metafile = true
+
+[[files]]
+file = "mods/mss-moogs-soaring-structures.pw.toml"
+hash = "bfa66ed07bc7a876313c84d6621c7bb0bd2723234eb81b354ea1f86ef3fd5cbe"
 metafile = true
 
 [[files]]
@@ -979,6 +1034,11 @@ metafile = true
 [[files]]
 file = "mods/nethers-delight.pw.toml"
 hash = "43ff48404322ec170ef9a931bc2f95cc9b488e2834934e2af6c5e0ebebc5fb9c"
+metafile = true
+
+[[files]]
+file = "mods/nethers-exoticism.pw.toml"
+hash = "2ceb363055eaf4ba923377875f452b9cb1eab6e145c50866aed7be0c47e7f6a2"
 metafile = true
 
 [[files]]
@@ -1352,6 +1412,11 @@ hash = "4a51e5a0f11ba9b7599dcea129862829bfd028c57bf9997f9513b38defbc7e51"
 metafile = true
 
 [[files]]
+file = "mods/tidal-towns.pw.toml"
+hash = "3f5f5a5b8b4d86ca506ae95057bd89f71d6315bbbe6043f7c6faf71547ec33d1"
+metafile = true
+
+[[files]]
 file = "mods/toast-control.pw.toml"
 hash = "34ae3ed4e00f9a9d8483b9cb1cb48ea45b43d60e2aaf2f03dc01d85f9b954f93"
 metafile = true
@@ -1409,6 +1474,11 @@ metafile = true
 [[files]]
 file = "mods/undead-unleashed.pw.toml"
 hash = "31b7328b50b1177856f4374523628a07037b772142961093488372e66919defe"
+metafile = true
+
+[[files]]
+file = "mods/underground-villages-stoneholm.pw.toml"
+hash = "57621249f202f529f39e84b6147a2ed13946b3497a47876336f405d56e0a7568"
 metafile = true
 
 [[files]]
@@ -1479,6 +1549,11 @@ metafile = true
 [[files]]
 file = "mods/xp-tome.pw.toml"
 hash = "5635d71642234a9b14b5a77a8f8569ae2e0f106f6ca499bd32390829d6756fc9"
+metafile = true
+
+[[files]]
+file = "mods/yacl.pw.toml"
+hash = "c08817fe8025a9d62c8f7abd5f56a54b90673e5ab60f39ae8fa1d70d5ace529b"
 metafile = true
 
 [[files]]

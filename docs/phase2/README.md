@@ -1,0 +1,36 @@
+# Phase 2: world and content mods (toward ~400)
+
+Spec §18. Mods go in as batches of 25 or fewer. After each batch we run a server boot test, a strict log scan and the dragon audit, then commit and update `docs/modlist.csv`. Each `batch-NN-*.csv` lists the mods we picked (same columns as Phase 1: `name,cf_slug,category,side,why,cf_id`). Required libraries come in automatically and are recorded in `modlist.csv` as LIB rows.
+
+## Batches so far (2026-12-01)
+
+| # | File | Picks | Theme | Server boot | Notes |
+|---|---|---|---|---|---|
+| 1 | batch-01-worldgen.csv | 25 | Terralith + Tectonic, caves, Nether/End terrain, YUNG's, Sparse Structures | PASS, Done 51 s | Lithostitched added by hand (KI-9); Galosphere data errors allowlisted (KI-8) |
+| 2 | batch-02-structures.csv | 22 | ~22 structure/dungeon mods | PASS, Done 65 s | IDAS dropped (needs Create, KI-13); 3 opt-out mods left out of server test (KI-14) |
+| 3 | batch-03-dims-bosses.csv | 15 | Aether, Deep Aether, Twilight Forest, Blue Skies, Deeper and Darker, Undergarden, boss mods | PASS, Done 67 s | |
+| 4 | batch-04-mobs-difficulty.csv | 18 | Mob mods, Auto Leveling, Champions, Improved Mobs, In Control!, Hardcore Revival | PASS, Done 72 s | Platform lib added (KI-18) |
+| 5 | batch-05-gear-magic.csv | 17 | Apotheosis, Epic Knights, Simply Swords, Artifacts, Relics, Ars Nouveau | PASS, Done 69 s | Apotheosis natural bosses off |
+| 6 | batch-06-kingdom-food.csv | 22 | MineColonies, Villager Recruits, Lightman's Currency, Farmer's Delight family, Small Ships | PASS, Done 68 s | Delightful + Farmer's Respite dropped (KI-25); ModernFix DFU fix (KI-21) |
+| 7 | batch-07-building.csv | 23 | Macaw's, Rechiseled, Handcrafted, Twigs, Woodworks… | PASS, Done 68 s | **Client launch PASS** on marko's PC (`../playtests/2026-12-01-phase2-client-b7.md`) |
+| 8 | batch-08-more-content.csv | 20 | Alex's Caves, Bumblezone, End Island, Unusual End, Forbidden & Arcanus, Knight Quest… | PASS, Done 88 s | Bosses'Rise removed (dragon boss); Enemy Expansion removed (KI-32) |
+| 9 | batch-09-extras.csv | 15 | Aether Redux, Enigmatic Legacy, Bakery/Brewery, Moog's Nether/Soaring, Tidal Towns, Stoneholm | PASS, Done 139 s | Apotheotic Additions removed (KI-39) |
+
+**Total: 322 mod jars + 2 resource packs** (Phase 1 had 121). Batches 1–9 picked 177 mods; the rest are dependencies.
+
+## Client-side mods to check by launching the client
+
+The server test can't see client-only problems (KI-7), so a client launch on marko's PC runs every few batches. Client-only picks in Phase 2: Biome Music (batch 1), Medieval Paintings resource pack (batch 7). Every other Phase 2 mod is `both`, so the client launch also covers their renderers, models and animations (GeckoLib errors seen at batch 7 are cosmetic).
+
+## Rules we apply while adding mods
+
+- CurseForge only. packwiz's slug lookup often picks the wrong project: we check every added name and pin by `cf_id` when needed.
+- **No dragon mods.** `tools/dragon-audit.py` lists any dragon/drake/wyvern/wyrm names in each jar's lang file. Real-animal names (Komodo Dragon, dragonfly, dragon fruit) and items dropped by the vanilla Ender Dragon are allowed; dragon-named gear gets renamed in Phase 4 (list in known-issues KI-10).
+- Every allowlisted ERROR has a known-issues row.
+- Mods whose authors opted out of third-party downloads go in `tools/server-test-skip.txt` (left out of the server test, still shipped in the CurseForge pack).
+
+## Still to do for the Phase 2 Definition of Done
+
+- About 70 more mods to reach ~400: the Phase 0 candidate list is used up, so this needs a new research round (structures, mobs, weapons, magic add-ons, QoL).
+- Configure scaling to spec §8.2 (Auto Leveling, Champions tiers, In Control! safe radius) and structure distance tiers (worldgen-decision.md §6).
+- Every mod dimension reachable (portal test), structure tour on the test seed, 2 h soak test, then tag `v0.2`.

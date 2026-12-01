@@ -11,3 +11,9 @@
 - 2026-12-01: Phase 1 mods pinned from CurseForge: 121 jars (101 picks + 21 dependencies, Iron's Spells pulled forward) + Medieval Music resource pack. Forge 47.4.29. Dedicated server boot test PASS (Done in 19 s, strict log scan clean with 2 allowlisted MOR issues). Client not yet tested. Report: docs/playtests/2026-12-01-phase1-boot.md
 - 2026-12-01: 0.1.1-alpha: Kotlin for Forge pinned to 4.12.0 (4.13.0 crashed the client at launch, KI-7).
 - 2026-12-01: marko confirmed 0.1.1-alpha launches in the CurseForge app.
+- 2026-12-01: Phase 1 client launch timed by marko: main menu in ~20 s. 2-player Essential session deferred by marko (still pending). PRs #1–#4 merged to main; `v0.1` tag to be created on GitHub by marko (cloud sessions can't push tags).
+
+## Unreleased (Phase 2)
+- 2026-12-01: Batches 1–9 added (see `docs/phase2/README.md`): worldgen, caves, Nether/End terrain, ~40 structure mods with Sparse Structures ×1.8, 9 dimensions (Aether + Deep Aether + Redux, Twilight Forest, Blue Skies, Deeper and Darker, Undergarden, Bumblezone, Alex's Caves biomes), boss mods, mob mods, scaling (Auto Leveling, Champions, Improved Mobs, In Control!), revive, gear and loot (Apotheosis, Epic Knights, Simply Swords…), Ars Nouveau magic, MineColonies + Villager Recruits, food, building. Every batch: server boot PASS + strict log scan. Pack 0.2.0-alpha.7 client launch on marko's PC PASS (main menu ~2 min, 307 mods).
+- 2026-12-01: Configs: Sparse Structures spread 1.8, Apotheosis natural boss spawns off, In Control! empty areas.json, ModernFix dynamic DFU off (Structurize schematics).
+- 2026-12-01: Tools: `dragon-audit.py` (no-dragon check on lang files), `update-modlist.py`, `server-test-skip.txt` for download-opt-out mods; boot test now fails fast on datapack load errors.
