@@ -182,36 +182,36 @@ Sparse Structures,911437,sparsestructures,sparsestructures-forge-1.20.1-3.0.jar,
 Structure Essentials,structure-essentials-forge-fabric,,,,,struct,,,,,,,,N,Alternative spacing tool,available,OPTION,2026-12-01
 Explorer's Compass,491794,explorers-compass,ExplorersCompass-1.20.1-1.4.0-forge.jar,7892927,both,struct,,Find structures,,,CC-BY-NC-SA-4.0,,p2-batch01,server PASS 2026-12-01,latest 1.20.1 Forge file 2026-04-08,available,KEEP,2026-12-01
 Nature's Compass,252848,natures-compass,NaturesCompass-1.20.1-1.12.0-forge.jar,7892948,both,struct,,Find biomes,,,CC-BY-NC-SA-4.0,,p2-batch01,server PASS 2026-12-01,latest 1.20.1 Forge file 2026-04-08,available,KEEP,2026-12-01
-MineColonies,minecolonies,,,,,kingdom,,,,,,,,N,CurseForge (Modrinth listing is old),available,KEEP,2026-12-01
-Structurize,structurize,,,,,kingdom,,,,,,,,N,,available,LIB,2026-12-01
-BlockUI,blockui,,,,,kingdom,,,,,,,,N,,available,LIB,2026-12-01
-Domum Ornamentum,domum-ornamentum,,,,,kingdom,,,,,,,,N,,available,LIB,2026-12-01
-Stylecolonies,stylecolonies,,,,,kingdom,,,,,,,,N,,available,KEEP,2026-12-01
+MineColonies,245506,,minecolonies-1.20.1-1.1.1323-snapshot.jar,9770027,both,kingdom,,Rebuild-the-kingdom colonies,,,,,p2-batch06,server PASS 2026-12-01,CurseForge (Modrinth listing is old),available,KEEP,2026-12-01
+Structurize,298744,,structurize-1.20.1-1.0.826.jar,9680013,both,kingdom,,MineColonies library,,,,,p2-batch06,server PASS 2026-12-01,,available,LIB,2026-12-01
+BlockUI,522992,,blockui-1.20.1-1.0.194-snapshot.jar,7606230,both,kingdom,,MineColonies library,,,,,p2-batch06,server PASS 2026-12-01,,available,LIB,2026-12-01
+Domum Ornamentum,527361,,domum_ornamentum-1.20.1-1.0.304-snapshot-universal.jar,8765962,both,kingdom,,MineColonies library,,,,,p2-batch06,server PASS 2026-12-01,,available,LIB,2026-12-01
+Stylecolonies,827507,,stylecolonies-1.20.1-1.15.91.jar,9447135,both,kingdom,,More medieval colony styles,,,,,p2-batch06,server PASS 2026-12-01,,available,KEEP,2026-12-01
 Better With Minecolonies,,better-with-minecolonies,1.20-1.19.19,,,kingdom,,,,,MIT,,,N,Stale since 2023 | latest 1.20.1 Forge file 2023-12-17,available,TBD,2026-12-01
-Villager Recruits,,villager-recruits,1.15.2,,,kingdom,,,,,ARR,,,N,Armies | latest 1.20.1 Forge file 2026-06-29,available,KEEP,2026-12-01
-Easy Villagers,,easy-villagers,forge-1.20.1-1.1.39,,,kingdom,,,,,ARR,,,N,latest 1.20.1 Forge file 2025-11-09,available,KEEP,2026-12-01
+Villager Recruits,523860,villager-recruits,recruits-1.20.1-1.15.2.jar,8339846,both,kingdom,,Armies and sieges,,,ARR,,p2-batch06,server PASS 2026-12-01,Armies | latest 1.20.1 Forge file 2026-06-29,available,KEEP,2026-12-01
+Easy Villagers,400514,easy-villagers,easy-villagers-forge-1.20.1-1.1.39.jar,7202309,both,kingdom,,Villager QoL,,,ARR,,p2-batch06,server PASS 2026-12-01,latest 1.20.1 Forge file 2025-11-09,available,KEEP,2026-12-01
 More Villagers,,more_villagers,2.5.8,,,kingdom,,,,,ARR,,,N,latest 1.20.1 Forge file 2024-08-22,available,TBD,2026-12-01
-Villager Names,,villager-names-serilum,1.20.1-9.0,,,kingdom,,,,,ARR,,,N,Or TownTalk | latest 1.20.1 Forge file 2026-11-08,available,OPTION,2026-12-01
-TownTalk,towntalk,,,,,kingdom,,,,,,,,N,,available,OPTION,2026-12-01
-Raided,,raided,0.1.6,,,kingdom,,,,,MIT,,,N,latest 1.20.1 Forge file 2025-09-28,available,KEEP,2026-12-01
+Villager Names,345854,villager-names-serilum,villagernames-1.20.1-9.0.jar,9510913,both,kingdom,,Named villagers (picked over TownTalk),,,ARR,,p2-batch06,server PASS 2026-12-01,Or TownTalk | latest 1.20.1 Forge file 2026-11-08,available,OPTION,2026-12-01
+TownTalk,900364,,towntalk-1.20.1-1.1.0.jar,5355511,both,kingdom,,,,,,,p2-batch06,server PASS 2026-12-01,,available,OPTION,2026-12-01
+Raided,580942,raided,Raided-1.20.1-0.1.6.jar,7041812,both,kingdom,,Raids on settlements,,,MIT,,p2-batch06,server PASS 2026-12-01,latest 1.20.1 Forge file 2025-09-28,available,KEEP,2026-12-01
 Human Companions,human-companions,,,,,kingdom,,,,,,,,N,Overlaps Villager Recruits,available,TBD,2026-12-01
-Royal Variations,,royalvariations,2.0.5,,,kingdom,,,,,ARR,,,N,latest 1.20.1 Forge file 2026-10-30,available,KEEP,2026-12-01
-Lightman's Currency,,lightmans-currency,1.20.1-2.3.0.6,,,kingdom,,,,,Apache-2.0,,,N,Economy | latest 1.20.1 Forge file 2026-10-03,available,KEEP,2026-12-01
-Farmer's Delight,,farmers-delight,1.20.1-1.3.4,,,food,,,,,MIT,,,N,latest 1.20.1 Forge file 2026-08-29,available,KEEP,2026-12-01
+Royal Variations,989611,royalvariations,royal-variations-Forge-_1.20.1_2.0.5.jar,9374587,both,kingdom,,Royal decor and gear,,,ARR,,p2-batch06,server PASS 2026-12-01,latest 1.20.1 Forge file 2026-10-30,available,KEEP,2026-12-01
+Lightman's Currency,472521,lightmans-currency,lightmanscurrency-1.20.1-2.3.0.6.jar,9048567,both,kingdom,,Coins and shops (economy),,,Apache-2.0,,p2-batch06,server PASS 2026-12-01,Economy | latest 1.20.1 Forge file 2026-10-03,available,KEEP,2026-12-01
+Farmer's Delight,398521,farmers-delight,FarmersDelight-1.20.1-1.3.4.jar,8765179,both,food,,Cooking core,,,MIT,,p2-batch06,server PASS 2026-12-01,latest 1.20.1 Forge file 2026-08-29,available,KEEP,2026-12-01
 Farmer's Respite,,farmers-respite,1.20.1-2.1,,,food,,,,,ARR,,,N,latest 1.20.1 Forge file 2026-06-13,available,KEEP,2026-12-01
-Nether's Delight,,nethers-delight,1.20.1-4.0,,,food,,,,,MIT,,,N,latest 1.20.1 Forge file 2023-09-04,available,KEEP,2026-12-01
-Alex's Delight,alexs-delight,,,,,food,,,,,,,,N,,available,KEEP,2026-12-01
-Brewin' And Chewin',,brewin-and-chewin,1.20.1-3.2.1,,,food,,,,,ARR,,,N,latest 1.20.1 Forge file 2025-02-26,available,KEEP,2026-12-01
+Nether's Delight,496394,nethers-delight,nethersdelight-1.20.1-4.0.jar,4736227,both,food,,Nether cooking,,,MIT,,p2-batch06,server PASS 2026-12-01,latest 1.20.1 Forge file 2023-09-04,available,KEEP,2026-12-01
+Alex's Delight,556448,,alexsdelight-1.5.jar,5028450,both,food,,Alex's Mobs cooking,,,,,p2-batch06,server PASS 2026-12-01,,available,KEEP,2026-12-01
+Brewin' And Chewin',637808,brewin-and-chewin,BrewinAndChewin-1.20.1-3.2.1.jar,6237884,both,food,,Brewing and cheese,,,ARR,,p2-batch06,server PASS 2026-12-01,latest 1.20.1 Forge file 2025-02-26,available,KEEP,2026-12-01
 Delightful,,delightful,3.8.1-1.20.1,,,food,,,,,MIT,,,N,latest 1.20.1 Forge file 2026-06-06,available,KEEP,2026-12-01
-Cultural Delights,,cultural-delights,0.16.7,,,food,,,,,ARR,,,N,latest 1.20.1 Forge file 2026-05-22,available,KEEP,2026-12-01
-End's Delight,,ends-delight,2.6.1+forge.1.20.1,,,food,,,,,MIT,,,N,latest 1.20.1 Forge file 2026-08-18,available,KEEP,2026-12-01
-[Let's Do] Vinery,,lets-do-vinery,1.4.41,,,food,,,,,Custom,,,N,latest 1.20.1 Forge file 2025-09-05,available,KEEP,2026-12-01
+Cultural Delights,574622,cultural-delights,culturaldelights-0.16.7.jar,8126187,both,food,,More dishes,,,ARR,,p2-batch06,server PASS 2026-12-01,latest 1.20.1 Forge file 2026-05-22,available,KEEP,2026-12-01
+End's Delight,662675,ends-delight,ends_delight-2.6.1+forge.1.20.1.jar,8675193,both,food,,End cooking,,,MIT,,p2-batch06,server PASS 2026-12-01,latest 1.20.1 Forge file 2026-08-18,available,KEEP,2026-12-01
+[Let's Do] Vinery,704465,lets-do-vinery,letsdo-vinery-forge-1.4.41.jar,6965751,both,food,,Vineyards and wine,,,Custom,,p2-batch06,server PASS 2026-12-01,latest 1.20.1 Forge file 2025-09-05,available,KEEP,2026-12-01
 [Let's Do] Bakery,lets-do-bakery,,,,,food,,,,,,,,N,"""Legacy"" edition on 1.20.1; check vs Farm&Charm editions",available,TBD,2026-12-01
-[Let's Do] Meadow,,lets-do-meadow,1.3.25,,,food,,,,,Custom,,,N,latest 1.20.1 Forge file 2025-04-26,available,KEEP,2026-12-01
+[Let's Do] Meadow,821483,lets-do-meadow,letsdo-meadow-forge-1.3.25.jar,6467344,both,food,,Alpine farming,,,Custom,,p2-batch06,server PASS 2026-12-01,latest 1.20.1 Forge file 2025-04-26,available,KEEP,2026-12-01
 [Let's Do] Brewery,lets-do-brewery,,,,,food,,,,,,,,N,"""Legacy"" edition on 1.20.1",available,TBD,2026-12-01
 Spice of Life: Apple Pie Edition,,spice-of-life-apple-pie-edition,2.3.1,,,food,,,,,LGPL-2.1,,,N,Pick one Spice of Life | latest 1.20.1 Forge file 2023-06-19,available,OPTION,2026-12-01
-Spice of Life: Carrot Edition,spice-of-life-carrot-edition,,,,,food,,,,,,,,N,"Recommended (rewards variety with hearts, fits leveling)",available,OPTION,2026-12-01
-Aquaculture 2,,aquaculture,2.5.7,,,food,,,,,ARR,,,N,latest 1.20.1 Forge file 2025-12-14,available,KEEP,2026-12-01
+Spice of Life: Carrot Edition,277616,,solcarrot-1.20.1-1.15.1.jar,4888575,both,food,,Food variety gives hearts,,,,,p2-batch06,server PASS 2026-12-01,"Recommended (rewards variety with hearts, fits leveling)",available,OPTION,2026-12-01
+Aquaculture 2,60028,aquaculture,Aquaculture-1.20.1-2.5.7.jar,7331172,both,food,,Fishing,,,ARR,,p2-batch06,server PASS 2026-12-01,latest 1.20.1 Forge file 2025-12-14,available,KEEP,2026-12-01
 Macaw's Doors,,macaws-doors,1.1.5,,,build,,,,,MIT,,,N,latest 1.20.1 Forge file 2026-02-13,available,KEEP,2026-12-01
 Macaw's Windows,,macaws-windows,2.4.2,,,build,,,,,ARR,,,N,latest 1.20.1 Forge file 2025-12-10,available,KEEP,2026-12-01
 Macaw's Bridges,,macaws-bridges,3.1.2,,,build,,,,,ARR,,,N,latest 1.20.1 Forge file 2026-02-15,available,KEEP,2026-12-01
@@ -257,7 +257,7 @@ Clumps,256717,clumps,Clumps-forge-1.20.1-12.0.0.4.jar,5278538,both,qol,,,,,MIT,,
 Controlling,250398,controlling,Controlling-forge-1.20.1-12.0.2.jar,4646682,client,qol,,,,,MIT,,phase1,client launch OK 2026-12-01,latest 1.20.1 Forge file 2023-07-16,available,KEEP,2026-12-01
 Searchables,858542,searchables,Searchables-forge-1.20.1-1.0.3.jar,5284015,client,qol,,,,,MIT,,phase1,client launch OK 2026-12-01,latest 1.20.1 Forge file 2024-04-23,available,LIB,2026-12-01
 Trash Slot,235577,trash-slot,trashslot-forge-1.20.1-15.1.5.jar,8019497,both,qol,,,,,OUFL,,phase1,server 2026-12-01,latest 1.20.1 Forge file 2026-11-17,available,KEEP,2026-12-01
-Small Ships,,small-ships,2.0.2-forge-1.20.1,,,qol,,,,,ARR,,,N,latest 1.20.1 Forge file 2026-10-16,available,KEEP,2026-12-01
+Small Ships,450659,small-ships,smallships-2.0.2-forge-1.20.1.jar,9206001,both,qol,,Sailing ships,,,ARR,,p2-batch06,server PASS 2026-12-01,latest 1.20.1 Forge file 2026-10-16,available,KEEP,2026-12-01
 Item Borders,513769,item-borders,ItemBorders-1.20.1-forge-1.2.2.jar,5903326,client,qol,,,,,CC-BY-NC-ND-4.0,,phase1,client launch OK 2026-12-01,latest 1.20.1 Forge file 2024-11-14,available,KEEP,2026-12-01
 Better Advancements,272515,better-advancements,BetterAdvancements-Forge-1.20.1-0.6.0.73.jar,8569648,client,qol,,,,,Custom,,phase1,client launch OK 2026-12-01,latest 1.20.1 Forge file 2026-08-03,available,KEEP,2026-12-01
 Default Options,232131,default-options,defaultoptions-forge-1.20.1-18.0.5.jar,8286304,client,qol,,,,,ARR,,phase1,client launch OK 2026-12-01,latest 1.20.1 Forge file 2026-06-20,available,KEEP,2026-12-01
@@ -377,3 +377,5 @@ Fzzy Config,1005914,,fzzy_config-0.7.7+1.20.1+forge.jar,8883366,both,lib,,,,,,,p
 Necronomicon API,586157,,Necronomicon-Forge-1.6.0+1.20.1.jar,5772681,both,lib,,,,,,,p2-batch05,server PASS 2026-12-01,Dependency pulled in by p2-batch05,available,LIB,2026-12-01
 ShatterLib | OctoLib,916747,,OctoLib-FORGE-0.5.0.2-1.20.1.jar,9588804,both,lib,,,,,,,p2-batch05,server PASS 2026-12-01,Dependency pulled in by p2-batch05,available,LIB,2026-12-01
 Simply Tooltips,1475755,,SimplyTooltips-forge-0.1.5-1.20.1.jar,8715158,both,lib,,,,,,,p2-batch05,server PASS 2026-12-01,Dependency pulled in by p2-batch05,available,LIB,2026-12-01
+[Let's Do] API ,864599,,letsdo-API-forge-1.2.15-forge.jar,5468182,both,lib,,,,,,,p2-batch06,server PASS 2026-12-01,Dependency pulled in by p2-batch06,available,LIB,2026-12-01
+Multi-Piston,303278,,multipiston-1.20-0.0.47-snapshot.jar,7097889,both,lib,,,,,,,p2-batch06,server PASS 2026-12-01,Dependency pulled in by p2-batch06,available,LIB,2026-12-01

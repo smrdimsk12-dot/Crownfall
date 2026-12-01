@@ -11,8 +11,6 @@ galosphere:blocks/block_comparator
 Parsing error loading custom advancement galosphere:
 # KI-11: CTOV ships optional tags for the Wares mod, which we don't use
 Couldn't load tag ctov:wares/
-# KI-12: Supplementaries advancement for a Farmer's Delight item; goes away once Farmer's Delight is in (batch 6)
-supplementaries:recipes/planter_rich: Unknown item id 'farmersdelight:rich_soil'
 # KI-15: YACL mixin config has no minVersion (cosmetic)
 Mixin config yacl.mixins.json does not specify "minVersion" property
 # KI-16: Aquamirae's access transformer makes Biome.climateSettings public, so Forge's field_to_method biome coremod can't redirect it
@@ -21,3 +19,10 @@ Error occurred applying transform of coremod coremods/field_to_method.js functio
 Bad attribute id:minecraft:generic.jump_strength in:brutalbosses:rabbitboss
 # KI-20: Relics declares a client-screen mixin as common; on a dedicated server it is skipped
 Attempted to load class net/minecraft/client/gui/screens/Screen for invalid dist DEDICATED_SERVER
+# KI-22: Small Ships declares a client-only zoom mixin as common; skipped on servers
+Attempted to load class net/minecraft/client/renderer/entity/EntityRenderDispatcher for invalid dist DEDICATED_SERVER
+# KI-23: Cultural Delights ships empty overrides for 4 vanilla soup recipes (removes them from the crafting table on purpose) and loot tables for blocks it doesn't register
+Couldn't parse data file minecraft:(beetroot_soup|mushroom_stew|rabbit_stew_from_brown_mushroom|rabbit_stew_from_red_mushroom) from
+Couldn't parse element loot_tables:culturaldelights:blocks/
+# KI-24: Alex's Delight compat recipe for a mod we don't ship
+alexsdelight:barbecue_on_a_stick: .*Unknown item 'amfd:
