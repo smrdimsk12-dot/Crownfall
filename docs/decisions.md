@@ -25,7 +25,7 @@ Format: date · decision · why · alternatives rejected. Decisions marked **(de
 | 2026-12-01 | Scaling (Auto Leveling, Champions, In Control), revive mod and voice chat wait for Phase 2 | They belong with the mobs and multiplayer tests they affect | Adding them to the skeleton |
 | 2026-12-01 | Forge **47.4.29** (newest 47.4.x; replaced the 47.4.0 placeholder) | Forge maven checked 2026-12-01; 47.4.28 is "recommended" | 47.4.28 |
 | 2026-12-01 | Boot test fails on **any** ERROR not in `tools/log-allowlist.txt`; each allowlist entry needs a known-issues row | Spec §16: zero unexplained errors | Ignoring ERROR lines |
-| 2026-12-01 | **Medieval Origins Revival pinned to 6.6.0**, Icarus pinned to 2.13.2; no Sinytra Connector / Fabric Origins | MOR 6.7.x needs Fabric Origins through Connector and crashes on Origins (Forge) | Connector stack (team to confirm) |
+| 2026-12-01 | **Medieval Origins Revival pinned to 6.6.0**, Icarus pinned to 2.13.2; no Sinytra Connector / Fabric Origins | MOR 6.7.x needs Fabric Origins through Connector and crashes on Origins (Forge) | Connector stack: team chose 6.6.0 for now (marko, 2026-12-01); 6.7 trial listed in docs/future-trials.md |
 | 2026-12-01 | **Iron's Spells 'n Spellbooks pulled into Phase 1** | MOR race powers use its attributes; it was already KEEP for Phase 2 | Allowlisting 28 power errors |
 | 2026-12-01 | **AllTheLeaks** replaces Memory Leak Fix | fxmorin's Memory Leak Fix is no longer on CurseForge | Dropping leak fixes |
 | 2026-12-01 | Entity Culling marked client-only | Rendering-only mod; it is opted out of third-party downloads, so server installs can't fetch it | — |
