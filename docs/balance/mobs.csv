@@ -1,1 +1,5 @@
 id,name,source_mod,dimension,tier,level_min,level_max,base_hp,base_damage,base_armor,elite_allowed,spawn_rule,loot_table,notes
+crownfall:bandit (raider),Bandit Raider,crownfall,minecraft:overworld,T1,4,14,22,4,2,yes,biome modifier: plains/meadow/forest/savanna weight 6 groups 2-4 (night monster rules),crownfall:entities/bandit/raider,Slash hit at 0.45 s
+crownfall:bandit (archer),Bandit Archer,crownfall,minecraft:overworld,T1,4,14,18,arrow,1,yes,same,crownfall:entities/bandit/archer,Keeps 6-14 blocks; 1 s draw
+crownfall:bandit (rogue),Bandit Rogue,crownfall,minecraft:overworld,T1,4,14,18,3,1,yes,same,crownfall:entities/bandit/rogue,Fast (0.31); flanks
+crownfall:bandit (brute),Bandit Brute,crownfall,minecraft:overworld,T1,4,14,34,7,4,yes,same,crownfall:entities/bandit/brute,Slam hit at 0.8 s; 1.2x size; 40% knockback resist

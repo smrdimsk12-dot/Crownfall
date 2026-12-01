@@ -1,0 +1,57 @@
+package com.crownfall.registry;
+
+import com.crownfall.Crownfall;
+import net.minecraft.sounds.SoundEvent;
+import net.minecraft.sounds.SoundEvents;
+import net.minecraft.world.item.ArmorItem;
+import net.minecraft.world.item.ArmorMaterial;
+import net.minecraft.world.item.Items;
+import net.minecraft.world.item.Tier;
+import net.minecraft.world.item.crafting.Ingredient;
+
+import java.util.EnumMap;
+
+/**
+ * T1 Squire's Steel: a little better than iron, clearly below diamond (docs/balance/armor.csv, weapons.csv).
+ */
+public final class ModMaterials {
+    private ModMaterials() {}
+
+    /** Tool tier for the Squire's Steel weapon line. Iron: 250 uses, +2 damage; diamond: 1561, +3. */
+    public static final Tier SQUIRES_STEEL_TIER = new Tier() {
+        @Override public int getUses() { return 375; }
+        @Override public float getSpeed() { return 6.5f; }
+        @Override public float getAttackDamageBonus() { return 2.5f; }
+        @Override public int getLevel() { return 2; }
+        @Override public int getEnchantmentValue() { return 14; }
+        @Override public Ingredient getRepairIngredient() { return Ingredient.of(Items.IRON_INGOT); }
+    };
+
+    public static final ArmorMaterial SQUIRES_STEEL_ARMOR = new ArmorMaterial() {
+        // helmet 3, chest 6, legs 5, boots 2 = 16 (iron 15, diamond 20); toughness 1 (iron 0, diamond 2)
+        private final EnumMap<ArmorItem.Type, Integer> defense = new EnumMap<>(ArmorItem.Type.class);
+        {
+            defense.put(ArmorItem.Type.HELMET, 3);
+            defense.put(ArmorItem.Type.CHESTPLATE, 6);
+            defense.put(ArmorItem.Type.LEGGINGS, 5);
+            defense.put(ArmorItem.Type.BOOTS, 2);
+        }
+        private final EnumMap<ArmorItem.Type, Integer> durability = new EnumMap<>(ArmorItem.Type.class);
+        {
+            // vanilla base durability per slot (13, 15, 16, 11) times multiplier 20 (iron 15, diamond 33)
+            durability.put(ArmorItem.Type.HELMET, 13 * 20);
+            durability.put(ArmorItem.Type.CHESTPLATE, 16 * 20);
+            durability.put(ArmorItem.Type.LEGGINGS, 15 * 20);
+            durability.put(ArmorItem.Type.BOOTS, 11 * 20);
+        }
+        @Override public int getDurabilityForType(ArmorItem.Type type) { return durability.get(type); }
+        @Override public int getDefenseForType(ArmorItem.Type type) { return defense.get(type); }
+        @Override public int getEnchantmentValue() { return 12; }
+        @Override public SoundEvent getEquipSound() { return SoundEvents.ARMOR_EQUIP_IRON; }
+        @Override public Ingredient getRepairIngredient() { return Ingredient.of(Items.IRON_INGOT); }
+        /** Texture: assets/crownfall/textures/models/armor/squires_steel_layer_{1,2}.png */
+        @Override public String getName() { return Crownfall.MOD_ID + ":squires_steel"; }
+        @Override public float getToughness() { return 1.0f; }
+        @Override public float getKnockbackResistance() { return 0.0f; }
+    };
+}

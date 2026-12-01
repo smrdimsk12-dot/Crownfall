@@ -11,3 +11,6 @@
 - 2026-12-01: Phase 1 mods pinned from CurseForge: 121 jars (101 picks + 21 dependencies, Iron's Spells pulled forward) + Medieval Music resource pack. Forge 47.4.29. Dedicated server boot test PASS (Done in 19 s, strict log scan clean with 2 allowlisted MOR issues). Client not yet tested. Report: docs/playtests/2026-12-01-phase1-boot.md
 - 2026-12-01: 0.1.1-alpha: Kotlin for Forge pinned to 4.12.0 (4.13.0 crashed the client at launch, KI-7).
 - 2026-12-01: marko confirmed 0.1.1-alpha launches in the CurseForge app.
+
+## Unreleased (Phase 3: custom mod MVP)
+- 2026-12-01: `custom-mod/` builds `crownfall-0.3.0-alpha.1.jar` (Forge 47.4.29, GeckoLib 4.8.6). Squire's Steel armor + 6 weapons (Better Combat movesets; placeholder weapon icons), the Bandit (4 variants), the Bandit Lord (2 phases, intro, death scene, arena rules, party scaling, wipe reset, per-player loot, first-kill advancement), scaling engine v1 (yields to Auto Leveling while installed), "Lv N" mob HUD, placeholder Lord's Hall with `/crownfall arena bandit_lord`. Datagen for models, lang, loot, recipes, tags, sounds, advancements. 15 GameTests pass. Report: docs/playtests/2026-12-01-phase3-custom-mod.md

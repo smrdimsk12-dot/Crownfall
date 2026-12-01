@@ -1,0 +1,6 @@
+{
+  "parent": "minecraft:item/bow",
+  "textures": {
+    "layer0": "crownfall:item/squires_steel_shortbow_pulling_0"
+  }
+}

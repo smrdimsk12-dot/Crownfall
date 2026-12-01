@@ -1,0 +1,58 @@
+# `crownfall` — Crownfall's own Forge mod
+
+Minecraft 1.20.1, Forge 47.4.29, Java 17, ForgeGradle 6 + Parchment mappings, GeckoLib 4.8.6, Curios 5.14.1 (API only so far), Better Combat 1.9.0 (data files only). Mod ID `crownfall`, package `com.crownfall`. Licence: MIT for code, All Rights Reserved for art (owned by marko's team).
+
+## What is in it (Phase 3 MVP, 0.3.0-alpha.1)
+
+| Feature | Where | Status |
+|---|---|---|
+| **Squire's Steel armor** (T1, vanilla armor layers, designer's textures) | `registry/ModItems`, `registry/ModMaterials` | Done |
+| **Squire's Steel weapons**: longsword, arming sword, mace, spear, dagger, shortbow, each with a Better Combat moveset | `data/crownfall/weapon_attributes/` | Code done, **icons are placeholders** until the designer's files land |
+| **Bandit** (4 variants: raider, archer, rogue, brute; 11 animations) | `entity/bandit/` | Done |
+| **The Bandit Lord** (2 phases, 15 animations, intro, death scene) | `entity/lord/` | Done, needs a human playtest |
+| **Scaling engine v1** (spec §8.2 formula, 3 presets) | `scaling/` | Done |
+| **Mob level HUD** ("Lv N" above mobs) | `client/MobLevelHud` | Done |
+| **Bandit Fort** | placeholder Lord's Hall + `/crownfall arena bandit_lord` | Placeholder until the builders' NBT arrives |
+| GameTests (15) | `gametest/CrownfallGameTests` | All pass |
+
+## Build, test, data
+
+Needs JDK 17 (`JAVA_HOME`). From this folder:
+
+| Command | Does |
+|---|---|
+| `./gradlew build` | Builds `build/libs/crownfall-<version>.jar` (the jar that goes in the pack) |
+| `./gradlew runGameTestServer` | Starts a headless server, runs every GameTest, exits non-zero if one fails (~1 min after setup) |
+| `./gradlew runData` | Regenerates `src/generated/resources` (item models, lang, loot tables, recipes, tags, sounds.json, advancements). Commit the result |
+| `./gradlew runClient` | Dev client with GeckoLib and Curios (add other mods to `run/mods` by hand) |
+| `python3 tools/make_placeholder_structures.py` | Rewrites the placeholder `.nbt` files (Lord's Hall, GameTest platform) |
+
+## For the art team: where files go
+
+Drop exports exactly where the specs say; nothing else needs changing:
+
+- `src/main/resources/assets/crownfall/geo/*.geo.json`, `animations/*.animation.json`, `textures/entity/*.png`
+- Weapon icons: `src/main/resources/assets/crownfall/textures/item/squires_steel_<weapon>.png` (overwrite the placeholders; same names). When the 3D held models for the longsword and spear arrive, the coder switches their item models to `<name>_held` in `datagen/ModItemModels`.
+- Sounds: today every `crownfall:entity.*` sound borrows a vanilla sound (`datagen/ModSounds`). Put `.ogg` files in `assets/crownfall/sounds/` and point the event at them.
+- Bandit Fort: builders' `.nbt` pieces go in `src/main/resources/data/crownfall/structures/bandit_fort/` (names in `docs/art/specs/bandit-fort.md`); the jigsaw worldgen gets wired when they arrive.
+
+## How the Bandit Lord works (for testers and balancers)
+
+- **Arena:** his home point is where he spawned; radius 16 (config). He walks back if he strays, teleports home if he's pulled 24+ blocks away or stuck in a wall, and takes **no damage from players outside the arena** or from projectiles shot from more than 24 blocks.
+- **Intro** (4 s, invulnerable) when the first player enters; title card at 1 s.
+- **Phase 1 (100–50 %)**: cleave (hit 0.85 s, wide arc), overhead slam (hit 1.05 s, line, blade stuck until 2.0 s), shield bash when you hug him. At 75 % he whistles: 2 bandits (3 with 2+ players) join.
+- **Phase transition** at 50 % (3.5 s, invulnerable): throws the buckler away.
+- **Phase 2**: three-hit combo, faster overhead (×1.25), and a charge. If the charge ends in a wall or pillar he's **dazed for 1.8 s and takes ×1.5 damage**.
+- **Telegraphs:** red dust on the ground shows where each hit lands; he stops turning ~0.2 s before the hit, so a late sidestep or roll works.
+- **Anti-cheese:** immune to fall, wall, drowning, cactus; can't be leashed, ridden or pushed; knocks out pillars (dirt, cobble, planks, logs, stone…) under a player who climbs out of reach for 3 s (respects `mobGriefing`).
+- **Party scaling:** max HP = 500 × (1 + 0.35 × (players − 1)); it grows when more players walk in, never shrinks mid-fight.
+- **Wipe reset:** 30 s with no living player in the arena → full health, phase 1, adds removed, intro plays again.
+- **Death:** 6 s scene (kneels, takes off his helmet, last line as an action-bar subtitle at 4.4 s), then **every player who hit him gets their own loot roll** (`loot_tables/bosses/bandit_lord.json`) straight into their inventory. Advancement `crownfall:bandit_lord`.
+
+## Scaling engine
+
+`mobLevel = base(tier) + distance part (Overworld only, capped) + time part (capped) + random + elite bonus`, then HP × `(1 + hpPerLevel × level)`, armor + `armorPerLevel × level`, damage dealt × `(1 + damagePerLevel × level)` (applied in one place, so melee, arrows and explosions all scale). Values: `docs/balance/scaling.csv`; preset and dimension tiers in `config/crownfall-common.toml`.
+
+- **Auto Leveling is in the Phase 2 pack.** So no stat has two owners, the engine switches itself off when Auto Leveling is installed (`scaling.yieldToAutoLeveling = true`). Removing Auto Leveling (or setting that option to false) hands mob stats to this engine.
+- Bosses (`#crownfall:scaling_exempt`: Bandit Lord, Ender Dragon, Wither, Warden, Elder Guardian) keep fixed tier stats.
+- Bandits are clamped to their level band 4–14 (`scaling.levelBands`).

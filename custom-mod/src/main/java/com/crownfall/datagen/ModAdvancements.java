@@ -1,0 +1,36 @@
+package com.crownfall.datagen;
+
+import com.crownfall.Crownfall;
+import com.crownfall.registry.ModEntities;
+import com.crownfall.registry.ModItems;
+import net.minecraft.advancements.Advancement;
+import net.minecraft.advancements.FrameType;
+import net.minecraft.advancements.critereon.EntityPredicate;
+import net.minecraft.advancements.critereon.KilledTrigger;
+import net.minecraft.advancements.critereon.PlayerTrigger;
+import net.minecraft.core.HolderLookup;
+import net.minecraft.network.chat.Component;
+import net.minecraft.resources.ResourceLocation;
+import net.minecraftforge.common.data.ExistingFileHelper;
+import net.minecraftforge.common.data.ForgeAdvancementProvider;
+
+import java.util.function.Consumer;
+
+/** First-kill advancement per boss (spec §6.4). FTB Quests hooks onto these in Phase 6. */
+public class ModAdvancements implements ForgeAdvancementProvider.AdvancementGenerator {
+    @Override
+    public void generate(HolderLookup.Provider registries, Consumer<Advancement> saver, ExistingFileHelper files) {
+        Advancement root = Advancement.Builder.advancement()
+                .display(ModItems.SQUIRES_STEEL_HELMET.get(), Component.translatable("advancements.crownfall.root.title"),
+                        Component.translatable("advancements.crownfall.root.description"),
+                        ResourceLocation.withDefaultNamespace("textures/block/stone_bricks.png"), FrameType.TASK, false, false, false)
+                .addCriterion("tick", PlayerTrigger.TriggerInstance.tick())
+                .save(saver, ResourceLocation.fromNamespaceAndPath(Crownfall.MOD_ID, "root"), files);
+        Advancement.Builder.advancement().parent(root)
+                .display(ModItems.SQUIRES_STEEL_LONGSWORD.get(), Component.translatable("advancements.crownfall.bandit_lord.title"),
+                        Component.translatable("advancements.crownfall.bandit_lord.description"), null, FrameType.CHALLENGE, true, true, false)
+                .addCriterion("killed_bandit_lord", KilledTrigger.TriggerInstance.playerKilledEntity(
+                        EntityPredicate.Builder.entity().of(ModEntities.BANDIT_LORD.get())))
+                .save(saver, ResourceLocation.fromNamespaceAndPath(Crownfall.MOD_ID, "bandit_lord"), files);
+    }
+}

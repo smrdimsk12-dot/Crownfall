@@ -1,1 +1,5 @@
 id,name,source_mod,tier,slot,weight_class,armor,toughness,knockback_resist,extra_attributes,set_name,set_bonus_2,set_bonus_4,budget_armor,pct_over_budget,action,notes
+crownfall:squires_steel_helmet,Squire's Steel Helmet,crownfall,T1,HEAD,medium,3,1.0,0,,Squire's Steel,,,,,keep,Set total 16 armor (iron 15 / diamond 20); durability x20 (iron 15); set bonus TBD (Phase 4)
+crownfall:squires_steel_chestplate,Squire's Steel Chestplate,crownfall,T1,CHEST,medium,6,1.0,0,,Squire's Steel,,,,,keep,Set total 16 armor (iron 15 / diamond 20); durability x20 (iron 15); set bonus TBD (Phase 4)
+crownfall:squires_steel_leggings,Squire's Steel Leggings,crownfall,T1,LEGS,medium,5,1.0,0,,Squire's Steel,,,,,keep,Set total 16 armor (iron 15 / diamond 20); durability x20 (iron 15); set bonus TBD (Phase 4)
+crownfall:squires_steel_boots,Squire's Steel Boots,crownfall,T1,FEET,medium,2,1.0,0,,Squire's Steel,,,,,keep,Set total 16 armor (iron 15 / diamond 20); durability x20 (iron 15); set bonus TBD (Phase 4)

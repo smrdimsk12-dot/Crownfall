@@ -1,1 +1,7 @@
 id,name,source_mod,tier,family,damage,attack_speed,dps,reach,two_handed,special,special_cooldown_s,budget_dps,pct_over_budget,action,notes
+crownfall:squires_steel_longsword,Squire's Steel Longsword,crownfall,T1,Longsword,8.5,1.2,10.2,bettercombat:claymore,yes,,,,,keep,Untested in play; Better Combat preset reach
+crownfall:squires_steel_arming_sword,Squire's Steel Arming Sword,crownfall,T1,Arming sword,6.5,1.6,10.4,bettercombat:sword,no,,,,,keep,Pairs with a shield
+crownfall:squires_steel_mace,Squire's Steel Mace,crownfall,T1,Mace,7.5,1.2,9.0,bettercombat:mace,no,,,,,keep,Bonus vs armored/undead planned (not in MVP)
+crownfall:squires_steel_spear,Squire's Steel Spear,crownfall,T1,Spear,6.5,1.4,9.1,bettercombat:spear,yes,,,,,keep,Longest reach (preset)
+crownfall:squires_steel_dagger,Squire's Steel Dagger,crownfall,T1,Dagger,4.5,2.2,9.9,bettercombat:dagger,no,,,,,keep,Dual wield
+crownfall:squires_steel_shortbow,Squire's Steel Shortbow,crownfall,T1,Shortbow,arrow x0.9,full draw 0.7 s,,vanilla bow range,yes,,,,,keep,Draws 30% faster than a vanilla bow; 420 durability

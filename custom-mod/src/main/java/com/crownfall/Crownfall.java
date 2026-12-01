@@ -1,0 +1,63 @@
+package com.crownfall;
+
+import com.crownfall.command.CrownfallCommands;
+import com.crownfall.config.CrownfallConfig;
+import com.crownfall.entity.bandit.BanditEntity;
+import com.crownfall.entity.lord.BanditLordEntity;
+import com.crownfall.network.CrownfallNetwork;
+import com.crownfall.registry.ModCreativeTabs;
+import com.crownfall.registry.ModEntities;
+import com.crownfall.registry.ModItems;
+import com.crownfall.registry.ModSounds;
+import com.crownfall.scaling.MobLevelEngine;
+import com.mojang.logging.LogUtils;
+import net.minecraft.world.entity.SpawnPlacements;
+import net.minecraft.world.entity.monster.Monster;
+import net.minecraft.world.level.levelgen.Heightmap;
+import net.minecraftforge.common.MinecraftForge;
+import net.minecraftforge.event.entity.EntityAttributeCreationEvent;
+import net.minecraftforge.event.entity.SpawnPlacementRegisterEvent;
+import net.minecraftforge.eventbus.api.IEventBus;
+import net.minecraftforge.fml.common.Mod;
+import net.minecraftforge.fml.config.ModConfig;
+import net.minecraftforge.fml.event.lifecycle.FMLCommonSetupEvent;
+import net.minecraftforge.fml.javafmlmod.FMLJavaModLoadingContext;
+import org.slf4j.Logger;
+
+@Mod(Crownfall.MOD_ID)
+public final class Crownfall {
+    public static final String MOD_ID = "crownfall";
+    public static final Logger LOGGER = LogUtils.getLogger();
+
+    public Crownfall(FMLJavaModLoadingContext context) {
+        IEventBus modBus = context.getModEventBus();
+        context.registerConfig(ModConfig.Type.COMMON, CrownfallConfig.COMMON_SPEC);
+        context.registerConfig(ModConfig.Type.CLIENT, CrownfallConfig.CLIENT_SPEC);
+
+        ModItems.ITEMS.register(modBus);
+        ModEntities.ENTITIES.register(modBus);
+        ModSounds.SOUNDS.register(modBus);
+        ModCreativeTabs.TABS.register(modBus);
+
+        modBus.addListener(this::commonSetup);
+        modBus.addListener(this::registerAttributes);
+        modBus.addListener(this::registerSpawnPlacements);
+
+        MinecraftForge.EVENT_BUS.register(new MobLevelEngine());
+        MinecraftForge.EVENT_BUS.addListener(CrownfallCommands::register);
+    }
+
+    private void commonSetup(FMLCommonSetupEvent event) {
+        event.enqueueWork(CrownfallNetwork::register);
+    }
+
+    private void registerAttributes(EntityAttributeCreationEvent event) {
+        event.put(ModEntities.BANDIT.get(), BanditEntity.createAttributes().build());
+        event.put(ModEntities.BANDIT_LORD.get(), BanditLordEntity.createAttributes().build());
+    }
+
+    private void registerSpawnPlacements(SpawnPlacementRegisterEvent event) {
+        event.register(ModEntities.BANDIT.get(), SpawnPlacements.Type.ON_GROUND, Heightmap.Types.MOTION_BLOCKING_NO_LEAVES,
+                Monster::checkMonsterSpawnRules, SpawnPlacementRegisterEvent.Operation.REPLACE);
+    }
+}

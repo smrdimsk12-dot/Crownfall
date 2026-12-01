@@ -1,0 +1,110 @@
+{
+  "entity.bandit.bow_release": {
+    "sounds": [
+      {
+        "type": "event",
+        "name": "entity.arrow.shoot"
+      }
+    ],
+    "subtitle": "subtitles.crownfall.entity.bandit.bow_release"
+  },
+  "entity.bandit.swing": {
+    "sounds": [
+      {
+        "type": "event",
+        "name": "entity.player.attack.sweep"
+      }
+    ],
+    "subtitle": "subtitles.crownfall.entity.bandit.swing"
+  },
+  "entity.bandit.whistle": {
+    "sounds": [
+      {
+        "type": "event",
+        "name": "entity.villager.celebrate"
+      }
+    ],
+    "subtitle": "subtitles.crownfall.entity.bandit.whistle"
+  },
+  "entity.bandit_lord.cleaver_drop": {
+    "sounds": [
+      {
+        "type": "event",
+        "name": "block.anvil.land"
+      }
+    ],
+    "subtitle": "subtitles.crownfall.entity.bandit_lord.cleaver_drop"
+  },
+  "entity.bandit_lord.crash": {
+    "sounds": [
+      {
+        "type": "event",
+        "name": "entity.zombie.attack_wooden_door"
+      }
+    ],
+    "subtitle": "subtitles.crownfall.entity.bandit_lord.crash"
+  },
+  "entity.bandit_lord.impact": {
+    "sounds": [
+      {
+        "type": "event",
+        "name": "entity.generic.explode"
+      }
+    ],
+    "subtitle": "subtitles.crownfall.entity.bandit_lord.impact"
+  },
+  "entity.bandit_lord.roar": {
+    "sounds": [
+      {
+        "type": "event",
+        "name": "entity.ravager.roar"
+      }
+    ],
+    "subtitle": "subtitles.crownfall.entity.bandit_lord.roar"
+  },
+  "entity.bandit_lord.scrape": {
+    "sounds": [
+      {
+        "type": "event",
+        "name": "block.gravel.step"
+      }
+    ],
+    "subtitle": "subtitles.crownfall.entity.bandit_lord.scrape"
+  },
+  "entity.bandit_lord.shield_bash": {
+    "sounds": [
+      {
+        "type": "event",
+        "name": "item.shield.block"
+      }
+    ],
+    "subtitle": "subtitles.crownfall.entity.bandit_lord.shield_bash"
+  },
+  "entity.bandit_lord.swing": {
+    "sounds": [
+      {
+        "type": "event",
+        "name": "entity.player.attack.sweep"
+      }
+    ],
+    "subtitle": "subtitles.crownfall.entity.bandit_lord.swing"
+  },
+  "entity.bandit_lord.whistle": {
+    "sounds": [
+      {
+        "type": "event",
+        "name": "event.raid.horn"
+      }
+    ],
+    "subtitle": "subtitles.crownfall.entity.bandit_lord.whistle"
+  },
+  "entity.bandit_lord.windup": {
+    "sounds": [
+      {
+        "type": "event",
+        "name": "entity.ravager.attack"
+      }
+    ],
+    "subtitle": "subtitles.crownfall.entity.bandit_lord.windup"
+  }
+}

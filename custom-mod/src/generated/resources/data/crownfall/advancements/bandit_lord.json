@@ -1,0 +1,41 @@
+{
+  "parent": "crownfall:root",
+  "criteria": {
+    "killed_bandit_lord": {
+      "conditions": {
+        "entity": [
+          {
+            "condition": "minecraft:entity_properties",
+            "entity": "this",
+            "predicate": {
+              "type": "crownfall:bandit_lord"
+            }
+          }
+        ]
+      },
+      "trigger": "minecraft:player_killed_entity"
+    }
+  },
+  "display": {
+    "announce_to_chat": true,
+    "description": {
+      "translate": "advancements.crownfall.bandit_lord.description"
+    },
+    "frame": "challenge",
+    "hidden": false,
+    "icon": {
+      "item": "crownfall:squires_steel_longsword",
+      "nbt": "{Damage:0}"
+    },
+    "show_toast": true,
+    "title": {
+      "translate": "advancements.crownfall.bandit_lord.title"
+    }
+  },
+  "requirements": [
+    [
+      "killed_bandit_lord"
+    ]
+  ],
+  "sends_telemetry_event": true
+}
