@@ -63,6 +63,8 @@ for m in metas:
         row["added_in_batch"] = batch
     if p is not None and not row.get("why_included"):
         row["why_included"] = p["why"]
+    if new and p is not None:  # a batch pick with no Phase 0 row: not a library
+        row.update(category=p["category"], phase0_decision="KEEP", notes=f"Picked in {batch}")
     by_id[pid] = row
     (added if new else updated).append(t["name"])
 

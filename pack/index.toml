@@ -32,6 +32,11 @@ hash = "7885154390b9961ed757a8f2178a09ab00f20a90d53fa9ba13851474a3d6fbe8"
 metafile = true
 
 [[files]]
+file = "mods/aether-lost-content.pw.toml"
+hash = "0093665794d9745c4d0529f78694aad2c852f31ea0e8f8cdc2fdc0d42ab86ca6"
+metafile = true
+
+[[files]]
 file = "mods/aether-redux.pw.toml"
 hash = "d048f98d10417b021af855c88f294939ea01967aa34ae5f7fb4acab99142388c"
 metafile = true
@@ -84,6 +89,16 @@ metafile = true
 [[files]]
 file = "mods/amendments.pw.toml"
 hash = "4327ca177fdbd9cfc0c2f442bec68899b6c8e8eb46f0e6b04548178c244b6a84"
+metafile = true
+
+[[files]]
+file = "mods/ancient-aether.pw.toml"
+hash = "d9d75846b3bf93dec9da3d85f5d72a7e1ab5849ee38b81d276a7429291a92ebf"
+metafile = true
+
+[[files]]
+file = "mods/another-furniture.pw.toml"
+hash = "892330f5c44888f1fbdd552b728acf89af7bc32a8cbb9ff5cd17c4a453508fc4"
 metafile = true
 
 [[files]]
@@ -367,6 +382,11 @@ hash = "6a62d8663df5fe33f18c8a0d3784a3aab183b252c620c45fc98e677a71b06cde"
 metafile = true
 
 [[files]]
+file = "mods/critters-and-companions.pw.toml"
+hash = "7636cefa918d5180c16e17708c9cd9c22c7b0c0b70b88bf0423d4c737895f1b1"
+metafile = true
+
+[[files]]
 file = "mods/cultural-delights.pw.toml"
 hash = "8d1ee700ac8573acd3c863aa26fa4a15977962d3c888775b60be2248b9e39c19"
 metafile = true
@@ -412,6 +432,16 @@ hash = "8f594551016c01eca3ef1700837f98a0b73b69f6244b7f27c87a6a88c28310c8"
 metafile = true
 
 [[files]]
+file = "mods/doggy-talents-next.pw.toml"
+hash = "1f6205e64db7a5ddcdf4ab5d2494cda5ec9cacfb02cd467fbed1454d389cb74b"
+metafile = true
+
+[[files]]
+file = "mods/domestication-innovation.pw.toml"
+hash = "2aa8e99103e73af719667f2c03ab4380b1febed92cce4724aff8a5ec0e3cafea"
+metafile = true
+
+[[files]]
 file = "mods/domum-ornamentum.pw.toml"
 hash = "09d1ec8d202d90e6146086e107aefcd892f17fc3a4d98311c8b5e54845da4ef7"
 metafile = true
@@ -429,6 +459,11 @@ metafile = true
 [[files]]
 file = "mods/dungeon-crawl.pw.toml"
 hash = "3a4845166040ce2be2967b33371140b809b8d49889ba99f91da78e0228cd6f8e"
+metafile = true
+
+[[files]]
+file = "mods/dungeon-now-loading.pw.toml"
+hash = "af097b6f2410753807820ee99aba227115fe51b00638eb22486c9d6e95204381"
 metafile = true
 
 [[files]]
@@ -509,6 +544,11 @@ metafile = true
 [[files]]
 file = "mods/essential-mod.pw.toml"
 hash = "692d892bde60d9ddce7bbe3d238cca3f73c8bb238839112cdb65bf83caac8e06"
+metafile = true
+
+[[files]]
+file = "mods/exotic-birds.pw.toml"
+hash = "e2526645a227e5b8c705a323a991fecc123dc5ddd610b9bb3a285f7337df8cc4"
 metafile = true
 
 [[files]]
@@ -629,6 +669,16 @@ metafile = true
 [[files]]
 file = "mods/goblin-traders.pw.toml"
 hash = "603b8fe672b8f62539763ee788341ede0c6441abe0cc3cf5f1b58c1094714b27"
+metafile = true
+
+[[files]]
+file = "mods/grimoire-of-gaia.pw.toml"
+hash = "8df73d5cb8ce5a3ba08791c248a57c4b277bb356840167818baeac8e946e96a2"
+metafile = true
+
+[[files]]
+file = "mods/gtbcs-spelllib.pw.toml"
+hash = "04ad69a084ff8f1c567e10d10c98737188531f75466d69a2a40ff559da8d20e1"
 metafile = true
 
 [[files]]
@@ -942,6 +992,11 @@ hash = "1a532b32c3919e3eb8f47e29296625ab2f8acbe8c2322b8445f0ee013e66611e"
 metafile = true
 
 [[files]]
+file = "mods/miners-delight-plus.pw.toml"
+hash = "aad8873c7f7f78075340c2e3dac5b2496759cffb2798a65c0649c57f99aa958d"
+metafile = true
+
+[[files]]
 file = "mods/mmmmmmmmmmmm.pw.toml"
 hash = "230b5d280d6d121701c8f275ae47dca348e806738d03767aa8e450e7267ef908"
 metafile = true
@@ -1042,8 +1097,18 @@ hash = "2ceb363055eaf4ba923377875f452b9cb1eab6e145c50866aed7be0c47e7f6a2"
 metafile = true
 
 [[files]]
+file = "mods/not-enough-animations.pw.toml"
+hash = "e7ee5d917a1c22c2954086ddbcb5c664d3f530575e9901ef716e2dc07437c7c2"
+metafile = true
+
+[[files]]
 file = "mods/nullscape.pw.toml"
 hash = "215cb5123319ccd019db178b94ab2ab70db66a11c1b0ae722afefea885396e7a"
+metafile = true
+
+[[files]]
+file = "mods/oceans-delight.pw.toml"
+hash = "57f6793fdca748db18eb33a34344f68804e881af07c5e032073d8b33ee683a54"
 metafile = true
 
 [[files]]
@@ -1362,6 +1427,11 @@ hash = "ed38e540e2cb42ae88c45588884bd08762850151a0df3b7a2d1982eb921758be"
 metafile = true
 
 [[files]]
+file = "mods/supplementaries-squared.pw.toml"
+hash = "d5668b4c6caa507eec30b0486f38fbd172dfae0ef988abe564b73aef083a32cd"
+metafile = true
+
+[[files]]
 file = "mods/supplementaries.pw.toml"
 hash = "b686aa66797d05d76a8669099eb24a90630c32af39012ee50b86f1942b797eb9"
 metafile = true
@@ -1414,6 +1484,11 @@ metafile = true
 [[files]]
 file = "mods/tidal-towns.pw.toml"
 hash = "3f5f5a5b8b4d86ca506ae95057bd89f71d6315bbbe6043f7c6faf71547ec33d1"
+metafile = true
+
+[[files]]
+file = "mods/to-tweaks-irons-spells.pw.toml"
+hash = "373eee111d1d5cff692e77fe88ea5371d6cd848cf6dc1c3e846baac1f7ac4340"
 metafile = true
 
 [[files]]

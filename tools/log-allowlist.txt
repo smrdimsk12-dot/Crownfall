@@ -48,3 +48,11 @@ Couldn't parse element loot_tables:stoneholm:
 enigmaticaddons:recipes/generic/the_bless
 # KI-38: Bumblezone trade data for optional mods (rats, thermal, Apotheosis vials)
 Trade result entry is set to required but .* item does not exist\.
+# KI-42: Dungeon Now Loading's client-only mixin probed on the dedicated server (harmless)
+invalid dist DEDICATED_SERVER
+# KI-43: Traveloptics optional-compat tag references L_Ender's Cataclysm (not in the pack)
+Couldn.t load tag traveloptics:\S+ as it is missing following references: cataclysm:
+Couldn't parse element loot_tables:traveloptics:chests/abyssal_ruins_additions
+Failed parsing gems file traveloptics:
+# Apotheosis prints this right after each failed file; the file name line above is what names the cause
+\[Apotheosis : Adventure/\]: Underlying Exception:\s*$

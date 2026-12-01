@@ -392,3 +392,18 @@ Nether Exotics,486029,,nether-s-exoticism-1.20.1-1.2.9.jar,5825956,both,food,,Ne
 Tidal Towns,891880,,tidal-towns-2.0.jar,8926736,both,struct,,Ocean villages,,,,,p2-batch09,server PASS 2026-12-01,New in Phase 2 batch 9 (not in the Phase 0 list),available,KEEP,2026-12-01
 "Underground Villages, Stoneholm (Fabric/Forge/NeoForge)",1123746,,underground_village-1.5.7.jar,7633515,both,struct,,Underground villages,,,,,p2-batch09,server PASS 2026-12-01,New in Phase 2 batch 9 (not in the Phase 0 list),available,KEEP,2026-12-01
 YetAnotherConfigLib,667299,,yet_another_config_lib_v3-3.6.6+1.20.1-forge.jar,6336646,both,lib,,,,,,,p2-batch09,server PASS 2026-12-01,Dependency pulled in by p2-batch09,available,LIB,2026-12-01
+Aether: Lost Content Addon,318602,,lost_aether_content-1.20.1-1.2.3.jar,4927038,both,dims,,Aether add-on (also fixes Redux compat errors),,,,,batch10,server boot PASS 2026-12-01,Picked in batch10,available,KEEP,2026-12-01
+Ancient Aether,886751,,ancient_aether-0.9.10.jar,6400544,both,dims,,Aether add-on (also fixes Redux compat errors),,,,,batch10,server boot PASS 2026-12-01,Picked in batch10,available,KEEP,2026-12-01
+Another Furniture,610492,,another_furniture-forge-1.20.1-3.0.4.jar,7131795,both,build,,Furniture,,,,,batch10,server boot PASS 2026-12-01,Picked in batch10,available,KEEP,2026-12-01
+Critters and Companions,574913,,crittersandcompanions-forge-1.20.1-2.7.1.jar,8685426,both,mobs,,Small ambient creatures,,,,,batch10,server boot PASS 2026-12-01,Picked in batch10,available,KEEP,2026-12-01
+Doggy Talents Next,694492,,DoggyTalentsNext-1.20.1-1.19.3.jar,9916666,both,mobs,,Dog companions that level up,,,,,batch10,server boot PASS 2026-12-01,Picked in batch10,available,KEEP,2026-12-01
+Domestication Innovation,591149,,domesticationinnovation-1.7.1-1.20.1.jar,4911955,both,mobs,,Pet commands and enchants,,,,,batch10,server boot PASS 2026-12-01,Picked in batch10,available,KEEP,2026-12-01
+Dungeon Now Loading 2%,638535,,Dungeon Now Loading-forge-1.20.1-2.2.jar,8023973,both,struct,,Dungeons,,,,,batch10,server boot PASS 2026-12-01,Picked in batch10,available,KEEP,2026-12-01
+Exotic Birds,242830,,exoticbirds-1.20.1-1.0.1.jar,8365770,both,mobs,,Birds for a living world,,,,,batch10,server boot PASS 2026-12-01,Picked in batch10,available,KEEP,2026-12-01
+Grimoire of Gaia,228948,,GrimoireOfGaia4-1.20.1-4.0.0-alpha.12.jar,7187135,both,mobs,,"Fantasy creatures (v4 alpha, KI-45)",,,,,batch10,server boot PASS 2026-12-01,Picked in batch10,available,KEEP,2026-12-01
+GTBC's SpellLib/API,1194714,,gtbcs_spell_lib-3.1.2-1.20.1.jar,9943903,both,lib,,,,,,,batch10,server boot PASS 2026-12-01,Dependency pulled in by batch10,available,LIB,2026-12-01
+Miner's Delight +,689630,,miners_delight-1.20.1-1.4.5-backport.jar,8154984,both,food,,Cave food,,,,,batch10,server boot PASS 2026-12-01,Picked in batch10,available,KEEP,2026-12-01
+Not Enough Animations,433760,,notenoughanimations-forge-1.12.7-mc1.20.1.jar,9396176,client,audio,,Third-person animations,,,,,batch10,server boot PASS 2026-12-01,Picked in batch10,available,KEEP,2026-12-01
+Ocean's Delight,841262,,oceansdelight-1.0.2-1.20.jar,4652060,both,food,,Seafood,,,,,batch10,server boot PASS 2026-12-01,Picked in batch10,available,KEEP,2026-12-01
+Supplementaries Squared,838411,,suppsquared-1.20-1.1.29.jar,7440331,both,build,,Supplementaries add-on,,,,,batch10,server boot PASS 2026-12-01,Picked in batch10,available,KEEP,2026-12-01
+T.O Magic 'n Extras - Iron's Spells Addon,1046916,,traveloptics-7.2.0-1.20.1.jar,9588270,both,magic,,Iron's Spells add-on with bosses (filename traveloptics),,,,,batch10,server boot PASS 2026-12-01,Picked in batch10,available,KEEP,2026-12-01

@@ -15,12 +15,13 @@ Spec §18. Mods go in as batches of 25 or fewer. After each batch we run a serve
 | 7 | batch-07-building.csv | 23 | Macaw's, Rechiseled, Handcrafted, Twigs, Woodworks… | PASS, Done 68 s | **Client launch PASS** on marko's PC (`../playtests/2026-12-01-phase2-client-b7.md`) |
 | 8 | batch-08-more-content.csv | 20 | Alex's Caves, Bumblezone, End Island, Unusual End, Forbidden & Arcanus, Knight Quest… | PASS, Done 88 s | Bosses'Rise removed (dragon boss); Enemy Expansion removed (KI-32) |
 | 9 | batch-09-extras.csv | 15 | Aether Redux, Enigmatic Legacy, Bakery/Brewery, Moog's Nether/Soaring, Tidal Towns, Stoneholm | PASS, Done 139 s | Apotheotic Additions removed (KI-39) |
+| 10 | batch-10-research-1.csv | 14 | Aether add-ons, Doggy Talents, Exotic Birds, Critters, Domestication Innovation, T.O Magic 'n Extras, Another Furniture, Supplementaries Squared, Miner's/Ocean's Delight, Dungeon Now Loading, Grimoire of Gaia, Not Enough Animations | PASS, Done 163 s | Every Compat removed (KI-44); Traveloptics gem data allowlisted (KI-43); Gaia is an alpha (KI-45) |
 
-**Total: 322 mod jars + 2 resource packs** (Phase 1 had 121). Batches 1–9 picked 177 mods; the rest are dependencies.
+**Total: 337 mod jars + 2 resource packs** (Phase 1 had 121). Batches 1–10 picked 191 mods; the rest are dependencies.
 
 ## Client-side mods to check by launching the client
 
-The server test can't see client-only problems (KI-7), so a client launch on marko's PC runs every few batches. Client-only picks in Phase 2: Biome Music (batch 1), Medieval Paintings resource pack (batch 7). Every other Phase 2 mod is `both`, so the client launch also covers their renderers, models and animations (GeckoLib errors seen at batch 7 are cosmetic).
+The server test can't see client-only problems (KI-7), so a client launch on marko's PC runs every few batches. Client-only picks in Phase 2: Biome Music (batch 1), Medieval Paintings resource pack (batch 7), Not Enough Animations (batch 10). Every other Phase 2 mod is `both`, so the client launch also covers their renderers, models and animations (GeckoLib errors seen at batch 7 are cosmetic).
 
 ## Rules we apply while adding mods
 
@@ -31,6 +32,6 @@ The server test can't see client-only problems (KI-7), so a client launch on mar
 
 ## Still to do for the Phase 2 Definition of Done
 
-- About 70 more mods to reach ~400: the Phase 0 candidate list is used up, so this needs a new research round (structures, mobs, weapons, magic add-ons, QoL).
+- About 60 more mods to reach ~400. Research round 1 became batch 10; next rounds: structures, mobs, weapons, magic add-ons, QoL.
 - Configure scaling to spec §8.2 (Auto Leveling, Champions tiers, In Control! safe radius) and structure distance tiers (worldgen-decision.md §6).
 - Every mod dimension reachable (portal test), structure tour on the test seed, 2 h soak test, then tag `v0.2`.
