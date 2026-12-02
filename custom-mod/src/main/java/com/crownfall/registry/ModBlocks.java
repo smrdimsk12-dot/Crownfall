@@ -51,15 +51,26 @@ public final class ModBlocks {
         return BlockBehaviour.Properties.of().mapColor(MapColor.METAL).requiresCorrectToolForDrops().strength(3.0f).sound(SoundType.METAL).noOcclusion();
     }
 
-    private static <T extends Block> RegistryObject<T> block(String name, Supplier<T> factory) {
+    static <T extends Block> RegistryObject<T> block(String name, Supplier<T> factory) {
         RegistryObject<T> block = BLOCKS.register(name, factory);
         ModItems.ITEMS.register(name, () -> new BlockItem(block.get(), new Item.Properties()));
         ALL.add(block);
         return block;
     }
 
+    /** A block with no item of its own (vine middles, potted plants). It still gets a loot table. */
+    static <T extends Block> RegistryObject<T> blockNoItem(String name, Supplier<T> factory) {
+        RegistryObject<T> block = BLOCKS.register(name, factory);
+        ALL.add(block);
+        return block;
+    }
+
     public static List<RegistryObject<? extends Block>> all() {
         return ALL;
+    }
+
+    static {
+        VerdantBlocks.init();
     }
 
     private ModBlocks() {}

@@ -53,6 +53,7 @@ public final class Crownfall {
 
     private void commonSetup(FMLCommonSetupEvent event) {
         event.enqueueWork(CrownfallNetwork::register);
+        event.enqueueWork(com.crownfall.registry.VerdantBlocks::registerPots);
     }
 
     private void registerAttributes(EntityAttributeCreationEvent event) {

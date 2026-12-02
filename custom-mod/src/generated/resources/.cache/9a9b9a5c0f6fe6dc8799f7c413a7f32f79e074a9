@@ -1,8 +1,25 @@
-// 1.20.1	2026-12-02T17:24:17.997162164	Tags for minecraft:item mod id crownfall
+// 1.20.1	2026-12-02T22:56:48.470475659	Tags for minecraft:item mod id crownfall
+25dca5b04bac01b1659959d53b80fc9212211d0b data/crownfall/tags/items/ancientwood_logs.json
 7623d8391b462e9ad81e99614477c68373bccd89 data/curios/tags/items/back.json
-aef70d6cdabcbd362543362a3f2063a68efb8dd8 data/curios/tags/items/belt.json
-599ac4942028e3a5a841e38cc22210d287d3ff60 data/curios/tags/items/charm.json
-33aca981e62b38b5cc06184e3de6b202031b5cb2 data/curios/tags/items/necklace.json
-d6773c938f888de1af215a05f1973f74447a5e8c data/curios/tags/items/ring.json
+ccd0b0a247cac83ba8e49a1886fa560c853fa106 data/curios/tags/items/belt.json
+d5ae44209fe583a36fd104b0e49f9b4378eea283 data/curios/tags/items/charm.json
+4436f7fd898a8eddb6d9afc12a8e56880a45765a data/curios/tags/items/necklace.json
+9c2591ec54cf5fd1244d11ebff90fe62550937d4 data/curios/tags/items/ring.json
+0fb587728d920e82f09ddba804cf34971b6a91a2 data/forge/tags/items/tools/bows.json
 19be7ebf7b3c49eda4c695331b80b9d332240d50 data/forge/tags/items/tools/crossbows.json
 3773b1e0f30be0904457e0cd0f44309fe257a9bd data/forge/tags/items/tools/shields.json
+0437fcd1e1955f24419d3fb41529ad9cfc8a4bdc data/minecraft/tags/items/axes.json
+83ba0cbb12bf4c440d910983bc326bf1574d92e2 data/minecraft/tags/items/leaves.json
+1fc9b6fc1b1c83a914b5ab332b2e17ef74fe20d9 data/minecraft/tags/items/logs_that_burn.json
+b2e2177ef3759c6c11a89b62082e069bd3d9763b data/minecraft/tags/items/planks.json
+601a5b25cda383338577c02388a03599d93d10e4 data/minecraft/tags/items/saplings.json
+7bc36079fdcee5e8074813eb57ef897b39725435 data/minecraft/tags/items/slabs.json
+ae8198a0f38829c5f6ae409a7ada9ae20c9c2526 data/minecraft/tags/items/small_flowers.json
+3d8a21c999e49d88d2cebcec7976a7c306fb1caa data/minecraft/tags/items/stairs.json
+746e2a972ff0df2c523dee5a26f59f9e2a82a6b0 data/minecraft/tags/items/swords.json
+e1fddc9a5b027853fe25789cb9d6840fefb1e822 data/minecraft/tags/items/walls.json
+70ae84c27bf13538bcafbdd9013c4c7797430845 data/minecraft/tags/items/wooden_doors.json
+5b9d9359934dedaf2b0bcf573acdb64f7602c39a data/minecraft/tags/items/wooden_fences.json
+deda63407ac07d20e9103b979ca480d3e0b751ab data/minecraft/tags/items/wooden_slabs.json
+0cf9143c44a712c66c9ae6a43a008cb12a84ab9d data/minecraft/tags/items/wooden_stairs.json
+07d0e91f5cc4326930a1d3d321013965440e4361 data/minecraft/tags/items/wooden_trapdoors.json

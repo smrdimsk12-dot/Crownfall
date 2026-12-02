@@ -1,0 +1,14 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "building",
+  "group": "planks",
+  "ingredients": [
+    {
+      "tag": "crownfall:ancientwood_logs"
+    }
+  ],
+  "result": {
+    "count": 4,
+    "item": "crownfall:ancientwood_planks"
+  }
+}

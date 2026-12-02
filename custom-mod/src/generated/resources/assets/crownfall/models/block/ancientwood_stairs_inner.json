@@ -1,0 +1,8 @@
+{
+  "parent": "minecraft:block/inner_stairs",
+  "textures": {
+    "bottom": "crownfall:block/ancientwood_planks",
+    "side": "crownfall:block/ancientwood_planks",
+    "top": "crownfall:block/ancientwood_planks"
+  }
+}

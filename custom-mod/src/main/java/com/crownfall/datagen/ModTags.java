@@ -3,6 +3,7 @@ package com.crownfall.datagen;
 import com.crownfall.Crownfall;
 import com.crownfall.entity.lord.BanditLordEntity;
 import com.crownfall.registry.ModEntities;
+import com.crownfall.registry.VerdantBlocks;
 import com.crownfall.scaling.MobLevels;
 import net.minecraft.core.HolderLookup;
 import net.minecraft.core.registries.Registries;
@@ -55,6 +56,7 @@ public final class ModTags {
             tag(BlockTags.MINEABLE_WITH_PICKAXE).add(com.crownfall.registry.ModBlocks.SUN_SHRINE.get(), com.crownfall.registry.ModBlocks.CANDELABRUM.get(),
                     com.crownfall.registry.ModBlocks.RELIQUARY.get(), com.crownfall.registry.ModBlocks.KNIGHT_EFFIGY.get(),
                     com.crownfall.registry.ModBlocks.GREAT_BELL_CRACKED.get());
+            verdant();
             // What players pillar up with. Arena stone (stone bricks, andesite) is deliberately not here.
             tag(BanditLordEntity.PILLAR_BREAKABLE)
                     .addTag(BlockTags.DIRT).addTag(BlockTags.SAND).addTag(BlockTags.PLANKS).addTag(BlockTags.LOGS)
@@ -65,7 +67,55 @@ public final class ModTags {
                             net.minecraft.world.level.block.Blocks.DEEPSLATE, net.minecraft.world.level.block.Blocks.TUFF,
                             net.minecraft.world.level.block.Blocks.DIORITE, net.minecraft.world.level.block.Blocks.GRANITE);
         }
+    
+        private void verdant() {
+            tag(LOGS_ANCIENTWOOD).add(VerdantBlocks.ANCIENTWOOD_LOG.get(), VerdantBlocks.ANCIENTWOOD_WOOD.get(), VerdantBlocks.STRIPPED_ANCIENTWOOD_LOG.get(), VerdantBlocks.STRIPPED_ANCIENTWOOD_WOOD.get());
+            tag(BlockTags.LOGS_THAT_BURN).addTag(LOGS_ANCIENTWOOD);
+            tag(BlockTags.PLANKS).add(VerdantBlocks.ANCIENTWOOD_PLANKS.get());
+            tag(BlockTags.WOODEN_STAIRS).add(VerdantBlocks.ANCIENTWOOD_STAIRS.get());
+            tag(BlockTags.WOODEN_SLABS).add(VerdantBlocks.ANCIENTWOOD_SLAB.get());
+            tag(BlockTags.WOODEN_FENCES).add(VerdantBlocks.ANCIENTWOOD_FENCE.get());
+            tag(BlockTags.FENCE_GATES).add(VerdantBlocks.ANCIENTWOOD_FENCE_GATE.get());
+            tag(BlockTags.WOODEN_DOORS).add(VerdantBlocks.ANCIENTWOOD_DOOR.get());
+            tag(BlockTags.WOODEN_TRAPDOORS).add(VerdantBlocks.ANCIENTWOOD_TRAPDOOR.get());
+            tag(BlockTags.LEAVES).add(VerdantBlocks.ANCIENTWOOD_LEAVES.get());
+            tag(BlockTags.SAPLINGS).add(VerdantBlocks.ANCIENTWOOD_SAPLING.get());
+            tag(BlockTags.SMALL_FLOWERS).add(VerdantBlocks.STARBLOOM.get());
+            tag(BlockTags.FLOWER_POTS).add(VerdantBlocks.POTTED_ANCIENTWOOD_SAPLING.get(), VerdantBlocks.POTTED_GLOWCAP_MUSHROOM.get(), VerdantBlocks.POTTED_STARBLOOM.get());
+            tag(BlockTags.STAIRS).add(VerdantBlocks.POLISHED_ELVEN_MARBLE_STAIRS.get(), VerdantBlocks.ELVEN_MARBLE_BRICK_STAIRS.get());
+            tag(BlockTags.SLABS).add(VerdantBlocks.POLISHED_ELVEN_MARBLE_SLAB.get(), VerdantBlocks.ELVEN_MARBLE_BRICK_SLAB.get());
+            tag(BlockTags.WALLS).add(VerdantBlocks.ELVEN_MARBLE_BRICK_WALL.get());
+            tag(BlockTags.CLIMBABLE).add(VerdantBlocks.WILLOW_VINES.get(), VerdantBlocks.WILLOW_VINES_PLANT.get());
+            tag(BlockTags.MINEABLE_WITH_AXE).add(VerdantBlocks.GLOWCAP_CAP_BLOCK.get(), VerdantBlocks.GLOWCAP_STEM.get());
+            tag(BlockTags.MINEABLE_WITH_HOE).add(VerdantBlocks.ANCIENTWOOD_LEAVES.get(), VerdantBlocks.GLOWCAP_MOSS.get(), VerdantBlocks.GLOWCAP_MOSS_CARPET.get());
+            tag(BlockTags.MINEABLE_WITH_PICKAXE).add(VerdantBlocks.ELVEN_MARBLE.get(), VerdantBlocks.POLISHED_ELVEN_MARBLE.get(), VerdantBlocks.POLISHED_ELVEN_MARBLE_STAIRS.get(),
+                    VerdantBlocks.POLISHED_ELVEN_MARBLE_SLAB.get(), VerdantBlocks.ELVEN_MARBLE_BRICKS.get(), VerdantBlocks.ELVEN_MARBLE_BRICK_STAIRS.get(), VerdantBlocks.ELVEN_MARBLE_BRICK_SLAB.get(),
+                    VerdantBlocks.ELVEN_MARBLE_BRICK_WALL.get(), VerdantBlocks.CRACKED_ELVEN_MARBLE_BRICKS.get(), VerdantBlocks.MOSSY_ELVEN_MARBLE_BRICKS.get(),
+                    VerdantBlocks.CHISELED_ELVEN_MARBLE.get(), VerdantBlocks.ELVEN_MARBLE_PILLAR.get());
+            tag(BlockTags.DIRT).add(VerdantBlocks.GLOWCAP_MOSS.get());
+        }
     }
+
+    /** Item tags that mirror block tags, so recipes and fuel treat our wood like vanilla wood. */
+    static void copyVerdant(java.util.function.BiConsumer<TagKey<Block>, TagKey<net.minecraft.world.item.Item>> copy) {
+        copy.accept(LOGS_ANCIENTWOOD, LOGS_ANCIENTWOOD_ITEM);
+        copy.accept(BlockTags.LOGS_THAT_BURN, net.minecraft.tags.ItemTags.LOGS_THAT_BURN);
+        copy.accept(BlockTags.PLANKS, net.minecraft.tags.ItemTags.PLANKS);
+        copy.accept(BlockTags.WOODEN_STAIRS, net.minecraft.tags.ItemTags.WOODEN_STAIRS);
+        copy.accept(BlockTags.WOODEN_SLABS, net.minecraft.tags.ItemTags.WOODEN_SLABS);
+        copy.accept(BlockTags.WOODEN_FENCES, net.minecraft.tags.ItemTags.WOODEN_FENCES);
+        copy.accept(BlockTags.WOODEN_DOORS, net.minecraft.tags.ItemTags.WOODEN_DOORS);
+        copy.accept(BlockTags.WOODEN_TRAPDOORS, net.minecraft.tags.ItemTags.WOODEN_TRAPDOORS);
+        copy.accept(BlockTags.LEAVES, net.minecraft.tags.ItemTags.LEAVES);
+        copy.accept(BlockTags.SAPLINGS, net.minecraft.tags.ItemTags.SAPLINGS);
+        copy.accept(BlockTags.SMALL_FLOWERS, net.minecraft.tags.ItemTags.SMALL_FLOWERS);
+        copy.accept(BlockTags.STAIRS, net.minecraft.tags.ItemTags.STAIRS);
+        copy.accept(BlockTags.SLABS, net.minecraft.tags.ItemTags.SLABS);
+        copy.accept(BlockTags.WALLS, net.minecraft.tags.ItemTags.WALLS);
+    }
+
+    public static final TagKey<net.minecraft.world.item.Item> LOGS_ANCIENTWOOD_ITEM = TagKey.create(Registries.ITEM, ResourceLocation.fromNamespaceAndPath(Crownfall.MOD_ID, "ancientwood_logs"));
+    public static final TagKey<Block> LOGS_ANCIENTWOOD = TagKey.create(Registries.BLOCK, ResourceLocation.fromNamespaceAndPath(Crownfall.MOD_ID, "ancientwood_logs"));
 
     /** Curios slots come from these item tags (t1-trinkets.md table). */
     public static class Items extends net.minecraft.data.tags.ItemTagsProvider {
@@ -80,6 +130,7 @@ public final class ModTags {
 
         @Override
         protected void addTags(HolderLookup.Provider provider) {
+            copyVerdant(this::copy);
             tag(curios("ring")).add(com.crownfall.registry.ModItems.COPPER_BAND.get(), com.crownfall.registry.ModItems.BANDIT_SIGNET.get());
             tag(curios("necklace")).add(com.crownfall.registry.ModItems.PILGRIMS_PENDANT.get());
             tag(curios("belt")).add(com.crownfall.registry.ModItems.SQUIRES_BELT.get());
@@ -89,6 +140,15 @@ public final class ModTags {
             tag(curios("belt")).add(com.crownfall.registry.ModItems.KNIGHTS_SWORD_BELT.get());
             tag(curios("charm")).add(com.crownfall.registry.ModItems.PRAYER_BEADS.get());
             tag(curios("back")).add(com.crownfall.registry.ModItems.KNIGHTS_PENNON.get());
+            tag(curios("ring")).add(com.crownfall.registry.ModItems.LEAFSONG_RING.get(), com.crownfall.registry.ModItems.TWILIGHT_BAND.get());
+            tag(curios("necklace")).add(com.crownfall.registry.ModItems.STARBLOOM_PENDANT.get());
+            tag(curios("belt")).add(com.crownfall.registry.ModItems.RANGERS_QUIVER_BELT.get());
+            tag(curios("charm")).add(com.crownfall.registry.ModItems.GLOWCAP_LANTERN_CHARM.get(), com.crownfall.registry.ModItems.HEARTWOOD_SEED.get());
+            tag(net.minecraftforge.common.Tags.Items.TOOLS_BOWS).add(com.crownfall.registry.ModItems.WILDWOOD_LONGBOW.get());
+            tag(net.minecraft.tags.ItemTags.AXES).add(com.crownfall.registry.ModItems.WILDWOOD_WAR_AXE.get());
+            tag(net.minecraft.tags.ItemTags.SWORDS).add(com.crownfall.registry.ModItems.WILDWOOD_LONGSWORD.get(), com.crownfall.registry.ModItems.WILDWOOD_LEAFBLADE.get(),
+                    com.crownfall.registry.ModItems.WILDWOOD_GLAIVE.get(), com.crownfall.registry.ModItems.WILDWOOD_FANG.get(),
+                    com.crownfall.registry.ModItems.THORNMOTHERS_EMBRACE.get());
             tag(net.minecraftforge.common.Tags.Items.TOOLS_SHIELDS).add(com.crownfall.registry.ModItems.KNIGHTSTEEL_SHIELD.get());
             tag(net.minecraftforge.common.Tags.Items.TOOLS_CROSSBOWS).add(com.crownfall.registry.ModItems.KNIGHTSTEEL_CROSSBOW.get());
         }

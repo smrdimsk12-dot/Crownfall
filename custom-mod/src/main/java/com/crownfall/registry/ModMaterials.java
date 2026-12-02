@@ -65,6 +65,14 @@ public final class ModMaterials {
     public static final ArmorMaterial KNIGHTSTEEL_ARMOR = armor("knightsteel", new int[]{3, 7, 6, 3}, 28, 15, 2.0f, 0.0f,
             SoundEvents.ARMOR_EQUIP_IRON, () -> Ingredient.of(Items.DIAMOND));
 
+    /**
+     * T3 Wildwood: living ancientwood bound in Twilight silver. Netherite-level mining, weapons +4,
+     * armor 3/8/6/3 = 20 with toughness 2.5, very enchantable (elves).
+     */
+    public static final Tier WILDWOOD_TIER = tier(1600, 8.5f, 4.0f, 4, 20, () -> Ingredient.of(com.crownfall.registry.VerdantBlocks.ANCIENTWOOD_PLANKS.get()));
+    public static final ArmorMaterial WILDWOOD_ARMOR = armor("wildwood", new int[]{3, 8, 6, 3}, 33, 20, 2.5f, 0.05f,
+            SoundEvents.ARMOR_EQUIP_LEATHER, () -> Ingredient.of(com.crownfall.registry.VerdantBlocks.ANCIENTWOOD_PLANKS.get()));
+
     /** A tool tier from numbers (see docs/balance/weapons.csv). */
     public static Tier tier(int uses, float speed, float damageBonus, int level, int enchantability, java.util.function.Supplier<Ingredient> repair) {
         return new Tier() {

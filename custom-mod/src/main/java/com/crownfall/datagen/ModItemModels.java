@@ -43,6 +43,16 @@ public class ModItemModels extends ItemModelProvider {
         heldModel(ModItems.BANDIT_LORDS_CLEAVER.getId().getPath());
         heldModel(ModItems.OATHKEEPER.getId().getPath());
         ModItems.t2Trinkets().forEach(i -> basicItem(i.getId()));
+        ModItems.wildwoodArmor().forEach(i -> basicItem(i.getId()));
+        for (RegistryObject<?> w : ModItems.wildwoodWeapons()) {
+            String name = w.getId().getPath();
+            if (w == ModItems.WILDWOOD_LONGSWORD || w == ModItems.WILDWOOD_GLAIVE) heldModel(name);
+            else withExistingParent(name, mcLoc("item/handheld")).texture("layer0", modLoc("item/" + name));
+        }
+        bow(ModItems.WILDWOOD_LONGBOW.getId().getPath());
+        heldModel(ModItems.THORNMOTHERS_EMBRACE.getId().getPath());
+        basicItem(ModItems.SHARD_OF_WOOD.getId());
+        ModItems.t3Trinkets().forEach(i -> basicItem(i.getId()));
         withExistingParent(ModItems.BANDIT_SPAWN_EGG.getId().getPath(), mcLoc("item/template_spawn_egg"));
         withExistingParent(ModItems.BANDIT_LORD_SPAWN_EGG.getId().getPath(), mcLoc("item/template_spawn_egg"));
         withExistingParent(ModItems.FALLEN_PALADIN_SPAWN_EGG.getId().getPath(), mcLoc("item/template_spawn_egg"));
@@ -93,7 +103,10 @@ public class ModItemModels extends ItemModelProvider {
     }
 
     private void shortbow() {
-        String name = ModItems.SQUIRES_STEEL_SHORTBOW.getId().getPath();
+        bow(ModItems.SQUIRES_STEEL_SHORTBOW.getId().getPath());
+    }
+
+    private void bow(String name) {
         ItemModelBuilder bow = withExistingParent(name, mcLoc("item/bow")).texture("layer0", modLoc("item/" + name));
         float[] pulls = {0f, 0.65f, 0.9f};
         for (int i = 0; i < 3; i++) {

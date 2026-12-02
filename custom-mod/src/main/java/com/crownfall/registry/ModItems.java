@@ -135,6 +135,50 @@ public final class ModItems {
     public static final RegistryObject<BehaviourTrinketItem> KNIGHTS_PENNON = ITEMS.register("knights_pennon", () -> new BehaviourTrinketItem(
             new Item.Properties(), "item.crownfall.knights_pennon.desc", TrinketEffects::pennonTick, TrinketEffects::pennonUnequip));
 
+    // ---- Wildwood (T3): armor, weapons (damage = 1 + 4 + n), longbow ----
+    public static final RegistryObject<ArmorItem> WILDWOOD_HELMET = armor("wildwood_helmet", ModMaterials.WILDWOOD_ARMOR, ArmorItem.Type.HELMET);
+    public static final RegistryObject<ArmorItem> WILDWOOD_CHESTPLATE = armor("wildwood_chestplate", ModMaterials.WILDWOOD_ARMOR, ArmorItem.Type.CHESTPLATE);
+    public static final RegistryObject<ArmorItem> WILDWOOD_LEGGINGS = armor("wildwood_leggings", ModMaterials.WILDWOOD_ARMOR, ArmorItem.Type.LEGGINGS);
+    public static final RegistryObject<ArmorItem> WILDWOOD_BOOTS = armor("wildwood_boots", ModMaterials.WILDWOOD_ARMOR, ArmorItem.Type.BOOTS);
+    /** 10 damage, 1.2 speed (claymore). */
+    public static final RegistryObject<SwordItem> WILDWOOD_LONGSWORD = sword("wildwood_longsword", ModMaterials.WILDWOOD_TIER, 5, -2.8f);
+    /** 8 damage, 1.6 speed (sword). */
+    public static final RegistryObject<SwordItem> WILDWOOD_LEAFBLADE = sword("wildwood_leafblade", ModMaterials.WILDWOOD_TIER, 3, -2.4f);
+    /** 11 damage, 1.0 speed (axe; strips logs too). */
+    public static final RegistryObject<net.minecraft.world.item.AxeItem> WILDWOOD_WAR_AXE = ITEMS.register("wildwood_war_axe",
+            () -> new net.minecraft.world.item.AxeItem(ModMaterials.WILDWOOD_TIER, 6, -3.0f, new Item.Properties()));
+    /** 10 damage, 1.0 speed (glaive, long reach from Better Combat). */
+    public static final RegistryObject<SwordItem> WILDWOOD_GLAIVE = sword("wildwood_glaive", ModMaterials.WILDWOOD_TIER, 5, -3.0f);
+    /** 6 damage, 2.2 speed (dagger). */
+    public static final RegistryObject<SwordItem> WILDWOOD_FANG = sword("wildwood_fang", ModMaterials.WILDWOOD_TIER, 1, -1.8f);
+    /** Slow, strong, fast arrows: full draw in 26 ticks, x1.25 damage, launch speed 3.4. */
+    public static final RegistryObject<ShortbowItem> WILDWOOD_LONGBOW = ITEMS.register("wildwood_longbow",
+            () -> new ShortbowItem(new Item.Properties().durability(640), 26, 1.25, 3.4f));
+    /** Thornmother's Embrace: a scythe of living wood, 12 damage, 0.9 speed. Heals 1 on every hit (TrinketEffects#onEmbraceHit). */
+    public static final RegistryObject<SwordItem> THORNMOTHERS_EMBRACE = ITEMS.register("thornmothers_embrace",
+            () -> new SwordItem(ModMaterials.WILDWOOD_TIER, 7, -3.1f, new Item.Properties().rarity(Rarity.EPIC)));
+
+    /** T3 gate item: beating the Thornmother. Phase 4 opens T4 on it. */
+    public static final RegistryObject<StoryItem> SHARD_OF_WOOD = ITEMS.register("shard_of_wood",
+            () -> new StoryItem(new Item.Properties().stacksTo(1).fireResistant().rarity(Rarity.EPIC), "item.crownfall.shard_of_wood", 0));
+
+    // ---- T3 trinkets (t3-t4-trinkets.md, elven) ----
+    /** Effect lives in TrinketEffects#onArrowLoose. */
+    public static final RegistryObject<TrinketItem> LEAFSONG_RING = ITEMS.register("leafsong_ring", () -> new TrinketItem(
+            new Item.Properties(), "item.crownfall.leafsong_ring.desc"));
+    public static final RegistryObject<BehaviourTrinketItem> TWILIGHT_BAND = ITEMS.register("twilight_band", () -> new BehaviourTrinketItem(
+            new Item.Properties(), "item.crownfall.twilight_band.desc", TrinketEffects::twilightBandTick, TrinketEffects::twilightBandUnequip,
+            new TrinketItem.Bonus(() -> Attributes.ARMOR, 1.0, AttributeModifier.Operation.ADDITION)));
+    public static final RegistryObject<BehaviourTrinketItem> STARBLOOM_PENDANT = ITEMS.register("starbloom_pendant", () -> new BehaviourTrinketItem(
+            new Item.Properties(), "item.crownfall.starbloom_pendant.desc", TrinketEffects::starbloomTick, TrinketEffects::none));
+    /** Effect lives in TrinketEffects#onArrowJoin. */
+    public static final RegistryObject<TrinketItem> RANGERS_QUIVER_BELT = ITEMS.register("rangers_quiver_belt", () -> new TrinketItem(
+            new Item.Properties(), "item.crownfall.rangers_quiver_belt.desc"));
+    public static final RegistryObject<BehaviourTrinketItem> GLOWCAP_LANTERN_CHARM = ITEMS.register("glowcap_lantern_charm", () -> new BehaviourTrinketItem(
+            new Item.Properties(), "item.crownfall.glowcap_lantern_charm.desc", TrinketEffects::lanternTick, TrinketEffects::lanternUnequip));
+    public static final RegistryObject<BehaviourTrinketItem> HEARTWOOD_SEED = ITEMS.register("heartwood_seed", () -> new BehaviourTrinketItem(
+            new Item.Properties(), "item.crownfall.heartwood_seed.desc", TrinketEffects::heartwoodTick, TrinketEffects::none));
+
     // ---- spawn eggs ----
     public static final RegistryObject<ForgeSpawnEggItem> BANDIT_SPAWN_EGG = ITEMS.register("bandit_spawn_egg",
             () -> new ForgeSpawnEggItem(ModEntities.BANDIT, 0x7A5232, 0xB02A2A, new Item.Properties()));
@@ -173,6 +217,18 @@ public final class ModItems {
     /** The five melee weapons (the crossbow and shield are listed apart). */
     public static List<RegistryObject<? extends Item>> knightsteelWeapons() {
         return List.of(KNIGHTSTEEL_LONGSWORD, KNIGHTSTEEL_ARMING_SWORD, KNIGHTSTEEL_MACE, KNIGHTSTEEL_SPEAR, KNIGHTSTEEL_RONDEL);
+    }
+
+    public static List<RegistryObject<? extends Item>> wildwoodArmor() {
+        return List.of(WILDWOOD_HELMET, WILDWOOD_CHESTPLATE, WILDWOOD_LEGGINGS, WILDWOOD_BOOTS);
+    }
+
+    public static List<RegistryObject<? extends Item>> wildwoodWeapons() {
+        return List.of(WILDWOOD_LONGSWORD, WILDWOOD_LEAFBLADE, WILDWOOD_WAR_AXE, WILDWOOD_GLAIVE, WILDWOOD_FANG);
+    }
+
+    public static List<RegistryObject<? extends Item>> t3Trinkets() {
+        return List.of(LEAFSONG_RING, TWILIGHT_BAND, STARBLOOM_PENDANT, RANGERS_QUIVER_BELT, GLOWCAP_LANTERN_CHARM, HEARTWOOD_SEED);
     }
 
     public static List<RegistryObject<? extends Item>> t2Trinkets() {

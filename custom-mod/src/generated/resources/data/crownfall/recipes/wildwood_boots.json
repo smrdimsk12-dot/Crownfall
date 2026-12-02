@@ -1,0 +1,21 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "equipment",
+  "ingredients": [
+    {
+      "item": "crownfall:knightsteel_boots"
+    },
+    {
+      "item": "crownfall:ancientwood_log"
+    },
+    {
+      "item": "crownfall:ancientwood_log"
+    },
+    {
+      "item": "minecraft:emerald"
+    }
+  ],
+  "result": {
+    "item": "crownfall:wildwood_boots"
+  }
+}

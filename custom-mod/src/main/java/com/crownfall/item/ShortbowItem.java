@@ -22,12 +22,30 @@ public class ShortbowItem extends BowItem {
     public static final int FULL_DRAW_TICKS = 14;
     public static final double DAMAGE_MULTIPLIER = 0.9;
 
+    private final int drawTicks;
+    private final double damageMultiplier;
+    private final float velocity;
+
     public ShortbowItem(Properties properties) {
-        super(properties);
+        this(properties, FULL_DRAW_TICKS, DAMAGE_MULTIPLIER, 2.7f);
     }
 
+    /** Any Crownfall bow: full draw in drawTicks, arrow damage x damageMultiplier, launch speed velocity (vanilla 3.0). */
+    public ShortbowItem(Properties properties, int drawTicks, double damageMultiplier, float velocity) {
+        super(properties);
+        this.drawTicks = drawTicks;
+        this.damageMultiplier = damageMultiplier;
+        this.velocity = velocity;
+    }
+
+    public int drawTicks() { return drawTicks; }
+
     public static float shortbowPower(int ticks) {
-        float f = ticks / (float) FULL_DRAW_TICKS;
+        return power(ticks, FULL_DRAW_TICKS);
+    }
+
+    public static float power(int ticks, int drawTicks) {
+        float f = ticks / (float) drawTicks;
         f = (f * f + f * 2.0F) / 3.0F;
         return Math.min(f, 1.0F);
     }
@@ -43,15 +61,15 @@ public class ShortbowItem extends BowItem {
         if (ammo.isEmpty() && !infinite) return;
         if (ammo.isEmpty()) ammo = new ItemStack(Items.ARROW);
 
-        float power = shortbowPower(charge);
+        float power = power(charge, drawTicks);
         if (power < 0.1) return;
         boolean noPickup = player.getAbilities().instabuild || (ammo.getItem() instanceof ArrowItem arrowItem && arrowItem.isInfinite(ammo, bow, player));
         if (!level.isClientSide) {
             ArrowItem arrowItem = (ArrowItem) (ammo.getItem() instanceof ArrowItem ? ammo.getItem() : Items.ARROW);
             AbstractArrow arrow = arrowItem.createArrow(level, ammo, player);
             arrow = customArrow(arrow);
-            arrow.shootFromRotation(player, player.getXRot(), player.getYRot(), 0.0F, power * 2.7F, 1.0F);
-            arrow.setBaseDamage(arrow.getBaseDamage() * DAMAGE_MULTIPLIER);
+            arrow.shootFromRotation(player, player.getXRot(), player.getYRot(), 0.0F, power * velocity, 1.0F);
+            arrow.setBaseDamage(arrow.getBaseDamage() * damageMultiplier);
             if (power == 1.0F) arrow.setCritArrow(true);
             int powerLvl = EnchantmentHelper.getItemEnchantmentLevel(Enchantments.POWER_ARROWS, bow);
             if (powerLvl > 0) arrow.setBaseDamage(arrow.getBaseDamage() + powerLvl * 0.5D + 0.5D);

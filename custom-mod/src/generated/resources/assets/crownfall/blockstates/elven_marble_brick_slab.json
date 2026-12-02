@@ -1,0 +1,13 @@
+{
+  "variants": {
+    "type=bottom": {
+      "model": "crownfall:block/elven_marble_brick_slab"
+    },
+    "type=double": {
+      "model": "crownfall:block/elven_marble_bricks"
+    },
+    "type=top": {
+      "model": "crownfall:block/elven_marble_brick_slab_top"
+    }
+  }
+}

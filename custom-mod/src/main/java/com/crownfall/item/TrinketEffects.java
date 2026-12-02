@@ -40,6 +40,22 @@ public final class TrinketEffects {
     /** Vigil Ring: extra parry window (ticks) against Crownfall bosses. */
     public static final int VIGIL_RING_PARRY_TICKS = 4;
 
+    /** Leafsong Ring: bows draw this much faster. */
+    public static final double LEAFSONG_DRAW_BONUS = 0.10;
+    /** Twilight Band: movement speed in forests. */
+    public static final double TWILIGHT_FOREST_SPEED = 0.05;
+    /** Starbloom Pendant and Heartwood Seed: 1 health every this many ticks. */
+    public static final int STARBLOOM_REGEN_TICKS = 100;
+    public static final int HEARTWOOD_REGEN_TICKS = 60;
+    /** Ranger's Quiver Belt: chance an arrow comes back to the quiver. */
+    public static final float QUIVER_SAVE_CHANCE = 0.10f;
+    /** Glowcap Lantern Charm: light level of the glow around you. */
+    public static final int LANTERN_LIGHT = 10;
+    /** Thornmother's Embrace: health restored per hit. */
+    public static final float EMBRACE_HEAL = 1.0f;
+
+    private static final UUID TWILIGHT_MODIFIER = UUID.fromString("0f2d6a8e-3b1c-4e7a-9d5f-7a1b2c3d4e5f");
+    private static final String LANTERN_POS = "crownfall_lantern_pos";
     private static final UUID PENNON_MODIFIER = UUID.fromString("6c1b0a52-63e3-4c55-9a52-3f3f2d1a7e11");
     private static final Set<MobEffectInstance> SHORTENED = Collections.newSetFromMap(new WeakHashMap<>());
 
@@ -62,6 +78,8 @@ public final class TrinketEffects {
         if (hand.getItem() instanceof SwordItem && Trinkets.wears(p, ModItems.KNIGHTS_SWORD_BELT.get())) {
             event.setAmount(event.getAmount() * (1 + SWORD_BELT_BONUS));
         }
+        // Thornmother's Embrace drinks a little life from what it cuts.
+        if (hand.is(ModItems.THORNMOTHERS_EMBRACE.get())) p.heal(EMBRACE_HEAL);
     }
 
     /** Prayer Beads tick: shorten each harmful effect once, when it first shows up. */
@@ -112,4 +130,113 @@ public final class TrinketEffects {
     }
 
     public static void none(SlotContext slot, ItemStack stack) {}
+
+    // ------------------------------------------------------------------ T3 (elven)
+
+    /** Leafsong Ring: a bow released after N ticks counts as N x 1.1. */
+    @SubscribeEvent
+    public void onArrowLoose(net.minecraftforge.event.entity.player.ArrowLooseEvent event) {
+        if (event.hasAmmo() && Trinkets.wears(event.getEntity(), ModItems.LEAFSONG_RING.get())) {
+            event.setCharge((int) Math.round(event.getCharge() * (1 + LEAFSONG_DRAW_BONUS)));
+        }
+    }
+
+    /** Ranger's Quiver Belt: 10 % of fired arrows go straight back to the quiver (the shot one can't be picked up). */
+    @SubscribeEvent
+    public void onArrowJoin(net.minecraftforge.event.entity.EntityJoinLevelEvent event) {
+        if (event.getLevel().isClientSide || event.loadedFromDisk()) return;
+        if (!(event.getEntity() instanceof net.minecraft.world.entity.projectile.AbstractArrow arrow)) return;
+        if (arrow.pickup != net.minecraft.world.entity.projectile.AbstractArrow.Pickup.ALLOWED) return;
+        if (!(arrow.getOwner() instanceof Player p) || arrow.tickCount > 0) return;
+        if (!Trinkets.wears(p, ModItems.RANGERS_QUIVER_BELT.get()) || p.getRandom().nextFloat() >= QUIVER_SAVE_CHANCE) return;
+        ItemStack back;
+        if (arrow instanceof net.minecraft.world.entity.projectile.SpectralArrow) back = new ItemStack(net.minecraft.world.item.Items.SPECTRAL_ARROW);
+        else if (arrow instanceof net.minecraft.world.entity.projectile.Arrow a && a.getColor() == -1) back = new ItemStack(net.minecraft.world.item.Items.ARROW);
+        else return; // tipped and modded arrows aren't refunded
+        arrow.pickup = net.minecraft.world.entity.projectile.AbstractArrow.Pickup.CREATIVE_ONLY;
+        if (!p.getInventory().add(back)) p.drop(back, false);
+    }
+
+    /** Twilight Band: +5 % movement speed while in a forest biome. */
+    public static void twilightBandTick(SlotContext slot, ItemStack stack) {
+        LivingEntity e = slot.entity();
+        if (e.tickCount % 20 != 0) return;
+        AttributeInstance speed = e.getAttribute(Attributes.MOVEMENT_SPEED);
+        if (speed == null) return;
+        boolean forest = e.level().getBiome(e.blockPosition()).is(net.minecraft.tags.BiomeTags.IS_FOREST);
+        boolean has = speed.getModifier(TWILIGHT_MODIFIER) != null;
+        if (forest && !has) {
+            speed.addTransientModifier(new AttributeModifier(TWILIGHT_MODIFIER, "crownfall twilight band", TWILIGHT_FOREST_SPEED,
+                    AttributeModifier.Operation.MULTIPLY_BASE));
+        } else if (!forest && has) {
+            speed.removeModifier(TWILIGHT_MODIFIER);
+        }
+    }
+
+    public static void twilightBandUnequip(SlotContext slot, ItemStack stack) {
+        AttributeInstance speed = slot.entity().getAttribute(Attributes.MOVEMENT_SPEED);
+        if (speed != null) speed.removeModifier(TWILIGHT_MODIFIER);
+    }
+
+    /** Starbloom Pendant: 1 health every 5 s at night. */
+    public static void starbloomTick(SlotContext slot, ItemStack stack) {
+        LivingEntity e = slot.entity();
+        if (e.tickCount % STARBLOOM_REGEN_TICKS == 0 && !e.level().isDay() && e.getHealth() < e.getMaxHealth()) e.heal(1.0f);
+    }
+
+    /** Heartwood Seed: 1 health every 3 s while standing on grass or moss. */
+    public static void heartwoodTick(SlotContext slot, ItemStack stack) {
+        LivingEntity e = slot.entity();
+        if (e.tickCount % HEARTWOOD_REGEN_TICKS != 0 || e.getHealth() >= e.getMaxHealth() || !e.onGround()) return;
+        var below = e.level().getBlockState(e.getOnPos());
+        if (below.is(net.minecraft.world.level.block.Blocks.GRASS_BLOCK) || below.is(net.minecraft.world.level.block.Blocks.MOSS_BLOCK)
+                || below.is(com.crownfall.registry.VerdantBlocks.GLOWCAP_MOSS.get())) {
+            e.heal(1.0f);
+        }
+    }
+
+    /**
+     * Glowcap Lantern Charm: keeps an invisible light block (level 10) in the air at your head, moving it as
+     * you walk. Only fills air, and takes the old light away first.
+     */
+    public static void lanternTick(SlotContext slot, ItemStack stack) {
+        LivingEntity e = slot.entity();
+        if (e.tickCount % 5 != 0) return;
+        net.minecraft.core.BlockPos at = e.blockPosition().above();
+        var data = e.getPersistentData();
+        if (data.contains(LANTERN_POS)) {
+            net.minecraft.core.BlockPos old = net.minecraft.core.BlockPos.of(data.getLong(LANTERN_POS));
+            if (old.equals(at) && e.level().getBlockState(at).is(net.minecraft.world.level.block.Blocks.LIGHT)) return;
+            clearLantern(e);
+        }
+        if (e.isSpectator() || !e.level().getBlockState(at).isAir()) return;
+        e.level().setBlock(at, net.minecraft.world.level.block.Blocks.LIGHT.defaultBlockState()
+                .setValue(net.minecraft.world.level.block.LightBlock.LEVEL, LANTERN_LIGHT), 3);
+        data.putLong(LANTERN_POS, at.asLong());
+    }
+
+    public static void lanternUnequip(SlotContext slot, ItemStack stack) {
+        clearLantern(slot.entity());
+    }
+
+    /** Removes the lantern's light block (also called when a player logs out or changes dimension). */
+    public static void clearLantern(LivingEntity e) {
+        var data = e.getPersistentData();
+        if (!data.contains(LANTERN_POS)) return;
+        net.minecraft.core.BlockPos old = net.minecraft.core.BlockPos.of(data.getLong(LANTERN_POS));
+        data.remove(LANTERN_POS);
+        if (e.level().isLoaded(old) && e.level().getBlockState(old).is(net.minecraft.world.level.block.Blocks.LIGHT)) {
+            e.level().removeBlock(old, false);
+        }
+    }
+
+    @SubscribeEvent
+    public void onLogout(net.minecraftforge.event.entity.player.PlayerEvent.PlayerLoggedOutEvent event) {
+        clearLantern(event.getEntity());
+    }
+
+    @SubscribeEvent
+    public void onChangeDimension(net.minecraftforge.event.entity.EntityTravelToDimensionEvent event) {
+        if (event.getEntity() instanceof LivingEntity l && !l.level().isClientSide) clearLantern(l);
+    }
 }

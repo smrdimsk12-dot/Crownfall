@@ -1,0 +1,24 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "equipment",
+  "ingredients": [
+    {
+      "item": "crownfall:knightsteel_longsword"
+    },
+    {
+      "item": "crownfall:ancientwood_log"
+    },
+    {
+      "item": "crownfall:ancientwood_log"
+    },
+    {
+      "item": "minecraft:emerald"
+    },
+    {
+      "item": "minecraft:emerald"
+    }
+  ],
+  "result": {
+    "item": "crownfall:wildwood_longsword"
+  }
+}

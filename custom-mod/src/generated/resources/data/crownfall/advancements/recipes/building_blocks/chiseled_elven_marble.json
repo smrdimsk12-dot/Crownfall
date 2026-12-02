@@ -1,0 +1,35 @@
+{
+  "parent": "minecraft:recipes/root",
+  "criteria": {
+    "has_elven_marble_brick_slab": {
+      "conditions": {
+        "items": [
+          {
+            "items": [
+              "crownfall:elven_marble_brick_slab"
+            ]
+          }
+        ]
+      },
+      "trigger": "minecraft:inventory_changed"
+    },
+    "has_the_recipe": {
+      "conditions": {
+        "recipe": "crownfall:chiseled_elven_marble"
+      },
+      "trigger": "minecraft:recipe_unlocked"
+    }
+  },
+  "requirements": [
+    [
+      "has_elven_marble_brick_slab",
+      "has_the_recipe"
+    ]
+  ],
+  "rewards": {
+    "recipes": [
+      "crownfall:chiseled_elven_marble"
+    ]
+  },
+  "sends_telemetry_event": false
+}
