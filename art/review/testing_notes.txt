@@ -1,0 +1,1 @@
+Atlas layout proofs show item sprites at native slot positions and nearest-neighbour scaling. In-game capture is pending.
