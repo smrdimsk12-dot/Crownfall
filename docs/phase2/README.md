@@ -38,5 +38,5 @@ The server test can't see client-only problems (KI-7), so a client launch on mar
 ## Still to do for the Phase 2 Definition of Done
 
 - Mod count target reached (398 + the custom Crownfall jar once PR #8 merges ≈ 400). Research rounds 1–5 became batches 10–14. Further additions only where the design needs them.
-- Configure scaling to spec §8.2 (Auto Leveling, Champions tiers, In Control! safe radius, Enhanced Celestials blood moon frequency) and structure distance tiers (worldgen-decision.md §6).
+- ~~Configure scaling to spec §8.2 and structure distance tiers~~ first pass done 2026-12-02, see `configs.md`. Still open: elite chance by level, themed affix names, in-game checks.
 - Every mod dimension reachable (portal test), structure tour on the test seed, 2 h soak test, then tag `v0.2`.

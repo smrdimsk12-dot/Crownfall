@@ -21,6 +21,20 @@
       "structure": "minecraft:mansion",
       "factor": 2
     },
+    // Crownfall structure tiers (docs/research/worldgen-decision.md section 6):
+    // mega-dungeons and end-game boss arenas are spread further apart so the
+    // first ~1,000 blocks mostly hold small ruins and villages.
+    { "structure": "dungeons_arise:major_structures", "factor": 2.6 },
+    { "structure": "cataclysm:acropolis", "factor": 3.0 },
+    { "structure": "cataclysm:ancient_factory", "factor": 3.0 },
+    { "structure": "cataclysm:cursed_pyramid", "factor": 3.0 },
+    { "structure": "cataclysm:frosted_prison", "factor": 3.0 },
+    { "structure": "cataclysm:sunken_city", "factor": 3.0 },
+    { "structure": "cataclysm:ruined_citadel", "factor": 3.0 },
+    { "structure": "cataclysm:burning_arena", "factor": 2.4 },
+    { "structure": "cataclysm:soul_black_smith", "factor": 2.4 },
+    { "structure": "mowziesmobs:frostmaw_spawns", "factor": 2.2 },
+    { "structure": "mowziesmobs:wrought_chambers", "factor": 2.2 },
     // add the structures you want to modify in the format:
     // (don't forget to remove "//", and use dots for decimal numbers)
     //

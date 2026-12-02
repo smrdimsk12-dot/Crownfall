@@ -22,4 +22,5 @@
 - 2026-12-01: Batch 13 (research round 4, 0.2.0-alpha.13): 11 picks + Cobweb, CorgiLib, Data Anchor, server boot PASS. `boot-test.sh` now kills the whole server process tree after a crash.
 - 2026-12-02: Batch 14 (research round 5, 0.2.0-alpha.14): 15 picks, server boot PASS. Pack at 394 mods: Phase 2 mod-count target reached. Rats' dragon upgrade removed by KubeJS.
 - 2026-12-02: Batch 15 (0.2.0-alpha.15): Drippy Loading Screen and FancyMenu (+ Konkrete, Melody), client-only, for Designer Pack 5's loading screen and main menu.
+- 2026-12-02: 0.2.0-alpha.16 configs (`docs/phase2/configs.md`): Auto Leveling per-dimension tiers to the §8.2 Crownfall preset, Improved Mobs stat scaling off (one owner per stat), Champions elite chance 4 %, blood moons 8 %/7 nights ×2.0, In Control! safe zone (no Mutant Monsters < 1,500 blocks, no hostile mod mobs < 300 blocks), Sparse Structures tiers for mega-dungeons and boss arenas.
 - 2026-12-01: Tools: `dragon-audit.py` (no-dragon check on lang files), `update-modlist.py`, `server-test-skip.txt` for download-opt-out mods; boot test now fails fast on datapack load errors.
