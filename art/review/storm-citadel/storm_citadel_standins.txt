@@ -1,0 +1,13 @@
+Storm Citadel stand-ins (derived from the palette of the four .nbt files; each stand-in has one meaning)
+tuff                          = cloudstone (island rock)
+moss_block                    = sky moss
+calcite                       = sky marble
+quartz_bricks                 = sky marble bricks
+smooth_sandstone              = gilded sky bricks (trim only)
+light_blue_stained_glass(+pane) = storm glass
+quartz_pillar                 = dome frame / columns / lightning-rod posts
+diorite_wall                  = low parapet on the spire top (calcite has no wall; builder to confirm)
+cyan_glazed_terracotta        = platform seam (code removes in phase 2)
+magenta_glazed_terracotta     = piece connection
+hay_block + spruce fence/trapdoor = harpy nests
+cauldron                      = the bucket at the training post
