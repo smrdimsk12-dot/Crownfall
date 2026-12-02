@@ -71,6 +71,7 @@ public final class Crownfall {
         event.put(ModEntities.BOG_TROLL.get(), com.crownfall.entity.troll.BogTrollEntity.createAttributes().build());
         event.put(ModEntities.MIRE_HAG.get(), com.crownfall.entity.hag.MireHagEntity.createAttributes().build());
         event.put(ModEntities.GREY_STAG.get(), com.crownfall.entity.stag.GreyStagEntity.createAttributes().build());
+        event.put(ModEntities.THORNMOTHER.get(), com.crownfall.entity.thornmother.ThornmotherEntity.createAttributes().build());
         event.put(ModEntities.RIVER_OTTER.get(), com.crownfall.entity.otter.RiverOtterEntity.createAttributes().build());
     }
 

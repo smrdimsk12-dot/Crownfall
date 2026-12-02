@@ -10,6 +10,8 @@ import com.crownfall.entity.hag.MireHagEntity;
 import com.crownfall.entity.otter.RiverOtterEntity;
 import com.crownfall.entity.stag.GreyStagEntity;
 import com.crownfall.entity.thornling.ThornlingEntity;
+import com.crownfall.entity.thornmother.ThornmotherAction;
+import com.crownfall.entity.thornmother.ThornmotherEntity;
 import com.crownfall.entity.treant.TreantEntity;
 import com.crownfall.entity.troll.BogTrollEntity;
 import com.crownfall.registry.ModEntities;
@@ -69,7 +71,21 @@ final class MobRenderers {
         return bone.startsWith("leaf_blade") != archer;
     }
 
+    private static final Set<String> THORNMOTHER_SCENE = Set.of("blossoms", "keepsake_bird", "held_bird");
+
+    static boolean thornmotherShows(ThornmotherEntity m, String bone) {
+        return switch (bone) {
+            case "blossoms" -> m.showsBlossoms();
+            case "held_bird" -> m.holdsBird();
+            default -> !m.holdsBird(); // keepsake_bird: in the knot-hole until she takes it out
+        };
+    }
+
     private static void registerBatch2(EntityRenderersEvent.RegisterRenderers event) {
+        event.registerEntityRenderer(ModEntities.THORNMOTHER.get(), ctx -> new SimpleGeoRenderer<>(ctx,
+                new SimpleGeoModel<ThornmotherEntity>("thornmother", m -> "thornmother", THORNMOTHER_SCENE, MobRenderers::thornmotherShows, "head",
+                        m -> m.isEngaged() && (m.getAction() == ThornmotherAction.NONE || m.getAction() == ThornmotherAction.THORN_VOLLEY)),
+                1.2f, m -> 1.0f, null));
         event.registerEntityRenderer(ModEntities.THORNLING.get(), ctx -> new SimpleGeoRenderer<>(ctx,
                 new SimpleGeoModel<ThornlingEntity>("thornling", t -> t.isBloom() ? "thornling_bloom" : "thornling", Set.of("flowers"),
                         (t, bone) -> t.isBloom(), "head", t -> !t.isBuried() && !t.isAttacking()),

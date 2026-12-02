@@ -159,6 +159,9 @@ public final class ModItems {
             () -> new SwordItem(ModMaterials.WILDWOOD_TIER, 7, -3.1f, new Item.Properties().rarity(Rarity.EPIC)));
 
     /** T3 gate item: beating the Thornmother. Phase 4 opens T4 on it. */
+    /** The Thornmother's Keepsake: the carved wooden bird Elowen gave her. */
+    public static final RegistryObject<StoryItem> KEEPSAKE_CARVED_BIRD = ITEMS.register("keepsake_carved_bird",
+            () -> new StoryItem(new Item.Properties(), "item.crownfall.keepsake_carved_bird", 4));
     public static final RegistryObject<StoryItem> SHARD_OF_WOOD = ITEMS.register("shard_of_wood",
             () -> new StoryItem(new Item.Properties().stacksTo(1).fireResistant().rarity(Rarity.EPIC), "item.crownfall.shard_of_wood", 0));
 
@@ -212,8 +215,11 @@ public final class ModItems {
     public static final RegistryObject<ForgeSpawnEggItem> RIVER_OTTER_SPAWN_EGG = ITEMS.register("river_otter_spawn_egg",
             () -> new ForgeSpawnEggItem(ModEntities.RIVER_OTTER, 0x6B4A2E, 0xD9C3A0, new Item.Properties()));
 
+    public static final RegistryObject<ForgeSpawnEggItem> THORNMOTHER_SPAWN_EGG = ITEMS.register("thornmother_spawn_egg",
+            () -> new ForgeSpawnEggItem(ModEntities.THORNMOTHER, 0x4A3A28, 0xB0413E, new Item.Properties()));
+
     public static List<RegistryObject<ForgeSpawnEggItem>> t3SpawnEggs() {
-        return List.of(THORNLING_SPAWN_EGG, WILD_ELF_SPAWN_EGG, TREANT_SPAWN_EGG, BOG_TROLL_SPAWN_EGG, MIRE_HAG_SPAWN_EGG, GREY_STAG_SPAWN_EGG, RIVER_OTTER_SPAWN_EGG);
+        return List.of(THORNLING_SPAWN_EGG, WILD_ELF_SPAWN_EGG, TREANT_SPAWN_EGG, BOG_TROLL_SPAWN_EGG, MIRE_HAG_SPAWN_EGG, GREY_STAG_SPAWN_EGG, RIVER_OTTER_SPAWN_EGG, THORNMOTHER_SPAWN_EGG);
     }
 
     public static List<RegistryObject<? extends Item>> squiresSteelWeapons() {

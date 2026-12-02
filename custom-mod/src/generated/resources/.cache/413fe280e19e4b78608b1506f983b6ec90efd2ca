@@ -1,4 +1,4 @@
-// 1.20.1	2026-12-02T23:05:48.356868472	Item Models: crownfall
+// 1.20.1	2026-12-02T23:11:45.010475469	Item Models: crownfall
 63ec6c618a3a23eab4cab9c52d7d3250de9b516e assets/crownfall/models/item/bandit_captain_spawn_egg.json
 63ec6c618a3a23eab4cab9c52d7d3250de9b516e assets/crownfall/models/item/bandit_lord_spawn_egg.json
 31b56d89e7ca329c3498a640f0630be5225da706 assets/crownfall/models/item/bandit_lords_cleaver.json
@@ -15,6 +15,7 @@ c29855ae5684d92051f20ce59877b604b3ab773b assets/crownfall/models/item/glowcap_la
 63ec6c618a3a23eab4cab9c52d7d3250de9b516e assets/crownfall/models/item/grey_stag_spawn_egg.json
 8fcec7c97dc97128b182a6a0005b19885e436890 assets/crownfall/models/item/heartwood_seed.json
 f0573ace0910cf1374e59539709b6b80b5154b99 assets/crownfall/models/item/keepsake_bandit_lord.json
+1eeba83097c680f93fdc4497300ed8307b5465da assets/crownfall/models/item/keepsake_carved_bird.json
 be643fbbfc33402e5f918619458d8ff333485e1e assets/crownfall/models/item/keepsake_fallen_paladin.json
 cfb69097662c1888c07374f2fc1aea3982960593 assets/crownfall/models/item/knights_pennon.json
 336d4bf217992af41f1ed7e85137aa95c5976951 assets/crownfall/models/item/knights_seal.json
@@ -64,6 +65,7 @@ a2526334a37b23cfa635a0b21c871063af4ccaf8 assets/crownfall/models/item/squires_st
 1151a14b2fcfc20853314a7b0007efea3e08c617 assets/crownfall/models/item/starbloom_pendant.json
 ff60e32667079cd10d6dff9c8e8318aaafbccaf6 assets/crownfall/models/item/sun_medallion.json
 63ec6c618a3a23eab4cab9c52d7d3250de9b516e assets/crownfall/models/item/thornling_spawn_egg.json
+63ec6c618a3a23eab4cab9c52d7d3250de9b516e assets/crownfall/models/item/thornmother_spawn_egg.json
 e5aa10cad259c8b7619aa9996de39bf72747ac17 assets/crownfall/models/item/thornmothers_embrace.json
 63ec6c618a3a23eab4cab9c52d7d3250de9b516e assets/crownfall/models/item/treant_spawn_egg.json
 9c5121f64fe3795f22801e5a017f1f7d012b517f assets/crownfall/models/item/twilight_band.json

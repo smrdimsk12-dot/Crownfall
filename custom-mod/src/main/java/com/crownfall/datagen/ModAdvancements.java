@@ -38,5 +38,11 @@ public class ModAdvancements implements ForgeAdvancementProvider.AdvancementGene
                 .addCriterion("killed_fallen_paladin", KilledTrigger.TriggerInstance.playerKilledEntity(
                         EntityPredicate.Builder.entity().of(ModEntities.FALLEN_PALADIN.get())))
                 .save(saver, ResourceLocation.fromNamespaceAndPath(Crownfall.MOD_ID, "fallen_paladin"), files);
+        Advancement.Builder.advancement().parent(root)
+                .display(ModItems.SHARD_OF_WOOD.get(), Component.translatable("advancements.crownfall.thornmother.title"),
+                        Component.translatable("advancements.crownfall.thornmother.description"), null, FrameType.CHALLENGE, true, true, false)
+                .addCriterion("killed_thornmother", KilledTrigger.TriggerInstance.playerKilledEntity(
+                        EntityPredicate.Builder.entity().of(ModEntities.THORNMOTHER.get())))
+                .save(saver, ResourceLocation.fromNamespaceAndPath(Crownfall.MOD_ID, "thornmother"), files);
     }
 }

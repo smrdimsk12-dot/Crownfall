@@ -77,6 +77,11 @@ public final class ModEntities {
     public static final RegistryObject<EntityType<GreyStagEntity>> GREY_STAG = mob("grey_stag", GreyStagEntity::new, MobCategory.CREATURE, 1.6f, 2.9f);
     public static final RegistryObject<EntityType<RiverOtterEntity>> RIVER_OTTER = mob("river_otter", RiverOtterEntity::new, MobCategory.CREATURE, 0.6f, 0.4f);
 
+    /** T3 story boss: 2.0 x 4.2 blocks (thornmother.md §1). */
+    public static final RegistryObject<EntityType<com.crownfall.entity.thornmother.ThornmotherEntity>> THORNMOTHER = ENTITIES.register("thornmother",
+            () -> EntityType.Builder.of(com.crownfall.entity.thornmother.ThornmotherEntity::new, MobCategory.MONSTER)
+                    .sized(2.0f, 4.2f).clientTrackingRange(12).build("crownfall:thornmother"));
+
     private static <T extends net.minecraft.world.entity.Entity> RegistryObject<EntityType<T>> mob(String id, EntityType.EntityFactory<T> factory,
                                                                                                MobCategory category, float w, float h) {
         return ENTITIES.register(id, () -> EntityType.Builder.of(factory, category).sized(w, h).clientTrackingRange(10).build("crownfall:" + id));

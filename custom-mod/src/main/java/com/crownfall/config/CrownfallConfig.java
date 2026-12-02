@@ -74,6 +74,20 @@ public final class CrownfallConfig {
         public final ForgeConfigSpec.IntValue paladinArenaRadius;
         public final ForgeConfigSpec.IntValue paladinWipeResetSeconds;
         public final ForgeConfigSpec.IntValue paladinLevel;
+        public final ForgeConfigSpec.DoubleValue thornmotherBaseHealth;
+        public final ForgeConfigSpec.DoubleValue thornmotherArmor;
+        public final ForgeConfigSpec.DoubleValue thornmotherLashDamage;
+        public final ForgeConfigSpec.DoubleValue thornmotherSpikeDamage;
+        public final ForgeConfigSpec.DoubleValue thornmotherThornDamage;
+        public final ForgeConfigSpec.DoubleValue thornmotherComboDamage;
+        public final ForgeConfigSpec.DoubleValue thornmotherComboFinisherDamage;
+        public final ForgeConfigSpec.DoubleValue thornmotherSeedBurstDamage;
+        public final ForgeConfigSpec.DoubleValue thornmotherFireMultiplier;
+        public final ForgeConfigSpec.IntValue thornmotherMaxThornlings;
+        public final ForgeConfigSpec.DoubleValue thornmotherPartyPerPlayer;
+        public final ForgeConfigSpec.IntValue thornmotherArenaRadius;
+        public final ForgeConfigSpec.IntValue thornmotherWipeResetSeconds;
+        public final ForgeConfigSpec.IntValue thornmotherLevel;
 
         Common(ForgeConfigSpec.Builder b) {
             b.comment("Crownfall mob scaling engine v1 (spec §8.2). Values per preset are in docs/balance/scaling.csv.").push("scaling");
@@ -163,6 +177,28 @@ public final class CrownfallConfig {
                     .defineInRange("wipeResetSeconds", 30, 1, 600);
             paladinLevel = b.comment("Level shown for the Paladin.")
                     .defineInRange("level", 25, 1, 100);
+            b.pop();
+
+            b.comment("The Thornmother, T3 story boss. Her fight teaches positioning and adds (docs/balance/bosses.csv).").push("thornmother");
+            thornmotherBaseHealth = b.comment("Max health for one player. Party scaling multiplies this.")
+                    .defineInRange("baseHealth", 1400.0, 1, 100000);
+            thornmotherArmor = b.defineInRange("armor", 8.0, 0, 30);
+            thornmotherLashDamage = b.comment("Vine lash: a wide sweep in front of her.").defineInRange("vineLashDamage", 14.0, 0, 1000);
+            thornmotherSpikeDamage = b.comment("Root spikes under the red markers; they also throw you up.").defineInRange("rootSpikeDamage", 12.0, 0, 1000);
+            thornmotherThornDamage = b.comment("Each of the three thorn arrows.").defineInRange("thornDamage", 7.0, 0, 1000);
+            thornmotherComboDamage = b.comment("Lash combo, first two strikes (phase 2).").defineInRange("lashComboDamage", 10.0, 0, 1000);
+            thornmotherComboFinisherDamage = b.comment("Lash combo, the overhead crack (phase 2).").defineInRange("lashComboFinisherDamage", 15.0, 0, 1000);
+            thornmotherSeedBurstDamage = b.comment("Seed burst: the ring around her (phase 2).").defineInRange("seedBurstDamage", 12.0, 0, 1000);
+            thornmotherFireMultiplier = b.comment("Damage multiplier for fire (dry old wood).").defineInRange("fireMultiplier", 1.5, 0, 10);
+            thornmotherMaxThornlings = b.comment("Most thornlings she keeps alive at once (2 + players, up to this).").defineInRange("maxThornlings", 6, 0, 20);
+            thornmotherPartyPerPlayer = b.comment("Max health multiplier per extra player in the arena: 1 + x * (players - 1).")
+                    .defineInRange("partyHealthPerPlayer", 0.35, 0, 5);
+            thornmotherArenaRadius = b.comment("Arena radius in blocks around her home point (her spawn).")
+                    .defineInRange("arenaRadius", 20, 8, 64);
+            thornmotherWipeResetSeconds = b.comment("Seconds with no living player in the arena before the fight resets to full health.")
+                    .defineInRange("wipeResetSeconds", 30, 1, 600);
+            thornmotherLevel = b.comment("Level shown for the Thornmother.")
+                    .defineInRange("level", 35, 1, 100);
             b.pop();
         }
     }

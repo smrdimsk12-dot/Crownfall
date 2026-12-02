@@ -33,6 +33,7 @@ public class ModEntityLoot extends EntityLootSubProvider {
         add(ModEntities.BANDIT.get(), LootTable.lootTable()); // unused: each variant has its own table below
         add(ModEntities.BANDIT_LORD.get(), LootTable.lootTable()); // unused: loot is rolled per player (bosses/bandit_lord)
         add(ModEntities.FALLEN_PALADIN.get(), LootTable.lootTable()); // unused: loot is rolled per player (bosses/fallen_paladin)
+        add(ModEntities.THORNMOTHER.get(), LootTable.lootTable()); // unused: loot is rolled per player (bosses/thornmother)
         add(ModEntities.GOBLIN.get(), LootTable.lootTable()); // unused: each variant has its own table below
         table("goblin/cutter", pool(Items.IRON_NUGGET, 0, 2), pool(Items.GOLD_NUGGET, 0, 1), emerald(0.03f));
         table("goblin/slinger", pool(Items.FLINT, 0, 2), pool(Items.GOLD_NUGGET, 0, 1), emerald(0.03f));

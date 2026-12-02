@@ -71,6 +71,27 @@ public class ModBossLoot implements LootTableSubProvider {
                         .add(EmptyLootItem.emptyItem().setWeight(60))
                         .add(LootItem.lootTableItem(Items.DIAMOND).setWeight(40)))
                 .withPool(unique(ModItems.OATHKEEPER.get())));
+
+        // The Thornmother: the Shard of Wood (T3 gate) and the carved bird for everyone who fought, Verdant
+        // valuables, the T3 trinkets whose homes (Verdant Reach ruins and elf camps) don't exist yet, and her Embrace.
+        LootPool.Builder t3Trinket = LootPool.lootPool().setRolls(ConstantValue.exactly(1)).add(EmptyLootItem.emptyItem().setWeight(55));
+        ModItems.t3Trinkets().forEach(t -> t3Trinket.add(LootItem.lootTableItem(t.get()).setWeight(7)));
+        LootPool.Builder wildwood = LootPool.lootPool().setRolls(ConstantValue.exactly(1)).add(EmptyLootItem.emptyItem().setWeight(60));
+        ModItems.wildwoodWeapons().forEach(w -> wildwood.add(LootItem.lootTableItem(w.get()).setWeight(5)));
+        ModItems.wildwoodArmor().forEach(a -> wildwood.add(LootItem.lootTableItem(a.get()).setWeight(3)));
+        out.accept(com.crownfall.entity.thornmother.ThornmotherEntity.PERSONAL_LOOT, LootTable.lootTable()
+                .withPool(LootPool.lootPool().setRolls(ConstantValue.exactly(1)).add(LootItem.lootTableItem(ModItems.SHARD_OF_WOOD.get())))
+                .withPool(LootPool.lootPool().setRolls(ConstantValue.exactly(1)).add(LootItem.lootTableItem(ModItems.KEEPSAKE_CARVED_BIRD.get())))
+                .withPool(t3Trinket)
+                .withPool(wildwood)
+                .withPool(LootPool.lootPool().setRolls(ConstantValue.exactly(1)).add(LootItem.lootTableItem(Items.DIAMOND)
+                        .apply(SetItemCountFunction.setCount(UniformGenerator.between(1, 3)))))
+                .withPool(LootPool.lootPool().setRolls(ConstantValue.exactly(1)).add(LootItem.lootTableItem(Items.EMERALD)
+                        .apply(SetItemCountFunction.setCount(UniformGenerator.between(6, 12)))))
+                .withPool(LootPool.lootPool().setRolls(ConstantValue.exactly(1)).add(LootItem.lootTableItem(
+                                com.crownfall.registry.VerdantBlocks.ANCIENTWOOD_SAPLING.get())
+                        .apply(SetItemCountFunction.setCount(UniformGenerator.between(1, 2)))))
+                .withPool(unique(ModItems.THORNMOTHERS_EMBRACE.get())));
     }
 
     /** A named unique: 12 % per player per kill. */

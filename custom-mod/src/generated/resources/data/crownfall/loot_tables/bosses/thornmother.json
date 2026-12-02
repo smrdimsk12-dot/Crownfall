@@ -1,0 +1,199 @@
+{
+  "type": "minecraft:entity",
+  "pools": [
+    {
+      "bonus_rolls": 0.0,
+      "entries": [
+        {
+          "type": "minecraft:item",
+          "name": "crownfall:shard_of_wood"
+        }
+      ],
+      "rolls": 1.0
+    },
+    {
+      "bonus_rolls": 0.0,
+      "entries": [
+        {
+          "type": "minecraft:item",
+          "name": "crownfall:keepsake_carved_bird"
+        }
+      ],
+      "rolls": 1.0
+    },
+    {
+      "bonus_rolls": 0.0,
+      "entries": [
+        {
+          "type": "minecraft:empty",
+          "weight": 55
+        },
+        {
+          "type": "minecraft:item",
+          "name": "crownfall:leafsong_ring",
+          "weight": 7
+        },
+        {
+          "type": "minecraft:item",
+          "name": "crownfall:twilight_band",
+          "weight": 7
+        },
+        {
+          "type": "minecraft:item",
+          "name": "crownfall:starbloom_pendant",
+          "weight": 7
+        },
+        {
+          "type": "minecraft:item",
+          "name": "crownfall:rangers_quiver_belt",
+          "weight": 7
+        },
+        {
+          "type": "minecraft:item",
+          "name": "crownfall:glowcap_lantern_charm",
+          "weight": 7
+        },
+        {
+          "type": "minecraft:item",
+          "name": "crownfall:heartwood_seed",
+          "weight": 7
+        }
+      ],
+      "rolls": 1.0
+    },
+    {
+      "bonus_rolls": 0.0,
+      "entries": [
+        {
+          "type": "minecraft:empty",
+          "weight": 60
+        },
+        {
+          "type": "minecraft:item",
+          "name": "crownfall:wildwood_longsword",
+          "weight": 5
+        },
+        {
+          "type": "minecraft:item",
+          "name": "crownfall:wildwood_leafblade",
+          "weight": 5
+        },
+        {
+          "type": "minecraft:item",
+          "name": "crownfall:wildwood_war_axe",
+          "weight": 5
+        },
+        {
+          "type": "minecraft:item",
+          "name": "crownfall:wildwood_glaive",
+          "weight": 5
+        },
+        {
+          "type": "minecraft:item",
+          "name": "crownfall:wildwood_fang",
+          "weight": 5
+        },
+        {
+          "type": "minecraft:item",
+          "name": "crownfall:wildwood_helmet",
+          "weight": 3
+        },
+        {
+          "type": "minecraft:item",
+          "name": "crownfall:wildwood_chestplate",
+          "weight": 3
+        },
+        {
+          "type": "minecraft:item",
+          "name": "crownfall:wildwood_leggings",
+          "weight": 3
+        },
+        {
+          "type": "minecraft:item",
+          "name": "crownfall:wildwood_boots",
+          "weight": 3
+        }
+      ],
+      "rolls": 1.0
+    },
+    {
+      "bonus_rolls": 0.0,
+      "entries": [
+        {
+          "type": "minecraft:item",
+          "functions": [
+            {
+              "add": false,
+              "count": {
+                "type": "minecraft:uniform",
+                "max": 3.0,
+                "min": 1.0
+              },
+              "function": "minecraft:set_count"
+            }
+          ],
+          "name": "minecraft:diamond"
+        }
+      ],
+      "rolls": 1.0
+    },
+    {
+      "bonus_rolls": 0.0,
+      "entries": [
+        {
+          "type": "minecraft:item",
+          "functions": [
+            {
+              "add": false,
+              "count": {
+                "type": "minecraft:uniform",
+                "max": 12.0,
+                "min": 6.0
+              },
+              "function": "minecraft:set_count"
+            }
+          ],
+          "name": "minecraft:emerald"
+        }
+      ],
+      "rolls": 1.0
+    },
+    {
+      "bonus_rolls": 0.0,
+      "entries": [
+        {
+          "type": "minecraft:item",
+          "functions": [
+            {
+              "add": false,
+              "count": {
+                "type": "minecraft:uniform",
+                "max": 2.0,
+                "min": 1.0
+              },
+              "function": "minecraft:set_count"
+            }
+          ],
+          "name": "crownfall:ancientwood_sapling"
+        }
+      ],
+      "rolls": 1.0
+    },
+    {
+      "bonus_rolls": 0.0,
+      "entries": [
+        {
+          "type": "minecraft:empty",
+          "weight": 88
+        },
+        {
+          "type": "minecraft:item",
+          "name": "crownfall:thornmothers_embrace",
+          "weight": 12
+        }
+      ],
+      "rolls": 1.0
+    }
+  ],
+  "random_sequence": "crownfall:bosses/thornmother"
+}

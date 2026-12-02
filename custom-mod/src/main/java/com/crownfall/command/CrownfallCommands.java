@@ -24,6 +24,8 @@ import java.util.Optional;
  * <ul>
  *   <li>/crownfall arena bandit_lord — builds the placeholder Lord's Hall around you and spawns the
  *       Bandit Lord at the north end (docs/art/specs/bandit-fort.md).</li>
+ *   <li>/crownfall arena thornmother — builds a placeholder Heartwood Glade north of you and spawns
+ *       the Thornmother at its heart (no structure yet).</li>
  *   <li>/crownfall arena fallen_paladin — builds the placeholder cathedral crossing around you and
  *       spawns the Fallen Paladin before the altar (docs/art/specs/ruined-cathedral.md).</li>
  * </ul>
@@ -69,6 +71,15 @@ public final class CrownfallCommands {
                     }
                     src.sendSuccess(() -> Component.literal("Placeholder cathedral crossing built. The Fallen Paladin kneels before the altar."), true);
                     return 1;
+                })).then(Commands.literal("thornmother").executes(ctx -> {
+                    CommandSourceStack src = ctx.getSource();
+                    BlockPos center = BlockPos.containing(src.getPosition()).offset(0, 0, -GLADE_PLAYER_DISTANCE);
+                    if (buildGlade(src.getLevel(), center) == null) {
+                        src.sendFailure(Component.literal("Could not spawn the Thornmother."));
+                        return 0;
+                    }
+                    src.sendSuccess(() -> Component.literal("Placeholder Heartwood Glade built. The Thornmother sleeps at its heart, to the north."), true);
+                    return 1;
                 }))));
     }
 
@@ -102,5 +113,54 @@ public final class CrownfallCommands {
         paladin.finalizeSpawn(level, level.getCurrentDifficultyAt(home), MobSpawnType.COMMAND, null, null);
         level.addFreshEntity(paladin);
         return paladin;
+    }
+
+    /** The player stands this far south of the glade's heart. */
+    public static final int GLADE_PLAYER_DISTANCE = 14;
+    public static final int GLADE_RADIUS = 20;
+
+    /**
+     * A code-built stand-in for the Heartwood Glade (no structure yet): a mossy clearing of radius 20,
+     * ringed by ancientwood trunks, with the Thornmother rooted at its heart. Public for GameTests.
+     */
+    public static com.crownfall.entity.thornmother.ThornmotherEntity buildGlade(ServerLevel level, BlockPos center) {
+        net.minecraft.world.level.block.state.BlockState grass = net.minecraft.world.level.block.Blocks.GRASS_BLOCK.defaultBlockState();
+        net.minecraft.world.level.block.state.BlockState moss = com.crownfall.registry.VerdantBlocks.GLOWCAP_MOSS.get().defaultBlockState();
+        net.minecraft.world.level.block.state.BlockState log = com.crownfall.registry.VerdantBlocks.ANCIENTWOOD_LOG.get().defaultBlockState();
+        net.minecraft.world.level.block.state.BlockState leaves = com.crownfall.registry.VerdantBlocks.ANCIENTWOOD_LEAVES.get().defaultBlockState()
+                .setValue(net.minecraft.world.level.block.LeavesBlock.PERSISTENT, true);
+        net.minecraft.world.level.block.state.BlockState air = net.minecraft.world.level.block.Blocks.AIR.defaultBlockState();
+        int r = GLADE_RADIUS + 2;
+        for (int dx = -r; dx <= r; dx++) {
+            for (int dz = -r; dz <= r; dz++) {
+                double d = Math.sqrt(dx * dx + dz * dz);
+                if (d > r + 0.5) continue;
+                BlockPos floor = center.offset(dx, -1, dz);
+                boolean mossy = (Math.floorMod(dx * 7 + dz * 13, 11) == 0) || d < 3;
+                level.setBlock(floor, mossy ? moss : grass, 2);
+                level.setBlock(floor.below(), net.minecraft.world.level.block.Blocks.DIRT.defaultBlockState(), 2);
+                for (int y = 0; y < 14; y++) level.setBlock(center.offset(dx, y, dz), air, 2);
+            }
+        }
+        // A ring of old trunks with a little canopy: the edge of the glade.
+        for (int i = 0; i < 18; i++) {
+            if (i == 13 || i == 14) continue; // a gap to the south, where the player walks in
+            double ang = i * Math.PI * 2 / 18;
+            BlockPos base = center.offset((int) Math.round(Math.sin(ang) * (GLADE_RADIUS + 1)), 0, (int) Math.round(-Math.cos(ang) * (GLADE_RADIUS + 1)));
+            for (int y = 0; y < 9; y++) level.setBlock(base.above(y), log, 2);
+            for (int lx = -2; lx <= 2; lx++) for (int lz = -2; lz <= 2; lz++) for (int ly = 8; ly <= 10; ly++) {
+                if (Math.abs(lx) + Math.abs(lz) + (ly - 8) > 3) continue;
+                BlockPos p = base.offset(lx, ly, lz);
+                if (level.getBlockState(p).isAir()) level.setBlock(p, leaves, 2);
+            }
+        }
+        com.crownfall.entity.thornmother.ThornmotherEntity mother = ModEntities.THORNMOTHER.get().create(level);
+        if (mother == null) return null;
+        Vec3 at = Vec3.atBottomCenterOf(center);
+        mother.moveTo(at.x, at.y, at.z, 0, 0); // yaw 0 = facing south, toward the way in
+        mother.setHome(center);
+        mother.finalizeSpawn(level, level.getCurrentDifficultyAt(center), MobSpawnType.COMMAND, null, null);
+        level.addFreshEntity(mother);
+        return mother;
     }
 }

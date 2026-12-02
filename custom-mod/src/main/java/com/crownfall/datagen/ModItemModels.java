@@ -52,6 +52,7 @@ public class ModItemModels extends ItemModelProvider {
         bow(ModItems.WILDWOOD_LONGBOW.getId().getPath());
         heldModel(ModItems.THORNMOTHERS_EMBRACE.getId().getPath());
         basicItem(ModItems.SHARD_OF_WOOD.getId());
+        basicItem(ModItems.KEEPSAKE_CARVED_BIRD.getId());
         ModItems.t3Trinkets().forEach(i -> basicItem(i.getId()));
         withExistingParent(ModItems.BANDIT_SPAWN_EGG.getId().getPath(), mcLoc("item/template_spawn_egg"));
         withExistingParent(ModItems.BANDIT_LORD_SPAWN_EGG.getId().getPath(), mcLoc("item/template_spawn_egg"));

@@ -2,7 +2,7 @@
 
 Minecraft 1.20.1, Forge 47.4.29, Java 17, ForgeGradle 6 + Parchment mappings, GeckoLib 4.8.6, Curios 5.14.1 (required), Better Combat 1.9.0 (data files only). Mod ID `crownfall`, package `com.crownfall`. Licence: MIT for code, All Rights Reserved for art (owned by marko's team).
 
-## What is in it (Phase 3, 0.3.0-alpha.5)
+## What is in it (Phase 3, 0.3.0-alpha.6)
 
 | Feature | Where | Status |
 |---|---|---|
@@ -23,7 +23,25 @@ Minecraft 1.20.1, Forge 47.4.29, Java 17, ForgeGradle 6 + Parchment mappings, Ge
 | **Named weapons**: Bandit Lord's Cleaver (12 % from the Lord), Oathkeeper (12 % from the Paladin) | `registry/ModItems` | Done |
 | **Cathedral props**: sun shrine, candelabrum, reliquary, knight effigy, cracked great bell, sunglass + pane | `block/`, `registry/ModBlocks` | Done |
 | **Goblins** (cutter, slinger, drummer), **Bandit Captain** (+ Warlord), **Cursed Templar**, **forest deer**, **glowmoths** | `entity/goblin`, `captain`, `templar`, `deer`, `glowmoth` on `entity/common` | Done, need a playtest |
-| GameTests (38) | `gametest/CrownfallGameTests`, `gametest/MobGameTests` | All pass |
+| **Verdant Reach blocks** (T3): ancientwood (log, wood, planks, stairs, slab, fence, gate, door, trapdoor, leaves, sapling that grows a big tree), elven marble set, glowcap moss/mushroom/cap, starbloom, willow vines, silverfern | `registry/VerdantBlocks`, `block/verdant/` | Done, designer's textures; no Verdant Reach worldgen yet |
+| **Wildwood** (T3): armor, longsword, leafblade, war axe, glaive, fang, longbow; **Thornmother's Embrace** (12 % from her) | `registry/ModItems` | Done, designer's art |
+| **T3 trinkets**: Leafsong Ring, Twilight Band, Starbloom Pendant, Ranger's Quiver-Belt, Glowcap Lantern Charm (lights your way), Heartwood Seed | `item/TrinketEffects` | Done |
+| **T3 creatures**: thornlings (+ blooming healers), wild elves (archer, blade-dancer), treants (+ autumn), bog trolls (+ armored; regenerate unless burned), mire hags (hexes, curse, sink and resurface), the **Grey Stag** (rare, neutral, fades instead of dying), **river otters** (tame with fish) | `entity/thornling`, `elf`, `treant`, `troll`, `hag`, `stag`, `otter` | Done, need a playtest; Overworld stand-in spawns |
+| **The Thornmother** (T3 story boss, first Pentarch; rooted phase 1, uprooted phase 2, 8 s death scene) | `entity/thornmother/` | Done, needs a human playtest |
+| **Shard of Wood** (T3 gate item) and the **Thornmother's Keepsake** (carved wooden bird) | `item/StoryItem` | Done; the Phase 4 gates key on `crownfall:shard_of_wood` |
+| **Heartwood Glade** | code-built placeholder + `/crownfall arena thornmother` | Placeholder until the builders' NBT arrives |
+| GameTests (48) | `gametest/CrownfallGameTests`, `gametest/MobGameTests`, `gametest/VerdantGameTests` | All pass |
+
+## How the Thornmother works (for testers and balancers)
+
+- **Arena:** her home point is where she spawned; radius 20 (config). `/crownfall arena thornmother` clears a mossy glade 14 blocks north of you, rings it with ancientwood trunks (gap to the south) and roots her at its heart.
+- **Intro** (5 s, invulnerable): she wakes when the first player enters; title card at 3 s, then a hint: "Watch the ground. When the roots stir, move."
+- **Phase 1 (100–50 %), rooted, never moves:** vine lash (hit 1.0 s, 6.5-block sweep across her front, 14), root spikes (red circles lock under every player at 0.3 s, roots burst at 1.2 s, 12 and a throw upward), thorn volley (three arrows at 1.1, 1.4, 1.7 s, 7 each), summon thornlings (they emerge at 1.6 s near the players; up to 2 + players alive, max 6).
+- **Phase transition** at 50 % (5 s, invulnerable): she tears herself out of the ground.
+- **Phase 2, walking:** adds the lash combo (two sweeps and an overhead crack along a line, 10/10/15) and the seed burst (red ring 5.5 blocks round her, bursts at 1.5 s, 12 and a knockback: get away). Root spikes also mark two extra circles round each player.
+- **Fire** does 1.5x (dry old wood). Thornlings can't hurt her, and her attacks pass over them.
+- **Same arena rules as the Paladin:** no damage from outside the arena or from 24+ blocks; party scaling 1400 × (1 + 0.35 × (players − 1)); 30 s wipe reset (thornlings removed); she can't be leashed, ridden, pushed or knocked back.
+- **Death** (8 s): her crown blossoms at 3.0 s, she takes the carved bird from her heart at 4.4 s and holds it out; her last line at 5.2 s; then she fades into leaves and **every player who fought gets the Shard of Wood and her Keepsake**, plus their own roll (`loot_tables/bosses/thornmother.json`). Advancement `crownfall:thornmother`.
 
 ## Build, test, data
 
