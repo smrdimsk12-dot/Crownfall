@@ -63,3 +63,5 @@ Failed to find child for LeavesType: ars_elemental:yellow_archwood
 # KI-52: batch 13 data noise: one Starbunclemania block loot table; Better Village compat notices (informational, logged as ERROR)
 Couldn't parse element loot_tables:starbunclemania:blocks/crucible_wixie_cauldron
 compatibility is not enabled for Better Village and
+# KI-55: Improved Mobs can't weigh Enigmatic Addons' Unknown sword (NPE inside Enigmatic Legacy during setup; seen in some runs only)
+Error calculating default weights for item unknown_sword
