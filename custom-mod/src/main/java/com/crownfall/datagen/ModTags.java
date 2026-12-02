@@ -50,6 +50,9 @@ public final class ModTags {
 
         @Override
         protected void addTags(HolderLookup.Provider provider) {
+            tag(BlockTags.MINEABLE_WITH_PICKAXE).add(com.crownfall.registry.ModBlocks.SUN_SHRINE.get(), com.crownfall.registry.ModBlocks.CANDELABRUM.get(),
+                    com.crownfall.registry.ModBlocks.RELIQUARY.get(), com.crownfall.registry.ModBlocks.KNIGHT_EFFIGY.get(),
+                    com.crownfall.registry.ModBlocks.GREAT_BELL_CRACKED.get());
             // What players pillar up with. Arena stone (stone bricks, andesite) is deliberately not here.
             tag(BanditLordEntity.PILLAR_BREAKABLE)
                     .addTag(BlockTags.DIRT).addTag(BlockTags.SAND).addTag(BlockTags.PLANKS).addTag(BlockTags.LOGS)
@@ -79,6 +82,13 @@ public final class ModTags {
             tag(curios("necklace")).add(com.crownfall.registry.ModItems.PILGRIMS_PENDANT.get());
             tag(curios("belt")).add(com.crownfall.registry.ModItems.SQUIRES_BELT.get());
             tag(curios("charm")).add(com.crownfall.registry.ModItems.LUCKY_HORSESHOE.get(), com.crownfall.registry.ModItems.WAYWATCHER_LANTERN.get());
+            tag(curios("ring")).add(com.crownfall.registry.ModItems.KNIGHTS_SIGNET.get(), com.crownfall.registry.ModItems.VIGIL_RING.get());
+            tag(curios("necklace")).add(com.crownfall.registry.ModItems.SUN_MEDALLION.get());
+            tag(curios("belt")).add(com.crownfall.registry.ModItems.KNIGHTS_SWORD_BELT.get());
+            tag(curios("charm")).add(com.crownfall.registry.ModItems.PRAYER_BEADS.get());
+            tag(curios("back")).add(com.crownfall.registry.ModItems.KNIGHTS_PENNON.get());
+            tag(net.minecraftforge.common.Tags.Items.TOOLS_SHIELDS).add(com.crownfall.registry.ModItems.KNIGHTSTEEL_SHIELD.get());
+            tag(net.minecraftforge.common.Tags.Items.TOOLS_CROSSBOWS).add(com.crownfall.registry.ModItems.KNIGHTSTEEL_CROSSBOW.get());
         }
     }
 

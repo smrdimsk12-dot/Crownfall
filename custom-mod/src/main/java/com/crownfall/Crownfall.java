@@ -6,6 +6,7 @@ import com.crownfall.entity.bandit.BanditEntity;
 import com.crownfall.entity.lord.BanditLordEntity;
 import com.crownfall.entity.paladin.FallenPaladinEntity;
 import com.crownfall.network.CrownfallNetwork;
+import com.crownfall.registry.ModBlocks;
 import com.crownfall.registry.ModCreativeTabs;
 import com.crownfall.registry.ModEntities;
 import com.crownfall.registry.ModItems;
@@ -35,6 +36,7 @@ public final class Crownfall {
         context.registerConfig(ModConfig.Type.COMMON, CrownfallConfig.COMMON_SPEC);
         context.registerConfig(ModConfig.Type.CLIENT, CrownfallConfig.CLIENT_SPEC);
 
+        ModBlocks.BLOCKS.register(modBus); // before the items: ModBlocks adds its block items to ModItems.ITEMS
         ModItems.ITEMS.register(modBus);
         ModEntities.ENTITIES.register(modBus);
         ModSounds.SOUNDS.register(modBus);
@@ -45,6 +47,7 @@ public final class Crownfall {
         modBus.addListener(this::registerSpawnPlacements);
 
         MinecraftForge.EVENT_BUS.register(new MobLevelEngine());
+        MinecraftForge.EVENT_BUS.register(new com.crownfall.item.TrinketEffects());
         MinecraftForge.EVENT_BUS.addListener(CrownfallCommands::register);
     }
 

@@ -28,6 +28,7 @@ public final class DataGenerators {
         ExistingFileHelper files = event.getExistingFileHelper();
         CompletableFuture<HolderLookup.Provider> lookup = event.getLookupProvider();
 
+        gen.addProvider(event.includeClient(), new ModBlockStates(out, files));
         gen.addProvider(event.includeClient(), new ModItemModels(out, files));
         gen.addProvider(event.includeClient(), new ModLang(out));
         gen.addProvider(event.includeClient(), new ModSounds(out, files));
@@ -35,7 +36,8 @@ public final class DataGenerators {
         gen.addProvider(event.includeServer(), new ModRecipes(out));
         gen.addProvider(event.includeServer(), new LootTableProvider(out, Set.of(), List.of(
                 new LootTableProvider.SubProviderEntry(ModEntityLoot::new, LootContextParamSets.ENTITY),
-                new LootTableProvider.SubProviderEntry(ModBossLoot::new, LootContextParamSets.ENTITY))));
+                new LootTableProvider.SubProviderEntry(ModBossLoot::new, LootContextParamSets.ENTITY),
+                new LootTableProvider.SubProviderEntry(ModBlockLoot::new, LootContextParamSets.BLOCK))));
         ModTags.Blocks blockTags = new ModTags.Blocks(out, lookup, files);
         gen.addProvider(event.includeServer(), blockTags);
         gen.addProvider(event.includeServer(), new ModTags.Items(out, lookup, blockTags.contentsGetter(), files));

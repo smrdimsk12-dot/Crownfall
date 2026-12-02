@@ -3,6 +3,9 @@ package com.crownfall.entity.paladin;
 import com.crownfall.Crownfall;
 import com.crownfall.config.CrownfallConfig;
 import com.crownfall.entity.CrownfallAnimations;
+import com.crownfall.item.TrinketEffects;
+import com.crownfall.item.Trinkets;
+import com.crownfall.registry.ModItems;
 import com.crownfall.registry.ModSounds;
 import com.crownfall.scaling.MobLevels;
 import com.crownfall.scaling.ScalingFormula;
@@ -731,7 +734,9 @@ public class FallenPaladinEntity extends Monster implements GeoEntity {
      */
     public SwordOutcome swordHit(LivingEntity e, double damage, double knockback, boolean finisher) {
         Vec3 fwd = forward();
-        if (shieldFacingMe(e) && e.getTicksUsingItem() <= CrownfallConfig.COMMON.paladinParryWindowTicks.get()) {
+        int window = CrownfallConfig.COMMON.paladinParryWindowTicks.get()
+                + (Trinkets.wears(e, ModItems.VIGIL_RING.get()) ? TrinketEffects.VIGIL_RING_PARRY_TICKS : 0);
+        if (shieldFacingMe(e) && e.getTicksUsingItem() <= window) {
             level().playSound(null, e.getX(), e.getY(), e.getZ(), SoundEvents.SHIELD_BLOCK, SoundSource.PLAYERS, 1.2f, 1.5f);
             level().playSound(null, getX(), getY(), getZ(), SoundEvents.ANVIL_LAND, SoundSource.HOSTILE, 0.5f, 1.8f);
             if (level() instanceof ServerLevel sl) {

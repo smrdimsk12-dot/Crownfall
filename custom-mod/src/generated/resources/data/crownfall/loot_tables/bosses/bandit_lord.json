@@ -162,6 +162,21 @@
         }
       ],
       "rolls": 1.0
+    },
+    {
+      "bonus_rolls": 0.0,
+      "entries": [
+        {
+          "type": "minecraft:empty",
+          "weight": 88
+        },
+        {
+          "type": "minecraft:item",
+          "name": "crownfall:bandit_lords_cleaver",
+          "weight": 12
+        }
+      ],
+      "rolls": 1.0
     }
   ],
   "random_sequence": "crownfall:bosses/bandit_lord"

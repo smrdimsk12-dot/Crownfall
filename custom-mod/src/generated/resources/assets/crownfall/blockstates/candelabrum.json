@@ -1,0 +1,19 @@
+{
+  "variants": {
+    "facing=east": {
+      "model": "crownfall:block/candelabrum",
+      "y": 90
+    },
+    "facing=north": {
+      "model": "crownfall:block/candelabrum"
+    },
+    "facing=south": {
+      "model": "crownfall:block/candelabrum",
+      "y": 180
+    },
+    "facing=west": {
+      "model": "crownfall:block/candelabrum",
+      "y": 270
+    }
+  }
+}

@@ -1,0 +1,7 @@
+{
+  "parent": "crownfall:block/sun_shrine",
+  "textures": {
+    "0": "crownfall:block/sun_shrine_cursed",
+    "particle": "crownfall:block/sun_shrine_cursed"
+  }
+}
