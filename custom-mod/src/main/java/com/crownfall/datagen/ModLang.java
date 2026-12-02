@@ -1,0 +1,81 @@
+package com.crownfall.datagen;
+
+import com.crownfall.Crownfall;
+import com.crownfall.registry.ModEntities;
+import com.crownfall.registry.ModItems;
+import net.minecraft.data.PackOutput;
+import net.minecraftforge.common.data.LanguageProvider;
+
+public class ModLang extends LanguageProvider {
+    public ModLang(PackOutput out) {
+        super(out, Crownfall.MOD_ID, "en_us");
+    }
+
+    @Override
+    protected void addTranslations() {
+        add("itemGroup.crownfall", "Crownfall");
+
+        add(ModItems.SQUIRES_STEEL_HELMET.get(), "Squire's Steel Helmet");
+        add(ModItems.SQUIRES_STEEL_CHESTPLATE.get(), "Squire's Steel Chestplate");
+        add(ModItems.SQUIRES_STEEL_LEGGINGS.get(), "Squire's Steel Leggings");
+        add(ModItems.SQUIRES_STEEL_BOOTS.get(), "Squire's Steel Boots");
+        add(ModItems.SQUIRES_STEEL_LONGSWORD.get(), "Squire's Steel Longsword");
+        add(ModItems.SQUIRES_STEEL_ARMING_SWORD.get(), "Squire's Steel Arming Sword");
+        add(ModItems.SQUIRES_STEEL_MACE.get(), "Squire's Steel Mace");
+        add(ModItems.SQUIRES_STEEL_SPEAR.get(), "Squire's Steel Spear");
+        add(ModItems.SQUIRES_STEEL_DAGGER.get(), "Squire's Steel Dagger");
+        add(ModItems.SQUIRES_STEEL_SHORTBOW.get(), "Squire's Steel Shortbow");
+        add(ModItems.BANDIT_SPAWN_EGG.get(), "Bandit Spawn Egg");
+
+        add(ModItems.COPPER_BAND.get(), "Copper Band");
+        add("item.crownfall.copper_band.desc", "Dented, a little green inside. Everyone's first ring.");
+        add(ModItems.BANDIT_SIGNET.get(), "Bandit Signet");
+        add("item.crownfall.bandit_signet.desc", "Heavy, flashy and certainly stolen. A red X scratched on the band.");
+        add(ModItems.PILGRIMS_PENDANT.get(), "Pilgrim's Pendant");
+        add("item.crownfall.pilgrims_pendant.desc", "A brass sun on a knotted cord. Mends you slowly when the road is quiet.");
+        add(ModItems.SQUIRES_BELT.get(), "Squire's Belt");
+        add("item.crownfall.squires_belt.desc", "The last hole is stretched. Helps you keep your feet.");
+        add(ModItems.LUCKY_HORSESHOE.get(), "Lucky Horseshoe");
+        add("item.crownfall.lucky_horseshoe.desc", "Open end up, so the luck can't run out.");
+        add(ModItems.WAYWATCHER_LANTERN.get(), "Waywatcher Lantern");
+        add("item.crownfall.waywatcher_lantern.desc", "Use it to light the candle: you see in the dark for a while.");
+        add(ModItems.SQUIRES_SPURS.get(), "Squire's Spurs");
+        add("item.crownfall.squires_spurs.desc", "You've earned your spurs. Ser Aldric will keep his promise.");
+        add(ModItems.KEEPSAKE_BANDIT_LORD.get(), "Wooden Toy Knight");
+        add("item.crownfall.keepsake_bandit_lord.desc", "The Bandit Lord's Keepsake. The paint is worn off the crown.");
+        add("item.crownfall.keepsake_bandit_lord.title", "The Bandit Lord's Keepsake");
+        // Memory text: draft for marko's story team (design-bible.md rule 2).
+        add("item.crownfall.keepsake_bandit_lord.memory.1", "He carved it the winter the Crown stopped sending grain, for a girl who had nothing else to play with.");
+        add("item.crownfall.keepsake_bandit_lord.memory.2", "Her blue tabard was the colour of the knights who never came. He painted it anyway.");
+        add("item.crownfall.keepsake_bandit_lord.memory.3", "She wore the paint off the crown, holding it to sleep. He kept it when the fever took her.");
+        add("item.crownfall.keepsake_bandit_lord.memory.4", "Two letters are cut into the base, too small to read. He never told anyone her name.");
+        add("item.crownfall.read_hint", "Use to remember");
+        add(ModItems.BANDIT_LORD_SPAWN_EGG.get(), "Bandit Lord Spawn Egg");
+
+        add(ModEntities.BANDIT.get(), "Bandit");
+        add(ModEntities.BANDIT_LORD.get(), "The Bandit Lord");
+        add("boss.crownfall.bandit_lord.subtitle", "Once a Knight of the Crown");
+        // The Lord's last line, approved by marko 2026-12-01.
+        add("boss.crownfall.bandit_lord.last_words", "\"Tell the village... I'm sorry. I only wanted them fed.\"");
+
+        add("hud.crownfall.level", "Lv %s");
+
+        add("advancements.crownfall.root.title", "Crownfall");
+        add("advancements.crownfall.root.description", "The crown is shattered. Someone has to pick up the pieces.");
+        add("advancements.crownfall.bandit_lord.title", "The Road Is Open");
+        add("advancements.crownfall.bandit_lord.description", "Defeat the Bandit Lord at the old toll fort");
+
+        add("subtitles.crownfall.entity.bandit.swing", "Bandit swings");
+        add("subtitles.crownfall.entity.bandit.bow_release", "Bandit looses an arrow");
+        add("subtitles.crownfall.entity.bandit.whistle", "Bandit whistles");
+        add("subtitles.crownfall.entity.bandit_lord.windup", "Bandit Lord winds up");
+        add("subtitles.crownfall.entity.bandit_lord.swing", "Cleaver swings");
+        add("subtitles.crownfall.entity.bandit_lord.impact", "Cleaver slams");
+        add("subtitles.crownfall.entity.bandit_lord.shield_bash", "Buckler bashes");
+        add("subtitles.crownfall.entity.bandit_lord.whistle", "Bandit Lord whistles");
+        add("subtitles.crownfall.entity.bandit_lord.roar", "Bandit Lord roars");
+        add("subtitles.crownfall.entity.bandit_lord.scrape", "Bandit Lord paws the ground");
+        add("subtitles.crownfall.entity.bandit_lord.crash", "Bandit Lord crashes");
+        add("subtitles.crownfall.entity.bandit_lord.cleaver_drop", "Cleaver falls");
+    }
+}

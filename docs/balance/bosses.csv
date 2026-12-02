@@ -1,1 +1,2 @@
 id,name,source_mod,tier,story_or_optional,dimension,location,base_hp,hp_per_player,max_hit_damage,phases,ttk_target_solo_min,loot_guaranteed,loot_unique_chance,bad_luck_after_n,reset_after_s,quest_id,notes
+crownfall:bandit_lord,The Bandit Lord,crownfall,T1,story,minecraft:overworld,Bandit Fort (Lord's Hall),500,+35% per extra player,14 (overhead slam; armor reduces),2,3-6,4-8 iron + 2-5 emeralds per player,35% Squire's Steel weapon + 30% armor piece per player,,30,,Untested by humans: HP and damage are first guesses; armor 6 toughness 2; level 15 shown
