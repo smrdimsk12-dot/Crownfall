@@ -1,0 +1,110 @@
+{
+	"format_version": "1.20.1",
+	"credit": "Made with Blockbench",
+	"texture_size": [64, 64],
+	"textures": {
+		"0": "crownfall:item/bandit_lords_cleaver_held"
+	},
+	"elements": [
+		{
+			"name": "ring",
+			"from": [7, 0, 7.5],
+			"to": [9, 2, 8.5],
+			"rotation": {"angle": 0, "axis": "y", "origin": [8, 8, 8]},
+			"faces": {
+				"north": {"uv": [6.5, 0, 7, 0.5], "texture": "#0"},
+				"east": {"uv": [9.5, 0, 9.75, 0.5], "texture": "#0"},
+				"south": {"uv": [7, 0, 7.5, 0.5], "texture": "#0"},
+				"west": {"uv": [9.75, 0, 10, 0.5], "texture": "#0"},
+				"up": {"uv": [15, 0, 15.5, 0.25], "texture": "#0"},
+				"down": {"uv": [15.5, 0, 16, 0.25], "texture": "#0"}
+			}
+		},
+		{
+			"name": "handle",
+			"from": [7, 2, 7],
+			"to": [9, 12, 9],
+			"rotation": {"angle": 0, "axis": "y", "origin": [8, 8, 8]},
+			"faces": {
+				"north": {"uv": [4.5, 0, 5, 2.5], "texture": "#0"},
+				"east": {"uv": [5, 0, 5.5, 2.5], "texture": "#0"},
+				"south": {"uv": [5.5, 0, 6, 2.5], "texture": "#0"},
+				"west": {"uv": [6, 0, 6.5, 2.5], "texture": "#0"},
+				"up": {"uv": [7.5, 0, 8, 0.5], "texture": "#0"},
+				"down": {"uv": [8, 0, 8.5, 0.5], "texture": "#0"}
+			}
+		},
+		{
+			"name": "collar",
+			"from": [6.75, 11.75, 6.75],
+			"to": [9.25, 13.25, 9.25],
+			"rotation": {"angle": 0, "axis": "y", "origin": [8, 8, 8]},
+			"faces": {
+				"north": {"uv": [11, 0.25, 11.5, 0.5], "texture": "#0"},
+				"east": {"uv": [11.5, 0.25, 12, 0.5], "texture": "#0"},
+				"south": {"uv": [12, 0.25, 12.5, 0.5], "texture": "#0"},
+				"west": {"uv": [12.5, 0.25, 13, 0.5], "texture": "#0"},
+				"up": {"uv": [8.5, 0, 9, 0.5], "texture": "#0"},
+				"down": {"uv": [9, 0, 9.5, 0.5], "texture": "#0"}
+			}
+		},
+		{
+			"name": "blade",
+			"from": [7, 13, 7.5],
+			"to": [15, 31, 8.5],
+			"rotation": {"angle": 0, "axis": "y", "origin": [8, 8, 8]},
+			"faces": {
+				"north": {"uv": [0, 0, 2, 4.5], "texture": "#0"},
+				"east": {"uv": [4, 0, 4.25, 4.5], "texture": "#0"},
+				"south": {"uv": [2, 0, 4, 4.5], "texture": "#0"},
+				"west": {"uv": [4.25, 0, 4.5, 4.5], "texture": "#0"},
+				"up": {"uv": [11, 0, 13, 0.25], "texture": "#0"},
+				"down": {"uv": [13, 0, 15, 0.25], "texture": "#0"}
+			}
+		},
+		{
+			"name": "spine_notch",
+			"from": [7, 29, 7.375],
+			"to": [8, 31, 8.375],
+			"rotation": {"angle": 0, "axis": "y", "origin": [8, 8, 8]},
+			"faces": {
+				"north": {"uv": [10, 0, 10.25, 0.5], "texture": "#0"},
+				"east": {"uv": [10.25, 0, 10.5, 0.5], "texture": "#0"},
+				"south": {"uv": [10.5, 0, 10.75, 0.5], "texture": "#0"},
+				"west": {"uv": [10.75, 0, 11, 0.5], "texture": "#0"},
+				"up": {"uv": [13, 0.25, 13.25, 0.5], "texture": "#0"},
+				"down": {"uv": [13.25, 0.25, 13.5, 0.5], "texture": "#0"}
+			}
+		}
+	],
+	"display": {
+		"thirdperson_righthand": {
+			"rotation": [0, -90, 10],
+			"translation": [0, -0.23, -3.93],
+			"scale": [0.85, 0.85, 0.85]
+		},
+		"thirdperson_lefthand": {
+			"rotation": [0, 90, -10],
+			"translation": [0, -0.23, -3.93],
+			"scale": [0.85, 0.85, 0.85]
+		},
+		"firstperson_righthand": {
+			"rotation": [0, -90, -20],
+			"translation": [1.13, 2.04, -3.63],
+			"scale": [0.68, 0.68, 0.68]
+		},
+		"firstperson_lefthand": {
+			"rotation": [0, 90, 20],
+			"translation": [1.13, 2.04, -3.63],
+			"scale": [0.68, 0.68, 0.68]
+		},
+		"ground": {
+			"translation": [0, 2, 0],
+			"scale": [0.5, 0.5, 0.5]
+		},
+		"fixed": {
+			"rotation": [0, 0, -45],
+			"scale": [0.5, 0.5, 0.5]
+		}
+	}
+}

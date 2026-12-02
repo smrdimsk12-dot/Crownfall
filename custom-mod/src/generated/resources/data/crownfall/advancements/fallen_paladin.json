@@ -1,0 +1,40 @@
+{
+  "parent": "crownfall:root",
+  "criteria": {
+    "killed_fallen_paladin": {
+      "conditions": {
+        "entity": [
+          {
+            "condition": "minecraft:entity_properties",
+            "entity": "this",
+            "predicate": {
+              "type": "crownfall:fallen_paladin"
+            }
+          }
+        ]
+      },
+      "trigger": "minecraft:player_killed_entity"
+    }
+  },
+  "display": {
+    "announce_to_chat": true,
+    "description": {
+      "translate": "advancements.crownfall.fallen_paladin.description"
+    },
+    "frame": "challenge",
+    "hidden": false,
+    "icon": {
+      "item": "crownfall:knights_seal"
+    },
+    "show_toast": true,
+    "title": {
+      "translate": "advancements.crownfall.fallen_paladin.title"
+    }
+  },
+  "requirements": [
+    [
+      "killed_fallen_paladin"
+    ]
+  ],
+  "sends_telemetry_event": true
+}

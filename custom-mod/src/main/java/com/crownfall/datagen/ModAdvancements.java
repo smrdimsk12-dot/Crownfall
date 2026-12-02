@@ -32,5 +32,11 @@ public class ModAdvancements implements ForgeAdvancementProvider.AdvancementGene
                 .addCriterion("killed_bandit_lord", KilledTrigger.TriggerInstance.playerKilledEntity(
                         EntityPredicate.Builder.entity().of(ModEntities.BANDIT_LORD.get())))
                 .save(saver, ResourceLocation.fromNamespaceAndPath(Crownfall.MOD_ID, "bandit_lord"), files);
+        Advancement.Builder.advancement().parent(root)
+                .display(ModItems.KNIGHTS_SEAL.get(), Component.translatable("advancements.crownfall.fallen_paladin.title"),
+                        Component.translatable("advancements.crownfall.fallen_paladin.description"), null, FrameType.CHALLENGE, true, true, false)
+                .addCriterion("killed_fallen_paladin", KilledTrigger.TriggerInstance.playerKilledEntity(
+                        EntityPredicate.Builder.entity().of(ModEntities.FALLEN_PALADIN.get())))
+                .save(saver, ResourceLocation.fromNamespaceAndPath(Crownfall.MOD_ID, "fallen_paladin"), files);
     }
 }

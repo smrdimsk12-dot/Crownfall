@@ -7,6 +7,11 @@
     31 x 12 x 31 hall: flat floor, walls, 4 pillars (to crash the Lord's charge into),
     a door in the south wall, wall torches, open roof. Follows the hall rules in
     docs/art/specs/bandit-fort.md (flat floor, 4 pillars, height 10+) but is NOT the real build.
+- data/crownfall/structures/ruined_cathedral/crossing_placeholder.nbt
+    35 x 16 x 35 crossing (the Fallen Paladin's arena, docs/art/specs/ruined-cathedral.md):
+    white stone floor with cracks and dark "curse" patches thickest near the altar, walls with
+    blue and yellow glass, an altar at the north end, a 3-wide door in the south wall, open dome.
+    NOT the real build.
 - data/crownfall/structures/gametest_platform.nbt
     24 x 6 x 24 stone floor with air above, used by the GameTests.
 
@@ -128,6 +133,60 @@ def lords_hall():
     write_template(os.path.join(ROOT, "bandit_fort", "lords_hall_placeholder.nbt"), [W, H, D], b)
 
 
+def cathedral_crossing():
+    W, H, D = 35, 16, 35
+    b = {}
+    ax, az = 17, 3  # altar
+    for x in range(W):
+        for z in range(D):
+            edge = x in (0, W - 1) or z in (0, D - 1)
+            h = (x * 73856093 ^ z * 83492791) % 100
+            near = ((x - ax) ** 2 + (z - az) ** 2) ** 0.5
+            curse = h < max(0, 45 - near * 2.2)  # curse stains, worst near the altar
+            if edge:
+                floor = "minecraft:stone_bricks"
+            elif curse:
+                floor = "minecraft:deepslate_tiles" if h % 2 else "minecraft:cracked_deepslate_tiles"
+            else:
+                floor = "minecraft:smooth_quartz" if (x + z) % 2 else ("minecraft:calcite" if h < 70 else "minecraft:cracked_stone_bricks")
+            b[(x, 0, z)] = (floor, {})
+            for y in range(1, H):
+                b[(x, y, z)] = ("minecraft:air", {})
+            if edge:
+                for y in range(1, 13):
+                    window = 4 <= y <= 9 and ((x % 6 == 3) if z in (0, D - 1) else (z % 6 == 3))
+                    if window:
+                        glass = "minecraft:blue_stained_glass" if y % 2 else "minecraft:yellow_stained_glass"
+                        b[(x, y, z)] = (glass, {})
+                    else:
+                        b[(x, y, z)] = ("minecraft:quartz_bricks" if (x * 7 + y * 3 + z) % 9 else "minecraft:stone_bricks", {})
+                b[(x, 13, z)] = ("minecraft:quartz_slab", {"type": "bottom", "waterlogged": "false"})
+    # south door, 3 wide, 5 high
+    for x in (16, 17, 18):
+        for y in range(1, 6):
+            b[(x, y, D - 1)] = ("minecraft:air", {})
+    # the altar: a raised step, the altar block and candles
+    for x in range(13, 22):
+        for z in range(1, 5):
+            b[(x, 1, z)] = ("minecraft:smooth_quartz_slab", {"type": "bottom", "waterlogged": "false"})
+    for x in range(15, 20):
+        b[(x, 2, 2)] = ("minecraft:chiseled_quartz_block", {})
+    for x in (15, 19):
+        b[(x, 3, 2)] = ("minecraft:candle", {"candles": "3", "lit": "true", "waterlogged": "false"})
+    b[(17, 3, 2)] = ("minecraft:lantern", {"hanging": "false", "waterlogged": "false"})
+    # light: lanterns on the walls every 6 blocks (the dome is open, but nights are dark)
+    for i in range(3, W - 3, 6):
+        b[(i, 3, 1)] = ("minecraft:lantern", {"hanging": "false", "waterlogged": "false"})
+        b[(1, 3, i)] = ("minecraft:lantern", {"hanging": "false", "waterlogged": "false"})
+        b[(W - 2, 3, i)] = ("minecraft:lantern", {"hanging": "false", "waterlogged": "false"})
+        if i not in (15, 21):
+            b[(i, 3, D - 2)] = ("minecraft:lantern", {"hanging": "false", "waterlogged": "false"})
+    # a blue runner from the door to the altar
+    for z in range(5, D - 1):
+        b[(17, 1, z)] = ("minecraft:blue_carpet", {})
+    write_template(os.path.join(ROOT, "ruined_cathedral", "crossing_placeholder.nbt"), [W, H, D], b)
+
+
 def gametest_platform():
     W, H, D = 24, 6, 24
     b = {}
@@ -141,4 +200,5 @@ def gametest_platform():
 
 if __name__ == "__main__":
     lords_hall()
+    cathedral_crossing()
     gametest_platform()

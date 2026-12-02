@@ -32,6 +32,7 @@ public class ModEntityLoot extends EntityLootSubProvider {
     public void generate() {
         add(ModEntities.BANDIT.get(), LootTable.lootTable()); // unused: each variant has its own table below
         add(ModEntities.BANDIT_LORD.get(), LootTable.lootTable()); // unused: loot is rolled per player (bosses/bandit_lord)
+        add(ModEntities.FALLEN_PALADIN.get(), LootTable.lootTable()); // unused: loot is rolled per player (bosses/fallen_paladin)
         variant(BanditVariant.RAIDER, pool(Items.LEATHER, 0, 1), pool(Items.BREAD, 0, 1), pool(Items.IRON_NUGGET, 0, 2), emerald(0.08f), signet());
         variant(BanditVariant.ARCHER, pool(Items.ARROW, 0, 3), pool(Items.LEATHER, 0, 1), emerald(0.08f));
         variant(BanditVariant.ROGUE, pool(Items.IRON_NUGGET, 0, 2), pool(Items.BREAD, 0, 1), emerald(0.12f), signet());

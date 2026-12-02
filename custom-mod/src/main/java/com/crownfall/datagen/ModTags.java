@@ -37,7 +37,7 @@ public final class ModTags {
         @Override
         protected void addTags(HolderLookup.Provider provider) {
             // Bosses keep fixed tier stats (scaling-mods-decision.md): never levelled by the engine.
-            tag(MobLevels.SCALING_EXEMPT).add(ModEntities.BANDIT_LORD.get(), EntityType.ENDER_DRAGON, EntityType.WITHER,
+            tag(MobLevels.SCALING_EXEMPT).add(ModEntities.BANDIT_LORD.get(), ModEntities.FALLEN_PALADIN.get(), EntityType.ENDER_DRAGON, EntityType.WITHER,
                     EntityType.WARDEN, EntityType.ELDER_GUARDIAN);
             tag(MobLevels.ELITES);
         }

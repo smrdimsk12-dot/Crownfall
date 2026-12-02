@@ -59,3 +59,32 @@ Tested:
 - `./gradlew build` OK; **GameTests 17 of 17 pass** (new: trinket bonuses apply and come off; the Lord's loot always has the Spurs and Keepsake).
 - **Full pack boot** with the latest Phase 2 branch (configs commit, 341 server jars) plus alpha.2: server reached "Done", **no errors or warnings from `crownfall`**. The strict scan failed on one ERROR: Improved Mobs "Error calculating default weights for item unknown_sword". This comes from Enigmatic Addons' Unknown sword (an NPE inside Enigmatic Legacy while Improved Mobs builds its equipment list). **A control boot without our jar fails on the same error** (Done in 222 s, 1 unallowed ERROR), so it belongs to the Phase 2 pack. Correction to the alpha.1 report above: that log had this error too; I only named the Moonlight one.
 - **Still not tested by humans:** the boss fight, client rendering, the trinket icons in Curios slots, multiplayer loot.
+
+## Addendum — 2026-12-02 (0.3.0-alpha.3): the Fallen Paladin
+
+Done:
+- **The Fallen Paladin** (T2 story boss) on the designer's model, both textures (cursed, and cleansed for the death scene) and all 14 animations. Entity `crownfall:fallen_paladin`. How the fight works: `custom-mod/README.md` → "How the Fallen Paladin works".
+- **Knight's Seal** (`crownfall:knights_seal`, the T2 gate the Phase 4 thread keys on) and his **Keepsake** (worn prayer card, 4 draft memory lines) for every player who fought him.
+- Placeholder **cathedral crossing** (35×35, altar, blue and yellow windows, curse stains) and `/crownfall arena fallen_paladin`.
+
+Tested:
+- `./gradlew build` OK. **GameTests 25 of 25 pass.** New: base HP and scaling exemption, phase change at 50 % with invulnerability, a freshly raised shield parries (no damage, he staggers), a shield facing away or no shield doesn't, his guard blocks the front but not the back and earns a shield bash, ×1.5 damage while staggered, the loot always has the Seal and Keepsake, the placeholder crossing builds.
+- **Full pack boot** (latest Phase 2 branch, 341 server jars) with alpha.3: **PASS**, Done in 233 s, 0 unallowed errors, none from `crownfall`.
+- **Not tested by humans:** the fight itself, the client side (model, animations, texture swap, particles).
+
+Decisions needed:
+1. **His last lines** are drafts: at 3.8 s *"Twenty years I held it... and you set me free. Thank you."*, then while knighting *"Rise, Knight of the Sun. The first Shard waits beyond the Twilight."* Keep, or write your own? **marko: keep them (2026-12-02).**
+
+### Paladin playtest (about 20 minutes, one player with a shield is enough to start)
+
+1. In a creative test world, stand on flat ground and run `/crownfall arena fallen_paladin`. A white stone hall appears with him kneeling before the altar.
+2. Take a shield (offhand) and a sword, put on armor, `/gamemode survival`, and walk toward him.
+3. Check the intro: kneel, salute, title card, then the hint line.
+4. Fight. Write down:
+   - Can you see the **flash on his blade** before each hit? Can you parry (raise the shield just as it flashes)? Is the window too tight or too loose?
+   - After a parry, does the **stagger** feel like a reward? Blocking the third cut of his combo should stagger him too.
+   - Hit his raised shield: does he bash back? Try an axe on it (it should break his guard).
+   - **Beams:** do the red circles give you enough time to step out?
+   - Under half health: the curse flares, then the **leap**. Can you dodge the ring? Holding up your shield there should not save you.
+   - Fight length and deaths (target: 4–7 min solo).
+5. Death scene: does the armor turn bright, does he open his visor, are the two lines readable? Did you get the Knight's Seal and the prayer card?

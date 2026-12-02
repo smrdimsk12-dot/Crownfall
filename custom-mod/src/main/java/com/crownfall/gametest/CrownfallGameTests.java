@@ -6,6 +6,8 @@ import com.crownfall.entity.bandit.BanditEntity;
 import com.crownfall.entity.bandit.BanditVariant;
 import com.crownfall.entity.lord.BanditLordEntity;
 import com.crownfall.entity.lord.LordAction;
+import com.crownfall.entity.paladin.FallenPaladinEntity;
+import com.crownfall.entity.paladin.PaladinAction;
 import com.crownfall.registry.ModEntities;
 import com.crownfall.registry.ModItems;
 import com.crownfall.scaling.MobLevelEngine;
@@ -284,6 +286,153 @@ public final class CrownfallGameTests {
             h.assertTrue(items.stream().anyMatch(s -> s.is(ModItems.KEEPSAKE_BANDIT_LORD.get())), "every roll gives the Keepsake");
         }
         lord.discard();
+        h.succeed();
+    }
+
+    // ------------------------------------------------------------------ the Fallen Paladin
+
+    private static FallenPaladinEntity paladin(GameTestHelper h) {
+        FallenPaladinEntity paladin = h.spawn(ModEntities.FALLEN_PALADIN.get(), new BlockPos(12, 1, 12));
+        paladin.setHome(h.absolutePos(new BlockPos(12, 1, 12)));
+        paladin.forceEngage();
+        return paladin;
+    }
+
+    /** Faces the Paladin south (+Z), the same way every tick, so the geometry is fixed. */
+    private static void faceSouth(FallenPaladinEntity paladin) {
+        paladin.setYRot(0);
+        paladin.yBodyRot = 0;
+        paladin.yHeadRot = 0;
+    }
+
+    /** A mock player standing in front of him, facing him, holding a shield it has just raised. */
+    private static net.minecraft.world.entity.player.Player shieldBearer(GameTestHelper h, FallenPaladinEntity paladin) {
+        var player = h.makeMockPlayer();
+        player.moveTo(paladin.getX(), paladin.getY(), paladin.getZ() + 2.5, 180, 0);
+        player.yRotO = 180;
+        player.yHeadRot = 180;
+        player.setItemInHand(net.minecraft.world.InteractionHand.OFF_HAND, new ItemStack(net.minecraft.world.item.Items.SHIELD));
+        player.startUsingItem(net.minecraft.world.InteractionHand.OFF_HAND);
+        return player;
+    }
+
+    @GameTest(template = PLATFORM)
+    public static void paladinStartsWithConfiguredHealth(GameTestHelper h) {
+        FallenPaladinEntity paladin = paladin(h);
+        h.assertTrue(Math.abs(paladin.getMaxHealth() - 900f) < 0.01, "solo max HP should be 900, was " + paladin.getMaxHealth());
+        h.assertTrue(paladin.getPhase() == 1, "starts in phase 1");
+        h.assertTrue(paladin.getType().is(MobLevels.SCALING_EXEMPT), "fallen_paladin must be in #crownfall:scaling_exempt");
+        h.assertTrue(ModEntities.FALLEN_PALADIN.getId().toString().equals("crownfall:fallen_paladin"), "entity id used by the Phase 4 gates");
+        h.succeed();
+    }
+
+    @GameTest(template = PLATFORM, timeoutTicks = 140)
+    public static void paladinChangesPhaseAtHalfHealth(GameTestHelper h) {
+        FallenPaladinEntity paladin = paladin(h);
+        paladin.setHealth(paladin.getMaxHealth() * 0.55f);
+        paladin.hurt(paladin.damageSources().magic(), paladin.getMaxHealth() * 0.1f);
+        h.assertTrue(paladin.getAction() == PaladinAction.PHASE_TRANSITION, "dropping below 50 % starts the phase transition");
+        float during = paladin.getHealth();
+        paladin.hurt(paladin.damageSources().magic(), 50);
+        h.assertTrue(paladin.getHealth() == during, "he can't be hurt during the phase transition");
+        h.succeedWhen(() -> h.assertTrue(paladin.getPhase() == 2 && paladin.getAction() != PaladinAction.PHASE_TRANSITION, "phase 2 after the transition"));
+    }
+
+    @GameTest(template = PLATFORM, timeoutTicks = 40)
+    public static void paladinParryTakesNoDamageAndStaggersHim(GameTestHelper h) {
+        FallenPaladinEntity paladin = paladin(h);
+        h.runAfterDelay(2, () -> {
+            faceSouth(paladin);
+            var player = shieldBearer(h, paladin);
+            float hp = player.getHealth();
+            var outcome = paladin.swordHit(player, 12, 0.5, false);
+            h.assertTrue(outcome == FallenPaladinEntity.SwordOutcome.PARRIED, "a shield raised just in time parries, was " + outcome);
+            h.assertTrue(player.getHealth() == hp, "a parry takes no damage");
+            h.succeedWhen(() -> h.assertTrue(paladin.getAction() == PaladinAction.STAGGER, "a parry staggers him"));
+        });
+    }
+
+    @GameTest(template = PLATFORM, timeoutTicks = 40)
+    public static void paladinParryFailsFromBehindOrWithoutAShield(GameTestHelper h) {
+        FallenPaladinEntity paladin = paladin(h);
+        h.runAfterDelay(2, () -> {
+            faceSouth(paladin);
+            var turned = shieldBearer(h, paladin);
+            turned.setYRot(0);
+            turned.yRotO = 0;
+            turned.yHeadRot = 0; // shield up, but facing away from him
+            var outcome = paladin.swordHit(turned, 12, 0, false);
+            h.assertTrue(outcome == FallenPaladinEntity.SwordOutcome.HIT, "a shield facing away doesn't parry, was " + outcome);
+            h.assertTrue(turned.getHealth() < turned.getMaxHealth(), "the hit lands");
+            Pig pig = h.spawn(EntityType.PIG, new BlockPos(12, 1, 14));
+            pig.setNoAi(true);
+            float hp = pig.getHealth();
+            h.assertTrue(paladin.swordHit(pig, 5, 0, false) == FallenPaladinEntity.SwordOutcome.HIT && pig.getHealth() < hp, "no shield: hit");
+            h.assertTrue(paladin.getAction() != PaladinAction.STAGGER, "no stagger without a parry");
+            h.succeed();
+        });
+    }
+
+    @GameTest(template = PLATFORM, timeoutTicks = 40)
+    public static void paladinGuardBlocksTheFrontButNotTheBack(GameTestHelper h) {
+        FallenPaladinEntity paladin = paladin(h);
+        Pig front = h.spawn(EntityType.PIG, new BlockPos(12, 1, 15));
+        Pig behind = h.spawn(EntityType.PIG, new BlockPos(12, 1, 9));
+        front.setNoAi(true);
+        behind.setNoAi(true);
+        h.runAfterDelay(2, () -> {
+            faceSouth(paladin);
+            front.moveTo(paladin.getX(), paladin.getY(), paladin.getZ() + 2.5);
+            behind.moveTo(paladin.getX(), paladin.getY(), paladin.getZ() - 2.5);
+            paladin.testStartAction(PaladinAction.GUARD);
+            float hp = paladin.getHealth();
+            paladin.hurt(paladin.damageSources().mobAttack(front), 20);
+            h.assertTrue(paladin.getHealth() == hp, "his raised shield blocks a hit from the front");
+            paladin.hurt(paladin.damageSources().mobAttack(behind), 20);
+            h.assertTrue(paladin.getHealth() < hp, "a hit from behind gets past the shield");
+            h.succeedWhen(() -> h.assertTrue(paladin.getAction() == PaladinAction.GUARD_BASH, "a hit on his shield earns a shield bash"));
+        });
+    }
+
+    @GameTest(template = PLATFORM, timeoutTicks = 40)
+    public static void paladinTakesExtraDamageWhileStaggered(GameTestHelper h) {
+        FallenPaladinEntity paladin = paladin(h);
+        h.runAfterDelay(2, () -> {
+            paladin.testStartAction(PaladinAction.STAGGER);
+            float hp = paladin.getHealth();
+            paladin.hurt(paladin.damageSources().magic(), 10);
+            h.assertTrue(Math.abs((hp - paladin.getHealth()) - 15f) < 0.01, "10 damage while staggered should deal 15, dealt " + (hp - paladin.getHealth()));
+            h.succeed();
+        });
+    }
+
+    @GameTest(template = PLATFORM)
+    public static void paladinLootAlwaysHasSealAndKeepsake(GameTestHelper h) {
+        FallenPaladinEntity paladin = h.spawn(ModEntities.FALLEN_PALADIN.get(), new BlockPos(10, 1, 10));
+        var table = h.getLevel().getServer().getLootData().getLootTable(FallenPaladinEntity.PERSONAL_LOOT);
+        for (int i = 0; i < 20; i++) {
+            var params = new net.minecraft.world.level.storage.loot.LootParams.Builder(h.getLevel())
+                    .withParameter(net.minecraft.world.level.storage.loot.parameters.LootContextParams.THIS_ENTITY, paladin)
+                    .withParameter(net.minecraft.world.level.storage.loot.parameters.LootContextParams.ORIGIN, paladin.position())
+                    .withParameter(net.minecraft.world.level.storage.loot.parameters.LootContextParams.DAMAGE_SOURCE, paladin.damageSources().generic())
+                    .create(net.minecraft.world.level.storage.loot.parameters.LootContextParamSets.ENTITY);
+            var items = table.getRandomItems(params);
+            h.assertTrue(items.stream().anyMatch(st -> st.is(ModItems.KNIGHTS_SEAL.get())), "every roll gives the Knight's Seal");
+            h.assertTrue(items.stream().anyMatch(st -> st.is(ModItems.KEEPSAKE_FALLEN_PALADIN.get())), "every roll gives the Keepsake");
+        }
+        h.assertTrue(ModItems.KNIGHTS_SEAL.getId().toString().equals("crownfall:knights_seal"), "item id used by the Phase 4 gates");
+        paladin.discard();
+        h.succeed();
+    }
+
+    @GameTest(template = PLATFORM, timeoutTicks = 40)
+    public static void placeholderCathedralBuildsAndSpawnsThePaladin(GameTestHelper h) {
+        BlockPos origin = h.absolutePos(new BlockPos(0, 80, 0));
+        FallenPaladinEntity paladin = CrownfallCommands.buildCathedral(h.getLevel(), origin);
+        h.assertTrue(paladin != null, "placeholder crossing template must load");
+        h.assertTrue(h.getLevel().getBlockState(origin.offset(17, 2, 2)).is(Blocks.CHISELED_QUARTZ_BLOCK), "the altar should exist");
+        h.assertTrue(paladin.getHome().equals(origin.offset(CrownfallCommands.PALADIN_OFFSET)), "his home is before the altar");
+        paladin.discard();
         h.succeed();
     }
 }

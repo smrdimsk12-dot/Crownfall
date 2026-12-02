@@ -29,9 +29,12 @@ public class ModItemModels extends ItemModelProvider {
         ModItems.t1Trinkets().forEach(i -> basicItem(i.getId()));
         basicItem(ModItems.SQUIRES_SPURS.getId());
         basicItem(ModItems.KEEPSAKE_BANDIT_LORD.getId());
+        basicItem(ModItems.KNIGHTS_SEAL.getId());
+        basicItem(ModItems.KEEPSAKE_FALLEN_PALADIN.getId());
         shortbow();
         withExistingParent(ModItems.BANDIT_SPAWN_EGG.getId().getPath(), mcLoc("item/template_spawn_egg"));
         withExistingParent(ModItems.BANDIT_LORD_SPAWN_EGG.getId().getPath(), mcLoc("item/template_spawn_egg"));
+        withExistingParent(ModItems.FALLEN_PALADIN_SPAWN_EGG.getId().getPath(), mcLoc("item/template_spawn_egg"));
     }
 
     /** The designer's 3D model in hand (its length sells the reach), the flat icon in the inventory, on the ground and in frames. */

@@ -106,5 +106,122 @@
       }
     ],
     "subtitle": "subtitles.crownfall.entity.bandit_lord.windup"
+  },
+  "entity.fallen_paladin.armor_step": {
+    "sounds": [
+      {
+        "type": "event",
+        "name": "entity.iron_golem.step"
+      }
+    ],
+    "subtitle": "subtitles.crownfall.entity.fallen_paladin.armor_step"
+  },
+  "entity.fallen_paladin.chant": {
+    "sounds": [
+      {
+        "type": "event",
+        "name": "block.beacon.ambient"
+      }
+    ],
+    "subtitle": "subtitles.crownfall.entity.fallen_paladin.chant"
+  },
+  "entity.fallen_paladin.curse_flare": {
+    "sounds": [
+      {
+        "type": "event",
+        "name": "block.respawn_anchor.deplete"
+      }
+    ],
+    "subtitle": "subtitles.crownfall.entity.fallen_paladin.curse_flare"
+  },
+  "entity.fallen_paladin.glint": {
+    "sounds": [
+      {
+        "type": "event",
+        "name": "block.amethyst_block.chime"
+      }
+    ],
+    "subtitle": "subtitles.crownfall.entity.fallen_paladin.glint"
+  },
+  "entity.fallen_paladin.leap": {
+    "sounds": [
+      {
+        "type": "event",
+        "name": "entity.player.attack.knockback"
+      }
+    ],
+    "subtitle": "subtitles.crownfall.entity.fallen_paladin.leap"
+  },
+  "entity.fallen_paladin.shield_bash": {
+    "sounds": [
+      {
+        "type": "event",
+        "name": "item.shield.block"
+      }
+    ],
+    "subtitle": "subtitles.crownfall.entity.fallen_paladin.shield_bash"
+  },
+  "entity.fallen_paladin.shield_up": {
+    "sounds": [
+      {
+        "type": "event",
+        "name": "item.armor.equip_chain"
+      }
+    ],
+    "subtitle": "subtitles.crownfall.entity.fallen_paladin.shield_up"
+  },
+  "entity.fallen_paladin.slam": {
+    "sounds": [
+      {
+        "type": "event",
+        "name": "entity.generic.explode"
+      }
+    ],
+    "subtitle": "subtitles.crownfall.entity.fallen_paladin.slam"
+  },
+  "entity.fallen_paladin.stagger": {
+    "sounds": [
+      {
+        "type": "event",
+        "name": "entity.iron_golem.damage"
+      }
+    ],
+    "subtitle": "subtitles.crownfall.entity.fallen_paladin.stagger"
+  },
+  "entity.fallen_paladin.swing": {
+    "sounds": [
+      {
+        "type": "event",
+        "name": "entity.player.attack.sweep"
+      }
+    ],
+    "subtitle": "subtitles.crownfall.entity.fallen_paladin.swing"
+  },
+  "entity.fallen_paladin.thrust": {
+    "sounds": [
+      {
+        "type": "event",
+        "name": "item.trident.throw"
+      }
+    ],
+    "subtitle": "subtitles.crownfall.entity.fallen_paladin.thrust"
+  },
+  "entity.fallen_paladin.visor": {
+    "sounds": [
+      {
+        "type": "event",
+        "name": "block.iron_trapdoor.open"
+      }
+    ],
+    "subtitle": "subtitles.crownfall.entity.fallen_paladin.visor"
+  },
+  "entity.fallen_paladin.windup": {
+    "sounds": [
+      {
+        "type": "event",
+        "name": "item.armor.equip_iron"
+      }
+    ],
+    "subtitle": "subtitles.crownfall.entity.fallen_paladin.windup"
   }
 }

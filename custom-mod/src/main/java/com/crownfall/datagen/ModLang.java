@@ -58,12 +58,32 @@ public class ModLang extends LanguageProvider {
         // The Lord's last line, approved by marko 2026-12-01.
         add("boss.crownfall.bandit_lord.last_words", "\"Tell the village... I'm sorry. I only wanted them fed.\"");
 
+        add(ModItems.KNIGHTS_SEAL.get(), "Knight's Seal");
+        add("item.crownfall.knights_seal.desc", "Pressed into your hand by the last knight of the Sun. The way beyond the Twilight is open to you.");
+        add(ModItems.KEEPSAKE_FALLEN_PALADIN.get(), "Worn Prayer Card");
+        add("item.crownfall.keepsake_fallen_paladin.desc", "The Fallen Paladin's Keepsake. A pressed sunflower, soft with age.");
+        add("item.crownfall.keepsake_fallen_paladin.title", "The Fallen Paladin's Keepsake");
+        // Draft memory lines for the story team (fallen-paladin.md, t2-trinkets.md).
+        add("item.crownfall.keepsake_fallen_paladin.memory.1", "The abbess gave it to him the day he took his vows, a boy of twelve with a borrowed sword.");
+        add("item.crownfall.keepsake_fallen_paladin.memory.2", "He pressed the sunflower himself, from the cathedral garden, the summer the Crown was whole.");
+        add("item.crownfall.keepsake_fallen_paladin.memory.3", "For fifty years it rode inside his left gauntlet. The corner is dark where his thumb held it.");
+        add("item.crownfall.keepsake_fallen_paladin.memory.4", "When the curse came, he read it every dawn. The words are worn away. He knew them by heart.");
+        add(ModItems.FALLEN_PALADIN_SPAWN_EGG.get(), "Fallen Paladin Spawn Egg");
+        add(ModEntities.FALLEN_PALADIN.get(), "The Fallen Paladin");
+        add("boss.crownfall.fallen_paladin.subtitle", "Last Knight of the Sun");
+        add("boss.crownfall.fallen_paladin.hint", "Watch his blade. When it flashes, raise your shield.");
+        // The Paladin's last lines, approved by marko 2026-12-02.
+        add("boss.crownfall.fallen_paladin.last_words", "\"Twenty years I held it... and you set me free. Thank you.\"");
+        add("boss.crownfall.fallen_paladin.knighting", "\"Rise, Knight of the Sun. The first Shard waits beyond the Twilight.\"");
+
         add("hud.crownfall.level", "Lv %s");
 
         add("advancements.crownfall.root.title", "Crownfall");
         add("advancements.crownfall.root.description", "The crown is shattered. Someone has to pick up the pieces.");
         add("advancements.crownfall.bandit_lord.title", "The Road Is Open");
         add("advancements.crownfall.bandit_lord.description", "Defeat the Bandit Lord at the old toll fort");
+        add("advancements.crownfall.fallen_paladin.title", "Arise, Knight");
+        add("advancements.crownfall.fallen_paladin.description", "Lift the curse on the Fallen Paladin in the ruined cathedral");
 
         add("subtitles.crownfall.entity.bandit.swing", "Bandit swings");
         add("subtitles.crownfall.entity.bandit.bow_release", "Bandit looses an arrow");
@@ -77,5 +97,18 @@ public class ModLang extends LanguageProvider {
         add("subtitles.crownfall.entity.bandit_lord.scrape", "Bandit Lord paws the ground");
         add("subtitles.crownfall.entity.bandit_lord.crash", "Bandit Lord crashes");
         add("subtitles.crownfall.entity.bandit_lord.cleaver_drop", "Cleaver falls");
+        add("subtitles.crownfall.entity.fallen_paladin.windup", "Paladin winds up");
+        add("subtitles.crownfall.entity.fallen_paladin.swing", "Longsword swings");
+        add("subtitles.crownfall.entity.fallen_paladin.glint", "Blade glints");
+        add("subtitles.crownfall.entity.fallen_paladin.thrust", "Paladin lunges");
+        add("subtitles.crownfall.entity.fallen_paladin.shield_up", "Paladin raises his shield");
+        add("subtitles.crownfall.entity.fallen_paladin.shield_bash", "Kite shield bashes");
+        add("subtitles.crownfall.entity.fallen_paladin.stagger", "Paladin staggers");
+        add("subtitles.crownfall.entity.fallen_paladin.chant", "Paladin chants");
+        add("subtitles.crownfall.entity.fallen_paladin.leap", "Paladin leaps");
+        add("subtitles.crownfall.entity.fallen_paladin.slam", "Paladin slams down");
+        add("subtitles.crownfall.entity.fallen_paladin.armor_step", "Plate armor clanks");
+        add("subtitles.crownfall.entity.fallen_paladin.curse_flare", "The curse flares");
+        add("subtitles.crownfall.entity.fallen_paladin.visor", "Visor lifts");
     }
 }
