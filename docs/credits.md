@@ -23,6 +23,13 @@ All Crownfall art (models, textures, animations, music, sounds) is **All Rights 
 | Glowmoth (2 variants + glow masks, 5 animations) | `glowmoth.*`, `textures/entity/glowmoth_*.png` | marko's team (made with an AI agent in Blockbench) | 2026-12-02 |
 | Thornling (2 skins, 9 animations) | `thornling.*` | marko's team (made with an AI agent in Blockbench) | 2026-12-02 |
 | The Thornmother (boss, 12 animations) | `thornmother.*` | marko's team (made with an AI agent in Blockbench) | 2026-12-02 |
+| Pack 4 fixes (Knightsteel longsword icon with 3 px grip, curved crossbow arms) | `textures/item/knightsteel_longsword.png`, `textures/item/knightsteel_crossbow_*.png` | marko's team (made with an AI agent in Blockbench) | 2026-12-02 |
+| Pack 4 creatures: Bandit Captain, Wild Elf, Treant, Bog Troll, Mire Hag, Grey Stag, River Otter, Pilgrim and Merchant | `geo/`, `animations/`, `textures/entity/` for `bandit_captain`, `wild_elf`, `treant`, `bog_troll`, `mire_hag`, `grey_stag`, `river_otter`, `traveller`; `art/blockbench/`, `art/concepts/` | marko's team (made with an AI agent in Blockbench) | 2026-12-02 |
+| Wildwood armor and weapons, named weapons, story items | `textures/models/armor/wildwood_*`, `textures/item/{wildwood_*,oathkeeper*,bandit_lords_cleaver*,thornmothers_embrace*,keepsake_*,oath_token_*,shard_of_*,chronicle_*,crown_of_dawn,heart_of_the_end}.png`, held models in `models/item/` | marko's team (made with an AI agent in Blockbench) | 2026-12-02 |
+| Verdant Reach blocks and flora | `textures/block/` (ancientwood, elven marble, glowcap, starbloom, silverfern, willow vines), `art/review/` | marko's team (made with an AI agent in Blockbench) | 2026-12-02 |
+| Pack 5 creatures: Hollow Knight and Squire, Hollow Cultist, the Forgefather, Dwarven Automaton, Ember Salamander | `geo/`, `animations/`, `textures/entity/` for `hollow_soldier`, `hollow_cultist`, `forgefather`, `dwarven_automaton`, `ember_salamander` | marko's team (made with an AI agent in Blockbench) | 2026-12-02 |
+| Emberforge blocks (except ember ore), Emberforged armor and weapons, T3 and T4 trinkets | `textures/block/` (basalt, bronze, forge slag), `textures/models/armor/emberforged_*`, `textures/item/emberforged_*`, `textures/entity/emberforged_shield.png`, trinket icons | marko's team (made with an AI agent in Blockbench) | 2026-12-02 |
+| UI: pack icon, crown emblem, main menu, loading screen, GUI resource pack, quest and HUD icons | `art/ui/`, `art/review/`, `art/concepts/logo/` | marko's team (made with an AI agent in Blockbench) | 2026-12-02 |
 
 ## Licensed third-party assets
 
