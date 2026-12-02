@@ -1,2 +1,3 @@
-// 1.20.1	2026-12-01T22:24:35.197789446	Tags for minecraft:block mod id crownfall
+// 1.20.1	2026-12-02T17:24:17.996479368	Tags for minecraft:block mod id crownfall
 15cc86be210bab23acde03b4d47f4078de778049 data/crownfall/tags/blocks/boss_pillar_breakable.json
+fe9bd482adba612cd42e02877c87877a9d8f285d data/minecraft/tags/blocks/mineable/pickaxe.json

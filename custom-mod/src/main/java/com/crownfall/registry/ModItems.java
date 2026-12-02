@@ -1,14 +1,23 @@
 package com.crownfall.registry;
 
 import com.crownfall.Crownfall;
+import com.crownfall.item.BehaviourTrinketItem;
+import com.crownfall.item.CrownfallShieldItem;
 import com.crownfall.item.PilgrimsPendantItem;
 import com.crownfall.item.ShortbowItem;
 import com.crownfall.item.StoryItem;
+import com.crownfall.item.TrinketEffects;
 import com.crownfall.item.TrinketItem;
 import com.crownfall.item.WaywatcherLanternItem;
 import net.minecraft.world.entity.ai.attributes.AttributeModifier;
 import net.minecraft.world.entity.ai.attributes.Attributes;
 import net.minecraft.world.item.ArmorItem;
+import net.minecraft.world.item.ArmorMaterial;
+import net.minecraft.world.item.CrossbowItem;
+import net.minecraft.world.item.Items;
+import net.minecraft.world.item.Rarity;
+import net.minecraft.world.item.Tier;
+import net.minecraft.world.item.crafting.Ingredient;
 import net.minecraft.world.item.Item;
 import net.minecraft.world.item.SwordItem;
 import net.minecraftforge.common.ForgeSpawnEggItem;
@@ -78,11 +87,69 @@ public final class ModItems {
     public static final RegistryObject<StoryItem> KEEPSAKE_FALLEN_PALADIN = ITEMS.register("keepsake_fallen_paladin",
             () -> new StoryItem(new Item.Properties(), "item.crownfall.keepsake_fallen_paladin", 4));
 
+    // ---- Knightsteel (T2): armor, weapons (damage = 1 + 3.5 + n), crossbow and the Knight's kite shield ----
+    public static final RegistryObject<ArmorItem> KNIGHTSTEEL_HELMET = armor("knightsteel_helmet", ModMaterials.KNIGHTSTEEL_ARMOR, ArmorItem.Type.HELMET);
+    public static final RegistryObject<ArmorItem> KNIGHTSTEEL_CHESTPLATE = armor("knightsteel_chestplate", ModMaterials.KNIGHTSTEEL_ARMOR, ArmorItem.Type.CHESTPLATE);
+    public static final RegistryObject<ArmorItem> KNIGHTSTEEL_LEGGINGS = armor("knightsteel_leggings", ModMaterials.KNIGHTSTEEL_ARMOR, ArmorItem.Type.LEGGINGS);
+    public static final RegistryObject<ArmorItem> KNIGHTSTEEL_BOOTS = armor("knightsteel_boots", ModMaterials.KNIGHTSTEEL_ARMOR, ArmorItem.Type.BOOTS);
+    /** 9.5 damage, 1.2 speed (claymore). */
+    public static final RegistryObject<SwordItem> KNIGHTSTEEL_LONGSWORD = sword("knightsteel_longsword", ModMaterials.KNIGHTSTEEL_TIER, 5, -2.8f);
+    /** 7.5 damage, 1.6 speed (sword): one hand, a shield in the other. */
+    public static final RegistryObject<SwordItem> KNIGHTSTEEL_ARMING_SWORD = sword("knightsteel_arming_sword", ModMaterials.KNIGHTSTEEL_TIER, 3, -2.4f);
+    /** 8.5 damage, 1.2 speed (mace). */
+    public static final RegistryObject<SwordItem> KNIGHTSTEEL_MACE = sword("knightsteel_mace", ModMaterials.KNIGHTSTEEL_TIER, 4, -2.8f);
+    /** 7.5 damage, 1.4 speed (spear). */
+    public static final RegistryObject<SwordItem> KNIGHTSTEEL_SPEAR = sword("knightsteel_spear", ModMaterials.KNIGHTSTEEL_TIER, 3, -2.6f);
+    /** 5.5 damage, 2.2 speed (dagger). */
+    public static final RegistryObject<SwordItem> KNIGHTSTEEL_RONDEL = sword("knightsteel_rondel", ModMaterials.KNIGHTSTEEL_TIER, 1, -1.8f);
+    /** Vanilla crossbow behaviour, 1.4x durability: knights don't shoot bows. */
+    public static final RegistryObject<CrossbowItem> KNIGHTSTEEL_CROSSBOW = ITEMS.register("knightsteel_crossbow",
+            () -> new CrossbowItem(new Item.Properties().durability(650)));
+    /** The pack's first shield: vanilla blocking, 1.5x durability, repaired with diamonds. */
+    public static final RegistryObject<CrownfallShieldItem> KNIGHTSTEEL_SHIELD = ITEMS.register("knightsteel_shield",
+            () -> new CrownfallShieldItem(new Item.Properties().durability(500), "knightsteel_shield", () -> Ingredient.of(Items.DIAMOND)));
+
+    // ---- named uniques (named-weapons.md): boss drops, one per player roll ----
+    /** The Bandit Lord's Cleaver: 10.5 damage, 0.9 speed (heavy axe). */
+    public static final RegistryObject<SwordItem> BANDIT_LORDS_CLEAVER = ITEMS.register("bandit_lords_cleaver",
+            () -> new SwordItem(ModMaterials.SQUIRES_STEEL_TIER, 7, -3.1f, new Item.Properties().rarity(Rarity.RARE)));
+    /** Oathkeeper, the Fallen Paladin's cleansed longsword: 11 damage, 1.25 speed (claymore). */
+    public static final RegistryObject<SwordItem> OATHKEEPER = ITEMS.register("oathkeeper",
+            () -> new SwordItem(ModMaterials.KNIGHTSTEEL_TIER, 6, -2.75f, new Item.Properties().rarity(Rarity.EPIC).fireResistant()));
+
+    // ---- T2 trinkets (t2-trinkets.md) ----
+    public static final RegistryObject<TrinketItem> KNIGHTS_SIGNET = ITEMS.register("knights_signet", () -> new TrinketItem(
+            new Item.Properties(), "item.crownfall.knights_signet.desc",
+            new TrinketItem.Bonus(() -> Attributes.ARMOR_TOUGHNESS, 2.0, AttributeModifier.Operation.ADDITION)));
+    /** Effect lives in the bosses' parry check (TrinketEffects.VIGIL_RING_PARRY_TICKS). */
+    public static final RegistryObject<TrinketItem> VIGIL_RING = ITEMS.register("vigil_ring", () -> new TrinketItem(
+            new Item.Properties(), "item.crownfall.vigil_ring.desc"));
+    /** Effect lives in TrinketEffects#onShieldBlock. */
+    public static final RegistryObject<TrinketItem> SUN_MEDALLION = ITEMS.register("sun_medallion", () -> new TrinketItem(
+            new Item.Properties(), "item.crownfall.sun_medallion.desc"));
+    /** Effect lives in TrinketEffects#onHurt. */
+    public static final RegistryObject<TrinketItem> KNIGHTS_SWORD_BELT = ITEMS.register("knights_sword_belt", () -> new TrinketItem(
+            new Item.Properties(), "item.crownfall.knights_sword_belt.desc"));
+    public static final RegistryObject<BehaviourTrinketItem> PRAYER_BEADS = ITEMS.register("prayer_beads", () -> new BehaviourTrinketItem(
+            new Item.Properties(), "item.crownfall.prayer_beads.desc", TrinketEffects::prayerBeadsTick, TrinketEffects::none));
+    public static final RegistryObject<BehaviourTrinketItem> KNIGHTS_PENNON = ITEMS.register("knights_pennon", () -> new BehaviourTrinketItem(
+            new Item.Properties(), "item.crownfall.knights_pennon.desc", TrinketEffects::pennonTick, TrinketEffects::pennonUnequip));
+
     // ---- spawn eggs ----
     public static final RegistryObject<ForgeSpawnEggItem> BANDIT_SPAWN_EGG = ITEMS.register("bandit_spawn_egg",
             () -> new ForgeSpawnEggItem(ModEntities.BANDIT, 0x7A5232, 0xB02A2A, new Item.Properties()));
     public static final RegistryObject<ForgeSpawnEggItem> BANDIT_LORD_SPAWN_EGG = ITEMS.register("bandit_lord_spawn_egg",
             () -> new ForgeSpawnEggItem(ModEntities.BANDIT_LORD, 0x5B5E63, 0xB02A2A, new Item.Properties()));
+    public static final RegistryObject<ForgeSpawnEggItem> GOBLIN_SPAWN_EGG = ITEMS.register("goblin_spawn_egg",
+            () -> new ForgeSpawnEggItem(ModEntities.GOBLIN, 0x6B7A2E, 0xC9A43A, new Item.Properties()));
+    public static final RegistryObject<ForgeSpawnEggItem> BANDIT_CAPTAIN_SPAWN_EGG = ITEMS.register("bandit_captain_spawn_egg",
+            () -> new ForgeSpawnEggItem(ModEntities.BANDIT_CAPTAIN, 0x5A2E1E, 0xD4A93C, new Item.Properties()));
+    public static final RegistryObject<ForgeSpawnEggItem> CURSED_TEMPLAR_SPAWN_EGG = ITEMS.register("cursed_templar_spawn_egg",
+            () -> new ForgeSpawnEggItem(ModEntities.CURSED_TEMPLAR, 0x8C9BAA, 0x2F4A3A, new Item.Properties()));
+    public static final RegistryObject<ForgeSpawnEggItem> FOREST_DEER_SPAWN_EGG = ITEMS.register("forest_deer_spawn_egg",
+            () -> new ForgeSpawnEggItem(ModEntities.FOREST_DEER, 0x9A6B3F, 0xE8D8B8, new Item.Properties()));
+    public static final RegistryObject<ForgeSpawnEggItem> GLOWMOTH_SPAWN_EGG = ITEMS.register("glowmoth_spawn_egg",
+            () -> new ForgeSpawnEggItem(ModEntities.GLOWMOTH, 0x7A6A4A, 0xFFE38A, new Item.Properties()));
     public static final RegistryObject<ForgeSpawnEggItem> FALLEN_PALADIN_SPAWN_EGG = ITEMS.register("fallen_paladin_spawn_egg",
             () -> new ForgeSpawnEggItem(ModEntities.FALLEN_PALADIN, 0xA3AAB5, 0x2F5DA8, new Item.Properties()));
 
@@ -99,12 +166,33 @@ public final class ModItems {
         return List.of(COPPER_BAND, BANDIT_SIGNET, PILGRIMS_PENDANT, SQUIRES_BELT, LUCKY_HORSESHOE, WAYWATCHER_LANTERN);
     }
 
+    public static List<RegistryObject<? extends Item>> knightsteelArmor() {
+        return List.of(KNIGHTSTEEL_HELMET, KNIGHTSTEEL_CHESTPLATE, KNIGHTSTEEL_LEGGINGS, KNIGHTSTEEL_BOOTS);
+    }
+
+    /** The five melee weapons (the crossbow and shield are listed apart). */
+    public static List<RegistryObject<? extends Item>> knightsteelWeapons() {
+        return List.of(KNIGHTSTEEL_LONGSWORD, KNIGHTSTEEL_ARMING_SWORD, KNIGHTSTEEL_MACE, KNIGHTSTEEL_SPEAR, KNIGHTSTEEL_RONDEL);
+    }
+
+    public static List<RegistryObject<? extends Item>> t2Trinkets() {
+        return List.of(KNIGHTS_SIGNET, VIGIL_RING, SUN_MEDALLION, KNIGHTS_SWORD_BELT, PRAYER_BEADS, KNIGHTS_PENNON);
+    }
+
     private static RegistryObject<ArmorItem> armor(String name, ArmorItem.Type type) {
-        return ITEMS.register(name, () -> new ArmorItem(ModMaterials.SQUIRES_STEEL_ARMOR, type, new Item.Properties()));
+        return armor(name, ModMaterials.SQUIRES_STEEL_ARMOR, type);
+    }
+
+    private static RegistryObject<ArmorItem> armor(String name, ArmorMaterial material, ArmorItem.Type type) {
+        return ITEMS.register(name, () -> new ArmorItem(material, type, new Item.Properties()));
     }
 
     private static RegistryObject<SwordItem> sword(String name, int damage, float speed) {
-        return ITEMS.register(name, () -> new SwordItem(ModMaterials.SQUIRES_STEEL_TIER, damage, speed, new Item.Properties()));
+        return sword(name, ModMaterials.SQUIRES_STEEL_TIER, damage, speed);
+    }
+
+    private static RegistryObject<SwordItem> sword(String name, Tier tier, int damage, float speed) {
+        return ITEMS.register(name, () -> new SwordItem(tier, damage, speed, new Item.Properties()));
     }
 
     private ModItems() {}

@@ -42,6 +42,27 @@ public final class ModSounds {
     public static final RegistryObject<SoundEvent> PALADIN_CURSE_FLARE = reg("entity.fallen_paladin.curse_flare");
     public static final RegistryObject<SoundEvent> PALADIN_VISOR = reg("entity.fallen_paladin.visor");
 
+    public static final RegistryObject<SoundEvent> GOBLIN_DRUM = reg("entity.goblin.drum");
+    public static final RegistryObject<SoundEvent> GOBLIN_GIGGLE = reg("entity.goblin.giggle");
+    public static final RegistryObject<SoundEvent> GOBLIN_SCREECH = reg("entity.goblin.screech");
+    public static final RegistryObject<SoundEvent> GOBLIN_SLING_RELEASE = reg("entity.goblin.sling_release");
+    public static final RegistryObject<SoundEvent> GOBLIN_SLING_WHIRL = reg("entity.goblin.sling_whirl");
+    public static final RegistryObject<SoundEvent> GOBLIN_STAB = reg("entity.goblin.stab");
+
+    public static final RegistryObject<SoundEvent> CAPTAIN_DEATH = reg("entity.bandit_captain.death");
+    public static final RegistryObject<SoundEvent> CAPTAIN_HORN = reg("entity.bandit_captain.horn");
+    public static final RegistryObject<SoundEvent> CAPTAIN_HURT = reg("entity.bandit_captain.hurt");
+    public static final RegistryObject<SoundEvent> CAPTAIN_KICK = reg("entity.bandit_captain.kick");
+    public static final RegistryObject<SoundEvent> CAPTAIN_LAUGH = reg("entity.bandit_captain.laugh");
+    public static final RegistryObject<SoundEvent> CAPTAIN_SWING = reg("entity.bandit_captain.swing");
+
+    public static final RegistryObject<SoundEvent> TEMPLAR_CLANK = reg("entity.cursed_templar.clank");
+    public static final RegistryObject<SoundEvent> TEMPLAR_COLLAPSE = reg("entity.cursed_templar.collapse");
+    public static final RegistryObject<SoundEvent> TEMPLAR_GLINT = reg("entity.cursed_templar.glint");
+    public static final RegistryObject<SoundEvent> TEMPLAR_RISE = reg("entity.cursed_templar.rise");
+    public static final RegistryObject<SoundEvent> TEMPLAR_SWING = reg("entity.cursed_templar.swing");
+    public static final RegistryObject<SoundEvent> TEMPLAR_WHISPER = reg("entity.cursed_templar.whisper");
+
     private static RegistryObject<SoundEvent> reg(String name) {
         return SOUNDS.register(name, () -> SoundEvent.createVariableRangeEvent(ResourceLocation.fromNamespaceAndPath(Crownfall.MOD_ID, name)));
     }

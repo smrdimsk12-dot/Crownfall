@@ -6,6 +6,7 @@ import com.crownfall.entity.bandit.BanditEntity;
 import com.crownfall.entity.lord.BanditLordEntity;
 import com.crownfall.entity.paladin.FallenPaladinEntity;
 import com.crownfall.network.CrownfallNetwork;
+import com.crownfall.registry.ModBlocks;
 import com.crownfall.registry.ModCreativeTabs;
 import com.crownfall.registry.ModEntities;
 import com.crownfall.registry.ModItems;
@@ -35,6 +36,7 @@ public final class Crownfall {
         context.registerConfig(ModConfig.Type.COMMON, CrownfallConfig.COMMON_SPEC);
         context.registerConfig(ModConfig.Type.CLIENT, CrownfallConfig.CLIENT_SPEC);
 
+        ModBlocks.BLOCKS.register(modBus); // before the items: ModBlocks adds its block items to ModItems.ITEMS
         ModItems.ITEMS.register(modBus);
         ModEntities.ENTITIES.register(modBus);
         ModSounds.SOUNDS.register(modBus);
@@ -45,6 +47,7 @@ public final class Crownfall {
         modBus.addListener(this::registerSpawnPlacements);
 
         MinecraftForge.EVENT_BUS.register(new MobLevelEngine());
+        MinecraftForge.EVENT_BUS.register(new com.crownfall.item.TrinketEffects());
         MinecraftForge.EVENT_BUS.addListener(CrownfallCommands::register);
     }
 
@@ -56,10 +59,25 @@ public final class Crownfall {
         event.put(ModEntities.BANDIT.get(), BanditEntity.createAttributes().build());
         event.put(ModEntities.BANDIT_LORD.get(), BanditLordEntity.createAttributes().build());
         event.put(ModEntities.FALLEN_PALADIN.get(), FallenPaladinEntity.createAttributes().build());
+        event.put(ModEntities.GOBLIN.get(), com.crownfall.entity.goblin.GoblinEntity.createAttributes().build());
+        event.put(ModEntities.BANDIT_CAPTAIN.get(), com.crownfall.entity.captain.BanditCaptainEntity.createAttributes().build());
+        event.put(ModEntities.CURSED_TEMPLAR.get(), com.crownfall.entity.templar.CursedTemplarEntity.createAttributes().build());
+        event.put(ModEntities.FOREST_DEER.get(), com.crownfall.entity.deer.ForestDeerEntity.createAttributes().build());
+        event.put(ModEntities.GLOWMOTH.get(), com.crownfall.entity.glowmoth.GlowmothEntity.createAttributes().build());
     }
 
     private void registerSpawnPlacements(SpawnPlacementRegisterEvent event) {
         event.register(ModEntities.BANDIT.get(), SpawnPlacements.Type.ON_GROUND, Heightmap.Types.MOTION_BLOCKING_NO_LEAVES,
                 Monster::checkMonsterSpawnRules, SpawnPlacementRegisterEvent.Operation.REPLACE);
+        event.register(ModEntities.GOBLIN.get(), SpawnPlacements.Type.ON_GROUND, Heightmap.Types.MOTION_BLOCKING_NO_LEAVES,
+                Monster::checkMonsterSpawnRules, SpawnPlacementRegisterEvent.Operation.REPLACE);
+        event.register(ModEntities.BANDIT_CAPTAIN.get(), SpawnPlacements.Type.ON_GROUND, Heightmap.Types.MOTION_BLOCKING_NO_LEAVES,
+                Monster::checkMonsterSpawnRules, SpawnPlacementRegisterEvent.Operation.REPLACE);
+        event.register(ModEntities.CURSED_TEMPLAR.get(), SpawnPlacements.Type.ON_GROUND, Heightmap.Types.MOTION_BLOCKING_NO_LEAVES,
+                Monster::checkMonsterSpawnRules, SpawnPlacementRegisterEvent.Operation.REPLACE);
+        event.register(ModEntities.FOREST_DEER.get(), SpawnPlacements.Type.ON_GROUND, Heightmap.Types.MOTION_BLOCKING_NO_LEAVES,
+                net.minecraft.world.entity.animal.Animal::checkAnimalSpawnRules, SpawnPlacementRegisterEvent.Operation.REPLACE);
+        event.register(ModEntities.GLOWMOTH.get(), SpawnPlacements.Type.NO_RESTRICTIONS, Heightmap.Types.MOTION_BLOCKING_NO_LEAVES,
+                com.crownfall.entity.glowmoth.GlowmothEntity::checkGlowmothSpawnRules, SpawnPlacementRegisterEvent.Operation.REPLACE);
     }
 }

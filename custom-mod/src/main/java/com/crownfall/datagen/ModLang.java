@@ -27,6 +27,41 @@ public class ModLang extends LanguageProvider {
         add(ModItems.SQUIRES_STEEL_SHORTBOW.get(), "Squire's Steel Shortbow");
         add(ModItems.BANDIT_SPAWN_EGG.get(), "Bandit Spawn Egg");
 
+        add(ModItems.KNIGHTSTEEL_HELMET.get(), "Knightsteel Helmet");
+        add(ModItems.KNIGHTSTEEL_CHESTPLATE.get(), "Knightsteel Chestplate");
+        add(ModItems.KNIGHTSTEEL_LEGGINGS.get(), "Knightsteel Leggings");
+        add(ModItems.KNIGHTSTEEL_BOOTS.get(), "Knightsteel Boots");
+        add(ModItems.KNIGHTSTEEL_LONGSWORD.get(), "Knightsteel Longsword");
+        add(ModItems.KNIGHTSTEEL_ARMING_SWORD.get(), "Knightsteel Arming Sword");
+        add(ModItems.KNIGHTSTEEL_MACE.get(), "Knightsteel Mace");
+        add(ModItems.KNIGHTSTEEL_SPEAR.get(), "Knightsteel Spear");
+        add(ModItems.KNIGHTSTEEL_RONDEL.get(), "Knightsteel Rondel");
+        add(ModItems.KNIGHTSTEEL_CROSSBOW.get(), "Knightsteel Crossbow");
+        add(ModItems.KNIGHTSTEEL_SHIELD.get(), "Knight's Kite Shield");
+        add(ModItems.BANDIT_LORDS_CLEAVER.get(), "The Bandit Lord's Cleaver");
+        add(ModItems.OATHKEEPER.get(), "Oathkeeper");
+
+        add(ModItems.KNIGHTS_SIGNET.get(), "Knight's Signet");
+        add("item.crownfall.knights_signet.desc", "The crown seal of the knights. Your armor holds a little better.");
+        add(ModItems.VIGIL_RING.get(), "Vigil Ring");
+        add("item.crownfall.vigil_ring.desc", "Worn by the knights who kept the night watch. A little more time to parry.");
+        add(ModItems.SUN_MEDALLION.get(), "Sun Medallion");
+        add("item.crownfall.sun_medallion.desc", "Warm to the touch. Blocking a blow mends you a little.");
+        add(ModItems.KNIGHTS_SWORD_BELT.get(), "Knight's Sword Belt");
+        add("item.crownfall.knights_sword_belt.desc", "Brass plaques on blue leather. Swords hit 5 % harder.");
+        add(ModItems.PRAYER_BEADS.get(), "Prayer Beads");
+        add("item.crownfall.prayer_beads.desc", "Worn smooth by a hundred vigils. Poisons and curses fade faster.");
+        add(ModItems.KNIGHTS_PENNON.get(), "Knight's Pennon");
+        add("item.crownfall.knights_pennon.desc", "A swallow-tailed pennon for your back. Your mount runs a little faster.");
+
+        add(com.crownfall.registry.ModBlocks.SUN_SHRINE.get(), "Sun Shrine");
+        add(com.crownfall.registry.ModBlocks.CANDELABRUM.get(), "Candelabrum");
+        add(com.crownfall.registry.ModBlocks.RELIQUARY.get(), "Reliquary");
+        add(com.crownfall.registry.ModBlocks.KNIGHT_EFFIGY.get(), "Knight's Effigy");
+        add(com.crownfall.registry.ModBlocks.GREAT_BELL_CRACKED.get(), "Cracked Great Bell");
+        add(com.crownfall.registry.ModBlocks.SUNGLASS.get(), "Sunglass");
+        add(com.crownfall.registry.ModBlocks.SUNGLASS_PANE.get(), "Sunglass Pane");
+
         add(ModItems.COPPER_BAND.get(), "Copper Band");
         add("item.crownfall.copper_band.desc", "Dented, a little green inside. Everyone's first ring.");
         add(ModItems.BANDIT_SIGNET.get(), "Bandit Signet");
@@ -85,6 +120,35 @@ public class ModLang extends LanguageProvider {
         add("advancements.crownfall.fallen_paladin.title", "Arise, Knight");
         add("advancements.crownfall.fallen_paladin.description", "Lift the curse on the Fallen Paladin in the ruined cathedral");
 
+        add(ModEntities.GOBLIN.get(), "Goblin");
+        add(ModEntities.SLING_STONE.get(), "Sling Stone");
+        add(ModEntities.BANDIT_CAPTAIN.get(), "Bandit Captain");
+        add(ModEntities.CURSED_TEMPLAR.get(), "Cursed Templar");
+        add(ModEntities.FOREST_DEER.get(), "Forest Deer");
+        add(ModEntities.GLOWMOTH.get(), "Glowmoth");
+        add(ModItems.GOBLIN_SPAWN_EGG.get(), "Goblin Spawn Egg");
+        add(ModItems.BANDIT_CAPTAIN_SPAWN_EGG.get(), "Bandit Captain Spawn Egg");
+        add(ModItems.CURSED_TEMPLAR_SPAWN_EGG.get(), "Cursed Templar Spawn Egg");
+        add(ModItems.FOREST_DEER_SPAWN_EGG.get(), "Forest Deer Spawn Egg");
+        add(ModItems.GLOWMOTH_SPAWN_EGG.get(), "Glowmoth Spawn Egg");
+        add("subtitles.crownfall.entity.goblin.drum", "Goblin drums");
+        add("subtitles.crownfall.entity.goblin.giggle", "Goblin giggles");
+        add("subtitles.crownfall.entity.goblin.screech", "Goblin screeches");
+        add("subtitles.crownfall.entity.goblin.sling_release", "Sling stone flies");
+        add("subtitles.crownfall.entity.goblin.sling_whirl", "Sling whirls");
+        add("subtitles.crownfall.entity.goblin.stab", "Goblin stabs");
+        add("subtitles.crownfall.entity.bandit_captain.death", "Bandit Captain dies");
+        add("subtitles.crownfall.entity.bandit_captain.horn", "Warhorn sounds");
+        add("subtitles.crownfall.entity.bandit_captain.hurt", "Bandit Captain hurts");
+        add("subtitles.crownfall.entity.bandit_captain.kick", "Bandit Captain kicks");
+        add("subtitles.crownfall.entity.bandit_captain.laugh", "Bandit Captain laughs");
+        add("subtitles.crownfall.entity.bandit_captain.swing", "Falchion swings");
+        add("subtitles.crownfall.entity.cursed_templar.clank", "Empty armor clanks");
+        add("subtitles.crownfall.entity.cursed_templar.collapse", "Armor collapses");
+        add("subtitles.crownfall.entity.cursed_templar.glint", "Blade glints");
+        add("subtitles.crownfall.entity.cursed_templar.rise", "Armor pulls itself together");
+        add("subtitles.crownfall.entity.cursed_templar.swing", "Templar swings");
+        add("subtitles.crownfall.entity.cursed_templar.whisper", "Templar whispers");
         add("subtitles.crownfall.entity.bandit.swing", "Bandit swings");
         add("subtitles.crownfall.entity.bandit.bow_release", "Bandit looses an arrow");
         add("subtitles.crownfall.entity.bandit.whistle", "Bandit whistles");

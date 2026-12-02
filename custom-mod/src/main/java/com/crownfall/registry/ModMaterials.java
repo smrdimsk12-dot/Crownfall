@@ -54,4 +54,53 @@ public final class ModMaterials {
         @Override public float getToughness() { return 1.0f; }
         @Override public float getKnockbackResistance() { return 0.0f; }
     };
+
+    // ================================================================ T2 and later, built from one recipe each
+
+    /**
+     * T2 Knightsteel: diamond-level. Armor 3/7/6/3 = 19, toughness 2 (diamond 20/2) but more durable
+     * (x28) and more enchantable; weapons +3.5 (diamond +3).
+     */
+    public static final Tier KNIGHTSTEEL_TIER = tier(1100, 8.0f, 3.5f, 3, 16, () -> Ingredient.of(Items.DIAMOND));
+    public static final ArmorMaterial KNIGHTSTEEL_ARMOR = armor("knightsteel", new int[]{3, 7, 6, 3}, 28, 15, 2.0f, 0.0f,
+            SoundEvents.ARMOR_EQUIP_IRON, () -> Ingredient.of(Items.DIAMOND));
+
+    /** A tool tier from numbers (see docs/balance/weapons.csv). */
+    public static Tier tier(int uses, float speed, float damageBonus, int level, int enchantability, java.util.function.Supplier<Ingredient> repair) {
+        return new Tier() {
+            @Override public int getUses() { return uses; }
+            @Override public float getSpeed() { return speed; }
+            @Override public float getAttackDamageBonus() { return damageBonus; }
+            @Override public int getLevel() { return level; }
+            @Override public int getEnchantmentValue() { return enchantability; }
+            @Override public Ingredient getRepairIngredient() { return repair.get(); }
+        };
+    }
+
+    /**
+     * An armor material from numbers (see docs/balance/armor.csv). defense = helmet, chest, legs, boots.
+     * Textures: assets/crownfall/textures/models/armor/{name}_layer_{1,2}.png
+     */
+    public static ArmorMaterial armor(String name, int[] defense, int durabilityMultiplier, int enchantability, float toughness,
+                                      float knockbackResistance, SoundEvent equipSound, java.util.function.Supplier<Ingredient> repair) {
+        int[] base = {13, 16, 15, 11}; // vanilla base durability: helmet, chest, legs, boots
+        return new ArmorMaterial() {
+            private int index(ArmorItem.Type type) {
+                return switch (type) {
+                    case HELMET -> 0;
+                    case CHESTPLATE -> 1;
+                    case LEGGINGS -> 2;
+                    case BOOTS -> 3;
+                };
+            }
+            @Override public int getDurabilityForType(ArmorItem.Type type) { return base[index(type)] * durabilityMultiplier; }
+            @Override public int getDefenseForType(ArmorItem.Type type) { return defense[index(type)]; }
+            @Override public int getEnchantmentValue() { return enchantability; }
+            @Override public SoundEvent getEquipSound() { return equipSound; }
+            @Override public Ingredient getRepairIngredient() { return repair.get(); }
+            @Override public String getName() { return Crownfall.MOD_ID + ":" + name; }
+            @Override public float getToughness() { return toughness; }
+            @Override public float getKnockbackResistance() { return knockbackResistance; }
+        };
+    }
 }

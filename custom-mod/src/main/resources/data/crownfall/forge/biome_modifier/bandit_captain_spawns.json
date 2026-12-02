@@ -1,0 +1,10 @@
+{
+  "type": "forge:add_spawns",
+  "biomes": "#crownfall:bandit_spawn_biomes",
+  "spawners": {
+    "type": "crownfall:bandit_captain",
+    "weight": 1,
+    "minCount": 1,
+    "maxCount": 1
+  }
+}

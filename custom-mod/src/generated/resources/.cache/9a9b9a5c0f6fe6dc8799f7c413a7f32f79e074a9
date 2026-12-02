@@ -1,5 +1,8 @@
-// 1.20.1	2026-12-02T11:35:48.326209133	Tags for minecraft:item mod id crownfall
-e9dcb2c1fe9a9824f23a8870bc0bb9748dbc0934 data/curios/tags/items/belt.json
-9d4825fd8e243932702fdef712a9cb9d473bb33a data/curios/tags/items/charm.json
-3a676893f7271f10787fd8ebcabaee01fe15c6b4 data/curios/tags/items/necklace.json
-0f6b1b0c997a99d6df57106a8c63bd439ef90f2d data/curios/tags/items/ring.json
+// 1.20.1	2026-12-02T17:24:17.997162164	Tags for minecraft:item mod id crownfall
+7623d8391b462e9ad81e99614477c68373bccd89 data/curios/tags/items/back.json
+aef70d6cdabcbd362543362a3f2063a68efb8dd8 data/curios/tags/items/belt.json
+599ac4942028e3a5a841e38cc22210d287d3ff60 data/curios/tags/items/charm.json
+33aca981e62b38b5cc06184e3de6b202031b5cb2 data/curios/tags/items/necklace.json
+d6773c938f888de1af215a05f1973f74447a5e8c data/curios/tags/items/ring.json
+19be7ebf7b3c49eda4c695331b80b9d332240d50 data/forge/tags/items/tools/crossbows.json
+3773b1e0f30be0904457e0cd0f44309fe257a9bd data/forge/tags/items/tools/shields.json

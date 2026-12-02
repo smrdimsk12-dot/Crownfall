@@ -1,0 +1,10 @@
+{
+  "type": "forge:add_spawns",
+  "biomes": "#crownfall:forest_deer_spawn_biomes",
+  "spawners": {
+    "type": "crownfall:forest_deer",
+    "weight": 8,
+    "minCount": 3,
+    "maxCount": 6
+  }
+}

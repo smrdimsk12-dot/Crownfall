@@ -47,16 +47,17 @@ public class ModBossLoot implements LootTableSubProvider {
                 .withPool(LootPool.lootPool().setRolls(ConstantValue.exactly(1)).add(LootItem.lootTableItem(Items.EMERALD)
                         .apply(SetItemCountFunction.setCount(UniformGenerator.between(2, 5)))))
                 .withPool(weapon)
-                .withPool(armor));
+                .withPool(armor)
+                .withPool(unique(ModItems.BANDIT_LORDS_CLEAVER.get())));
 
-        // The Fallen Paladin. Knightsteel gear isn't in the mod yet (KI-15), so for now: the Seal, the Keepsake,
-        // valuables, and the T1 trinkets as a catch-up roll for players who missed them.
+        // The Fallen Paladin: the Seal, the Keepsake, valuables, the T2 trinkets whose homes (cathedral loot,
+        // the cleansed Sun shrine, the crypt, the knight quest line) don't exist yet, and Oathkeeper.
         LootPool.Builder paladinTrinket = LootPool.lootPool().setRolls(ConstantValue.exactly(1))
                 .add(EmptyLootItem.emptyItem().setWeight(60))
-                .add(LootItem.lootTableItem(ModItems.LUCKY_HORSESHOE.get()).setWeight(10))
-                .add(LootItem.lootTableItem(ModItems.WAYWATCHER_LANTERN.get()).setWeight(10))
-                .add(LootItem.lootTableItem(ModItems.PILGRIMS_PENDANT.get()).setWeight(10))
-                .add(LootItem.lootTableItem(ModItems.SQUIRES_BELT.get()).setWeight(10));
+                .add(LootItem.lootTableItem(ModItems.VIGIL_RING.get()).setWeight(10))
+                .add(LootItem.lootTableItem(ModItems.SUN_MEDALLION.get()).setWeight(10))
+                .add(LootItem.lootTableItem(ModItems.PRAYER_BEADS.get()).setWeight(10))
+                .add(LootItem.lootTableItem(ModItems.KNIGHTS_PENNON.get()).setWeight(10));
         out.accept(FallenPaladinEntity.PERSONAL_LOOT, LootTable.lootTable()
                 // Every player who fought gets the Knight's Seal (T2 gate) and his Keepsake.
                 .withPool(LootPool.lootPool().setRolls(ConstantValue.exactly(1)).add(LootItem.lootTableItem(ModItems.KNIGHTS_SEAL.get())))
@@ -68,6 +69,14 @@ public class ModBossLoot implements LootTableSubProvider {
                         .apply(SetItemCountFunction.setCount(UniformGenerator.between(4, 8)))))
                 .withPool(LootPool.lootPool().setRolls(ConstantValue.exactly(1))
                         .add(EmptyLootItem.emptyItem().setWeight(60))
-                        .add(LootItem.lootTableItem(Items.DIAMOND).setWeight(40))));
+                        .add(LootItem.lootTableItem(Items.DIAMOND).setWeight(40)))
+                .withPool(unique(ModItems.OATHKEEPER.get())));
+    }
+
+    /** A named unique: 12 % per player per kill. */
+    private static LootPool.Builder unique(net.minecraft.world.level.ItemLike item) {
+        return LootPool.lootPool().setRolls(ConstantValue.exactly(1))
+                .add(EmptyLootItem.emptyItem().setWeight(88))
+                .add(LootItem.lootTableItem(item).setWeight(12));
     }
 }

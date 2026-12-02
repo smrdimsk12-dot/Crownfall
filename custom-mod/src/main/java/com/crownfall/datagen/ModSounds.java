@@ -47,6 +47,24 @@ public class ModSounds extends SoundDefinitionsProvider {
         borrow(PALADIN_ARMOR_STEP, "entity.iron_golem.step");
         borrow(PALADIN_CURSE_FLARE, "block.respawn_anchor.deplete");
         borrow(PALADIN_VISOR, "block.iron_trapdoor.open");
+        borrow(GOBLIN_DRUM, "block.note_block.basedrum");
+        borrow(GOBLIN_GIGGLE, "entity.piglin.ambient");
+        borrow(GOBLIN_SCREECH, "entity.piglin.hurt");
+        borrow(GOBLIN_SLING_RELEASE, "entity.snowball.throw");
+        borrow(GOBLIN_SLING_WHIRL, "entity.player.attack.nodamage");
+        borrow(GOBLIN_STAB, "entity.player.attack.weak");
+        borrow(CAPTAIN_DEATH, "entity.pillager.death");
+        borrow(CAPTAIN_HORN, "event.raid.horn");
+        borrow(CAPTAIN_HURT, "entity.pillager.hurt");
+        borrow(CAPTAIN_KICK, "entity.player.attack.knockback");
+        borrow(CAPTAIN_LAUGH, "entity.pillager.celebrate");
+        borrow(CAPTAIN_SWING, "entity.player.attack.sweep");
+        borrow(TEMPLAR_CLANK, "entity.iron_golem.step");
+        borrow(TEMPLAR_COLLAPSE, "entity.zombie.break_wooden_door");
+        borrow(TEMPLAR_GLINT, "block.amethyst_block.chime");
+        borrow(TEMPLAR_RISE, "item.armor.equip_chain");
+        borrow(TEMPLAR_SWING, "entity.player.attack.sweep");
+        borrow(TEMPLAR_WHISPER, "ambient.soul_sand_valley.mood");
     }
 
     private void borrow(RegistryObject<SoundEvent> event, String vanillaEvent) {

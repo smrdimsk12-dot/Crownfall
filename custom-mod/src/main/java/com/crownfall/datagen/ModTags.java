@@ -27,6 +27,8 @@ import java.util.concurrent.CompletableFuture;
 public final class ModTags {
     private ModTags() {}
 
+    public static final TagKey<Biome> FOREST_DEER_SPAWN_BIOMES = TagKey.create(Registries.BIOME, ResourceLocation.fromNamespaceAndPath(Crownfall.MOD_ID, "forest_deer_spawn_biomes"));
+    public static final TagKey<Biome> GLOWMOTH_SPAWN_BIOMES = TagKey.create(Registries.BIOME, ResourceLocation.fromNamespaceAndPath(Crownfall.MOD_ID, "glowmoth_spawn_biomes"));
     public static final TagKey<Biome> BANDIT_SPAWN_BIOMES = TagKey.create(Registries.BIOME, ResourceLocation.fromNamespaceAndPath(Crownfall.MOD_ID, "bandit_spawn_biomes"));
 
     public static class Entities extends EntityTypeTagsProvider {
@@ -39,7 +41,7 @@ public final class ModTags {
             // Bosses keep fixed tier stats (scaling-mods-decision.md): never levelled by the engine.
             tag(MobLevels.SCALING_EXEMPT).add(ModEntities.BANDIT_LORD.get(), ModEntities.FALLEN_PALADIN.get(), EntityType.ENDER_DRAGON, EntityType.WITHER,
                     EntityType.WARDEN, EntityType.ELDER_GUARDIAN);
-            tag(MobLevels.ELITES);
+            tag(MobLevels.ELITES).add(ModEntities.BANDIT_CAPTAIN.get());
         }
     }
 
@@ -50,6 +52,9 @@ public final class ModTags {
 
         @Override
         protected void addTags(HolderLookup.Provider provider) {
+            tag(BlockTags.MINEABLE_WITH_PICKAXE).add(com.crownfall.registry.ModBlocks.SUN_SHRINE.get(), com.crownfall.registry.ModBlocks.CANDELABRUM.get(),
+                    com.crownfall.registry.ModBlocks.RELIQUARY.get(), com.crownfall.registry.ModBlocks.KNIGHT_EFFIGY.get(),
+                    com.crownfall.registry.ModBlocks.GREAT_BELL_CRACKED.get());
             // What players pillar up with. Arena stone (stone bricks, andesite) is deliberately not here.
             tag(BanditLordEntity.PILLAR_BREAKABLE)
                     .addTag(BlockTags.DIRT).addTag(BlockTags.SAND).addTag(BlockTags.PLANKS).addTag(BlockTags.LOGS)
@@ -79,6 +84,13 @@ public final class ModTags {
             tag(curios("necklace")).add(com.crownfall.registry.ModItems.PILGRIMS_PENDANT.get());
             tag(curios("belt")).add(com.crownfall.registry.ModItems.SQUIRES_BELT.get());
             tag(curios("charm")).add(com.crownfall.registry.ModItems.LUCKY_HORSESHOE.get(), com.crownfall.registry.ModItems.WAYWATCHER_LANTERN.get());
+            tag(curios("ring")).add(com.crownfall.registry.ModItems.KNIGHTS_SIGNET.get(), com.crownfall.registry.ModItems.VIGIL_RING.get());
+            tag(curios("necklace")).add(com.crownfall.registry.ModItems.SUN_MEDALLION.get());
+            tag(curios("belt")).add(com.crownfall.registry.ModItems.KNIGHTS_SWORD_BELT.get());
+            tag(curios("charm")).add(com.crownfall.registry.ModItems.PRAYER_BEADS.get());
+            tag(curios("back")).add(com.crownfall.registry.ModItems.KNIGHTS_PENNON.get());
+            tag(net.minecraftforge.common.Tags.Items.TOOLS_SHIELDS).add(com.crownfall.registry.ModItems.KNIGHTSTEEL_SHIELD.get());
+            tag(net.minecraftforge.common.Tags.Items.TOOLS_CROSSBOWS).add(com.crownfall.registry.ModItems.KNIGHTSTEEL_CROSSBOW.get());
         }
     }
 
@@ -95,6 +107,15 @@ public final class ModTags {
                     net.minecraft.world.level.biome.Biomes.FOREST, net.minecraft.world.level.biome.Biomes.BIRCH_FOREST,
                     net.minecraft.world.level.biome.Biomes.SAVANNA)
                     .addOptionalTag(ResourceLocation.fromNamespaceAndPath("forge", "is_plains"));
+            // forest-deer.md: forests, meadows and forest edges.
+            tag(FOREST_DEER_SPAWN_BIOMES).add(net.minecraft.world.level.biome.Biomes.FOREST, net.minecraft.world.level.biome.Biomes.BIRCH_FOREST,
+                    net.minecraft.world.level.biome.Biomes.OLD_GROWTH_BIRCH_FOREST, net.minecraft.world.level.biome.Biomes.FLOWER_FOREST,
+                    net.minecraft.world.level.biome.Biomes.MEADOW, net.minecraft.world.level.biome.Biomes.DARK_FOREST,
+                    net.minecraft.world.level.biome.Biomes.TAIGA);
+            // glowmoth.md: warm meadow nights.
+            tag(GLOWMOTH_SPAWN_BIOMES).add(net.minecraft.world.level.biome.Biomes.MEADOW, net.minecraft.world.level.biome.Biomes.FLOWER_FOREST,
+                    net.minecraft.world.level.biome.Biomes.PLAINS, net.minecraft.world.level.biome.Biomes.SUNFLOWER_PLAINS,
+                    net.minecraft.world.level.biome.Biomes.FOREST, net.minecraft.world.level.biome.Biomes.BIRCH_FOREST);
         }
     }
 }

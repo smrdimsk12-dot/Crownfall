@@ -194,7 +194,7 @@ public final class CrownfallGameTests {
     public static void lordLeashesBackToHisArena(GameTestHelper h) {
         BanditLordEntity lord = lord(h);
         BlockPos home = lord.getHome();
-        lord.teleportTo(home.getX() + 60, home.getY(), home.getZ());
+        lord.teleportTo(home.getX() + 36, home.getY() + 2, home.getZ()); // past the leash, but still in ticking chunks
         h.succeedWhen(() -> h.assertTrue(lord.blockPosition().distSqr(home) < 4, "the Lord should be back at home"));
     }
 

@@ -32,9 +32,24 @@ public class ModItemModels extends ItemModelProvider {
         basicItem(ModItems.KNIGHTS_SEAL.getId());
         basicItem(ModItems.KEEPSAKE_FALLEN_PALADIN.getId());
         shortbow();
+        ModItems.knightsteelArmor().forEach(i -> basicItem(i.getId()));
+        for (RegistryObject<?> w : ModItems.knightsteelWeapons()) {
+            String name = w.getId().getPath();
+            if (w == ModItems.KNIGHTSTEEL_LONGSWORD || w == ModItems.KNIGHTSTEEL_SPEAR) heldModel(name);
+            else withExistingParent(name, mcLoc("item/handheld")).texture("layer0", modLoc("item/" + name));
+        }
+        crossbow(ModItems.KNIGHTSTEEL_CROSSBOW.getId().getPath());
+        shield(ModItems.KNIGHTSTEEL_SHIELD.getId().getPath(), "block/blue_wool");
+        heldModel(ModItems.BANDIT_LORDS_CLEAVER.getId().getPath());
+        heldModel(ModItems.OATHKEEPER.getId().getPath());
+        ModItems.t2Trinkets().forEach(i -> basicItem(i.getId()));
         withExistingParent(ModItems.BANDIT_SPAWN_EGG.getId().getPath(), mcLoc("item/template_spawn_egg"));
         withExistingParent(ModItems.BANDIT_LORD_SPAWN_EGG.getId().getPath(), mcLoc("item/template_spawn_egg"));
         withExistingParent(ModItems.FALLEN_PALADIN_SPAWN_EGG.getId().getPath(), mcLoc("item/template_spawn_egg"));
+        for (var egg : java.util.List.of(ModItems.GOBLIN_SPAWN_EGG, ModItems.BANDIT_CAPTAIN_SPAWN_EGG, ModItems.CURSED_TEMPLAR_SPAWN_EGG,
+                ModItems.FOREST_DEER_SPAWN_EGG, ModItems.GLOWMOTH_SPAWN_EGG)) {
+            withExistingParent(egg.getId().getPath(), mcLoc("item/template_spawn_egg"));
+        }
     }
 
     /** The designer's 3D model in hand (its length sells the reach), the flat icon in the inventory, on the ground and in frames. */
@@ -50,6 +65,31 @@ public class ModItemModels extends ItemModelProvider {
 
     private ItemModelBuilder icon(String name) {
         return nested().parent(new ModelFile.UncheckedModelFile(mcLoc("item/generated"))).texture("layer0", modLoc("item/" + name));
+    }
+
+    /** Vanilla crossbow display and the six frames (standby, pulling 0-2, arrow, firework). */
+    private void crossbow(String name) {
+        ItemModelBuilder bow = withExistingParent(name, mcLoc("item/crossbow")).texture("layer0", modLoc("item/" + name + "_standby"));
+        String[] frames = {"pulling_0", "pulling_1", "pulling_2", "arrow", "firework"};
+        for (String f : frames) {
+            ModelFile model = withExistingParent(name + "_" + f, mcLoc("item/crossbow")).texture("layer0", modLoc("item/" + name + "_" + f));
+            ItemModelBuilder.OverrideBuilder o = bow.override();
+            switch (f) {
+                case "pulling_0" -> o.predicate(mcLoc("pulling"), 1f);
+                case "pulling_1" -> o.predicate(mcLoc("pulling"), 1f).predicate(mcLoc("pull"), 0.58f);
+                case "pulling_2" -> o.predicate(mcLoc("pulling"), 1f).predicate(mcLoc("pull"), 1.0f);
+                case "arrow" -> o.predicate(mcLoc("charged"), 1f);
+                default -> o.predicate(mcLoc("charged"), 1f).predicate(mcLoc("firework"), 1f);
+            }
+            o.model(model).end();
+        }
+    }
+
+    /** Vanilla shield display (drawn by CrownfallShieldRenderer) and the raised-shield pose. */
+    private void shield(String name, String particle) {
+        ModelFile blocking = withExistingParent(name + "_blocking", mcLoc("item/shield_blocking")).texture("particle", mcLoc(particle));
+        withExistingParent(name, mcLoc("item/shield")).texture("particle", mcLoc(particle))
+                .override().predicate(mcLoc("blocking"), 1f).model(blocking).end();
     }
 
     private void shortbow() {
