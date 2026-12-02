@@ -46,6 +46,10 @@ public class ModItemModels extends ItemModelProvider {
         withExistingParent(ModItems.BANDIT_SPAWN_EGG.getId().getPath(), mcLoc("item/template_spawn_egg"));
         withExistingParent(ModItems.BANDIT_LORD_SPAWN_EGG.getId().getPath(), mcLoc("item/template_spawn_egg"));
         withExistingParent(ModItems.FALLEN_PALADIN_SPAWN_EGG.getId().getPath(), mcLoc("item/template_spawn_egg"));
+        for (var egg : java.util.List.of(ModItems.GOBLIN_SPAWN_EGG, ModItems.BANDIT_CAPTAIN_SPAWN_EGG, ModItems.CURSED_TEMPLAR_SPAWN_EGG,
+                ModItems.FOREST_DEER_SPAWN_EGG, ModItems.GLOWMOTH_SPAWN_EGG)) {
+            withExistingParent(egg.getId().getPath(), mcLoc("item/template_spawn_egg"));
+        }
     }
 
     /** The designer's 3D model in hand (its length sells the reach), the flat icon in the inventory, on the ground and in frames. */

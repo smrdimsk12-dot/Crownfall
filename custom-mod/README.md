@@ -2,7 +2,7 @@
 
 Minecraft 1.20.1, Forge 47.4.29, Java 17, ForgeGradle 6 + Parchment mappings, GeckoLib 4.8.6, Curios 5.14.1 (required), Better Combat 1.9.0 (data files only). Mod ID `crownfall`, package `com.crownfall`. Licence: MIT for code, All Rights Reserved for art (owned by marko's team).
 
-## What is in it (Phase 3, 0.3.0-alpha.3)
+## What is in it (Phase 3, 0.3.0-alpha.4)
 
 | Feature | Where | Status |
 |---|---|---|
@@ -18,7 +18,12 @@ Minecraft 1.20.1, Forge 47.4.29, Java 17, ForgeGradle 6 + Parchment mappings, Ge
 | **Mob level HUD** ("Lv N" above mobs) | `client/MobLevelHud` | Done |
 | **Bandit Fort** | placeholder Lord's Hall + `/crownfall arena bandit_lord` | Placeholder until the builders' NBT arrives |
 | **Ruined Cathedral** | placeholder crossing + `/crownfall arena fallen_paladin` | Placeholder until the builders' NBT arrives |
-| GameTests (25) | `gametest/CrownfallGameTests` | All pass |
+| **Knightsteel** (T2): armor, longsword, arming sword, mace, spear, rondel, crossbow, kite shield | `registry/ModItems`, `item/CrownfallShieldItem` | Done, designer's art |
+| **T2 trinkets**: Knight's Signet, Vigil Ring (+4 parry ticks), Sun Medallion, Knight's Sword-Belt, Prayer Beads, Knight's Pennon (back slot) | `item/TrinketEffects` | Done |
+| **Named weapons**: Bandit Lord's Cleaver (12 % from the Lord), Oathkeeper (12 % from the Paladin) | `registry/ModItems` | Done |
+| **Cathedral props**: sun shrine, candelabrum, reliquary, knight effigy, cracked great bell, sunglass + pane | `block/`, `registry/ModBlocks` | Done |
+| **Goblins** (cutter, slinger, drummer), **Bandit Captain** (+ Warlord), **Cursed Templar**, **forest deer**, **glowmoths** | `entity/goblin`, `captain`, `templar`, `deer`, `glowmoth` on `entity/common` | Done, need a playtest |
+| GameTests (38) | `gametest/CrownfallGameTests`, `gametest/MobGameTests` | All pass |
 
 ## Build, test, data
 
@@ -69,6 +74,14 @@ His fight teaches **blocking and parrying**. Every sword attack can be blocked w
 - **Judgment leap** (phase 2, unblockable): red ring where you stood, he lands at 1.3 s. The landing **knocks raised shields aside** (like an axe) and then hits everyone within 3.5 blocks.
 - **Death:** 7 s scene. The curse bursts off him at 1.6 s and the texture swaps to the cleansed one at 1.8 s; he opens his visor and speaks at 3.8 s, knights the player at 5 s (second line), then fades in light. **Every player who fought gets their own roll** (`loot_tables/bosses/fallen_paladin.json`): always the **Knight's Seal** and his **Keepsake**, plus gold, emeralds, 40 % a diamond and a 40 % T1 trinket. Advancement `crownfall:fallen_paladin`.
 - All numbers are in `config/crownfall-common.toml` under `[fallen_paladin]` and in `docs/balance/bosses.csv`.
+
+## How the batch 1 mobs work (for testers)
+
+- **Shared framework** (`entity/common`): every attack is a `TimedAttack` whose damage lands at the animation's hit time, so dodging the wind-up works. Sword work (Captain's falchion, all Templar swings) glints 3 ticks before the hit and can be parried like the Paladin's: shield raised, facing the attacker, at most 8 ticks before the hit (Vigil Ring: 12).
+- **Goblins**: cutters rush and stab; slingers keep 8–12 blocks away; drummers stay back and give goblins within 10 blocks Speed I and Strength I every 2 s. Kill the drummer and every goblin within 16 blocks panics and runs for 6 s.
+- **Bandit Captain**: blows the warhorn when the fight starts and again below half health (bandits within 16 get Speed I and Strength I for 10 s). Raising a shield in front of him invites the kick, which knocks the shield aside. Natural spawns bring 2–4 bandits.
+- **Cursed Templar**: shieldbearers block hits from the front (hit the side or back, hit right after their swing, or use an axe to stagger them). A parry staggers a templar for 24 ticks and it takes 1.5× damage meanwhile. Half the time a killing blow only collapses it; it rises at half health 5 s later unless you hit the pile.
+- **Forest deer**: look up at 16 blocks, bolt at 8 (sneak to get within 3). Graze by day, sleep at night, breed with wheat. **Glowmoths** flutter at night and land to rest.
 
 ## Scaling engine
 

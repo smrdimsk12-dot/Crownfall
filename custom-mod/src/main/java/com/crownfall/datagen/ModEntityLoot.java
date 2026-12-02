@@ -33,6 +33,20 @@ public class ModEntityLoot extends EntityLootSubProvider {
         add(ModEntities.BANDIT.get(), LootTable.lootTable()); // unused: each variant has its own table below
         add(ModEntities.BANDIT_LORD.get(), LootTable.lootTable()); // unused: loot is rolled per player (bosses/bandit_lord)
         add(ModEntities.FALLEN_PALADIN.get(), LootTable.lootTable()); // unused: loot is rolled per player (bosses/fallen_paladin)
+        add(ModEntities.GOBLIN.get(), LootTable.lootTable()); // unused: each variant has its own table below
+        table("goblin/cutter", pool(Items.IRON_NUGGET, 0, 2), pool(Items.GOLD_NUGGET, 0, 1), emerald(0.03f));
+        table("goblin/slinger", pool(Items.FLINT, 0, 2), pool(Items.GOLD_NUGGET, 0, 1), emerald(0.03f));
+        table("goblin/drummer", pool(Items.LEATHER, 0, 1), pool(Items.GOLD_NUGGET, 1, 3), pool(Items.FEATHER, 1, 1), emerald(0.10f));
+        add(ModEntities.BANDIT_CAPTAIN.get(), LootTable.lootTable()); // unused: see the two tables below
+        table("bandit_captain", pool(Items.EMERALD, 1, 3), pool(Items.IRON_NUGGET, 1, 4), pool(Items.LEATHER, 0, 2),
+                chance(ModItems.BANDIT_SIGNET.get(), 0.10f), chance(Items.GOAT_HORN, 0.05f));
+        table("bandit_captain_warlord", pool(Items.EMERALD, 3, 6), pool(Items.GOLD_INGOT, 1, 2), pool(Items.IRON_INGOT, 1, 2),
+                chance(ModItems.BANDIT_SIGNET.get(), 0.25f), chance(Items.GOAT_HORN, 0.15f));
+        add(ModEntities.CURSED_TEMPLAR.get(), ResourceLocation.fromNamespaceAndPath(Crownfall.MOD_ID, "entities/cursed_templar"),
+                tableOf(pool(Items.IRON_NUGGET, 2, 5), chance(Items.IRON_INGOT, 0.30f), chance(ModItems.PRAYER_BEADS.get(), 0.05f),
+                        chance(ModItems.VIGIL_RING.get(), 0.03f)));
+        add(ModEntities.FOREST_DEER.get(), tableOf(pool(Items.LEATHER, 0, 2), meat(Items.MUTTON, 1, 2)));
+        add(ModEntities.GLOWMOTH.get(), tableOf(pool(Items.GLOWSTONE_DUST, 0, 1)));
         variant(BanditVariant.RAIDER, pool(Items.LEATHER, 0, 1), pool(Items.BREAD, 0, 1), pool(Items.IRON_NUGGET, 0, 2), emerald(0.08f), signet());
         variant(BanditVariant.ARCHER, pool(Items.ARROW, 0, 3), pool(Items.LEATHER, 0, 1), emerald(0.08f));
         variant(BanditVariant.ROGUE, pool(Items.IRON_NUGGET, 0, 2), pool(Items.BREAD, 0, 1), emerald(0.12f), signet());
@@ -43,6 +57,37 @@ public class ModEntityLoot extends EntityLootSubProvider {
         LootTable.Builder t = LootTable.lootTable();
         for (LootPool.Builder p : pools) t.withPool(p);
         add(ModEntities.BANDIT.get(), ResourceLocation.fromNamespaceAndPath(Crownfall.MOD_ID, "entities/bandit/" + v.id()), t);
+    }
+
+    private void table(String path, LootPool.Builder... pools) {
+        EntityType<?> type = path.startsWith("goblin") ? ModEntities.GOBLIN.get()
+                : path.startsWith("bandit_captain") ? ModEntities.BANDIT_CAPTAIN.get() : null;
+        add(type, ResourceLocation.fromNamespaceAndPath(Crownfall.MOD_ID, "entities/" + path), tableOf(pools));
+    }
+
+    private static LootTable.Builder tableOf(LootPool.Builder... pools) {
+        LootTable.Builder t = LootTable.lootTable();
+        for (LootPool.Builder p : pools) t.withPool(p);
+        return t;
+    }
+
+    /** Raw meat, cooked if the animal died burning. */
+    private static LootPool.Builder meat(Item item, int min, int max) {
+        return LootPool.lootPool().setRolls(ConstantValue.exactly(1)).add(LootItem.lootTableItem(item)
+                .apply(SetItemCountFunction.setCount(UniformGenerator.between(min, max)))
+                .apply(net.minecraft.world.level.storage.loot.functions.SmeltItemFunction.smelted().when(
+                        net.minecraft.world.level.storage.loot.predicates.LootItemEntityPropertyCondition.hasProperties(
+                                net.minecraft.world.level.storage.loot.LootContext.EntityTarget.THIS,
+                                net.minecraft.advancements.critereon.EntityPredicate.Builder.entity().flags(
+                                        net.minecraft.advancements.critereon.EntityFlagsPredicate.Builder.flags().setOnFire(true).build()))))
+                .apply(LootingEnchantFunction.lootingMultiplier(UniformGenerator.between(0, 1))));
+    }
+
+    /** One item at a chance (+1 % per Looting level), only when a player made the kill. */
+    private static LootPool.Builder chance(Item item, float chance) {
+        return LootPool.lootPool().setRolls(ConstantValue.exactly(1)).add(LootItem.lootTableItem(item))
+                .when(LootItemKilledByPlayerCondition.killedByPlayer())
+                .when(LootItemRandomChanceWithLootingCondition.randomChanceAndLootingBoost(chance, 0.01f));
     }
 
     private static LootPool.Builder pool(Item item, int min, int max) {

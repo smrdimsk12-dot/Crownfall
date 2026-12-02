@@ -4,6 +4,12 @@ import com.crownfall.Crownfall;
 import com.crownfall.entity.bandit.BanditEntity;
 import com.crownfall.entity.lord.BanditLordEntity;
 import com.crownfall.entity.paladin.FallenPaladinEntity;
+import com.crownfall.entity.captain.BanditCaptainEntity;
+import com.crownfall.entity.deer.ForestDeerEntity;
+import com.crownfall.entity.glowmoth.GlowmothEntity;
+import com.crownfall.entity.goblin.GoblinEntity;
+import com.crownfall.entity.goblin.SlingStone;
+import com.crownfall.entity.templar.CursedTemplarEntity;
 import net.minecraft.world.entity.EntityType;
 import net.minecraft.world.entity.MobCategory;
 import net.minecraftforge.registries.DeferredRegister;
@@ -27,6 +33,31 @@ public final class ModEntities {
     public static final RegistryObject<EntityType<FallenPaladinEntity>> FALLEN_PALADIN = ENTITIES.register("fallen_paladin",
             () -> EntityType.Builder.of(FallenPaladinEntity::new, MobCategory.MONSTER)
                     .sized(1.0f, 2.6f).fireImmune().clientTrackingRange(10).build("crownfall:fallen_paladin"));
+
+    /** Three variants (cutter, slinger, drummer), 0.6 x 1.2 blocks (goblin.md). */
+    public static final RegistryObject<EntityType<GoblinEntity>> GOBLIN = ENTITIES.register("goblin",
+            () -> EntityType.Builder.of(GoblinEntity::new, MobCategory.MONSTER)
+                    .sized(0.6f, 1.2f).clientTrackingRange(8).build("crownfall:goblin"));
+
+    public static final RegistryObject<EntityType<SlingStone>> SLING_STONE = ENTITIES.register("sling_stone",
+            () -> EntityType.Builder.<SlingStone>of(SlingStone::new, MobCategory.MISC)
+                    .sized(0.25f, 0.25f).clientTrackingRange(4).updateInterval(10).build("crownfall:sling_stone"));
+
+    public static final RegistryObject<EntityType<BanditCaptainEntity>> BANDIT_CAPTAIN = ENTITIES.register("bandit_captain",
+            () -> EntityType.Builder.of(BanditCaptainEntity::new, MobCategory.MONSTER)
+                    .sized(0.6f, 1.95f).clientTrackingRange(10).build("crownfall:bandit_captain"));
+
+    public static final RegistryObject<EntityType<CursedTemplarEntity>> CURSED_TEMPLAR = ENTITIES.register("cursed_templar",
+            () -> EntityType.Builder.of(CursedTemplarEntity::new, MobCategory.MONSTER)
+                    .sized(0.6f, 1.95f).clientTrackingRange(10).build("crownfall:cursed_templar"));
+
+    public static final RegistryObject<EntityType<ForestDeerEntity>> FOREST_DEER = ENTITIES.register("forest_deer",
+            () -> EntityType.Builder.of(ForestDeerEntity::new, MobCategory.CREATURE)
+                    .sized(0.9f, 1.6f).clientTrackingRange(10).build("crownfall:forest_deer"));
+
+    public static final RegistryObject<EntityType<GlowmothEntity>> GLOWMOTH = ENTITIES.register("glowmoth",
+            () -> EntityType.Builder.of(GlowmothEntity::new, MobCategory.AMBIENT)
+                    .sized(0.3f, 0.3f).clientTrackingRange(6).build("crownfall:glowmoth"));
 
     private ModEntities() {}
 }

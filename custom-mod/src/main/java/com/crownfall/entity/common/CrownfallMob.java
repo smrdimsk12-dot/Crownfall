@@ -117,10 +117,13 @@ public abstract class CrownfallMob extends Monster implements GeoEntity {
     /** True if this model has a "hurt" flinch animation. */
     protected boolean hasHurtAnimation() { return true; }
 
+    /** False while the flinch would look wrong (a templar lying in a pile, a deer asleep). */
+    protected boolean playsHurtAnimation() { return true; }
+
     @Override
     public boolean hurt(DamageSource source, float amount) {
         boolean hurt = super.hurt(source, amount);
-        if (hurt && !level().isClientSide && isAlive() && hasHurtAnimation()) triggerAnim("hurt", "hurt");
+        if (hurt && !level().isClientSide && isAlive() && hasHurtAnimation() && playsHurtAnimation()) triggerAnim("hurt", "hurt");
         return hurt;
     }
 
@@ -150,10 +153,12 @@ public abstract class CrownfallMob extends Monster implements GeoEntity {
     @Override
     public void registerControllers(AnimatableManager.ControllerRegistrar controllers) {
         controllers.add(new AnimationController<CrownfallMob>(this, "base", 4, state ->
-                state.setAndContinue(isDeadOrDying() ? deathAnimation() : baseAnimation(state))));
+                state.setAndContinue(isDeadOrDying() ? deathAnimation() : baseAnimation(state)))
+                .setSoundKeyframeHandler(CrownfallAnimations::playKeyframeSound));
         if (hasHurtAnimation()) {
             controllers.add(new AnimationController<>(this, "hurt", 0, state -> PlayState.STOP)
-                    .triggerableAnim("hurt", RawAnimation.begin().thenPlay("animation." + model + ".hurt")));
+                    .triggerableAnim("hurt", RawAnimation.begin().thenPlay("animation." + model + ".hurt"))
+                    .setSoundKeyframeHandler(CrownfallAnimations::playKeyframeSound));
         }
         AnimationController<CrownfallMob> action = new AnimationController<>(this, "action", 2, state -> PlayState.STOP);
         for (TimedAttack a : attacks()) action.triggerableAnim(a.anim(), RawAnimation.begin().thenPlay("animation." + model + "." + a.anim()));

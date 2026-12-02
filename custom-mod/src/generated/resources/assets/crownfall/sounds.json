@@ -26,6 +26,60 @@
     ],
     "subtitle": "subtitles.crownfall.entity.bandit.whistle"
   },
+  "entity.bandit_captain.death": {
+    "sounds": [
+      {
+        "type": "event",
+        "name": "entity.pillager.death"
+      }
+    ],
+    "subtitle": "subtitles.crownfall.entity.bandit_captain.death"
+  },
+  "entity.bandit_captain.horn": {
+    "sounds": [
+      {
+        "type": "event",
+        "name": "event.raid.horn"
+      }
+    ],
+    "subtitle": "subtitles.crownfall.entity.bandit_captain.horn"
+  },
+  "entity.bandit_captain.hurt": {
+    "sounds": [
+      {
+        "type": "event",
+        "name": "entity.pillager.hurt"
+      }
+    ],
+    "subtitle": "subtitles.crownfall.entity.bandit_captain.hurt"
+  },
+  "entity.bandit_captain.kick": {
+    "sounds": [
+      {
+        "type": "event",
+        "name": "entity.player.attack.knockback"
+      }
+    ],
+    "subtitle": "subtitles.crownfall.entity.bandit_captain.kick"
+  },
+  "entity.bandit_captain.laugh": {
+    "sounds": [
+      {
+        "type": "event",
+        "name": "entity.pillager.celebrate"
+      }
+    ],
+    "subtitle": "subtitles.crownfall.entity.bandit_captain.laugh"
+  },
+  "entity.bandit_captain.swing": {
+    "sounds": [
+      {
+        "type": "event",
+        "name": "entity.player.attack.sweep"
+      }
+    ],
+    "subtitle": "subtitles.crownfall.entity.bandit_captain.swing"
+  },
   "entity.bandit_lord.cleaver_drop": {
     "sounds": [
       {
@@ -106,6 +160,60 @@
       }
     ],
     "subtitle": "subtitles.crownfall.entity.bandit_lord.windup"
+  },
+  "entity.cursed_templar.clank": {
+    "sounds": [
+      {
+        "type": "event",
+        "name": "entity.iron_golem.step"
+      }
+    ],
+    "subtitle": "subtitles.crownfall.entity.cursed_templar.clank"
+  },
+  "entity.cursed_templar.collapse": {
+    "sounds": [
+      {
+        "type": "event",
+        "name": "entity.zombie.break_wooden_door"
+      }
+    ],
+    "subtitle": "subtitles.crownfall.entity.cursed_templar.collapse"
+  },
+  "entity.cursed_templar.glint": {
+    "sounds": [
+      {
+        "type": "event",
+        "name": "block.amethyst_block.chime"
+      }
+    ],
+    "subtitle": "subtitles.crownfall.entity.cursed_templar.glint"
+  },
+  "entity.cursed_templar.rise": {
+    "sounds": [
+      {
+        "type": "event",
+        "name": "item.armor.equip_chain"
+      }
+    ],
+    "subtitle": "subtitles.crownfall.entity.cursed_templar.rise"
+  },
+  "entity.cursed_templar.swing": {
+    "sounds": [
+      {
+        "type": "event",
+        "name": "entity.player.attack.sweep"
+      }
+    ],
+    "subtitle": "subtitles.crownfall.entity.cursed_templar.swing"
+  },
+  "entity.cursed_templar.whisper": {
+    "sounds": [
+      {
+        "type": "event",
+        "name": "ambient.soul_sand_valley.mood"
+      }
+    ],
+    "subtitle": "subtitles.crownfall.entity.cursed_templar.whisper"
   },
   "entity.fallen_paladin.armor_step": {
     "sounds": [
@@ -223,5 +331,59 @@
       }
     ],
     "subtitle": "subtitles.crownfall.entity.fallen_paladin.windup"
+  },
+  "entity.goblin.drum": {
+    "sounds": [
+      {
+        "type": "event",
+        "name": "block.note_block.basedrum"
+      }
+    ],
+    "subtitle": "subtitles.crownfall.entity.goblin.drum"
+  },
+  "entity.goblin.giggle": {
+    "sounds": [
+      {
+        "type": "event",
+        "name": "entity.piglin.ambient"
+      }
+    ],
+    "subtitle": "subtitles.crownfall.entity.goblin.giggle"
+  },
+  "entity.goblin.screech": {
+    "sounds": [
+      {
+        "type": "event",
+        "name": "entity.piglin.hurt"
+      }
+    ],
+    "subtitle": "subtitles.crownfall.entity.goblin.screech"
+  },
+  "entity.goblin.sling_release": {
+    "sounds": [
+      {
+        "type": "event",
+        "name": "entity.snowball.throw"
+      }
+    ],
+    "subtitle": "subtitles.crownfall.entity.goblin.sling_release"
+  },
+  "entity.goblin.sling_whirl": {
+    "sounds": [
+      {
+        "type": "event",
+        "name": "entity.player.attack.nodamage"
+      }
+    ],
+    "subtitle": "subtitles.crownfall.entity.goblin.sling_whirl"
+  },
+  "entity.goblin.stab": {
+    "sounds": [
+      {
+        "type": "event",
+        "name": "entity.player.attack.weak"
+      }
+    ],
+    "subtitle": "subtitles.crownfall.entity.goblin.stab"
   }
 }

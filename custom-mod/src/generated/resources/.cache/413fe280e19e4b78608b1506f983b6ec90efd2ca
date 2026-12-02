@@ -1,10 +1,15 @@
-// 1.20.1	2026-12-02T17:24:17.991507936	Item Models: crownfall
+// 1.20.1	2026-12-02T17:37:36.284888241	Item Models: crownfall
+63ec6c618a3a23eab4cab9c52d7d3250de9b516e assets/crownfall/models/item/bandit_captain_spawn_egg.json
 63ec6c618a3a23eab4cab9c52d7d3250de9b516e assets/crownfall/models/item/bandit_lord_spawn_egg.json
 31b56d89e7ca329c3498a640f0630be5225da706 assets/crownfall/models/item/bandit_lords_cleaver.json
 b7f0c7becfb3bf6219d2eff3708f8c7f5087057b assets/crownfall/models/item/bandit_signet.json
 63ec6c618a3a23eab4cab9c52d7d3250de9b516e assets/crownfall/models/item/bandit_spawn_egg.json
 07d54804f30814d659f9eb7619f4fa21fde261e2 assets/crownfall/models/item/copper_band.json
+63ec6c618a3a23eab4cab9c52d7d3250de9b516e assets/crownfall/models/item/cursed_templar_spawn_egg.json
 63ec6c618a3a23eab4cab9c52d7d3250de9b516e assets/crownfall/models/item/fallen_paladin_spawn_egg.json
+63ec6c618a3a23eab4cab9c52d7d3250de9b516e assets/crownfall/models/item/forest_deer_spawn_egg.json
+63ec6c618a3a23eab4cab9c52d7d3250de9b516e assets/crownfall/models/item/glowmoth_spawn_egg.json
+63ec6c618a3a23eab4cab9c52d7d3250de9b516e assets/crownfall/models/item/goblin_spawn_egg.json
 f0573ace0910cf1374e59539709b6b80b5154b99 assets/crownfall/models/item/keepsake_bandit_lord.json
 be643fbbfc33402e5f918619458d8ff333485e1e assets/crownfall/models/item/keepsake_fallen_paladin.json
 cfb69097662c1888c07374f2fc1aea3982960593 assets/crownfall/models/item/knights_pennon.json

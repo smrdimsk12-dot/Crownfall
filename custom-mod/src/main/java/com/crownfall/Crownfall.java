@@ -59,10 +59,25 @@ public final class Crownfall {
         event.put(ModEntities.BANDIT.get(), BanditEntity.createAttributes().build());
         event.put(ModEntities.BANDIT_LORD.get(), BanditLordEntity.createAttributes().build());
         event.put(ModEntities.FALLEN_PALADIN.get(), FallenPaladinEntity.createAttributes().build());
+        event.put(ModEntities.GOBLIN.get(), com.crownfall.entity.goblin.GoblinEntity.createAttributes().build());
+        event.put(ModEntities.BANDIT_CAPTAIN.get(), com.crownfall.entity.captain.BanditCaptainEntity.createAttributes().build());
+        event.put(ModEntities.CURSED_TEMPLAR.get(), com.crownfall.entity.templar.CursedTemplarEntity.createAttributes().build());
+        event.put(ModEntities.FOREST_DEER.get(), com.crownfall.entity.deer.ForestDeerEntity.createAttributes().build());
+        event.put(ModEntities.GLOWMOTH.get(), com.crownfall.entity.glowmoth.GlowmothEntity.createAttributes().build());
     }
 
     private void registerSpawnPlacements(SpawnPlacementRegisterEvent event) {
         event.register(ModEntities.BANDIT.get(), SpawnPlacements.Type.ON_GROUND, Heightmap.Types.MOTION_BLOCKING_NO_LEAVES,
                 Monster::checkMonsterSpawnRules, SpawnPlacementRegisterEvent.Operation.REPLACE);
+        event.register(ModEntities.GOBLIN.get(), SpawnPlacements.Type.ON_GROUND, Heightmap.Types.MOTION_BLOCKING_NO_LEAVES,
+                Monster::checkMonsterSpawnRules, SpawnPlacementRegisterEvent.Operation.REPLACE);
+        event.register(ModEntities.BANDIT_CAPTAIN.get(), SpawnPlacements.Type.ON_GROUND, Heightmap.Types.MOTION_BLOCKING_NO_LEAVES,
+                Monster::checkMonsterSpawnRules, SpawnPlacementRegisterEvent.Operation.REPLACE);
+        event.register(ModEntities.CURSED_TEMPLAR.get(), SpawnPlacements.Type.ON_GROUND, Heightmap.Types.MOTION_BLOCKING_NO_LEAVES,
+                Monster::checkMonsterSpawnRules, SpawnPlacementRegisterEvent.Operation.REPLACE);
+        event.register(ModEntities.FOREST_DEER.get(), SpawnPlacements.Type.ON_GROUND, Heightmap.Types.MOTION_BLOCKING_NO_LEAVES,
+                net.minecraft.world.entity.animal.Animal::checkAnimalSpawnRules, SpawnPlacementRegisterEvent.Operation.REPLACE);
+        event.register(ModEntities.GLOWMOTH.get(), SpawnPlacements.Type.NO_RESTRICTIONS, Heightmap.Types.MOTION_BLOCKING_NO_LEAVES,
+                com.crownfall.entity.glowmoth.GlowmothEntity::checkGlowmothSpawnRules, SpawnPlacementRegisterEvent.Operation.REPLACE);
     }
 }

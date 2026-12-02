@@ -140,6 +140,16 @@ public final class ModItems {
             () -> new ForgeSpawnEggItem(ModEntities.BANDIT, 0x7A5232, 0xB02A2A, new Item.Properties()));
     public static final RegistryObject<ForgeSpawnEggItem> BANDIT_LORD_SPAWN_EGG = ITEMS.register("bandit_lord_spawn_egg",
             () -> new ForgeSpawnEggItem(ModEntities.BANDIT_LORD, 0x5B5E63, 0xB02A2A, new Item.Properties()));
+    public static final RegistryObject<ForgeSpawnEggItem> GOBLIN_SPAWN_EGG = ITEMS.register("goblin_spawn_egg",
+            () -> new ForgeSpawnEggItem(ModEntities.GOBLIN, 0x6B7A2E, 0xC9A43A, new Item.Properties()));
+    public static final RegistryObject<ForgeSpawnEggItem> BANDIT_CAPTAIN_SPAWN_EGG = ITEMS.register("bandit_captain_spawn_egg",
+            () -> new ForgeSpawnEggItem(ModEntities.BANDIT_CAPTAIN, 0x5A2E1E, 0xD4A93C, new Item.Properties()));
+    public static final RegistryObject<ForgeSpawnEggItem> CURSED_TEMPLAR_SPAWN_EGG = ITEMS.register("cursed_templar_spawn_egg",
+            () -> new ForgeSpawnEggItem(ModEntities.CURSED_TEMPLAR, 0x8C9BAA, 0x2F4A3A, new Item.Properties()));
+    public static final RegistryObject<ForgeSpawnEggItem> FOREST_DEER_SPAWN_EGG = ITEMS.register("forest_deer_spawn_egg",
+            () -> new ForgeSpawnEggItem(ModEntities.FOREST_DEER, 0x9A6B3F, 0xE8D8B8, new Item.Properties()));
+    public static final RegistryObject<ForgeSpawnEggItem> GLOWMOTH_SPAWN_EGG = ITEMS.register("glowmoth_spawn_egg",
+            () -> new ForgeSpawnEggItem(ModEntities.GLOWMOTH, 0x7A6A4A, 0xFFE38A, new Item.Properties()));
     public static final RegistryObject<ForgeSpawnEggItem> FALLEN_PALADIN_SPAWN_EGG = ITEMS.register("fallen_paladin_spawn_egg",
             () -> new ForgeSpawnEggItem(ModEntities.FALLEN_PALADIN, 0xA3AAB5, 0x2F5DA8, new Item.Properties()));
 
