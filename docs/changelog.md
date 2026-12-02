@@ -41,3 +41,4 @@
 
 ## Unreleased (leveling swap)
 - 2026-12-02: Project MMO removed (HUD clutter, skill-spam). Ascend RPG Core 1.6.8 added: character levels from kills and mining, attribute points (K screen). Passive Skill Tree stays as the big tree. `defaultconfigs/pmmo-Perks.toml` deleted (KI-59 no longer applies).
+- 2026-12-02: 0.4.2-alpha.1: performance pass (0.4.1) + HUD cleanup + Ascend RPG Core levelling (PMMO removed) in one build. Boot PASS (357 mods).
