@@ -555,6 +555,10 @@ hash = "7636cefa918d5180c16e17708c9cd9c22c7b0c0b70b88bf0423d4c737895f1b1"
 metafile = true
 
 [[files]]
+file = "mods/crownfall-0.3.0-alpha.3.jar"
+hash = "6acf0243285b5b55d015b74cf44aeebea14c94c43472f2f4ca5b24ce5a08439c"
+
+[[files]]
 file = "mods/cultural-delights.pw.toml"
 hash = "8d1ee700ac8573acd3c863aa26fa4a15977962d3c888775b60be2248b9e39c19"
 metafile = true
