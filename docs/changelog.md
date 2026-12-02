@@ -36,3 +36,6 @@
 
 ## Unreleased (Phase 4: gating, loot and balance pass 1)
 - 2026-12-02: 0.4.0-alpha.1 (on 0.2.0-alpha.19 + crownfall 0.3.0-alpha.4): **tier gates**. Stages `crownfall:gate_1`…`gate_7` from the gate bosses' key items (Squire's Spurs, Knight's Seal, future shards) or boss kills (stand-ins until our bosses exist), always in order. 4,500 items of tiers T2–T8 locked with Item Stages until their gate (can't hold, equip, use; hidden in JEI). 15 dimensions sealed until their gate (Twilight Forest/Verdant Reach/Bumblezone after the Paladin, Nether after the Thornmother or TF Hydra, …). Every chest (1,426 loot tables) capped at min(table tier, player's tier); excess becomes coins. 291 weapons and armor pieces capped to their tier budget, 6 items removed (creative/debug, dragon). Balance sheets filled for all 1,131 weapons and 869 armor pieces. Server gate test: `tools/gate-test.sh`. Details: `docs/phase4/README.md`.
+
+## Unreleased (leveling swap)
+- 2026-12-02: Project MMO removed (HUD clutter, skill-spam). Ascend RPG Core 1.6.8 added: character levels from kills and mining, attribute points (K screen). Passive Skill Tree stays as the big tree. `defaultconfigs/pmmo-Perks.toml` deleted (KI-59 no longer applies).

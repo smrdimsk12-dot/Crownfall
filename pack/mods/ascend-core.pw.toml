@@ -1,0 +1,13 @@
+name = "Ascend RPG Core - Stat Leveling"
+filename = "ascend-1.20.1-1.6.8-hotfix.jar"
+side = "both"
+
+[download]
+hash-format = "sha1"
+hash = "548d5c213942851d24c721c0e9e0229a5dd0c444"
+mode = "metadata:curseforge"
+
+[update]
+[update.curseforge]
+file-id = 8825758
+project-id = 1653382

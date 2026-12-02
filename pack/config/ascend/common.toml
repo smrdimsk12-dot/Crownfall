@@ -1,0 +1,6 @@
+# Crownfall overrides for Ascend RPG Core. Missing keys use the mod defaults.
+[leveling]
+	# Respec is friendly for a first playthrough with friends.
+	allowRefund = true
+	maxLevel = 100
+	skillPointsPerLevel = 1

@@ -13,6 +13,10 @@ file = "config/apotheosis/adventure.cfg"
 hash = "7e2bd4000767b2dd1e660b9846719a567697a2790d48a689c7c6e353e7f22945"
 
 [[files]]
+file = "config/ascend/common.toml"
+hash = "ce241237a3109bc8c680da564c35b789c81636e833d39c36504037ccba783908"
+
+[[files]]
 file = "config/autoleveling-common.toml"
 hash = "0c7e8476f4894b9a7cc67199ee385bf938c2aa8b4960489171fe07104da48f2f"
 
@@ -63,10 +67,6 @@ hash = "90155ffd8d33f35b9870469cebebc28d8b54614fa642c0329fa07a3229e30c2f"
 [[files]]
 file = "defaultconfigs/champions-server.toml"
 hash = "5d064d34c7b1261af91665a0d6904fb87fbfc57efb6c1c46186b1cc7801cc513"
-
-[[files]]
-file = "defaultconfigs/pmmo-Perks.toml"
-hash = "6736cdf0ff4d5cb19c81833c2adf2f2c264fbb563fe3f3e2fa053518b0f597d8"
 
 [[files]]
 file = "kubejs/data/aether/leveling_settings/dimensions/the_aether.json"
@@ -326,6 +326,11 @@ metafile = true
 [[files]]
 file = "mods/artifacts.pw.toml"
 hash = "2f982c0cb4438a7a9e8506a44383cd051efefd342f3d339a4b3ef7077c34b2f3"
+metafile = true
+
+[[files]]
+file = "mods/ascend-core.pw.toml"
+hash = "3cfb3e5486e4125c8586da0b2133e6a22d5e1162ac9532a03c93884a7e21c02e"
 metafile = true
 
 [[files]]
@@ -1600,11 +1605,6 @@ metafile = true
 [[files]]
 file = "mods/prism-lib.pw.toml"
 hash = "2b0772879a1d43e6fc0d892dca4a85d360e813d5cd3907fc2ab42f345b146362"
-metafile = true
-
-[[files]]
-file = "mods/project-mmo.pw.toml"
-hash = "4c267f372518102cf09782eac8669fd6ef4c1201bd59521fae8fd589b6a705cf"
 metafile = true
 
 [[files]]

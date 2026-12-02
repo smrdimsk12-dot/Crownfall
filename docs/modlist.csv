@@ -23,7 +23,6 @@ XP Tome,344787,xp-tome,xptome-1.20.1-2.2.1.jar,5465675,both,rpg,,,,,MIT,,phase1,
 Iter RPG,iter-rpg,,,,,rpg,,,,,,,,N,Check overlap with Apotheosis/PMMO,available,TBD,2026-12-01
 Knight Quest [Reforged],1018043,,knightquest-forge-1.20.1-1.9.7.jar,9490138,both,rpg,,Knight gear and quests,,,,,p2-batch08,server PASS 2026-12-01,Check balance vs our tier ladder,available,TBD,2026-12-01
 Knight Lib,1105855,knight-lib,knightlib-forge-1.20.1-2.1.0.jar,9760837,both,rpg,,Library for Knight Quest,,,GPL-3.0,,p2-batch08,server PASS 2026-12-01,Library for Knight Quest | latest 1.20.1 Forge file 2026-11-22,available,LIB,2026-12-01
-Project MMO,353935,project-mmo,pmmo-1.20.1-1.7.43.jar,8925387,both,rpg,,,,,ARR,,phase1,server 2026-12-01,Skills | latest 1.20.1 Forge file 2026-09-19,available,KEEP,2026-12-01
 Pufferfish's Skills,,skills,0.19.2,,,rpg,,,,,Custom,,,N,Alternative to Passive Skill Trees; pick one | latest 1.20.1 Forge file 2026-10-08,available,OPTION,2026-12-01
 Level Up HP,,level-up-hp,,,,rpg,,,,,,,,N,Fabric 1.21 only,not ported,CUT,2026-12-01
 Auto Leveling,616126,,AutoLeveling-1.20-1.19b.jar,4899526,both,difficulty,,Mob levels until the Crownfall engine (scaling-mods-decision.md),,,,,p2-batch04,server PASS 2026-12-01,Interim level engine (see scaling-mods-decision.md),available,KEEP,2026-12-01
@@ -466,3 +465,4 @@ Villages&Pillages,915531,,villagesandpillages-forge-2.0.0+mc1.20.1.jar,9027998,b
 Drippy Loading Screen,511770,,drippyloadingscreen_forge_3.1.5_MC_1.20.1.jar,8552902,client,ui,,Custom loading screen (Designer Pack 5),,,,,batch15,"server boot PASS 2026-12-02 (client-only, not on server)",Picked in batch15,available,KEEP,server)
 Konkrete,410295,,konkrete_forge_1.8.0_MC_1.20-1.20.1.jar,5028413,client,lib,,,,,,,batch15,"server boot PASS 2026-12-02 (client-only, not on server)",Dependency pulled in by batch15,available,LIB,server)
 Melody,938643,,melody_forge_1.0.3_MC_1.20.1-1.20.4.jar,5109692,client,lib,,,,,,,batch15,"server boot PASS 2026-12-02 (client-only, not on server)",Dependency pulled in by batch15,available,LIB,server)
+Ascend RPG Core - Stat Leveling,1653382,,ascend-1.20.1-1.6.8-hotfix.jar,8825758,both,rpg,,Character level + attribute points (replaced Project MMO 2026-12-02),,,ARR,,leveling-swap,,Page warns: untested with AttributeFix,available,KEEP,2026-12-02
