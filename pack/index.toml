@@ -25,6 +25,10 @@ file = "config/cumulus_menus-client.toml"
 hash = "e932ec25a7da04a107e2ef8c2dc8ccfda8413064a98215e660b2a5cbecf26d04"
 
 [[files]]
+file = "config/defaultoptions/options.txt"
+hash = "6fa7b332635f91f1d2739f8471b0c95dda680c39618f80336e43ddd1d001e97a"
+
+[[files]]
 file = "config/fancymenu/options.txt"
 hash = "b7fc7dd6d1b19838d7e36ff4b2db4b714ef43d55ecb099e7b08df59ebdc3c558"
 
@@ -67,6 +71,10 @@ hash = "5d064d34c7b1261af91665a0d6904fb87fbfc57efb6c1c46186b1cc7801cc513"
 [[files]]
 file = "defaultconfigs/pmmo-Perks.toml"
 hash = "6736cdf0ff4d5cb19c81833c2adf2f2c264fbb563fe3f3e2fa053518b0f597d8"
+
+[[files]]
+file = "defaultconfigs/pmmo-client.toml"
+hash = "0bc05072746936a5e5585175e213d24c957089ece713aa4bb38e8d7faeb00940"
 
 [[files]]
 file = "kubejs/data/aether/leveling_settings/dimensions/the_aether.json"
@@ -155,10 +163,6 @@ hash = "fb44ff289e9dbc37ba7b7fe4e1c0ff6b55756d8cec1910c5f357e335d0607af7"
 [[files]]
 file = "kubejs/server_scripts/no_dragons.js"
 hash = "b43adc2c6ba19baec8e0332e11890a73f62c8ec5405f6e633925c18eb54a0eba"
-
-[[files]]
-file = "kubejs/server_scripts/pregen_spawn.js"
-hash = "6cd9ee893ef7362aecaa8af6850b392268f4283209017ef0786751c9abc8407a"
 
 [[files]]
 file = "kubejs/startup_scripts/crownfall_gates_startup.js"
@@ -985,11 +989,6 @@ metafile = true
 [[files]]
 file = "mods/incendium.pw.toml"
 hash = "8da51e31d146df07a51fa173d5c1d3f99affb78e478945e2c19f6af412212cd6"
-metafile = true
-
-[[files]]
-file = "mods/inventory-hud-forge.pw.toml"
-hash = "9928c8f1f67cdc3ccdddef9fe63831a328b44dca1f6be9ebc086fc7d25747826"
 metafile = true
 
 [[files]]

@@ -1,0 +1,13 @@
+#Client-side HUD settings for Project MMO. Crownfall hides the skill list and the gain feed
+#on the top-left and in the middle of the screen. Skill levels are still shown in the
+#inventory skill screen and in chat. Revisit this when the skill tree replaces PMMO's HUD.
+[Client]
+
+	#Should the skill list be displayed
+	"Display Skill List" = false
+
+	#Should the Gain list be displayed
+	"Display Gain List" = false
+
+	#Should the vein charge data be displayed
+	"Display Vein Gauge" = true
