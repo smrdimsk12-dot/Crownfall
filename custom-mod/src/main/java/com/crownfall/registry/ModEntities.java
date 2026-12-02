@@ -10,6 +10,13 @@ import com.crownfall.entity.glowmoth.GlowmothEntity;
 import com.crownfall.entity.goblin.GoblinEntity;
 import com.crownfall.entity.goblin.SlingStone;
 import com.crownfall.entity.templar.CursedTemplarEntity;
+import com.crownfall.entity.elf.WildElfEntity;
+import com.crownfall.entity.hag.MireHagEntity;
+import com.crownfall.entity.otter.RiverOtterEntity;
+import com.crownfall.entity.stag.GreyStagEntity;
+import com.crownfall.entity.thornling.ThornlingEntity;
+import com.crownfall.entity.treant.TreantEntity;
+import com.crownfall.entity.troll.BogTrollEntity;
 import net.minecraft.world.entity.EntityType;
 import net.minecraft.world.entity.MobCategory;
 import net.minecraftforge.registries.DeferredRegister;
@@ -58,6 +65,22 @@ public final class ModEntities {
     public static final RegistryObject<EntityType<GlowmothEntity>> GLOWMOTH = ENTITIES.register("glowmoth",
             () -> EntityType.Builder.of(GlowmothEntity::new, MobCategory.AMBIENT)
                     .sized(0.3f, 0.3f).clientTrackingRange(6).build("crownfall:glowmoth"));
+
+    // ---------------------------------------------------------------- batch 2 (T3: Verdant Reach)
+
+    public static final RegistryObject<EntityType<ThornlingEntity>> THORNLING = mob("thornling", ThornlingEntity::new, MobCategory.MONSTER, 0.6f, 0.9f);
+    public static final RegistryObject<EntityType<WildElfEntity>> WILD_ELF = mob("wild_elf", WildElfEntity::new, MobCategory.MONSTER, 0.6f, 2.05f);
+    public static final RegistryObject<EntityType<TreantEntity>> TREANT = mob("treant", TreantEntity::new, MobCategory.MONSTER, 1.6f, 3.4f);
+    public static final RegistryObject<EntityType<BogTrollEntity>> BOG_TROLL = mob("bog_troll", BogTrollEntity::new, MobCategory.MONSTER, 1.4f, 2.6f);
+    public static final RegistryObject<EntityType<MireHagEntity>> MIRE_HAG = mob("mire_hag", MireHagEntity::new, MobCategory.MONSTER, 0.6f, 1.9f);
+    /** Neutral but a real fight: CREATURE so it spawns by day, like the deer it looks like. */
+    public static final RegistryObject<EntityType<GreyStagEntity>> GREY_STAG = mob("grey_stag", GreyStagEntity::new, MobCategory.CREATURE, 1.6f, 2.9f);
+    public static final RegistryObject<EntityType<RiverOtterEntity>> RIVER_OTTER = mob("river_otter", RiverOtterEntity::new, MobCategory.CREATURE, 0.6f, 0.4f);
+
+    private static <T extends net.minecraft.world.entity.Entity> RegistryObject<EntityType<T>> mob(String id, EntityType.EntityFactory<T> factory,
+                                                                                               MobCategory category, float w, float h) {
+        return ENTITIES.register(id, () -> EntityType.Builder.of(factory, category).sized(w, h).clientTrackingRange(10).build("crownfall:" + id));
+    }
 
     private ModEntities() {}
 }

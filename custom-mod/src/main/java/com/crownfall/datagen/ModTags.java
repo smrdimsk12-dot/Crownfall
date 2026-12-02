@@ -30,6 +30,10 @@ public final class ModTags {
 
     public static final TagKey<Biome> FOREST_DEER_SPAWN_BIOMES = TagKey.create(Registries.BIOME, ResourceLocation.fromNamespaceAndPath(Crownfall.MOD_ID, "forest_deer_spawn_biomes"));
     public static final TagKey<Biome> GLOWMOTH_SPAWN_BIOMES = TagKey.create(Registries.BIOME, ResourceLocation.fromNamespaceAndPath(Crownfall.MOD_ID, "glowmoth_spawn_biomes"));
+    public static final TagKey<Biome> VERDANT_MOB_SPAWN_BIOMES = TagKey.create(Registries.BIOME, ResourceLocation.fromNamespaceAndPath(Crownfall.MOD_ID, "verdant_mob_spawn_biomes"));
+    public static final TagKey<Biome> OLD_GROWTH_SPAWN_BIOMES = TagKey.create(Registries.BIOME, ResourceLocation.fromNamespaceAndPath(Crownfall.MOD_ID, "old_growth_spawn_biomes"));
+    public static final TagKey<Biome> SWAMP_SPAWN_BIOMES = TagKey.create(Registries.BIOME, ResourceLocation.fromNamespaceAndPath(Crownfall.MOD_ID, "swamp_spawn_biomes"));
+    public static final TagKey<Biome> RIVER_SPAWN_BIOMES = TagKey.create(Registries.BIOME, ResourceLocation.fromNamespaceAndPath(Crownfall.MOD_ID, "river_spawn_biomes"));
     public static final TagKey<Biome> BANDIT_SPAWN_BIOMES = TagKey.create(Registries.BIOME, ResourceLocation.fromNamespaceAndPath(Crownfall.MOD_ID, "bandit_spawn_biomes"));
 
     public static class Entities extends EntityTypeTagsProvider {
@@ -176,6 +180,13 @@ public final class ModTags {
             tag(GLOWMOTH_SPAWN_BIOMES).add(net.minecraft.world.level.biome.Biomes.MEADOW, net.minecraft.world.level.biome.Biomes.FLOWER_FOREST,
                     net.minecraft.world.level.biome.Biomes.PLAINS, net.minecraft.world.level.biome.Biomes.SUNFLOWER_PLAINS,
                     net.minecraft.world.level.biome.Biomes.FOREST, net.minecraft.world.level.biome.Biomes.BIRCH_FOREST);
+            // T3 stand-ins until the Verdant Reach dimension exists (KI-M13): the Overworld's old, dark forests.
+            tag(VERDANT_MOB_SPAWN_BIOMES).add(net.minecraft.world.level.biome.Biomes.DARK_FOREST, net.minecraft.world.level.biome.Biomes.OLD_GROWTH_BIRCH_FOREST, net.minecraft.world.level.biome.Biomes.OLD_GROWTH_PINE_TAIGA,
+                    net.minecraft.world.level.biome.Biomes.OLD_GROWTH_SPRUCE_TAIGA);
+            tag(OLD_GROWTH_SPAWN_BIOMES).add(net.minecraft.world.level.biome.Biomes.OLD_GROWTH_BIRCH_FOREST, net.minecraft.world.level.biome.Biomes.OLD_GROWTH_PINE_TAIGA, net.minecraft.world.level.biome.Biomes.OLD_GROWTH_SPRUCE_TAIGA,
+                    net.minecraft.world.level.biome.Biomes.DARK_FOREST, net.minecraft.world.level.biome.Biomes.FOREST, net.minecraft.world.level.biome.Biomes.FLOWER_FOREST);
+            tag(SWAMP_SPAWN_BIOMES).add(net.minecraft.world.level.biome.Biomes.SWAMP, net.minecraft.world.level.biome.Biomes.MANGROVE_SWAMP).addOptionalTag(ResourceLocation.fromNamespaceAndPath("forge", "is_swamp"));
+            tag(RIVER_SPAWN_BIOMES).add(net.minecraft.world.level.biome.Biomes.RIVER).addOptionalTag(ResourceLocation.fromNamespaceAndPath("minecraft", "is_river"));
         }
     }
 }

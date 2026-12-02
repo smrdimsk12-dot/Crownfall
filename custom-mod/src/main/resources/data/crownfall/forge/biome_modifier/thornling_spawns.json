@@ -1,0 +1,10 @@
+{
+  "type": "forge:add_spawns",
+  "biomes": "#crownfall:verdant_mob_spawn_biomes",
+  "spawners": {
+    "type": "crownfall:thornling",
+    "weight": 30,
+    "minCount": 2,
+    "maxCount": 4
+  }
+}

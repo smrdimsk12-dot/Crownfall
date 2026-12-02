@@ -65,6 +65,13 @@ public final class Crownfall {
         event.put(ModEntities.CURSED_TEMPLAR.get(), com.crownfall.entity.templar.CursedTemplarEntity.createAttributes().build());
         event.put(ModEntities.FOREST_DEER.get(), com.crownfall.entity.deer.ForestDeerEntity.createAttributes().build());
         event.put(ModEntities.GLOWMOTH.get(), com.crownfall.entity.glowmoth.GlowmothEntity.createAttributes().build());
+        event.put(ModEntities.THORNLING.get(), com.crownfall.entity.thornling.ThornlingEntity.createAttributes().build());
+        event.put(ModEntities.WILD_ELF.get(), com.crownfall.entity.elf.WildElfEntity.createAttributes().build());
+        event.put(ModEntities.TREANT.get(), com.crownfall.entity.treant.TreantEntity.createAttributes().build());
+        event.put(ModEntities.BOG_TROLL.get(), com.crownfall.entity.troll.BogTrollEntity.createAttributes().build());
+        event.put(ModEntities.MIRE_HAG.get(), com.crownfall.entity.hag.MireHagEntity.createAttributes().build());
+        event.put(ModEntities.GREY_STAG.get(), com.crownfall.entity.stag.GreyStagEntity.createAttributes().build());
+        event.put(ModEntities.RIVER_OTTER.get(), com.crownfall.entity.otter.RiverOtterEntity.createAttributes().build());
     }
 
     private void registerSpawnPlacements(SpawnPlacementRegisterEvent event) {
@@ -80,5 +87,17 @@ public final class Crownfall {
                 net.minecraft.world.entity.animal.Animal::checkAnimalSpawnRules, SpawnPlacementRegisterEvent.Operation.REPLACE);
         event.register(ModEntities.GLOWMOTH.get(), SpawnPlacements.Type.NO_RESTRICTIONS, Heightmap.Types.MOTION_BLOCKING_NO_LEAVES,
                 com.crownfall.entity.glowmoth.GlowmothEntity::checkGlowmothSpawnRules, SpawnPlacementRegisterEvent.Operation.REPLACE);
+        ground(event, ModEntities.THORNLING.get(), Monster::checkMonsterSpawnRules);
+        ground(event, ModEntities.WILD_ELF.get(), Monster::checkAnyLightMonsterSpawnRules); // elves hunt by day too
+        ground(event, ModEntities.TREANT.get(), Monster::checkAnyLightMonsterSpawnRules);
+        ground(event, ModEntities.BOG_TROLL.get(), Monster::checkMonsterSpawnRules);
+        ground(event, ModEntities.MIRE_HAG.get(), Monster::checkMonsterSpawnRules);
+        ground(event, ModEntities.GREY_STAG.get(), com.crownfall.entity.stag.GreyStagEntity::checkStagSpawnRules);
+        ground(event, ModEntities.RIVER_OTTER.get(), com.crownfall.entity.otter.RiverOtterEntity::checkOtterSpawnRules);
+    }
+
+    private static <T extends net.minecraft.world.entity.Entity> void ground(SpawnPlacementRegisterEvent event, net.minecraft.world.entity.EntityType<T> type,
+                                                                             SpawnPlacements.SpawnPredicate<T> rule) {
+        event.register(type, SpawnPlacements.Type.ON_GROUND, Heightmap.Types.MOTION_BLOCKING_NO_LEAVES, rule, SpawnPlacementRegisterEvent.Operation.REPLACE);
     }
 }

@@ -1,0 +1,10 @@
+{
+  "type": "forge:add_spawns",
+  "biomes": "#crownfall:river_spawn_biomes",
+  "spawners": {
+    "type": "crownfall:river_otter",
+    "weight": 6,
+    "minCount": 2,
+    "maxCount": 3
+  }
+}

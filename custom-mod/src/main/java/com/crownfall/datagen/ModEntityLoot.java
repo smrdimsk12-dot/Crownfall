@@ -47,11 +47,41 @@ public class ModEntityLoot extends EntityLootSubProvider {
                         chance(ModItems.VIGIL_RING.get(), 0.03f)));
         add(ModEntities.FOREST_DEER.get(), tableOf(pool(Items.LEATHER, 0, 2), meat(Items.MUTTON, 1, 2)));
         add(ModEntities.GLOWMOTH.get(), tableOf(pool(Items.GLOWSTONE_DUST, 0, 1)));
+        verdant();
         variant(BanditVariant.RAIDER, pool(Items.LEATHER, 0, 1), pool(Items.BREAD, 0, 1), pool(Items.IRON_NUGGET, 0, 2), emerald(0.08f), signet());
         variant(BanditVariant.ARCHER, pool(Items.ARROW, 0, 3), pool(Items.LEATHER, 0, 1), emerald(0.08f));
         variant(BanditVariant.ROGUE, pool(Items.IRON_NUGGET, 0, 2), pool(Items.BREAD, 0, 1), emerald(0.12f), signet());
         variant(BanditVariant.BRUTE, pool(Items.LEATHER, 0, 2), pool(Items.IRON_NUGGET, 1, 3), pool(Items.COOKED_BEEF, 0, 1), emerald(0.08f));
     }
+
+    /** T3 creatures (docs/balance/loot_tiers.csv, T3): Verdant wood and plants, and the T3 trinkets at low chances. */
+    private void verdant() {
+        Item sapling = com.crownfall.registry.VerdantBlocks.ANCIENTWOOD_SAPLING.get().asItem();
+        Item log = com.crownfall.registry.VerdantBlocks.ANCIENTWOOD_LOG.get().asItem();
+        Item starbloom = com.crownfall.registry.VerdantBlocks.STARBLOOM.get().asItem();
+        Item glowcap = com.crownfall.registry.VerdantBlocks.GLOWCAP_MUSHROOM.get().asItem();
+        add(ModEntities.THORNLING.get(), mob("thornling"), tableOf(pool(Items.STICK, 1, 3), pool(Items.SWEET_BERRIES, 0, 2)));
+        add(ModEntities.THORNLING.get(), mob("thornling_bloom"), tableOf(pool(Items.STICK, 1, 3), pool(starbloom, 0, 1),
+                chance(ModItems.STARBLOOM_PENDANT.get(), 0.03f)));
+        add(ModEntities.WILD_ELF.get(), LootTable.lootTable()); // unused: each variant has its own table below
+        add(ModEntities.WILD_ELF.get(), mob("wild_elf_archer"), tableOf(pool(Items.ARROW, 1, 4), pool(Items.STRING, 0, 2), emerald(0.10f),
+                chance(ModItems.RANGERS_QUIVER_BELT.get(), 0.03f), chance(ModItems.LEAFSONG_RING.get(), 0.03f)));
+        add(ModEntities.WILD_ELF.get(), mob("wild_elf_dancer"), tableOf(pool(Items.LEATHER, 0, 2), pool(starbloom, 0, 1), emerald(0.10f),
+                chance(ModItems.TWILIGHT_BAND.get(), 0.03f)));
+        add(ModEntities.TREANT.get(), mob("treant"), tableOf(pool(log, 2, 5), pool(sapling, 0, 2), pool(Items.APPLE, 0, 2),
+                chance(ModItems.HEARTWOOD_SEED.get(), 0.04f)));
+        add(ModEntities.BOG_TROLL.get(), mob("bog_troll"), tableOf(pool(Items.ROTTEN_FLESH, 1, 3), pool(Items.BONE, 0, 2),
+                pool(Items.SLIME_BALL, 0, 1), emerald(0.10f)));
+        add(ModEntities.BOG_TROLL.get(), mob("bog_troll_armored"), tableOf(pool(Items.IRON_INGOT, 1, 3), pool(Items.ROTTEN_FLESH, 1, 3),
+                pool(Items.EMERALD, 1, 3), chance(ModItems.VIGIL_RING.get(), 0.05f)));
+        add(ModEntities.MIRE_HAG.get(), mob("mire_hag"), tableOf(pool(Items.GLASS_BOTTLE, 0, 2), pool(Items.SPIDER_EYE, 0, 1),
+                pool(Items.REDSTONE, 0, 2), pool(glowcap, 0, 1), chance(ModItems.GLOWCAP_LANTERN_CHARM.get(), 0.04f)));
+        add(ModEntities.GREY_STAG.get(), mob("grey_stag"), tableOf(pool(Items.BONE, 2, 4), pool(starbloom, 1, 3), pool(Items.EMERALD, 2, 5),
+                chance(ModItems.TWILIGHT_BAND.get(), 0.10f), chance(ModItems.HEARTWOOD_SEED.get(), 0.05f)));
+        add(ModEntities.RIVER_OTTER.get(), mob("river_otter"), tableOf(meat(Items.COD, 0, 1)));
+    }
+
+    private static ResourceLocation mob(String path) { return ResourceLocation.fromNamespaceAndPath(Crownfall.MOD_ID, "entities/" + path); }
 
     private void variant(BanditVariant v, LootPool.Builder... pools) {
         LootTable.Builder t = LootTable.lootTable();

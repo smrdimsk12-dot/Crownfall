@@ -1,4 +1,4 @@
-// 1.20.1	2026-12-02T22:53:30.300938505	Loot Tables
+// 1.20.1	2026-12-02T23:05:48.359328254	Loot Tables
 4dc987b4c59bf6c946a335d43ffa464a8e9f494d data/crownfall/loot_tables/blocks/ancientwood_door.json
 d4c07b027001c2713bb39cef966dddf79cba6484 data/crownfall/loot_tables/blocks/ancientwood_fence.json
 c676eed2562f0b32b85789acc042966f6fb5d4ee data/crownfall/loot_tables/blocks/ancientwood_fence_gate.json
@@ -53,6 +53,8 @@ bb3b5a2ed1c23fc6dfb92838b0a855188cc954fc data/crownfall/loot_tables/entities/ban
 50d1dcd49bc03ec33f680ebdb6e39447bff0d041 data/crownfall/loot_tables/entities/bandit_captain.json
 5f46311f91e6c3f21b8fed2e9ee25733d62a7154 data/crownfall/loot_tables/entities/bandit_captain_warlord.json
 e37ce65f9a96462d368f3ab57619b5c41a6e1ae5 data/crownfall/loot_tables/entities/bandit_lord.json
+266ab3e3ddd6259dba29e13a49446882018823b1 data/crownfall/loot_tables/entities/bog_troll.json
+086d6f551520a6e4f860bff50f2d2a901a3e2b6a data/crownfall/loot_tables/entities/bog_troll_armored.json
 29b425e0c3d5203e539d7eef8e41e1017d25b316 data/crownfall/loot_tables/entities/cursed_templar.json
 92f4a46ff9dd015c1154129877d1a29343cc2b37 data/crownfall/loot_tables/entities/fallen_paladin.json
 8d1dac9e09460f77b4013fa89f376caaf7f7ff0a data/crownfall/loot_tables/entities/forest_deer.json
@@ -61,3 +63,12 @@ fdfa34800a9f810c77bc8571c21aefbf53932050 data/crownfall/loot_tables/entities/glo
 9f5049f76d0573366358d0a6a63e2bfadd44d8ff data/crownfall/loot_tables/entities/goblin/cutter.json
 0e8ebf68fb2ed1217bc828c039e33d2cd93dbcfa data/crownfall/loot_tables/entities/goblin/drummer.json
 b9ae8d34a447b47f31a0cb1eace1d898f5fef3dc data/crownfall/loot_tables/entities/goblin/slinger.json
+bc7e244f0b96ac92247ac83bc6117ff02746ce0e data/crownfall/loot_tables/entities/grey_stag.json
+a8b468af7f207a3f465d5ebc2e7155d9f34c66d6 data/crownfall/loot_tables/entities/mire_hag.json
+61d03c9c5d08f8379920686cea1aa327faab0eb8 data/crownfall/loot_tables/entities/river_otter.json
+69df772cc05d3a02ba42355cc32998ed6b525f18 data/crownfall/loot_tables/entities/thornling.json
+15d257f06bf20cb9171b50d46d76ccf2926505bc data/crownfall/loot_tables/entities/thornling_bloom.json
+0e8da6eaa138bea6e223735999079f7b68851fae data/crownfall/loot_tables/entities/treant.json
+79fe4c2a2882b819776206e9e6d4cb882b571b25 data/crownfall/loot_tables/entities/wild_elf.json
+b410c8acbdb2b76b42e17e02813a8dd0d3995749 data/crownfall/loot_tables/entities/wild_elf_archer.json
+9b327c9512e23a2121b84e698eecaaa2527cf6af data/crownfall/loot_tables/entities/wild_elf_dancer.json

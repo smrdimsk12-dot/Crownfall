@@ -60,6 +60,9 @@ public class ModItemModels extends ItemModelProvider {
                 ModItems.FOREST_DEER_SPAWN_EGG, ModItems.GLOWMOTH_SPAWN_EGG)) {
             withExistingParent(egg.getId().getPath(), mcLoc("item/template_spawn_egg"));
         }
+        for (var egg : ModItems.t3SpawnEggs()) {
+            withExistingParent(egg.getId().getPath(), mcLoc("item/template_spawn_egg"));
+        }
     }
 
     /** The designer's 3D model in hand (its length sells the reach), the flat icon in the inventory, on the ground and in frames. */

@@ -197,6 +197,25 @@ public final class ModItems {
     public static final RegistryObject<ForgeSpawnEggItem> FALLEN_PALADIN_SPAWN_EGG = ITEMS.register("fallen_paladin_spawn_egg",
             () -> new ForgeSpawnEggItem(ModEntities.FALLEN_PALADIN, 0xA3AAB5, 0x2F5DA8, new Item.Properties()));
 
+    public static final RegistryObject<ForgeSpawnEggItem> THORNLING_SPAWN_EGG = ITEMS.register("thornling_spawn_egg",
+            () -> new ForgeSpawnEggItem(ModEntities.THORNLING, 0x4E6B2A, 0xB0413E, new Item.Properties()));
+    public static final RegistryObject<ForgeSpawnEggItem> WILD_ELF_SPAWN_EGG = ITEMS.register("wild_elf_spawn_egg",
+            () -> new ForgeSpawnEggItem(ModEntities.WILD_ELF, 0x3F6B4A, 0xD8C27A, new Item.Properties()));
+    public static final RegistryObject<ForgeSpawnEggItem> TREANT_SPAWN_EGG = ITEMS.register("treant_spawn_egg",
+            () -> new ForgeSpawnEggItem(ModEntities.TREANT, 0x5A4330, 0x5E8C3A, new Item.Properties()));
+    public static final RegistryObject<ForgeSpawnEggItem> BOG_TROLL_SPAWN_EGG = ITEMS.register("bog_troll_spawn_egg",
+            () -> new ForgeSpawnEggItem(ModEntities.BOG_TROLL, 0x4D5A3A, 0x8A7A5A, new Item.Properties()));
+    public static final RegistryObject<ForgeSpawnEggItem> MIRE_HAG_SPAWN_EGG = ITEMS.register("mire_hag_spawn_egg",
+            () -> new ForgeSpawnEggItem(ModEntities.MIRE_HAG, 0x3E4A36, 0x8BC34A, new Item.Properties()));
+    public static final RegistryObject<ForgeSpawnEggItem> GREY_STAG_SPAWN_EGG = ITEMS.register("grey_stag_spawn_egg",
+            () -> new ForgeSpawnEggItem(ModEntities.GREY_STAG, 0xB8C0C4, 0xDAEEF4, new Item.Properties()));
+    public static final RegistryObject<ForgeSpawnEggItem> RIVER_OTTER_SPAWN_EGG = ITEMS.register("river_otter_spawn_egg",
+            () -> new ForgeSpawnEggItem(ModEntities.RIVER_OTTER, 0x6B4A2E, 0xD9C3A0, new Item.Properties()));
+
+    public static List<RegistryObject<ForgeSpawnEggItem>> t3SpawnEggs() {
+        return List.of(THORNLING_SPAWN_EGG, WILD_ELF_SPAWN_EGG, TREANT_SPAWN_EGG, BOG_TROLL_SPAWN_EGG, MIRE_HAG_SPAWN_EGG, GREY_STAG_SPAWN_EGG, RIVER_OTTER_SPAWN_EGG);
+    }
+
     public static List<RegistryObject<? extends Item>> squiresSteelWeapons() {
         return List.of(SQUIRES_STEEL_LONGSWORD, SQUIRES_STEEL_ARMING_SWORD, SQUIRES_STEEL_MACE, SQUIRES_STEEL_SPEAR,
                 SQUIRES_STEEL_DAGGER, SQUIRES_STEEL_SHORTBOW);

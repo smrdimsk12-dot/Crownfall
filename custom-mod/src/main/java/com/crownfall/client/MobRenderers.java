@@ -5,6 +5,13 @@ import com.crownfall.entity.deer.ForestDeerEntity;
 import com.crownfall.entity.glowmoth.GlowmothEntity;
 import com.crownfall.entity.goblin.GoblinEntity;
 import com.crownfall.entity.templar.CursedTemplarEntity;
+import com.crownfall.entity.elf.WildElfEntity;
+import com.crownfall.entity.hag.MireHagEntity;
+import com.crownfall.entity.otter.RiverOtterEntity;
+import com.crownfall.entity.stag.GreyStagEntity;
+import com.crownfall.entity.thornling.ThornlingEntity;
+import com.crownfall.entity.treant.TreantEntity;
+import com.crownfall.entity.troll.BogTrollEntity;
 import com.crownfall.registry.ModEntities;
 import net.minecraft.client.renderer.entity.ThrownItemRenderer;
 import net.minecraftforge.client.event.EntityRenderersEvent;
@@ -51,5 +58,45 @@ final class MobRenderers {
         event.registerEntityRenderer(ModEntities.GLOWMOTH.get(), ctx -> new SimpleGeoRenderer<>(ctx,
                 new SimpleGeoModel<GlowmothEntity>("glowmoth", GlowmothEntity::textureName, null),
                 0.1f, m -> 1.0f, m -> m.textureName() + "_glow"));
+        registerBatch2(event);
+    }
+
+    private static final Set<String> ELF_GEAR = Set.of("longbow", "arrow", "quiver", "leaf_blade_right", "leaf_blade_left");
+    private static final Set<String> TROLL_ARMOR = Set.of("armor_helm", "armor_pauldron", "armor_plate");
+
+    static boolean elfShows(WildElfEntity e, String bone) {
+        boolean archer = e.getVariant() == WildElfEntity.Variant.ARCHER;
+        return bone.startsWith("leaf_blade") != archer;
+    }
+
+    private static void registerBatch2(EntityRenderersEvent.RegisterRenderers event) {
+        event.registerEntityRenderer(ModEntities.THORNLING.get(), ctx -> new SimpleGeoRenderer<>(ctx,
+                new SimpleGeoModel<ThornlingEntity>("thornling", t -> t.isBloom() ? "thornling_bloom" : "thornling", Set.of("flowers"),
+                        (t, bone) -> t.isBloom(), "head", t -> !t.isBuried() && !t.isAttacking()),
+                0.35f, t -> 1.0f, null));
+        event.registerEntityRenderer(ModEntities.WILD_ELF.get(), ctx -> new SimpleGeoRenderer<>(ctx,
+                new SimpleGeoModel<WildElfEntity>("wild_elf", e -> e.getVariant() == WildElfEntity.Variant.DANCER ? "wild_elf_dancer" : "wild_elf_archer",
+                        ELF_GEAR, MobRenderers::elfShows, "head", e -> !e.isAttacking()),
+                0.45f, e -> 1.0f, null));
+        event.registerEntityRenderer(ModEntities.TREANT.get(), ctx -> new SimpleGeoRenderer<>(ctx,
+                new SimpleGeoModel<TreantEntity>("treant", t -> t.isAutumn() ? "treant_autumn" : "treant", Set.of(),
+                        (t, bone) -> true, "face", t -> !t.isRising() && !t.isAttacking()),
+                1.0f, t -> 1.0f, null));
+        event.registerEntityRenderer(ModEntities.BOG_TROLL.get(), ctx -> new SimpleGeoRenderer<>(ctx,
+                new SimpleGeoModel<BogTrollEntity>("bog_troll", t -> t.isArmored() ? "bog_troll_armored" : "bog_troll", TROLL_ARMOR,
+                        (t, bone) -> t.isArmored(), "head", t -> !t.isAttacking() && !t.isResting()),
+                0.9f, t -> 1.0f, null));
+        event.registerEntityRenderer(ModEntities.MIRE_HAG.get(), ctx -> new SimpleGeoRenderer<>(ctx,
+                new SimpleGeoModel<MireHagEntity>("mire_hag", h -> "mire_hag", Set.of(), (h, bone) -> true, "head",
+                        h -> !h.isSinking() && !h.isAttacking()),
+                0.45f, h -> 1.0f, null));
+        event.registerEntityRenderer(ModEntities.GREY_STAG.get(), ctx -> new SimpleGeoRenderer<>(ctx,
+                new SimpleGeoModel<GreyStagEntity>("grey_stag", s -> "grey_stag", Set.of(), (s, bone) -> true, "head",
+                        s -> !s.isBeaten() && !s.isAttacking()),
+                1.0f, s -> 1.8f, s -> "grey_stag_glow"));
+        event.registerEntityRenderer(ModEntities.RIVER_OTTER.get(), ctx -> new SimpleGeoRenderer<>(ctx,
+                new SimpleGeoModel<RiverOtterEntity>("river_otter", RiverOtterEntity::textureName, Set.of("pebble"),
+                        (o, bone) -> o.hasPebble(), "head", o -> !o.isInWater()),
+                0.3f, o -> o.isBaby() ? 0.6f : 1.0f, null));
     }
 }

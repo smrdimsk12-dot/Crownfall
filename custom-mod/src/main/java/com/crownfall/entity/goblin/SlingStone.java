@@ -13,7 +13,10 @@ import net.minecraft.world.level.Level;
 import net.minecraft.world.phys.EntityHitResult;
 import net.minecraft.world.phys.HitResult;
 
-/** A goblin slinger's stone: drawn as a flint item, a small thump on hit, gone on any impact. */
+/**
+ * A thrown shot: a goblin's sling stone (flint), a thornling's thorn spit, a troll's boulder. Drawn as its
+ * item (setItem), deals a fixed damage to what it hits, gone on any impact.
+ */
 public class SlingStone extends ThrowableItemProjectile {
     private float damage = 4;
 
@@ -24,6 +27,23 @@ public class SlingStone extends ThrowableItemProjectile {
     public SlingStone(Level level, LivingEntity owner, float damage) {
         super(ModEntities.SLING_STONE.get(), owner, level);
         this.damage = damage;
+    }
+
+    public SlingStone(Level level, LivingEntity owner, float damage, ItemStack look) {
+        this(level, owner, damage);
+        setItem(look);
+    }
+
+    /** Throws a shot from the mob at the target's middle with a little arc. */
+    public static SlingStone throwAt(LivingEntity from, LivingEntity target, float damage, ItemStack look, float speed, float spread) {
+        SlingStone s = new SlingStone(from.level(), from, damage, look);
+        double dx = target.getX() - from.getX();
+        double dz = target.getZ() - from.getZ();
+        double dy = target.getY(0.4) - s.getY();
+        double flat = Math.sqrt(dx * dx + dz * dz);
+        s.shoot(dx, dy + flat * 0.12, dz, speed, spread);
+        from.level().addFreshEntity(s);
+        return s;
     }
 
     @Override
@@ -49,7 +69,7 @@ public class SlingStone extends ThrowableItemProjectile {
     @Override
     public void handleEntityEvent(byte id) {
         if (id == 3) {
-            ItemParticleOption p = new ItemParticleOption(ParticleTypes.ITEM, new ItemStack(Items.FLINT));
+            ItemParticleOption p = new ItemParticleOption(ParticleTypes.ITEM, getItem());
             for (int i = 0; i < 6; i++) level().addParticle(p, getX(), getY(), getZ(), 0, 0, 0);
         }
     }
