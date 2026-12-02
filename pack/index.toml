@@ -30,7 +30,7 @@ hash = "ca39b9a991dedecb2b7ab28bea16cfc82e9c735971e245b47aadda5bc9c23797"
 
 [[files]]
 file = "kubejs/server_scripts/no_dragons.js"
-hash = "d16915724564da4d134bc0af36c2332766a615ed2e067e76477be0447c5cde60"
+hash = "b43adc2c6ba19baec8e0332e11890a73f62c8ec5405f6e633925c18eb54a0eba"
 
 [[files]]
 file = "mods/additional-structures.pw.toml"
@@ -243,6 +243,11 @@ hash = "95e1e53b02444a363aef8e309fd75422bae1d8844ddf681ba8750f8e6d3e1942"
 metafile = true
 
 [[files]]
+file = "mods/better-end-cities-vanilla.pw.toml"
+hash = "30370074e1c2c4121c9fd3e5bcc65f4640cffc7976d47ee21812572389a2ddc6"
+metafile = true
+
+[[files]]
 file = "mods/better-ping-display.pw.toml"
 hash = "6b6606cba629513b93efc3785208566165ae53eef400f1767f959af4ba9c901e"
 metafile = true
@@ -330,6 +335,11 @@ metafile = true
 [[files]]
 file = "mods/cerbons-api.pw.toml"
 hash = "da9026c48b5c6bc9eab17bca48f4b1fd8540fcae23365d63c9d7c4e5c7eb0a30"
+metafile = true
+
+[[files]]
+file = "mods/chalk.pw.toml"
+hash = "f928175ba3f7fe5499a532622dd7dd85c2b6aeef84a2e50f7eb88c5d2cb8e563"
 metafile = true
 
 [[files]]
@@ -573,6 +583,11 @@ hash = "6c910a1b60b4b4b8446c1f9bf728e0846342a797b53b98f63d6c5dd69a868264"
 metafile = true
 
 [[files]]
+file = "mods/durability-tooltip.pw.toml"
+hash = "0ba9b9b8b881c4fd4879137aec4589b89aa20876525def49ce302851bcaa22ab"
+metafile = true
+
+[[files]]
 file = "mods/dynamic-fps.pw.toml"
 hash = "70eb6e1674e173285168b5b5e4a44bc2a6d588033585c66fecb5e496b734c88c"
 metafile = true
@@ -620,6 +635,11 @@ metafile = true
 [[files]]
 file = "mods/ends-delight.pw.toml"
 hash = "67f9ba9e62279606317c876fba0fe05750e1e5fd50fcbf1c46ba713049a3f344"
+metafile = true
+
+[[files]]
+file = "mods/enhanced-boss-bars.pw.toml"
+hash = "08668b827ba8dc594afe4363040f5ca18d5217de34a643d4d132fbb69568be9d"
 metafile = true
 
 [[files]]
@@ -675,6 +695,11 @@ metafile = true
 [[files]]
 file = "mods/explorify.pw.toml"
 hash = "ce332988cf7bf001e5589d3c42e5f59ba096fad100bff7036b06adae898286a2"
+metafile = true
+
+[[files]]
+file = "mods/exposure.pw.toml"
+hash = "683223fe411a4ed72f70c668280097198ac34fbfc505cc221f55d3dec8e653cf"
 metafile = true
 
 [[files]]
@@ -850,6 +875,11 @@ metafile = true
 [[files]]
 file = "mods/iceberg.pw.toml"
 hash = "5851bef35e786bfcdb837dfc380c4bd22c857434b2997235a551b3a0cf72d158"
+metafile = true
+
+[[files]]
+file = "mods/illager-additions.pw.toml"
+hash = "98447b606d3a03ddf30f4d933039b8556dfee0a3347a7872dafd9e4238cc1b29"
 metafile = true
 
 [[files]]
@@ -1128,6 +1158,16 @@ hash = "8ee3776430187fb4d69278e645e10fefb7fe7342caee0a5861479ce25956713a"
 metafile = true
 
 [[files]]
+file = "mods/make-bubbles-pop.pw.toml"
+hash = "04ac0d3a90122b53343e4603d4c2e6765637a79021a3f9b4aa80989683394bd8"
+metafile = true
+
+[[files]]
+file = "mods/map-atlases-forge.pw.toml"
+hash = "ef3efcb62a78219766f1195396719f49bc7c63fafa97a5738d683a45b09ab220"
+metafile = true
+
+[[files]]
 file = "mods/mariums-soulslike-weaponry.pw.toml"
 hash = "888b829252e01a4ca1d584731303b09e41eba89f73b120a015db4468081eb18a"
 metafile = true
@@ -1175,6 +1215,11 @@ metafile = true
 [[files]]
 file = "mods/mns-moogs-nether-structures.pw.toml"
 hash = "ada61fe15a0f92cb2f76e61b32d09dc16f9437545a469abd7906bd6102385d25"
+metafile = true
+
+[[files]]
+file = "mods/model-gap-fix.pw.toml"
+hash = "0bb674b857580f12bd2c422af10506d98948b65838992fa7fc53c2e597cdbc56"
 metafile = true
 
 [[files]]
@@ -1243,6 +1288,11 @@ hash = "7161e2349b5bc2bda799b986f69cc225e3207393d014a94fd9016ac3f02c8512"
 metafile = true
 
 [[files]]
+file = "mods/naturalist-delight.pw.toml"
+hash = "bbd70fa0fe2c703db9993808e4969fd58f00552d073c06958e1951d2168d6f4a"
+metafile = true
+
+[[files]]
 file = "mods/naturalist.pw.toml"
 hash = "16af2b02b6d53fef2a350842a1cfec27885d7f7aa4810e6c0838a11d85418fa1"
 metafile = true
@@ -1288,6 +1338,11 @@ hash = "215cb5123319ccd019db178b94ab2ab70db66a11c1b0ae722afefea885396e7a"
 metafile = true
 
 [[files]]
+file = "mods/nyfs-spiders.pw.toml"
+hash = "febcd65133cb383b7592781518fb97bb9ef8c0dc1fbdcec67058a6a87fc2dd55"
+metafile = true
+
+[[files]]
 file = "mods/occultism.pw.toml"
 hash = "ee562f88df4b86480af109887921f13fdbca9bbf89b7f590c43be41448d77117"
 metafile = true
@@ -1325,6 +1380,11 @@ metafile = true
 [[files]]
 file = "mods/particle-rain.pw.toml"
 hash = "0123c77139898d18909197d3c38ff6d440dd93c89817680459b339d57c0db1ad"
+metafile = true
+
+[[files]]
+file = "mods/particular-reforged.pw.toml"
+hash = "79ebe250e98bb6b765cd127550d942c572e40b6e0bf5de9260eb70bd337cfd17"
 metafile = true
 
 [[files]]
@@ -1405,6 +1465,11 @@ metafile = true
 [[files]]
 file = "mods/ranged-weapon-api.pw.toml"
 hash = "677838eb83c920c29505de0c25f12e4c842a29f759866e841711c28a0dfc8077"
+metafile = true
+
+[[files]]
+file = "mods/rats.pw.toml"
+hash = "c4b46cb349e3f111af5711429b444dcb790e73f312feb5f9b8e04cd41a9c7b75"
 metafile = true
 
 [[files]]
@@ -1623,6 +1688,11 @@ hash = "ac2d6a043bd5fb186c1b9ba98a9e4a2dc6291536b8f4a628731eeab2444244c3"
 metafile = true
 
 [[files]]
+file = "mods/subtle-effects.pw.toml"
+hash = "6ec083e7af95163260b7fe231aef97aded031f473fe496ac5b4855aae51989f7"
+metafile = true
+
+[[files]]
 file = "mods/supermartijn642s-config-lib.pw.toml"
 hash = "3eede8a7ebafb69840153ff51dbc879b0232799e90a834ab6d71274b1316179f"
 metafile = true
@@ -1795,6 +1865,11 @@ metafile = true
 [[files]]
 file = "mods/villagerstradingplus.pw.toml"
 hash = "56a0e43641cba3147dccfd27ca72564b9a42e36252cacb1ad8ca6b371eba0f81"
+metafile = true
+
+[[files]]
+file = "mods/villages-and-pillages.pw.toml"
+hash = "e661c7e359342b6552837c24d68aeca2e1a6273efdf18563231d44693402361a"
 metafile = true
 
 [[files]]
