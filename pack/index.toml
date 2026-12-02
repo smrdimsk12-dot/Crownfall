@@ -17,6 +17,10 @@ file = "config/autoleveling-common.toml"
 hash = "0c7e8476f4894b9a7cc67199ee385bf938c2aa8b4960489171fe07104da48f2f"
 
 [[files]]
+file = "config/chunky/config.json"
+hash = "99b12c745aa2940a384ab1a49c11d0a7e751ee7b773a66e229e31a921d304d64"
+
+[[files]]
 file = "config/cumulus_menus-client.toml"
 hash = "e932ec25a7da04a107e2ef8c2dc8ccfda8413064a98215e660b2a5cbecf26d04"
 
@@ -51,6 +55,10 @@ hash = "90155ffd8d33f35b9870469cebebc28d8b54614fa642c0329fa07a3229e30c2f"
 [[files]]
 file = "defaultconfigs/champions-server.toml"
 hash = "5d064d34c7b1261af91665a0d6904fb87fbfc57efb6c1c46186b1cc7801cc513"
+
+[[files]]
+file = "defaultconfigs/pmmo-Perks.toml"
+hash = "6736cdf0ff4d5cb19c81833c2adf2f2c264fbb563fe3f3e2fa053518b0f597d8"
 
 [[files]]
 file = "kubejs/data/aether/leveling_settings/dimensions/the_aether.json"
@@ -123,6 +131,10 @@ hash = "f7af1be0cf7afcef9c7af0320c7c61383a3fb1f2519835f8bf21a237d537e779"
 [[files]]
 file = "kubejs/server_scripts/no_dragons.js"
 hash = "b43adc2c6ba19baec8e0332e11890a73f62c8ec5405f6e633925c18eb54a0eba"
+
+[[files]]
+file = "kubejs/server_scripts/pregen_spawn.js"
+hash = "6cd9ee893ef7362aecaa8af6850b392268f4283209017ef0786751c9abc8407a"
 
 [[files]]
 file = "mods/additional-structures.pw.toml"
