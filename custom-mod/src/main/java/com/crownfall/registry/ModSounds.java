@@ -28,6 +28,20 @@ public final class ModSounds {
     public static final RegistryObject<SoundEvent> LORD_CRASH = reg("entity.bandit_lord.crash");
     public static final RegistryObject<SoundEvent> LORD_CLEAVER_DROP = reg("entity.bandit_lord.cleaver_drop");
 
+    public static final RegistryObject<SoundEvent> PALADIN_WINDUP = reg("entity.fallen_paladin.windup");
+    public static final RegistryObject<SoundEvent> PALADIN_SWING = reg("entity.fallen_paladin.swing");
+    public static final RegistryObject<SoundEvent> PALADIN_GLINT = reg("entity.fallen_paladin.glint");
+    public static final RegistryObject<SoundEvent> PALADIN_THRUST = reg("entity.fallen_paladin.thrust");
+    public static final RegistryObject<SoundEvent> PALADIN_SHIELD_UP = reg("entity.fallen_paladin.shield_up");
+    public static final RegistryObject<SoundEvent> PALADIN_SHIELD_BASH = reg("entity.fallen_paladin.shield_bash");
+    public static final RegistryObject<SoundEvent> PALADIN_STAGGER = reg("entity.fallen_paladin.stagger");
+    public static final RegistryObject<SoundEvent> PALADIN_CHANT = reg("entity.fallen_paladin.chant");
+    public static final RegistryObject<SoundEvent> PALADIN_LEAP = reg("entity.fallen_paladin.leap");
+    public static final RegistryObject<SoundEvent> PALADIN_SLAM = reg("entity.fallen_paladin.slam");
+    public static final RegistryObject<SoundEvent> PALADIN_ARMOR_STEP = reg("entity.fallen_paladin.armor_step");
+    public static final RegistryObject<SoundEvent> PALADIN_CURSE_FLARE = reg("entity.fallen_paladin.curse_flare");
+    public static final RegistryObject<SoundEvent> PALADIN_VISOR = reg("entity.fallen_paladin.visor");
+
     private static RegistryObject<SoundEvent> reg(String name) {
         return SOUNDS.register(name, () -> SoundEvent.createVariableRangeEvent(ResourceLocation.fromNamespaceAndPath(Crownfall.MOD_ID, name)));
     }

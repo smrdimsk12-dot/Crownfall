@@ -20,6 +20,7 @@ public final class ClientSetup {
     public static void registerRenderers(EntityRenderersEvent.RegisterRenderers event) {
         event.registerEntityRenderer(ModEntities.BANDIT.get(), BanditRenderer::new);
         event.registerEntityRenderer(ModEntities.BANDIT_LORD.get(), BanditLordRenderer::new);
+        event.registerEntityRenderer(ModEntities.FALLEN_PALADIN.get(), FallenPaladinRenderer::new);
     }
 
     @SubscribeEvent

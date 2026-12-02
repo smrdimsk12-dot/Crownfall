@@ -34,6 +34,19 @@ public class ModSounds extends SoundDefinitionsProvider {
         borrow(LORD_SCRAPE, "block.gravel.step");
         borrow(LORD_CRASH, "entity.zombie.attack_wooden_door");
         borrow(LORD_CLEAVER_DROP, "block.anvil.land");
+        borrow(PALADIN_WINDUP, "item.armor.equip_iron");
+        borrow(PALADIN_SWING, "entity.player.attack.sweep");
+        borrow(PALADIN_GLINT, "block.amethyst_block.chime");
+        borrow(PALADIN_THRUST, "item.trident.throw");
+        borrow(PALADIN_SHIELD_UP, "item.armor.equip_chain");
+        borrow(PALADIN_SHIELD_BASH, "item.shield.block");
+        borrow(PALADIN_STAGGER, "entity.iron_golem.damage");
+        borrow(PALADIN_CHANT, "block.beacon.ambient");
+        borrow(PALADIN_LEAP, "entity.player.attack.knockback");
+        borrow(PALADIN_SLAM, "entity.generic.explode");
+        borrow(PALADIN_ARMOR_STEP, "entity.iron_golem.step");
+        borrow(PALADIN_CURSE_FLARE, "block.respawn_anchor.deplete");
+        borrow(PALADIN_VISOR, "block.iron_trapdoor.open");
     }
 
     private void borrow(RegistryObject<SoundEvent> event, String vanillaEvent) {

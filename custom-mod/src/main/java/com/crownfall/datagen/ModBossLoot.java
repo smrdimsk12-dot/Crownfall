@@ -1,6 +1,7 @@
 package com.crownfall.datagen;
 
 import com.crownfall.entity.lord.BanditLordEntity;
+import com.crownfall.entity.paladin.FallenPaladinEntity;
 import com.crownfall.registry.ModItems;
 import net.minecraft.data.loot.LootTableSubProvider;
 import net.minecraft.resources.ResourceLocation;
@@ -47,5 +48,26 @@ public class ModBossLoot implements LootTableSubProvider {
                         .apply(SetItemCountFunction.setCount(UniformGenerator.between(2, 5)))))
                 .withPool(weapon)
                 .withPool(armor));
+
+        // The Fallen Paladin. Knightsteel gear isn't in the mod yet (KI-15), so for now: the Seal, the Keepsake,
+        // valuables, and the T1 trinkets as a catch-up roll for players who missed them.
+        LootPool.Builder paladinTrinket = LootPool.lootPool().setRolls(ConstantValue.exactly(1))
+                .add(EmptyLootItem.emptyItem().setWeight(60))
+                .add(LootItem.lootTableItem(ModItems.LUCKY_HORSESHOE.get()).setWeight(10))
+                .add(LootItem.lootTableItem(ModItems.WAYWATCHER_LANTERN.get()).setWeight(10))
+                .add(LootItem.lootTableItem(ModItems.PILGRIMS_PENDANT.get()).setWeight(10))
+                .add(LootItem.lootTableItem(ModItems.SQUIRES_BELT.get()).setWeight(10));
+        out.accept(FallenPaladinEntity.PERSONAL_LOOT, LootTable.lootTable()
+                // Every player who fought gets the Knight's Seal (T2 gate) and his Keepsake.
+                .withPool(LootPool.lootPool().setRolls(ConstantValue.exactly(1)).add(LootItem.lootTableItem(ModItems.KNIGHTS_SEAL.get())))
+                .withPool(LootPool.lootPool().setRolls(ConstantValue.exactly(1)).add(LootItem.lootTableItem(ModItems.KEEPSAKE_FALLEN_PALADIN.get())))
+                .withPool(paladinTrinket)
+                .withPool(LootPool.lootPool().setRolls(ConstantValue.exactly(1)).add(LootItem.lootTableItem(Items.GOLD_INGOT)
+                        .apply(SetItemCountFunction.setCount(UniformGenerator.between(4, 8)))))
+                .withPool(LootPool.lootPool().setRolls(ConstantValue.exactly(1)).add(LootItem.lootTableItem(Items.EMERALD)
+                        .apply(SetItemCountFunction.setCount(UniformGenerator.between(4, 8)))))
+                .withPool(LootPool.lootPool().setRolls(ConstantValue.exactly(1))
+                        .add(EmptyLootItem.emptyItem().setWeight(60))
+                        .add(LootItem.lootTableItem(Items.DIAMOND).setWeight(40))));
     }
 }

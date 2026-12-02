@@ -3,6 +3,7 @@ package com.crownfall.registry;
 import com.crownfall.Crownfall;
 import com.crownfall.entity.bandit.BanditEntity;
 import com.crownfall.entity.lord.BanditLordEntity;
+import com.crownfall.entity.paladin.FallenPaladinEntity;
 import net.minecraft.world.entity.EntityType;
 import net.minecraft.world.entity.MobCategory;
 import net.minecraftforge.registries.DeferredRegister;
@@ -21,6 +22,11 @@ public final class ModEntities {
     public static final RegistryObject<EntityType<BanditLordEntity>> BANDIT_LORD = ENTITIES.register("bandit_lord",
             () -> EntityType.Builder.of(BanditLordEntity::new, MobCategory.MONSTER)
                     .sized(1.2f, 2.9f).fireImmune().clientTrackingRange(10).build("crownfall:bandit_lord"));
+
+    /** 1.4x a player: 1.0 x 2.6 blocks (fallen-paladin.md §1). */
+    public static final RegistryObject<EntityType<FallenPaladinEntity>> FALLEN_PALADIN = ENTITIES.register("fallen_paladin",
+            () -> EntityType.Builder.of(FallenPaladinEntity::new, MobCategory.MONSTER)
+                    .sized(1.0f, 2.6f).fireImmune().clientTrackingRange(10).build("crownfall:fallen_paladin"));
 
     private ModEntities() {}
 }

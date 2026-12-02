@@ -59,6 +59,22 @@ public final class CrownfallConfig {
         public final ForgeConfigSpec.DoubleValue lordStunnedDamageMultiplier;
         public final ForgeConfigSpec.IntValue lordLevel;
 
+        public final ForgeConfigSpec.DoubleValue paladinBaseHealth;
+        public final ForgeConfigSpec.DoubleValue paladinArmor;
+        public final ForgeConfigSpec.DoubleValue paladinCutDamage;
+        public final ForgeConfigSpec.DoubleValue paladinThrustDamage;
+        public final ForgeConfigSpec.DoubleValue paladinComboDamage;
+        public final ForgeConfigSpec.DoubleValue paladinComboFinisherDamage;
+        public final ForgeConfigSpec.DoubleValue paladinBashDamage;
+        public final ForgeConfigSpec.DoubleValue paladinBeamDamage;
+        public final ForgeConfigSpec.DoubleValue paladinLeapDamage;
+        public final ForgeConfigSpec.IntValue paladinParryWindowTicks;
+        public final ForgeConfigSpec.DoubleValue paladinStaggerDamageMultiplier;
+        public final ForgeConfigSpec.DoubleValue paladinPartyPerPlayer;
+        public final ForgeConfigSpec.IntValue paladinArenaRadius;
+        public final ForgeConfigSpec.IntValue paladinWipeResetSeconds;
+        public final ForgeConfigSpec.IntValue paladinLevel;
+
         Common(ForgeConfigSpec.Builder b) {
             b.comment("Crownfall mob scaling engine v1 (spec §8.2). Values per preset are in docs/balance/scaling.csv.").push("scaling");
             scalingEnabled = b.comment("Master switch for the level engine. When off, mobs keep their normal stats and show no level.")
@@ -120,6 +136,33 @@ public final class CrownfallConfig {
                     .defineInRange("stunnedDamageMultiplier", 1.5, 1, 5);
             lordLevel = b.comment("Level shown for the Lord (bosses have fixed tier stats, not scaled ones).")
                     .defineInRange("level", 15, 1, 100);
+            b.pop();
+
+            b.comment("The Fallen Paladin, T2 story boss. His fight teaches blocking and parrying (docs/balance/bosses.csv).").push("fallen_paladin");
+            paladinBaseHealth = b.comment("Max health for one player. Party scaling multiplies this.")
+                    .defineInRange("baseHealth", 900.0, 10, 100000);
+            paladinArmor = b.defineInRange("armor", 10.0, 0, 30);
+            paladinCutDamage = b.defineInRange("cutDamage", 12.0, 0, 1000);
+            paladinThrustDamage = b.defineInRange("thrustDamage", 14.0, 0, 1000);
+            paladinComboDamage = b.defineInRange("comboDamage", 10.0, 0, 1000);
+            paladinComboFinisherDamage = b.defineInRange("comboFinisherDamage", 13.0, 0, 1000);
+            paladinBashDamage = b.defineInRange("guardBashDamage", 8.0, 0, 1000);
+            paladinBeamDamage = b.comment("Holy beams: magic damage, ignores armor and shields. Dodge the markers.")
+                    .defineInRange("beamDamage", 10.0, 0, 1000);
+            paladinLeapDamage = b.comment("Judgment leap landing (phase 2): breaks a raised shield, then hits.")
+                    .defineInRange("leapDamage", 16.0, 0, 1000);
+            paladinParryWindowTicks = b.comment("A shield raised this many ticks or fewer before a sword hit lands is a parry: no damage, and he staggers.")
+                    .defineInRange("parryWindowTicks", 8, 0, 40);
+            paladinStaggerDamageMultiplier = b.comment("Damage he takes while staggered.")
+                    .defineInRange("staggerDamageMultiplier", 1.5, 1, 5);
+            paladinPartyPerPlayer = b.comment("Max health multiplier per extra player in the arena: 1 + x * (players - 1).")
+                    .defineInRange("partyPerPlayer", 0.35, 0, 5);
+            paladinArenaRadius = b.comment("Arena radius in blocks around his home point (his spawn).")
+                    .defineInRange("arenaRadius", 17, 6, 64);
+            paladinWipeResetSeconds = b.comment("Seconds with no living player in the arena before the fight resets to full health.")
+                    .defineInRange("wipeResetSeconds", 30, 1, 600);
+            paladinLevel = b.comment("Level shown for the Paladin.")
+                    .defineInRange("level", 25, 1, 100);
             b.pop();
         }
     }

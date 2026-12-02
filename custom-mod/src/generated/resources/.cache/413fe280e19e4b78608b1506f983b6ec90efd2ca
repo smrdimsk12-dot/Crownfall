@@ -1,9 +1,12 @@
-// 1.20.1	2026-12-02T11:35:48.323536346	Item Models: crownfall
+// 1.20.1	2026-12-02T12:58:14.042323822	Item Models: crownfall
 63ec6c618a3a23eab4cab9c52d7d3250de9b516e assets/crownfall/models/item/bandit_lord_spawn_egg.json
 b7f0c7becfb3bf6219d2eff3708f8c7f5087057b assets/crownfall/models/item/bandit_signet.json
 63ec6c618a3a23eab4cab9c52d7d3250de9b516e assets/crownfall/models/item/bandit_spawn_egg.json
 07d54804f30814d659f9eb7619f4fa21fde261e2 assets/crownfall/models/item/copper_band.json
+63ec6c618a3a23eab4cab9c52d7d3250de9b516e assets/crownfall/models/item/fallen_paladin_spawn_egg.json
 f0573ace0910cf1374e59539709b6b80b5154b99 assets/crownfall/models/item/keepsake_bandit_lord.json
+be643fbbfc33402e5f918619458d8ff333485e1e assets/crownfall/models/item/keepsake_fallen_paladin.json
+336d4bf217992af41f1ed7e85137aa95c5976951 assets/crownfall/models/item/knights_seal.json
 33c04437d2096319f6465046a8560f8248eff6bd assets/crownfall/models/item/lucky_horseshoe.json
 58189a4a00dbe23c1348cced9341186ecf27d4c8 assets/crownfall/models/item/pilgrims_pendant.json
 05c6ff7b112b74e5254c818923a6bfa85aaaa6ad assets/crownfall/models/item/squires_belt.json

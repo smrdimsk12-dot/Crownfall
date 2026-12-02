@@ -4,6 +4,7 @@ import com.crownfall.command.CrownfallCommands;
 import com.crownfall.config.CrownfallConfig;
 import com.crownfall.entity.bandit.BanditEntity;
 import com.crownfall.entity.lord.BanditLordEntity;
+import com.crownfall.entity.paladin.FallenPaladinEntity;
 import com.crownfall.network.CrownfallNetwork;
 import com.crownfall.registry.ModCreativeTabs;
 import com.crownfall.registry.ModEntities;
@@ -54,6 +55,7 @@ public final class Crownfall {
     private void registerAttributes(EntityAttributeCreationEvent event) {
         event.put(ModEntities.BANDIT.get(), BanditEntity.createAttributes().build());
         event.put(ModEntities.BANDIT_LORD.get(), BanditLordEntity.createAttributes().build());
+        event.put(ModEntities.FALLEN_PALADIN.get(), FallenPaladinEntity.createAttributes().build());
     }
 
     private void registerSpawnPlacements(SpawnPlacementRegisterEvent event) {

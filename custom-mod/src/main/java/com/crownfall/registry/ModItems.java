@@ -71,11 +71,20 @@ public final class ModItems {
     public static final RegistryObject<StoryItem> KEEPSAKE_BANDIT_LORD = ITEMS.register("keepsake_bandit_lord",
             () -> new StoryItem(new Item.Properties(), "item.crownfall.keepsake_bandit_lord", 4));
 
+    /** T2 gate item: beating the Fallen Paladin. Phase 4 opens the Twilight Forest and the Verdant Reach on it. */
+    public static final RegistryObject<StoryItem> KNIGHTS_SEAL = ITEMS.register("knights_seal",
+            () -> new StoryItem(new Item.Properties().stacksTo(1).fireResistant(), "item.crownfall.knights_seal", 0));
+    /** The Fallen Paladin's Keepsake: a worn prayer card with a pressed sunflower. */
+    public static final RegistryObject<StoryItem> KEEPSAKE_FALLEN_PALADIN = ITEMS.register("keepsake_fallen_paladin",
+            () -> new StoryItem(new Item.Properties(), "item.crownfall.keepsake_fallen_paladin", 4));
+
     // ---- spawn eggs ----
     public static final RegistryObject<ForgeSpawnEggItem> BANDIT_SPAWN_EGG = ITEMS.register("bandit_spawn_egg",
             () -> new ForgeSpawnEggItem(ModEntities.BANDIT, 0x7A5232, 0xB02A2A, new Item.Properties()));
     public static final RegistryObject<ForgeSpawnEggItem> BANDIT_LORD_SPAWN_EGG = ITEMS.register("bandit_lord_spawn_egg",
             () -> new ForgeSpawnEggItem(ModEntities.BANDIT_LORD, 0x5B5E63, 0xB02A2A, new Item.Properties()));
+    public static final RegistryObject<ForgeSpawnEggItem> FALLEN_PALADIN_SPAWN_EGG = ITEMS.register("fallen_paladin_spawn_egg",
+            () -> new ForgeSpawnEggItem(ModEntities.FALLEN_PALADIN, 0xA3AAB5, 0x2F5DA8, new Item.Properties()));
 
     public static List<RegistryObject<? extends Item>> squiresSteelWeapons() {
         return List.of(SQUIRES_STEEL_LONGSWORD, SQUIRES_STEEL_ARMING_SWORD, SQUIRES_STEEL_MACE, SQUIRES_STEEL_SPEAR,
