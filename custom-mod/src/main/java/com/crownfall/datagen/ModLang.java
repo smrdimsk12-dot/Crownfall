@@ -72,7 +72,7 @@ public class ModLang extends LanguageProvider {
         add(ModEntities.FALLEN_PALADIN.get(), "The Fallen Paladin");
         add("boss.crownfall.fallen_paladin.subtitle", "Last Knight of the Sun");
         add("boss.crownfall.fallen_paladin.hint", "Watch his blade. When it flashes, raise your shield.");
-        // Draft last lines for marko (spec: he thanks the player and names them Knight).
+        // The Paladin's last lines, approved by marko 2026-12-02.
         add("boss.crownfall.fallen_paladin.last_words", "\"Twenty years I held it... and you set me free. Thank you.\"");
         add("boss.crownfall.fallen_paladin.knighting", "\"Rise, Knight of the Sun. The first Shard waits beyond the Twilight.\"");
 

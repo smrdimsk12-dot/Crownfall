@@ -73,7 +73,7 @@ Tested:
 - **Not tested by humans:** the fight itself, the client side (model, animations, texture swap, particles).
 
 Decisions needed:
-1. **His last lines** are drafts: at 3.8 s *"Twenty years I held it... and you set me free. Thank you."*, then while knighting *"Rise, Knight of the Sun. The first Shard waits beyond the Twilight."* Keep, or write your own?
+1. **His last lines** are drafts: at 3.8 s *"Twenty years I held it... and you set me free. Thank you."*, then while knighting *"Rise, Knight of the Sun. The first Shard waits beyond the Twilight."* Keep, or write your own? **marko: keep them (2026-12-02).**
 
 ### Paladin playtest (about 20 minutes, one player with a shield is enough to start)
 
