@@ -1,12 +1,28 @@
 hash-format = "sha256"
 
 [[files]]
+file = "config/aether-client.toml"
+hash = "922e8231455ef8845b02b4cc7915be48223c6215f1c02443b972eb09427b43e8"
+
+[[files]]
+file = "config/aether_redux_client.toml"
+hash = "ca4e0ca0ddb7905b5e2e30dee6f4f1f530157b8fd4896c2755a2a29fc9664ed8"
+
+[[files]]
 file = "config/apotheosis/adventure.cfg"
 hash = "7e2bd4000767b2dd1e660b9846719a567697a2790d48a689c7c6e353e7f22945"
 
 [[files]]
 file = "config/autoleveling-common.toml"
 hash = "0c7e8476f4894b9a7cc67199ee385bf938c2aa8b4960489171fe07104da48f2f"
+
+[[files]]
+file = "config/cumulus_menus-client.toml"
+hash = "e932ec25a7da04a107e2ef8c2dc8ccfda8413064a98215e660b2a5cbecf26d04"
+
+[[files]]
+file = "config/fancymenu/options.txt"
+hash = "b7fc7dd6d1b19838d7e36ff4b2db4b714ef43d55ecb099e7b08df59ebdc3c558"
 
 [[files]]
 file = "config/improvedmobs/common.toml"
@@ -23,6 +39,10 @@ hash = "5654a1e158c93340e66efbdbd5be5d7d29fcb9ecdc94b4fa17084907dd02c866"
 [[files]]
 file = "config/modernfix-mixins.properties"
 hash = "175c660d5d37474f9eb30c764f4ecb4ac4f9b59910e2cdf468674256d0bf2b87"
+
+[[files]]
+file = "config/quark-common.toml"
+hash = "cb8765094e879de1fed654681c30f3a74f4b7e0b628fea99cb1ac7270f5cb0e0"
 
 [[files]]
 file = "config/sparsestructures.json5"
@@ -1400,7 +1420,7 @@ metafile = true
 
 [[files]]
 file = "mods/neat.pw.toml"
-hash = "36c7a0537a5ef00212f97da34bc6cb3bb7e05f62732981ed12a45e85ce8f58d4"
+hash = "a44421c6d92162597ba5ffd77a1d1b92696e244319ddb41f7b7ca4fa91d8ca57"
 metafile = true
 
 [[files]]

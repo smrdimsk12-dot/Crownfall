@@ -1,0 +1,3 @@
+# Crownfall: stop Aether: Redux switching the title screen to its own logo and panorama on first launch.
+[Internal]
+	"First Startup - Menu Setup" = false
