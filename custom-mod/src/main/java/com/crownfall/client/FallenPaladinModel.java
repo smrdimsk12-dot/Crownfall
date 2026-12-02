@@ -12,6 +12,7 @@ import software.bernie.geckolib.model.GeoModel;
 import software.bernie.geckolib.model.data.EntityModelData;
 
 public class FallenPaladinModel extends GeoModel<FallenPaladinEntity> {
+    private final float[] lastHead = {Float.NaN, Float.NaN};
     private static final ResourceLocation MODEL = ResourceLocation.fromNamespaceAndPath(Crownfall.MOD_ID, "geo/fallen_paladin.geo.json");
     private static final ResourceLocation TEXTURE = ResourceLocation.fromNamespaceAndPath(Crownfall.MOD_ID, "textures/entity/fallen_paladin.png");
     /** Swapped in during the death scene, once the curse has lifted (fallen-paladin.md §7, death at 1.8 s). */
@@ -31,8 +32,7 @@ public class FallenPaladinModel extends GeoModel<FallenPaladinEntity> {
         boolean scripted = paladin.isDeadOrDying() || action == PaladinAction.INTRO || action == PaladinAction.PHASE_TRANSITION
                 || action == PaladinAction.STAGGER;
         if (head != null && data != null && !scripted) {
-            head.setRotX(head.getRotX() + data.headPitch() * Mth.DEG_TO_RAD);
-            head.setRotY(head.getRotY() + data.netHeadYaw() * Mth.DEG_TO_RAD);
+            SimpleGeoModel.turnHead(head, data, lastHead);
         }
     }
 }

@@ -17,6 +17,7 @@ import java.util.Set;
 
 /** One model, four textures; gear bones are shown per variant (bandit.md §1). */
 public class BanditModel extends GeoModel<BanditEntity> {
+    private final float[] lastHead = {Float.NaN, Float.NaN};
     private static final ResourceLocation MODEL = ResourceLocation.fromNamespaceAndPath(Crownfall.MOD_ID, "geo/bandit.geo.json");
     private static final ResourceLocation ANIMS = ResourceLocation.fromNamespaceAndPath(Crownfall.MOD_ID, "animations/bandit.animation.json");
     private static final Map<BanditVariant, ResourceLocation> TEXTURES = new EnumMap<>(BanditVariant.class);
@@ -66,8 +67,7 @@ public class BanditModel extends GeoModel<BanditEntity> {
         CoreGeoBone head = getAnimationProcessor().getBone("head");
         EntityModelData data = state.getData(DataTickets.ENTITY_MODEL_DATA);
         if (head != null && data != null && !bandit.isDeadOrDying()) {
-            head.setRotX(head.getRotX() + data.headPitch() * Mth.DEG_TO_RAD);
-            head.setRotY(head.getRotY() + data.netHeadYaw() * Mth.DEG_TO_RAD);
+            SimpleGeoModel.turnHead(head, data, lastHead);
         }
     }
 }

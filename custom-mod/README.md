@@ -2,7 +2,7 @@
 
 Minecraft 1.20.1, Forge 47.4.29, Java 17, ForgeGradle 6 + Parchment mappings, GeckoLib 4.8.6, Curios 5.14.1 (required), Better Combat 1.9.0 (data files only). Mod ID `crownfall`, package `com.crownfall`. Licence: MIT for code, All Rights Reserved for art (owned by marko's team).
 
-## What is in it (Phase 3, 0.3.0-alpha.4)
+## What is in it (Phase 3, 0.3.0-alpha.5)
 
 | Feature | Where | Status |
 |---|---|---|

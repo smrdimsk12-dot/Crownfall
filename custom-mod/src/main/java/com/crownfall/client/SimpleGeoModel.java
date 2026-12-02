@@ -28,6 +28,7 @@ public class SimpleGeoModel<T extends LivingEntity & GeoAnimatable> extends GeoM
     private final java.util.function.BiPredicate<T, String> boneShown;
     private final String headBone;
     private final Predicate<T> lookAround;
+    private final float[] lastHead = {Float.NaN, Float.NaN};
 
     public SimpleGeoModel(String model, Function<T, String> texture, String headBone) {
         this(model, texture, Set.of(), (e, b) -> true, headBone, e -> true);
@@ -63,8 +64,23 @@ public class SimpleGeoModel<T extends LivingEntity & GeoAnimatable> extends GeoM
         CoreGeoBone head = getAnimationProcessor().getBone(headBone);
         EntityModelData data = state.getData(DataTickets.ENTITY_MODEL_DATA);
         if (head != null && data != null) {
-            head.setRotX(head.getRotX() + data.headPitch() * Mth.DEG_TO_RAD);
-            head.setRotY(head.getRotY() + data.netHeadYaw() * Mth.DEG_TO_RAD);
+            turnHead(head, data, lastHead);
         }
+    }
+
+    /**
+     * Turns a head bone towards where the entity looks. GeckoLib only resets a bone it didn't animate when
+     * the bone wasn't touched last frame, and this turn counts as a touch. So when no animation moved the
+     * head this frame (it still holds what we wrote last time) we start from the rest pose; adding to the
+     * old value again made heads spin while walking. {@code last} holds the last written x and y.
+     */
+    public static void turnHead(CoreGeoBone head, EntityModelData data, float[] last) {
+        boolean untouched = head.getRotX() == last[0] && head.getRotY() == last[1];
+        float baseX = untouched ? head.getInitialSnapshot().getRotX() : head.getRotX();
+        float baseY = untouched ? head.getInitialSnapshot().getRotY() : head.getRotY();
+        last[0] = baseX + data.headPitch() * Mth.DEG_TO_RAD;
+        last[1] = baseY + data.netHeadYaw() * Mth.DEG_TO_RAD;
+        head.setRotX(last[0]);
+        head.setRotY(last[1]);
     }
 }
