@@ -1,7 +1,7 @@
 # Spec: Oath shrines (six small trial builds) and five shrine textures
 
 > Asset #62. For the **builders**, plus a small texture job for the **designer**. The six **Oaths** (design bible §5.3) are sworn at shrines scattered through the world: one shrine per Oath, each with a short **trial** the player must pass first. Six small builds and five new textures for the shrine block.
-> Read the Art guide §1–2, and the Cathedral props spec (Spec 30 §5.1, the Sun shrine). Markers and saving as in the earlier builds.
+> Read the Art guide §1–2, and the Cathedral props spec (Spec 14 §5.1, the Sun shrine). Markers and saving as in the earlier builds.
 
 ## 1. What it is
 
@@ -34,7 +34,7 @@ Each shrine is **one small piece**: a shrine platform with the shrine block, and
 
 ## 3. Shared parts and markers
 
-**The shrine block:** a **lodestone** stand-in with a **magenta wool** block behind it to show which way its back faces (the code removes the wool and puts the real shrine block, Spec 30's model, with this Oath's texture). Every shrine stands on a **3-step platform** (the step in front is where the player kneels), facing the way the player arrives.
+**The shrine block:** a **lodestone** stand-in with a **magenta wool** block behind it to show which way its back faces (the code removes the wool and puts the real shrine block, Spec 14's model, with this Oath's texture). Every shrine stands on a **3-step platform** (the step in front is where the player kneels), facing the way the player arrives.
 
 **The offering:** at the shrine's foot, one small offering that fits the Oath (listed per shrine).
 
@@ -108,17 +108,17 @@ Each shrine is **one small piece**: a shrine platform with the shrine block, and
 
 ## 5. The five new shrine textures (for the designer)
 
-Spec 30 made the **Sun** shrine model and its `sun_shrine.png`. The other five Oaths use **the same model** with a new texture each: the plinth and pillar in the Oath's stone, and the **disc** on top painted as the Oath's emblem.
+Spec 14 made the **Sun** shrine model and its `sun_shrine.png`. The other five Oaths use **the same model** with a new texture each: the plinth and pillar in the Oath's stone, and the **disc** on top painted as the Oath's emblem.
 
 | File (same layout as `sun_shrine.png`) | Stone (plinth, pillar) | The disc's emblem | Cloth runner |
 |---|---|---|---|
 | `tide_shrine.png` | Drowned marble (Spec 55) | A **sea-glass wave** curling inside a ring (sea-glass ramps, foam ramp 5) | Sea blue (Spec 53) |
 | `iron_shrine.png` | Grey stone with Knightsteel ramps 1–3 (dark iron) bands | A **shield** with a round boss, riveted rim (Knightsteel ramps) | Heraldic blue |
 | `wild_shrine.png` | Grey stone with moss patches (moss ramp) | A **tree** in a ring, roots and branches touching the rim (carved wood and vine green ramps) | Vine green |
-| `ember_shrine.png` | Basalt (Spec 43) | A **flame** inside a bronze ring (dwarven bronze, ember ramps 3–5 for the flame) | Ember ramps 2–3 (deep red-orange) |
+| `ember_shrine.png` | Basalt (Spec 42) | A **flame** inside a bronze ring (dwarven bronze, ember ramps 3–5 for the flame) | Ember ramps 2–3 (deep red-orange) |
 | `grave_shrine.png` | Deepslate grey | A **closed eye** with a teardrop, in a pale stone ring (holy stone 2–4, crypt teal 3 for the tear: no glow) | Linen ramps 2–3 (faded) |
 
-Same rules as Spec 30: 1 px = 1 texel, the disc's outer corners transparent, lit from the top-left. **No cursed versions** this time.
+Same rules as Spec 14: 1 px = 1 texel, the disc's outer corners transparent, lit from the top-left. **No cursed versions** this time.
 
 ## 6. How to build and save
 

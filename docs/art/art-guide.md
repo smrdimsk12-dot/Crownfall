@@ -46,7 +46,7 @@ Rule of thumb: **a T1 thing never uses T5 gold or T7 purple.** If a bandit has a
 
 ### 3.2 Colour ramps (shades of one colour)
 
-Each material is painted with a **ramp of 5 shades**: darkest shadow → shadow → base → light → highlight. New ramps get added here as new specs need them (deer: spec 6; copper, wood and flame: spec 7; Knightsteel, heraldic blue and cursed tarnish: spec 8; goblin: spec 9; holy stone: spec 14; moth: spec 16; Verdant Reach: specs 17–18; Pack 4: specs 20–31; Pack 5: specs 36–49; Pack 6: specs 50–64).
+Each material is painted with a **ramp of 5 shades**: darkest shadow → shadow → base → light → highlight. New ramps get added here as new specs need them (deer: spec 6; copper, wood and flame: spec 7; Knightsteel, heraldic blue and cursed tarnish: spec 8; goblin: spec 9; holy stone: spec 14; moth: spec 16; Verdant Reach: specs 17–18; Pack 4: specs 20–31; Pack 5: specs 36–49; Pack 6: specs 50–64; Pack 7: specs 65–79).
 
 | Ramp | 1 darkest | 2 shadow | 3 base | 4 light | 5 highlight |
 |---|---|---|---|---|---|
@@ -107,7 +107,7 @@ Each material is painted with a **ramp of 5 shades**: darkest shadow → shadow 
 | Distant blue (far hills, haze) | `#4A5A7E` | `#62749A` | `#8094B4` | `#A2B4CE` | `#C8D4E4` |
 | Frame wood (UI, dark walnut) | `#2A1A10` | `#44301E` | `#5E442C` | `#7A5C3C` | `#987852` |
 | Parchment (UI) | `#7A6440` | `#A88E62` | `#D2BC8E` | `#E8D8B0` | `#F6EDD2` |
-| Deep iron (T6, temporary) | `#14161E` | `#1E222C` | `#2A2E3A` | `#3E4454` | `#586072` |
+| Deep iron = Abyssal iron (T6) | `#14161E` | `#1E222C` | `#2A2E3A` | `#3E4454` | `#586072` |
 | Crypt teal (T6, glow) | `#14504A` | `#1E7A6E` | `#2EA894` | `#3FE0C5` | `#9AF2E2` |
 | Royal purple (T7, temporary) | `#2A1440` | `#40205E` | `#5A2E8A` | `#7A4AAE` | `#A07ACC` |
 | Crown gold (T7, temporary) | `#7A5A14` | `#A8801E` | `#D2A632` | `#F2C94C` | `#FAE49A` |
@@ -136,6 +136,17 @@ Each material is painted with a **ramp of 5 shades**: darkest shadow → shadow 
 | Goat horn | `#3E3428` | `#5E5040` | `#7E6E58` | `#A09078` | `#C4B69E` |
 | Auburn hair | `#3E1C10` | `#62301A` | `#8A4626` | `#AE6238` | `#CC8452` |
 | Soot | `#1E1C1C` | `#2E2A2A` | `#403A38` | `#58504C` | `#726864` |
+| Travel grey (cloak) | `#3A3A3C` | `#545456` | `#707072` | `#8E8E8E` | `#AEADAB` |
+| Tomb slate | `#262A30` | `#383E46` | `#4E5660` | `#68727C` | `#8A949E` |
+| Bone-brick (ivory stone) | `#6E6656` | `#948A74` | `#B8AE96` | `#D4CCB6` | `#ECE6D6` |
+| Storm violet | `#1E1C3A` | `#2E2C56` | `#444276` | `#5E5E96` | `#8484B8` |
+| Lightning (glow) | `#4A62C8` | `#6E8AE6` | `#9CB4F6` | `#C8DAFC` | `#F2F6FE` |
+| Storm hair (white-blue) | `#8C96A8` | `#AAB4C4` | `#C8D0DC` | `#E0E6EE` | `#F4F7FA` |
+| Harpy feather (storm blue) | `#1C2A44` | `#2A3E62` | `#3C5684` | `#5674A4` | `#7E98C2` |
+| Sky whale | `#3E5068` | `#566C88` | `#7088A6` | `#90A8C2` | `#B4C8DA` |
+| Sky marble | `#7A8CA2` | `#9EAEC2` | `#C2CEDC` | `#DEE6EE` | `#F2F6FA` |
+| Cloudstone | `#5C6676` | `#7A8494` | `#98A2B0` | `#B6BEC9` | `#D2D8E0` |
+| Abyssal cloth (dark teal) | `#0E2026` | `#163038` | `#20444E` | `#2E5C66` | `#427882` |
 
 Use all three skin ramps across the bandit textures so the bandits are a mixed crowd.
 

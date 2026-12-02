@@ -1,7 +1,7 @@
 # Spec: Deepforge Dwarves (friendly NPCs: smith and trader)
 
-> Asset #64. The **last free dwarves** of the Emberforge Highlands, the Deepforge clan, Brannoc's people (Spec 39, the Forgefather). Two friendly NPCs sharing **one model**: a **smith** who upgrades the player's gear, and a **trader** (a miner with a pack of ores). Short, wide, bearded, and the warmest people in a harsh land. Like the Pilgrim and Merchant (Spec 26), the challenge is **personality through idle poses**.
-> Read the Art guide first, and Spec 39 §1 for the story.
+> Asset #64. The **last free dwarves** of the Emberforge Highlands, the Deepforge clan, Brannoc's people (Spec 42, the Forgefather). Two friendly NPCs sharing **one model**: a **smith** who upgrades the player's gear, and a **trader** (a miner with a pack of ores). Short, wide, bearded, and the warmest people in a harsh land. Like the Pilgrim and Merchant (Spec 26), the challenge is **personality through idle poses**.
+> Read the Art guide first, and Spec 42 §1 for the story.
 
 ## 1. What it is
 
@@ -28,7 +28,7 @@ When Brannoc welded himself into Forgefather, the Deepforge clan lost their grea
 | **Smith** | A broad dwarf woman with **braided red-brown hair** and a **braided beard** (dwarves: always the beard, women too) tied with **bronze rings**, a thick **leather apron** with burn marks over a rolled-up shirt, heavy gloves, soot on her face. On her back on a strap, **Brannoc's hammer**: an old bronze forge hammer with a worn grip, too big for her. Tongs in one hand. |
 | **Trader** | An older dwarf man with a **grey beard to his belt**, tucked into his belt, a **miner's cap** with a little **candle lantern** on the front, a padded jacket, a **pickaxe** over his shoulder, and a big **pack of ore lumps** (copper, iron, gold-coloured, a glowing ember crystal) on his back. A **tin whistle** tucked in his beard. |
 
-**Colours:** Dwarf skin (Spec 39's ramp, used for both: the dwarves share it), hair: auburn (new) and hair grey, leather, linen, dwarven bronze, basalt, ember (only for the glowing ore pixel and the cap's candle flame: candle flame ramp).
+**Colours:** Dwarf skin (Spec 42's ramp, used for both: the dwarves share it), hair: auburn (new) and hair grey, leather, linen, dwarven bronze, basalt, ember (only for the glowing ore pixel and the cap's candle flame: candle flame ramp).
 
 ### New ramps
 

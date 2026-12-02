@@ -71,6 +71,21 @@ Specs for the art team (models, textures, animations). Start with the guide, the
 | [specs/oath-shrines.md](specs/oath-shrines.md) | **Asset 62.** Six Oath shrine trial builds and five shrine textures |
 | [specs/cliff-goat.md](specs/cliff-goat.md) | **Asset 63.** Cliff Goat: shaggy mountain goat, shearable fleece, leap animation |
 | [specs/deepforge-dwarf.md](specs/deepforge-dwarf.md) | **Asset 64.** Deepforge Dwarves: friendly smith and trader NPCs, one model |
+| [specs/ser-aldric.md](specs/ser-aldric.md) | **Asset 65.** Ser Aldric the Grey: the player's companion NPC, 13 animations |
+| [specs/hollow-king.md](specs/hollow-king.md) | **Asset 66.** The Hollow King, Act VI boss of the Necropolis: model, 13 animations, glow, death face patch |
+| [specs/hollow-necropolis.md](specs/hollow-necropolis.md) | **Asset 67.** The Hollow Necropolis: build plans for the descent, the hall of kings, the lantern bridge and the King's Crypt |
+| [specs/crypt-lantern.md](specs/crypt-lantern.md) | **Asset 68.** Crypt-lantern: a floating grave lantern with a spirit inside |
+| [specs/grave-hound.md](specs/grave-hound.md) | **Asset 69.** Grave Hound: a spectral war-dog in old armor (no bones) |
+| [specs/necropolis-blocks.md](specs/necropolis-blocks.md) | **Asset 70.** Necropolis blocks: 16 textures, bone-brick, tomb slate, crypt-light |
+| [specs/storm-paladin.md](specs/storm-paladin.md) | **Asset 71.** The Storm Paladin, Act VI boss of the Shattered Sky: model, 10 animations, glow, calm texture |
+| [specs/storm-citadel.md](specs/storm-citadel.md) | **Asset 72.** The Storm Citadel: build plans for floating islands, the aqueduct, the courtyard and the breaking spire top |
+| [specs/storm-elemental.md](specs/storm-elemental.md) | **Asset 73.** Storm Elemental: an angry thundercloud with rock fists |
+| [specs/sky-harpy.md](specs/sky-harpy.md) | **Asset 74.** Sky Harpy: a giant thieving storm-bird |
+| [specs/sky-whale.md](specs/sky-whale.md) | **Asset 75.** Sky Whale: a gentle giant with a garden on its back |
+| [specs/shattered-sky-blocks.md](specs/shattered-sky-blocks.md) | **Asset 76.** Shattered Sky blocks: 16 textures, sky marble, storm glass, cloudstone |
+| [specs/abyssal-armor.md](specs/abyssal-armor.md) | **Asset 77.** Abyssal Iron armor (T6): layered dark plate with teal underlights, 2 layers and 4 icons |
+| [specs/abyssal-weapons.md](specs/abyssal-weapons.md) | **Asset 78.** Abyssal Iron weapons (T6): 3D greatsword and poleaxe with glow, axe, dagger, crossbow, shield |
+| [specs/t6-trinkets.md](specs/t6-trinkets.md) | **Asset 79.** Eight T6 trinkets: four deep, four sky |
 | [templates/](templates/) | UV guide images for the armor layers and the shield (real size + labelled large) |
 
 Source files (`.bbmodel`) go in `art/blockbench/`, concept images in `art/concepts/<name>/`. Exported files go in `custom-mod/src/main/resources/assets/crownfall/` as listed in each spec.
