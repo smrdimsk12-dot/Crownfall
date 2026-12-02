@@ -18,7 +18,7 @@ case "$1" in
     sync_scripts; cp -r "$ROOT/pack/config/." config/
     rm -f mods/crownfall-*.jar; [ -n "${2:-}" ] && cp "$2" mods/
     sed -i 's/^level-name=.*/level-name=gate-test-world/' server.properties
-    rm -rf gate-test-world logs crash-reports; : > console.cmds
+    rm -rf gate-test-world logs crash-reports kubejs/exports; mkdir -p kubejs/exports; : > console.cmds
     nohup bash -c "tail -n0 -f console.cmds | bash run.sh nogui" > "$ROOT/tools/out/dev-server-stdout.log" 2>&1 &
     for _ in $(seq 450); do
       grep -q 'Done (' logs/latest.log 2>/dev/null && { echo "server up"; exit 0; }

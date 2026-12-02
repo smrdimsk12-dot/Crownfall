@@ -577,8 +577,6 @@ aether_redux:zyatrix,T5,crownfall:gate_4,dimension mod aether_redux
 alexscaves:hood_of_darkness,T2,crownfall:gate_1,armor stats
 alexscaves:sharpened_candy_cane,T8,crownfall:gate_7,melee stats
 alexsmobs:skelewag_sword,T5,crownfall:gate_4,melee stats
-alexsmobs:spawn_egg_komodo_dragon,T7,crownfall:gate_6,keyword dragon
-amendments:dragon_charge,T7,crownfall:gate_6,keyword dragon
 ancient_aether:aerogel_glass,T5,crownfall:gate_4,dimension mod ancient_aether
 ancient_aether:aerogel_glass_door,T5,crownfall:gate_4,dimension mod ancient_aether
 ancient_aether:aerogel_glass_pane,T5,crownfall:gate_4,dimension mod ancient_aether
@@ -824,14 +822,7 @@ ars_nouveau:battlemage_hood,T2,crownfall:gate_1,armor stats
 ars_nouveau:battlemage_leggings,T2,crownfall:gate_1,armor stats
 ars_nouveau:battlemage_robes,T2,crownfall:gate_1,armor stats
 ars_nouveau:enchanters_sword,T2,crownfall:gate_1,melee stats
-ars_nouveau:glyph_wither,T4,crownfall:gate_3,keyword wither
 ars_nouveau:spell_crossbow,T2,crownfall:gate_1,ranged default
-atmospheric:dragon_fruit,T7,crownfall:gate_6,keyword dragon
-atmospheric:dragon_fruit_crate,T7,crownfall:gate_6,keyword dragon
-atmospheric:dragon_roots,T7,crownfall:gate_6,keyword dragon
-atmospheric:ender_dragon_fruit,T7,crownfall:gate_6,keyword dragon
-atmospheric:golden_dragon_fruit,T7,crownfall:gate_6,keyword dragon
-atmospheric:golden_dragon_fruit_crate,T7,crownfall:gate_6,keyword dragon
 betterarcheology:diamond_brush,T3,crownfall:gate_2,keyword diamond
 betterarcheology:netherite_brush,T5,crownfall:gate_4,keyword netherite
 blue_skies:alchemist_trophy,T5,crownfall:gate_4,dimension mod blue_skies
@@ -1507,9 +1498,6 @@ born_in_chaos_v1:dark_metal_armor_leggings,T4,crownfall:gate_3,armor stats
 born_in_chaos_v1:dark_ritual_dagger,T2,crownfall:gate_1,melee stats
 born_in_chaos_v1:darkwarblade,T4,crownfall:gate_3,melee stats
 born_in_chaos_v1:diamond_termite_shard,T3,crownfall:gate_2,keyword diamond
-born_in_chaos_v1:elixirof_wither_resistance,T4,crownfall:gate_3,keyword wither
-born_in_chaos_v1:infected_deepslate_diamond_ore,T3,crownfall:gate_2,keyword diamond
-born_in_chaos_v1:infected_diamond_ore,T3,crownfall:gate_2,keyword diamond
 born_in_chaos_v1:intoxicating_dagger,T2,crownfall:gate_1,melee stats
 born_in_chaos_v1:nightmare_mantleofthe_night_boots,T2,crownfall:gate_1,armor stats
 born_in_chaos_v1:nightmare_mantleofthe_night_chestplate,T2,crownfall:gate_1,armor stats
@@ -1517,7 +1505,6 @@ born_in_chaos_v1:nightmare_mantleofthe_night_helmet,T2,crownfall:gate_1,armor st
 born_in_chaos_v1:nightmare_mantleofthe_night_leggings,T2,crownfall:gate_1,armor stats
 born_in_chaos_v1:soulbane,T6,crownfall:gate_5,melee stats
 born_in_chaos_v1:supreme_measure,T8,crownfall:gate_7,melee stats
-brewery:netherite_brewingstation,T5,crownfall:gate_4,keyword netherite
 brewinandchewin:withering_dross,T4,crownfall:gate_3,keyword wither
 cataclysm:abyss_eye,T5,crownfall:gate_4,boss item cataclysm
 cataclysm:abyssal_egg,T5,crownfall:gate_4,boss item cataclysm
@@ -1686,14 +1673,14 @@ cataclysm:music_disc_ancient_remnant,T6,crownfall:gate_5,boss item cataclysm
 cataclysm:music_disc_ender_guardian,T7,crownfall:gate_6,boss item cataclysm
 cataclysm:music_disc_ignis,T4,crownfall:gate_3,boss item cataclysm
 cataclysm:music_disc_maledictus,T6,crownfall:gate_5,boss item cataclysm
-cataclysm:music_disc_netherite_monstrosity,T5,crownfall:gate_4,keyword netherite
+cataclysm:music_disc_netherite_monstrosity,T4,crownfall:gate_3,boss item cataclysm
 cataclysm:music_disc_scylla,T4,crownfall:gate_3,boss item cataclysm
 cataclysm:music_disc_the_cataclysmfarer,T4,crownfall:gate_3,boss item cataclysm
 cataclysm:music_disc_the_harbinger,T6,crownfall:gate_5,boss item cataclysm
 cataclysm:music_disc_the_leviathan,T5,crownfall:gate_4,boss item cataclysm
 cataclysm:necklace_of_the_desert,T4,crownfall:gate_3,boss item cataclysm
-cataclysm:netherite_effigy,T5,crownfall:gate_4,keyword netherite
-cataclysm:netherite_ministrosity_bucket,T5,crownfall:gate_4,keyword netherite
+cataclysm:netherite_effigy,T4,crownfall:gate_3,boss item cataclysm
+cataclysm:netherite_ministrosity_bucket,T4,crownfall:gate_3,boss item cataclysm
 cataclysm:obsidian_brick_slab,T4,crownfall:gate_3,boss item cataclysm
 cataclysm:obsidian_brick_stairs,T4,crownfall:gate_3,boss item cataclysm
 cataclysm:obsidian_brick_wall,T4,crownfall:gate_3,boss item cataclysm
@@ -1775,11 +1762,6 @@ celestisynth:lunar_stone_leggings,T2,crownfall:gate_1,armor stats
 celestisynth:solaris,T2,crownfall:gate_1,melee stats
 celestisynth:supernal_netherite_ingot,T5,crownfall:gate_4,keyword netherite
 constructionwand:diamond_wand,T3,crownfall:gate_2,keyword diamond
-crittersandcompanions:diamond_dragonfly_armor,T3,crownfall:gate_2,keyword diamond
-crittersandcompanions:dragonfly_wing,T7,crownfall:gate_6,keyword dragon
-crittersandcompanions:gold_dragonfly_armor,T7,crownfall:gate_6,keyword dragon
-crittersandcompanions:iron_dragonfly_armor,T7,crownfall:gate_6,keyword dragon
-crittersandcompanions:netherite_dragonfly_armor,T5,crownfall:gate_4,keyword netherite
 darkerdepths:stiletto,T2,crownfall:gate_1,melee stats
 deep_aether:aercloud_necklace,T5,crownfall:gate_4,dimension mod deep_aether
 deep_aether:aerglow_blossom,T5,crownfall:gate_4,dimension mod deep_aether
@@ -2224,7 +2206,7 @@ deeperdarker:polished_sculk_stone_slab,T6,crownfall:gate_5,dimension mod deeperd
 deeperdarker:polished_sculk_stone_stairs,T6,crownfall:gate_5,dimension mod deeperdarker
 deeperdarker:polished_sculk_stone_wall,T6,crownfall:gate_5,dimension mod deeperdarker
 deeperdarker:reinforced_echo_shard,T6,crownfall:gate_5,dimension mod deeperdarker
-deeperdarker:resonarium,T6,crownfall:gate_5,keyword (^
+deeperdarker:resonarium,T6,crownfall:gate_5,dimension mod deeperdarker
 deeperdarker:resonarium_axe,T6,crownfall:gate_5,keyword (^
 deeperdarker:resonarium_boots,T6,crownfall:gate_5,keyword (^
 deeperdarker:resonarium_chestplate,T6,crownfall:gate_5,keyword (^
@@ -2293,14 +2275,6 @@ deeperdarker:warden_pickaxe,T6,crownfall:gate_5,keyword (^
 deeperdarker:warden_shovel,T6,crownfall:gate_5,keyword (^
 deeperdarker:warden_sword,T6,crownfall:gate_5,keyword (^
 deeperdarker:warden_upgrade_smithing_template,T6,crownfall:gate_5,keyword (^
-dramaticdoors:short_netherite_door,T5,crownfall:gate_4,keyword netherite
-dramaticdoors:tall_netherite_door,T5,crownfall:gate_4,keyword netherite
-dungeonnowloading:chaos_spawner_broken_diamond_edge,T3,crownfall:gate_2,keyword diamond
-dungeonnowloading:chaos_spawner_broken_diamond_vertex,T3,crownfall:gate_2,keyword diamond
-dungeonnowloading:chaos_spawner_diamond_edge,T3,crownfall:gate_2,keyword diamond
-dungeonnowloading:chaos_spawner_diamond_vertex,T3,crownfall:gate_2,keyword diamond
-dungeonnowloading:diamond_stone_notch,T3,crownfall:gate_2,keyword diamond
-dungeonnowloading:netherite_stone_notch,T5,crownfall:gate_4,keyword netherite
 dungeonnowloading:spawner_boots,T2,crownfall:gate_1,armor stats
 dungeonnowloading:spawner_chestplate,T2,crownfall:gate_1,armor stats
 dungeonnowloading:spawner_helmet,T2,crownfall:gate_1,armor stats
@@ -2319,15 +2293,15 @@ ends_delight:chorus_fruit_popsicle,T7,crownfall:gate_6,dimension mod ends_deligh
 ends_delight:chorus_fruit_wine,T7,crownfall:gate_6,dimension mod ends_delight
 ends_delight:chorus_sauce,T7,crownfall:gate_6,dimension mod ends_delight
 ends_delight:chorus_succulent,T7,crownfall:gate_6,dimension mod ends_delight
-ends_delight:dragon_breath_and_chorus_soup,T7,crownfall:gate_6,keyword dragon
-ends_delight:dragon_breath_soda,T7,crownfall:gate_6,keyword dragon
+ends_delight:dragon_breath_and_chorus_soup,T7,crownfall:gate_6,dimension mod ends_delight
+ends_delight:dragon_breath_soda,T7,crownfall:gate_6,dimension mod ends_delight
 ends_delight:dragon_egg_shell_knife,T7,crownfall:gate_6,keyword dragon
-ends_delight:dragon_leg,T7,crownfall:gate_6,keyword dragon
-ends_delight:dragon_leg_with_sauce,T7,crownfall:gate_6,keyword dragon
+ends_delight:dragon_leg,T7,crownfall:gate_6,dimension mod ends_delight
+ends_delight:dragon_leg_with_sauce,T7,crownfall:gate_6,dimension mod ends_delight
 ends_delight:dragon_leg_with_sauce_block,T7,crownfall:gate_6,keyword dragon
-ends_delight:dragon_meat_stew,T7,crownfall:gate_6,keyword dragon
+ends_delight:dragon_meat_stew,T7,crownfall:gate_6,dimension mod ends_delight
 ends_delight:dragon_meat_stew_block,T7,crownfall:gate_6,keyword dragon
-ends_delight:dragon_tooth,T7,crownfall:gate_6,keyword dragon
+ends_delight:dragon_tooth,T7,crownfall:gate_6,dimension mod ends_delight
 ends_delight:dragon_tooth_knife,T7,crownfall:gate_6,keyword dragon
 ends_delight:dried_chorus_flower,T7,crownfall:gate_6,dimension mod ends_delight
 ends_delight:dried_endermite_meat,T7,crownfall:gate_6,dimension mod ends_delight
@@ -2342,20 +2316,20 @@ ends_delight:ender_pearl_grain,T7,crownfall:gate_6,dimension mod ends_delight
 ends_delight:ender_sausage,T7,crownfall:gate_6,dimension mod ends_delight
 ends_delight:enderman_gristle,T7,crownfall:gate_6,dimension mod ends_delight
 ends_delight:enderman_gristle_stew,T7,crownfall:gate_6,dimension mod ends_delight
-ends_delight:fried_dragon_egg,T7,crownfall:gate_6,keyword dragon
+ends_delight:fried_dragon_egg,T7,crownfall:gate_6,dimension mod ends_delight
 ends_delight:grilled_shulker,T7,crownfall:gate_6,dimension mod ends_delight
 ends_delight:grilled_shulker_block,T7,crownfall:gate_6,dimension mod ends_delight
-ends_delight:half_dragon_egg_shell,T7,crownfall:gate_6,keyword dragon
-ends_delight:liquid_dragon_egg,T7,crownfall:gate_6,keyword dragon
-ends_delight:non_hatchable_dragon_egg,T7,crownfall:gate_6,keyword dragon
+ends_delight:half_dragon_egg_shell,T7,crownfall:gate_6,dimension mod ends_delight
+ends_delight:liquid_dragon_egg,T7,crownfall:gate_6,dimension mod ends_delight
+ends_delight:non_hatchable_dragon_egg,T7,crownfall:gate_6,dimension mod ends_delight
 ends_delight:purpur_knife,T7,crownfall:gate_6,dimension mod ends_delight
-ends_delight:raw_dragon_meat,T7,crownfall:gate_6,keyword dragon
-ends_delight:raw_dragon_meat_cuts,T7,crownfall:gate_6,keyword dragon
+ends_delight:raw_dragon_meat,T7,crownfall:gate_6,dimension mod ends_delight
+ends_delight:raw_dragon_meat_cuts,T7,crownfall:gate_6,dimension mod ends_delight
 ends_delight:raw_ender_mite_meat,T7,crownfall:gate_6,dimension mod ends_delight
 ends_delight:raw_ender_sausage,T7,crownfall:gate_6,dimension mod ends_delight
-ends_delight:roasted_dragon_meat,T7,crownfall:gate_6,keyword dragon
-ends_delight:roasted_dragon_meat_cuts,T7,crownfall:gate_6,keyword dragon
-ends_delight:roasted_dragon_steak,T7,crownfall:gate_6,keyword dragon
+ends_delight:roasted_dragon_meat,T7,crownfall:gate_6,dimension mod ends_delight
+ends_delight:roasted_dragon_meat_cuts,T7,crownfall:gate_6,dimension mod ends_delight
+ends_delight:roasted_dragon_steak,T7,crownfall:gate_6,dimension mod ends_delight
 ends_delight:roasted_shulker_meat,T7,crownfall:gate_6,dimension mod ends_delight
 ends_delight:roasted_shulker_meat_slice,T7,crownfall:gate_6,dimension mod ends_delight
 ends_delight:shulker_meat,T7,crownfall:gate_6,dimension mod ends_delight
@@ -2363,8 +2337,8 @@ ends_delight:shulker_meat_slice,T7,crownfall:gate_6,dimension mod ends_delight
 ends_delight:shulker_omelette,T7,crownfall:gate_6,dimension mod ends_delight
 ends_delight:shulker_omelette_mixture,T7,crownfall:gate_6,dimension mod ends_delight
 ends_delight:shulker_soup,T7,crownfall:gate_6,dimension mod ends_delight
-ends_delight:smoked_dragon_leg,T7,crownfall:gate_6,keyword dragon
-ends_delight:steamed_dragon_egg,T7,crownfall:gate_6,keyword dragon
+ends_delight:smoked_dragon_leg,T7,crownfall:gate_6,dimension mod ends_delight
+ends_delight:steamed_dragon_egg,T7,crownfall:gate_6,dimension mod ends_delight
 ends_delight:steamed_dragon_egg_block,T7,crownfall:gate_6,keyword dragon
 ends_delight:stir_fried_shulker_meat,T7,crownfall:gate_6,dimension mod ends_delight
 ends_delight:stuffed_rice_cake,T7,crownfall:gate_6,dimension mod ends_delight
@@ -2389,44 +2363,8 @@ enigmaticlegacy:the_infinitum,T8,crownfall:gate_7,melee stats
 enigmaticlegacy:the_judgement,T8,crownfall:gate_7,melee stats
 enigmaticlegacy:the_twist,T5,crownfall:gate_4,melee stats
 enigmaticlegacy:withered_tome,T4,crownfall:gate_3,keyword wither
-fantasyfurniture:bone/wither/bed_double,T4,crownfall:gate_3,keyword wither
-fantasyfurniture:bone/wither/bed_single,T4,crownfall:gate_3,keyword wither
-fantasyfurniture:bone/wither/bench,T4,crownfall:gate_3,keyword wither
-fantasyfurniture:bone/wither/bookshelf,T4,crownfall:gate_3,keyword wither
-fantasyfurniture:bone/wither/carpet,T4,crownfall:gate_3,keyword wither
-fantasyfurniture:bone/wither/chair,T4,crownfall:gate_3,keyword wither
-fantasyfurniture:bone/wither/chandelier,T4,crownfall:gate_3,keyword wither
-fantasyfurniture:bone/wither/chest,T4,crownfall:gate_3,keyword wither
-fantasyfurniture:bone/wither/counter,T4,crownfall:gate_3,keyword wither
-fantasyfurniture:bone/wither/desk_left,T4,crownfall:gate_3,keyword wither
-fantasyfurniture:bone/wither/desk_right,T4,crownfall:gate_3,keyword wither
-fantasyfurniture:bone/wither/door_double,T4,crownfall:gate_3,keyword wither
-fantasyfurniture:bone/wither/door_single,T4,crownfall:gate_3,keyword wither
-fantasyfurniture:bone/wither/drawer,T4,crownfall:gate_3,keyword wither
-fantasyfurniture:bone/wither/dresser,T4,crownfall:gate_3,keyword wither
-fantasyfurniture:bone/wither/floor_light,T4,crownfall:gate_3,keyword wither
-fantasyfurniture:bone/wither/lockbox,T4,crownfall:gate_3,keyword wither
-fantasyfurniture:bone/wither/oven,T4,crownfall:gate_3,keyword wither
-fantasyfurniture:bone/wither/painting_small,T4,crownfall:gate_3,keyword wither
-fantasyfurniture:bone/wither/painting_wide,T4,crownfall:gate_3,keyword wither
-fantasyfurniture:bone/wither/shelf,T4,crownfall:gate_3,keyword wither
-fantasyfurniture:bone/wither/skull,T4,crownfall:gate_3,keyword wither
-fantasyfurniture:bone/wither/sofa,T4,crownfall:gate_3,keyword wither
-fantasyfurniture:bone/wither/stool,T4,crownfall:gate_3,keyword wither
-fantasyfurniture:bone/wither/table_large,T4,crownfall:gate_3,keyword wither
-fantasyfurniture:bone/wither/table_small,T4,crownfall:gate_3,keyword wither
-fantasyfurniture:bone/wither/table_wide,T4,crownfall:gate_3,keyword wither
-fantasyfurniture:bone/wither/wall_light,T4,crownfall:gate_3,keyword wither
-fantasyfurniture:bone/wither/wardrobe_bottom,T4,crownfall:gate_3,keyword wither
-fantasyfurniture:bone/wither/wardrobe_top,T4,crownfall:gate_3,keyword wither
-fantasyfurniture:bone/wither/wool,T4,crownfall:gate_3,keyword wither
-fantasyfurniture:decorations/bone_wither_chalices,T4,crownfall:gate_3,keyword wither
-fantasyfurniture:decorations/bone_wither_pile,T4,crownfall:gate_3,keyword wither
-fantasyfurniture:decorations/bone_wither_skull_blossoms,T4,crownfall:gate_3,keyword wither
 farmersdelight:diamond_knife,T3,crownfall:gate_2,keyword diamond
 farmersdelight:netherite_knife,T5,crownfall:gate_4,keyword netherite
-forbidden_arcanus:aquatic_dragon_scale,T7,crownfall:gate_6,keyword dragon
-forbidden_arcanus:arcane_dragon_egg,T7,crownfall:gate_6,keyword dragon
 forbidden_arcanus:diamond_blacksmith_gavel,T3,crownfall:gate_2,keyword diamond
 forbidden_arcanus:draco_arcanus_axe,T4,crownfall:gate_3,melee stats
 forbidden_arcanus:draco_arcanus_boots,T8,crownfall:gate_7,armor stats
@@ -2437,59 +2375,17 @@ forbidden_arcanus:draco_arcanus_leggings,T8,crownfall:gate_7,armor stats
 forbidden_arcanus:draco_arcanus_pickaxe,T3,crownfall:gate_2,melee stats
 forbidden_arcanus:draco_arcanus_shovel,T2,crownfall:gate_1,melee stats
 forbidden_arcanus:draco_arcanus_sword,T6,crownfall:gate_5,melee stats
-forbidden_arcanus:dragon_scale,T7,crownfall:gate_6,keyword dragon
-forbidden_arcanus:golden_dragon_scale,T7,crownfall:gate_6,keyword dragon
 forbidden_arcanus:mystical_dagger,T3,crownfall:gate_2,melee stats
 forbidden_arcanus:netherite_blacksmith_gavel,T5,crownfall:gate_4,keyword netherite
 forbidden_arcanus:reinforced_deorum_sword,T2,crownfall:gate_1,melee stats
-forbidden_arcanus:silver_dragon_scale,T7,crownfall:gate_6,keyword dragon
 forbidden_arcanus:tyr_boots,T8,crownfall:gate_7,armor stats
 forbidden_arcanus:tyr_chestplate,T8,crownfall:gate_7,armor stats
 forbidden_arcanus:tyr_helmet,T8,crownfall:gate_7,armor stats
 forbidden_arcanus:tyr_leggings,T8,crownfall:gate_7,armor stats
-graveyard:backstabbed_full_wither_skeleton,T4,crownfall:gate_3,keyword wither
-graveyard:hanged_full_wither_skeleton,T4,crownfall:gate_3,keyword wither
-graveyard:hanged_wither_skeleton,T4,crownfall:gate_3,keyword wither
-graveyard:laterally_lying_wither_skeleton,T4,crownfall:gate_3,keyword wither
-graveyard:leaning_wither_skeleton,T4,crownfall:gate_3,keyword wither
-graveyard:lying_full_wither_skeleton,T4,crownfall:gate_3,keyword wither
-graveyard:lying_wither_skeleton,T4,crownfall:gate_3,keyword wither
-graveyard:seated_full_wither_skeleton,T4,crownfall:gate_3,keyword wither
-graveyard:shot_full_wither_skeleton,T4,crownfall:gate_3,keyword wither
-graveyard:sideways_full_wither_skeleton,T4,crownfall:gate_3,keyword wither
-graveyard:small_wither_skeleton_remains,T4,crownfall:gate_3,keyword wither
-graveyard:sword_in_wither_skeleton,T4,crownfall:gate_3,keyword wither
-graveyard:wither_bone_remains,T4,crownfall:gate_3,keyword wither
-graveyard:wither_skeleton_hand,T4,crownfall:gate_3,keyword wither
-graveyard:wither_skeleton_skull_with_axe,T4,crownfall:gate_3,keyword wither
-graveyard:wither_skull_on_pike,T4,crownfall:gate_3,keyword wither
-graveyard:wither_skull_pile,T4,crownfall:gate_3,keyword wither
-graveyard:wither_skull_with_rib_cage,T4,crownfall:gate_3,keyword wither
-graveyard:wither_torso_pile,T4,crownfall:gate_3,keyword wither
-grimoireofgaia:box_diamond,T3,crownfall:gate_2,keyword diamond
 grimoireofgaia:diamond_shard,T3,crownfall:gate_2,keyword diamond
-grimoireofgaia:experience_diamond,T3,crownfall:gate_2,keyword diamond
 grimoireofgaia:fan_fire,T2,crownfall:gate_1,melee stats
 grimoireofgaia:minotaur_hammer,T2,crownfall:gate_1,melee stats
 grimoireofgaia:weapon_book_wither,T4,crownfall:gate_3,keyword wither
-grimoireofgaia:withered_brain,T4,crownfall:gate_3,keyword wither
-handcrafted:wither_skeleton_trophy,T4,crownfall:gate_3,keyword wither
-icarus:black_dragon_wings,T7,crownfall:gate_6,keyword dragon
-icarus:blue_dragon_wings,T7,crownfall:gate_6,keyword dragon
-icarus:brown_dragon_wings,T7,crownfall:gate_6,keyword dragon
-icarus:cyan_dragon_wings,T7,crownfall:gate_6,keyword dragon
-icarus:gray_dragon_wings,T7,crownfall:gate_6,keyword dragon
-icarus:green_dragon_wings,T7,crownfall:gate_6,keyword dragon
-icarus:light_blue_dragon_wings,T7,crownfall:gate_6,keyword dragon
-icarus:light_gray_dragon_wings,T7,crownfall:gate_6,keyword dragon
-icarus:lime_dragon_wings,T7,crownfall:gate_6,keyword dragon
-icarus:magenta_dragon_wings,T7,crownfall:gate_6,keyword dragon
-icarus:orange_dragon_wings,T7,crownfall:gate_6,keyword dragon
-icarus:pink_dragon_wings,T7,crownfall:gate_6,keyword dragon
-icarus:purple_dragon_wings,T7,crownfall:gate_6,keyword dragon
-icarus:red_dragon_wings,T7,crownfall:gate_6,keyword dragon
-icarus:white_dragon_wings,T7,crownfall:gate_6,keyword dragon
-icarus:yellow_dragon_wings,T7,crownfall:gate_6,keyword dragon
 illager_additions:katana,T2,crownfall:gate_1,melee stats
 illager_additions:master_katana,T4,crownfall:gate_3,melee stats
 illagerinvasion:platinum_infused_hatchet,T3,crownfall:gate_2,melee stats
@@ -2501,8 +2397,6 @@ immersive_armors:wither_boots,T4,crownfall:gate_3,keyword wither
 immersive_armors:wither_chestplate,T4,crownfall:gate_3,keyword wither
 immersive_armors:wither_helmet,T4,crownfall:gate_3,keyword wither
 immersive_armors:wither_leggings,T4,crownfall:gate_3,keyword wither
-ironfurnaces:diamond_furnace,T3,crownfall:gate_2,keyword diamond
-ironfurnaces:netherite_furnace,T5,crownfall:gate_4,keyword netherite
 ironfurnaces:upgrade_diamond,T3,crownfall:gate_2,keyword diamond
 ironfurnaces:upgrade_netherite,T5,crownfall:gate_4,keyword netherite
 irons_spellbooks:amethyst_rapier,T5,crownfall:gate_4,melee stats
@@ -2522,9 +2416,6 @@ irons_spellbooks:cultist_chestplate,T2,crownfall:gate_1,armor stats
 irons_spellbooks:cultist_helmet,T2,crownfall:gate_1,armor stats
 irons_spellbooks:cultist_leggings,T2,crownfall:gate_1,armor stats
 irons_spellbooks:decrepit_scythe,T3,crownfall:gate_2,melee stats
-irons_spellbooks:diamond_spell_book,T3,crownfall:gate_2,keyword diamond
-irons_spellbooks:dragonskin,T7,crownfall:gate_6,keyword dragon
-irons_spellbooks:dragonskin_spell_book,T7,crownfall:gate_6,keyword dragon
 irons_spellbooks:electromancer_boots,T2,crownfall:gate_1,armor stats
 irons_spellbooks:electromancer_chestplate,T2,crownfall:gate_1,armor stats
 irons_spellbooks:electromancer_helmet,T2,crownfall:gate_1,armor stats
@@ -2538,7 +2429,6 @@ irons_spellbooks:netherite_mage_boots,T5,crownfall:gate_4,keyword netherite
 irons_spellbooks:netherite_mage_chestplate,T5,crownfall:gate_4,keyword netherite
 irons_spellbooks:netherite_mage_helmet,T5,crownfall:gate_4,keyword netherite
 irons_spellbooks:netherite_mage_leggings,T5,crownfall:gate_4,keyword netherite
-irons_spellbooks:netherite_spell_book,T5,crownfall:gate_4,keyword netherite
 irons_spellbooks:plagued_boots,T2,crownfall:gate_1,armor stats
 irons_spellbooks:plagued_chestplate,T2,crownfall:gate_1,armor stats
 irons_spellbooks:plagued_helmet,T2,crownfall:gate_1,armor stats
@@ -2713,27 +2603,8 @@ knightquest:zombie_boots,T2,crownfall:gate_1,armor stats
 knightquest:zombie_chestplate,T2,crownfall:gate_1,armor stats
 knightquest:zombie_helmet,T2,crownfall:gate_1,armor stats
 knightquest:zombie_leggings,T2,crownfall:gate_1,armor stats
-libraryferret:diamond_coins_jtl,T3,crownfall:gate_2,keyword diamond
 libraryferret:fake_diamond_block,T3,crownfall:gate_2,keyword diamond
 libraryferret:fake_netherite_block,T5,crownfall:gate_4,keyword netherite
-libraryferret:netherite_coins_jtl,T5,crownfall:gate_4,keyword netherite
-libraryferret:unbreakable_diamond_beacon,T3,crownfall:gate_2,keyword diamond
-libraryferret:unbreakable_netherite_beacon,T5,crownfall:gate_4,keyword netherite
-lightmanscurrency:coin_chocolate_diamond,T3,crownfall:gate_2,keyword diamond
-lightmanscurrency:coin_chocolate_netherite,T5,crownfall:gate_4,keyword netherite
-lightmanscurrency:coin_diamond,T3,crownfall:gate_2,keyword diamond
-lightmanscurrency:coin_netherite,T5,crownfall:gate_4,keyword netherite
-lightmanscurrency:coinblock_chocolate_diamond,T3,crownfall:gate_2,keyword diamond
-lightmanscurrency:coinblock_chocolate_netherite,T5,crownfall:gate_4,keyword netherite
-lightmanscurrency:coinblock_diamond,T3,crownfall:gate_2,keyword diamond
-lightmanscurrency:coinblock_netherite,T5,crownfall:gate_4,keyword netherite
-lightmanscurrency:coinpile_chocolate_diamond,T3,crownfall:gate_2,keyword diamond
-lightmanscurrency:coinpile_chocolate_netherite,T5,crownfall:gate_4,keyword netherite
-lightmanscurrency:coinpile_diamond,T3,crownfall:gate_2,keyword diamond
-lightmanscurrency:coinpile_netherite,T5,crownfall:gate_4,keyword netherite
-lightmanscurrency:wallet_diamond,T3,crownfall:gate_2,keyword diamond
-lightmanscurrency:wallet_ender_dragon,T7,crownfall:gate_6,keyword dragon
-lightmanscurrency:wallet_netherite,T5,crownfall:gate_4,keyword netherite
 lost_aether_content:agility_boots,T5,crownfall:gate_4,dimension mod lost_aether_content
 lost_aether_content:boss_doorway_gale_stone,T5,crownfall:gate_4,dimension mod lost_aether_content
 lost_aether_content:boss_doorway_light_gale_stone,T5,crownfall:gate_4,dimension mod lost_aether_content
@@ -2776,35 +2647,24 @@ lost_aether_content:treasure_doorway_light_gale_stone,T5,crownfall:gate_4,dimens
 lost_aether_content:zanite_shield,T5,crownfall:gate_4,dimension mod lost_aether_content
 magistuarmory:diamond_ahlspiess,T3,crownfall:gate_2,keyword diamond
 magistuarmory:diamond_bastardsword,T3,crownfall:gate_2,keyword diamond
-magistuarmory:diamond_buckler,T3,crownfall:gate_2,keyword diamond
 magistuarmory:diamond_chainmorgenstern,T3,crownfall:gate_2,keyword diamond
 magistuarmory:diamond_chivalrylance,T3,crownfall:gate_2,keyword diamond
 magistuarmory:diamond_claymore,T3,crownfall:gate_2,keyword diamond
 magistuarmory:diamond_concavehalberd,T3,crownfall:gate_2,keyword diamond
-magistuarmory:diamond_ellipticalshield,T3,crownfall:gate_2,keyword diamond
 magistuarmory:diamond_estoc,T3,crownfall:gate_2,keyword diamond
 magistuarmory:diamond_flamebladedsword,T3,crownfall:gate_2,keyword diamond
 magistuarmory:diamond_guisarme,T3,crownfall:gate_2,keyword diamond
-magistuarmory:diamond_heatershield,T3,crownfall:gate_2,keyword diamond
 magistuarmory:diamond_heavymace,T3,crownfall:gate_2,keyword diamond
 magistuarmory:diamond_heavywarhammer,T3,crownfall:gate_2,keyword diamond
 magistuarmory:diamond_katzbalger,T3,crownfall:gate_2,keyword diamond
-magistuarmory:diamond_kiteshield,T3,crownfall:gate_2,keyword diamond
 magistuarmory:diamond_lochaberaxe,T3,crownfall:gate_2,keyword diamond
 magistuarmory:diamond_lucernhammer,T3,crownfall:gate_2,keyword diamond
 magistuarmory:diamond_morgenstern,T3,crownfall:gate_2,keyword diamond
-magistuarmory:diamond_pavese,T3,crownfall:gate_2,keyword diamond
 magistuarmory:diamond_pike,T3,crownfall:gate_2,keyword diamond
 magistuarmory:diamond_ranseur,T3,crownfall:gate_2,keyword diamond
-magistuarmory:diamond_rondache,T3,crownfall:gate_2,keyword diamond
-magistuarmory:diamond_roundshield,T3,crownfall:gate_2,keyword diamond
 magistuarmory:diamond_shortsword,T3,crownfall:gate_2,keyword diamond
 magistuarmory:diamond_stylet,T3,crownfall:gate_2,keyword diamond
-magistuarmory:diamond_target,T3,crownfall:gate_2,keyword diamond
-magistuarmory:diamond_tartsche,T3,crownfall:gate_2,keyword diamond
 magistuarmory:diamond_zweihander,T3,crownfall:gate_2,keyword diamond
-magistuarmory:dragon_decoration,T7,crownfall:gate_6,keyword dragon
-magistuarmory:dragon_pattern,T7,crownfall:gate_6,keyword dragon
 magistuarmory:heavy_crossbow,T2,crownfall:gate_1,ranged default
 magistuarmory:jousting_boots,T2,crownfall:gate_1,armor stats
 magistuarmory:jousting_chestplate,T2,crownfall:gate_1,armor stats
@@ -2815,50 +2675,26 @@ magistuarmory:maximilian_helmet,T3,crownfall:gate_2,armor stats
 magistuarmory:maximilian_leggings,T3,crownfall:gate_2,armor stats
 magistuarmory:netherite_ahlspiess,T5,crownfall:gate_4,keyword netherite
 magistuarmory:netherite_bastardsword,T5,crownfall:gate_4,keyword netherite
-magistuarmory:netherite_buckler,T5,crownfall:gate_4,keyword netherite
 magistuarmory:netherite_chainmorgenstern,T5,crownfall:gate_4,keyword netherite
 magistuarmory:netherite_chivalrylance,T5,crownfall:gate_4,keyword netherite
 magistuarmory:netherite_claymore,T5,crownfall:gate_4,keyword netherite
 magistuarmory:netherite_concavehalberd,T5,crownfall:gate_4,keyword netherite
-magistuarmory:netherite_ellipticalshield,T5,crownfall:gate_4,keyword netherite
 magistuarmory:netherite_estoc,T5,crownfall:gate_4,keyword netherite
 magistuarmory:netherite_flamebladedsword,T5,crownfall:gate_4,keyword netherite
 magistuarmory:netherite_guisarme,T5,crownfall:gate_4,keyword netherite
-magistuarmory:netherite_heatershield,T5,crownfall:gate_4,keyword netherite
 magistuarmory:netherite_heavymace,T5,crownfall:gate_4,keyword netherite
 magistuarmory:netherite_heavywarhammer,T5,crownfall:gate_4,keyword netherite
 magistuarmory:netherite_katzbalger,T5,crownfall:gate_4,keyword netherite
-magistuarmory:netherite_kiteshield,T5,crownfall:gate_4,keyword netherite
 magistuarmory:netherite_lochaberaxe,T5,crownfall:gate_4,keyword netherite
 magistuarmory:netherite_lucernhammer,T5,crownfall:gate_4,keyword netherite
 magistuarmory:netherite_morgenstern,T5,crownfall:gate_4,keyword netherite
-magistuarmory:netherite_pavese,T5,crownfall:gate_4,keyword netherite
 magistuarmory:netherite_pike,T5,crownfall:gate_4,keyword netherite
 magistuarmory:netherite_ranseur,T5,crownfall:gate_4,keyword netherite
-magistuarmory:netherite_rondache,T5,crownfall:gate_4,keyword netherite
-magistuarmory:netherite_roundshield,T5,crownfall:gate_4,keyword netherite
 magistuarmory:netherite_shortsword,T5,crownfall:gate_4,keyword netherite
 magistuarmory:netherite_stylet,T5,crownfall:gate_4,keyword netherite
-magistuarmory:netherite_target,T5,crownfall:gate_4,keyword netherite
-magistuarmory:netherite_tartsche,T5,crownfall:gate_4,keyword netherite
 magistuarmory:netherite_zweihander,T5,crownfall:gate_4,keyword netherite
 magistuarmory:stechhelm,T2,crownfall:gate_1,armor stats
-mcwpaths:andesite_diamond_paving,T3,crownfall:gate_2,keyword diamond
-mcwpaths:blackstone_diamond_paving,T3,crownfall:gate_2,keyword diamond
-mcwpaths:brick_diamond_paving,T3,crownfall:gate_2,keyword diamond
-mcwpaths:cobbled_deepslate_diamond_paving,T3,crownfall:gate_2,keyword diamond
-mcwpaths:cobblestone_diamond_paving,T3,crownfall:gate_2,keyword diamond
-mcwpaths:dark_prismarine_diamond_paving,T3,crownfall:gate_2,keyword diamond
-mcwpaths:deepslate_diamond_paving,T3,crownfall:gate_2,keyword diamond
-mcwpaths:diorite_diamond_paving,T3,crownfall:gate_2,keyword diamond
-mcwpaths:granite_diamond_paving,T3,crownfall:gate_2,keyword diamond
-mcwpaths:mossy_cobblestone_diamond_paving,T3,crownfall:gate_2,keyword diamond
-mcwpaths:mud_brick_diamond_paving,T3,crownfall:gate_2,keyword diamond
-mcwpaths:red_sandstone_diamond_paving,T3,crownfall:gate_2,keyword diamond
-mcwpaths:sandstone_diamond_paving,T3,crownfall:gate_2,keyword diamond
-meadow:alpine_diamond_ore,T3,crownfall:gate_2,keyword diamond
 meetyourfight:twilights_thorn,T4,crownfall:gate_3,melee stats
-minecolonies:assistanthammer_diamond,T3,crownfall:gate_2,keyword diamond
 minecolonies:pirate_boots,T2,crownfall:gate_1,armor stats
 minecolonies:pirate_cap,T2,crownfall:gate_1,armor stats
 minecolonies:pirate_chest,T2,crownfall:gate_1,armor stats
@@ -2869,11 +2705,9 @@ minecolonies:plate_armor_boots,T2,crownfall:gate_1,armor stats
 minecolonies:plate_armor_chest,T2,crownfall:gate_1,armor stats
 minecolonies:plate_armor_helmet,T2,crownfall:gate_1,armor stats
 minecolonies:plate_armor_legs,T2,crownfall:gate_1,armor stats
-minecolonies:sifter_mesh_diamond,T3,crownfall:gate_2,keyword diamond
 minecraft:ancient_debris,T4,crownfall:gate_3,exact
 minecraft:beacon,T4,crownfall:gate_3,exact
 minecraft:crossbow,T2,crownfall:gate_1,ranged default
-minecraft:deepslate_diamond_ore,T3,crownfall:gate_2,keyword diamond
 minecraft:diamond,T3,crownfall:gate_2,exact
 minecraft:diamond_axe,T3,crownfall:gate_2,keyword diamond
 minecraft:diamond_block,T3,crownfall:gate_2,exact
@@ -2883,7 +2717,6 @@ minecraft:diamond_helmet,T3,crownfall:gate_2,keyword diamond
 minecraft:diamond_hoe,T3,crownfall:gate_2,keyword diamond
 minecraft:diamond_horse_armor,T3,crownfall:gate_2,exact
 minecraft:diamond_leggings,T3,crownfall:gate_2,keyword diamond
-minecraft:diamond_ore,T3,crownfall:gate_2,keyword diamond
 minecraft:diamond_pickaxe,T3,crownfall:gate_2,keyword diamond
 minecraft:diamond_shovel,T3,crownfall:gate_2,keyword diamond
 minecraft:diamond_sword,T3,crownfall:gate_2,keyword diamond
@@ -2911,7 +2744,6 @@ minecraft:netherite_upgrade_smithing_template,T5,crownfall:gate_4,exact
 minecraft:recovery_compass,T6,crownfall:gate_5,exact
 minecraft:shulker_shell,T7,crownfall:gate_6,exact
 minecraft:totem_of_undying,T2,crownfall:gate_1,exact
-minecraft:wither_rose,T4,crownfall:gate_3,keyword wither
 minecraft:wither_skeleton_skull,T4,crownfall:gate_3,exact
 mythicupgrades:ametrine_boots,T2,crownfall:gate_1,armor stats
 mythicupgrades:ametrine_chestplate,T2,crownfall:gate_1,armor stats
@@ -2953,7 +2785,6 @@ mythicupgrades:topaz_chestplate,T2,crownfall:gate_1,armor stats
 mythicupgrades:topaz_helmet,T2,crownfall:gate_1,armor stats
 mythicupgrades:topaz_leggings,T2,crownfall:gate_1,armor stats
 mythicupgrades:topaz_sword,T2,crownfall:gate_1,melee stats
-naturalist:dragonfly,T7,crownfall:gate_6,keyword dragon
 netherdepthsupgrade:baked_blazefish_stew,T4,crownfall:gate_3,dimension mod netherdepthsupgrade
 netherdepthsupgrade:baked_glowdine_stew,T4,crownfall:gate_3,dimension mod netherdepthsupgrade
 netherdepthsupgrade:baked_lava_pufferfish_stew,T4,crownfall:gate_3,dimension mod netherdepthsupgrade
@@ -3026,8 +2857,8 @@ netherdepthsupgrade:warped_kelp_roll,T4,crownfall:gate_3,dimension mod netherdep
 netherdepthsupgrade:warped_kelp_roll_slice,T4,crownfall:gate_3,dimension mod netherdepthsupgrade
 netherdepthsupgrade:warped_seagrass,T4,crownfall:gate_3,dimension mod netherdepthsupgrade
 netherdepthsupgrade:wet_lava_sponge,T4,crownfall:gate_3,dimension mod netherdepthsupgrade
-netherdepthsupgrade:wither_bonefish,T4,crownfall:gate_3,keyword wither
-netherdepthsupgrade:wither_bonefish_bucket,T4,crownfall:gate_3,keyword wither
+netherdepthsupgrade:wither_bonefish,T4,crownfall:gate_3,dimension mod netherdepthsupgrade
+netherdepthsupgrade:wither_bonefish_bucket,T4,crownfall:gate_3,dimension mod netherdepthsupgrade
 nethers_exoticism:bone_column,T4,crownfall:gate_3,dimension mod nethers_exoticism
 nethers_exoticism:bouddha_s_hand,T4,crownfall:gate_3,dimension mod nethers_exoticism
 nethers_exoticism:bouddha_s_hand_block,T4,crownfall:gate_3,dimension mod nethers_exoticism
@@ -3049,7 +2880,7 @@ nethers_exoticism:jaboticaba_juice_bottle,T4,crownfall:gate_3,dimension mod neth
 nethers_exoticism:jaboticaba_juice_fire_resistance,T4,crownfall:gate_3,dimension mod nethers_exoticism
 nethers_exoticism:jaboticaba_juice_night_vision,T4,crownfall:gate_3,dimension mod nethers_exoticism
 nethers_exoticism:jaboticaba_juice_saturation,T4,crownfall:gate_3,dimension mod nethers_exoticism
-nethers_exoticism:jaboticaba_juice_wither_cure,T4,crownfall:gate_3,keyword wither
+nethers_exoticism:jaboticaba_juice_wither_cure,T4,crownfall:gate_3,dimension mod nethers_exoticism
 nethers_exoticism:jaboticaba_leaves,T4,crownfall:gate_3,dimension mod nethers_exoticism
 nethers_exoticism:jaboticaba_planks,T4,crownfall:gate_3,dimension mod nethers_exoticism
 nethers_exoticism:jaboticaba_sapling,T4,crownfall:gate_3,dimension mod nethers_exoticism
@@ -3148,14 +2979,7 @@ nethersdelight:strider_slice,T4,crownfall:gate_3,dimension mod nethersdelight
 nethersdelight:stuffed_hoglin,T4,crownfall:gate_3,dimension mod nethersdelight
 nethersdelight:warped_fungus_colony,T4,crownfall:gate_3,dimension mod nethersdelight
 nethersdelight:warped_moldy_meat,T4,crownfall:gate_3,dimension mod nethersdelight
-occultism:ritual_dummy/familiar_dragon,T7,crownfall:gate_6,keyword dragon
-occultism:ritual_dummy/possess_warden,T6,crownfall:gate_5,keyword (^
-occultism:spawn_egg/familiar_dragon,T7,crownfall:gate_6,keyword dragon
-occultism:spawn_egg/possessed_warden,T6,crownfall:gate_5,keyword (^
-occultism:spawn_egg/wild_hunt_wither_skeleton,T4,crownfall:gate_3,keyword wither
 quark:diamond_heart,T3,crownfall:gate_2,keyword diamond
-quark:dragon_scale,T7,crownfall:gate_6,keyword dragon
-rats:dragon_wing,T7,crownfall:gate_6,keyword dragon
 rats:feral_bagh_nakhs,T8,crownfall:gate_7,melee stats
 rats:ghost_pirat_cutlass,T8,crownfall:gate_7,melee stats
 rats:pirat_cutlass,T6,crownfall:gate_5,melee stats
@@ -3167,139 +2991,11 @@ rats:ratlantis_chestplate,T7,crownfall:gate_6,armor stats
 rats:ratlantis_helmet,T7,crownfall:gate_6,armor stats
 rats:ratlantis_leggings,T7,crownfall:gate_6,armor stats
 rats:ratlantis_sword,T4,crownfall:gate_3,melee stats
-rechiseled:diamond_block_chiseled,T3,crownfall:gate_2,keyword diamond
-rechiseled:diamond_block_chiseled_connecting,T3,crownfall:gate_2,keyword diamond
-rechiseled:diamond_block_chiseled_cubes,T3,crownfall:gate_2,keyword diamond
-rechiseled:diamond_block_chiseled_cubes_connecting,T3,crownfall:gate_2,keyword diamond
-rechiseled:diamond_block_chiseled_cubes_slab,T3,crownfall:gate_2,keyword diamond
-rechiseled:diamond_block_chiseled_cubes_slab_connecting,T3,crownfall:gate_2,keyword diamond
-rechiseled:diamond_block_chiseled_cubes_stairs,T3,crownfall:gate_2,keyword diamond
-rechiseled:diamond_block_chiseled_cubes_stairs_connecting,T3,crownfall:gate_2,keyword diamond
-rechiseled:diamond_block_chiseled_slab,T3,crownfall:gate_2,keyword diamond
-rechiseled:diamond_block_chiseled_slab_connecting,T3,crownfall:gate_2,keyword diamond
-rechiseled:diamond_block_chiseled_stairs,T3,crownfall:gate_2,keyword diamond
-rechiseled:diamond_block_chiseled_stairs_connecting,T3,crownfall:gate_2,keyword diamond
-rechiseled:diamond_block_connecting_connecting,T3,crownfall:gate_2,keyword diamond
-rechiseled:diamond_block_connecting_slab_connecting,T3,crownfall:gate_2,keyword diamond
-rechiseled:diamond_block_connecting_stairs_connecting,T3,crownfall:gate_2,keyword diamond
-rechiseled:diamond_block_diagonal_tiles,T3,crownfall:gate_2,keyword diamond
-rechiseled:diamond_block_diagonal_tiles_slab,T3,crownfall:gate_2,keyword diamond
-rechiseled:diamond_block_diagonal_tiles_stairs,T3,crownfall:gate_2,keyword diamond
-rechiseled:diamond_block_grid,T3,crownfall:gate_2,keyword diamond
-rechiseled:diamond_block_grid_connecting,T3,crownfall:gate_2,keyword diamond
-rechiseled:diamond_block_grid_slab,T3,crownfall:gate_2,keyword diamond
-rechiseled:diamond_block_grid_slab_connecting,T3,crownfall:gate_2,keyword diamond
-rechiseled:diamond_block_grid_stairs,T3,crownfall:gate_2,keyword diamond
-rechiseled:diamond_block_grid_stairs_connecting,T3,crownfall:gate_2,keyword diamond
-rechiseled:diamond_block_jewel_block,T3,crownfall:gate_2,keyword diamond
-rechiseled:diamond_block_jewel_block_connecting,T3,crownfall:gate_2,keyword diamond
-rechiseled:diamond_block_jewel_block_slab,T3,crownfall:gate_2,keyword diamond
-rechiseled:diamond_block_jewel_block_slab_connecting,T3,crownfall:gate_2,keyword diamond
-rechiseled:diamond_block_jewel_block_stairs,T3,crownfall:gate_2,keyword diamond
-rechiseled:diamond_block_jewel_block_stairs_connecting,T3,crownfall:gate_2,keyword diamond
-rechiseled:diamond_block_polished,T3,crownfall:gate_2,keyword diamond
-rechiseled:diamond_block_polished_connecting,T3,crownfall:gate_2,keyword diamond
-rechiseled:diamond_block_polished_slab,T3,crownfall:gate_2,keyword diamond
-rechiseled:diamond_block_polished_slab_connecting,T3,crownfall:gate_2,keyword diamond
-rechiseled:diamond_block_polished_stairs,T3,crownfall:gate_2,keyword diamond
-rechiseled:diamond_block_polished_stairs_connecting,T3,crownfall:gate_2,keyword diamond
-rechiseled:diamond_block_rhombuses,T3,crownfall:gate_2,keyword diamond
-rechiseled:diamond_block_rhombuses_connecting,T3,crownfall:gate_2,keyword diamond
-rechiseled:diamond_block_rhombuses_slab,T3,crownfall:gate_2,keyword diamond
-rechiseled:diamond_block_rhombuses_slab_connecting,T3,crownfall:gate_2,keyword diamond
-rechiseled:diamond_block_rhombuses_stairs,T3,crownfall:gate_2,keyword diamond
-rechiseled:diamond_block_rhombuses_stairs_connecting,T3,crownfall:gate_2,keyword diamond
-rechiseled:diamond_block_shiny,T3,crownfall:gate_2,keyword diamond
-rechiseled:diamond_block_shiny_bordered,T3,crownfall:gate_2,keyword diamond
-rechiseled:diamond_block_shiny_bordered_connecting,T3,crownfall:gate_2,keyword diamond
-rechiseled:diamond_block_shiny_bordered_slab,T3,crownfall:gate_2,keyword diamond
-rechiseled:diamond_block_shiny_bordered_slab_connecting,T3,crownfall:gate_2,keyword diamond
-rechiseled:diamond_block_shiny_bordered_stairs,T3,crownfall:gate_2,keyword diamond
-rechiseled:diamond_block_shiny_bordered_stairs_connecting,T3,crownfall:gate_2,keyword diamond
-rechiseled:diamond_block_shiny_slab,T3,crownfall:gate_2,keyword diamond
-rechiseled:diamond_block_shiny_stairs,T3,crownfall:gate_2,keyword diamond
-rechiseled:diamond_block_small_tiles,T3,crownfall:gate_2,keyword diamond
-rechiseled:diamond_block_small_tiles_connecting,T3,crownfall:gate_2,keyword diamond
-rechiseled:diamond_block_small_tiles_slab,T3,crownfall:gate_2,keyword diamond
-rechiseled:diamond_block_small_tiles_slab_connecting,T3,crownfall:gate_2,keyword diamond
-rechiseled:diamond_block_small_tiles_stairs,T3,crownfall:gate_2,keyword diamond
-rechiseled:diamond_block_small_tiles_stairs_connecting,T3,crownfall:gate_2,keyword diamond
-rechiseled:diamond_block_smooth,T3,crownfall:gate_2,keyword diamond
-rechiseled:diamond_block_smooth_slab,T3,crownfall:gate_2,keyword diamond
-rechiseled:diamond_block_smooth_stairs,T3,crownfall:gate_2,keyword diamond
-rechiseled:netherite_block_beams,T5,crownfall:gate_4,keyword netherite
-rechiseled:netherite_block_beams_connecting,T5,crownfall:gate_4,keyword netherite
-rechiseled:netherite_block_beams_slab,T5,crownfall:gate_4,keyword netherite
-rechiseled:netherite_block_beams_slab_connecting,T5,crownfall:gate_4,keyword netherite
-rechiseled:netherite_block_beams_stairs,T5,crownfall:gate_4,keyword netherite
-rechiseled:netherite_block_beams_stairs_connecting,T5,crownfall:gate_4,keyword netherite
-rechiseled:netherite_block_bricks,T5,crownfall:gate_4,keyword netherite
-rechiseled:netherite_block_bricks_connecting,T5,crownfall:gate_4,keyword netherite
-rechiseled:netherite_block_bricks_slab,T5,crownfall:gate_4,keyword netherite
-rechiseled:netherite_block_bricks_slab_connecting,T5,crownfall:gate_4,keyword netherite
-rechiseled:netherite_block_bricks_stairs,T5,crownfall:gate_4,keyword netherite
-rechiseled:netherite_block_bricks_stairs_connecting,T5,crownfall:gate_4,keyword netherite
-rechiseled:netherite_block_chiseled,T5,crownfall:gate_4,keyword netherite
-rechiseled:netherite_block_chiseled_connecting,T5,crownfall:gate_4,keyword netherite
-rechiseled:netherite_block_chiseled_slab,T5,crownfall:gate_4,keyword netherite
-rechiseled:netherite_block_chiseled_slab_connecting,T5,crownfall:gate_4,keyword netherite
-rechiseled:netherite_block_chiseled_stairs,T5,crownfall:gate_4,keyword netherite
-rechiseled:netherite_block_chiseled_stairs_connecting,T5,crownfall:gate_4,keyword netherite
-rechiseled:netherite_block_compacted,T5,crownfall:gate_4,keyword netherite
-rechiseled:netherite_block_compacted_connecting,T5,crownfall:gate_4,keyword netherite
-rechiseled:netherite_block_compacted_slab,T5,crownfall:gate_4,keyword netherite
-rechiseled:netherite_block_compacted_slab_connecting,T5,crownfall:gate_4,keyword netherite
-rechiseled:netherite_block_compacted_stairs,T5,crownfall:gate_4,keyword netherite
-rechiseled:netherite_block_compacted_stairs_connecting,T5,crownfall:gate_4,keyword netherite
-rechiseled:netherite_block_decorated,T5,crownfall:gate_4,keyword netherite
-rechiseled:netherite_block_decorated_connecting,T5,crownfall:gate_4,keyword netherite
-rechiseled:netherite_block_decorated_slab,T5,crownfall:gate_4,keyword netherite
-rechiseled:netherite_block_decorated_slab_connecting,T5,crownfall:gate_4,keyword netherite
-rechiseled:netherite_block_decorated_stairs,T5,crownfall:gate_4,keyword netherite
-rechiseled:netherite_block_decorated_stairs_connecting,T5,crownfall:gate_4,keyword netherite
-rechiseled:netherite_block_diagonal_tiles,T5,crownfall:gate_4,keyword netherite
-rechiseled:netherite_block_diagonal_tiles_connecting,T5,crownfall:gate_4,keyword netherite
-rechiseled:netherite_block_diagonal_tiles_slab,T5,crownfall:gate_4,keyword netherite
-rechiseled:netherite_block_diagonal_tiles_slab_connecting,T5,crownfall:gate_4,keyword netherite
-rechiseled:netherite_block_diagonal_tiles_stairs,T5,crownfall:gate_4,keyword netherite
-rechiseled:netherite_block_diagonal_tiles_stairs_connecting,T5,crownfall:gate_4,keyword netherite
-rechiseled:netherite_block_indented,T5,crownfall:gate_4,keyword netherite
-rechiseled:netherite_block_indented_connecting,T5,crownfall:gate_4,keyword netherite
-rechiseled:netherite_block_indented_slab,T5,crownfall:gate_4,keyword netherite
-rechiseled:netherite_block_indented_slab_connecting,T5,crownfall:gate_4,keyword netherite
-rechiseled:netherite_block_indented_stairs,T5,crownfall:gate_4,keyword netherite
-rechiseled:netherite_block_indented_stairs_connecting,T5,crownfall:gate_4,keyword netherite
-rechiseled:netherite_block_meteoric,T5,crownfall:gate_4,keyword netherite
-rechiseled:netherite_block_meteoric_slab,T5,crownfall:gate_4,keyword netherite
-rechiseled:netherite_block_meteoric_stairs,T5,crownfall:gate_4,keyword netherite
-rechiseled:netherite_block_patterned,T5,crownfall:gate_4,keyword netherite
-rechiseled:netherite_block_patterned_connecting,T5,crownfall:gate_4,keyword netherite
-rechiseled:netherite_block_patterned_slab,T5,crownfall:gate_4,keyword netherite
-rechiseled:netherite_block_patterned_slab_connecting,T5,crownfall:gate_4,keyword netherite
-rechiseled:netherite_block_patterned_stairs,T5,crownfall:gate_4,keyword netherite
-rechiseled:netherite_block_patterned_stairs_connecting,T5,crownfall:gate_4,keyword netherite
-rechiseled:netherite_block_pillar,T5,crownfall:gate_4,keyword netherite
-rechiseled:netherite_block_pillar_connecting,T5,crownfall:gate_4,keyword netherite
-rechiseled:netherite_block_pillar_slab,T5,crownfall:gate_4,keyword netherite
-rechiseled:netherite_block_pillar_slab_connecting,T5,crownfall:gate_4,keyword netherite
-rechiseled:netherite_block_pillar_stairs,T5,crownfall:gate_4,keyword netherite
-rechiseled:netherite_block_pillar_stairs_connecting,T5,crownfall:gate_4,keyword netherite
-rechiseled:netherite_block_small_tiles,T5,crownfall:gate_4,keyword netherite
-rechiseled:netherite_block_small_tiles_connecting,T5,crownfall:gate_4,keyword netherite
-rechiseled:netherite_block_small_tiles_slab,T5,crownfall:gate_4,keyword netherite
-rechiseled:netherite_block_small_tiles_slab_connecting,T5,crownfall:gate_4,keyword netherite
-rechiseled:netherite_block_small_tiles_stairs,T5,crownfall:gate_4,keyword netherite
-rechiseled:netherite_block_small_tiles_stairs_connecting,T5,crownfall:gate_4,keyword netherite
-rechiseled:netherite_block_smooth,T5,crownfall:gate_4,keyword netherite
-rechiseled:netherite_block_smooth_slab,T5,crownfall:gate_4,keyword netherite
-rechiseled:netherite_block_smooth_stairs,T5,crownfall:gate_4,keyword netherite
 ringsofascension:ring_wither,T4,crownfall:gate_3,keyword wither
 royalvariations:royal_knight_boots,T3,crownfall:gate_2,armor stats
 royalvariations:royal_knight_cuirass,T3,crownfall:gate_2,armor stats
 royalvariations:royal_knight_helmet,T3,crownfall:gate_2,armor stats
 royalvariations:royal_knight_leggings,T3,crownfall:gate_2,armor stats
-shieldexp:diamond_shield,T3,crownfall:gate_2,keyword diamond
-shieldexp:netherite_shield,T5,crownfall:gate_4,keyword netherite
 simplyswords:arcanethyst,T4,crownfall:gate_3,melee stats
 simplyswords:bloodwake,T3,crownfall:gate_2,melee stats
 simplyswords:bramblethorn,T5,crownfall:gate_4,melee stats
@@ -3390,33 +3086,15 @@ simplyswords:wraithfang,T3,crownfall:gate_2,melee stats
 simplyswords:wraithmaw,T3,crownfall:gate_2,melee stats
 sons_of_sins:flesh_sword,T2,crownfall:gate_1,melee stats
 sons_of_sins:hand_of_riot,T8,crownfall:gate_7,melee stats
-sophisticatedbackpacks:diamond_backpack,T3,crownfall:gate_2,keyword diamond
-sophisticatedbackpacks:netherite_backpack,T5,crownfall:gate_4,keyword netherite
 sophisticatedstorage:basic_to_diamond_tier_upgrade,T3,crownfall:gate_2,keyword diamond
 sophisticatedstorage:basic_to_netherite_tier_upgrade,T5,crownfall:gate_4,keyword netherite
 sophisticatedstorage:copper_to_diamond_tier_upgrade,T3,crownfall:gate_2,keyword diamond
 sophisticatedstorage:copper_to_netherite_tier_upgrade,T5,crownfall:gate_4,keyword netherite
-sophisticatedstorage:diamond_barrel,T3,crownfall:gate_2,keyword diamond
-sophisticatedstorage:diamond_chest,T3,crownfall:gate_2,keyword diamond
-sophisticatedstorage:diamond_shulker_box,T3,crownfall:gate_2,keyword diamond
-sophisticatedstorage:diamond_tank,T3,crownfall:gate_2,keyword diamond
 sophisticatedstorage:diamond_to_netherite_tier_upgrade,T5,crownfall:gate_4,keyword netherite
 sophisticatedstorage:gold_to_diamond_tier_upgrade,T3,crownfall:gate_2,keyword diamond
 sophisticatedstorage:gold_to_netherite_tier_upgrade,T5,crownfall:gate_4,keyword netherite
 sophisticatedstorage:iron_to_diamond_tier_upgrade,T3,crownfall:gate_2,keyword diamond
 sophisticatedstorage:iron_to_netherite_tier_upgrade,T5,crownfall:gate_4,keyword netherite
-sophisticatedstorage:limited_diamond_barrel_1,T3,crownfall:gate_2,keyword diamond
-sophisticatedstorage:limited_diamond_barrel_2,T3,crownfall:gate_2,keyword diamond
-sophisticatedstorage:limited_diamond_barrel_3,T3,crownfall:gate_2,keyword diamond
-sophisticatedstorage:limited_diamond_barrel_4,T3,crownfall:gate_2,keyword diamond
-sophisticatedstorage:limited_netherite_barrel_1,T5,crownfall:gate_4,keyword netherite
-sophisticatedstorage:limited_netherite_barrel_2,T5,crownfall:gate_4,keyword netherite
-sophisticatedstorage:limited_netherite_barrel_3,T5,crownfall:gate_4,keyword netherite
-sophisticatedstorage:limited_netherite_barrel_4,T5,crownfall:gate_4,keyword netherite
-sophisticatedstorage:netherite_barrel,T5,crownfall:gate_4,keyword netherite
-sophisticatedstorage:netherite_chest,T5,crownfall:gate_4,keyword netherite
-sophisticatedstorage:netherite_shulker_box,T5,crownfall:gate_4,keyword netherite
-sophisticatedstorage:netherite_tank,T5,crownfall:gate_4,keyword netherite
 soulsweapons:arkenplate,T3,crownfall:gate_2,armor stats
 soulsweapons:bloodthirster,T2,crownfall:gate_1,melee stats
 soulsweapons:chaos_crown,T6,crownfall:gate_5,armor stats
@@ -3455,20 +3133,10 @@ soulsweapons:pure_moonlight_greatsword,T2,crownfall:gate_1,melee stats
 soulsweapons:shadow_assassin_scythe,T2,crownfall:gate_1,melee stats
 soulsweapons:skofnung,T2,crownfall:gate_1,melee stats
 soulsweapons:whirligig_sawblade,T2,crownfall:gate_1,melee stats
-soulsweapons:withered_berry_bush,T4,crownfall:gate_3,keyword wither
 soulsweapons:withered_chest,T4,crownfall:gate_3,keyword wither
 soulsweapons:withered_demon_heart,T4,crownfall:gate_3,keyword wither
-soulsweapons:withered_dirt,T4,crownfall:gate_3,keyword wither
-soulsweapons:withered_fern,T4,crownfall:gate_3,keyword wither
-soulsweapons:withered_grass,T4,crownfall:gate_3,keyword wither
 soulsweapons:withered_grass_block,T4,crownfall:gate_3,keyword wither
-soulsweapons:withered_large_fern,T4,crownfall:gate_3,keyword wither
-soulsweapons:withered_tall_grass,T4,crownfall:gate_3,keyword wither
 soulsweapons:withered_wabbajack,T4,crownfall:gate_3,keyword wither
-spartanshields:diamond_basic_shield,T3,crownfall:gate_2,keyword diamond
-spartanshields:diamond_tower_shield,T3,crownfall:gate_2,keyword diamond
-spartanshields:netherite_basic_shield,T5,crownfall:gate_4,keyword netherite
-spartanshields:netherite_tower_shield,T5,crownfall:gate_4,keyword netherite
 stalwart_dungeons:awful_dagger,T2,crownfall:gate_1,melee stats
 stalwart_dungeons:chorundum_armor_boots,T5,crownfall:gate_4,armor stats
 stalwart_dungeons:chorundum_armor_chestplate,T5,crownfall:gate_4,armor stats
@@ -3491,18 +3159,15 @@ stalwart_dungeons:warted_tungsten_helmet,T3,crownfall:gate_2,armor stats
 stalwart_dungeons:warted_tungsten_leggings,T3,crownfall:gate_2,armor stats
 storagedrawers:diamond_storage_upgrade,T3,crownfall:gate_2,keyword diamond
 storagedrawers:netherite_storage_upgrade,T5,crownfall:gate_4,keyword netherite
-supplementaries:dragon_banner_pattern,T7,crownfall:gate_6,keyword dragon
-supplementaries:netherite_door,T5,crownfall:gate_4,keyword netherite
-supplementaries:netherite_trapdoor,T5,crownfall:gate_4,keyword netherite
 the_bumblezone:ancient_wax_bricks,T3,crownfall:gate_2,dimension mod the_bumblezone
 the_bumblezone:ancient_wax_bricks_slab,T3,crownfall:gate_2,dimension mod the_bumblezone
 the_bumblezone:ancient_wax_bricks_stairs,T3,crownfall:gate_2,dimension mod the_bumblezone
 the_bumblezone:ancient_wax_compound_eyes,T3,crownfall:gate_2,dimension mod the_bumblezone
 the_bumblezone:ancient_wax_compound_eyes_slab,T3,crownfall:gate_2,dimension mod the_bumblezone
 the_bumblezone:ancient_wax_compound_eyes_stairs,T3,crownfall:gate_2,dimension mod the_bumblezone
-the_bumblezone:ancient_wax_diamond,T3,crownfall:gate_2,keyword diamond
-the_bumblezone:ancient_wax_diamond_slab,T3,crownfall:gate_2,keyword diamond
-the_bumblezone:ancient_wax_diamond_stairs,T3,crownfall:gate_2,keyword diamond
+the_bumblezone:ancient_wax_diamond,T3,crownfall:gate_2,dimension mod the_bumblezone
+the_bumblezone:ancient_wax_diamond_slab,T3,crownfall:gate_2,dimension mod the_bumblezone
+the_bumblezone:ancient_wax_diamond_stairs,T3,crownfall:gate_2,dimension mod the_bumblezone
 the_bumblezone:banner_pattern_arrows,T3,crownfall:gate_2,dimension mod the_bumblezone
 the_bumblezone:banner_pattern_bee,T3,crownfall:gate_2,dimension mod the_bumblezone
 the_bumblezone:banner_pattern_eyes,T3,crownfall:gate_2,dimension mod the_bumblezone
@@ -3527,7 +3192,7 @@ the_bumblezone:carvable_wax,T3,crownfall:gate_2,dimension mod the_bumblezone
 the_bumblezone:carvable_wax_bricks,T3,crownfall:gate_2,dimension mod the_bumblezone
 the_bumblezone:carvable_wax_chains,T3,crownfall:gate_2,dimension mod the_bumblezone
 the_bumblezone:carvable_wax_chiseled,T3,crownfall:gate_2,dimension mod the_bumblezone
-the_bumblezone:carvable_wax_diamond,T3,crownfall:gate_2,keyword diamond
+the_bumblezone:carvable_wax_diamond,T3,crownfall:gate_2,dimension mod the_bumblezone
 the_bumblezone:carvable_wax_flower,T3,crownfall:gate_2,dimension mod the_bumblezone
 the_bumblezone:carvable_wax_grate,T3,crownfall:gate_2,dimension mod the_bumblezone
 the_bumblezone:carvable_wax_music,T3,crownfall:gate_2,dimension mod the_bumblezone
@@ -3748,8 +3413,6 @@ traveloptics:voidstrike_reaper_level_one,T7,crownfall:gate_6,boss item travelopt
 traveloptics:voidstrike_reaper_level_three,T7,crownfall:gate_6,boss item traveloptics
 traveloptics:voidstrike_reaper_level_two,T7,crownfall:gate_6,boss item traveloptics
 traveloptics:wand_of_final_light,T2,crownfall:gate_1,melee stats
-traveloptics:withered_chlorosis_bracelet,T4,crownfall:gate_3,keyword wither
-traveloptics:withered_excrucis,T4,crownfall:gate_3,keyword wither
 traveloptics:witherite_upgrade_smithing_template,T4,crownfall:gate_3,keyword wither
 twilightforest:acacia_banister,T3,crownfall:gate_2,dimension mod twilightforest
 twilightforest:alpha_yeti_banner_pattern,T3,crownfall:gate_2,dimension mod twilightforest
@@ -4248,7 +3911,7 @@ twilightforest:violet_force_field,T3,crownfall:gate_2,dimension mod twilightfore
 twilightforest:warped_banister,T3,crownfall:gate_2,dimension mod twilightforest
 twilightforest:weathered_deadrock,T3,crownfall:gate_2,dimension mod twilightforest
 twilightforest:wispy_cloud,T3,crownfall:gate_2,dimension mod twilightforest
-twilightforest:wither_skeleton_skull_candle,T4,crownfall:gate_3,keyword wither
+twilightforest:wither_skeleton_skull_candle,T3,crownfall:gate_2,dimension mod twilightforest
 twilightforest:worn_castle_brick,T3,crownfall:gate_2,dimension mod twilightforest
 twilightforest:worn_castle_brick_stairs,T3,crownfall:gate_2,dimension mod twilightforest
 twilightforest:wrought_iron_fence,T3,crownfall:gate_2,dimension mod twilightforest
@@ -4555,7 +4218,7 @@ unusualend:celestial_fluid,T7,crownfall:gate_6,dimension mod unusualend
 unusualend:central_pedestal,T7,crownfall:gate_6,dimension mod unusualend
 unusualend:charged_gloopstone,T7,crownfall:gate_6,dimension mod unusualend
 unusualend:chiseled_endstone_builder,T7,crownfall:gate_6,dimension mod unusualend
-unusualend:chiseled_endstone_dragon,T7,crownfall:gate_6,keyword dragon
+unusualend:chiseled_endstone_dragon,T7,crownfall:gate_6,dimension mod unusualend
 unusualend:chiseled_endstone_friendship,T7,crownfall:gate_6,dimension mod unusualend
 unusualend:chiseled_endstone_scared,T7,crownfall:gate_6,dimension mod unusualend
 unusualend:chiseled_endstone_us,T7,crownfall:gate_6,dimension mod unusualend
@@ -4611,7 +4274,7 @@ unusualend:crystal_flower,T7,crownfall:gate_6,dimension mod unusualend
 unusualend:crystal_torch,T7,crownfall:gate_6,dimension mod unusualend
 unusualend:disc_fragment_flying_ships,T7,crownfall:gate_6,dimension mod unusualend
 unusualend:dragling_plush,T7,crownfall:gate_6,dimension mod unusualend
-unusualend:dragon_lamp,T7,crownfall:gate_6,keyword dragon
+unusualend:dragon_lamp,T7,crownfall:gate_6,dimension mod unusualend
 unusualend:dripping_gloopstone,T7,crownfall:gate_6,dimension mod unusualend
 unusualend:end_blob,T7,crownfall:gate_6,dimension mod unusualend
 unusualend:end_blob_jelly,T7,crownfall:gate_6,dimension mod unusualend

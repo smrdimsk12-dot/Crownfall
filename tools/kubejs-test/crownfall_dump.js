@@ -33,6 +33,16 @@ function crownfallDump(server) {
           list.push({ a: String(BuiltInRegistries.ATTRIBUTE.getKey(en.getKey())), v: m.getAmount(), op: String(m.getOperation()) })
         }
         if (list.length) rec.attrs[s] = list
+        // Same without Forge's ItemAttributeModifierEvent, i.e. before our caps.
+        let raw = item.getDefaultAttributeModifiers(EquipmentSlot.valueOf(s))
+        let rit = raw.entries().iterator()
+        let rlist = []
+        while (rit.hasNext()) {
+          let en = rit.next()
+          let m = en.getValue()
+          rlist.push({ a: String(BuiltInRegistries.ATTRIBUTE.getKey(en.getKey())), v: m.getAmount(), op: String(m.getOperation()) })
+        }
+        if (rlist.length) { rec.raw = rec.raw || {}; rec.raw[s] = rlist }
       }
     } catch (err) { rec.error = String(err) }
     items.push(rec)
