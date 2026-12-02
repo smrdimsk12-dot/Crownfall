@@ -29,6 +29,10 @@ file = "config/fancymenu/options.txt"
 hash = "b7fc7dd6d1b19838d7e36ff4b2db4b714ef43d55ecb099e7b08df59ebdc3c558"
 
 [[files]]
+file = "config/gamestages/known_stages.json"
+hash = "3b02d5df996a089cfe3a76bb4e7cb17a40dbcda6c0a7ddf263bb4389d9137ae2"
+
+[[files]]
 file = "config/improvedmobs/common.toml"
 hash = "d2480aac3d09abcb1e4e9cd14c3c8fb3ed5fe00296e454824731e4eb38a3c347"
 
@@ -39,6 +43,10 @@ hash = "37517e5f3dc66819f61f5a7bb8ace1921282415f10551d2defa5c3eb0985b570"
 [[files]]
 file = "config/incontrol/spawn.json"
 hash = "5654a1e158c93340e66efbdbd5be5d7d29fcb9ecdc94b4fa17084907dd02c866"
+
+[[files]]
+file = "config/item_obliterator.json5"
+hash = "85b936ffa1d6621139f1853765807709bd444fd39330ddfd9ed980db75cf05d4"
 
 [[files]]
 file = "config/modernfix-mixins.properties"
@@ -129,12 +137,36 @@ file = "kubejs/data/undergarden/leveling_settings/dimensions/undergarden.json"
 hash = "f7af1be0cf7afcef9c7af0320c7c61383a3fb1f2519835f8bf21a237d537e779"
 
 [[files]]
+file = "kubejs/server_scripts/crownfall/gates.js"
+hash = "3e301cb157816a623aaa105993ac469962f1460b5799e78428e6d86d3ef4936a"
+
+[[files]]
+file = "kubejs/server_scripts/crownfall/generated_item_tiers.js"
+hash = "f49a659fe2868b833b8984204db28bc6bf04f4a9396ff4d8648d4ec730bb8ddc"
+
+[[files]]
+file = "kubejs/server_scripts/crownfall/generated_loot_tiers.js"
+hash = "a5a07df18926c55222b6da126aea0d4b20f81850fadcdccfed9d67ac2d560e2d"
+
+[[files]]
+file = "kubejs/server_scripts/crownfall/loot.js"
+hash = "c9670b133903fb22bf7373f25c1e13201ca6a330fce52267e8c658a6e62f4f94"
+
+[[files]]
 file = "kubejs/server_scripts/no_dragons.js"
 hash = "b43adc2c6ba19baec8e0332e11890a73f62c8ec5405f6e633925c18eb54a0eba"
 
 [[files]]
 file = "kubejs/server_scripts/pregen_spawn.js"
 hash = "6cd9ee893ef7362aecaa8af6850b392268f4283209017ef0786751c9abc8407a"
+
+[[files]]
+file = "kubejs/startup_scripts/crownfall_gates_startup.js"
+hash = "58ec963d69b46a916d3e3cc697ed098e9c729e79d504c254b3b7cf9b0ebca3af"
+
+[[files]]
+file = "kubejs/startup_scripts/crownfall_generated_nerfs.js"
+hash = "1ab4a3999648ffbc960985bda419cc9cf1439fb95a4403690818f1710a8256f0"
 
 [[files]]
 file = "mods/additional-structures.pw.toml"
@@ -587,8 +619,8 @@ hash = "7636cefa918d5180c16e17708c9cd9c22c7b0c0b70b88bf0423d4c737895f1b1"
 metafile = true
 
 [[files]]
-file = "mods/crownfall-0.3.0-alpha.3.jar"
-hash = "6acf0243285b5b55d015b74cf44aeebea14c94c43472f2f4ca5b24ce5a08439c"
+file = "mods/crownfall-0.3.0-alpha.4.jar"
+hash = "221cb801de0b32f3156115600805028c0940a5168a81e588a5d0c79af7b28b8c"
 
 [[files]]
 file = "mods/cultural-delights.pw.toml"

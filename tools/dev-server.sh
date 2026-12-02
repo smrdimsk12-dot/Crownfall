@@ -18,6 +18,8 @@ case "$1" in
     sync_scripts; cp -r "$ROOT/pack/config/." config/
     rm -f mods/crownfall-*.jar; [ -n "${2:-}" ] && cp "$2" mods/
     sed -i 's/^level-name=.*/level-name=gate-test-world/' server.properties
+    # The gate test rolls every chest table in one tick; don't let the watchdog kill it.
+    grep -q '^max-tick-time' server.properties && sed -i 's/^max-tick-time=.*/max-tick-time=-1/' server.properties || echo 'max-tick-time=-1' >> server.properties
     rm -rf gate-test-world logs crash-reports kubejs/exports; mkdir -p kubejs/exports; : > console.cmds
     nohup bash -c "tail -n0 -f console.cmds | bash run.sh nogui" > "$ROOT/tools/out/dev-server-stdout.log" 2>&1 &
     for _ in $(seq 450); do

@@ -1762,6 +1762,25 @@ celestisynth:lunar_stone_leggings,T2,crownfall:gate_1,armor stats
 celestisynth:solaris,T2,crownfall:gate_1,melee stats
 celestisynth:supernal_netherite_ingot,T5,crownfall:gate_4,keyword netherite
 constructionwand:diamond_wand,T3,crownfall:gate_2,keyword diamond
+crownfall:knights_pennon,T2,crownfall:gate_1,boss item crownfall
+crownfall:knights_seal,T2,crownfall:gate_1,exact
+crownfall:knights_signet,T2,crownfall:gate_1,boss item crownfall
+crownfall:knights_sword_belt,T2,crownfall:gate_1,boss item crownfall
+crownfall:knightsteel_arming_sword,T2,crownfall:gate_1,boss item crownfall
+crownfall:knightsteel_boots,T2,crownfall:gate_1,boss item crownfall
+crownfall:knightsteel_chestplate,T2,crownfall:gate_1,boss item crownfall
+crownfall:knightsteel_crossbow,T2,crownfall:gate_1,boss item crownfall
+crownfall:knightsteel_helmet,T2,crownfall:gate_1,boss item crownfall
+crownfall:knightsteel_leggings,T2,crownfall:gate_1,boss item crownfall
+crownfall:knightsteel_longsword,T2,crownfall:gate_1,boss item crownfall
+crownfall:knightsteel_mace,T2,crownfall:gate_1,boss item crownfall
+crownfall:knightsteel_rondel,T2,crownfall:gate_1,boss item crownfall
+crownfall:knightsteel_shield,T2,crownfall:gate_1,boss item crownfall
+crownfall:knightsteel_spear,T2,crownfall:gate_1,boss item crownfall
+crownfall:oathkeeper,T2,crownfall:gate_1,boss item crownfall
+crownfall:prayer_beads,T2,crownfall:gate_1,boss item crownfall
+crownfall:sun_medallion,T2,crownfall:gate_1,boss item crownfall
+crownfall:vigil_ring,T2,crownfall:gate_1,boss item crownfall
 darkerdepths:stiletto,T2,crownfall:gate_1,melee stats
 deep_aether:aercloud_necklace,T5,crownfall:gate_4,dimension mod deep_aether
 deep_aether:aerglow_blossom,T5,crownfall:gate_4,dimension mod deep_aether
@@ -2342,7 +2361,7 @@ ends_delight:steamed_dragon_egg,T7,crownfall:gate_6,dimension mod ends_delight
 ends_delight:steamed_dragon_egg_block,T7,crownfall:gate_6,keyword dragon
 ends_delight:stir_fried_shulker_meat,T7,crownfall:gate_6,dimension mod ends_delight
 ends_delight:stuffed_rice_cake,T7,crownfall:gate_6,dimension mod ends_delight
-enigmaticaddons:annihilating_sword,T5,crownfall:gate_4,melee stats
+enigmaticaddons:annihilating_sword,T7,crownfall:gate_6,melee stats
 enigmaticaddons:astral_spear,T2,crownfall:gate_1,melee stats
 enigmaticaddons:disaster_sword,T4,crownfall:gate_3,melee stats
 enigmaticaddons:dragon_bow,T7,crownfall:gate_6,keyword dragon
@@ -2359,7 +2378,7 @@ enigmaticlegacy:etherium_leggings,T4,crownfall:gate_3,armor stats
 enigmaticlegacy:etherium_scythe,T5,crownfall:gate_4,melee stats
 enigmaticlegacy:etherium_sword,T4,crownfall:gate_3,melee stats
 enigmaticlegacy:forbidden_axe,T4,crownfall:gate_3,melee stats
-enigmaticlegacy:the_infinitum,T8,crownfall:gate_7,melee stats
+enigmaticlegacy:the_infinitum,T7,crownfall:gate_6,melee stats
 enigmaticlegacy:the_judgement,T8,crownfall:gate_7,melee stats
 enigmaticlegacy:the_twist,T5,crownfall:gate_4,melee stats
 enigmaticlegacy:withered_tome,T4,crownfall:gate_3,keyword wither
@@ -2982,7 +3001,7 @@ nethersdelight:warped_moldy_meat,T4,crownfall:gate_3,dimension mod nethersdeligh
 quark:diamond_heart,T3,crownfall:gate_2,keyword diamond
 rats:feral_bagh_nakhs,T8,crownfall:gate_7,melee stats
 rats:ghost_pirat_cutlass,T8,crownfall:gate_7,melee stats
-rats:pirat_cutlass,T6,crownfall:gate_5,melee stats
+rats:pirat_cutlass,T8,crownfall:gate_7,melee stats
 rats:plague_scythe,T8,crownfall:gate_7,melee stats
 rats:rat_upgrade_dragon,T7,crownfall:gate_6,keyword dragon
 rats:ratlantis_axe,T2,crownfall:gate_1,melee stats

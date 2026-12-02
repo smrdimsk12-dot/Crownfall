@@ -131,6 +131,9 @@ global.CROWNFALL_NERFS = {
   "armor": 2.0,
   "armor_toughness": 3.0
  },
+ "blue_skies:diopside_hoe": {
+  "attack_damage": 3.4
+ },
  "blue_skies:diopside_leggings": {
   "armor": 5.0,
   "armor_toughness": 3.0
@@ -156,11 +159,11 @@ global.CROWNFALL_NERFS = {
  },
  "cataclysm:bone_reptile_chestplate": {
   "armor": 10.7,
-  "armor_toughness": 2.5
+  "armor_toughness": 3
  },
  "cataclysm:bone_reptile_helmet": {
   "armor": 4.6,
-  "armor_toughness": 2.5
+  "armor_toughness": 2.7
  },
  "cataclysm:cursium_boots": {
   "armor": 4.3,
@@ -239,9 +242,6 @@ global.CROWNFALL_NERFS = {
  "enigmaticlegacy:etherium_leggings": {
   "armor": 7.9,
   "armor_toughness": 2.5
- },
- "enigmaticlegacy:the_infinitum": {
-  "attack_damage": 12.0
  },
  "enigmaticlegacy:the_judgement": {
   "attack_damage": -0.19
@@ -1034,7 +1034,10 @@ global.CROWNFALL_NERFS = {
   "armor": 5.4,
   "armor_toughness": 1.5
  },
- "rats:feral_bagh_nakhs": {
+ "rats:ghost_pirat_cutlass": {
+  "attack_damage": 1.6
+ },
+ "rats:pirat_cutlass": {
   "attack_damage": 1.6
  },
  "rats:plague_scythe": {
@@ -1055,9 +1058,6 @@ global.CROWNFALL_NERFS = {
  "royalvariations:royal_knight_leggings": {
   "armor": 5.5,
   "armor_toughness": 2.0
- },
- "savage_and_ravage:cleaver_of_beheading": {
-  "attack_damage": 9.0
  },
  "simplyswords:iron_cutlass": {
   "attack_damage": 4.2

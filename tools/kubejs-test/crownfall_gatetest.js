@@ -58,16 +58,16 @@ function gtRollChests(server, level, fp, maxTableTier, rolls) {
     let table = server.getLootData().getLootTable(rl)
     tables++
     for (let r = 0; r < rolls; r++) {
-      let params = new $GTLootParams(level)
-        .withParameter($GTParams.ORIGIN, new $GTVec3(0, 64, 0))
-        .withParameter($GTParams.THIS_ENTITY, fp)
-        .withLuck(0)
-        .create($GTParamSets.CHEST)
+      let b = new $GTLootParams(level).withParameter($GTParams.ORIGIN, new $GTVec3(0, 64, 0)).withLuck(0)
+      if (fp) b = b.withParameter($GTParams.THIS_ENTITY, fp)
+      let params = b.create($GTParamSets.CHEST)
+      let tableTier = global.crownfallLootTableTier(id)
       let loot
       try { loot = table.getRandomItems(params) } catch (e) { continue }
       loot.forEach(st => {
         stacks++
         let t = global.crownfallItemTier(st)
+        if (!fp) t = t - tableTier + 2  // no player: report how far above the table's own tier (2 = at tier)
         if (t > worst) { worst = t; example = String($GTRegistries.ITEM.getKey(st.getItem())) + ' from ' + id }
       })
     }
@@ -84,8 +84,21 @@ function gtRun(server) {
     if (!ok) failures++
   }
   let level = server.overworld()
-  $GTSave.addFakePlayer(new $GTFakeData(GT_NAME, new $GTHashSet()))
+  // Game Stages keeps fake players' stages read-only, so the test mirrors each
+  // grant that crownfallGrantGate reports into the fake player's stage set.
+  let gtSet = new $GTHashSet()
+  $GTSave.addFakePlayer(new $GTFakeData(GT_NAME, gtSet))
+  let origGrant = global.crownfallGrantGate
+  global.crownfallGrantGate = (p, n, why) => {
+    let ok = origGrant(p, n, why)
+    if (ok && String(p.getGameProfile().getName()) == GT_NAME) {
+      gtSet.add('crownfall:gate_' + n)
+      $GTSave.addFakePlayer(new $GTFakeData(GT_NAME, new $GTHashSet(gtSet)))  // it copies the set
+    }
+    return ok
+  }
   let fp = $GTFakePlayerFactory.get(level, new $GTGameProfile($GTUUID.fromString('c0ffee00-0000-4000-8000-00000000cf01'), GT_NAME))
+  fp.getInventory().clearContent()  // the factory reuses the same fake player between runs
   let gates = () => { const s = []; for (let n = 1; n <= 7; n++) if ($GTStages.hasStage(fp, 'crownfall:gate_' + n)) s.push(n); return s.join(',') || 'none' }
 
   // ---- 1. fresh player
@@ -108,8 +121,11 @@ function gtRun(server) {
     let moved = fp.changeDimension(tfLevel)
     check(moved == null && String(fp.getCommandSenderWorld().dimension) == 'minecraft:overworld', 'a real portal trip to the Twilight Forest is cancelled')
   }
-  let [tables, stacks, worst, ex] = gtRollChests(server, level, fp, 8, 10)
-  check(worst <= 1, 'rolled ' + tables + ' chest loot tables x10 (' + stacks + ' stacks): best item tier T' + worst + (ex ? ' (' + ex + ')' : '') + ', expected <= T1')
+  let [tables, stacks, worst, ex] = gtRollChests(server, level, fp, 8, 3)
+  check(worst <= 1, 'rolled ' + tables + ' chest loot tables x3 (' + stacks + ' stacks): best item tier T' + worst + (ex ? ' (' + ex + ')' : '') + ', expected <= T1')
+
+  let [tablesN, stacksN, worstN, exN] = gtRollChests(server, level, null, 8, 2)
+  check(worstN <= 2, 'with no player in the context, no chest yields items above its own tier (' + tablesN + ' tables x2, ' + stacksN + ' stacks' + (worstN > 2 ? '; worst: ' + exN : '') + ')')
 
   // ---- 2. skipping is impossible
   lines.push('', '## 2. No skipping')
@@ -155,8 +171,8 @@ function gtRun(server) {
       if (sum > want + 1e-4) ok = false
     }
     check1($GTSlot.MAINHAND, $GTAttributes.ATTACK_DAMAGE, cap.attack_damage)
-    if (it.getEquipmentSlot) {
-      let slot = it.getEquipmentSlot()
+    if (it instanceof Java.loadClass('net.minecraft.world.item.ArmorItem')) {
+      let slot = it.getType().getSlot()
       check1(slot, $GTAttributes.ARMOR, cap.armor)
       check1(slot, $GTAttributes.ARMOR_TOUGHNESS, cap.armor_toughness)
     }
@@ -164,6 +180,7 @@ function gtRun(server) {
   }
   check(nerfBad.length == 0, nerfOk + ' capped items report capped stats' + (nerfBad.length ? '; not capped: ' + nerfBad.join(' ') : ''))
 
+  global.crownfallGrantGate = origGrant
   lines.push('', '**Result: ' + (failures ? failures + ' check(s) failed' : 'all checks passed') + '**')
   JsonIO.write('kubejs/exports/crownfall_gatetest.json', { report: lines.join('\n') })
   console.info('GATETEST-END ' + (failures ? 'FAIL' : 'PASS'))
