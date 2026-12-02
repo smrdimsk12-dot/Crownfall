@@ -45,3 +45,17 @@ Next:
 5. Try to cheese him: pillar up out of reach, shoot from outside the door, leave the hall. He should break the pillar, ignore outside damage, and reset after 30 s if everyone leaves or dies.
 6. When he dies: is the death scene (kneel, helmet off, last line) worth the wait? Does each player get their own loot?
 7. Look at a few bandits and zombies: is "Lv N" shown above them? (Only when Auto Leveling is not installed.)
+
+## Addendum — 2026-12-02 (0.3.0-alpha.2)
+
+Done:
+- **Designer weapon icons** replace the placeholders; the longsword and spear have their own held models (`forge:separate_transforms`: flat icon in the inventory, 3D model in hand).
+- **T1 trinkets** as Curios items (ring, necklace, belt, charm slots): Copper Band, Bandit Signet (2 % from raiders and rogues, +1 % per Looting), Pilgrim's Pendant (slow regen out of combat), Squire's Belt, Lucky Horseshoe, Waywatcher Lantern (night vision on use, 2 min cooldown) and Squire's Spurs.
+- **Keepsake of the Bandit Lord** story item (right-click shows 4 memory lines, a draft for the story team).
+- The Lord's personal loot now always gives Squire's Spurs and the Keepsake, plus a 30 % trinket roll.
+- **Curios is now required** (it was optional in alpha.1). The pack already ships it.
+
+Tested:
+- `./gradlew build` OK; **GameTests 17 of 17 pass** (new: trinket bonuses apply and come off; the Lord's loot always has the Spurs and Keepsake).
+- **Full pack boot** with the latest Phase 2 branch (configs commit, 341 server jars) plus alpha.2: server reached "Done", **no errors or warnings from `crownfall`**. The strict scan failed on one ERROR: Improved Mobs "Error calculating default weights for item unknown_sword". This comes from Enigmatic Addons' Unknown sword (an NPE inside Enigmatic Legacy while Improved Mobs builds its equipment list). **A control boot without our jar fails on the same error** (Done in 222 s, 1 unallowed ERROR), so it belongs to the Phase 2 pack. Correction to the alpha.1 report above: that log had this error too; I only named the Moonlight one.
+- **Still not tested by humans:** the boss fight, client rendering, the trinket icons in Curios slots, multiplayer loot.
