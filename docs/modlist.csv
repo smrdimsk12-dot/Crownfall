@@ -73,7 +73,7 @@ Tetra,,tetra,6.17.0,,,gear,,,,,ARR,,,N,Conflicts with Apotheosis affixes + Bette
 AttributeFix,280510,attributefix,AttributeFix-Forge-1.20.1-21.0.5.jar,7612291,both,gear,,,,,LGPL-2.1,,phase1,server 2026-12-01,latest 1.20.1 Forge file 2026-02-12,available,LIB,2026-12-01
 Ars Nouveau,401955,ars-nouveau,ars_nouveau-1.20.1-4.12.7-all.jar,6688854,both,magic,,Spell-crafting magic school,,,ARR,,p2-batch05,server PASS 2026-12-01,latest 1.20.1 Forge file 2025-06-23,available,KEEP,2026-12-01
 Ars Elemental,561470,,ars_elemental-1.20.1-0.6.8.0.jar,8399870,both,magic,,Ars elemental schools,,,,,p2-batch05,server PASS 2026-12-01,,available,KEEP,2026-12-01
-Ars Additions,974408,ars-additions,ars_additions-1.20.1-1.6.7.jar,5834672,both,magic,,Ars QoL,,,LGPL-3.0,,p2-batch05,server PASS 2026-12-01,latest 1.20.1 Forge file 2024-10-22,available,KEEP,2026-12-01
+Ars Additions,974408,ars-additions,ars_additions-1.20.1-1.6.7.jar,5834672,both,magic,,Ars QoL,,,LGPL-3.0,,p2-batch05,server PASS 2026-12-01,latest 1.20.1 Forge file 2024-10-22,REMOVED 0.4.1 (performance),KEEP,2026-12-01
 Too Many Glyphs,560595,,toomanyglyphs-1.20.1-2.3.2.12345.jar,4813803,both,magic,,Ars Nouveau glyphs,,,,,p2-batch08,server PASS 2026-12-01,,available,TBD,2026-12-01
 Ars Creo,,ars-creo,4.3.0,,,magic,,,,,ARR,,,N,Create compat; no Create by default | latest 1.20.1 Forge file 2026-01-26,available,CUT,2026-12-01
 Iron's Spells 'n Spellbooks,855414,irons-spells-n-spellbooks,irons_spellbooks-1.20.1-3.16.4.jar,9702213,both,magic,,,,,ARR,,phase1,server 2026-12-01,Disable dragon spells/items by config | latest 1.20.1 Forge file 2026-11-19,available,KEEP,2026-12-01
@@ -135,7 +135,7 @@ Regions Unexplored,,regions-unexplored,F-0.5.6+1.20.1,,,worldgen,,,,,MIT,,,N,Sec
 Biomes O' Plenty,,biomes-o-plenty,19.0.0.96,,,worldgen,,,,,ARR,,,N,One biome philosophy (Terralith) | latest 1.20.1 Forge file 2025-03-29,available,CUT,2026-12-01
 Nether Depths Upgrade,670011,nether-depths-upgrade,netherdepthsupgrade-3.1.5-1.20.jar,5340329,both,worldgen,,Lava ocean life,,,MIT,,p2-batch01,server PASS 2026-12-01,latest 1.20.1 Forge file 2024-05-13,available,KEEP,2026-12-01
 Nullscape,570354,nullscape,Nullscape_1.20.x_v1.2.8.jar,5759138,both,worldgen,,End outer-island terrain (keeps the main island for the vanilla dragon),,,Stardust,,p2-batch01,server PASS 2026-12-01,End set | latest 1.20.1 Forge file 2024-09-26,available,OPTION,2026-12-01
-YUNG's Better Caves,340583,yungs-better-caves,YungsBetterCaves-1.20.1-Forge-2.0.7.jar,8806070,both,worldgen,,Better cave shapes,,,LGPL-3.0,,p2-batch01,server PASS 2026-12-01,latest 1.20.1 Forge file 2026-09-04,available,KEEP,2026-12-01
+YUNG's Better Caves,340583,yungs-better-caves,YungsBetterCaves-1.20.1-Forge-2.0.7.jar,8806070,both,worldgen,,Better cave shapes,,,LGPL-3.0,,p2-batch01,server PASS 2026-12-01,latest 1.20.1 Forge file 2026-09-04,REMOVED 0.4.1 (performance),KEEP,2026-12-01
 YUNG's Cave Biomes,,yungs-cave-biomes,1.20.1-Forge-2.0.5,,,worldgen,,,,,ARR,,,N,latest 1.20.1 Forge file 2025-06-02,available,TBD,2026-12-01
 Biome Music,840873,,biomemusic-1.20.1-4.1.jar,8318253,client,worldgen,,Per-biome music,,,,,p2-batch01,server PASS 2026-12-01,Modrinth only has Fabric; CF has 1.20.1 Forge,available,KEEP,2026-12-01
 When Dungeons Arise,442508,when-dungeons-arise,DungeonsArise-1.20.x-2.1.58-release.jar,4983862,both,struct,,Huge T2-T5 dungeons (distance-tiered),,,ARR,,p2-batch02,server PASS 2026-12-01,latest 1.20.1 Forge file 2025-06-07,available,KEEP,2026-12-01
@@ -150,7 +150,7 @@ YUNG's Better Ocean Monuments,689238,yungs-better-ocean-monuments,YungsBetterOce
 YUNG's Better Witch Huts,631401,yungs-better-witch-huts,YungsBetterWitchHuts-1.20-Forge-3.0.3.jar,4769489,both,struct,,Witch hut overhaul,,,LGPL-3.0,,p2-batch01,server PASS 2026-12-01,latest 1.20.1 Forge file 2023-09-26,available,KEEP,2026-12-01
 YUNG's Better End Island,901344,yungs-better-end-island,YungsBetterEndIsland-1.20-Forge-2.0.6.jar,5193815,both,struct,,Better dragon-fight island (vanilla dragon kept),,,LGPL-3.0,,p2-batch08,server PASS 2026-12-01,Must work with Void Sovereign replacing the dragon | latest 1.20.1 Forge file 2024-03-19,available,TBD,2026-12-01
 YUNG's Bridges,536660,yungs-bridges,YungsBridges-1.20-Forge-4.0.3.jar,4769518,both,struct,,Bridges over rivers,,,LGPL-3.0,,p2-batch01,server PASS 2026-12-01,latest 1.20.1 Forge file 2023-09-26,available,KEEP,2026-12-01
-YUNG's Extras,480006,yungs-extras,YungsExtras-1.20-Forge-4.0.3.jar,4769514,both,struct,,Small decorative structures,,,LGPL-3.0,,p2-batch01,server PASS 2026-12-01,latest 1.20.1 Forge file 2023-09-26,available,KEEP,2026-12-01
+YUNG's Extras,480006,yungs-extras,YungsExtras-1.20-Forge-4.0.3.jar,4769514,both,struct,,Small decorative structures,,,LGPL-3.0,,p2-batch01,server PASS 2026-12-01,latest 1.20.1 Forge file 2023-09-26,REMOVED 0.4.1 (performance),KEEP,2026-12-01
 YUNG's API,,yungs-api,1.20-Forge-4.0.6,,,struct,,,,,LGPL-3.0,,,N,latest 1.20.1 Forge file 2024-09-30,available,LIB,2026-12-01
 Integrated Dungeons and Structures,,idas,1.13.0+1.20.1,,,struct,,,,,ARR,,,N,latest 1.20.1 Forge file 2026-03-25 | Phase 2: hard-requires Create (KI-13),available,CUT,2026-12-01
 Integrated API,,integrated-api,1.10.0,,,struct,,,,,AGPL-3.0,,,N,latest 1.20.1 Forge file 2026-11-25,available,LIB,2026-12-01
@@ -218,16 +218,16 @@ Macaw's Bridges,351725,macaws-bridges,mcw-bridges-3.1.2-mc1.20.1forge.jar,762795
 Macaw's Roofs,352039,macaws-roofs,mcw-roofs-2.3.2-mc1.20.1forge.jar,6494466,both,build,,Medieval building set,,,ARR,,p2-batch07,server PASS 2026-12-01,latest 1.20.1 Forge file 2025-05-04,available,KEEP,2026-12-01
 Macaw's Fences and Walls,453925,macaws-fences-and-walls,mcw-mcwfences-1.2.1-mc1.20.1forge.jar,7308423,both,build,,Medieval building set,,,MIT,,p2-batch07,server PASS 2026-12-01,latest 1.20.1 Forge file 2025-12-08,available,KEEP,2026-12-01
 Macaw's Furniture,359540,macaws-furniture,mcw-furniture-3.4.1-mc1.20.1forge.jar,7255630,both,build,,Medieval building set,,,ARR,,p2-batch07,server PASS 2026-12-01,latest 1.20.1 Forge file 2025-11-24,available,KEEP,2026-12-01
-Macaw's Lights and Lamps,502372,macaws-lights-and-lamps,mcw-lights-1.1.5-mc1.20.1forge.jar,7304117,both,build,,Medieval building set,,,ARR,,p2-batch07,server PASS 2026-12-01,latest 1.20.1 Forge file 2025-12-07,available,KEEP,2026-12-01
+Macaw's Lights and Lamps,502372,macaws-lights-and-lamps,mcw-lights-1.1.5-mc1.20.1forge.jar,7304117,both,build,,Medieval building set,,,ARR,,p2-batch07,server PASS 2026-12-01,latest 1.20.1 Forge file 2025-12-07,REMOVED 0.4.1 (performance),KEEP,2026-12-01
 Macaw's Paths and Pavings,629153,macaws-paths-and-pavings,mcw-mcwpaths-1.1.1-mc1.20.1forge.jar,7029554,both,build,,Medieval building set,,,MIT,,p2-batch07,server PASS 2026-12-01,latest 1.20.1 Forge file 2025-09-24,available,KEEP,2026-12-01
 Macaw's Stairs,1119394,,mcw-mcwstairs-1.0.2-mc1.20.1forge.jar,7317580,both,build,,Medieval building set,,,,,p2-batch07,server PASS 2026-12-01,,available,KEEP,2026-12-01
-Macaw's Trapdoors,400933,macaws-trapdoors,mcw-trapdoors-1.1.5-mc1.20.1forge.jar,7256186,both,build,,Medieval building set,,,MIT,,p2-batch07,server PASS 2026-12-01,latest 1.20.1 Forge file 2025-11-24,available,KEEP,2026-12-01
+Macaw's Trapdoors,400933,macaws-trapdoors,mcw-trapdoors-1.1.5-mc1.20.1forge.jar,7256186,both,build,,Medieval building set,,,MIT,,p2-batch07,server PASS 2026-12-01,latest 1.20.1 Forge file 2025-11-24,REMOVED 0.4.1 (performance),KEEP,2026-12-01
 Chipped,,chipped,3.0.7,,,build,,,,,ARR,,,N,Pick one chiseling mod | latest 1.20.1 Forge file 2024-10-15,available,OPTION,2026-12-01
 Rechiseled,558998,rechiseled,rechiseled-1.2.6-forge-mc1.20.1.jar,8875661,both,build,,Chiseling (picked over Chipped: updated 2026),,,ARR,,p2-batch07,server PASS 2026-12-01,Pick one chiseling mod | latest 1.20.1 Forge file 2026-09-13,available,OPTION,2026-12-01
 Supplementaries,412082,supplementaries,supplementaries-1.20-3.1.45-forge.jar,9635391,both,build,,,,,Custom,,p2-batch02,server PASS 2026-12-01,latest 1.20.1 Forge file 2026-11-15,available,KEEP,2026-12-01
 Decorative Blocks,362528,decorative-blocks,decorative_blocks-forge-1.20.1-4.1.3.jar,5089406,both,build,,Beams and braziers,,,MIT,,p2-batch07,server PASS 2026-12-01,latest 1.20.1 Forge file 2024-02-08,available,KEEP,2026-12-01
 Handcrafted,538214,handcrafted,handcrafted-forge-1.20.1-3.0.6.jar,5118729,both,build,,Furniture,,,Custom,,p2-batch07,server PASS 2026-12-01,latest 1.20.1 Forge file 2024-02-18,available,KEEP,2026-12-01
-Fantasy's Furniture,579564,fantasy-furniture,fantasyfurniture-1.20.1-9.0.0.jar,4702176,both,build,,Medieval furniture,,,ARR,,p2-batch07,server PASS 2026-12-01,latest 1.20.1 Forge file 2023-08-13,available,KEEP,2026-12-01
+Fantasy's Furniture,579564,fantasy-furniture,fantasyfurniture-1.20.1-9.0.0.jar,4702176,both,build,,Medieval furniture,,,ARR,,p2-batch07,server PASS 2026-12-01,latest 1.20.1 Forge file 2023-08-13,REMOVED 0.4.1 (performance),KEEP,2026-12-01
 Twigs,496913,twigs,Twigs-1.20.1-3.1.0.jar,4998195,both,build,,Small building blocks,,,ARR,,p2-batch07,server PASS 2026-12-01,latest 1.20.1 Forge file 2024-06-05,available,KEEP,2026-12-01
 Quark,243121,quark,Quark-4.0-462.jar,6427817,both,build,,,,,CC-BY-NC-SA-3.0,,p2-batch02,server PASS 2026-12-01,Configure heavily | latest 1.20.1 Forge file 2025-04-16,available,KEEP,2026-12-01
 Dramatic Doors,380617,dramatic-doors,DramaticDoors-QuiFabrge-1.20.1-3.3.3.jar,7445417,both,build,,Tall doors,,,MIT,,p2-batch07,server PASS 2026-12-01,latest 1.20.1 Forge file 2026-02-15,available,KEEP,2026-12-01
@@ -251,41 +251,41 @@ Open Parties and Claims,,open-parties-and-claims,forge-1.20.1-0.34.1,,,qol,,,,,L
 FTB Ultimine,386134,,ftb-ultimine-forge-2001.1.8.jar,7880472,both,qol,,,,,,,phase1,server 2026-12-01,Skill-gated,available,KEEP,2026-12-01
 Polymorph,388800,polymorph,polymorph-forge-0.49.11+1.20.1.jar,8854504,both,qol,,,,,LGPL-3.0,,phase1,server 2026-12-01,latest 1.20.1 Forge file 2026-09-11,available,KEEP,2026-12-01
 Mouse Tweaks,60089,mouse-tweaks,MouseTweaks-forge-mc1.20.1-2.25.1.jar,5338457,client,qol,,,,,BSD-3,,phase1,client launch OK 2026-12-01,latest 1.20.1 Forge file 2024-05-12,available,KEEP,2026-12-01
-Inventory Profiles Next,495267,inventory-profiles-next,InventoryProfilesNext-forge-1.20-1.10.20.jar,7565992,client,qol,,,,,AGPL-3.0,,phase1,client launch OK 2026-12-01,latest 1.20.1 Forge file 2026-02-02,available,KEEP,2026-12-01
+Inventory Profiles Next,495267,inventory-profiles-next,InventoryProfilesNext-forge-1.20-1.10.20.jar,7565992,client,qol,,,,,AGPL-3.0,,phase1,client launch OK 2026-12-01,latest 1.20.1 Forge file 2026-02-02,REMOVED 0.4.1 (performance),KEEP,2026-12-01
 AppleSkin,248787,appleskin,appleskin-forge-mc1.20.1-2.5.1.jar,4770828,both,qol,,,,,Unlicense,,phase1,server 2026-12-01,latest 1.20.1 Forge file 2023-09-27,available,KEEP,2026-12-01
 Clumps,256717,clumps,Clumps-forge-1.20.1-12.0.0.4.jar,5278538,both,qol,,,,,MIT,,phase1,server 2026-12-01,latest 1.20.1 Forge file 2024-04-21,available,KEEP,2026-12-01
 Controlling,250398,controlling,Controlling-forge-1.20.1-12.0.2.jar,4646682,client,qol,,,,,MIT,,phase1,client launch OK 2026-12-01,latest 1.20.1 Forge file 2023-07-16,available,KEEP,2026-12-01
 Searchables,858542,searchables,Searchables-forge-1.20.1-1.0.3.jar,5284015,client,qol,,,,,MIT,,phase1,client launch OK 2026-12-01,latest 1.20.1 Forge file 2024-04-23,available,LIB,2026-12-01
 Trash Slot,235577,trash-slot,trashslot-forge-1.20.1-15.1.5.jar,8019497,both,qol,,,,,OUFL,,phase1,server 2026-12-01,latest 1.20.1 Forge file 2026-11-17,available,KEEP,2026-12-01
 Small Ships,450659,small-ships,smallships-2.0.2-forge-1.20.1.jar,9206001,both,qol,,Sailing ships,,,ARR,,p2-batch06,server PASS 2026-12-01,latest 1.20.1 Forge file 2026-10-16,available,KEEP,2026-12-01
-Item Borders,513769,item-borders,ItemBorders-1.20.1-forge-1.2.2.jar,5903326,client,qol,,,,,CC-BY-NC-ND-4.0,,phase1,client launch OK 2026-12-01,latest 1.20.1 Forge file 2024-11-14,available,KEEP,2026-12-01
+Item Borders,513769,item-borders,ItemBorders-1.20.1-forge-1.2.2.jar,5903326,client,qol,,,,,CC-BY-NC-ND-4.0,,phase1,client launch OK 2026-12-01,latest 1.20.1 Forge file 2024-11-14,REMOVED 0.4.1 (performance),KEEP,2026-12-01
 Better Advancements,272515,better-advancements,BetterAdvancements-Forge-1.20.1-0.6.0.73.jar,8569648,client,qol,,,,,Custom,,phase1,client launch OK 2026-12-01,latest 1.20.1 Forge file 2026-08-03,available,KEEP,2026-12-01
 Default Options,232131,default-options,defaultoptions-forge-1.20.1-18.0.5.jar,8286304,client,qol,,,,,ARR,,phase1,client launch OK 2026-12-01,latest 1.20.1 Forge file 2026-06-20,available,KEEP,2026-12-01
 Just Enough Items,238222,jei,jei-1.20.1-forge-15.75.0.244.jar,9882487,both,ui,,,,,MIT,,phase1,server 2026-12-01,latest 1.20.1 Forge file 2026-11-29,available,KEEP,2026-12-01
 Jade,324717,jade,Jade-1.20.1-Forge-11.13.3.jar,8479276,both,ui,,,,,CC-BY-NC-SA-4.0,,phase1,server 2026-12-01,latest 1.20.1 Forge file 2026-07-21,available,KEEP,2026-12-01
-Just Enough Resources,240630,just-enough-resources-jer,JustEnoughResources-1.20.1-1.4.0.247.jar,5057220,both,ui,,,,,Custom,,phase1,server 2026-12-01,latest 1.20.1 Forge file 2024-01-24,available,KEEP,2026-12-01
+Just Enough Resources,240630,just-enough-resources-jer,JustEnoughResources-1.20.1-1.4.0.247.jar,5057220,both,ui,,,,,Custom,,phase1,server 2026-12-01,latest 1.20.1 Forge file 2024-01-24,REMOVED 0.4.1 (performance),KEEP,2026-12-01
 Xaero's Minimap,263420,xaeros-minimap,xaerominimap-forge-1.20.1-26.6.0.jar,9067172,client,ui,,,,,ARR,,phase1,client launch OK 2026-12-01,Map family: Xaero's (recommended) or JourneyMap | latest 1.20.1 Forge file 2026-10-05,available,OPTION,2026-12-01
 Xaero's World Map,317780,xaeros-world-map,xaeroworldmap-forge-1.20.1-1.47.0.jar,9067273,client,ui,,,,,ARR,,phase1,client launch OK 2026-12-01,latest 1.20.1 Forge file 2026-10-05,available,OPTION,2026-12-01
 JourneyMap,,journeymap,1.20.1-6.0.8+forge,,,ui,,,,,ARR,,,N,latest 1.20.1 Forge file 2026-11-22,available,OPTION,2026-12-01
 Legendary Tooltips,532127,legendary-tooltips,LegendaryTooltips-1.20.1-forge-1.4.5.jar,4662781,client,ui,,,,,CC-BY-NC-ND-4.0,,phase1,client launch OK 2026-12-01,latest 1.20.1 Forge file 2023-07-24,available,KEEP,2026-12-01
 Enchantment Descriptions,250419,enchantment-descriptions,EnchantmentDescriptions-Forge-1.20.1-17.1.21.jar,7612607,client,ui,,,,,LGPL-2.1,,phase1,client launch OK 2026-12-01,latest 1.20.1 Forge file 2026-02-12,available,KEEP,2026-12-01
 Traveler's Titles,504908,travelers-titles,TravelersTitles-1.20-Forge-4.0.2.jar,5065825,client,ui,,,,,LGPL-3.0,,phase1,client launch OK 2026-12-01,latest 1.20.1 Forge file 2024-01-28,available,KEEP,2026-12-01
-Advancement Plaques,499826,advancement-plaques,AdvancementPlaques-1.20.1-forge-1.6.9.jar,6186385,client,ui,,,,,CC-BY-NC-ND-4.0,,phase1,client launch OK 2026-12-01,latest 1.20.1 Forge file 2025-02-12,available,KEEP,2026-12-01
+Advancement Plaques,499826,advancement-plaques,AdvancementPlaques-1.20.1-forge-1.6.9.jar,6186385,client,ui,,,,,CC-BY-NC-ND-4.0,,phase1,client launch OK 2026-12-01,latest 1.20.1 Forge file 2025-02-12,REMOVED 0.4.1 (performance),KEEP,2026-12-01
 FancyMenu,367706,fancymenu,fancymenu_forge_3.11.0_MC_1.20.1.jar,9764716,client,ui,,Custom main menu (Designer Pack 5),,,Custom,,batch15,"server boot PASS 2026-12-02 (client-only, not on server)",latest 1.20.1 Forge file 2026-11-23,available,KEEP,server)
 Catalogue,459701,,catalogue-forge-1.20.1-1.8.0.jar,4766090,client,ui,,,,,,,phase1,client launch OK 2026-12-01,,available,KEEP,2026-12-01
 Configured,457570,,configured-forge-1.20.1-2.2.3.jar,5180900,client,ui,,,,,,,phase1,client launch OK 2026-12-01,,available,KEEP,2026-12-01
-Better Ping Display,292038,,BetterPingDisplay-1.20.1-1.1.jar,4594106,client,ui,,,,,,,phase1,client launch OK 2026-12-01,,available,KEEP,2026-12-01
+Better Ping Display,292038,,BetterPingDisplay-1.20.1-1.1.jar,4594106,client,ui,,,,,,,phase1,client launch OK 2026-12-01,,REMOVED 0.4.1 (performance),KEEP,2026-12-01
 Overflowing Bars,852662,overflowing-bars,OverflowingBars-v8.0.1-1.20.1-Forge.jar,5763974,client,ui,,,,,MPL-2.0,,phase1,client launch OK 2026-12-01,latest 1.20.1 Forge file 2024-09-28,available,KEEP,2026-12-01
 Neat,238372,neat,Neat-1.20.1-41-FORGE.jar,5838485,client,ui,,,,,CC-BY-NC-SA-3.0,,phase1,client launch OK 2026-12-01,Mob HP bars + levels | latest 1.20.1 Forge file 2024-10-23,available,KEEP,2026-12-01
-Item Highlighter,521590,item-highlighter,Highlighter-1.20.1-forge-1.1.9.jar,4985588,client,ui,,,,,CC-BY-NC-ND-4.0,,phase1,client launch OK 2026-12-01,latest 1.20.1 Forge file 2023-12-26,available,KEEP,2026-12-01
-Toast Control,271740,toast-control,ToastControl-1.20.1-8.0.3.jar,4711316,client,ui,,,,,ARR,,phase1,client launch OK 2026-12-01,latest 1.20.1 Forge file 2026-06-19,available,KEEP,2026-12-01
+Item Highlighter,521590,item-highlighter,Highlighter-1.20.1-forge-1.1.9.jar,4985588,client,ui,,,,,CC-BY-NC-ND-4.0,,phase1,client launch OK 2026-12-01,latest 1.20.1 Forge file 2023-12-26,REMOVED 0.4.1 (performance),KEEP,2026-12-01
+Toast Control,271740,toast-control,ToastControl-1.20.1-8.0.3.jar,4711316,client,ui,,,,,ARR,,phase1,client launch OK 2026-12-01,latest 1.20.1 Forge file 2026-06-19,REMOVED 0.4.1 (performance),KEEP,2026-12-01
 Sound Physics Remastered,535489,sound-physics-remastered,sound-physics-remastered-forge-1.20.1-1.5.1.jar,7032235,client,audio,,,,,GPL-3.0,,phase1,client launch OK 2026-12-01,latest 1.20.1 Forge file 2025-09-25,available,KEEP,2026-12-01
 AmbientSounds,254284,ambientsounds,AmbientSounds_FORGE_v6.3.11_mc1.20.1.jar,9254806,client,audio,,,,,LGPL-3.0,,phase1,client launch OK 2026-12-01,latest 1.20.1 Forge file 2026-10-19,available,KEEP,2026-12-01
 Presence Footsteps (Forge),433068,,PresenceFootsteps-1.20.1-1.9.1-beta.1.jar,5015286,client,audio,,,,,,,phase1,client launch OK 2026-12-01,Forge port,available,KEEP,2026-12-01
 Medieval Music,396541,,MedievalMusic.zip,4680101,client,audio,,,,,,,phase1,client launch OK 2026-12-01,,available,KEEP,2026-12-01
-Falling Leaves (Forge),463155,,fallingleaves-1.20.1-2.1.2.jar,6241090,client,audio,,,,,,,phase1,client launch OK 2026-12-01,Forge port,available,KEEP,2026-12-01
-Particle Rain,421897,particle-rain,particlerain-4.0.4-1.20.1-forge.jar,9707381,client,audio,,,,,MIT,,phase1,client launch OK 2026-12-01,latest 1.20.1 Forge file 2026-11-19,available,KEEP,2026-12-01
-Visuality: Reforged,704256,,visuality-forge-2.2.0.jar,8558855,client,audio,,,,,,,phase1,client launch OK 2026-12-01,Forge port,available,KEEP,2026-12-01
+Falling Leaves (Forge),463155,,fallingleaves-1.20.1-2.1.2.jar,6241090,client,audio,,,,,,,phase1,client launch OK 2026-12-01,Forge port,REMOVED 0.4.1 (performance),KEEP,2026-12-01
+Particle Rain,421897,particle-rain,particlerain-4.0.4-1.20.1-forge.jar,9707381,client,audio,,,,,MIT,,phase1,client launch OK 2026-12-01,latest 1.20.1 Forge file 2026-11-19,REMOVED 0.4.1 (performance),KEEP,2026-12-01
+Visuality: Reforged,704256,,visuality-forge-2.2.0.jar,8558855,client,audio,,,,,,,phase1,client launch OK 2026-12-01,Forge port,REMOVED 0.4.1 (performance),KEEP,2026-12-01
 Dynamic Lights,,dynamic-lights,1.9+mod,,,audio,,,,,Custom,,,N,Check Embeddium compatibility | latest 1.20.1 Forge file 2025-10-01,available,TBD,2026-12-01
 Oculus,581495,oculus,oculus-mc1.20.1-1.8.0.jar,6020952,client,audio,,,,,LGPL-3.0,,phase1,client launch OK 2026-12-01,latest 1.20.1 Forge file 2024-12-24,available,KEEP,2026-12-01
 Complementary Reimagined,,complementary-reimagined,,,,audio,,,,,,,,N,Shader pack; version-independent; ref only,available (shader),KEEP,2026-12-01
@@ -356,7 +356,7 @@ Puzzles Lib,495476,,PuzzlesLib-v8.1.36-1.20.1-Forge.jar,9130247,both,lib,,Requir
 Resourceful Config,714059,,resourcefulconfig-forge-1.20.1-2.1.3.jar,6231176,both,lib,,Required dependency (added by packwiz),,,,,phase1,server 2026-12-01,,,LIB,2026-12-01
 Sophisticated Core,618298,,sophisticatedcore-1.20.1-1.5.42.2509.jar,9893429,both,lib,,Required dependency (added by packwiz),,,,,phase1,server 2026-12-01,,,LIB,2026-12-01
 YUNG's API (Forge/NeoForge),421850,,YungsApi-1.20-Forge-4.0.6.jar,5769971,both,lib,,Required dependency (added by packwiz),,,,,phase1,server 2026-12-01,,,LIB,2026-12-01
-libIPN,679177,,libIPN-forge-1.20-4.0.2.jar,5208511,both,lib,,Required dependency (added by packwiz),,,,,phase1,server 2026-12-01,,,LIB,2026-12-01
+libIPN,679177,,libIPN-forge-1.20-4.0.2.jar,5208511,both,lib,,Required dependency (added by packwiz),,,,,phase1,server 2026-12-01,,REMOVED 0.4.1 (performance),LIB,2026-12-01
 Lithostitched,936015,,lithostitched-forge-1.20.1-1.4.12.jar,9486341,both,lib,,Required by Tectonic 3 (not declared on CurseForge),,,,,p2-batch01,server PASS 2026-12-01,Dependency pulled in by p2-batch01,available,LIB,2026-12-01
 Cristel Lib,856996,,cristellib-1.1.6-forge.jar,5869180,both,lib,,,,,,,p2-batch02,server PASS 2026-12-01,Dependency pulled in by p2-batch02,available,LIB,2026-12-01
 Library Ferret - Forge,532727,,libraryferret-forge-1.20.1-4.0.0.jar,4601234,both,lib,,,,,,,p2-batch02,server PASS 2026-12-01,Dependency pulled in by p2-batch02,available,LIB,2026-12-01
@@ -385,7 +385,7 @@ SuperMartijn642's Core Lib,454372,,supermartijn642corelib-1.1.26b-forge-mc1.20.1
 Amendments,896746,,amendments-1.20-2.2.6.jar,8657397,both,lib,,Supplementaries companion (asks for it on first launch),,,,,p2-batch08,server PASS 2026-12-01,Dependency pulled in by p2-batch08,available,LIB,2026-12-01
 Ranged Weapon API,962162,,ranged_weapon_api-forge-2.3.4+1.20.1.jar,8890972,both,lib,,,,,,,p2-batch08,server PASS 2026-12-01,Dependency pulled in by p2-batch08,available,LIB,2026-12-01
 Additional Structures,297680,,AdditionalStructures-1.20.x-(v.4.2.2).jar,5690527,both,struct,,More overworld structures,,,,,p2-batch09,server PASS 2026-12-01,New in Phase 2 batch 9 (not in the Phase 0 list),available,KEEP,2026-12-01
-Fish of Thieves,568372,,fish_of_thieves-mc1.20.1-v3.4.1-forge.jar,9845811,both,mobs,,Fish variety,,,,,p2-batch09,server PASS 2026-12-01,New in Phase 2 batch 9 (not in the Phase 0 list),available,KEEP,2026-12-01
+Fish of Thieves,568372,,fish_of_thieves-mc1.20.1-v3.4.1-forge.jar,9845811,both,mobs,,Fish variety,,,,,p2-batch09,server PASS 2026-12-01,New in Phase 2 batch 9 (not in the Phase 0 list),REMOVED 0.4.1 (performance),KEEP,2026-12-01
 MNS - Moog's Nether Structures,967466,,MoogsNetherStructures-universal-1.20-3.1.0.jar,8887939,both,struct,,Nether structures (T4),,,,,p2-batch09,server PASS 2026-12-01,New in Phase 2 batch 9 (not in the Phase 0 list),available,KEEP,2026-12-01
 MSS - Moog's Soaring Structures,1040210,,MoogsSoaringStructures-universal-1.20-2.2.0.jar,8931241,both,struct,,Sky structures,,,,,p2-batch09,server PASS 2026-12-01,New in Phase 2 batch 9 (not in the Phase 0 list),available,KEEP,2026-12-01
 Nether Exotics,486029,,nether-s-exoticism-1.20.1-1.2.9.jar,5825956,both,food,,Nether fruits and food,,,,,p2-batch09,server PASS 2026-12-01,New in Phase 2 batch 9 (not in the Phase 0 list),available,KEEP,2026-12-01
@@ -394,15 +394,15 @@ Tidal Towns,891880,,tidal-towns-2.0.jar,8926736,both,struct,,Ocean villages,,,,,
 YetAnotherConfigLib,667299,,yet_another_config_lib_v3-3.6.6+1.20.1-forge.jar,6336646,both,lib,,,,,,,p2-batch09,server PASS 2026-12-01,Dependency pulled in by p2-batch09,available,LIB,2026-12-01
 Aether: Lost Content Addon,318602,,lost_aether_content-1.20.1-1.2.3.jar,4927038,both,dims,,Aether add-on (also fixes Redux compat errors),,,,,batch10,server boot PASS 2026-12-01,Picked in batch10,available,KEEP,2026-12-01
 Ancient Aether,886751,,ancient_aether-0.9.10.jar,6400544,both,dims,,Aether add-on (also fixes Redux compat errors),,,,,batch10,server boot PASS 2026-12-01,Picked in batch10,available,KEEP,2026-12-01
-Another Furniture,610492,,another_furniture-forge-1.20.1-3.0.4.jar,7131795,both,build,,Furniture,,,,,batch10,server boot PASS 2026-12-01,Picked in batch10,available,KEEP,2026-12-01
-Critters and Companions,574913,,crittersandcompanions-forge-1.20.1-2.7.1.jar,8685426,both,mobs,,Small ambient creatures,,,,,batch10,server boot PASS 2026-12-01,Picked in batch10,available,KEEP,2026-12-01
+Another Furniture,610492,,another_furniture-forge-1.20.1-3.0.4.jar,7131795,both,build,,Furniture,,,,,batch10,server boot PASS 2026-12-01,Picked in batch10,REMOVED 0.4.1 (performance),KEEP,2026-12-01
+Critters and Companions,574913,,crittersandcompanions-forge-1.20.1-2.7.1.jar,8685426,both,mobs,,Small ambient creatures,,,,,batch10,server boot PASS 2026-12-01,Picked in batch10,REMOVED 0.4.1 (performance),KEEP,2026-12-01
 Doggy Talents Next,694492,,DoggyTalentsNext-1.20.1-1.19.3.jar,9916666,both,mobs,,Dog companions that level up,,,,,batch10,server boot PASS 2026-12-01,Picked in batch10,available,KEEP,2026-12-01
 Domestication Innovation,591149,,domesticationinnovation-1.7.1-1.20.1.jar,4911955,both,mobs,,Pet commands and enchants,,,,,batch10,server boot PASS 2026-12-01,Picked in batch10,available,KEEP,2026-12-01
 Dungeon Now Loading 2%,638535,,Dungeon Now Loading-forge-1.20.1-2.2.jar,8023973,both,struct,,Dungeons,,,,,batch10,server boot PASS 2026-12-01,Picked in batch10,available,KEEP,2026-12-01
-Exotic Birds,242830,,exoticbirds-1.20.1-1.0.1.jar,8365770,both,mobs,,Birds for a living world,,,,,batch10,server boot PASS 2026-12-01,Picked in batch10,available,KEEP,2026-12-01
-Grimoire of Gaia,228948,,GrimoireOfGaia4-1.20.1-4.0.0-alpha.12.jar,7187135,both,mobs,,"Fantasy creatures (v4 alpha, KI-45)",,,,,batch10,server boot PASS 2026-12-01,Picked in batch10,available,KEEP,2026-12-01
+Exotic Birds,242830,,exoticbirds-1.20.1-1.0.1.jar,8365770,both,mobs,,Birds for a living world,,,,,batch10,server boot PASS 2026-12-01,Picked in batch10,REMOVED 0.4.1 (performance),KEEP,2026-12-01
+Grimoire of Gaia,228948,,GrimoireOfGaia4-1.20.1-4.0.0-alpha.12.jar,7187135,both,mobs,,"Fantasy creatures (v4 alpha, KI-45)",,,,,batch10,server boot PASS 2026-12-01,Picked in batch10,REMOVED 0.4.1 (performance),KEEP,2026-12-01
 GTBC's SpellLib/API,1194714,,gtbcs_spell_lib-3.1.2-1.20.1.jar,9943903,both,lib,,,,,,,batch10,server boot PASS 2026-12-01,Dependency pulled in by batch10,available,LIB,2026-12-01
-Miner's Delight +,689630,,miners_delight-1.20.1-1.4.5-backport.jar,8154984,both,food,,Cave food,,,,,batch10,server boot PASS 2026-12-01,Picked in batch10,available,KEEP,2026-12-01
+Miner's Delight +,689630,,miners_delight-1.20.1-1.4.5-backport.jar,8154984,both,food,,Cave food,,,,,batch10,server boot PASS 2026-12-01,Picked in batch10,REMOVED 0.4.1 (performance),KEEP,2026-12-01
 Not Enough Animations,433760,,notenoughanimations-forge-1.12.7-mc1.20.1.jar,9396176,client,audio,,Third-person animations,,,,,batch10,server boot PASS 2026-12-01,Picked in batch10,available,KEEP,2026-12-01
 Ocean's Delight,841262,,oceansdelight-1.0.2-1.20.jar,4652060,both,food,,Seafood,,,,,batch10,server boot PASS 2026-12-01,Picked in batch10,available,KEEP,2026-12-01
 Supplementaries Squared,838411,,suppsquared-1.20-1.1.29.jar,7440331,both,build,,Supplementaries add-on,,,,,batch10,server boot PASS 2026-12-01,Picked in batch10,available,KEEP,2026-12-01
@@ -410,42 +410,42 @@ T.O Magic 'n Extras - Iron's Spells Addon,1046916,,traveloptics-7.2.0-1.20.1.jar
 Archer's Paradox,353399,,archers_paradox-1.20.1-5.0.0.17.jar,4970684,both,gear,,Special arrows,,,,,batch11,server boot PASS 2026-12-01,Picked in batch11,available,KEEP,2026-12-01
 ATi Structures,964608,,ATi Structures V1.4.7.jar,8984311,both,struct,,Varied overworld structures,,,,,batch11,server boot PASS 2026-12-01,Picked in batch11,available,KEEP,2026-12-01
 CoFH Core,69162,,cofh_core-1.20.1-11.0.2.56.jar,5374122,both,lib,,,,,,,batch11,server boot PASS 2026-12-01,Dependency pulled in by batch11,available,LIB,2026-12-01
-Crabber's Delight,892827,,crabbersdelight-1.20.1-1.2.3.jar,8006125,both,food,,Crabs and seafood,,,,,batch11,server boot PASS 2026-12-01,Picked in batch11,available,KEEP,2026-12-01
+Crabber's Delight,892827,,crabbersdelight-1.20.1-1.2.3.jar,8006125,both,food,,Crabs and seafood,,,,,batch11,server boot PASS 2026-12-01,Picked in batch11,REMOVED 0.4.1 (performance),KEEP,2026-12-01
 Easy Anvils,682567,,EasyAnvils-v8.0.2-1.20.1-Forge.jar,5156621,both,qol,,Anvil fixes (no Too Expensive),,,,,batch11,server boot PASS 2026-12-01,Picked in batch11,available,KEEP,2026-12-01
 Enderman Overhaul,574409,,endermanoverhaul-forge-1.20.1-1.0.4.jar,5019620,both,mobs,,Biome-specific Endermen,,,,,batch11,server boot PASS 2026-12-01,Picked in batch11,available,KEEP,2026-12-01
 Formations Nether,918840,,formationsnether-1.0.5.jar,5550420,both,struct,,Nether ruins and features,,,,,batch11,server boot PASS 2026-12-01,Picked in batch11,available,KEEP,2026-12-01
 Formations (Structure Library),915115,,formations-1.0.4-forge-mc1.20.2.jar,6789339,both,struct,,Small natural and ruined structures,,,,,batch11,server boot PASS 2026-12-01,Picked in batch11,available,KEEP,2026-12-01
 Hexerei,548599,,hexerei-0.4.2.3.jar,6314111,both,magic,,Witchcraft and herbalism,,,,,batch11,server boot PASS 2026-12-01,Picked in batch11,available,KEEP,2026-12-01
-Jade Addons (Neo/Forge),583345,,JadeAddons-1.20.1-Forge-5.5.1.jar,8203724,both,qol,,More Jade tooltips,,,,,batch11,server boot PASS 2026-12-01,Picked in batch11,available,KEEP,2026-12-01
+Jade Addons (Neo/Forge),583345,,JadeAddons-1.20.1-Forge-5.5.1.jar,8203724,both,qol,,More Jade tooltips,,,,,batch11,server boot PASS 2026-12-01,Picked in batch11,REMOVED 0.4.1 (performance),KEEP,2026-12-01
 Modonomicon,538392,,modonomicon-1.20.1-forge-1.79.3.jar,7446143,both,lib,,,,,,,batch11,server boot PASS 2026-12-01,Dependency pulled in by batch11,available,LIB,2026-12-01
 Occultism,361026,,occultism-1.20.1-1.158.0.jar,8194681,both,magic,,"Ritual magic and spirits (Dragon Familiar ritual removed, KI-47)",,,,,batch11,server boot PASS 2026-12-01,Picked in batch11,available,KEEP,2026-12-01
 SmartBrainLib (Forge/Fabric/Quilt),661293,,SmartBrainLib-forge-1.20.1-1.15.jar,5654964,both,lib,,,,,,,batch11,server boot PASS 2026-12-01,Dependency pulled in by batch11,available,LIB,2026-12-01
 Trade Cycling,570431,,trade-cycling-forge-1.20.1-1.0.18.jar,6497870,both,qol,,Reroll villager trades,,,,,batch11,server boot PASS 2026-12-01,Picked in batch11,available,KEEP,2026-12-01
 Armor of the Ages,975288,,Armor of the Ages-forge-1.20.1-1.3.16.jar,9040438,both,gear,,Historical armor sets,,,,,batch12,server boot PASS 2026-12-01,Picked in batch12,available,KEEP,2026-12-01
-Ars Instrumentum,580179,,ars_instrumentum-1.20.1-4.1.0.jar,5047343,both,magic,,Ars Nouveau tools,,,,,batch12,server boot PASS 2026-12-01,Picked in batch12,available,KEEP,2026-12-01
-Ars Ocultas,907843,,ars_ocultas-1.20.1-1.2.2-all.jar,5172064,both,magic,,Ars Nouveau add-on (dark magic),,,,,batch12,server boot PASS 2026-12-01,Picked in batch12,available,KEEP,2026-12-01
+Ars Instrumentum,580179,,ars_instrumentum-1.20.1-4.1.0.jar,5047343,both,magic,,Ars Nouveau tools,,,,,batch12,server boot PASS 2026-12-01,Picked in batch12,REMOVED 0.4.1 (performance),KEEP,2026-12-01
+Ars Ocultas,907843,,ars_ocultas-1.20.1-1.2.2-all.jar,5172064,both,magic,,Ars Nouveau add-on (dark magic),,,,,batch12,server boot PASS 2026-12-01,Picked in batch12,REMOVED 0.4.1 (performance),KEEP,2026-12-01
 Bountiful,309516,,Bountiful-6.0.4+1.20.1-forge.jar,5937417,both,kingdom,,Bounty boards for village quests,,,,,batch12,server boot PASS 2026-12-01,Picked in batch12,available,KEEP,2026-12-01
-Chat Heads,407206,,chat_heads-0.15.7-forge-1.20.jar,8642487,client,qol,,Player heads in chat,,,,,batch12,server boot PASS 2026-12-01,Picked in batch12,available,KEEP,2026-12-01
+Chat Heads,407206,,chat_heads-0.15.7-forge-1.20.jar,8642487,client,qol,,Player heads in chat,,,,,batch12,server boot PASS 2026-12-01,Picked in batch12,REMOVED 0.4.1 (performance),KEEP,2026-12-01
 Cooking for Blockheads,231484,,cookingforblockheads-forge-1.20.1-16.0.16.jar,9647269,both,food,,Kitchens,,,,,batch12,server boot PASS 2026-12-01,Picked in batch12,available,KEEP,2026-12-01
-Corn Delight[Forge],577805,,corn_delight-1.2.11-1.20.1.jar,8219677,both,food,,Corn crops and dishes,,,,,batch12,server boot PASS 2026-12-01,Picked in batch12,available,KEEP,2026-12-01
+Corn Delight[Forge],577805,,corn_delight-1.2.11-1.20.1.jar,8219677,both,food,,Corn crops and dishes,,,,,batch12,server boot PASS 2026-12-01,Picked in batch12,REMOVED 0.4.1 (performance),KEEP,2026-12-01
 Dynamic FPS,335493,,dynamic-fps-3.11.4+minecraft-1.20.0-forge.jar,7546908,client,qol,,Lower FPS when the game is in the background,,,,,batch12,server boot PASS 2026-12-01,Picked in batch12,available,KEEP,2026-12-01
 Kambrik,455585,,Kambrik-6.1.1+1.20.1-forge.jar,4654401,both,lib,,,,,,,batch12,server boot PASS 2026-12-01,Dependency pulled in by batch12,available,LIB,2026-12-01
 Leaves Be Gone,686435,,LeavesBeGone-v8.0.0-1.20.1-Forge.jar,4613293,both,qol,,Fast leaf decay,,,,,batch12,server boot PASS 2026-12-01,Picked in batch12,available,KEEP,2026-12-01
 Mysterious Mountain Lib,368098,,mysterious_mountain_lib-1.6.34-1.20.1.jar,7636232,both,lib,,,,,,,batch12,server boot PASS 2026-12-01,Dependency pulled in by batch12,available,LIB,2026-12-01
-Rustic Delight,1106612,,rusticdelight-forge-1.20.1-1.7.0.jar,8577696,both,food,,Rustic crops and dishes,,,,,batch12,server boot PASS 2026-12-01,Picked in batch12,available,KEEP,2026-12-01
+Rustic Delight,1106612,,rusticdelight-forge-1.20.1-1.7.0.jar,8577696,both,food,,Rustic crops and dishes,,,,,batch12,server boot PASS 2026-12-01,Picked in batch12,REMOVED 0.4.1 (performance),KEEP,2026-12-01
 The Conjurer,377798,,the-conjurer-1.20.1-1.1.6.jar,4733239,both,mobs,,Illager spellcaster mini-boss,,,,,batch12,server boot PASS 2026-12-01,Picked in batch12,available,KEEP,2026-12-01
 Better Villages - Forge,615352,,bettervillage-forge-1.20.1-3.3.1-all.jar,6563409,both,struct,,Nicer village paths and wells,,,,,batch13,server boot PASS 2026-12-01,Picked in batch13,available,KEEP,2026-12-01
 Cobweb,968456,,cobweb-forge-1.20.1-1.0.1.jar,6089406,both,lib,,,,,,,batch13,server boot PASS 2026-12-01,Dependency pulled in by batch13,available,LIB,2026-12-01
 CorgiLib,693313,,Corgilib-Forge-1.20.1-4.0.3.6.jar,9113598,both,lib,,,,,,,batch13,server boot PASS 2026-12-01,Dependency pulled in by batch13,available,LIB,2026-12-01
 Data Anchor,1203668,,Data_Anchor-forge-1.20.1-1.0.0.24.jar,9372695,both,lib,,,,,,,batch13,server boot PASS 2026-12-01,Dependency pulled in by batch13,available,LIB,2026-12-01
-Duckling,597248,,duckling-3.0.0-forge.jar,4620537,both,mobs,,Ducks,,,,,batch13,server boot PASS 2026-12-01,Picked in batch13,available,KEEP,2026-12-01
+Duckling,597248,,duckling-3.0.0-forge.jar,4620537,both,mobs,,Ducks,,,,,batch13,server boot PASS 2026-12-01,Picked in batch13,REMOVED 0.4.1 (performance),KEEP,2026-12-01
 "Enhanced Celestials - Blood, Blue, & Harvest (Super) Moons",438447,,Enhanced-Celestials-forge-1.20.1-5.0.3.3.jar,8592325,both,mobs,,Blood moons and harvest moons,,,,,batch13,server boot PASS 2026-12-01,Picked in batch13,available,KEEP,2026-12-01
-Fruits Delight,943774,,fruitsdelight-1.1.4.jar,9787900,both,food,,Fruit dishes,,,,,batch13,server boot PASS 2026-12-01,Picked in batch13,available,KEEP,2026-12-01
+Fruits Delight,943774,,fruitsdelight-1.1.4.jar,9787900,both,food,,Fruit dishes,,,,,batch13,server boot PASS 2026-12-01,Picked in batch13,REMOVED 0.4.1 (performance),KEEP,2026-12-01
 Harvest with ease,602171,,harvest-with-ease-forge-1.20.1-9.4.0.jar,5968744,both,qol,,Right-click harvest,,,,,batch13,server boot PASS 2026-12-01,Picked in batch13,available,KEEP,2026-12-01
 Illagers Wear Armor,407488,,illagersweararmor-1.20.1-1.5.0.jar,8255279,both,mobs,,Armored illagers,,,,,batch13,server boot PASS 2026-12-01,Picked in batch13,available,KEEP,2026-12-01
-Inventory HUD+,357540,,inventoryhud.forge.1.20.1-3.4.26.jar,5639966,client,qol,,Armor and inventory HUD,,,,,batch13,server boot PASS 2026-12-01,Picked in batch13,removed,CUT,2026-12-01
-Pick Up Notifier,351441,,PickUpNotifier-v8.0.0-1.20.1-Forge.jar,4613538,both,qol,,Shows picked up items,,,,,batch13,server boot PASS 2026-12-01,Picked in batch13,removed,CUT,2026-12-01
-StarbuncleMania,746215,,starbunclemania-1.20.1-1.2.3.0.jar,5908851,both,magic,,Ars Nouveau starbuncle add-on,,,,,batch13,server boot PASS 2026-12-01,Picked in batch13,available,KEEP,2026-12-01
+Inventory HUD+,357540,,inventoryhud.forge.1.20.1-3.4.26.jar,5639966,client,qol,,Armor and inventory HUD,,,,,batch13,server boot PASS 2026-12-01,Picked in batch13,REMOVED 0.4.1 (performance),CUT,2026-12-01
+Pick Up Notifier,351441,,PickUpNotifier-v8.0.0-1.20.1-Forge.jar,4613538,both,qol,,Shows picked up items,,,,,batch13,server boot PASS 2026-12-01,Picked in batch13,REMOVED 0.4.1 (performance),CUT,2026-12-01
+StarbuncleMania,746215,,starbunclemania-1.20.1-1.2.3.0.jar,5908851,both,magic,,Ars Nouveau starbuncle add-on,,,,,batch13,server boot PASS 2026-12-01,Picked in batch13,REMOVED 0.4.1 (performance),KEEP,2026-12-01
 Visual Workbench,500273,,VisualWorkbench-v8.0.1-1.20.1-Forge.jar,6798189,both,qol,,Items stay on crafting tables,,,,,batch13,server boot PASS 2026-12-01,Picked in batch13,available,KEEP,2026-12-01
 Wan's Ancient Beasts,1108604,,wan_ancient_beasts-forge_1.20.1_1.4.3.jar,8761414,both,mobs,,Ancient creatures,,,,,batch13,server boot PASS 2026-12-01,Picked in batch13,available,KEEP,2026-12-01
 Better End Cities - Vanilla,959431,,betterendcities-1.0.0-1.20.1.jar,5238542,both,struct,,Bigger End cities,,,,,batch14,server boot PASS 2026-12-02,Picked in batch14,available,KEEP,2026-12-02
@@ -453,15 +453,15 @@ Chalk,533748,,chalk-1.20.1-1.6.7.jar,7370654,both,qol,,Mark cave and dungeon pat
 Durability Tooltip,511040,,durabilitytooltip-1.2.0-forge-mc1.20.jar,8830059,client,qol,,Shows durability numbers,,,,,batch14,server boot PASS 2026-12-02,Picked in batch14,available,KEEP,2026-12-02
 Enhanced Boss Bars (Fabric/Forge/NeoForge),1063296,,enhanced_boss_bars-1.1.3-1.20.1-forge.jar,9500934,client,qol,,Styled boss bars,,,,,batch14,server boot PASS 2026-12-02,Picked in batch14,available,KEEP,2026-12-02
 Exposure,871755,,exposure-forge-1.20.1-1.9.24.jar,9529903,both,qol,,Cameras and photos for the friends' world,,,,,batch14,server boot PASS 2026-12-02,Picked in batch14,available,KEEP,2026-12-02
-Illager Additions,682835,,illager_additions-1.20.1-0.1.0-beta.jar,5643823,both,mobs,,More illager types (beta),,,,,batch14,server boot PASS 2026-12-02,Picked in batch14,available,KEEP,2026-12-02
-Make Bubbles Pop [Client] [Fabric/Forge],605235,,make_bubbles_pop-0.3.0-forge-mc1.19.4-1.20.4.jar,5532600,client,audio,,Bubble pop effect,,,,,batch14,server boot PASS 2026-12-02,Picked in batch14,available,KEEP,2026-12-02
+Illager Additions,682835,,illager_additions-1.20.1-0.1.0-beta.jar,5643823,both,mobs,,More illager types (beta),,,,,batch14,server boot PASS 2026-12-02,Picked in batch14,REMOVED 0.4.1 (performance),KEEP,2026-12-02
+Make Bubbles Pop [Client] [Fabric/Forge],605235,,make_bubbles_pop-0.3.0-forge-mc1.19.4-1.20.4.jar,5532600,client,audio,,Bubble pop effect,,,,,batch14,server boot PASS 2026-12-02,Picked in batch14,REMOVED 0.4.1 (performance),KEEP,2026-12-02
 Map Atlases [Forge],519759,,map_atlases-1.20-6.0.20.jar,8146282,both,qol,,Atlas of maps for exploring,,,,,batch14,server boot PASS 2026-12-02,Picked in batch14,available,KEEP,2026-12-02
 Model Gap Fix,676136,,modelfix-1.15.jar,5200949,client,qol,,Fixes gaps in item models,,,,,batch14,server boot PASS 2026-12-02,Picked in batch14,available,KEEP,2026-12-02
-Naturalist Delight,1236964,,farmerd_naturalist_compat-0.3-1.20.1.jar,8555848,both,food,,Farmer's Delight dishes from Naturalist animals,,,,,batch14,server boot PASS 2026-12-02,Picked in batch14,available,KEEP,2026-12-02
+Naturalist Delight,1236964,,farmerd_naturalist_compat-0.3-1.20.1.jar,8555848,both,food,,Farmer's Delight dishes from Naturalist animals,,,,,batch14,server boot PASS 2026-12-02,Picked in batch14,REMOVED 0.4.1 (performance),KEEP,2026-12-02
 Nyf's Spiders,686058,,nyfsspiders-Forge-1.20.1-3.0.2.jar,9013691,both,mobs,,Spiders climb walls properly,,,,,batch14,server boot PASS 2026-12-02,Picked in batch14,available,KEEP,2026-12-02
-Particular ✨ Reforged,1219053,,particular-1.20.1-Forge-1.6.1.jar,9595386,client,audio,,Particles from waterfalls and leaves,,,,,batch14,server boot PASS 2026-12-02,Picked in batch14,available,KEEP,2026-12-02
-Rats,323596,,Rats-1.20.1-8.1.3.jar,5904296,both,mobs,,Rats and plague doctors,,,,,batch14,server boot PASS 2026-12-02,Picked in batch14,available,KEEP,2026-12-02
-Subtle Effects,1023913,,SubtleEffects-forge-1.20.1-1.15.1-hotfix.1.jar,9166322,client,audio,,Ambient particles,,,,,batch14,server boot PASS 2026-12-02,Picked in batch14,available,KEEP,2026-12-02
+Particular ✨ Reforged,1219053,,particular-1.20.1-Forge-1.6.1.jar,9595386,client,audio,,Particles from waterfalls and leaves,,,,,batch14,server boot PASS 2026-12-02,Picked in batch14,REMOVED 0.4.1 (performance),KEEP,2026-12-02
+Rats,323596,,Rats-1.20.1-8.1.3.jar,5904296,both,mobs,,Rats and plague doctors,,,,,batch14,server boot PASS 2026-12-02,Picked in batch14,REMOVED 0.4.1 (performance),KEEP,2026-12-02
+Subtle Effects,1023913,,SubtleEffects-forge-1.20.1-1.15.1-hotfix.1.jar,9166322,client,audio,,Ambient particles,,,,,batch14,server boot PASS 2026-12-02,Picked in batch14,REMOVED 0.4.1 (performance),KEEP,2026-12-02
 Villages&Pillages,915531,,villagesandpillages-forge-2.0.0+mc1.20.1.jar,9027998,both,struct,,More village variety,,,,,batch14,server boot PASS 2026-12-02,Picked in batch14,available,KEEP,2026-12-02
 Drippy Loading Screen,511770,,drippyloadingscreen_forge_3.1.5_MC_1.20.1.jar,8552902,client,ui,,Custom loading screen (Designer Pack 5),,,,,batch15,"server boot PASS 2026-12-02 (client-only, not on server)",Picked in batch15,available,KEEP,server)
 Konkrete,410295,,konkrete_forge_1.8.0_MC_1.20-1.20.1.jar,5028413,client,lib,,,,,,,batch15,"server boot PASS 2026-12-02 (client-only, not on server)",Dependency pulled in by batch15,available,LIB,server)
