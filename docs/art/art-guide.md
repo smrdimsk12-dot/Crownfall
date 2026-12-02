@@ -46,7 +46,7 @@ Rule of thumb: **a T1 thing never uses T5 gold or T7 purple.** If a bandit has a
 
 ### 3.2 Colour ramps (shades of one colour)
 
-Each material is painted with a **ramp of 5 shades**: darkest shadow → shadow → base → light → highlight. New ramps get added here as new specs need them (deer: spec 6; copper, wood and flame: spec 7; Knightsteel, heraldic blue and cursed tarnish: spec 8; goblin: spec 9; holy stone: spec 14; moth: spec 16; Verdant Reach: specs 17–18; Pack 4: specs 20–31; Pack 5: specs 36–49).
+Each material is painted with a **ramp of 5 shades**: darkest shadow → shadow → base → light → highlight. New ramps get added here as new specs need them (deer: spec 6; copper, wood and flame: spec 7; Knightsteel, heraldic blue and cursed tarnish: spec 8; goblin: spec 9; holy stone: spec 14; moth: spec 16; Verdant Reach: specs 17–18; Pack 4: specs 20–31; Pack 5: specs 36–49; Pack 6: specs 50–64).
 
 | Ramp | 1 darkest | 2 shadow | 3 base | 4 light | 5 highlight |
 |---|---|---|---|---|---|
@@ -122,6 +122,20 @@ Each material is painted with a **ramp of 5 shades**: darkest shadow → shadow 
 | Salamander belly | `#8A4A22` | `#B46A34` | `#D88C4C` | `#ECAE70` | `#F8D29C` |
 | Slag glass | `#14121A` | `#22202C` | `#34303E` | `#4C4658` | `#7A6E86` |
 | Emberforged steel (T4) | `#1A1918` | `#2A2827` | `#3C3A3A` | `#575352` | `#78726E` |
+| Drowned skin | `#4E6670` | `#6A8490` | `#8AA2AC` | `#AAC0C8` | `#CCDCE2` |
+| Admiral navy (faded) | `#141E36` | `#1E2C4E` | `#2C3E68` | `#42588A` | `#647CAA` |
+| Coral | `#7A2E34` | `#A8444A` | `#D06660` | `#EC8E7C` | `#F8BCA6` |
+| Sea-glass (glow) | `#2E7A78` | `#44A4A0` | `#66C8C0` | `#94E2DA` | `#CAF4EE` |
+| Barnacle | `#5E5A52` | `#7E7A70` | `#A09A8E` | `#BEB8AC` | `#DCD6CA` |
+| Oilskin (faded) | `#5A4A1E` | `#7E6A2C` | `#A48C3E` | `#C4AC58` | `#DCC87E` |
+| Sea blue (Port Halcyon) | `#123A4E` | `#1C5670` | `#287694` | `#3E98B4` | `#6CBCD0` |
+| Drowned marble | `#6A8288` | `#8CA4AA` | `#B0C6CA` | `#D0E0E2` | `#EAF4F4` |
+| Sunforged gold (T5) | `#7A5414` | `#AE7E22` | `#D4A436` | `#E9B949` | `#F6DE8C` |
+| Skyglass (T5) | `#2E7E9A` | `#48A6C2` | `#64C2DC` | `#7FD8F2` | `#C2F0FC` |
+| Goat fleece | `#7C7A74` | `#A6A39A` | `#C9C6BC` | `#E2DFD6` | `#F6F4EE` |
+| Goat horn | `#3E3428` | `#5E5040` | `#7E6E58` | `#A09078` | `#C4B69E` |
+| Auburn hair | `#3E1C10` | `#62301A` | `#8A4626` | `#AE6238` | `#CC8452` |
+| Soot | `#1E1C1C` | `#2E2A2A` | `#403A38` | `#58504C` | `#726864` |
 
 Use all three skin ramps across the bandit textures so the bandits are a mixed crowd.
 

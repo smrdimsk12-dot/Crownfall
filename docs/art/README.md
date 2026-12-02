@@ -56,6 +56,21 @@ Specs for the art team (models, textures, animations). Start with the guide, the
 | [specs/emberforged-armor.md](specs/emberforged-armor.md) | **Asset 47.** T4 Emberforged Steel armor set (vanilla armor layers + 4 icons) |
 | [specs/emberforged-weapons.md](specs/emberforged-weapons.md) | **Asset 48.** T4 weapons: 5 icons, 6 crossbow frames, dwarven shield, 3D warhammer and Forgefather's Hammer |
 | [specs/t3-t4-trinkets.md](specs/t3-t4-trinkets.md) | **Asset 49.** Six elven T3 and six dwarven T4 trinkets: 12 icons |
+| [specs/drowned-king.md](specs/drowned-king.md) | **Asset 50.** The Drowned King, Act V boss of the Sunken Kingdom: model, 11 animations, glow |
+| [specs/drowned-throne.md](specs/drowned-throne.md) | **Asset 51.** The Drowned Throne: build plans for the avenue, the domed throne hall and the captain's cabin |
+| [specs/tide-wraith.md](specs/tide-wraith.md) | **Asset 52.** Tide Wraith: a drowned sailor's ghost in an oilskin, swirling water body |
+| [specs/coral-knight.md](specs/coral-knight.md) | **Asset 53.** Coral Knight: Port Halcyon's drowned guard, shell shield, cutlass or pike |
+| [specs/lantern-fish.md](specs/lantern-fish.md) | **Asset 54.** Lantern-fish: ambient glowing schools, three variants |
+| [specs/sunken-blocks.md](specs/sunken-blocks.md) | **Asset 55.** Sunken Kingdom blocks: 18 textures, drowned marble |
+| [specs/sunforged-armor.md](specs/sunforged-armor.md) | **Asset 56.** Sunforged armor (T5): white-gold plate with skyglass, 2 layers and 4 icons |
+| [specs/sunforged-weapons.md](specs/sunforged-weapons.md) | **Asset 57.** Sunforged weapons (T5): 3D longsword and spear, mace, sabre, bow, shield |
+| [specs/named-weapons-2.md](specs/named-weapons-2.md) | **Asset 58.** Named weapons 2: Tidebreaker, Lightbringer (with glow) and Whisper |
+| [specs/t5-trinkets.md](specs/t5-trinkets.md) | **Asset 59.** Eight T5 trinkets: four holy, four sea |
+| [specs/mire-witch-hut.md](specs/mire-witch-hut.md) | **Asset 60.** Mire Witch Huts: three small swamp builds on stilts |
+| [specs/knight-order-keep.md](specs/knight-order-keep.md) | **Asset 61.** Knight Order Keep: a friendly Crown Loyalist hub with a duelling yard, 5 pieces |
+| [specs/oath-shrines.md](specs/oath-shrines.md) | **Asset 62.** Six Oath shrine trial builds and five shrine textures |
+| [specs/cliff-goat.md](specs/cliff-goat.md) | **Asset 63.** Cliff Goat: shaggy mountain goat, shearable fleece, leap animation |
+| [specs/deepforge-dwarf.md](specs/deepforge-dwarf.md) | **Asset 64.** Deepforge Dwarves: friendly smith and trader NPCs, one model |
 | [templates/](templates/) | UV guide images for the armor layers and the shield (real size + labelled large) |
 
 Source files (`.bbmodel`) go in `art/blockbench/`, concept images in `art/concepts/<name>/`. Exported files go in `custom-mod/src/main/resources/assets/crownfall/` as listed in each spec.
