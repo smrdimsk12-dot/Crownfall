@@ -22,7 +22,7 @@ Spec §18. Mods go in as batches of 25 or fewer. After each batch we run a serve
 | 14 | batch-14-research-5.csv | 15 | Map Atlases, Chalk, Exposure (cameras), Rats, Villages & Pillages, Better End Cities, Illager Additions, Nyf's Spiders, Naturalist Delight, client effects (Subtle Effects, Particular, Enhanced Boss Bars…) | PASS, Done 152 s | Mobs of Mythology removed (Drake); Rats dragon upgrade recipe removed (KI-54) |
 | 15 | batch-15-menus.csv | 2 | Drippy Loading Screen + FancyMenu (with Konkrete, Melody) for Designer Pack 5's loading screen and main menu | PASS (client-only, not on the server) | Needs a client launch to check |
 
-**Total: 398 mod jars + 2 resource packs** (Phase 1 had 121). Batches 1–15 picked 242 mods; the rest are dependencies.
+**Total: 398 CurseForge mod jars + the bundled Crownfall jar (0.3.0-alpha.3, from PR #8) + 2 resource packs** (Phase 1 had 121). Batches 1–15 picked 242 mods; the rest are dependencies.
 
 ## Client-side mods to check by launching the client
 
