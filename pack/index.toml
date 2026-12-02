@@ -69,6 +69,10 @@ file = "defaultconfigs/champions-server.toml"
 hash = "5d064d34c7b1261af91665a0d6904fb87fbfc57efb6c1c46186b1cc7801cc513"
 
 [[files]]
+file = "defaultconfigs/pmmo-client.toml"
+hash = "0bc05072746936a5e5585175e213d24c957089ece713aa4bb38e8d7faeb00940"
+
+[[files]]
 file = "kubejs/data/aether/leveling_settings/dimensions/the_aether.json"
 hash = "2d594dabfb0fd7c7fde6c7fa3568436084d91668d3859e28d6e9cdf61f6cde77"
 
@@ -1083,11 +1087,6 @@ hash = "8da51e31d146df07a51fa173d5c1d3f99affb78e478945e2c19f6af412212cd6"
 metafile = true
 
 [[files]]
-file = "mods/inventory-hud-forge.pw.toml"
-hash = "9928c8f1f67cdc3ccdddef9fe63831a328b44dca1f6be9ebc086fc7d25747826"
-metafile = true
-
-[[files]]
 file = "mods/inventory-profiles-next.pw.toml"
 hash = "5900123bd3234db14a14722f3a70b4cb89a9405b93820a402a74f8264919a466"
 metafile = true
@@ -1570,11 +1569,6 @@ metafile = true
 [[files]]
 file = "mods/pehkui.pw.toml"
 hash = "ff455d3439b8e4ffbf78dc1e8998c1b59200bd10c74c77f9fe90e98f606e0f0d"
-metafile = true
-
-[[files]]
-file = "mods/pick-up-notifier.pw.toml"
-hash = "0fd5b27087ffe34d22dbdbdec6cae53f0a58b839ab8e4c423a5255f2b406e27b"
 metafile = true
 
 [[files]]
