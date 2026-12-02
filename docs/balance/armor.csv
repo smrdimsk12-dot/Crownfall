@@ -1,5 +1,866 @@
-id,name,source_mod,tier,slot,weight_class,armor,toughness,knockback_resist,extra_attributes,set_name,set_bonus_2,set_bonus_4,budget_armor,pct_over_budget,action,notes
-crownfall:squires_steel_helmet,Squire's Steel Helmet,crownfall,T1,HEAD,medium,3,1.0,0,,Squire's Steel,,,,,keep,Set total 16 armor (iron 15 / diamond 20); durability x20 (iron 15); set bonus TBD (Phase 4)
-crownfall:squires_steel_chestplate,Squire's Steel Chestplate,crownfall,T1,CHEST,medium,6,1.0,0,,Squire's Steel,,,,,keep,Set total 16 armor (iron 15 / diamond 20); durability x20 (iron 15); set bonus TBD (Phase 4)
-crownfall:squires_steel_leggings,Squire's Steel Leggings,crownfall,T1,LEGS,medium,5,1.0,0,,Squire's Steel,,,,,keep,Set total 16 armor (iron 15 / diamond 20); durability x20 (iron 15); set bonus TBD (Phase 4)
-crownfall:squires_steel_boots,Squire's Steel Boots,crownfall,T1,FEET,medium,2,1.0,0,,Squire's Steel,,,,,keep,Set total 16 armor (iron 15 / diamond 20); durability x20 (iron 15); set bonus TBD (Phase 4)
+id,source_mod,tier,slot,armor,toughness,knockback_resist,extra_attributes,set_name,set_armor_full,set_toughness_full,budget_armor,budget_toughness,pct_over_budget,action,tier_reason,notes
+alexscaves:rainbounce_boots,alexscaves,T0,FEET,2,0,0,,alexscaves:rainbounce,13.3,0.0,8,0,66.7,keep,armor stats,
+alexsmobs:fedora,alexsmobs,T0,HEAD,2,0.5,0,,alexsmobs:fedora,13.3,3.3,8,0,999,keep,armor stats,
+alexsmobs:flying_fish_boots,alexsmobs,T0,FEET,1,0,0,forge:swim_speed,alexsmobs:flying_fish,6.7,0.0,8,0,0,keep,armor stats,
+alexsmobs:novelty_hat,alexsmobs,T0,HEAD,2,0,0,,alexsmobs:novelty,13.3,0.0,8,0,66.7,keep,armor stats,
+alexsmobs:sombrero,alexsmobs,T0,HEAD,2,0.5,0,,alexsmobs:sombrero,13.3,3.3,8,0,999,keep,armor stats,
+alexsmobs:tarantula_hawk_elytra,alexsmobs,T0,CHEST,3,0,0,,alexsmobs:tarantula_hawk_elytra,7.5,0.0,8,0,0,keep,armor stats,
+alexsmobs:unsettling_kimono,alexsmobs,T0,CHEST,3,0,0,forge:block_reach forge:entity_reach,alexsmobs:unsettling_kimono,7.5,0.0,8,0,0,keep,armor stats,
+born_in_chaos_v1:damned_demomans_hat_helmet,born_in_chaos_v1,T0,HEAD,2,0,0,,born_in_chaos_v1:damned_demomans_helmet,13.3,0.0,8,0,66.7,keep,armor stats,
+born_in_chaos_v1:killer_rabbit_ears_helmet,born_in_chaos_v1,T0,HEAD,2,0,0,,born_in_chaos_v1:killer_rabbit_ears,13.3,0.0,8,0,66.7,keep,armor stats,
+brewery:brewfest_boots,brewery,T0,FEET,1,0,0,,brewery:brewfest,6.7,0.0,8,0,0,keep,armor stats,
+brewery:brewfest_shoes,brewery,T0,FEET,1,0,0,,brewery:brewfest,6.7,0.0,8,0,0,keep,armor stats,
+brewery:brewfest_hat,brewery,T0,HEAD,1,0,0,,brewery:brewfest,6.7,0.0,8,0,0,keep,armor stats,
+brewery:brewfest_blouse,brewery,T0,CHEST,3,0,0,,brewery:brewfest_blouse,7.5,0.0,8,0,0,keep,armor stats,
+brewery:brewfest_dress,brewery,T0,LEGS,2,0,0,,brewery:brewfest_dress,6.7,0.0,8,0,0,keep,armor stats,
+brewery:brewfest_hat_red,brewery,T0,HEAD,1,0,0,,brewery:brewfest_red,6.7,0.0,8,0,0,keep,armor stats,
+brewery:brewfest_regalia,brewery,T0,CHEST,3,0,0,,brewery:brewfest_regalia,7.5,0.0,8,0,0,keep,armor stats,
+brewery:brewfest_trousers,brewery,T0,LEGS,2,0,0,,brewery:brewfest_trousers,6.7,0.0,8,0,0,keep,armor stats,
+conjurer_illager:conjurer_hat,conjurer_illager,T0,HEAD,1,0,0,,conjurer_illager:conjurer,6.7,0.0,8,0,0,keep,armor stats,
+crabbersdelight:pearl_necklace,crabbersdelight,T0,CHEST,0,0,0,,crabbersdelight:pearl_necklace,0.0,0.0,8,0,0,keep,armor stats,
+crittersandcompanions:acorn_hat,crittersandcompanions,T0,HEAD,1,0,0,minecraft:generic.max_health,crittersandcompanions:acorn,6.7,0.0,8,0,0,keep,armor stats,
+darkerdepths:glowshroom_cap,darkerdepths,T0,HEAD,0,0,0,,darkerdepths:glowshroom,0.0,0.0,8,0,0,keep,armor stats,
+dungeons_plus:frosted_cowl,dungeons_plus,T0,HEAD,2,0,0,,dungeons_plus:frosted_cowl,13.3,0.0,8,0,66.7,keep,armor stats,
+endermanoverhaul:badlands_hood,endermanoverhaul,T0,CHEST,4,0,0,,endermanoverhaul:badlands,10.0,0.0,8,0,25.0,keep,armor stats,
+endermanoverhaul:savanna_hood,endermanoverhaul,T0,CHEST,4,0,0,,endermanoverhaul:savanna,10.0,0.0,8,0,25.0,keep,armor stats,
+endermanoverhaul:snowy_hood,endermanoverhaul,T0,CHEST,4,0,0,,endermanoverhaul:snowy,10.0,0.0,8,0,25.0,keep,armor stats,
+galosphere:sterling_chestplate,galosphere,T0,CHEST,4,0,0,galosphere:illager_resistance,galosphere:sterling,9.0,0.0,8,0,12.5,keep,armor stats,
+galosphere:sterling_boots,galosphere,T0,FEET,1,0,0,galosphere:illager_resistance,galosphere:sterling,9.0,0.0,8,0,12.5,keep,armor stats,
+galosphere:sterling_helmet,galosphere,T0,HEAD,1,0,0,galosphere:illager_resistance,galosphere:sterling,9.0,0.0,8,0,12.5,keep,armor stats,
+galosphere:sterling_leggings,galosphere,T0,LEGS,3,0,0,galosphere:illager_resistance,galosphere:sterling,9.0,0.0,8,0,12.5,keep,armor stats,
+illager_additions:beamloger_chestplate,illager_additions,T0,CHEST,3,0,0,,illager_additions:beamloger,7.0,0.0,8,0,0,keep,armor stats,
+illager_additions:beamloger_boots,illager_additions,T0,FEET,1,0,0,,illager_additions:beamloger,7.0,0.0,8,0,0,keep,armor stats,
+illager_additions:beamloger_helmet,illager_additions,T0,HEAD,1,0,0,,illager_additions:beamloger,7.0,0.0,8,0,0,keep,armor stats,
+illager_additions:beamloger_leggings,illager_additions,T0,LEGS,2,0,0,,illager_additions:beamloger,7.0,0.0,8,0,0,keep,armor stats,
+illager_additions:cowboy_robes,illager_additions,T0,CHEST,3,0,0,,illager_additions:cowboy,7.0,0.0,8,0,0,keep,armor stats,
+illager_additions:cowboy_shoes,illager_additions,T0,FEET,1,0,0,,illager_additions:cowboy,7.0,0.0,8,0,0,keep,armor stats,
+illager_additions:cowboy_hat,illager_additions,T0,HEAD,1,0,0,,illager_additions:cowboy,7.0,0.0,8,0,0,keep,armor stats,
+illager_additions:cowboy_pants,illager_additions,T0,LEGS,2,0,0,,illager_additions:cowboy,7.0,0.0,8,0,0,keep,armor stats,
+illager_additions:hammer_leaper_chestplate,illager_additions,T0,CHEST,3,0,0,,illager_additions:hammer_leaper,7.0,0.0,8,0,0,keep,armor stats,
+illager_additions:hammer_leaper_boots,illager_additions,T0,FEET,1,0,0,,illager_additions:hammer_leaper,7.0,0.0,8,0,0,keep,armor stats,
+illager_additions:hammer_leaper_helmet,illager_additions,T0,HEAD,1,0,0,,illager_additions:hammer_leaper,7.0,0.0,8,0,0,keep,armor stats,
+illager_additions:hammer_leaper_leggings,illager_additions,T0,LEGS,2,0,0,,illager_additions:hammer_leaper,7.0,0.0,8,0,0,keep,armor stats,
+illager_additions:red_samurai_robes,illager_additions,T0,CHEST,3,0,0,,illager_additions:red_samurai,7.1,0.0,8,0,0,keep,armor stats,
+illager_additions:red_samurai_shoes,illager_additions,T0,FEET,1,0,0,,illager_additions:red_samurai,7.1,0.0,8,0,0,keep,armor stats,
+illager_additions:red_samurai_pants,illager_additions,T0,LEGS,2,0,0,,illager_additions:red_samurai,7.1,0.0,8,0,0,keep,armor stats,
+immersive_armors:bone_chestplate,immersive_armors,T0,CHEST,3,0,0,minecraft:generic.attack_damage minecraft:generic.attack_speed minecraft:generic.luck minecraft:generic.max_health minecraft:generic.movement_speed,immersive_armors:bone,7.0,0.0,8,0,0,keep,armor stats,
+immersive_armors:bone_boots,immersive_armors,T0,FEET,1,0,0,minecraft:generic.attack_damage minecraft:generic.attack_speed minecraft:generic.luck minecraft:generic.max_health minecraft:generic.movement_speed,immersive_armors:bone,7.0,0.0,8,0,0,keep,armor stats,
+immersive_armors:bone_helmet,immersive_armors,T0,HEAD,1,0,0,minecraft:generic.attack_damage minecraft:generic.attack_speed minecraft:generic.luck minecraft:generic.max_health minecraft:generic.movement_speed,immersive_armors:bone,7.0,0.0,8,0,0,keep,armor stats,
+immersive_armors:bone_leggings,immersive_armors,T0,LEGS,2,0,0,minecraft:generic.attack_damage minecraft:generic.attack_speed minecraft:generic.luck minecraft:generic.max_health minecraft:generic.movement_speed,immersive_armors:bone,7.0,0.0,8,0,0,keep,armor stats,
+immersive_armors:robe_boots,immersive_armors,T0,FEET,1,0,0,minecraft:generic.attack_damage minecraft:generic.attack_speed minecraft:generic.luck minecraft:generic.max_health minecraft:generic.movement_speed,immersive_armors:boots,6.7,0.0,8,0,0,keep,armor stats,
+immersive_armors:robe_chestplate,immersive_armors,T0,CHEST,3,0,0,minecraft:generic.attack_damage minecraft:generic.attack_speed minecraft:generic.luck minecraft:generic.max_health minecraft:generic.movement_speed,immersive_armors:chestplate,7.5,0.0,8,0,0,keep,armor stats,
+immersive_armors:robe_helmet,immersive_armors,T0,HEAD,2,0,0,minecraft:generic.attack_damage minecraft:generic.attack_speed minecraft:generic.luck minecraft:generic.max_health minecraft:generic.movement_speed,immersive_armors:helmet,13.3,0.0,8,0,66.7,keep,armor stats,
+immersive_armors:robe_leggings,immersive_armors,T0,LEGS,2,0,0,minecraft:generic.attack_damage minecraft:generic.attack_speed minecraft:generic.luck minecraft:generic.max_health minecraft:generic.movement_speed,immersive_armors:leggings,6.7,0.0,8,0,0,keep,armor stats,
+immersive_armors:wooden_chestplate,immersive_armors,T0,CHEST,3,0,0,minecraft:generic.attack_damage minecraft:generic.attack_speed minecraft:generic.luck minecraft:generic.max_health minecraft:generic.movement_speed,immersive_armors:wooden,7.0,0.0,8,0,0,keep,armor stats,
+immersive_armors:wooden_boots,immersive_armors,T0,FEET,1,0,0,minecraft:generic.attack_damage minecraft:generic.attack_speed minecraft:generic.luck minecraft:generic.max_health minecraft:generic.movement_speed,immersive_armors:wooden,7.0,0.0,8,0,0,keep,armor stats,
+immersive_armors:wooden_helmet,immersive_armors,T0,HEAD,1,0,0,minecraft:generic.attack_damage minecraft:generic.attack_speed minecraft:generic.luck minecraft:generic.max_health minecraft:generic.movement_speed,immersive_armors:wooden,7.0,0.0,8,0,0,keep,armor stats,
+immersive_armors:wooden_leggings,immersive_armors,T0,LEGS,2,0,0,minecraft:generic.attack_damage minecraft:generic.attack_speed minecraft:generic.luck minecraft:generic.max_health minecraft:generic.movement_speed,immersive_armors:wooden,7.0,0.0,8,0,0,keep,armor stats,
+irons_spellbooks:tarnished_helmet,irons_spellbooks,T0,HEAD,0,0,0,irons_spellbooks:mana_regen irons_spellbooks:max_mana minecraft:generic.attack_damage,irons_spellbooks:tarnished,0.0,0.0,8,0,0,keep,armor stats,
+magistuarmory:barbute,magistuarmory,T0,HEAD,2,0.5,0,,magistuarmory:barbute,13.3,3.3,8,0,999,keep,armor stats,
+magistuarmory:coif,magistuarmory,T0,HEAD,1,0,0,,magistuarmory:coif,6.7,0.0,8,0,0,keep,armor stats,
+magistuarmory:crown_decoration,magistuarmory,T0,HEAD,2,0,0,,magistuarmory:decoration,13.3,0.0,8,0,66.7,keep,armor stats,
+magistuarmory:face_helmet,magistuarmory,T0,HEAD,2,0.30000001192092896,0,,magistuarmory:face,13.3,2.0,8,0,999,keep,armor stats,
+magistuarmory:flowercrown_decoration,magistuarmory,T0,HEAD,2,0,0,,magistuarmory:flowercrown_decoration,13.3,0.0,8,0,66.7,keep,armor stats,
+magistuarmory:gambeson_chestplate,magistuarmory,T0,CHEST,3,0,0,,magistuarmory:gambeson,7.3,0.0,8,0,0,keep,armor stats,
+magistuarmory:gambeson_boots,magistuarmory,T0,FEET,1,0,0,,magistuarmory:gambeson,7.3,0.0,8,0,0,keep,armor stats,
+magistuarmory:kettlehat,magistuarmory,T0,HEAD,2,0.5,0,,magistuarmory:kettlehat,13.3,3.3,8,0,999,keep,armor stats,
+magistuarmory:minicrown_decoration,magistuarmory,T0,HEAD,2,0,0,,magistuarmory:minicrown_decoration,13.3,0.0,8,0,66.7,keep,armor stats,
+magistuarmory:norman_helmet,magistuarmory,T0,HEAD,2,0.20000000298023224,0,,magistuarmory:norman,13.3,1.3,8,0,999,keep,armor stats,
+magistuarmory:pantyhose,magistuarmory,T0,LEGS,1,0,0,,magistuarmory:pantyhose,3.3,0.0,8,0,0,keep,armor stats,
+magistuarmory:rustedbarbute,magistuarmory,T0,HEAD,2,0,0,,magistuarmory:rustedbarbute,13.3,0.0,8,0,66.7,keep,armor stats,
+magistuarmory:rustedkettlehat,magistuarmory,T0,HEAD,2,0,0,,magistuarmory:rustedkettlehat,13.3,0.0,8,0,66.7,keep,armor stats,
+magistuarmory:rustednorman_helmet,magistuarmory,T0,HEAD,2,0,0,,magistuarmory:rustednorman,13.3,0.0,8,0,66.7,keep,armor stats,
+magistuarmory:shishak,magistuarmory,T0,HEAD,2,0.30000001192092896,0,,magistuarmory:shishak,13.3,2.0,8,0,999,keep,armor stats,
+minecolonies:build_goggles,minecolonies,T0,HEAD,0,0,0,,minecolonies:build_goggles,0.0,0.0,8,0,0,keep,armor stats,
+minecolonies:santa_hat,minecolonies,T0,HEAD,0,0,0,,minecolonies:santa,0.0,0.0,8,0,0,keep,armor stats,
+minecraft:leather_chestplate,minecraft,T0,CHEST,3,0,0,,minecraft:leather,7.0,0.0,8,0,0,keep,armor stats,
+minecraft:leather_boots,minecraft,T0,FEET,1,0,0,,minecraft:leather,7.0,0.0,8,0,0,keep,armor stats,
+minecraft:leather_helmet,minecraft,T0,HEAD,1,0,0,,minecraft:leather,7.0,0.0,8,0,0,keep,armor stats,
+minecraft:leather_leggings,minecraft,T0,LEGS,2,0,0,,minecraft:leather,7.0,0.0,8,0,0,keep,armor stats,
+minecraft:turtle_helmet,minecraft,T0,HEAD,2,0,0,,minecraft:turtle,13.3,0.0,8,0,66.7,keep,armor stats,
+mowziesmobs:geomancer_beads,mowziesmobs,T0,HEAD,2,1,0,,mowziesmobs:geomancer_beads,13.3,6.7,8,0,999,keep,armor stats,
+mowziesmobs:geomancer_sandals,mowziesmobs,T0,FEET,2,1,0,,mowziesmobs:geomancer_sandals,13.3,6.7,8,0,999,keep,armor stats,
+mowziesmobs:sol_visage,mowziesmobs,T0,HEAD,2,0,0,,mowziesmobs:sol_visage,13.3,0.0,8,0,66.7,keep,armor stats,
+mowziesmobs:umvuthana_mask_bliss,mowziesmobs,T0,HEAD,1,0,0,,mowziesmobs:umvuthana_bliss,6.7,0.0,8,0,0,keep,armor stats,
+mowziesmobs:umvuthana_mask_faith,mowziesmobs,T0,HEAD,1,0,0,,mowziesmobs:umvuthana_faith,6.7,0.0,8,0,0,keep,armor stats,
+mowziesmobs:umvuthana_mask_fear,mowziesmobs,T0,HEAD,1,0,0,,mowziesmobs:umvuthana_fear,6.7,0.0,8,0,0,keep,armor stats,
+mowziesmobs:umvuthana_mask_fury,mowziesmobs,T0,HEAD,1,0,0,,mowziesmobs:umvuthana_fury,6.7,0.0,8,0,0,keep,armor stats,
+mowziesmobs:umvuthana_mask_misery,mowziesmobs,T0,HEAD,1,0,0,,mowziesmobs:umvuthana_misery,6.7,0.0,8,0,0,keep,armor stats,
+mowziesmobs:umvuthana_mask_rage,mowziesmobs,T0,HEAD,1,0,0,,mowziesmobs:umvuthana_rage,6.7,0.0,8,0,0,keep,armor stats,
+mowziesmobs:wrought_helmet,mowziesmobs,T0,HEAD,2,0,0.10000000149011612,,mowziesmobs:wrought,13.3,0.0,8,0,66.7,keep,armor stats,
+occultism:otherworld_goggles,occultism,T0,HEAD,2,0,0,,occultism:otherworld_goggles,13.3,0.0,8,0,66.7,keep,armor stats,
+quark:backpack,quark,T0,CHEST,0,0,0,,quark:backpack,0.0,0.0,8,0,0,keep,armor stats,
+quark:forgotten_hat,quark,T0,HEAD,1,0,0,forge:block_reach forge:entity_reach minecraft:generic.luck,quark:forgotten,6.7,0.0,8,0,0,keep,armor stats,
+rats:archeologist_hat,rats,T0,HEAD,1,0,0,,rats:archeologist,6.7,0.0,8,0,0,keep,armor stats,
+rats:aviator_hat,rats,T0,HEAD,1,0,0,,rats:aviator,6.7,0.0,8,0,0,keep,armor stats,
+rats:chef_toque,rats,T0,HEAD,1,0,0,,rats:chef_toque,6.7,0.0,8,0,0,keep,armor stats,
+rats:exterminator_hat,rats,T0,HEAD,1,0,0,,rats:exterminator,6.7,0.0,8,0,0,keep,armor stats,
+rats:farmer_hat,rats,T0,HEAD,1,0,0,,rats:farmer,6.7,0.0,8,0,0,keep,armor stats,
+rats:fisherman_hat,rats,T0,HEAD,1,0,0,,rats:fisherman,6.7,0.0,8,0,0,keep,armor stats,
+rats:ghost_pirat_hat,rats,T0,HEAD,1,0,0,,rats:ghost_pirat,6.7,0.0,8,0,0,keep,armor stats,
+rats:halo_hat,rats,T0,HEAD,1,0,0,,rats:halo,6.7,0.0,8,0,0,keep,armor stats,
+rats:military_hat,rats,T0,HEAD,1,0,0,,rats:military,6.7,0.0,8,0,0,keep,armor stats,
+rats:piper_hat,rats,T0,HEAD,2,0,0,,rats:piper,13.3,0.0,8,0,66.7,keep,armor stats,
+rats:pirat_hat,rats,T0,HEAD,1,0,0,,rats:pirat,6.7,0.0,8,0,0,keep,armor stats,
+rats:rat_fez,rats,T0,HEAD,1,0,0,,rats:rat_fez,6.7,0.0,8,0,0,keep,armor stats,
+rats:rat_king_crown,rats,T0,HEAD,1,0,0,,rats:rat_king,6.7,0.0,8,0,0,keep,armor stats,
+rats:santa_hat,rats,T0,HEAD,1,0,0,,rats:santa,6.7,0.0,8,0,0,keep,armor stats,
+rats:top_hat,rats,T0,HEAD,1,0,0,,rats:top,6.7,0.0,8,0,0,keep,armor stats,
+savage_and_ravage:mask_of_dishonesty,savage_and_ravage,T0,HEAD,1,0,0,,savage_and_ravage:of_dishonesty,6.7,0.0,8,0,0,keep,armor stats,
+soulsweapons:soul_robes_boots,soulsweapons,T0,FEET,2,0,0,,soulsweapons:soul_boots,13.3,0.0,8,0,66.7,keep,armor stats,
+soulsweapons:soul_robes_chestplate,soulsweapons,T0,CHEST,4,0,0,,soulsweapons:soul_chestplate,10.0,0.0,8,0,25.0,keep,armor stats,
+soulsweapons:soul_robes_leggings,soulsweapons,T0,LEGS,3,0,0,,soulsweapons:soul_leggings,10.0,0.0,8,0,25.0,keep,armor stats,
+vinery:straw_hat,vinery,T0,HEAD,1,0,0,,vinery:straw,6.7,0.0,8,0,0,keep,armor stats,
+vinery:winemaker_boots,vinery,T0,FEET,1,0,0,,vinery:winemaker,6.7,0.0,8,0,0,keep,armor stats,
+vinery:winemaker_leggings,vinery,T0,LEGS,2,0,0,,vinery:winemaker,6.7,0.0,8,0,0,keep,armor stats,
+vinery:winemaker_apron,vinery,T0,CHEST,3,0,0,,vinery:winemaker_apron,7.5,0.0,8,0,0,keep,armor stats,
+whisperwoods:hirschgeist_skull,whisperwoods,T0,HEAD,2,0,0,,whisperwoods:hirschgeist_skull,13.3,0.0,8,0,66.7,keep,armor stats,
+alexscaves:cloak_of_darkness,alexscaves,T1,CHEST,5,0.5,0,,alexscaves:cloak_of_darkness,12.5,1.2,16,4,-21.9,keep,armor stats,
+alexscaves:diving_chestplate,alexscaves,T1,CHEST,6,0,0,,alexscaves:diving,15.0,0.0,16,4,-6.2,keep,armor stats,
+alexscaves:diving_boots,alexscaves,T1,FEET,2,0,0,,alexscaves:diving,15.0,0.0,16,4,-6.2,keep,armor stats,
+alexscaves:diving_helmet,alexscaves,T1,HEAD,2,0,0,,alexscaves:diving,15.0,0.0,16,4,-6.2,keep,armor stats,
+alexscaves:diving_leggings,alexscaves,T1,LEGS,5,0,0,forge:swim_speed,alexscaves:diving,15.0,0.0,16,4,-6.2,keep,armor stats,
+alexscaves:gingerbread_chestplate,alexscaves,T1,CHEST,4,0,0,minecraft:generic.movement_speed,alexscaves:gingerbread,13.0,0.0,16,4,-18.8,keep,armor stats,
+alexscaves:gingerbread_boots,alexscaves,T1,FEET,2,0,0,minecraft:generic.movement_speed,alexscaves:gingerbread,13.0,0.0,16,4,-18.8,keep,armor stats,
+alexscaves:gingerbread_helmet,alexscaves,T1,HEAD,2,0,0,minecraft:generic.movement_speed,alexscaves:gingerbread,13.0,0.0,16,4,-18.8,keep,armor stats,
+alexscaves:gingerbread_leggings,alexscaves,T1,LEGS,5,0,0,minecraft:generic.movement_speed,alexscaves:gingerbread,13.0,0.0,16,4,-18.8,keep,armor stats,
+alexscaves:hazmat_chestplate,alexscaves,T1,CHEST,4,0.5,0,,alexscaves:hazmat,13.0,2.0,16,4,-18.8,keep,armor stats,
+alexscaves:hazmat_boots,alexscaves,T1,FEET,2,0.5,0,,alexscaves:hazmat,13.0,2.0,16,4,-18.8,keep,armor stats,
+alexscaves:hazmat_mask,alexscaves,T1,HEAD,2,0.5,0,,alexscaves:hazmat,13.0,2.0,16,4,-18.8,keep,armor stats,
+alexscaves:hazmat_leggings,alexscaves,T1,LEGS,5,0.5,0,,alexscaves:hazmat,13.0,2.0,16,4,-18.8,keep,armor stats,
+alexscaves:primordial_tunic,alexscaves,T1,CHEST,4,0,0,,alexscaves:primordial,11.8,0.0,16,4,-26.5,keep,armor stats,
+alexscaves:primordial_helmet,alexscaves,T1,HEAD,3,0,0,,alexscaves:primordial,11.8,0.0,16,4,-26.5,keep,armor stats,
+alexscaves:primordial_pants,alexscaves,T1,LEGS,3,0,0,,alexscaves:primordial,11.8,0.0,16,4,-26.5,keep,armor stats,
+alexsmobs:centipede_leggings,alexsmobs,T1,LEGS,6,0.5,0,,alexsmobs:centipede,20.0,1.7,16,4,25.0,keep,armor stats,
+alexsmobs:crocodile_chestplate,alexsmobs,T1,CHEST,5,1,0,forge:swim_speed,alexsmobs:crocodile,12.5,2.5,16,4,-21.9,keep,armor stats,
+alexsmobs:emu_leggings,alexsmobs,T1,LEGS,4,0.5,0,,alexsmobs:emu,13.3,1.7,16,4,-16.7,keep,armor stats,
+alexsmobs:frontier_cap,alexsmobs,T1,HEAD,3,2.5,0,,alexsmobs:frontier,20.0,16.7,16,4,316.7,nerf,armor stats,"set armor 20.0 -> <= 16, toughness 16.7 -> <= 4"
+alexsmobs:froststalker_helmet,alexsmobs,T1,HEAD,3,0.5,0,,alexsmobs:froststalker,20.0,3.3,16,4,25.0,keep,armor stats,
+alexsmobs:moose_headgear,alexsmobs,T1,HEAD,3,0.5,0,minecraft:generic.attack_knockback,alexsmobs:moose_headgear,20.0,3.3,16,4,25.0,keep,armor stats,
+alexsmobs:roadrunner_boots,alexsmobs,T1,FEET,3,0,0,,alexsmobs:roadrunner,20.0,0.0,16,4,25.0,keep,armor stats,
+alexsmobs:rocky_chestplate,alexsmobs,T1,CHEST,5,0.5,0,,alexsmobs:rocky,12.5,1.2,16,4,-21.9,keep,armor stats,
+alexsmobs:spiked_turtle_shell,alexsmobs,T1,HEAD,3,1,0.20000000298023224,,alexsmobs:spiked_turtle_shell,20.0,6.7,16,4,66.7,keep,armor stats,
+aquamirae:abyssal_boots,aquamirae,T1,FEET,3,2,0,aquamirae:depths_resilience,aquamirae:abyssal,20.0,8.9,16,4,122.2,nerf,armor stats,"set armor 20.0 -> <= 16, toughness 8.9 -> <= 4"
+aquamirae:abyssal_leggings,aquamirae,T1,LEGS,6,2,0,aquamirae:depths_resilience,aquamirae:abyssal,20.0,8.9,16,4,122.2,nerf,armor stats,
+aquamirae:abyssal_brigandine,aquamirae,T1,CHEST,8,2,0,aquamirae:depths_resilience,aquamirae:abyssal_brigandine,20.0,5.0,16,4,25.0,keep,armor stats,
+aquamirae:abyssal_heaume,aquamirae,T1,HEAD,3,2,0,aquamirae:depths_resilience,aquamirae:abyssal_heaume,20.0,13.3,16,4,233.3,nerf,armor stats,"set armor 20.0 -> <= 16, toughness 13.3 -> <= 4"
+aquamirae:abyssal_tiara,aquamirae,T1,HEAD,3,0,0,aquamirae:depths_resilience,aquamirae:abyssal_tiara,20.0,0.0,16,4,25.0,keep,armor stats,
+aquamirae:salvager_suit,aquamirae,T1,CHEST,5,1,0.10000000149011612,aquamirae:depths_resilience,aquamirae:salvager_suit,12.5,2.5,16,4,-21.9,keep,armor stats,
+aquamirae:salvager_waders,aquamirae,T1,LEGS,5,1,0.10000000149011612,aquamirae:depths_resilience,aquamirae:salvager_waders,16.7,3.3,16,4,4.2,keep,armor stats,
+aquamirae:terrible_chestplate,aquamirae,T1,CHEST,7,0,0,aquamirae:depths_resilience,aquamirae:terrible,17.0,0.0,16,4,6.2,keep,armor stats,
+aquamirae:terrible_boots,aquamirae,T1,FEET,2,0,0,aquamirae:depths_resilience,aquamirae:terrible,17.0,0.0,16,4,6.2,keep,armor stats,
+aquamirae:terrible_helmet,aquamirae,T1,HEAD,5,0,0,aquamirae:depths_resilience,aquamirae:terrible,17.0,0.0,16,4,6.2,keep,armor stats,
+aquamirae:terrible_leggings,aquamirae,T1,LEGS,3,0,0,aquamirae:depths_resilience,aquamirae:terrible,17.0,0.0,16,4,6.2,keep,armor stats,
+ars_nouveau:arcanist_robes,ars_nouveau,T1,CHEST,6,0,0,ars_nouveau:ars_nouveau.perk.mana_regen ars_nouveau:ars_nouveau.perk.max_mana,ars_nouveau:arcanist,15.0,0.0,16,4,-6.2,keep,armor stats,
+ars_nouveau:arcanist_boots,ars_nouveau,T1,FEET,2,0,0,ars_nouveau:ars_nouveau.perk.mana_regen ars_nouveau:ars_nouveau.perk.max_mana,ars_nouveau:arcanist,15.0,0.0,16,4,-6.2,keep,armor stats,
+ars_nouveau:arcanist_hood,ars_nouveau,T1,HEAD,2,0,0,ars_nouveau:ars_nouveau.perk.mana_regen ars_nouveau:ars_nouveau.perk.max_mana,ars_nouveau:arcanist,15.0,0.0,16,4,-6.2,keep,armor stats,
+ars_nouveau:arcanist_leggings,ars_nouveau,T1,LEGS,5,0,0,ars_nouveau:ars_nouveau.perk.mana_regen ars_nouveau:ars_nouveau.perk.max_mana,ars_nouveau:arcanist,15.0,0.0,16,4,-6.2,keep,armor stats,
+ars_nouveau:sorcerer_robes,ars_nouveau,T1,CHEST,5,0,0,ars_nouveau:ars_nouveau.perk.mana_regen ars_nouveau:ars_nouveau.perk.max_mana,ars_nouveau:sorcerer,11.0,0.0,16,4,-31.2,keep,armor stats,
+ars_nouveau:sorcerer_boots,ars_nouveau,T1,FEET,1,0,0,ars_nouveau:ars_nouveau.perk.mana_regen ars_nouveau:ars_nouveau.perk.max_mana,ars_nouveau:sorcerer,11.0,0.0,16,4,-31.2,keep,armor stats,
+ars_nouveau:sorcerer_hood,ars_nouveau,T1,HEAD,2,0,0,ars_nouveau:ars_nouveau.perk.mana_regen ars_nouveau:ars_nouveau.perk.max_mana,ars_nouveau:sorcerer,11.0,0.0,16,4,-31.2,keep,armor stats,
+ars_nouveau:sorcerer_leggings,ars_nouveau,T1,LEGS,3,0,0,ars_nouveau:ars_nouveau.perk.mana_regen ars_nouveau:ars_nouveau.perk.max_mana,ars_nouveau:sorcerer,11.0,0.0,16,4,-31.2,keep,armor stats,
+born_in_chaos_v1:lord_pumpkinheads_hat_helmet,born_in_chaos_v1,T1,HEAD,3,1.5,0,,born_in_chaos_v1:lord_pumpkinheads_helmet,20.0,10.0,16,4,150.0,keep,armor stats,
+born_in_chaos_v1:missionary_hat_helmet,born_in_chaos_v1,T1,HEAD,3,0.5,0,,born_in_chaos_v1:missionary_helmet,20.0,3.3,16,4,25.0,keep,armor stats,
+born_in_chaos_v1:spiny_shell_armor_chestplate,born_in_chaos_v1,T1,CHEST,7,1,0,,born_in_chaos_v1:spiny_shell_armor,18.2,3.6,16,4,13.6,keep,armor stats,
+born_in_chaos_v1:spiny_shell_armor_helmet,born_in_chaos_v1,T1,HEAD,3,1,0,,born_in_chaos_v1:spiny_shell_armor,18.2,3.6,16,4,13.6,keep,armor stats,
+born_in_chaos_v1:spiritual_guide_sombrero_helmet,born_in_chaos_v1,T1,HEAD,3,0.5,0,,born_in_chaos_v1:spiritual_guide_sombrero,20.0,3.3,16,4,25.0,keep,armor stats,
+celestisynth:solar_crystal_chestplate,celestisynth,T1,CHEST,7,1,0,celestisynth:celestial_damage celestisynth:celestial_damage_reduction irons_spellbooks:fire_magic_resist irons_spellbooks:max_mana,celestisynth:solar_crystal,16.0,4.0,16,4,0,keep,armor stats,
+celestisynth:solar_crystal_boots,celestisynth,T1,FEET,2,1,0,celestisynth:celestial_damage celestisynth:celestial_damage_reduction irons_spellbooks:fire_magic_resist irons_spellbooks:max_mana,celestisynth:solar_crystal,16.0,4.0,16,4,0,keep,armor stats,
+celestisynth:solar_crystal_helmet,celestisynth,T1,HEAD,2,1,0,celestisynth:celestial_damage celestisynth:celestial_damage_reduction irons_spellbooks:fire_magic_resist irons_spellbooks:max_mana,celestisynth:solar_crystal,16.0,4.0,16,4,0,keep,armor stats,
+celestisynth:solar_crystal_leggings,celestisynth,T1,LEGS,5,1,0,celestisynth:celestial_damage celestisynth:celestial_damage_reduction irons_spellbooks:fire_magic_resist irons_spellbooks:max_mana,celestisynth:solar_crystal,16.0,4.0,16,4,0,keep,armor stats,
+crownfall:squires_steel_chestplate,crownfall,T1,CHEST,6,1,0,,crownfall:squires_steel,16.0,4.0,16,4,0,keep,material steel,
+crownfall:squires_steel_boots,crownfall,T1,FEET,2,1,0,,crownfall:squires_steel,16.0,4.0,16,4,0,keep,material steel,
+crownfall:squires_steel_helmet,crownfall,T1,HEAD,3,1,0,,crownfall:squires_steel,16.0,4.0,16,4,0,keep,material steel,
+crownfall:squires_steel_leggings,crownfall,T1,LEGS,5,1,0,,crownfall:squires_steel,16.0,4.0,16,4,0,keep,material steel,
+forbidden_arcanus:mortem_chestplate,forbidden_arcanus,T1,CHEST,5,1,0,,forbidden_arcanus:mortem,11.0,4.0,16,4,0,keep,armor stats,
+forbidden_arcanus:mortem_boots,forbidden_arcanus,T1,FEET,1,1,0,,forbidden_arcanus:mortem,11.0,4.0,16,4,0,keep,armor stats,
+forbidden_arcanus:mortem_helmet,forbidden_arcanus,T1,HEAD,1,1,0,,forbidden_arcanus:mortem,11.0,4.0,16,4,0,keep,armor stats,
+forbidden_arcanus:mortem_leggings,forbidden_arcanus,T1,LEGS,4,1,0,,forbidden_arcanus:mortem,11.0,4.0,16,4,0,keep,armor stats,
+friendsandfoes:wildfire_crown,friendsandfoes,T1,HEAD,3,1,0,,friendsandfoes:wildfire,20.0,6.7,16,4,66.7,keep,armor stats,
+illager_additions:guard_chestplate,illager_additions,T1,CHEST,6,0,0,,illager_additions:guard,14.1,0.0,16,4,-11.8,keep,armor stats,
+illager_additions:guard_helmet,illager_additions,T1,HEAD,2,0,0,,illager_additions:guard,14.1,0.0,16,4,-11.8,keep,armor stats,
+illager_additions:guard_legs,illager_additions,T1,LEGS,4,0,0,,illager_additions:guard,14.1,0.0,16,4,-11.8,keep,armor stats,
+illager_additions:royal_guard_spearman_chestplate,illager_additions,T1,CHEST,6,0,0,,illager_additions:royal_guard_spearman,15.0,0.0,16,4,-6.2,keep,armor stats,
+illager_additions:royal_guard_spearman_boots,illager_additions,T1,FEET,2,0,0,,illager_additions:royal_guard_spearman,15.0,0.0,16,4,-6.2,keep,armor stats,
+illager_additions:royal_guard_spearman_helmet,illager_additions,T1,HEAD,2,0,0,,illager_additions:royal_guard_spearman,15.0,0.0,16,4,-6.2,keep,armor stats,
+illager_additions:royal_guard_spearman_leggings,illager_additions,T1,LEGS,5,0,0,,illager_additions:royal_guard_spearman,15.0,0.0,16,4,-6.2,keep,armor stats,
+illager_additions:samurai_chestplate,illager_additions,T1,CHEST,6,0,0,,illager_additions:samurai,11.4,0.0,16,4,-29.1,keep,armor stats,
+illager_additions:samurai_robes,illager_additions,T1,CHEST,3,0,0,,illager_additions:samurai,11.4,0.0,16,4,-29.1,keep,armor stats,
+illager_additions:samurai_boots,illager_additions,T1,FEET,2,0,0,,illager_additions:samurai,11.4,0.0,16,4,-29.1,keep,armor stats,
+illager_additions:samurai_shoes,illager_additions,T1,FEET,1,0,0,,illager_additions:samurai,11.4,0.0,16,4,-29.1,keep,armor stats,
+illager_additions:samurai_helmet,illager_additions,T1,HEAD,2,0,0,,illager_additions:samurai,11.4,0.0,16,4,-29.1,keep,armor stats,
+illager_additions:samurai_leggings,illager_additions,T1,LEGS,5,0,0,,illager_additions:samurai,11.4,0.0,16,4,-29.1,keep,armor stats,
+illager_additions:samurai_pants,illager_additions,T1,LEGS,2,0,0,,illager_additions:samurai,11.4,0.0,16,4,-29.1,keep,armor stats,
+illager_additions:shogun_chestplate,illager_additions,T1,CHEST,6,0,0,,illager_additions:shogun,14.5,0.0,16,4,-9.1,keep,armor stats,
+illager_additions:shogun_helmet,illager_additions,T1,HEAD,2,0,0,,illager_additions:shogun,14.5,0.0,16,4,-9.1,keep,armor stats,
+immersive_armors:divine_chestplate,immersive_armors,T1,CHEST,7,0,0,minecraft:generic.attack_damage minecraft:generic.attack_speed minecraft:generic.luck minecraft:generic.max_health minecraft:generic.movement_speed,immersive_armors:divine,18.0,0.0,16,4,12.5,keep,armor stats,
+immersive_armors:divine_boots,immersive_armors,T1,FEET,3,0,0,minecraft:generic.attack_damage minecraft:generic.attack_speed minecraft:generic.luck minecraft:generic.max_health minecraft:generic.movement_speed,immersive_armors:divine,18.0,0.0,16,4,12.5,keep,armor stats,
+immersive_armors:divine_helmet,immersive_armors,T1,HEAD,3,0,0,minecraft:generic.attack_damage minecraft:generic.attack_speed minecraft:generic.luck minecraft:generic.max_health minecraft:generic.movement_speed,immersive_armors:divine,18.0,0.0,16,4,12.5,keep,armor stats,
+immersive_armors:divine_leggings,immersive_armors,T1,LEGS,5,0,0,minecraft:generic.attack_damage minecraft:generic.attack_speed minecraft:generic.luck minecraft:generic.max_health minecraft:generic.movement_speed,immersive_armors:divine,18.0,0.0,16,4,12.5,keep,armor stats,
+immersive_armors:heavy_chestplate,immersive_armors,T1,CHEST,6,4,0.5,minecraft:generic.attack_damage minecraft:generic.attack_speed minecraft:generic.luck minecraft:generic.max_health minecraft:generic.movement_speed,immersive_armors:heavy,18.0,16.0,16,4,300.0,nerf,armor stats,"set armor 18.0 -> <= 16, toughness 16.0 -> <= 4"
+immersive_armors:heavy_boots,immersive_armors,T1,FEET,3,4,0.5,minecraft:generic.attack_damage minecraft:generic.attack_speed minecraft:generic.luck minecraft:generic.max_health minecraft:generic.movement_speed,immersive_armors:heavy,18.0,16.0,16,4,300.0,nerf,armor stats,"set armor 18.0 -> <= 16, toughness 16.0 -> <= 4"
+immersive_armors:heavy_helmet,immersive_armors,T1,HEAD,4,4,0.5,minecraft:generic.attack_damage minecraft:generic.attack_speed minecraft:generic.luck minecraft:generic.max_health minecraft:generic.movement_speed,immersive_armors:heavy,18.0,16.0,16,4,300.0,nerf,armor stats,"set armor 18.0 -> <= 16, toughness 16.0 -> <= 4"
+immersive_armors:heavy_leggings,immersive_armors,T1,LEGS,5,4,0.5,minecraft:generic.attack_damage minecraft:generic.attack_speed minecraft:generic.luck minecraft:generic.max_health minecraft:generic.movement_speed,immersive_armors:heavy,18.0,16.0,16,4,300.0,nerf,armor stats,"set armor 18.0 -> <= 16, toughness 16.0 -> <= 4"
+immersive_armors:slime_chestplate,immersive_armors,T1,CHEST,5,0,0.25,minecraft:generic.attack_damage minecraft:generic.attack_speed minecraft:generic.luck minecraft:generic.max_health minecraft:generic.movement_speed,immersive_armors:slime,14.0,0.0,16,4,-12.5,keep,armor stats,
+immersive_armors:slime_boots,immersive_armors,T1,FEET,2,0,0.25,minecraft:generic.attack_damage minecraft:generic.attack_speed minecraft:generic.luck minecraft:generic.max_health minecraft:generic.movement_speed,immersive_armors:slime,14.0,0.0,16,4,-12.5,keep,armor stats,
+immersive_armors:slime_helmet,immersive_armors,T1,HEAD,3,0,0.25,minecraft:generic.attack_damage minecraft:generic.attack_speed minecraft:generic.luck minecraft:generic.max_health minecraft:generic.movement_speed,immersive_armors:slime,14.0,0.0,16,4,-12.5,keep,armor stats,
+immersive_armors:slime_leggings,immersive_armors,T1,LEGS,4,0,0.25,minecraft:generic.attack_damage minecraft:generic.attack_speed minecraft:generic.luck minecraft:generic.max_health minecraft:generic.movement_speed,immersive_armors:slime,14.0,0.0,16,4,-12.5,keep,armor stats,
+immersive_armors:steampunk_chestplate,immersive_armors,T1,CHEST,6,0,0,minecraft:generic.attack_damage minecraft:generic.attack_speed minecraft:generic.luck minecraft:generic.max_health minecraft:generic.movement_speed,immersive_armors:steampunk,14.0,0.0,16,4,-12.5,keep,armor stats,
+immersive_armors:steampunk_boots,immersive_armors,T1,FEET,2,0,0,minecraft:generic.attack_damage minecraft:generic.attack_speed minecraft:generic.luck minecraft:generic.max_health minecraft:generic.movement_speed,immersive_armors:steampunk,14.0,0.0,16,4,-12.5,keep,armor stats,
+immersive_armors:steampunk_helmet,immersive_armors,T1,HEAD,3,0,0,minecraft:generic.attack_damage minecraft:generic.attack_speed minecraft:generic.luck minecraft:generic.max_health minecraft:generic.movement_speed,immersive_armors:steampunk,14.0,0.0,16,4,-12.5,keep,armor stats,
+immersive_armors:steampunk_leggings,immersive_armors,T1,LEGS,3,0,0,minecraft:generic.attack_damage minecraft:generic.attack_speed minecraft:generic.luck minecraft:generic.max_health minecraft:generic.movement_speed,immersive_armors:steampunk,14.0,0.0,16,4,-12.5,keep,armor stats,
+immersive_armors:warrior_chestplate,immersive_armors,T1,CHEST,5,1,0,minecraft:generic.attack_damage minecraft:generic.attack_speed minecraft:generic.luck minecraft:generic.max_health minecraft:generic.movement_speed,immersive_armors:warrior,15.0,4.0,16,4,0,keep,armor stats,
+immersive_armors:warrior_boots,immersive_armors,T1,FEET,2,1,0,minecraft:generic.attack_damage minecraft:generic.attack_speed minecraft:generic.luck minecraft:generic.max_health minecraft:generic.movement_speed,immersive_armors:warrior,15.0,4.0,16,4,0,keep,armor stats,
+immersive_armors:warrior_helmet,immersive_armors,T1,HEAD,2,1,0,minecraft:generic.attack_damage minecraft:generic.attack_speed minecraft:generic.luck minecraft:generic.max_health minecraft:generic.movement_speed,immersive_armors:warrior,15.0,4.0,16,4,0,keep,armor stats,
+immersive_armors:warrior_leggings,immersive_armors,T1,LEGS,6,1,0,minecraft:generic.attack_damage minecraft:generic.attack_speed minecraft:generic.luck minecraft:generic.max_health minecraft:generic.movement_speed,immersive_armors:warrior,15.0,4.0,16,4,0,keep,armor stats,
+irons_spellbooks:gold_crown,irons_spellbooks,T1,HEAD,0,0,0,irons_spellbooks:cooldown_reduction irons_spellbooks:max_mana irons_spellbooks:spell_power,irons_spellbooks:gold,0.0,0.0,16,4,-100.0,keep,material gold,
+irons_spellbooks:paladin_chestplate,irons_spellbooks,T1,CHEST,8,4,0.4000000059604645,irons_spellbooks:max_mana irons_spellbooks:spell_power,irons_spellbooks:paladin,20.0,10.0,16,4,150.0,nerf,armor stats,"set armor 20.0 -> <= 16, toughness 10.0 -> <= 4"
+irons_spellbooks:speed_boots,irons_spellbooks,T1,FEET,3,0,0,irons_spellbooks:casting_movespeed irons_spellbooks:max_mana irons_spellbooks:spell_power minecraft:generic.movement_speed,irons_spellbooks:speed,20.0,0.0,16,4,25.0,keep,armor stats,
+irons_spellbooks:wandering_magician_chestplate,irons_spellbooks,T1,CHEST,5,0,0,irons_spellbooks:max_mana,irons_spellbooks:wandering_magician,15.0,0.0,16,4,-6.2,keep,armor stats,
+irons_spellbooks:wandering_magician_boots,irons_spellbooks,T1,FEET,2,0,0,irons_spellbooks:max_mana,irons_spellbooks:wandering_magician,15.0,0.0,16,4,-6.2,keep,armor stats,
+irons_spellbooks:wandering_magician_helmet,irons_spellbooks,T1,HEAD,2,0,0,irons_spellbooks:max_mana,irons_spellbooks:wandering_magician,15.0,0.0,16,4,-6.2,keep,armor stats,
+irons_spellbooks:wandering_magician_leggings,irons_spellbooks,T1,LEGS,6,0,0,irons_spellbooks:max_mana,irons_spellbooks:wandering_magician,15.0,0.0,16,4,-6.2,keep,armor stats,
+knightquest:tunic_blue_leggings,knightquest,T1,LEGS,5,0.5,0,,knightquest:blue,16.7,1.7,16,4,4.2,keep,armor stats,
+knightquest:chainmail_helmet,knightquest,T1,HEAD,2,0.5,0,,knightquest:chainmail,13.3,3.3,16,4,-16.7,keep,material chain,
+knightquest:chainmail_helmet2,knightquest,T1,HEAD,2,0.5,0,,knightquest:chainmail_helmet2,13.3,3.3,16,4,-16.7,keep,material chain,
+knightquest:conquistador2_helmet,knightquest,T1,HEAD,3,4,0.10000000149011612,,knightquest:conquistador2,20.0,26.7,16,4,566.7,nerf,armor stats,"set armor 20.0 -> <= 16, toughness 26.7 -> <= 4"
+knightquest:conquistador3_helmet,knightquest,T1,HEAD,3,4,0.10000000149011612,,knightquest:conquistador3,20.0,26.7,16,4,566.7,nerf,armor stats,"set armor 20.0 -> <= 16, toughness 26.7 -> <= 4"
+knightquest:tunic_green_leggings,knightquest,T1,LEGS,5,0.5,0,,knightquest:green,16.7,1.7,16,4,4.2,keep,armor stats,
+knightquest:husk_helmet2,knightquest,T1,HEAD,3,4,0.10000000149011612,,knightquest:husk_helmet2,20.0,26.7,16,4,566.7,nerf,armor stats,"set armor 20.0 -> <= 16, toughness 26.7 -> <= 4"
+knightquest:husk_helmet3,knightquest,T1,HEAD,3,4,0.10000000149011612,,knightquest:husk_helmet3,20.0,26.7,16,4,566.7,nerf,armor stats,"set armor 20.0 -> <= 16, toughness 26.7 -> <= 4"
+knightquest:pirate2_helmet,knightquest,T1,HEAD,3,4,0.10000000149011612,,knightquest:pirate2,20.0,26.7,16,4,566.7,nerf,armor stats,"set armor 20.0 -> <= 16, toughness 26.7 -> <= 4"
+knightquest:pirate3_helmet,knightquest,T1,HEAD,3,4,0.10000000149011612,,knightquest:pirate3,20.0,26.7,16,4,566.7,nerf,armor stats,"set armor 20.0 -> <= 16, toughness 26.7 -> <= 4"
+knightquest:tunic_red_leggings,knightquest,T1,LEGS,5,0.5,0,,knightquest:red,16.7,1.7,16,4,4.2,keep,armor stats,
+knightquest:silver_chestplate,knightquest,T1,CHEST,8,2.5,0.05000000074505806,,knightquest:silver,20.0,10.0,16,4,150.0,nerf,material silver,"set armor 20.0 -> <= 16, toughness 10.0 -> <= 4"
+knightquest:silver_boots,knightquest,T1,FEET,3,2.5,0.05000000074505806,,knightquest:silver,20.0,10.0,16,4,150.0,nerf,material silver,"set armor 20.0 -> <= 16, toughness 10.0 -> <= 4"
+knightquest:silver_helmet,knightquest,T1,HEAD,3,2.5,0.05000000074505806,,knightquest:silver,20.0,10.0,16,4,150.0,nerf,material silver,"set armor 20.0 -> <= 16, toughness 10.0 -> <= 4"
+knightquest:silver_leggings,knightquest,T1,LEGS,6,2.5,0.05000000074505806,,knightquest:silver,20.0,10.0,16,4,150.0,nerf,material silver,"set armor 20.0 -> <= 16, toughness 10.0 -> <= 4"
+knightquest:silverfish_chestplate,knightquest,T1,CHEST,8,4,0.10000000149011612,,knightquest:silverfish,20.0,16.0,16,4,300.0,nerf,material silver,"set armor 20.0 -> <= 16, toughness 16.0 -> <= 4"
+knightquest:silverfish_boots,knightquest,T1,FEET,3,4,0.10000000149011612,,knightquest:silverfish,20.0,16.0,16,4,300.0,nerf,material silver,"set armor 20.0 -> <= 16, toughness 16.0 -> <= 4"
+knightquest:silverfish_helmet,knightquest,T1,HEAD,3,4,0.10000000149011612,,knightquest:silverfish,20.0,16.0,16,4,300.0,nerf,material silver,"set armor 20.0 -> <= 16, toughness 16.0 -> <= 4"
+knightquest:silverfish_leggings,knightquest,T1,LEGS,6,4,0.10000000149011612,,knightquest:silverfish,20.0,16.0,16,4,300.0,nerf,material silver,"set armor 20.0 -> <= 16, toughness 16.0 -> <= 4"
+knightquest:skulk2_helmet,knightquest,T1,HEAD,3,4,0.10000000149011612,,knightquest:skulk2,20.0,26.7,16,4,566.7,nerf,armor stats,"set armor 20.0 -> <= 16, toughness 26.7 -> <= 4"
+knightquest:skulk3_helmet,knightquest,T1,HEAD,3,4,0.10000000149011612,,knightquest:skulk3,20.0,26.7,16,4,566.7,nerf,armor stats,"set armor 20.0 -> <= 16, toughness 26.7 -> <= 4"
+knightquest:skulk4_helmet,knightquest,T1,HEAD,3,4,0.10000000149011612,,knightquest:skulk4,20.0,26.7,16,4,566.7,nerf,armor stats,"set armor 20.0 -> <= 16, toughness 26.7 -> <= 4"
+knightquest:tengu_helmet,knightquest,T1,HEAD,3,4,0.10000000149011612,,knightquest:tengu,20.0,26.7,16,4,566.7,nerf,armor stats,"set armor 20.0 -> <= 16, toughness 26.7 -> <= 4"
+knightquest:tunic_yellow_leggings,knightquest,T1,LEGS,5,0.5,0,,knightquest:yellow,16.7,1.7,16,4,4.2,keep,armor stats,
+knightquest:zombie_helmet2,knightquest,T1,HEAD,3,2.5,0.05000000074505806,,knightquest:zombie_helmet2,20.0,16.7,16,4,316.7,nerf,armor stats,"set armor 20.0 -> <= 16, toughness 16.7 -> <= 4"
+magistuarmory:armet,magistuarmory,T1,HEAD,3,1.25,0.5,,magistuarmory:armet,20.0,8.3,16,4,108.3,keep,armor stats,
+magistuarmory:bascinet,magistuarmory,T1,HEAD,3,1.25,0,,magistuarmory:bascinet,20.0,8.3,16,4,108.3,keep,armor stats,
+magistuarmory:brigandine_chestplate,magistuarmory,T1,CHEST,5,0.25,0,,magistuarmory:brigandine,12.5,0.6,16,4,-21.9,keep,armor stats,
+magistuarmory:ceremonial_chestplate,magistuarmory,T1,CHEST,8,1.25,0.5,,magistuarmory:ceremonial,18.2,4.5,16,4,13.6,keep,armor stats,
+magistuarmory:ceremonial_boots,magistuarmory,T1,FEET,2,1.25,0.5,,magistuarmory:ceremonial,18.2,4.5,16,4,13.6,keep,armor stats,
+magistuarmory:ceremonialarmet,magistuarmory,T1,HEAD,3,1.25,0.5,,magistuarmory:ceremonialarmet,20.0,8.3,16,4,108.3,keep,armor stats,
+magistuarmory:chainmail_chestplate,magistuarmory,T1,CHEST,5,0,0,,magistuarmory:chainmail,12.0,0.0,16,4,-25.0,keep,material chain,
+magistuarmory:chainmail_boots,magistuarmory,T1,FEET,1,0,0,,magistuarmory:chainmail,12.0,0.0,16,4,-25.0,keep,material chain,
+magistuarmory:chainmail_helmet,magistuarmory,T1,HEAD,2,0,0,,magistuarmory:chainmail,12.0,0.0,16,4,-25.0,keep,material chain,
+magistuarmory:chainmail_leggings,magistuarmory,T1,LEGS,4,0,0,,magistuarmory:chainmail,12.0,0.0,16,4,-25.0,keep,material chain,
+magistuarmory:crusader_chestplate,magistuarmory,T1,CHEST,6,0.6000000238418579,0,,magistuarmory:crusader,14.1,2.1,16,4,-11.8,keep,armor stats,
+magistuarmory:crusader_boots,magistuarmory,T1,FEET,1,0.6000000238418579,0,,magistuarmory:crusader,14.1,2.1,16,4,-11.8,keep,armor stats,
+magistuarmory:crusader_leggings,magistuarmory,T1,LEGS,5,0.6000000238418579,0,,magistuarmory:crusader,14.1,2.1,16,4,-11.8,keep,armor stats,
+magistuarmory:cuirassier_chestplate,magistuarmory,T1,CHEST,6,0.5,0,,magistuarmory:cuirassier,10.0,2.0,16,4,-37.5,keep,armor stats,
+magistuarmory:cuirassier_boots,magistuarmory,T1,FEET,1,0.5,0,,magistuarmory:cuirassier,10.0,2.0,16,4,-37.5,keep,armor stats,
+magistuarmory:cuirassier_helmet,magistuarmory,T1,HEAD,2,0.5,0,,magistuarmory:cuirassier,10.0,2.0,16,4,-37.5,keep,armor stats,
+magistuarmory:cuirassier_leggings,magistuarmory,T1,LEGS,1,0.5,0,,magistuarmory:cuirassier,10.0,2.0,16,4,-37.5,keep,armor stats,
+magistuarmory:gothic_chestplate,magistuarmory,T1,CHEST,8,1.25,0.5,,magistuarmory:gothic,17.6,4.4,16,4,10.3,keep,armor stats,
+magistuarmory:gothic_boots,magistuarmory,T1,FEET,2,1.25,0.5,,magistuarmory:gothic,17.6,4.4,16,4,10.3,keep,armor stats,
+magistuarmory:gothic_leggings,magistuarmory,T1,LEGS,5,1.25,0.5,,magistuarmory:gothic,17.6,4.4,16,4,10.3,keep,armor stats,
+magistuarmory:grand_bascinet,magistuarmory,T1,HEAD,3,1.25,0.5,,magistuarmory:grand_bascinet,20.0,8.3,16,4,108.3,keep,armor stats,
+magistuarmory:greathelm,magistuarmory,T1,HEAD,3,0.6000000238418579,0,,magistuarmory:greathelm,20.0,4.0,16,4,25.0,keep,armor stats,
+magistuarmory:halfarmor_chestplate,magistuarmory,T1,CHEST,6,0.5,0,,magistuarmory:halfarmor,15.0,1.2,16,4,-6.2,keep,armor stats,
+magistuarmory:kastenbrust_chestplate,magistuarmory,T1,CHEST,8,1.25,0.5,,magistuarmory:kastenbrust,17.6,4.4,16,4,10.3,keep,armor stats,
+magistuarmory:kastenbrust_boots,magistuarmory,T1,FEET,2,1.25,0.5,,magistuarmory:kastenbrust,17.6,4.4,16,4,10.3,keep,armor stats,
+magistuarmory:kastenbrust_leggings,magistuarmory,T1,LEGS,5,1.25,0.5,,magistuarmory:kastenbrust,17.6,4.4,16,4,10.3,keep,armor stats,
+magistuarmory:knight_chestplate,magistuarmory,T1,CHEST,8,1.25,0.5,,magistuarmory:knight,17.6,4.4,16,4,10.3,keep,armor stats,
+magistuarmory:knight_boots,magistuarmory,T1,FEET,2,1.25,0.5,,magistuarmory:knight,17.6,4.4,16,4,10.3,keep,armor stats,
+magistuarmory:knight_leggings,magistuarmory,T1,LEGS,5,1.25,0.5,,magistuarmory:knight,17.6,4.4,16,4,10.3,keep,armor stats,
+magistuarmory:lamellar_chestplate,magistuarmory,T1,CHEST,6,0.30000001192092896,0,,magistuarmory:lamellar,14.5,1.1,16,4,-9.1,keep,armor stats,
+magistuarmory:lamellar_boots,magistuarmory,T1,FEET,2,0.30000001192092896,0,,magistuarmory:lamellar,14.5,1.1,16,4,-9.1,keep,armor stats,
+magistuarmory:platemail_chestplate,magistuarmory,T1,CHEST,6,0.5,0,,magistuarmory:platemail,15.3,1.8,16,4,-4.4,keep,armor stats,
+magistuarmory:platemail_boots,magistuarmory,T1,FEET,3,0.5,0,,magistuarmory:platemail,15.3,1.8,16,4,-4.4,keep,armor stats,
+magistuarmory:platemail_leggings,magistuarmory,T1,LEGS,4,0.5,0,,magistuarmory:platemail,15.3,1.8,16,4,-4.4,keep,armor stats,
+magistuarmory:rustedchainmail_chestplate,magistuarmory,T1,CHEST,5,0,0,,magistuarmory:rustedchainmail,12.0,0.0,16,4,-25.0,keep,material chain,
+magistuarmory:rustedchainmail_boots,magistuarmory,T1,FEET,1,0,0,,magistuarmory:rustedchainmail,12.0,0.0,16,4,-25.0,keep,material chain,
+magistuarmory:rustedchainmail_helmet,magistuarmory,T1,HEAD,2,0,0,,magistuarmory:rustedchainmail,12.0,0.0,16,4,-25.0,keep,material chain,
+magistuarmory:rustedchainmail_leggings,magistuarmory,T1,LEGS,4,0,0,,magistuarmory:rustedchainmail,12.0,0.0,16,4,-25.0,keep,material chain,
+magistuarmory:rustedcrusader_chestplate,magistuarmory,T1,CHEST,6,0,0,,magistuarmory:rustedcrusader,12.7,0.0,16,4,-20.5,keep,armor stats,
+magistuarmory:rustedcrusader_boots,magistuarmory,T1,FEET,1,0,0,,magistuarmory:rustedcrusader,12.7,0.0,16,4,-20.5,keep,armor stats,
+magistuarmory:rustedgreathelm,magistuarmory,T1,HEAD,3,0,0,,magistuarmory:rustedgreathelm,20.0,0.0,16,4,25.0,keep,armor stats,
+magistuarmory:rustedhalfarmor_chestplate,magistuarmory,T1,CHEST,6,0,0,,magistuarmory:rustedhalfarmor,15.0,0.0,16,4,-6.2,keep,armor stats,
+magistuarmory:sallet,magistuarmory,T1,HEAD,3,1.25,0.5,,magistuarmory:sallet,20.0,8.3,16,4,108.3,keep,armor stats,
+magistuarmory:wingedhussar_chestplate,magistuarmory,T1,CHEST,6,0.5,0,,magistuarmory:wingedhussar,15.0,1.2,16,4,-6.2,keep,armor stats,
+magistuarmory:xivcenturyknight_chestplate,magistuarmory,T1,CHEST,7,1.25,0,,magistuarmory:xivcenturyknight,16.5,4.4,16,4,10.3,keep,armor stats,
+magistuarmory:xivcenturyknight_boots,magistuarmory,T1,FEET,2,1.25,0,,magistuarmory:xivcenturyknight,16.5,4.4,16,4,10.3,keep,armor stats,
+magistuarmory:xivcenturyknight_leggings,magistuarmory,T1,LEGS,5,1.25,0,,magistuarmory:xivcenturyknight,16.5,4.4,16,4,10.3,keep,armor stats,
+meadow:fur_chestplate,meadow,T1,CHEST,5,0,0.10000000149011612,,meadow:fur,12.0,0.0,16,4,-25.0,keep,armor stats,
+meadow:fur_boots,meadow,T1,FEET,1,0,0.10000000149011612,,meadow:fur,12.0,0.0,16,4,-25.0,keep,armor stats,
+meadow:fur_helmet,meadow,T1,HEAD,2,0,0.10000000149011612,,meadow:fur,12.0,0.0,16,4,-25.0,keep,armor stats,
+meadow:fur_leggings,meadow,T1,LEGS,4,0,0.10000000149011612,,meadow:fur,12.0,0.0,16,4,-25.0,keep,armor stats,
+minecolonies:pirate_leggins,minecolonies,T1,LEGS,5,0,0,,minecolonies:pirate_leggins,16.7,0.0,16,4,4.2,keep,armor stats,
+minecolonies:pirate_top,minecolonies,T1,CHEST,6,0,0,,minecolonies:pirate_top,15.0,0.0,16,4,-6.2,keep,armor stats,
+minecraft:chainmail_chestplate,minecraft,T1,CHEST,5,0,0,,minecraft:chainmail,12.0,0.0,16,4,-25.0,keep,material chain,
+minecraft:chainmail_boots,minecraft,T1,FEET,1,0,0,,minecraft:chainmail,12.0,0.0,16,4,-25.0,keep,material chain,
+minecraft:chainmail_helmet,minecraft,T1,HEAD,2,0,0,,minecraft:chainmail,12.0,0.0,16,4,-25.0,keep,material chain,
+minecraft:chainmail_leggings,minecraft,T1,LEGS,4,0,0,,minecraft:chainmail,12.0,0.0,16,4,-25.0,keep,material chain,
+minecraft:golden_chestplate,minecraft,T1,CHEST,5,0,0,,minecraft:golden,11.0,0.0,16,4,-31.2,keep,material gold,
+minecraft:golden_boots,minecraft,T1,FEET,1,0,0,,minecraft:golden,11.0,0.0,16,4,-31.2,keep,material gold,
+minecraft:golden_helmet,minecraft,T1,HEAD,2,0,0,,minecraft:golden,11.0,0.0,16,4,-31.2,keep,material gold,
+minecraft:golden_leggings,minecraft,T1,LEGS,3,0,0,,minecraft:golden,11.0,0.0,16,4,-31.2,keep,material gold,
+minecraft:iron_chestplate,minecraft,T1,CHEST,6,0,0,,minecraft:iron,15.0,0.0,16,4,-6.2,keep,material iron,
+minecraft:iron_boots,minecraft,T1,FEET,2,0,0,,minecraft:iron,15.0,0.0,16,4,-6.2,keep,material iron,
+minecraft:iron_helmet,minecraft,T1,HEAD,2,0,0,,minecraft:iron,15.0,0.0,16,4,-6.2,keep,material iron,
+minecraft:iron_leggings,minecraft,T1,LEGS,5,0,0,,minecraft:iron,15.0,0.0,16,4,-6.2,keep,material iron,
+mowziesmobs:geomancer_robe,mowziesmobs,T1,CHEST,7,1,0,,mowziesmobs:geomancer,17.5,2.5,16,4,9.4,keep,armor stats,
+mowziesmobs:geomancer_belt,mowziesmobs,T1,LEGS,6,1,0,,mowziesmobs:geomancer_belt,20.0,3.3,16,4,25.0,keep,armor stats,
+mutantmonsters:mutant_skeleton_chestplate,mutantmonsters,T1,CHEST,6,0,0,,mutantmonsters:mutant_skeleton,15.3,0.0,16,4,-4.4,keep,armor stats,
+mutantmonsters:mutant_skeleton_boots,mutantmonsters,T1,FEET,2,0,0,,mutantmonsters:mutant_skeleton,15.3,0.0,16,4,-4.4,keep,armor stats,
+mutantmonsters:mutant_skeleton_leggings,mutantmonsters,T1,LEGS,5,0,0,,mutantmonsters:mutant_skeleton,15.3,0.0,16,4,-4.4,keep,armor stats,
+rats:black_death_mask,rats,T1,HEAD,3,1,0,,rats:black_death,20.0,6.7,16,4,66.7,keep,armor stats,
+rats:plague_doctor_mask,rats,T1,HEAD,3,1,0,,rats:plague_doctor,20.0,6.7,16,4,66.7,keep,armor stats,
+savage_and_ravage:griefer_chestplate,savage_and_ravage,T1,CHEST,6,1,0,savage_and_ravage:explosive_damage_reduction,savage_and_ravage:griefer,15.0,4.0,16,4,0,keep,armor stats,
+savage_and_ravage:griefer_boots,savage_and_ravage,T1,FEET,2,1,0,savage_and_ravage:explosive_damage_reduction,savage_and_ravage:griefer,15.0,4.0,16,4,0,keep,armor stats,
+savage_and_ravage:griefer_helmet,savage_and_ravage,T1,HEAD,2,1,0,savage_and_ravage:explosive_damage_reduction,savage_and_ravage:griefer,15.0,4.0,16,4,0,keep,armor stats,
+savage_and_ravage:griefer_leggings,savage_and_ravage,T1,LEGS,5,1,0,savage_and_ravage:explosive_damage_reduction,savage_and_ravage:griefer,15.0,4.0,16,4,0,keep,armor stats,
+sons_of_sins:remnant_chestplate,sons_of_sins,T1,CHEST,6,0,0.10000000149011612,,sons_of_sins:remnant,15.0,0.0,16,4,-6.2,keep,armor stats,
+sons_of_sins:remnant_boots,sons_of_sins,T1,FEET,2,0,0.10000000149011612,,sons_of_sins:remnant,15.0,0.0,16,4,-6.2,keep,armor stats,
+sons_of_sins:remnant_helmet,sons_of_sins,T1,HEAD,2,0,0.10000000149011612,,sons_of_sins:remnant,15.0,0.0,16,4,-6.2,keep,armor stats,
+sons_of_sins:remnant_leggings,sons_of_sins,T1,LEGS,5,0,0.10000000149011612,,sons_of_sins:remnant,15.0,0.0,16,4,-6.2,keep,armor stats,
+soulsweapons:soul_robes_helmet,soulsweapons,T1,HEAD,3,0,0,,soulsweapons:soul_helmet,20.0,0.0,16,4,25.0,keep,armor stats,
+soulsweapons:soul_ingot_chestplate,soulsweapons,T1,CHEST,7,0,0,soulsweapons:bleed_buildup_resistance soulsweapons:bleed_damage_resistance,soulsweapons:soul_ingot,18.0,0.0,16,4,12.5,keep,armor stats,
+soulsweapons:soul_ingot_boots,soulsweapons,T1,FEET,3,0,0,soulsweapons:bleed_buildup_resistance soulsweapons:bleed_damage_resistance,soulsweapons:soul_ingot,18.0,0.0,16,4,12.5,keep,armor stats,
+soulsweapons:soul_ingot_helmet,soulsweapons,T1,HEAD,3,0,0,soulsweapons:bleed_buildup_resistance soulsweapons:bleed_damage_resistance,soulsweapons:soul_ingot,18.0,0.0,16,4,12.5,keep,armor stats,
+soulsweapons:soul_ingot_leggings,soulsweapons,T1,LEGS,5,0,0,soulsweapons:bleed_buildup_resistance soulsweapons:bleed_damage_resistance,soulsweapons:soul_ingot,18.0,0.0,16,4,12.5,keep,armor stats,
+traveloptics:riptide_sovereign_fincloak,traveloptics,T1,CHEST,8,4,0.05000000074505806,gtbcs_spell_lib:elemental_permeability irons_spellbooks:lightning_spell_power irons_spellbooks:max_mana irons_spellbooks:spell_power traveloptics:aqua_spell_power,traveloptics:riptide_sovereign_fincloak,20.0,10.0,16,4,150.0,nerf,armor stats,"set armor 20.0 -> <= 16, toughness 10.0 -> <= 4"
+undead_unleashed:plate_boots,undead_unleashed,T1,FEET,3,1.5,0,undead_unleashed:projectile_immunity,undead_unleashed:boots,20.0,10.0,16,4,150.0,keep,armor stats,
+undead_unleashed:plate_chestplate,undead_unleashed,T1,CHEST,7,1.5,0,undead_unleashed:projectile_immunity,undead_unleashed:chestplate,17.5,3.8,16,4,9.4,keep,armor stats,
+undead_unleashed:plate_leggings,undead_unleashed,T1,LEGS,5,1.5,0,undead_unleashed:projectile_immunity,undead_unleashed:leggings,16.7,5.0,16,4,25.0,keep,armor stats,
+alexscaves:hood_of_darkness,alexscaves,T2,HEAD,4,0.5,0,,alexscaves:of_darkness,26.7,3.3,18,6,48.1,re-tier,armor stats,
+aquaculture:neptunium_chestplate,aquaculture,T2,CHEST,8,2,0,,aquaculture:neptunium,20.0,8.0,18,6,33.3,nerf,armor stats,"set armor 20.0 -> <= 18, toughness 8.0 -> <= 6"
+aquaculture:neptunium_boots,aquaculture,T2,FEET,3,2,0,forge:swim_speed,aquaculture:neptunium,20.0,8.0,18,6,33.3,nerf,armor stats,"set armor 20.0 -> <= 18, toughness 8.0 -> <= 6"
+aquaculture:neptunium_helmet,aquaculture,T2,HEAD,3,2,0,,aquaculture:neptunium,20.0,8.0,18,6,33.3,nerf,armor stats,"set armor 20.0 -> <= 18, toughness 8.0 -> <= 6"
+aquaculture:neptunium_leggings,aquaculture,T2,LEGS,6,2,0,,aquaculture:neptunium,20.0,8.0,18,6,33.3,nerf,armor stats,"set armor 20.0 -> <= 18, toughness 8.0 -> <= 6"
+ars_elemental:air_robes,ars_elemental,T2,CHEST,8,2,0,ars_nouveau:ars_nouveau.perk.mana_regen ars_nouveau:ars_nouveau.perk.max_mana,ars_elemental:air,20.0,8.0,18,6,33.3,nerf,armor stats,"set armor 20.0 -> <= 18, toughness 8.0 -> <= 6"
+ars_elemental:air_boots,ars_elemental,T2,FEET,3,2,0,ars_nouveau:ars_nouveau.perk.mana_regen ars_nouveau:ars_nouveau.perk.max_mana,ars_elemental:air,20.0,8.0,18,6,33.3,nerf,armor stats,"set armor 20.0 -> <= 18, toughness 8.0 -> <= 6"
+ars_elemental:air_hat,ars_elemental,T2,HEAD,3,2,0,ars_nouveau:ars_nouveau.perk.mana_regen ars_nouveau:ars_nouveau.perk.max_mana,ars_elemental:air,20.0,8.0,18,6,33.3,nerf,armor stats,"set armor 20.0 -> <= 18, toughness 8.0 -> <= 6"
+ars_elemental:air_leggings,ars_elemental,T2,LEGS,6,2,0,ars_nouveau:ars_nouveau.perk.mana_regen ars_nouveau:ars_nouveau.perk.max_mana,ars_elemental:air,20.0,8.0,18,6,33.3,nerf,armor stats,"set armor 20.0 -> <= 18, toughness 8.0 -> <= 6"
+ars_elemental:aqua_robes,ars_elemental,T2,CHEST,8,2,0,ars_nouveau:ars_nouveau.perk.mana_regen ars_nouveau:ars_nouveau.perk.max_mana,ars_elemental:aqua,20.0,8.0,18,6,33.3,nerf,armor stats,"set armor 20.0 -> <= 18, toughness 8.0 -> <= 6"
+ars_elemental:aqua_boots,ars_elemental,T2,FEET,3,2,0,ars_nouveau:ars_nouveau.perk.mana_regen ars_nouveau:ars_nouveau.perk.max_mana,ars_elemental:aqua,20.0,8.0,18,6,33.3,nerf,armor stats,"set armor 20.0 -> <= 18, toughness 8.0 -> <= 6"
+ars_elemental:aqua_hat,ars_elemental,T2,HEAD,3,2,0,ars_nouveau:ars_nouveau.perk.mana_regen ars_nouveau:ars_nouveau.perk.max_mana,ars_elemental:aqua,20.0,8.0,18,6,33.3,nerf,armor stats,"set armor 20.0 -> <= 18, toughness 8.0 -> <= 6"
+ars_elemental:aqua_leggings,ars_elemental,T2,LEGS,6,2,0,ars_nouveau:ars_nouveau.perk.mana_regen ars_nouveau:ars_nouveau.perk.max_mana,ars_elemental:aqua,20.0,8.0,18,6,33.3,nerf,armor stats,"set armor 20.0 -> <= 18, toughness 8.0 -> <= 6"
+ars_elemental:earth_robes,ars_elemental,T2,CHEST,8,2,0.019999999552965164,ars_nouveau:ars_nouveau.perk.mana_regen ars_nouveau:ars_nouveau.perk.max_mana,ars_elemental:earth,20.0,8.0,18,6,33.3,nerf,armor stats,"set armor 20.0 -> <= 18, toughness 8.0 -> <= 6"
+ars_elemental:earth_boots,ars_elemental,T2,FEET,3,2,0.019999999552965164,ars_nouveau:ars_nouveau.perk.mana_regen ars_nouveau:ars_nouveau.perk.max_mana,ars_elemental:earth,20.0,8.0,18,6,33.3,nerf,armor stats,"set armor 20.0 -> <= 18, toughness 8.0 -> <= 6"
+ars_elemental:earth_hat,ars_elemental,T2,HEAD,3,2,0.019999999552965164,ars_nouveau:ars_nouveau.perk.mana_regen ars_nouveau:ars_nouveau.perk.max_mana,ars_elemental:earth,20.0,8.0,18,6,33.3,nerf,armor stats,"set armor 20.0 -> <= 18, toughness 8.0 -> <= 6"
+ars_elemental:earth_leggings,ars_elemental,T2,LEGS,6,2,0.019999999552965164,ars_nouveau:ars_nouveau.perk.mana_regen ars_nouveau:ars_nouveau.perk.max_mana,ars_elemental:earth,20.0,8.0,18,6,33.3,nerf,armor stats,"set armor 20.0 -> <= 18, toughness 8.0 -> <= 6"
+ars_elemental:fire_robes,ars_elemental,T2,CHEST,8,2,0,ars_nouveau:ars_nouveau.perk.mana_regen ars_nouveau:ars_nouveau.perk.max_mana,ars_elemental:fire,20.0,8.0,18,6,33.3,nerf,armor stats,"set armor 20.0 -> <= 18, toughness 8.0 -> <= 6"
+ars_elemental:fire_boots,ars_elemental,T2,FEET,3,2,0,ars_nouveau:ars_nouveau.perk.mana_regen ars_nouveau:ars_nouveau.perk.max_mana,ars_elemental:fire,20.0,8.0,18,6,33.3,nerf,armor stats,"set armor 20.0 -> <= 18, toughness 8.0 -> <= 6"
+ars_elemental:fire_hat,ars_elemental,T2,HEAD,3,2,0,ars_nouveau:ars_nouveau.perk.mana_regen ars_nouveau:ars_nouveau.perk.max_mana,ars_elemental:fire,20.0,8.0,18,6,33.3,nerf,armor stats,"set armor 20.0 -> <= 18, toughness 8.0 -> <= 6"
+ars_elemental:fire_leggings,ars_elemental,T2,LEGS,6,2,0,ars_nouveau:ars_nouveau.perk.mana_regen ars_nouveau:ars_nouveau.perk.max_mana,ars_elemental:fire,20.0,8.0,18,6,33.3,nerf,armor stats,"set armor 20.0 -> <= 18, toughness 8.0 -> <= 6"
+ars_nouveau:battlemage_robes,ars_nouveau,T2,CHEST,8,2,0,ars_nouveau:ars_nouveau.perk.mana_regen ars_nouveau:ars_nouveau.perk.max_mana,ars_nouveau:battlemage,20.0,8.0,18,6,33.3,nerf,armor stats,"set armor 20.0 -> <= 18, toughness 8.0 -> <= 6"
+ars_nouveau:battlemage_boots,ars_nouveau,T2,FEET,3,2,0,ars_nouveau:ars_nouveau.perk.mana_regen ars_nouveau:ars_nouveau.perk.max_mana,ars_nouveau:battlemage,20.0,8.0,18,6,33.3,nerf,armor stats,"set armor 20.0 -> <= 18, toughness 8.0 -> <= 6"
+ars_nouveau:battlemage_hood,ars_nouveau,T2,HEAD,3,2,0,ars_nouveau:ars_nouveau.perk.mana_regen ars_nouveau:ars_nouveau.perk.max_mana,ars_nouveau:battlemage,20.0,8.0,18,6,33.3,nerf,armor stats,"set armor 20.0 -> <= 18, toughness 8.0 -> <= 6"
+ars_nouveau:battlemage_leggings,ars_nouveau,T2,LEGS,6,2,0,ars_nouveau:ars_nouveau.perk.mana_regen ars_nouveau:ars_nouveau.perk.max_mana,ars_nouveau:battlemage,20.0,8.0,18,6,33.3,nerf,armor stats,"set armor 20.0 -> <= 18, toughness 8.0 -> <= 6"
+born_in_chaos_v1:nightmare_mantleofthe_night_chestplate,born_in_chaos_v1,T2,CHEST,7,1,0,,born_in_chaos_v1:nightmare_mantleofthe_night,19.0,4.0,18,6,5.6,re-tier,armor stats,
+born_in_chaos_v1:nightmare_mantleofthe_night_boots,born_in_chaos_v1,T2,FEET,2,1,0,,born_in_chaos_v1:nightmare_mantleofthe_night,19.0,4.0,18,6,5.6,re-tier,armor stats,
+born_in_chaos_v1:nightmare_mantleofthe_night_helmet,born_in_chaos_v1,T2,HEAD,4,1,0,,born_in_chaos_v1:nightmare_mantleofthe_night,19.0,4.0,18,6,5.6,re-tier,armor stats,
+born_in_chaos_v1:nightmare_mantleofthe_night_leggings,born_in_chaos_v1,T2,LEGS,6,1,0,,born_in_chaos_v1:nightmare_mantleofthe_night,19.0,4.0,18,6,5.6,re-tier,armor stats,
+celestisynth:lunar_stone_chestplate,celestisynth,T2,CHEST,7,1.5,2,celestisynth:celestial_damage celestisynth:celestial_damage_reduction irons_spellbooks:max_mana irons_spellbooks:spell_resist,celestisynth:lunar_stone,20.0,6.0,18,6,11.1,re-tier,armor stats,
+celestisynth:lunar_stone_boots,celestisynth,T2,FEET,4,1.5,2,celestisynth:celestial_damage celestisynth:celestial_damage_reduction irons_spellbooks:max_mana irons_spellbooks:spell_resist,celestisynth:lunar_stone,20.0,6.0,18,6,11.1,re-tier,armor stats,
+celestisynth:lunar_stone_helmet,celestisynth,T2,HEAD,3,1.5,2,celestisynth:celestial_damage celestisynth:celestial_damage_reduction irons_spellbooks:max_mana irons_spellbooks:spell_resist,celestisynth:lunar_stone,20.0,6.0,18,6,11.1,re-tier,armor stats,
+celestisynth:lunar_stone_leggings,celestisynth,T2,LEGS,6,1.5,2,celestisynth:celestial_damage celestisynth:celestial_damage_reduction irons_spellbooks:max_mana irons_spellbooks:spell_resist,celestisynth:lunar_stone,20.0,6.0,18,6,11.1,re-tier,armor stats,
+dungeonnowloading:spawner_chestplate,dungeonnowloading,T2,CHEST,8,2,0,,dungeonnowloading:spawner,20.0,8.0,18,6,33.3,nerf,armor stats,"set armor 20.0 -> <= 18, toughness 8.0 -> <= 6"
+dungeonnowloading:spawner_boots,dungeonnowloading,T2,FEET,3,2,0,,dungeonnowloading:spawner,20.0,8.0,18,6,33.3,nerf,armor stats,"set armor 20.0 -> <= 18, toughness 8.0 -> <= 6"
+dungeonnowloading:spawner_helmet,dungeonnowloading,T2,HEAD,3,2,0,,dungeonnowloading:spawner,20.0,8.0,18,6,33.3,nerf,armor stats,"set armor 20.0 -> <= 18, toughness 8.0 -> <= 6"
+dungeonnowloading:spawner_leggings,dungeonnowloading,T2,LEGS,6,2,0,,dungeonnowloading:spawner,20.0,8.0,18,6,33.3,nerf,armor stats,"set armor 20.0 -> <= 18, toughness 8.0 -> <= 6"
+immersive_armors:prismarine_chestplate,immersive_armors,T2,CHEST,8,0,0,minecraft:generic.attack_damage minecraft:generic.attack_speed minecraft:generic.luck minecraft:generic.max_health minecraft:generic.movement_speed,immersive_armors:prismarine,20.0,0.0,18,6,11.1,re-tier,armor stats,
+immersive_armors:prismarine_boots,immersive_armors,T2,FEET,3,0,0,minecraft:generic.attack_damage minecraft:generic.attack_speed minecraft:generic.luck minecraft:generic.max_health minecraft:generic.movement_speed,immersive_armors:prismarine,20.0,0.0,18,6,11.1,re-tier,armor stats,
+immersive_armors:prismarine_helmet,immersive_armors,T2,HEAD,3,0,0,minecraft:generic.attack_damage minecraft:generic.attack_speed minecraft:generic.luck minecraft:generic.max_health minecraft:generic.movement_speed,immersive_armors:prismarine,20.0,0.0,18,6,11.1,re-tier,armor stats,
+immersive_armors:prismarine_leggings,immersive_armors,T2,LEGS,6,0,0,minecraft:generic.attack_damage minecraft:generic.attack_speed minecraft:generic.luck minecraft:generic.max_health minecraft:generic.movement_speed,immersive_armors:prismarine,20.0,0.0,18,6,11.1,re-tier,armor stats,
+irons_spellbooks:archevoker_chestplate,irons_spellbooks,T2,CHEST,8,0,0,irons_spellbooks:evocation_spell_power irons_spellbooks:max_mana irons_spellbooks:spell_power,irons_spellbooks:archevoker,20.0,0.0,18,6,11.1,re-tier,armor stats,
+irons_spellbooks:archevoker_boots,irons_spellbooks,T2,FEET,3,0,0,irons_spellbooks:evocation_spell_power irons_spellbooks:max_mana irons_spellbooks:spell_power,irons_spellbooks:archevoker,20.0,0.0,18,6,11.1,re-tier,armor stats,
+irons_spellbooks:archevoker_helmet,irons_spellbooks,T2,HEAD,3,0,0,irons_spellbooks:evocation_spell_power irons_spellbooks:max_mana irons_spellbooks:spell_power,irons_spellbooks:archevoker,20.0,0.0,18,6,11.1,re-tier,armor stats,
+irons_spellbooks:archevoker_leggings,irons_spellbooks,T2,LEGS,6,0,0,irons_spellbooks:evocation_spell_power irons_spellbooks:max_mana irons_spellbooks:spell_power,irons_spellbooks:archevoker,20.0,0.0,18,6,11.1,re-tier,armor stats,
+irons_spellbooks:cryomancer_chestplate,irons_spellbooks,T2,CHEST,8,0,0,irons_spellbooks:ice_spell_power irons_spellbooks:max_mana irons_spellbooks:spell_power,irons_spellbooks:cryomancer,20.0,0.0,18,6,11.1,re-tier,armor stats,
+irons_spellbooks:cryomancer_boots,irons_spellbooks,T2,FEET,3,0,0,irons_spellbooks:ice_spell_power irons_spellbooks:max_mana irons_spellbooks:spell_power,irons_spellbooks:cryomancer,20.0,0.0,18,6,11.1,re-tier,armor stats,
+irons_spellbooks:cryomancer_helmet,irons_spellbooks,T2,HEAD,3,0,0,irons_spellbooks:ice_spell_power irons_spellbooks:max_mana irons_spellbooks:spell_power,irons_spellbooks:cryomancer,20.0,0.0,18,6,11.1,re-tier,armor stats,
+irons_spellbooks:cryomancer_leggings,irons_spellbooks,T2,LEGS,6,0,0,irons_spellbooks:ice_spell_power irons_spellbooks:max_mana irons_spellbooks:spell_power,irons_spellbooks:cryomancer,20.0,0.0,18,6,11.1,re-tier,armor stats,
+irons_spellbooks:cultist_chestplate,irons_spellbooks,T2,CHEST,8,0,0,irons_spellbooks:blood_spell_power irons_spellbooks:max_mana irons_spellbooks:spell_power,irons_spellbooks:cultist,20.0,0.0,18,6,11.1,re-tier,armor stats,
+irons_spellbooks:cultist_boots,irons_spellbooks,T2,FEET,3,0,0,irons_spellbooks:blood_spell_power irons_spellbooks:max_mana irons_spellbooks:spell_power,irons_spellbooks:cultist,20.0,0.0,18,6,11.1,re-tier,armor stats,
+irons_spellbooks:cultist_helmet,irons_spellbooks,T2,HEAD,3,0,0,irons_spellbooks:blood_spell_power irons_spellbooks:max_mana irons_spellbooks:spell_power,irons_spellbooks:cultist,20.0,0.0,18,6,11.1,re-tier,armor stats,
+irons_spellbooks:cultist_leggings,irons_spellbooks,T2,LEGS,6,0,0,irons_spellbooks:blood_spell_power irons_spellbooks:max_mana irons_spellbooks:spell_power,irons_spellbooks:cultist,20.0,0.0,18,6,11.1,re-tier,armor stats,
+irons_spellbooks:electromancer_chestplate,irons_spellbooks,T2,CHEST,8,0,0,irons_spellbooks:lightning_spell_power irons_spellbooks:max_mana irons_spellbooks:spell_power,irons_spellbooks:electromancer,20.0,0.0,18,6,11.1,re-tier,armor stats,
+irons_spellbooks:electromancer_boots,irons_spellbooks,T2,FEET,3,0,0,irons_spellbooks:lightning_spell_power irons_spellbooks:max_mana irons_spellbooks:spell_power,irons_spellbooks:electromancer,20.0,0.0,18,6,11.1,re-tier,armor stats,
+irons_spellbooks:electromancer_helmet,irons_spellbooks,T2,HEAD,3,0,0,irons_spellbooks:lightning_spell_power irons_spellbooks:max_mana irons_spellbooks:spell_power,irons_spellbooks:electromancer,20.0,0.0,18,6,11.1,re-tier,armor stats,
+irons_spellbooks:electromancer_leggings,irons_spellbooks,T2,LEGS,6,0,0,irons_spellbooks:lightning_spell_power irons_spellbooks:max_mana irons_spellbooks:spell_power,irons_spellbooks:electromancer,20.0,0.0,18,6,11.1,re-tier,armor stats,
+irons_spellbooks:plagued_chestplate,irons_spellbooks,T2,CHEST,8,0,0,irons_spellbooks:max_mana irons_spellbooks:nature_spell_power irons_spellbooks:spell_power,irons_spellbooks:plagued,20.0,0.0,18,6,11.1,re-tier,armor stats,
+irons_spellbooks:plagued_boots,irons_spellbooks,T2,FEET,3,0,0,irons_spellbooks:max_mana irons_spellbooks:nature_spell_power irons_spellbooks:spell_power,irons_spellbooks:plagued,20.0,0.0,18,6,11.1,re-tier,armor stats,
+irons_spellbooks:plagued_helmet,irons_spellbooks,T2,HEAD,3,0,0,irons_spellbooks:max_mana irons_spellbooks:nature_spell_power irons_spellbooks:spell_power,irons_spellbooks:plagued,20.0,0.0,18,6,11.1,re-tier,armor stats,
+irons_spellbooks:plagued_leggings,irons_spellbooks,T2,LEGS,6,0,0,irons_spellbooks:max_mana irons_spellbooks:nature_spell_power irons_spellbooks:spell_power,irons_spellbooks:plagued,20.0,0.0,18,6,11.1,re-tier,armor stats,
+irons_spellbooks:priest_chestplate,irons_spellbooks,T2,CHEST,8,0,0,irons_spellbooks:holy_spell_power irons_spellbooks:max_mana irons_spellbooks:spell_power,irons_spellbooks:priest,20.0,0.0,18,6,11.1,re-tier,armor stats,
+irons_spellbooks:priest_boots,irons_spellbooks,T2,FEET,3,0,0,irons_spellbooks:holy_spell_power irons_spellbooks:max_mana irons_spellbooks:spell_power,irons_spellbooks:priest,20.0,0.0,18,6,11.1,re-tier,armor stats,
+irons_spellbooks:priest_helmet,irons_spellbooks,T2,HEAD,3,0,0,irons_spellbooks:holy_spell_power irons_spellbooks:max_mana irons_spellbooks:spell_power,irons_spellbooks:priest,20.0,0.0,18,6,11.1,re-tier,armor stats,
+irons_spellbooks:priest_leggings,irons_spellbooks,T2,LEGS,6,0,0,irons_spellbooks:holy_spell_power irons_spellbooks:max_mana irons_spellbooks:spell_power,irons_spellbooks:priest,20.0,0.0,18,6,11.1,re-tier,armor stats,
+irons_spellbooks:pumpkin_chestplate,irons_spellbooks,T2,CHEST,8,0,0,irons_spellbooks:max_mana,irons_spellbooks:pumpkin,20.0,0.0,18,6,11.1,re-tier,armor stats,
+irons_spellbooks:pumpkin_boots,irons_spellbooks,T2,FEET,3,0,0,irons_spellbooks:max_mana,irons_spellbooks:pumpkin,20.0,0.0,18,6,11.1,re-tier,armor stats,
+irons_spellbooks:pumpkin_helmet,irons_spellbooks,T2,HEAD,3,0,0,irons_spellbooks:max_mana,irons_spellbooks:pumpkin,20.0,0.0,18,6,11.1,re-tier,armor stats,
+irons_spellbooks:pumpkin_leggings,irons_spellbooks,T2,LEGS,6,0,0,irons_spellbooks:max_mana,irons_spellbooks:pumpkin,20.0,0.0,18,6,11.1,re-tier,armor stats,
+irons_spellbooks:pyromancer_chestplate,irons_spellbooks,T2,CHEST,8,0,0,irons_spellbooks:fire_spell_power irons_spellbooks:max_mana irons_spellbooks:spell_power,irons_spellbooks:pyromancer,20.0,0.0,18,6,11.1,re-tier,armor stats,
+irons_spellbooks:pyromancer_boots,irons_spellbooks,T2,FEET,3,0,0,irons_spellbooks:fire_spell_power irons_spellbooks:max_mana irons_spellbooks:spell_power,irons_spellbooks:pyromancer,20.0,0.0,18,6,11.1,re-tier,armor stats,
+irons_spellbooks:pyromancer_helmet,irons_spellbooks,T2,HEAD,3,0,0,irons_spellbooks:fire_spell_power irons_spellbooks:max_mana irons_spellbooks:spell_power,irons_spellbooks:pyromancer,20.0,0.0,18,6,11.1,re-tier,armor stats,
+irons_spellbooks:pyromancer_leggings,irons_spellbooks,T2,LEGS,6,0,0,irons_spellbooks:fire_spell_power irons_spellbooks:max_mana irons_spellbooks:spell_power,irons_spellbooks:pyromancer,20.0,0.0,18,6,11.1,re-tier,armor stats,
+irons_spellbooks:shadowwalker_chestplate,irons_spellbooks,T2,CHEST,8,0,0,irons_spellbooks:ender_spell_power irons_spellbooks:max_mana irons_spellbooks:spell_power,irons_spellbooks:shadowwalker,20.0,0.0,18,6,11.1,re-tier,armor stats,
+irons_spellbooks:shadowwalker_boots,irons_spellbooks,T2,FEET,3,0,0,irons_spellbooks:ender_spell_power irons_spellbooks:max_mana irons_spellbooks:spell_power,irons_spellbooks:shadowwalker,20.0,0.0,18,6,11.1,re-tier,armor stats,
+irons_spellbooks:shadowwalker_helmet,irons_spellbooks,T2,HEAD,3,0,0,irons_spellbooks:ender_spell_power irons_spellbooks:max_mana irons_spellbooks:spell_power,irons_spellbooks:shadowwalker,20.0,0.0,18,6,11.1,re-tier,armor stats,
+irons_spellbooks:shadowwalker_leggings,irons_spellbooks,T2,LEGS,6,0,0,irons_spellbooks:ender_spell_power irons_spellbooks:max_mana irons_spellbooks:spell_power,irons_spellbooks:shadowwalker,20.0,0.0,18,6,11.1,re-tier,armor stats,
+irons_spellbooks:wizard_chestplate,irons_spellbooks,T2,CHEST,8,0,0,irons_spellbooks:max_mana irons_spellbooks:spell_power,irons_spellbooks:wizard,20.0,0.0,18,6,11.1,re-tier,armor stats,
+irons_spellbooks:wizard_boots,irons_spellbooks,T2,FEET,3,0,0,irons_spellbooks:max_mana irons_spellbooks:spell_power,irons_spellbooks:wizard,20.0,0.0,18,6,11.1,re-tier,armor stats,
+irons_spellbooks:wizard_helmet,irons_spellbooks,T2,HEAD,3,0,0,irons_spellbooks:max_mana irons_spellbooks:spell_power,irons_spellbooks:wizard,20.0,0.0,18,6,11.1,re-tier,armor stats,
+irons_spellbooks:wizard_hat,irons_spellbooks,T2,HEAD,3,0,0,irons_spellbooks:max_mana irons_spellbooks:spell_power,irons_spellbooks:wizard,20.0,0.0,18,6,11.1,re-tier,armor stats,
+irons_spellbooks:wizard_leggings,irons_spellbooks,T2,LEGS,6,0,0,irons_spellbooks:max_mana irons_spellbooks:spell_power,irons_spellbooks:wizard,20.0,0.0,18,6,11.1,re-tier,armor stats,
+knightquest:apple_chestplate,knightquest,T2,CHEST,8,2.5,0.05000000074505806,,knightquest:apple,20.0,10.0,18,6,66.7,nerf,armor stats,"set armor 20.0 -> <= 18, toughness 10.0 -> <= 6"
+knightquest:apple_boots,knightquest,T2,FEET,3,2.5,0.05000000074505806,,knightquest:apple,20.0,10.0,18,6,66.7,nerf,armor stats,"set armor 20.0 -> <= 18, toughness 10.0 -> <= 6"
+knightquest:apple_helmet,knightquest,T2,HEAD,3,2.5,0.05000000074505806,,knightquest:apple,20.0,10.0,18,6,66.7,nerf,armor stats,"set armor 20.0 -> <= 18, toughness 10.0 -> <= 6"
+knightquest:apple_leggings,knightquest,T2,LEGS,6,2.5,0.05000000074505806,,knightquest:apple,20.0,10.0,18,6,66.7,nerf,armor stats,"set armor 20.0 -> <= 18, toughness 10.0 -> <= 6"
+knightquest:bamboo_chestplate,knightquest,T2,CHEST,8,2.5,0.05000000074505806,,knightquest:bamboo,20.0,10.0,18,6,66.7,nerf,armor stats,"set armor 20.0 -> <= 18, toughness 10.0 -> <= 6"
+knightquest:bamboo_boots,knightquest,T2,FEET,3,2.5,0.05000000074505806,,knightquest:bamboo,20.0,10.0,18,6,66.7,nerf,armor stats,"set armor 20.0 -> <= 18, toughness 10.0 -> <= 6"
+knightquest:bamboo_helmet,knightquest,T2,HEAD,3,2.5,0.05000000074505806,,knightquest:bamboo,20.0,10.0,18,6,66.7,nerf,armor stats,"set armor 20.0 -> <= 18, toughness 10.0 -> <= 6"
+knightquest:bamboo_leggings,knightquest,T2,LEGS,6,2.5,0.05000000074505806,,knightquest:bamboo,20.0,10.0,18,6,66.7,nerf,armor stats,"set armor 20.0 -> <= 18, toughness 10.0 -> <= 6"
+knightquest:bamboo_blue_chestplate,knightquest,T2,CHEST,8,4,0.10000000149011612,,knightquest:bamboo_blue,20.0,16.0,18,6,166.7,nerf,armor stats,"set armor 20.0 -> <= 18, toughness 16.0 -> <= 6"
+knightquest:bamboo_blue_boots,knightquest,T2,FEET,3,4,0.10000000149011612,,knightquest:bamboo_blue,20.0,16.0,18,6,166.7,nerf,armor stats,"set armor 20.0 -> <= 18, toughness 16.0 -> <= 6"
+knightquest:bamboo_blue_helmet,knightquest,T2,HEAD,3,4,0.10000000149011612,,knightquest:bamboo_blue,20.0,16.0,18,6,166.7,nerf,armor stats,"set armor 20.0 -> <= 18, toughness 16.0 -> <= 6"
+knightquest:bamboo_blue_leggings,knightquest,T2,LEGS,6,4,0.10000000149011612,,knightquest:bamboo_blue,20.0,16.0,18,6,166.7,nerf,armor stats,"set armor 20.0 -> <= 18, toughness 16.0 -> <= 6"
+knightquest:bamboo_green_chestplate,knightquest,T2,CHEST,8,4,0.10000000149011612,,knightquest:bamboo_green,20.0,16.0,18,6,166.7,nerf,armor stats,"set armor 20.0 -> <= 18, toughness 16.0 -> <= 6"
+knightquest:bamboo_green_boots,knightquest,T2,FEET,3,4,0.10000000149011612,,knightquest:bamboo_green,20.0,16.0,18,6,166.7,nerf,armor stats,"set armor 20.0 -> <= 18, toughness 16.0 -> <= 6"
+knightquest:bamboo_green_helmet,knightquest,T2,HEAD,3,4,0.10000000149011612,,knightquest:bamboo_green,20.0,16.0,18,6,166.7,nerf,armor stats,"set armor 20.0 -> <= 18, toughness 16.0 -> <= 6"
+knightquest:bamboo_green_leggings,knightquest,T2,LEGS,6,4,0.10000000149011612,,knightquest:bamboo_green,20.0,16.0,18,6,166.7,nerf,armor stats,"set armor 20.0 -> <= 18, toughness 16.0 -> <= 6"
+knightquest:bat_chestplate,knightquest,T2,CHEST,8,4,0.10000000149011612,,knightquest:bat,20.0,16.0,18,6,166.7,nerf,armor stats,"set armor 20.0 -> <= 18, toughness 16.0 -> <= 6"
+knightquest:bat_boots,knightquest,T2,FEET,3,4,0.10000000149011612,,knightquest:bat,20.0,16.0,18,6,166.7,nerf,armor stats,"set armor 20.0 -> <= 18, toughness 16.0 -> <= 6"
+knightquest:bat_helmet,knightquest,T2,HEAD,3,4,0.10000000149011612,,knightquest:bat,20.0,16.0,18,6,166.7,nerf,armor stats,"set armor 20.0 -> <= 18, toughness 16.0 -> <= 6"
+knightquest:bat_leggings,knightquest,T2,LEGS,6,4,0.10000000149011612,,knightquest:bat,20.0,16.0,18,6,166.7,nerf,armor stats,"set armor 20.0 -> <= 18, toughness 16.0 -> <= 6"
+knightquest:blaze_chestplate,knightquest,T2,CHEST,8,2.5,0.05000000074505806,,knightquest:blaze,20.0,10.0,18,6,66.7,nerf,armor stats,"set armor 20.0 -> <= 18, toughness 10.0 -> <= 6"
+knightquest:blaze_boots,knightquest,T2,FEET,3,2.5,0.05000000074505806,,knightquest:blaze,20.0,10.0,18,6,66.7,nerf,armor stats,"set armor 20.0 -> <= 18, toughness 10.0 -> <= 6"
+knightquest:blaze_helmet,knightquest,T2,HEAD,3,2.5,0.05000000074505806,,knightquest:blaze,20.0,10.0,18,6,66.7,nerf,armor stats,"set armor 20.0 -> <= 18, toughness 10.0 -> <= 6"
+knightquest:blaze_leggings,knightquest,T2,LEGS,6,2.5,0.05000000074505806,,knightquest:blaze,20.0,10.0,18,6,66.7,nerf,armor stats,"set armor 20.0 -> <= 18, toughness 10.0 -> <= 6"
+knightquest:bow_chestplate,knightquest,T2,CHEST,8,2.5,0.05000000074505806,,knightquest:bow,20.0,10.0,18,6,66.7,nerf,armor stats,"set armor 20.0 -> <= 18, toughness 10.0 -> <= 6"
+knightquest:bow_boots,knightquest,T2,FEET,3,2.5,0.05000000074505806,,knightquest:bow,20.0,10.0,18,6,66.7,nerf,armor stats,"set armor 20.0 -> <= 18, toughness 10.0 -> <= 6"
+knightquest:bow_helmet,knightquest,T2,HEAD,3,2.5,0.05000000074505806,,knightquest:bow,20.0,10.0,18,6,66.7,nerf,armor stats,"set armor 20.0 -> <= 18, toughness 10.0 -> <= 6"
+knightquest:bow_leggings,knightquest,T2,LEGS,6,2.5,0.05000000074505806,,knightquest:bow,20.0,10.0,18,6,66.7,nerf,armor stats,"set armor 20.0 -> <= 18, toughness 10.0 -> <= 6"
+knightquest:conquistador_chestplate,knightquest,T2,CHEST,8,4,0.10000000149011612,,knightquest:conquistador,20.0,16.0,18,6,166.7,nerf,armor stats,"set armor 20.0 -> <= 18, toughness 16.0 -> <= 6"
+knightquest:conquistador_boots,knightquest,T2,FEET,3,4,0.10000000149011612,,knightquest:conquistador,20.0,16.0,18,6,166.7,nerf,armor stats,"set armor 20.0 -> <= 18, toughness 16.0 -> <= 6"
+knightquest:conquistador_helmet,knightquest,T2,HEAD,3,4,0.10000000149011612,,knightquest:conquistador,20.0,16.0,18,6,166.7,nerf,armor stats,"set armor 20.0 -> <= 18, toughness 16.0 -> <= 6"
+knightquest:conquistador_leggings,knightquest,T2,LEGS,6,4,0.10000000149011612,,knightquest:conquistador,20.0,16.0,18,6,166.7,nerf,armor stats,"set armor 20.0 -> <= 18, toughness 16.0 -> <= 6"
+knightquest:creeper_chestplate,knightquest,T2,CHEST,8,2.5,0.05000000074505806,,knightquest:creeper,20.0,10.0,18,6,66.7,nerf,armor stats,"set armor 20.0 -> <= 18, toughness 10.0 -> <= 6"
+knightquest:creeper_boots,knightquest,T2,FEET,3,2.5,0.05000000074505806,,knightquest:creeper,20.0,10.0,18,6,66.7,nerf,armor stats,"set armor 20.0 -> <= 18, toughness 10.0 -> <= 6"
+knightquest:creeper_helmet,knightquest,T2,HEAD,3,2.5,0.05000000074505806,,knightquest:creeper,20.0,10.0,18,6,66.7,nerf,armor stats,"set armor 20.0 -> <= 18, toughness 10.0 -> <= 6"
+knightquest:creeper_leggings,knightquest,T2,LEGS,6,2.5,0.05000000074505806,,knightquest:creeper,20.0,10.0,18,6,66.7,nerf,armor stats,"set armor 20.0 -> <= 18, toughness 10.0 -> <= 6"
+knightquest:deepslate_chestplate,knightquest,T2,CHEST,8,2.5,0.05000000074505806,,knightquest:deepslate,20.0,10.0,18,6,66.7,nerf,armor stats,"set armor 20.0 -> <= 18, toughness 10.0 -> <= 6"
+knightquest:deepslate_boots,knightquest,T2,FEET,3,2.5,0.05000000074505806,,knightquest:deepslate,20.0,10.0,18,6,66.7,nerf,armor stats,"set armor 20.0 -> <= 18, toughness 10.0 -> <= 6"
+knightquest:deepslate_helmet,knightquest,T2,HEAD,3,2.5,0.05000000074505806,,knightquest:deepslate,20.0,10.0,18,6,66.7,nerf,armor stats,"set armor 20.0 -> <= 18, toughness 10.0 -> <= 6"
+knightquest:deepslate_leggings,knightquest,T2,LEGS,6,2.5,0.05000000074505806,,knightquest:deepslate,20.0,10.0,18,6,66.7,nerf,armor stats,"set armor 20.0 -> <= 18, toughness 10.0 -> <= 6"
+knightquest:enderman_chestplate,knightquest,T2,CHEST,8,4,0.10000000149011612,,knightquest:enderman,20.0,16.0,18,6,166.7,nerf,armor stats,"set armor 20.0 -> <= 18, toughness 16.0 -> <= 6"
+knightquest:enderman_boots,knightquest,T2,FEET,3,4,0.10000000149011612,,knightquest:enderman,20.0,16.0,18,6,166.7,nerf,armor stats,"set armor 20.0 -> <= 18, toughness 16.0 -> <= 6"
+knightquest:enderman_helmet,knightquest,T2,HEAD,3,4,0.10000000149011612,,knightquest:enderman,20.0,16.0,18,6,166.7,nerf,armor stats,"set armor 20.0 -> <= 18, toughness 16.0 -> <= 6"
+knightquest:enderman_leggings,knightquest,T2,LEGS,6,4,0.10000000149011612,,knightquest:enderman,20.0,16.0,18,6,166.7,nerf,armor stats,"set armor 20.0 -> <= 18, toughness 16.0 -> <= 6"
+knightquest:evoker_chestplate,knightquest,T2,CHEST,8,2.5,0.05000000074505806,,knightquest:evoker,20.0,10.0,18,6,66.7,nerf,armor stats,"set armor 20.0 -> <= 18, toughness 10.0 -> <= 6"
+knightquest:evoker_boots,knightquest,T2,FEET,3,2.5,0.05000000074505806,,knightquest:evoker,20.0,10.0,18,6,66.7,nerf,armor stats,"set armor 20.0 -> <= 18, toughness 10.0 -> <= 6"
+knightquest:evoker_helmet,knightquest,T2,HEAD,3,2.5,0.05000000074505806,,knightquest:evoker,20.0,10.0,18,6,66.7,nerf,armor stats,"set armor 20.0 -> <= 18, toughness 10.0 -> <= 6"
+knightquest:evoker_leggings,knightquest,T2,LEGS,6,2.5,0.05000000074505806,,knightquest:evoker,20.0,10.0,18,6,66.7,nerf,armor stats,"set armor 20.0 -> <= 18, toughness 10.0 -> <= 6"
+knightquest:forze_chestplate,knightquest,T2,CHEST,8,4,0.10000000149011612,,knightquest:forze,20.0,16.0,18,6,166.7,nerf,armor stats,"set armor 20.0 -> <= 18, toughness 16.0 -> <= 6"
+knightquest:forze_boots,knightquest,T2,FEET,3,4,0.10000000149011612,,knightquest:forze,20.0,16.0,18,6,166.7,nerf,armor stats,"set armor 20.0 -> <= 18, toughness 16.0 -> <= 6"
+knightquest:forze_helmet,knightquest,T2,HEAD,3,4,0.10000000149011612,,knightquest:forze,20.0,16.0,18,6,166.7,nerf,armor stats,"set armor 20.0 -> <= 18, toughness 16.0 -> <= 6"
+knightquest:forze_leggings,knightquest,T2,LEGS,6,4,0.10000000149011612,,knightquest:forze,20.0,16.0,18,6,166.7,nerf,armor stats,"set armor 20.0 -> <= 18, toughness 16.0 -> <= 6"
+knightquest:hollow_chestplate,knightquest,T2,CHEST,8,4,0.10000000149011612,,knightquest:hollow,20.0,16.0,18,6,166.7,nerf,armor stats,"set armor 20.0 -> <= 18, toughness 16.0 -> <= 6"
+knightquest:hollow_boots,knightquest,T2,FEET,3,4,0.10000000149011612,,knightquest:hollow,20.0,16.0,18,6,166.7,nerf,armor stats,"set armor 20.0 -> <= 18, toughness 16.0 -> <= 6"
+knightquest:hollow_helmet,knightquest,T2,HEAD,3,4,0.10000000149011612,,knightquest:hollow,20.0,16.0,18,6,166.7,nerf,armor stats,"set armor 20.0 -> <= 18, toughness 16.0 -> <= 6"
+knightquest:hollow_leggings,knightquest,T2,LEGS,6,4,0.10000000149011612,,knightquest:hollow,20.0,16.0,18,6,166.7,nerf,armor stats,"set armor 20.0 -> <= 18, toughness 16.0 -> <= 6"
+knightquest:horn_chestplate,knightquest,T2,CHEST,8,4,0.10000000149011612,,knightquest:horn,20.0,16.0,18,6,166.7,nerf,armor stats,"set armor 20.0 -> <= 18, toughness 16.0 -> <= 6"
+knightquest:horn_boots,knightquest,T2,FEET,3,4,0.10000000149011612,,knightquest:horn,20.0,16.0,18,6,166.7,nerf,armor stats,"set armor 20.0 -> <= 18, toughness 16.0 -> <= 6"
+knightquest:horn_helmet,knightquest,T2,HEAD,3,4,0.10000000149011612,,knightquest:horn,20.0,16.0,18,6,166.7,nerf,armor stats,"set armor 20.0 -> <= 18, toughness 16.0 -> <= 6"
+knightquest:horn_leggings,knightquest,T2,LEGS,6,4,0.10000000149011612,,knightquest:horn,20.0,16.0,18,6,166.7,nerf,armor stats,"set armor 20.0 -> <= 18, toughness 16.0 -> <= 6"
+knightquest:husk_chestplate,knightquest,T2,CHEST,8,4,0.10000000149011612,,knightquest:husk,20.0,16.0,18,6,166.7,nerf,armor stats,"set armor 20.0 -> <= 18, toughness 16.0 -> <= 6"
+knightquest:husk_boots,knightquest,T2,FEET,3,4,0.10000000149011612,,knightquest:husk,20.0,16.0,18,6,166.7,nerf,armor stats,"set armor 20.0 -> <= 18, toughness 16.0 -> <= 6"
+knightquest:husk_helmet,knightquest,T2,HEAD,3,4,0.10000000149011612,,knightquest:husk,20.0,16.0,18,6,166.7,nerf,armor stats,"set armor 20.0 -> <= 18, toughness 16.0 -> <= 6"
+knightquest:husk_leggings,knightquest,T2,LEGS,6,4,0.10000000149011612,,knightquest:husk,20.0,16.0,18,6,166.7,nerf,armor stats,"set armor 20.0 -> <= 18, toughness 16.0 -> <= 6"
+knightquest:nether_chestplate,knightquest,T2,CHEST,8,4,0.10000000149011612,,knightquest:nether,20.0,16.0,18,6,166.7,nerf,armor stats,"set armor 20.0 -> <= 18, toughness 16.0 -> <= 6"
+knightquest:nether_boots,knightquest,T2,FEET,3,4,0.10000000149011612,,knightquest:nether,20.0,16.0,18,6,166.7,nerf,armor stats,"set armor 20.0 -> <= 18, toughness 16.0 -> <= 6"
+knightquest:nether_helmet,knightquest,T2,HEAD,3,4,0.10000000149011612,,knightquest:nether,20.0,16.0,18,6,166.7,nerf,armor stats,"set armor 20.0 -> <= 18, toughness 16.0 -> <= 6"
+knightquest:nether_leggings,knightquest,T2,LEGS,6,4,0.10000000149011612,,knightquest:nether,20.0,16.0,18,6,166.7,nerf,armor stats,"set armor 20.0 -> <= 18, toughness 16.0 -> <= 6"
+knightquest:path_chestplate,knightquest,T2,CHEST,8,2.5,0.05000000074505806,,knightquest:path,20.0,10.0,18,6,66.7,nerf,armor stats,"set armor 20.0 -> <= 18, toughness 10.0 -> <= 6"
+knightquest:path_boots,knightquest,T2,FEET,3,2.5,0.05000000074505806,,knightquest:path,20.0,10.0,18,6,66.7,nerf,armor stats,"set armor 20.0 -> <= 18, toughness 10.0 -> <= 6"
+knightquest:path_helmet,knightquest,T2,HEAD,3,2.5,0.05000000074505806,,knightquest:path,20.0,10.0,18,6,66.7,nerf,armor stats,"set armor 20.0 -> <= 18, toughness 10.0 -> <= 6"
+knightquest:path_leggings,knightquest,T2,LEGS,6,2.5,0.05000000074505806,,knightquest:path,20.0,10.0,18,6,66.7,nerf,armor stats,"set armor 20.0 -> <= 18, toughness 10.0 -> <= 6"
+knightquest:phantom_chestplate,knightquest,T2,CHEST,8,4,0.10000000149011612,,knightquest:phantom,20.0,16.0,18,6,166.7,nerf,armor stats,"set armor 20.0 -> <= 18, toughness 16.0 -> <= 6"
+knightquest:phantom_boots,knightquest,T2,FEET,3,4,0.10000000149011612,,knightquest:phantom,20.0,16.0,18,6,166.7,nerf,armor stats,"set armor 20.0 -> <= 18, toughness 16.0 -> <= 6"
+knightquest:phantom_helmet,knightquest,T2,HEAD,3,4,0.10000000149011612,,knightquest:phantom,20.0,16.0,18,6,166.7,nerf,armor stats,"set armor 20.0 -> <= 18, toughness 16.0 -> <= 6"
+knightquest:phantom_leggings,knightquest,T2,LEGS,6,4,0.10000000149011612,,knightquest:phantom,20.0,16.0,18,6,166.7,nerf,armor stats,"set armor 20.0 -> <= 18, toughness 16.0 -> <= 6"
+knightquest:pirate_chestplate,knightquest,T2,CHEST,8,4,0.10000000149011612,,knightquest:pirate,20.0,16.0,18,6,166.7,nerf,armor stats,"set armor 20.0 -> <= 18, toughness 16.0 -> <= 6"
+knightquest:pirate_boots,knightquest,T2,FEET,3,4,0.10000000149011612,,knightquest:pirate,20.0,16.0,18,6,166.7,nerf,armor stats,"set armor 20.0 -> <= 18, toughness 16.0 -> <= 6"
+knightquest:pirate_helmet,knightquest,T2,HEAD,3,4,0.10000000149011612,,knightquest:pirate,20.0,16.0,18,6,166.7,nerf,armor stats,"set armor 20.0 -> <= 18, toughness 16.0 -> <= 6"
+knightquest:pirate_leggings,knightquest,T2,LEGS,6,4,0.10000000149011612,,knightquest:pirate,20.0,16.0,18,6,166.7,nerf,armor stats,"set armor 20.0 -> <= 18, toughness 16.0 -> <= 6"
+knightquest:polar_chestplate,knightquest,T2,CHEST,8,2.5,0.05000000074505806,,knightquest:polar,20.0,10.0,18,6,66.7,nerf,armor stats,"set armor 20.0 -> <= 18, toughness 10.0 -> <= 6"
+knightquest:polar_boots,knightquest,T2,FEET,3,2.5,0.05000000074505806,,knightquest:polar,20.0,10.0,18,6,66.7,nerf,armor stats,"set armor 20.0 -> <= 18, toughness 10.0 -> <= 6"
+knightquest:polar_helmet,knightquest,T2,HEAD,3,2.5,0.05000000074505806,,knightquest:polar,20.0,10.0,18,6,66.7,nerf,armor stats,"set armor 20.0 -> <= 18, toughness 10.0 -> <= 6"
+knightquest:polar_leggings,knightquest,T2,LEGS,6,2.5,0.05000000074505806,,knightquest:polar,20.0,10.0,18,6,66.7,nerf,armor stats,"set armor 20.0 -> <= 18, toughness 10.0 -> <= 6"
+knightquest:sea_chestplate,knightquest,T2,CHEST,8,4,0.10000000149011612,,knightquest:sea,19.2,12.7,18,6,111.5,nerf,armor stats,"set armor 19.2 -> <= 18, toughness 12.7 -> <= 6"
+knightquest:sea_boots,knightquest,T2,FEET,3,4,0.10000000149011612,,knightquest:sea,19.2,12.7,18,6,111.5,nerf,armor stats,"set armor 19.2 -> <= 18, toughness 12.7 -> <= 6"
+knightquest:sea_helmet,knightquest,T2,HEAD,3,4,0.10000000149011612,,knightquest:sea,19.2,12.7,18,6,111.5,nerf,armor stats,"set armor 19.2 -> <= 18, toughness 12.7 -> <= 6"
+knightquest:sea_leggings,knightquest,T2,LEGS,6,4,0.10000000149011612,,knightquest:sea,19.2,12.7,18,6,111.5,nerf,armor stats,"set armor 19.2 -> <= 18, toughness 12.7 -> <= 6"
+knightquest:tunic_sea_leggings,knightquest,T2,LEGS,5,0.5,0,,knightquest:sea,19.2,12.7,18,6,111.5,nerf,armor stats,"set armor 19.2 -> <= 18, toughness 12.7 -> <= 6"
+knightquest:shield_chestplate,knightquest,T2,CHEST,8,4,0.10000000149011612,,knightquest:shield,20.0,16.0,18,6,166.7,nerf,armor stats,"set armor 20.0 -> <= 18, toughness 16.0 -> <= 6"
+knightquest:shield_boots,knightquest,T2,FEET,3,4,0.10000000149011612,,knightquest:shield,20.0,16.0,18,6,166.7,nerf,armor stats,"set armor 20.0 -> <= 18, toughness 16.0 -> <= 6"
+knightquest:shield_helmet,knightquest,T2,HEAD,3,4,0.10000000149011612,,knightquest:shield,20.0,16.0,18,6,166.7,nerf,armor stats,"set armor 20.0 -> <= 18, toughness 16.0 -> <= 6"
+knightquest:shield_leggings,knightquest,T2,LEGS,6,4,0.10000000149011612,,knightquest:shield,20.0,16.0,18,6,166.7,nerf,armor stats,"set armor 20.0 -> <= 18, toughness 16.0 -> <= 6"
+knightquest:shinobi_chestplate,knightquest,T2,CHEST,8,2.5,0.05000000074505806,,knightquest:shinobi,20.0,10.0,18,6,66.7,nerf,armor stats,"set armor 20.0 -> <= 18, toughness 10.0 -> <= 6"
+knightquest:shinobi_boots,knightquest,T2,FEET,3,2.5,0.05000000074505806,,knightquest:shinobi,20.0,10.0,18,6,66.7,nerf,armor stats,"set armor 20.0 -> <= 18, toughness 10.0 -> <= 6"
+knightquest:shinobi_helmet,knightquest,T2,HEAD,3,2.5,0.05000000074505806,,knightquest:shinobi,20.0,10.0,18,6,66.7,nerf,armor stats,"set armor 20.0 -> <= 18, toughness 10.0 -> <= 6"
+knightquest:shinobi_leggings,knightquest,T2,LEGS,6,2.5,0.05000000074505806,,knightquest:shinobi,20.0,10.0,18,6,66.7,nerf,armor stats,"set armor 20.0 -> <= 18, toughness 10.0 -> <= 6"
+knightquest:skeleton_chestplate,knightquest,T2,CHEST,8,2.5,0.05000000074505806,,knightquest:skeleton,20.0,10.0,18,6,66.7,nerf,armor stats,"set armor 20.0 -> <= 18, toughness 10.0 -> <= 6"
+knightquest:skeleton_boots,knightquest,T2,FEET,3,2.5,0.05000000074505806,,knightquest:skeleton,20.0,10.0,18,6,66.7,nerf,armor stats,"set armor 20.0 -> <= 18, toughness 10.0 -> <= 6"
+knightquest:skeleton_helmet,knightquest,T2,HEAD,3,2.5,0.05000000074505806,,knightquest:skeleton,20.0,10.0,18,6,66.7,nerf,armor stats,"set armor 20.0 -> <= 18, toughness 10.0 -> <= 6"
+knightquest:skeleton_leggings,knightquest,T2,LEGS,6,2.5,0.05000000074505806,,knightquest:skeleton,20.0,10.0,18,6,66.7,nerf,armor stats,"set armor 20.0 -> <= 18, toughness 10.0 -> <= 6"
+knightquest:skulk_chestplate,knightquest,T2,CHEST,8,4,0.10000000149011612,,knightquest:skulk,20.0,16.0,18,6,166.7,nerf,armor stats,"set armor 20.0 -> <= 18, toughness 16.0 -> <= 6"
+knightquest:skulk_boots,knightquest,T2,FEET,3,4,0.10000000149011612,,knightquest:skulk,20.0,16.0,18,6,166.7,nerf,armor stats,"set armor 20.0 -> <= 18, toughness 16.0 -> <= 6"
+knightquest:skulk_helmet,knightquest,T2,HEAD,3,4,0.10000000149011612,,knightquest:skulk,20.0,16.0,18,6,166.7,nerf,armor stats,"set armor 20.0 -> <= 18, toughness 16.0 -> <= 6"
+knightquest:skulk_leggings,knightquest,T2,LEGS,6,4,0.10000000149011612,,knightquest:skulk,20.0,16.0,18,6,166.7,nerf,armor stats,"set armor 20.0 -> <= 18, toughness 16.0 -> <= 6"
+knightquest:spider_chestplate,knightquest,T2,CHEST,8,2.5,0.05000000074505806,,knightquest:spider,20.0,10.0,18,6,66.7,nerf,armor stats,"set armor 20.0 -> <= 18, toughness 10.0 -> <= 6"
+knightquest:spider_boots,knightquest,T2,FEET,3,2.5,0.05000000074505806,,knightquest:spider,20.0,10.0,18,6,66.7,nerf,armor stats,"set armor 20.0 -> <= 18, toughness 10.0 -> <= 6"
+knightquest:spider_helmet,knightquest,T2,HEAD,3,2.5,0.05000000074505806,,knightquest:spider,20.0,10.0,18,6,66.7,nerf,armor stats,"set armor 20.0 -> <= 18, toughness 10.0 -> <= 6"
+knightquest:spider_leggings,knightquest,T2,LEGS,6,2.5,0.05000000074505806,,knightquest:spider,20.0,10.0,18,6,66.7,nerf,armor stats,"set armor 20.0 -> <= 18, toughness 10.0 -> <= 6"
+knightquest:squire_chestplate,knightquest,T2,CHEST,8,4,0.10000000149011612,,knightquest:squire,20.0,16.0,18,6,166.7,nerf,armor stats,"set armor 20.0 -> <= 18, toughness 16.0 -> <= 6"
+knightquest:squire_boots,knightquest,T2,FEET,3,4,0.10000000149011612,,knightquest:squire,20.0,16.0,18,6,166.7,nerf,armor stats,"set armor 20.0 -> <= 18, toughness 16.0 -> <= 6"
+knightquest:squire_helmet,knightquest,T2,HEAD,3,4,0.10000000149011612,,knightquest:squire,20.0,16.0,18,6,166.7,nerf,armor stats,"set armor 20.0 -> <= 18, toughness 16.0 -> <= 6"
+knightquest:squire_leggings,knightquest,T2,LEGS,6,4,0.10000000149011612,,knightquest:squire,20.0,16.0,18,6,166.7,nerf,armor stats,"set armor 20.0 -> <= 18, toughness 16.0 -> <= 6"
+knightquest:strawhat_chestplate,knightquest,T2,CHEST,8,2.5,0.05000000074505806,,knightquest:strawhat,20.0,10.0,18,6,66.7,nerf,armor stats,"set armor 20.0 -> <= 18, toughness 10.0 -> <= 6"
+knightquest:strawhat_boots,knightquest,T2,FEET,3,2.5,0.05000000074505806,,knightquest:strawhat,20.0,10.0,18,6,66.7,nerf,armor stats,"set armor 20.0 -> <= 18, toughness 10.0 -> <= 6"
+knightquest:strawhat_helmet,knightquest,T2,HEAD,3,2.5,0.05000000074505806,,knightquest:strawhat,20.0,10.0,18,6,66.7,nerf,armor stats,"set armor 20.0 -> <= 18, toughness 10.0 -> <= 6"
+knightquest:strawhat_leggings,knightquest,T2,LEGS,6,2.5,0.05000000074505806,,knightquest:strawhat,20.0,10.0,18,6,66.7,nerf,armor stats,"set armor 20.0 -> <= 18, toughness 10.0 -> <= 6"
+knightquest:veteran_chestplate,knightquest,T2,CHEST,8,4,0.10000000149011612,,knightquest:veteran,20.0,16.0,18,6,166.7,nerf,armor stats,"set armor 20.0 -> <= 18, toughness 16.0 -> <= 6"
+knightquest:veteran_boots,knightquest,T2,FEET,3,4,0.10000000149011612,,knightquest:veteran,20.0,16.0,18,6,166.7,nerf,armor stats,"set armor 20.0 -> <= 18, toughness 16.0 -> <= 6"
+knightquest:veteran_helmet,knightquest,T2,HEAD,3,4,0.10000000149011612,,knightquest:veteran,20.0,16.0,18,6,166.7,nerf,armor stats,"set armor 20.0 -> <= 18, toughness 16.0 -> <= 6"
+knightquest:veteran_leggings,knightquest,T2,LEGS,6,4,0.10000000149011612,,knightquest:veteran,20.0,16.0,18,6,166.7,nerf,armor stats,"set armor 20.0 -> <= 18, toughness 16.0 -> <= 6"
+knightquest:warlord_chestplate,knightquest,T2,CHEST,8,4,0.10000000149011612,,knightquest:warlord,20.0,16.0,18,6,166.7,nerf,armor stats,"set armor 20.0 -> <= 18, toughness 16.0 -> <= 6"
+knightquest:warlord_boots,knightquest,T2,FEET,3,4,0.10000000149011612,,knightquest:warlord,20.0,16.0,18,6,166.7,nerf,armor stats,"set armor 20.0 -> <= 18, toughness 16.0 -> <= 6"
+knightquest:warlord_helmet,knightquest,T2,HEAD,3,4,0.10000000149011612,,knightquest:warlord,20.0,16.0,18,6,166.7,nerf,armor stats,"set armor 20.0 -> <= 18, toughness 16.0 -> <= 6"
+knightquest:warlord_leggings,knightquest,T2,LEGS,6,4,0.10000000149011612,,knightquest:warlord,20.0,16.0,18,6,166.7,nerf,armor stats,"set armor 20.0 -> <= 18, toughness 16.0 -> <= 6"
+knightquest:witch_chestplate,knightquest,T2,CHEST,8,2.5,0.05000000074505806,,knightquest:witch,20.0,10.0,18,6,66.7,nerf,armor stats,"set armor 20.0 -> <= 18, toughness 10.0 -> <= 6"
+knightquest:witch_boots,knightquest,T2,FEET,3,2.5,0.05000000074505806,,knightquest:witch,20.0,10.0,18,6,66.7,nerf,armor stats,"set armor 20.0 -> <= 18, toughness 10.0 -> <= 6"
+knightquest:witch_helmet,knightquest,T2,HEAD,3,2.5,0.05000000074505806,,knightquest:witch,20.0,10.0,18,6,66.7,nerf,armor stats,"set armor 20.0 -> <= 18, toughness 10.0 -> <= 6"
+knightquest:witch_leggings,knightquest,T2,LEGS,6,2.5,0.05000000074505806,,knightquest:witch,20.0,10.0,18,6,66.7,nerf,armor stats,"set armor 20.0 -> <= 18, toughness 10.0 -> <= 6"
+knightquest:zombie_chestplate,knightquest,T2,CHEST,8,2.5,0.05000000074505806,,knightquest:zombie,20.0,10.0,18,6,66.7,nerf,armor stats,"set armor 20.0 -> <= 18, toughness 10.0 -> <= 6"
+knightquest:zombie_boots,knightquest,T2,FEET,3,2.5,0.05000000074505806,,knightquest:zombie,20.0,10.0,18,6,66.7,nerf,armor stats,"set armor 20.0 -> <= 18, toughness 10.0 -> <= 6"
+knightquest:zombie_helmet,knightquest,T2,HEAD,3,2.5,0.05000000074505806,,knightquest:zombie,20.0,10.0,18,6,66.7,nerf,armor stats,"set armor 20.0 -> <= 18, toughness 10.0 -> <= 6"
+knightquest:zombie_leggings,knightquest,T2,LEGS,6,2.5,0.05000000074505806,,knightquest:zombie,20.0,10.0,18,6,66.7,nerf,armor stats,"set armor 20.0 -> <= 18, toughness 10.0 -> <= 6"
+magistuarmory:jousting_chestplate,magistuarmory,T2,CHEST,9,2,1.5,,magistuarmory:jousting,21.2,7.1,18,6,17.6,re-tier,armor stats,
+magistuarmory:jousting_boots,magistuarmory,T2,FEET,3,2,1.5,,magistuarmory:jousting,21.2,7.1,18,6,17.6,re-tier,armor stats,
+magistuarmory:jousting_leggings,magistuarmory,T2,LEGS,6,2,1.5,,magistuarmory:jousting,21.2,7.1,18,6,17.6,re-tier,armor stats,
+magistuarmory:stechhelm,magistuarmory,T2,HEAD,4,2,1.5,,magistuarmory:stechhelm,26.7,13.3,18,6,122.2,re-tier,armor stats,
+minecolonies:plate_armor_chest,minecolonies,T2,CHEST,8,0,0,,minecolonies:armor,20.0,0.0,18,6,11.1,re-tier,armor stats,
+minecolonies:plate_armor_boots,minecolonies,T2,FEET,3,0,0,,minecolonies:armor,20.0,0.0,18,6,11.1,re-tier,armor stats,
+minecolonies:plate_armor_helmet,minecolonies,T2,HEAD,3,0,0,,minecolonies:armor,20.0,0.0,18,6,11.1,re-tier,armor stats,
+minecolonies:plate_armor_legs,minecolonies,T2,LEGS,6,0,0,,minecolonies:armor,20.0,0.0,18,6,11.1,re-tier,armor stats,
+minecolonies:pirate_chest,minecolonies,T2,CHEST,8,2,0,,minecolonies:pirate,18.5,6.2,18,6,2.6,re-tier,armor stats,
+minecolonies:pirate_boots,minecolonies,T2,FEET,2,0,0,,minecolonies:pirate,18.5,6.2,18,6,2.6,re-tier,armor stats,
+minecolonies:pirate_shoes,minecolonies,T2,FEET,3,2,0,,minecolonies:pirate,18.5,6.2,18,6,2.6,re-tier,armor stats,
+minecolonies:pirate_hat,minecolonies,T2,HEAD,2,0,0,,minecolonies:pirate,18.5,6.2,18,6,2.6,re-tier,armor stats,
+minecolonies:pirate_cap,minecolonies,T2,HEAD,3,2,0,,minecolonies:pirate,18.5,6.2,18,6,2.6,re-tier,armor stats,
+minecolonies:pirate_legs,minecolonies,T2,LEGS,6,2,0,,minecolonies:pirate,18.5,6.2,18,6,2.6,re-tier,armor stats,
+mythicupgrades:ametrine_chestplate,mythicupgrades,T2,CHEST,8,3,0.10000000149011612,,mythicupgrades:ametrine,20.0,12.0,18,6,100.0,nerf,armor stats,"set armor 20.0 -> <= 18, toughness 12.0 -> <= 6"
+mythicupgrades:ametrine_boots,mythicupgrades,T2,FEET,3,3,0.10000000149011612,,mythicupgrades:ametrine,20.0,12.0,18,6,100.0,nerf,armor stats,"set armor 20.0 -> <= 18, toughness 12.0 -> <= 6"
+mythicupgrades:ametrine_helmet,mythicupgrades,T2,HEAD,3,3,0.10000000149011612,,mythicupgrades:ametrine,20.0,12.0,18,6,100.0,nerf,armor stats,"set armor 20.0 -> <= 18, toughness 12.0 -> <= 6"
+mythicupgrades:ametrine_leggings,mythicupgrades,T2,LEGS,6,3,0.10000000149011612,,mythicupgrades:ametrine,20.0,12.0,18,6,100.0,nerf,armor stats,"set armor 20.0 -> <= 18, toughness 12.0 -> <= 6"
+mythicupgrades:aquamarine_chestplate,mythicupgrades,T2,CHEST,8,3,0.10000000149011612,,mythicupgrades:aquamarine,20.0,12.0,18,6,100.0,nerf,armor stats,"set armor 20.0 -> <= 18, toughness 12.0 -> <= 6"
+mythicupgrades:aquamarine_boots,mythicupgrades,T2,FEET,3,3,0.10000000149011612,,mythicupgrades:aquamarine,20.0,12.0,18,6,100.0,nerf,armor stats,"set armor 20.0 -> <= 18, toughness 12.0 -> <= 6"
+mythicupgrades:aquamarine_helmet,mythicupgrades,T2,HEAD,3,3,0.10000000149011612,,mythicupgrades:aquamarine,20.0,12.0,18,6,100.0,nerf,armor stats,"set armor 20.0 -> <= 18, toughness 12.0 -> <= 6"
+mythicupgrades:aquamarine_leggings,mythicupgrades,T2,LEGS,6,3,0.10000000149011612,,mythicupgrades:aquamarine,20.0,12.0,18,6,100.0,nerf,armor stats,"set armor 20.0 -> <= 18, toughness 12.0 -> <= 6"
+mythicupgrades:citrine_chestplate,mythicupgrades,T2,CHEST,8,3,0.10000000149011612,,mythicupgrades:citrine,20.0,12.0,18,6,100.0,nerf,armor stats,"set armor 20.0 -> <= 18, toughness 12.0 -> <= 6"
+mythicupgrades:citrine_boots,mythicupgrades,T2,FEET,3,3,0.10000000149011612,,mythicupgrades:citrine,20.0,12.0,18,6,100.0,nerf,armor stats,"set armor 20.0 -> <= 18, toughness 12.0 -> <= 6"
+mythicupgrades:citrine_helmet,mythicupgrades,T2,HEAD,3,3,0.10000000149011612,,mythicupgrades:citrine,20.0,12.0,18,6,100.0,nerf,armor stats,"set armor 20.0 -> <= 18, toughness 12.0 -> <= 6"
+mythicupgrades:citrine_leggings,mythicupgrades,T2,LEGS,6,3,0.10000000149011612,,mythicupgrades:citrine,20.0,12.0,18,6,100.0,nerf,armor stats,"set armor 20.0 -> <= 18, toughness 12.0 -> <= 6"
+mythicupgrades:jade_chestplate,mythicupgrades,T2,CHEST,8,3,0.10000000149011612,,mythicupgrades:jade,20.0,12.0,18,6,100.0,nerf,armor stats,"set armor 20.0 -> <= 18, toughness 12.0 -> <= 6"
+mythicupgrades:jade_boots,mythicupgrades,T2,FEET,3,3,0.10000000149011612,,mythicupgrades:jade,20.0,12.0,18,6,100.0,nerf,armor stats,"set armor 20.0 -> <= 18, toughness 12.0 -> <= 6"
+mythicupgrades:jade_helmet,mythicupgrades,T2,HEAD,3,3,0.10000000149011612,,mythicupgrades:jade,20.0,12.0,18,6,100.0,nerf,armor stats,"set armor 20.0 -> <= 18, toughness 12.0 -> <= 6"
+mythicupgrades:jade_leggings,mythicupgrades,T2,LEGS,6,3,0.10000000149011612,,mythicupgrades:jade,20.0,12.0,18,6,100.0,nerf,armor stats,"set armor 20.0 -> <= 18, toughness 12.0 -> <= 6"
+mythicupgrades:peridot_chestplate,mythicupgrades,T2,CHEST,8,3,0.10000000149011612,,mythicupgrades:peridot,20.0,12.0,18,6,100.0,nerf,armor stats,"set armor 20.0 -> <= 18, toughness 12.0 -> <= 6"
+mythicupgrades:peridot_boots,mythicupgrades,T2,FEET,3,3,0.10000000149011612,,mythicupgrades:peridot,20.0,12.0,18,6,100.0,nerf,armor stats,"set armor 20.0 -> <= 18, toughness 12.0 -> <= 6"
+mythicupgrades:peridot_helmet,mythicupgrades,T2,HEAD,3,3,0.10000000149011612,,mythicupgrades:peridot,20.0,12.0,18,6,100.0,nerf,armor stats,"set armor 20.0 -> <= 18, toughness 12.0 -> <= 6"
+mythicupgrades:peridot_leggings,mythicupgrades,T2,LEGS,6,3,0.10000000149011612,,mythicupgrades:peridot,20.0,12.0,18,6,100.0,nerf,armor stats,"set armor 20.0 -> <= 18, toughness 12.0 -> <= 6"
+mythicupgrades:ruby_chestplate,mythicupgrades,T2,CHEST,8,3,0.10000000149011612,,mythicupgrades:ruby,20.0,12.0,18,6,100.0,nerf,armor stats,"set armor 20.0 -> <= 18, toughness 12.0 -> <= 6"
+mythicupgrades:ruby_boots,mythicupgrades,T2,FEET,3,3,0.10000000149011612,,mythicupgrades:ruby,20.0,12.0,18,6,100.0,nerf,armor stats,"set armor 20.0 -> <= 18, toughness 12.0 -> <= 6"
+mythicupgrades:ruby_helmet,mythicupgrades,T2,HEAD,3,3,0.10000000149011612,,mythicupgrades:ruby,20.0,12.0,18,6,100.0,nerf,armor stats,"set armor 20.0 -> <= 18, toughness 12.0 -> <= 6"
+mythicupgrades:ruby_leggings,mythicupgrades,T2,LEGS,6,3,0.10000000149011612,,mythicupgrades:ruby,20.0,12.0,18,6,100.0,nerf,armor stats,"set armor 20.0 -> <= 18, toughness 12.0 -> <= 6"
+mythicupgrades:sapphire_chestplate,mythicupgrades,T2,CHEST,8,3,0.10000000149011612,,mythicupgrades:sapphire,20.0,12.0,18,6,100.0,nerf,armor stats,"set armor 20.0 -> <= 18, toughness 12.0 -> <= 6"
+mythicupgrades:sapphire_boots,mythicupgrades,T2,FEET,3,3,0.10000000149011612,,mythicupgrades:sapphire,20.0,12.0,18,6,100.0,nerf,armor stats,"set armor 20.0 -> <= 18, toughness 12.0 -> <= 6"
+mythicupgrades:sapphire_helmet,mythicupgrades,T2,HEAD,3,3,0.10000000149011612,,mythicupgrades:sapphire,20.0,12.0,18,6,100.0,nerf,armor stats,"set armor 20.0 -> <= 18, toughness 12.0 -> <= 6"
+mythicupgrades:sapphire_leggings,mythicupgrades,T2,LEGS,6,3,0.10000000149011612,,mythicupgrades:sapphire,20.0,12.0,18,6,100.0,nerf,armor stats,"set armor 20.0 -> <= 18, toughness 12.0 -> <= 6"
+mythicupgrades:topaz_chestplate,mythicupgrades,T2,CHEST,8,3,0.10000000149011612,,mythicupgrades:topaz,20.0,12.0,18,6,100.0,nerf,armor stats,"set armor 20.0 -> <= 18, toughness 12.0 -> <= 6"
+mythicupgrades:topaz_boots,mythicupgrades,T2,FEET,3,3,0.10000000149011612,,mythicupgrades:topaz,20.0,12.0,18,6,100.0,nerf,armor stats,"set armor 20.0 -> <= 18, toughness 12.0 -> <= 6"
+mythicupgrades:topaz_helmet,mythicupgrades,T2,HEAD,3,3,0.10000000149011612,,mythicupgrades:topaz,20.0,12.0,18,6,100.0,nerf,armor stats,"set armor 20.0 -> <= 18, toughness 12.0 -> <= 6"
+mythicupgrades:topaz_leggings,mythicupgrades,T2,LEGS,6,3,0.10000000149011612,,mythicupgrades:topaz,20.0,12.0,18,6,100.0,nerf,armor stats,"set armor 20.0 -> <= 18, toughness 12.0 -> <= 6"
+soulsweapons:forlorn_chestplate,soulsweapons,T2,CHEST,8,0,0,soulsweapons:base_posture_increase soulsweapons:bleed_buildup_resistance soulsweapons:bleed_damage_resistance soulsweapons:posture_buildup_resistance,soulsweapons:forlorn,20.0,0.0,18,6,11.1,re-tier,armor stats,
+soulsweapons:forlorn_boots,soulsweapons,T2,FEET,3,0,0,soulsweapons:base_posture_increase soulsweapons:bleed_buildup_resistance soulsweapons:bleed_damage_resistance soulsweapons:posture_buildup_resistance,soulsweapons:forlorn,20.0,0.0,18,6,11.1,re-tier,armor stats,
+soulsweapons:forlorn_helmet,soulsweapons,T2,HEAD,3,0,0,soulsweapons:base_posture_increase soulsweapons:bleed_buildup_resistance soulsweapons:bleed_damage_resistance soulsweapons:posture_buildup_resistance,soulsweapons:forlorn,20.0,0.0,18,6,11.1,re-tier,armor stats,
+soulsweapons:forlorn_leggings,soulsweapons,T2,LEGS,6,0,0,soulsweapons:base_posture_increase soulsweapons:bleed_buildup_resistance soulsweapons:bleed_damage_resistance soulsweapons:posture_buildup_resistance,soulsweapons:forlorn,20.0,0.0,18,6,11.1,re-tier,armor stats,
+traveloptics:deepling_mage_armor_robe,traveloptics,T2,CHEST,8,1.5,0,gtbcs_spell_lib:elemental_permeability irons_spellbooks:max_mana irons_spellbooks:spell_power traveloptics:aqua_spell_power,traveloptics:deepling_mage_armor,20.0,6.0,18,6,11.1,re-tier,armor stats,
+traveloptics:deepling_mage_armor_boots,traveloptics,T2,FEET,3,1.5,0,gtbcs_spell_lib:elemental_permeability irons_spellbooks:max_mana irons_spellbooks:spell_power traveloptics:aqua_spell_power,traveloptics:deepling_mage_armor,20.0,6.0,18,6,11.1,re-tier,armor stats,
+traveloptics:deepling_mage_armor_helmet,traveloptics,T2,HEAD,3,1.5,0,gtbcs_spell_lib:elemental_permeability irons_spellbooks:max_mana irons_spellbooks:spell_power traveloptics:aqua_spell_power,traveloptics:deepling_mage_armor,20.0,6.0,18,6,11.1,re-tier,armor stats,
+traveloptics:deepling_mage_armor_leggings,traveloptics,T2,LEGS,6,1.5,0,gtbcs_spell_lib:elemental_permeability irons_spellbooks:max_mana irons_spellbooks:spell_power traveloptics:aqua_spell_power,traveloptics:deepling_mage_armor,20.0,6.0,18,6,11.1,re-tier,armor stats,
+undead_unleashed:plate_helmet,undead_unleashed,T2,HEAD,4,1.5,0,undead_unleashed:projectile_immunity,undead_unleashed:helmet,26.7,10.0,18,6,66.7,re-tier,armor stats,
+magistuarmory:maximilian_chestplate,magistuarmory,T3,CHEST,9,1.7999999523162842,0.5,,magistuarmory:maximilian,22.0,7.2,20,8,10.0,re-tier,armor stats,
+magistuarmory:maximilian_boots,magistuarmory,T3,FEET,3,1.7999999523162842,0.5,,magistuarmory:maximilian,22.0,7.2,20,8,10.0,re-tier,armor stats,
+magistuarmory:maximilian_helmet,magistuarmory,T3,HEAD,4,1.7999999523162842,0.5,,magistuarmory:maximilian,22.0,7.2,20,8,10.0,re-tier,armor stats,
+magistuarmory:maximilian_leggings,magistuarmory,T3,LEGS,6,1.7999999523162842,0.5,,magistuarmory:maximilian,22.0,7.2,20,8,10.0,re-tier,armor stats,
+minecraft:diamond_chestplate,minecraft,T3,CHEST,8,2,0,,minecraft:diamond,20.0,8.0,20,8,0,keep,keyword diamond,
+minecraft:diamond_boots,minecraft,T3,FEET,3,2,0,,minecraft:diamond,20.0,8.0,20,8,0,keep,keyword diamond,
+minecraft:diamond_helmet,minecraft,T3,HEAD,3,2,0,,minecraft:diamond,20.0,8.0,20,8,0,keep,keyword diamond,
+minecraft:diamond_leggings,minecraft,T3,LEGS,6,2,0,,minecraft:diamond,20.0,8.0,20,8,0,keep,keyword diamond,
+royalvariations:royal_knight_cuirass,royalvariations,T3,CHEST,9,2.5,0,,royalvariations:royal_knight,22.0,10.0,20,8,25.0,nerf,armor stats,"set armor 22.0 -> <= 20, toughness 10.0 -> <= 8"
+royalvariations:royal_knight_boots,royalvariations,T3,FEET,3,2.5,0,,royalvariations:royal_knight,22.0,10.0,20,8,25.0,nerf,armor stats,"set armor 22.0 -> <= 20, toughness 10.0 -> <= 8"
+royalvariations:royal_knight_helmet,royalvariations,T3,HEAD,4,2.5,0,,royalvariations:royal_knight,22.0,10.0,20,8,25.0,nerf,armor stats,"set armor 22.0 -> <= 20, toughness 10.0 -> <= 8"
+royalvariations:royal_knight_leggings,royalvariations,T3,LEGS,6,2.5,0,,royalvariations:royal_knight,22.0,10.0,20,8,25.0,nerf,armor stats,"set armor 22.0 -> <= 20, toughness 10.0 -> <= 8"
+soulsweapons:arkenplate,soulsweapons,T3,CHEST,10,4,0.20000000298023224,soulsweapons:bleed_buildup_resistance soulsweapons:bleed_damage_resistance,soulsweapons:arkenplate,25.0,10.0,20,8,25.0,re-tier,armor stats,
+soulsweapons:enhanced_arkenplate,soulsweapons,T3,CHEST,10,4,0.20000000298023224,soulsweapons:bleed_buildup_resistance soulsweapons:bleed_damage_resistance,soulsweapons:enhanced_arkenplate,25.0,10.0,20,8,25.0,re-tier,armor stats,
+stalwart_dungeons:tungsten_chestplate,stalwart_dungeons,T3,CHEST,8,1,0.10000000149011612,,stalwart_dungeons:tungsten,23.0,4.0,20,8,15.0,re-tier,armor stats,
+stalwart_dungeons:tungsten_boots,stalwart_dungeons,T3,FEET,4,1,0.10000000149011612,,stalwart_dungeons:tungsten,23.0,4.0,20,8,15.0,re-tier,armor stats,
+stalwart_dungeons:tungsten_helmet,stalwart_dungeons,T3,HEAD,4,1,0.10000000149011612,,stalwart_dungeons:tungsten,23.0,4.0,20,8,15.0,re-tier,armor stats,
+stalwart_dungeons:tungsten_leggings,stalwart_dungeons,T3,LEGS,7,1,0.10000000149011612,,stalwart_dungeons:tungsten,23.0,4.0,20,8,15.0,re-tier,armor stats,
+stalwart_dungeons:warted_tungsten_chestplate,stalwart_dungeons,T3,CHEST,8,1,0.10000000149011612,,stalwart_dungeons:warted_tungsten,23.0,4.0,20,8,15.0,re-tier,armor stats,
+stalwart_dungeons:warted_tungsten_boots,stalwart_dungeons,T3,FEET,4,1,0.10000000149011612,,stalwart_dungeons:warted_tungsten,23.0,4.0,20,8,15.0,re-tier,armor stats,
+stalwart_dungeons:warted_tungsten_helmet,stalwart_dungeons,T3,HEAD,4,1,0.10000000149011612,,stalwart_dungeons:warted_tungsten,23.0,4.0,20,8,15.0,re-tier,armor stats,
+stalwart_dungeons:warted_tungsten_leggings,stalwart_dungeons,T3,LEGS,7,1,0.10000000149011612,,stalwart_dungeons:warted_tungsten,23.0,4.0,20,8,15.0,re-tier,armor stats,
+the_bumblezone:bumble_bee_chestplate_1,the_bumblezone,T3,CHEST,4,0.5,0,,the_bumblezone:bumble_bee_1,10.0,1.2,20,8,-50.0,keep,dimension mod the_bumblezone,
+the_bumblezone:bumble_bee_chestplate_2,the_bumblezone,T3,CHEST,4,0.5,0,,the_bumblezone:bumble_bee_2,10.0,1.2,20,8,-50.0,keep,dimension mod the_bumblezone,
+the_bumblezone:bumble_bee_chestplate_trans_1,the_bumblezone,T3,CHEST,4,0.5,0,,the_bumblezone:bumble_bee_trans_1,10.0,1.2,20,8,-50.0,keep,dimension mod the_bumblezone,
+the_bumblezone:bumble_bee_chestplate_trans_2,the_bumblezone,T3,CHEST,4,0.5,0,,the_bumblezone:bumble_bee_trans_2,10.0,1.2,20,8,-50.0,keep,dimension mod the_bumblezone,
+the_bumblezone:carpenter_bee_boots_1,the_bumblezone,T3,FEET,1,0.5,0,,the_bumblezone:carpenter_bee_1,6.7,3.3,20,8,-58.3,keep,dimension mod the_bumblezone,
+the_bumblezone:carpenter_bee_boots_2,the_bumblezone,T3,FEET,1,0.5,0,,the_bumblezone:carpenter_bee_2,6.7,3.3,20,8,-58.3,keep,dimension mod the_bumblezone,
+the_bumblezone:flower_headwear,the_bumblezone,T3,HEAD,1,0,0,,the_bumblezone:flower_headwear,6.7,0.0,20,8,-66.7,keep,dimension mod the_bumblezone,
+the_bumblezone:honey_bee_leggings_1,the_bumblezone,T3,LEGS,2,0.5,0,,the_bumblezone:honey_bee_1,6.7,1.7,20,8,-66.7,keep,dimension mod the_bumblezone,
+the_bumblezone:honey_bee_leggings_2,the_bumblezone,T3,LEGS,2,0.5,0,,the_bumblezone:honey_bee_2,6.7,1.7,20,8,-66.7,keep,dimension mod the_bumblezone,
+the_bumblezone:stingless_bee_helmet_1,the_bumblezone,T3,HEAD,2,0.5,0,,the_bumblezone:stingless_bee_1,13.3,3.3,20,8,-33.3,keep,dimension mod the_bumblezone,
+the_bumblezone:stingless_bee_helmet_2,the_bumblezone,T3,HEAD,2,0.5,0,,the_bumblezone:stingless_bee_2,13.3,3.3,20,8,-33.3,keep,dimension mod the_bumblezone,
+traveloptics:primordial_crest_armor_chestplate,traveloptics,T3,CHEST,8,1.5,0,irons_spellbooks:max_mana irons_spellbooks:nature_spell_power irons_spellbooks:spell_power,traveloptics:primordial_crest_armor,22.0,6.0,20,8,10.0,re-tier,armor stats,
+traveloptics:primordial_crest_armor_boots,traveloptics,T3,FEET,4,1.5,0,irons_spellbooks:max_mana irons_spellbooks:nature_spell_power irons_spellbooks:spell_power,traveloptics:primordial_crest_armor,22.0,6.0,20,8,10.0,re-tier,armor stats,
+traveloptics:primordial_crest_armor_helmet,traveloptics,T3,HEAD,4,1.5,0,irons_spellbooks:max_mana irons_spellbooks:nature_spell_power irons_spellbooks:spell_power,traveloptics:primordial_crest_armor,22.0,6.0,20,8,10.0,re-tier,armor stats,
+traveloptics:primordial_crest_armor_leggings,traveloptics,T3,LEGS,6,1.5,0,irons_spellbooks:max_mana irons_spellbooks:nature_spell_power irons_spellbooks:spell_power,traveloptics:primordial_crest_armor,22.0,6.0,20,8,10.0,re-tier,armor stats,
+twilightforest:arctic_chestplate,twilightforest,T3,CHEST,7,2,0,,twilightforest:arctic,16.0,8.0,20,8,0,keep,dimension mod twilightforest,
+twilightforest:arctic_boots,twilightforest,T3,FEET,2,2,0,,twilightforest:arctic,16.0,8.0,20,8,0,keep,dimension mod twilightforest,
+twilightforest:arctic_helmet,twilightforest,T3,HEAD,2,2,0,,twilightforest:arctic,16.0,8.0,20,8,0,keep,dimension mod twilightforest,
+twilightforest:arctic_leggings,twilightforest,T3,LEGS,5,2,0,,twilightforest:arctic,16.0,8.0,20,8,0,keep,dimension mod twilightforest,
+twilightforest:fiery_chestplate,twilightforest,T3,CHEST,9,1.5,0,,twilightforest:fiery,24.0,6.0,20,8,20.0,nerf,dimension mod twilightforest,"set armor 24.0 -> <= 20, toughness 6.0 -> <= 8"
+twilightforest:fiery_boots,twilightforest,T3,FEET,4,1.5,0,,twilightforest:fiery,24.0,6.0,20,8,20.0,nerf,dimension mod twilightforest,"set armor 24.0 -> <= 20, toughness 6.0 -> <= 8"
+twilightforest:fiery_helmet,twilightforest,T3,HEAD,4,1.5,0,,twilightforest:fiery,24.0,6.0,20,8,20.0,nerf,dimension mod twilightforest,"set armor 24.0 -> <= 20, toughness 6.0 -> <= 8"
+twilightforest:fiery_leggings,twilightforest,T3,LEGS,7,1.5,0,,twilightforest:fiery,24.0,6.0,20,8,20.0,nerf,dimension mod twilightforest,"set armor 24.0 -> <= 20, toughness 6.0 -> <= 8"
+twilightforest:ironwood_chestplate,twilightforest,T3,CHEST,7,0,0,,twilightforest:ironwood,16.0,0.0,20,8,-20.0,keep,dimension mod twilightforest,
+twilightforest:ironwood_boots,twilightforest,T3,FEET,2,0,0,,twilightforest:ironwood,16.0,0.0,20,8,-20.0,keep,dimension mod twilightforest,
+twilightforest:ironwood_helmet,twilightforest,T3,HEAD,2,0,0,,twilightforest:ironwood,16.0,0.0,20,8,-20.0,keep,dimension mod twilightforest,
+twilightforest:ironwood_leggings,twilightforest,T3,LEGS,5,0,0,,twilightforest:ironwood,16.0,0.0,20,8,-20.0,keep,dimension mod twilightforest,
+twilightforest:knightmetal_chestplate,twilightforest,T3,CHEST,8,1,0,,twilightforest:knightmetal,20.0,4.0,20,8,0,keep,dimension mod twilightforest,
+twilightforest:knightmetal_boots,twilightforest,T3,FEET,3,1,0,,twilightforest:knightmetal,20.0,4.0,20,8,0,keep,dimension mod twilightforest,
+twilightforest:knightmetal_helmet,twilightforest,T3,HEAD,3,1,0,,twilightforest:knightmetal,20.0,4.0,20,8,0,keep,dimension mod twilightforest,
+twilightforest:knightmetal_leggings,twilightforest,T3,LEGS,6,1,0,,twilightforest:knightmetal,20.0,4.0,20,8,0,keep,dimension mod twilightforest,
+twilightforest:naga_chestplate,twilightforest,T3,CHEST,7,0.5,0,,twilightforest:naga,18.6,1.4,20,8,-7.1,keep,dimension mod twilightforest,
+twilightforest:naga_leggings,twilightforest,T3,LEGS,6,0.5,0,,twilightforest:naga,18.6,1.4,20,8,-7.1,keep,dimension mod twilightforest,
+twilightforest:phantom_chestplate,twilightforest,T3,CHEST,8,2.5,0,,twilightforest:phantom,20.0,9.1,20,8,13.6,nerf,dimension mod twilightforest,
+twilightforest:phantom_helmet,twilightforest,T3,HEAD,3,2.5,0,,twilightforest:phantom,20.0,9.1,20,8,13.6,nerf,dimension mod twilightforest,"set armor 20.0 -> <= 20, toughness 9.1 -> <= 8"
+twilightforest:steeleaf_chestplate,twilightforest,T3,CHEST,8,0,0,,twilightforest:steeleaf,20.0,0.0,20,8,0,keep,dimension mod twilightforest,
+twilightforest:steeleaf_boots,twilightforest,T3,FEET,3,0,0,,twilightforest:steeleaf,20.0,0.0,20,8,0,keep,dimension mod twilightforest,
+twilightforest:steeleaf_helmet,twilightforest,T3,HEAD,3,0,0,,twilightforest:steeleaf,20.0,0.0,20,8,0,keep,dimension mod twilightforest,
+twilightforest:steeleaf_leggings,twilightforest,T3,LEGS,6,0,0,,twilightforest:steeleaf,20.0,0.0,20,8,0,keep,dimension mod twilightforest,
+twilightforest:yeti_chestplate,twilightforest,T3,CHEST,7,3,0,,twilightforest:yeti,20.0,12.0,20,8,50.0,nerf,dimension mod twilightforest,"set armor 20.0 -> <= 20, toughness 12.0 -> <= 8"
+twilightforest:yeti_boots,twilightforest,T3,FEET,3,3,0,,twilightforest:yeti,20.0,12.0,20,8,50.0,nerf,dimension mod twilightforest,"set armor 20.0 -> <= 20, toughness 12.0 -> <= 8"
+twilightforest:yeti_helmet,twilightforest,T3,HEAD,4,3,0,,twilightforest:yeti,20.0,12.0,20,8,50.0,nerf,dimension mod twilightforest,"set armor 20.0 -> <= 20, toughness 12.0 -> <= 8"
+twilightforest:yeti_leggings,twilightforest,T3,LEGS,6,3,0,,twilightforest:yeti,20.0,12.0,20,8,50.0,nerf,dimension mod twilightforest,"set armor 20.0 -> <= 20, toughness 12.0 -> <= 8"
+born_in_chaos_v1:dark_metal_armor_chestplate,born_in_chaos_v1,T4,CHEST,10,5,0.10000000149011612,,born_in_chaos_v1:dark_metal_armor,24.0,20.0,21,10,100.0,nerf,armor stats,"set armor 24.0 -> <= 21, toughness 20.0 -> <= 10"
+born_in_chaos_v1:dark_metal_armor_boots,born_in_chaos_v1,T4,FEET,3,5,0.10000000149011612,,born_in_chaos_v1:dark_metal_armor,24.0,20.0,21,10,100.0,nerf,armor stats,"set armor 24.0 -> <= 21, toughness 20.0 -> <= 10"
+born_in_chaos_v1:dark_metal_armor_helmet,born_in_chaos_v1,T4,HEAD,4,5,0.10000000149011612,,born_in_chaos_v1:dark_metal_armor,24.0,20.0,21,10,100.0,nerf,armor stats,"set armor 24.0 -> <= 21, toughness 20.0 -> <= 10"
+born_in_chaos_v1:dark_metal_armor_leggings,born_in_chaos_v1,T4,LEGS,7,5,0.10000000149011612,,born_in_chaos_v1:dark_metal_armor,24.0,20.0,21,10,100.0,nerf,armor stats,"set armor 24.0 -> <= 21, toughness 20.0 -> <= 10"
+cataclysm:bloom_stone_pauldrons,cataclysm,T4,CHEST,8,2,0.1,cataclysm:nature_heal,cataclysm:bloom_stone_pauldrons,20.0,5.0,21,10,-4.8,keep,boss item cataclysm,
+cataclysm:bone_reptile_chestplate,cataclysm,T4,CHEST,11,2.5,0.15,,cataclysm:bone_reptile,30.9,9.1,21,10,47.2,nerf,boss item cataclysm,"set armor 30.9 -> <= 21, toughness 9.1 -> <= 10"
+cataclysm:bone_reptile_helmet,cataclysm,T4,HEAD,6,2.5,0.15,,cataclysm:bone_reptile,30.9,9.1,21,10,47.2,nerf,boss item cataclysm,"set armor 30.9 -> <= 21, toughness 9.1 -> <= 10"
+cataclysm:ignitium_chestplate,cataclysm,T4,CHEST,11,4,0.15,,cataclysm:ignitium,32.0,16.0,21,10,60.0,nerf,boss item cataclysm,"set armor 32.0 -> <= 21, toughness 16.0 -> <= 10"
+cataclysm:ignitium_boots,cataclysm,T4,FEET,6,4,0.15,,cataclysm:ignitium,32.0,16.0,21,10,60.0,nerf,boss item cataclysm,"set armor 32.0 -> <= 21, toughness 16.0 -> <= 10"
+cataclysm:ignitium_helmet,cataclysm,T4,HEAD,6,4,0.15,,cataclysm:ignitium,32.0,16.0,21,10,60.0,nerf,boss item cataclysm,"set armor 32.0 -> <= 21, toughness 16.0 -> <= 10"
+cataclysm:ignitium_leggings,cataclysm,T4,LEGS,9,4,0.15,,cataclysm:ignitium,32.0,16.0,21,10,60.0,nerf,boss item cataclysm,"set armor 32.0 -> <= 21, toughness 16.0 -> <= 10"
+cataclysm:ignitium_elytra_chestplate,cataclysm,T4,CHEST,11,4,0.15,,cataclysm:ignitium_elytra,27.5,10.0,21,10,31.0,nerf,boss item cataclysm,"set armor 27.5 -> <= 21, toughness 10.0 -> <= 10"
+cataclysm:monstrous_helm,cataclysm,T4,HEAD,3,3,0.10000000149011612,,cataclysm:monstrous,20.0,20.0,21,10,100.0,nerf,boss item cataclysm,"set armor 20.0 -> <= 21, toughness 20.0 -> <= 10"
+enigmaticlegacy:etherium_chestplate,enigmaticlegacy,T4,CHEST,7,4,0,,enigmaticlegacy:etherium,24.0,16.0,21,10,60.0,nerf,armor stats,"set armor 24.0 -> <= 21, toughness 16.0 -> <= 10"
+enigmaticlegacy:etherium_boots,enigmaticlegacy,T4,FEET,4,4,0,,enigmaticlegacy:etherium,24.0,16.0,21,10,60.0,nerf,armor stats,"set armor 24.0 -> <= 21, toughness 16.0 -> <= 10"
+enigmaticlegacy:etherium_helmet,enigmaticlegacy,T4,HEAD,4,4,0,,enigmaticlegacy:etherium,24.0,16.0,21,10,60.0,nerf,armor stats,"set armor 24.0 -> <= 21, toughness 16.0 -> <= 10"
+enigmaticlegacy:etherium_leggings,enigmaticlegacy,T4,LEGS,9,4,0,,enigmaticlegacy:etherium,24.0,16.0,21,10,60.0,nerf,armor stats,"set armor 24.0 -> <= 21, toughness 16.0 -> <= 10"
+immersive_armors:wither_chestplate,immersive_armors,T4,CHEST,4,0,0,minecraft:generic.attack_damage minecraft:generic.attack_speed minecraft:generic.luck minecraft:generic.max_health minecraft:generic.movement_speed,immersive_armors:wither,11.0,0.0,21,10,-47.6,keep,keyword wither,
+immersive_armors:wither_boots,immersive_armors,T4,FEET,2,0,0,minecraft:generic.attack_damage minecraft:generic.attack_speed minecraft:generic.luck minecraft:generic.max_health minecraft:generic.movement_speed,immersive_armors:wither,11.0,0.0,21,10,-47.6,keep,keyword wither,
+immersive_armors:wither_helmet,immersive_armors,T4,HEAD,2,0,0,minecraft:generic.attack_damage minecraft:generic.attack_speed minecraft:generic.luck minecraft:generic.max_health minecraft:generic.movement_speed,immersive_armors:wither,11.0,0.0,21,10,-47.6,keep,keyword wither,
+immersive_armors:wither_leggings,immersive_armors,T4,LEGS,3,0,0,minecraft:generic.attack_damage minecraft:generic.attack_speed minecraft:generic.luck minecraft:generic.max_health minecraft:generic.movement_speed,immersive_armors:wither,11.0,0.0,21,10,-47.6,keep,keyword wither,
+irons_spellbooks:infernal_sorcerer_chestplate,irons_spellbooks,T4,CHEST,8,0,0,irons_spellbooks:max_mana irons_spellbooks:spell_power,irons_spellbooks:infernal_sorcerer,20.0,0.0,21,10,-4.8,keep,material infernal,
+knightquest:wither_chestplate,knightquest,T4,CHEST,8,4,0.10000000149011612,,knightquest:wither,20.0,16.0,21,10,60.0,nerf,keyword wither,"set armor 20.0 -> <= 21, toughness 16.0 -> <= 10"
+knightquest:wither_boots,knightquest,T4,FEET,3,4,0.10000000149011612,,knightquest:wither,20.0,16.0,21,10,60.0,nerf,keyword wither,"set armor 20.0 -> <= 21, toughness 16.0 -> <= 10"
+knightquest:wither_helmet,knightquest,T4,HEAD,3,4,0.10000000149011612,,knightquest:wither,20.0,16.0,21,10,60.0,nerf,keyword wither,"set armor 20.0 -> <= 21, toughness 16.0 -> <= 10"
+knightquest:wither_leggings,knightquest,T4,LEGS,6,4,0.10000000149011612,,knightquest:wither,20.0,16.0,21,10,60.0,nerf,keyword wither,"set armor 20.0 -> <= 21, toughness 16.0 -> <= 10"
+netherdepthsupgrade:soul_sucker_boots,netherdepthsupgrade,T4,FEET,1,1,1,,netherdepthsupgrade:soul_sucker,6.7,6.7,21,10,-33.3,keep,dimension mod netherdepthsupgrade,
+nethers_exoticism:kiwano_chestplate,nethers_exoticism,T4,CHEST,5,0,0,,nethers_exoticism:kiwano,15.0,0.0,21,10,-28.6,keep,dimension mod nethers_exoticism,
+nethers_exoticism:kiwano_boots,nethers_exoticism,T4,FEET,2,0,0,,nethers_exoticism:kiwano,15.0,0.0,21,10,-28.6,keep,dimension mod nethers_exoticism,
+nethers_exoticism:kiwano_helmet,nethers_exoticism,T4,HEAD,2,0,0,,nethers_exoticism:kiwano,15.0,0.0,21,10,-28.6,keep,dimension mod nethers_exoticism,
+nethers_exoticism:kiwano_leggings,nethers_exoticism,T4,LEGS,6,0,0,,nethers_exoticism:kiwano,15.0,0.0,21,10,-28.6,keep,dimension mod nethers_exoticism,
+nethers_exoticism:ramboutan_helmet,nethers_exoticism,T4,HEAD,2,0,0,,nethers_exoticism:ramboutan,13.3,0.0,21,10,-36.5,keep,dimension mod nethers_exoticism,
+soulsweapons:enhanced_withered_chest,soulsweapons,T4,CHEST,10,4,0.20000000298023224,soulsweapons:bleed_buildup_resistance soulsweapons:posture_buildup_resistance,soulsweapons:enhanced_withered,25.0,10.0,21,10,19.0,keep,keyword wither,
+soulsweapons:withered_chest,soulsweapons,T4,CHEST,10,4,0.20000000298023224,soulsweapons:bleed_buildup_resistance soulsweapons:posture_buildup_resistance,soulsweapons:withered,25.0,10.0,21,10,19.0,keep,keyword wither,
+traveloptics:cursed_wraithguard_spectral_wrapping,traveloptics,T4,LEGS,8,4,0.05000000074505806,gtbcs_spell_lib:magic_projectile_damage irons_spellbooks:eldritch_spell_power irons_spellbooks:ice_spell_power irons_spellbooks:max_mana irons_spellbooks:spell_power,traveloptics:cursed_wraithguard_spectral_wrapping,26.7,13.3,21,10,33.3,re-tier,armor stats,
+aether:gravitite_chestplate,aether,T5,CHEST,8,2,0,,aether:gravitite,20.0,8.0,22,12,-9.1,keep,dimension mod aether,
+aether:gravitite_boots,aether,T5,FEET,3,2,0,,aether:gravitite,20.0,8.0,22,12,-9.1,keep,dimension mod aether,
+aether:gravitite_helmet,aether,T5,HEAD,3,2,0,,aether:gravitite,20.0,8.0,22,12,-9.1,keep,dimension mod aether,
+aether:gravitite_leggings,aether,T5,LEGS,6,2,0,,aether:gravitite,20.0,8.0,22,12,-9.1,keep,dimension mod aether,
+aether:neptune_chestplate,aether,T5,CHEST,6,1,0,,aether:neptune,15.0,4.0,22,12,-31.8,keep,dimension mod aether,
+aether:neptune_boots,aether,T5,FEET,2,1,0,,aether:neptune,15.0,4.0,22,12,-31.8,keep,dimension mod aether,
+aether:neptune_helmet,aether,T5,HEAD,2,1,0,,aether:neptune,15.0,4.0,22,12,-31.8,keep,dimension mod aether,
+aether:neptune_leggings,aether,T5,LEGS,5,1,0,,aether:neptune,15.0,4.0,22,12,-31.8,keep,dimension mod aether,
+aether:obsidian_chestplate,aether,T5,CHEST,8,3,0,,aether:obsidian,20.0,12.0,22,12,0,keep,dimension mod aether,
+aether:obsidian_boots,aether,T5,FEET,3,3,0,,aether:obsidian,20.0,12.0,22,12,0,keep,dimension mod aether,
+aether:obsidian_helmet,aether,T5,HEAD,3,3,0,,aether:obsidian,20.0,12.0,22,12,0,keep,dimension mod aether,
+aether:obsidian_leggings,aether,T5,LEGS,6,3,0,,aether:obsidian,20.0,12.0,22,12,0,keep,dimension mod aether,
+aether:phoenix_chestplate,aether,T5,CHEST,8,2,0,,aether:phoenix,20.0,8.0,22,12,-9.1,keep,dimension mod aether,
+aether:phoenix_boots,aether,T5,FEET,3,2,0,,aether:phoenix,20.0,8.0,22,12,-9.1,keep,dimension mod aether,
+aether:phoenix_helmet,aether,T5,HEAD,3,2,0,,aether:phoenix,20.0,8.0,22,12,-9.1,keep,dimension mod aether,
+aether:phoenix_leggings,aether,T5,LEGS,6,2,0,,aether:phoenix,20.0,8.0,22,12,-9.1,keep,dimension mod aether,
+aether:sentry_boots,aether,T5,FEET,2,0,0,,aether:sentry,13.3,0.0,22,12,-39.4,keep,dimension mod aether,
+aether:valkyrie_chestplate,aether,T5,CHEST,8,2,0,,aether:valkyrie,20.0,8.0,22,12,-9.1,keep,dimension mod aether,
+aether:valkyrie_boots,aether,T5,FEET,3,2,0,,aether:valkyrie,20.0,8.0,22,12,-9.1,keep,dimension mod aether,
+aether:valkyrie_helmet,aether,T5,HEAD,3,2,0,,aether:valkyrie,20.0,8.0,22,12,-9.1,keep,dimension mod aether,
+aether:valkyrie_leggings,aether,T5,LEGS,6,2,0,,aether:valkyrie,20.0,8.0,22,12,-9.1,keep,dimension mod aether,
+aether:zanite_chestplate,aether,T5,CHEST,6,0,0,,aether:zanite,15.0,0.0,22,12,-31.8,keep,dimension mod aether,
+aether:zanite_boots,aether,T5,FEET,2,0,0,,aether:zanite,15.0,0.0,22,12,-31.8,keep,dimension mod aether,
+aether:zanite_helmet,aether,T5,HEAD,2,0,0,,aether:zanite,15.0,0.0,22,12,-31.8,keep,dimension mod aether,
+aether:zanite_leggings,aether,T5,LEGS,5,0,0,,aether:zanite,15.0,0.0,22,12,-31.8,keep,dimension mod aether,
+ancient_aether:valkyrum_chestplate,ancient_aether,T5,CHEST,8,2,0,,ancient_aether:valkyrum,20.0,8.0,22,12,-9.1,keep,dimension mod ancient_aether,
+ancient_aether:valkyrum_boots,ancient_aether,T5,FEET,3,2,0,,ancient_aether:valkyrum,20.0,8.0,22,12,-9.1,keep,dimension mod ancient_aether,
+ancient_aether:valkyrum_helmet,ancient_aether,T5,HEAD,3,2,0,,ancient_aether:valkyrum,20.0,8.0,22,12,-9.1,keep,dimension mod ancient_aether,
+ancient_aether:valkyrum_leggings,ancient_aether,T5,LEGS,6,2,0,,ancient_aether:valkyrum,20.0,8.0,22,12,-9.1,keep,dimension mod ancient_aether,
+blue_skies:aquite_chestplate,blue_skies,T5,CHEST,6,0,0,,blue_skies:aquite,15.0,0.0,22,12,-31.8,keep,dimension mod blue_skies,
+blue_skies:aquite_boots,blue_skies,T5,FEET,2,0,0,,blue_skies:aquite,15.0,0.0,22,12,-31.8,keep,dimension mod blue_skies,
+blue_skies:aquite_helmet,blue_skies,T5,HEAD,2,0,0,,blue_skies:aquite,15.0,0.0,22,12,-31.8,keep,dimension mod blue_skies,
+blue_skies:aquite_leggings,blue_skies,T5,LEGS,5,0,0,,blue_skies:aquite,15.0,0.0,22,12,-31.8,keep,dimension mod blue_skies,
+blue_skies:charoite_chestplate,blue_skies,T5,CHEST,8,2,0,,blue_skies:charoite,20.0,8.0,22,12,-9.1,keep,dimension mod blue_skies,
+blue_skies:charoite_boots,blue_skies,T5,FEET,3,2,0,,blue_skies:charoite,20.0,8.0,22,12,-9.1,keep,dimension mod blue_skies,
+blue_skies:charoite_helmet,blue_skies,T5,HEAD,3,2,0,,blue_skies:charoite,20.0,8.0,22,12,-9.1,keep,dimension mod blue_skies,
+blue_skies:charoite_leggings,blue_skies,T5,LEGS,6,2,0,,blue_skies:charoite,20.0,8.0,22,12,-9.1,keep,dimension mod blue_skies,
+blue_skies:diopside_chestplate,blue_skies,T5,CHEST,7,4.5,0,,blue_skies:diopside,16.0,18.0,22,12,50.0,nerf,dimension mod blue_skies,"set armor 16.0 -> <= 22, toughness 18.0 -> <= 12"
+blue_skies:diopside_boots,blue_skies,T5,FEET,2,4.5,0,,blue_skies:diopside,16.0,18.0,22,12,50.0,nerf,dimension mod blue_skies,"set armor 16.0 -> <= 22, toughness 18.0 -> <= 12"
+blue_skies:diopside_helmet,blue_skies,T5,HEAD,2,4.5,0,,blue_skies:diopside,16.0,18.0,22,12,50.0,nerf,dimension mod blue_skies,"set armor 16.0 -> <= 22, toughness 18.0 -> <= 12"
+blue_skies:diopside_leggings,blue_skies,T5,LEGS,5,4.5,0,,blue_skies:diopside,16.0,18.0,22,12,50.0,nerf,dimension mod blue_skies,"set armor 16.0 -> <= 22, toughness 18.0 -> <= 12"
+blue_skies:horizonite_chestplate,blue_skies,T5,CHEST,5,0,0,,blue_skies:horizonite,12.0,0.0,22,12,-45.5,keep,dimension mod blue_skies,
+blue_skies:horizonite_boots,blue_skies,T5,FEET,1,0,0,,blue_skies:horizonite,12.0,0.0,22,12,-45.5,keep,dimension mod blue_skies,
+blue_skies:horizonite_helmet,blue_skies,T5,HEAD,2,0,0,,blue_skies:horizonite,12.0,0.0,22,12,-45.5,keep,dimension mod blue_skies,
+blue_skies:horizonite_leggings,blue_skies,T5,LEGS,4,0,0,,blue_skies:horizonite,12.0,0.0,22,12,-45.5,keep,dimension mod blue_skies,
+blue_skies:pyrope_chestplate,blue_skies,T5,CHEST,5,0,0,,blue_skies:pyrope,12.0,0.0,22,12,-45.5,keep,dimension mod blue_skies,
+blue_skies:pyrope_boots,blue_skies,T5,FEET,1,0,0,,blue_skies:pyrope,12.0,0.0,22,12,-45.5,keep,dimension mod blue_skies,
+blue_skies:pyrope_helmet,blue_skies,T5,HEAD,2,0,0,,blue_skies:pyrope,12.0,0.0,22,12,-45.5,keep,dimension mod blue_skies,
+blue_skies:pyrope_leggings,blue_skies,T5,LEGS,4,0,0,,blue_skies:pyrope,12.0,0.0,22,12,-45.5,keep,dimension mod blue_skies,
+blue_skies:shadow_chestplate,blue_skies,T5,CHEST,8,3,0,,blue_skies:shadow,20.0,12.0,22,12,0,keep,dimension mod blue_skies,
+blue_skies:shadow_boots,blue_skies,T5,FEET,3,3,0,,blue_skies:shadow,20.0,12.0,22,12,0,keep,dimension mod blue_skies,
+blue_skies:shadow_helmet,blue_skies,T5,HEAD,3,3,0,,blue_skies:shadow,20.0,12.0,22,12,0,keep,dimension mod blue_skies,
+blue_skies:shadow_leggings,blue_skies,T5,LEGS,6,3,0,,blue_skies:shadow,20.0,12.0,22,12,0,keep,dimension mod blue_skies,
+deep_aether:skyjade_chestplate,deep_aether,T5,CHEST,8,0,0,,deep_aether:skyjade,20.0,0.0,22,12,-9.1,keep,dimension mod deep_aether,
+deep_aether:skyjade_boots,deep_aether,T5,FEET,3,0,0,,deep_aether:skyjade,20.0,0.0,22,12,-9.1,keep,dimension mod deep_aether,
+deep_aether:skyjade_helmet,deep_aether,T5,HEAD,3,0,0,,deep_aether:skyjade,20.0,0.0,22,12,-9.1,keep,dimension mod deep_aether,
+deep_aether:skyjade_leggings,deep_aether,T5,LEGS,6,0,0,,deep_aether:skyjade,20.0,0.0,22,12,-9.1,keep,dimension mod deep_aether,
+deep_aether:stormforged_chestplate,deep_aether,T5,CHEST,8,1.5,0.15000000596046448,,deep_aether:stormforged,20.0,6.0,22,12,-9.1,keep,dimension mod deep_aether,
+deep_aether:stormforged_boots,deep_aether,T5,FEET,3,1.5,0.15000000596046448,,deep_aether:stormforged,20.0,6.0,22,12,-9.1,keep,dimension mod deep_aether,
+deep_aether:stormforged_helmet,deep_aether,T5,HEAD,3,1.5,0.15000000596046448,,deep_aether:stormforged,20.0,6.0,22,12,-9.1,keep,dimension mod deep_aether,
+deep_aether:stormforged_leggings,deep_aether,T5,LEGS,6,1.5,0.15000000596046448,,deep_aether:stormforged,20.0,6.0,22,12,-9.1,keep,dimension mod deep_aether,
+deep_aether:stratus_chestplate,deep_aether,T5,CHEST,8,2.5,0,,deep_aether:stratus,20.0,10.0,22,12,-9.1,keep,dimension mod deep_aether,
+deep_aether:stratus_boots,deep_aether,T5,FEET,3,2.5,0,,deep_aether:stratus,20.0,10.0,22,12,-9.1,keep,dimension mod deep_aether,
+deep_aether:stratus_helmet,deep_aether,T5,HEAD,3,2.5,0,,deep_aether:stratus,20.0,10.0,22,12,-9.1,keep,dimension mod deep_aether,
+deep_aether:stratus_leggings,deep_aether,T5,LEGS,6,2.5,0,,deep_aether:stratus,20.0,10.0,22,12,-9.1,keep,dimension mod deep_aether,
+irons_spellbooks:netherite_mage_chestplate,irons_spellbooks,T5,CHEST,8,3,0,irons_spellbooks:max_mana irons_spellbooks:spell_power,irons_spellbooks:netherite_mage,20.0,12.0,22,12,0,keep,keyword netherite,
+irons_spellbooks:netherite_mage_boots,irons_spellbooks,T5,FEET,3,3,0,irons_spellbooks:max_mana irons_spellbooks:spell_power,irons_spellbooks:netherite_mage,20.0,12.0,22,12,0,keep,keyword netherite,
+irons_spellbooks:netherite_mage_helmet,irons_spellbooks,T5,HEAD,3,3,0,irons_spellbooks:max_mana irons_spellbooks:spell_power,irons_spellbooks:netherite_mage,20.0,12.0,22,12,0,keep,keyword netherite,
+irons_spellbooks:netherite_mage_leggings,irons_spellbooks,T5,LEGS,6,3,0,irons_spellbooks:max_mana irons_spellbooks:spell_power,irons_spellbooks:netherite_mage,20.0,12.0,22,12,0,keep,keyword netherite,
+lost_aether_content:agility_boots,lost_aether_content,T5,FEET,0,0,0,minecraft:generic.movement_speed,lost_aether_content:agility,0.0,0.0,22,12,-100.0,keep,dimension mod lost_aether_content,
+minecraft:netherite_chestplate,minecraft,T5,CHEST,8,3,0.10000000149011612,,minecraft:netherite,20.0,12.0,22,12,0,keep,keyword netherite,
+minecraft:netherite_boots,minecraft,T5,FEET,3,3,0.10000000149011612,,minecraft:netherite,20.0,12.0,22,12,0,keep,keyword netherite,
+minecraft:netherite_helmet,minecraft,T5,HEAD,3,3,0.10000000149011612,,minecraft:netherite,20.0,12.0,22,12,0,keep,keyword netherite,
+minecraft:netherite_leggings,minecraft,T5,LEGS,6,3,0.10000000149011612,,minecraft:netherite,20.0,12.0,22,12,0,keep,keyword netherite,
+stalwart_dungeons:chorundum_armor_chestplate,stalwart_dungeons,T5,CHEST,9,2,0.10000000149011612,,stalwart_dungeons:chorundum_armor,25.0,8.0,22,12,13.6,re-tier,armor stats,
+stalwart_dungeons:chorundum_armor_boots,stalwart_dungeons,T5,FEET,4,2,0.10000000149011612,,stalwart_dungeons:chorundum_armor,25.0,8.0,22,12,13.6,re-tier,armor stats,
+stalwart_dungeons:chorundum_armor_helmet,stalwart_dungeons,T5,HEAD,4,2,0.10000000149011612,,stalwart_dungeons:chorundum_armor,25.0,8.0,22,12,13.6,re-tier,armor stats,
+stalwart_dungeons:chorundum_armor_leggings,stalwart_dungeons,T5,LEGS,8,2,0.10000000149011612,,stalwart_dungeons:chorundum_armor,25.0,8.0,22,12,13.6,re-tier,armor stats,
+cataclysm:cursium_chestplate,cataclysm,T6,CHEST,10,4,0.05,,cataclysm:cursium,28.0,16.0,24,14,16.7,nerf,boss item cataclysm,"set armor 28.0 -> <= 24, toughness 16.0 -> <= 14"
+cataclysm:cursium_boots,cataclysm,T6,FEET,5,4,0.05,,cataclysm:cursium,28.0,16.0,24,14,16.7,nerf,boss item cataclysm,"set armor 28.0 -> <= 24, toughness 16.0 -> <= 14"
+cataclysm:cursium_helmet,cataclysm,T6,HEAD,5,4,0.05,,cataclysm:cursium,28.0,16.0,24,14,16.7,nerf,boss item cataclysm,"set armor 28.0 -> <= 24, toughness 16.0 -> <= 14"
+cataclysm:cursium_leggings,cataclysm,T6,LEGS,8,4,0.05,,cataclysm:cursium,28.0,16.0,24,14,16.7,nerf,boss item cataclysm,"set armor 28.0 -> <= 24, toughness 16.0 -> <= 14"
+deeperdarker:resonarium_chestplate,deeperdarker,T6,CHEST,7,1,0,,deeperdarker:resonarium,18.0,4.0,24,14,-25.0,keep,keyword (^,
+deeperdarker:resonarium_boots,deeperdarker,T6,FEET,2,1,0,,deeperdarker:resonarium,18.0,4.0,24,14,-25.0,keep,keyword (^,
+deeperdarker:resonarium_helmet,deeperdarker,T6,HEAD,3,1,0,,deeperdarker:resonarium,18.0,4.0,24,14,-25.0,keep,keyword (^,
+deeperdarker:resonarium_leggings,deeperdarker,T6,LEGS,6,1,0,,deeperdarker:resonarium,18.0,4.0,24,14,-25.0,keep,keyword (^,
+deeperdarker:warden_chestplate,deeperdarker,T6,CHEST,9,4,0.10000000149011612,,deeperdarker:warden,24.0,16.0,24,14,14.3,keep,keyword (^,
+deeperdarker:warden_boots,deeperdarker,T6,FEET,4,4,0.10000000149011612,,deeperdarker:warden,24.0,16.0,24,14,14.3,keep,keyword (^,
+deeperdarker:warden_helmet,deeperdarker,T6,HEAD,4,4,0.10000000149011612,,deeperdarker:warden,24.0,16.0,24,14,14.3,keep,keyword (^,
+deeperdarker:warden_leggings,deeperdarker,T6,LEGS,7,4,0.10000000149011612,minecraft:generic.movement_speed,deeperdarker:warden,24.0,16.0,24,14,14.3,keep,keyword (^,
+soulsweapons:chaos_robes,soulsweapons,T6,CHEST,4,0,0,,soulsweapons:chaos,14.3,5.7,24,14,-40.5,nerf,armor stats,
+soulsweapons:chaos_crown,soulsweapons,T6,HEAD,1,0,0,minecraft:generic.luck,soulsweapons:chaos,14.3,5.7,24,14,-40.5,nerf,armor stats,
+soulsweapons:chaos_helmet,soulsweapons,T6,HEAD,5,4,0.20000000298023224,minecraft:generic.luck soulsweapons:bleed_buildup_resistance soulsweapons:bleed_damage_resistance,soulsweapons:chaos,14.3,5.7,24,14,-40.5,nerf,armor stats,"set armor 14.3 -> <= 24, toughness 5.7 -> <= 14"
+traveloptics:abyssal_hide_armor_robe,traveloptics,T6,CHEST,8,4,0.05000000074505806,gtbcs_spell_lib:spell_crit_damage irons_spellbooks:eldritch_spell_power irons_spellbooks:ender_spell_power irons_spellbooks:max_mana irons_spellbooks:spell_power,traveloptics:abyssal_hide_armor,26.0,16.0,24,14,14.3,re-tier,armor stats,
+traveloptics:abyssal_hide_armor_boots,traveloptics,T6,FEET,5,4,0.05000000074505806,gtbcs_spell_lib:spell_crit_chance irons_spellbooks:eldritch_spell_power irons_spellbooks:ender_spell_power irons_spellbooks:max_mana irons_spellbooks:spell_power,traveloptics:abyssal_hide_armor,26.0,16.0,24,14,14.3,re-tier,armor stats,
+traveloptics:abyssal_hide_armor_hat,traveloptics,T6,HEAD,5,4,0.05000000074505806,gtbcs_spell_lib:spell_crit_chance irons_spellbooks:eldritch_spell_power irons_spellbooks:ender_spell_power irons_spellbooks:max_mana irons_spellbooks:spell_power,traveloptics:abyssal_hide_armor,26.0,16.0,24,14,14.3,re-tier,armor stats,
+traveloptics:abyssal_hide_armor_leggings,traveloptics,T6,LEGS,8,4,0.05000000074505806,gtbcs_spell_lib:spell_crit_damage irons_spellbooks:eldritch_spell_power irons_spellbooks:ender_spell_power irons_spellbooks:max_mana irons_spellbooks:spell_power,traveloptics:abyssal_hide_armor,26.0,16.0,24,14,14.3,re-tier,armor stats,
+traveloptics:cursed_wraithguard_chestplate,traveloptics,T6,CHEST,8,4,0.05000000074505806,gtbcs_spell_lib:magic_projectile_damage irons_spellbooks:eldritch_spell_power irons_spellbooks:ice_spell_power irons_spellbooks:max_mana irons_spellbooks:spell_power,traveloptics:cursed_wraithguard,25.7,17.1,24,14,22.4,nerf,armor stats,
+traveloptics:cursed_wraithguard_boots,traveloptics,T6,FEET,5,4,0.05000000074505806,gtbcs_spell_lib:magic_projectile_damage irons_spellbooks:eldritch_spell_power irons_spellbooks:ice_spell_power irons_spellbooks:max_mana irons_spellbooks:spell_power,traveloptics:cursed_wraithguard,25.7,17.1,24,14,22.4,nerf,armor stats,"set armor 25.7 -> <= 24, toughness 17.1 -> <= 14"
+traveloptics:cursed_wraithguard_crown,traveloptics,T6,HEAD,5,4,0.05000000074505806,gtbcs_spell_lib:magic_projectile_damage irons_spellbooks:eldritch_spell_power irons_spellbooks:ice_spell_power irons_spellbooks:max_mana irons_spellbooks:spell_power,traveloptics:cursed_wraithguard,25.7,17.1,24,14,22.4,nerf,armor stats,"set armor 25.7 -> <= 24, toughness 17.1 -> <= 14"
+traveloptics:mechanized_exoskeleton_chestplate,traveloptics,T6,CHEST,8,4,0.10000000149011612,irons_spellbooks:lightning_spell_power irons_spellbooks:max_mana irons_spellbooks:spell_power minecraft:generic.movement_speed,traveloptics:mechanized_exoskeleton,26.0,16.0,24,14,14.3,re-tier,armor stats,
+traveloptics:mechanized_exoskeleton_boots,traveloptics,T6,FEET,5,4,0.10000000149011612,irons_spellbooks:lightning_spell_power irons_spellbooks:max_mana irons_spellbooks:spell_power minecraft:generic.movement_speed,traveloptics:mechanized_exoskeleton,26.0,16.0,24,14,14.3,re-tier,armor stats,
+traveloptics:mechanized_exoskeleton_helmet,traveloptics,T6,HEAD,5,4,0.10000000149011612,irons_spellbooks:lightning_spell_power irons_spellbooks:max_mana irons_spellbooks:spell_power minecraft:generic.movement_speed,traveloptics:mechanized_exoskeleton,26.0,16.0,24,14,14.3,re-tier,armor stats,
+traveloptics:mechanized_exoskeleton_leggings,traveloptics,T6,LEGS,8,4,0.10000000149011612,irons_spellbooks:lightning_spell_power irons_spellbooks:max_mana irons_spellbooks:spell_power minecraft:generic.movement_speed,traveloptics:mechanized_exoskeleton,26.0,16.0,24,14,14.3,re-tier,armor stats,
+traveloptics:riptide_sovereign_boots,traveloptics,T6,FEET,5,4,0.05000000074505806,gtbcs_spell_lib:elemental_permeability irons_spellbooks:lightning_spell_power irons_spellbooks:max_mana irons_spellbooks:spell_power traveloptics:aqua_spell_power,traveloptics:riptide_sovereign,30.0,20.0,24,14,42.9,nerf,armor stats,"set armor 30.0 -> <= 24, toughness 20.0 -> <= 14"
+traveloptics:riptide_sovereign_hat,traveloptics,T6,HEAD,5,4,0.05000000074505806,gtbcs_spell_lib:elemental_permeability irons_spellbooks:lightning_spell_power irons_spellbooks:max_mana irons_spellbooks:spell_power traveloptics:aqua_spell_power,traveloptics:riptide_sovereign,30.0,20.0,24,14,42.9,nerf,armor stats,"set armor 30.0 -> <= 24, toughness 20.0 -> <= 14"
+traveloptics:riptide_sovereign_leggings,traveloptics,T6,LEGS,8,4,0.05000000074505806,gtbcs_spell_lib:elemental_permeability irons_spellbooks:lightning_spell_power irons_spellbooks:max_mana irons_spellbooks:spell_power traveloptics:aqua_spell_power,traveloptics:riptide_sovereign,30.0,20.0,24,14,42.9,nerf,armor stats,
+traveloptics:tectonic_crest_armor_chestplate,traveloptics,T6,CHEST,8,4,0.15000000596046448,gtbcs_spell_lib:spell_damage irons_spellbooks:fire_spell_power irons_spellbooks:max_mana irons_spellbooks:nature_spell_power irons_spellbooks:spell_power,traveloptics:tectonic_crest_armor,26.0,16.0,24,14,14.3,re-tier,armor stats,
+traveloptics:tectonic_crest_armor_boots,traveloptics,T6,FEET,5,4,0.15000000596046448,gtbcs_spell_lib:spell_damage irons_spellbooks:fire_spell_power irons_spellbooks:max_mana irons_spellbooks:nature_spell_power irons_spellbooks:spell_power,traveloptics:tectonic_crest_armor,26.0,16.0,24,14,14.3,re-tier,armor stats,
+traveloptics:tectonic_crest_armor_helmet,traveloptics,T6,HEAD,5,4,0.15000000596046448,gtbcs_spell_lib:spell_damage irons_spellbooks:fire_spell_power irons_spellbooks:max_mana irons_spellbooks:nature_spell_power irons_spellbooks:spell_power,traveloptics:tectonic_crest_armor,26.0,16.0,24,14,14.3,re-tier,armor stats,
+traveloptics:tectonic_crest_armor_leggings,traveloptics,T6,LEGS,8,4,0.15000000596046448,gtbcs_spell_lib:spell_damage irons_spellbooks:fire_spell_power irons_spellbooks:max_mana irons_spellbooks:nature_spell_power irons_spellbooks:spell_power,traveloptics:tectonic_crest_armor,26.0,16.0,24,14,14.3,re-tier,armor stats,
+undergarden:ancient_chestplate,undergarden,T6,CHEST,6,0,0,,undergarden:ancient,15.3,0.0,24,14,-36.3,keep,dimension mod undergarden,
+undergarden:ancient_helmet,undergarden,T6,HEAD,2,0,0,,undergarden:ancient,15.3,0.0,24,14,-36.3,keep,dimension mod undergarden,
+undergarden:ancient_leggings,undergarden,T6,LEGS,5,0,0,,undergarden:ancient,15.3,0.0,24,14,-36.3,keep,dimension mod undergarden,
+undergarden:cloggrum_chestplate,undergarden,T6,CHEST,6,1,0,,undergarden:cloggrum,14.0,4.0,24,14,-41.7,keep,dimension mod undergarden,
+undergarden:cloggrum_boots,undergarden,T6,FEET,1,1,0,,undergarden:cloggrum,14.0,4.0,24,14,-41.7,keep,dimension mod undergarden,
+undergarden:cloggrum_helmet,undergarden,T6,HEAD,2,1,0,,undergarden:cloggrum,14.0,4.0,24,14,-41.7,keep,dimension mod undergarden,
+undergarden:cloggrum_leggings,undergarden,T6,LEGS,5,1,0,,undergarden:cloggrum,14.0,4.0,24,14,-41.7,keep,dimension mod undergarden,
+undergarden:froststeel_chestplate,undergarden,T6,CHEST,7,4,0.05000000074505806,minecraft:generic.movement_speed,undergarden:froststeel,18.0,16.0,24,14,14.3,keep,dimension mod undergarden,
+undergarden:froststeel_boots,undergarden,T6,FEET,2,4,0.05000000074505806,minecraft:generic.movement_speed,undergarden:froststeel,18.0,16.0,24,14,14.3,keep,dimension mod undergarden,
+undergarden:froststeel_helmet,undergarden,T6,HEAD,3,4,0.05000000074505806,minecraft:generic.movement_speed,undergarden:froststeel,18.0,16.0,24,14,14.3,keep,dimension mod undergarden,
+undergarden:froststeel_leggings,undergarden,T6,LEGS,6,4,0.05000000074505806,minecraft:generic.movement_speed,undergarden:froststeel,18.0,16.0,24,14,14.3,keep,dimension mod undergarden,
+undergarden:masticated_chestplate,undergarden,T6,CHEST,6,0,0,,undergarden:masticated,15.0,0.0,24,14,-37.5,keep,dimension mod undergarden,
+undergarden:utherium_chestplate,undergarden,T6,CHEST,8,3,0,,undergarden:utherium,20.0,12.0,24,14,-14.3,keep,dimension mod undergarden,
+undergarden:utherium_boots,undergarden,T6,FEET,3,3,0,,undergarden:utherium,20.0,12.0,24,14,-14.3,keep,dimension mod undergarden,
+undergarden:utherium_helmet,undergarden,T6,HEAD,3,3,0,,undergarden:utherium,20.0,12.0,24,14,-14.3,keep,dimension mod undergarden,
+undergarden:utherium_leggings,undergarden,T6,LEGS,6,3,0,,undergarden:utherium,20.0,12.0,24,14,-14.3,keep,dimension mod undergarden,
+knightquest:dragon_chestplate,knightquest,T7,CHEST,8,4,0.10000000149011612,,knightquest:dragon,20.0,16.0,26,16,0,keep,keyword dragon,
+knightquest:dragon_boots,knightquest,T7,FEET,3,4,0.10000000149011612,,knightquest:dragon,20.0,16.0,26,16,0,keep,keyword dragon,
+knightquest:dragon_helmet,knightquest,T7,HEAD,3,4,0.10000000149011612,,knightquest:dragon,20.0,16.0,26,16,0,keep,keyword dragon,
+knightquest:dragon_leggings,knightquest,T7,LEGS,6,4,0.10000000149011612,,knightquest:dragon,20.0,16.0,26,16,0,keep,keyword dragon,
+minecraft:shulker_shell,minecraft,T7,HEAD,0,1,0.20000000298023224,,minecraft:shulker_shell,0.0,6.7,26,16,-58.3,keep,exact,
+rats:ratlantis_chestplate,rats,T7,CHEST,10,4,0.10000000149011612,,rats:ratlantis,28.0,16.0,26,16,7.7,re-tier,armor stats,
+rats:ratlantis_boots,rats,T7,FEET,5,4,0.10000000149011612,,rats:ratlantis,28.0,16.0,26,16,7.7,re-tier,armor stats,
+rats:ratlantis_helmet,rats,T7,HEAD,5,4,0.10000000149011612,,rats:ratlantis,28.0,16.0,26,16,7.7,re-tier,armor stats,
+rats:ratlantis_leggings,rats,T7,LEGS,8,4,0.10000000149011612,,rats:ratlantis,28.0,16.0,26,16,7.7,re-tier,armor stats,
+traveloptics:forlorn_harbinger_robe,traveloptics,T7,CHEST,8,4,0.05000000074505806,gtbcs_spell_lib:spell_crit_damage irons_spellbooks:blood_spell_power irons_spellbooks:eldritch_spell_power irons_spellbooks:max_mana,traveloptics:forlorn_harbinger,26.0,16.0,26,16,0,keep,boss item traveloptics,
+traveloptics:forlorn_harbinger_boots,traveloptics,T7,FEET,5,4,0.05000000074505806,gtbcs_spell_lib:spell_crit_chance irons_spellbooks:blood_spell_power irons_spellbooks:eldritch_spell_power irons_spellbooks:max_mana,traveloptics:forlorn_harbinger,26.0,16.0,26,16,0,keep,boss item traveloptics,
+traveloptics:forlorn_harbinger_hood,traveloptics,T7,HEAD,5,4,0.05000000074505806,gtbcs_spell_lib:spell_crit_chance irons_spellbooks:blood_spell_power irons_spellbooks:eldritch_spell_power irons_spellbooks:max_mana,traveloptics:forlorn_harbinger,26.0,16.0,26,16,0,keep,boss item traveloptics,
+traveloptics:forlorn_harbinger_leggings,traveloptics,T7,LEGS,8,4,0.05000000074505806,gtbcs_spell_lib:spell_crit_damage irons_spellbooks:blood_spell_power irons_spellbooks:eldritch_spell_power irons_spellbooks:max_mana,traveloptics:forlorn_harbinger,26.0,16.0,26,16,0,keep,boss item traveloptics,
+unusualend:chorus_helmet,unusualend,T7,HEAD,2,0,0,,unusualend:chorus,13.3,0.0,26,16,-48.7,keep,dimension mod unusualend,
+unusualend:spectral_leggings,unusualend,T7,LEGS,5,0,0,,unusualend:spectral,16.7,0.0,26,16,-35.9,keep,dimension mod unusualend,
+unusualend:spirit_grim_helmet,unusualend,T7,HEAD,2,0,0,,unusualend:spirit_grim,13.3,0.0,26,16,-48.7,keep,dimension mod unusualend,
+unusualend:spirit_malice_helmet,unusualend,T7,HEAD,2,0,0,,unusualend:spirit_malice,13.3,0.0,26,16,-48.7,keep,dimension mod unusualend,
+unusualend:spirit_mania_helmet,unusualend,T7,HEAD,2,0,0,,unusualend:spirit_mania,13.3,0.0,26,16,-48.7,keep,dimension mod unusualend,
+unusualend:spirit_smile_helmet,unusualend,T7,HEAD,2,0,0,,unusualend:spirit_smile,13.3,0.0,26,16,-48.7,keep,dimension mod unusualend,
+unusualend:spirit_twist_helmet,unusualend,T7,HEAD,2,0,0,,unusualend:spirit_twist,13.3,0.0,26,16,-48.7,keep,dimension mod unusualend,
+unusualend:spirit_vice_helmet,unusualend,T7,HEAD,2,0,0,,unusualend:spirit_vice,13.3,0.0,26,16,-48.7,keep,dimension mod unusualend,
+unusualend:warped_chestplate,unusualend,T7,CHEST,8,0,0.30000001192092896,minecraft:generic.movement_speed,unusualend:warped,18.2,0.0,26,16,-30.1,keep,dimension mod unusualend,
+unusualend:warped_boots,unusualend,T7,FEET,2,0,0.30000001192092896,forge:swim_speed,unusualend:warped,18.2,0.0,26,16,-30.1,keep,dimension mod unusualend,
+aquamirae:salvager_boots,aquamirae,T8,FEET,3,1,0.10000000149011612,aquamirae:depths_resilience,aquamirae:salvager,33.3,20.0,28,18,19.0,nerf,armor stats,
+aquamirae:salvager_helmet,aquamirae,T8,HEAD,7,5,0.30000001192092896,aquamirae:depths_resilience,aquamirae:salvager,33.3,20.0,28,18,19.0,nerf,armor stats,"set armor 33.3 -> <= 28, toughness 20.0 -> <= 18"
+forbidden_arcanus:draco_arcanus_chestplate,forbidden_arcanus,T8,CHEST,10,3,0.10000000149011612,,forbidden_arcanus:draco_arcanus,30.0,12.0,28,18,7.1,re-tier,armor stats,
+forbidden_arcanus:draco_arcanus_boots,forbidden_arcanus,T8,FEET,6,3,0.10000000149011612,,forbidden_arcanus:draco_arcanus,30.0,12.0,28,18,7.1,re-tier,armor stats,
+forbidden_arcanus:draco_arcanus_helmet,forbidden_arcanus,T8,HEAD,6,3,0.10000000149011612,,forbidden_arcanus:draco_arcanus,30.0,12.0,28,18,7.1,re-tier,armor stats,
+forbidden_arcanus:draco_arcanus_leggings,forbidden_arcanus,T8,LEGS,8,3,0.10000000149011612,,forbidden_arcanus:draco_arcanus,30.0,12.0,28,18,7.1,re-tier,armor stats,
+forbidden_arcanus:tyr_chestplate,forbidden_arcanus,T8,CHEST,12,4,0.20000000298023224,,forbidden_arcanus:tyr,37.0,16.0,28,18,32.1,nerf,armor stats,"set armor 37.0 -> <= 28, toughness 16.0 -> <= 18"
+forbidden_arcanus:tyr_boots,forbidden_arcanus,T8,FEET,8,4,0.20000000298023224,,forbidden_arcanus:tyr,37.0,16.0,28,18,32.1,nerf,armor stats,"set armor 37.0 -> <= 28, toughness 16.0 -> <= 18"
+forbidden_arcanus:tyr_helmet,forbidden_arcanus,T8,HEAD,7,4,0.20000000298023224,,forbidden_arcanus:tyr,37.0,16.0,28,18,32.1,nerf,armor stats,"set armor 37.0 -> <= 28, toughness 16.0 -> <= 18"
+forbidden_arcanus:tyr_leggings,forbidden_arcanus,T8,LEGS,10,4,0.20000000298023224,,forbidden_arcanus:tyr,37.0,16.0,28,18,32.1,nerf,armor stats,"set armor 37.0 -> <= 28, toughness 16.0 -> <= 18"
