@@ -20,12 +20,13 @@ Spec §18. Mods go in as batches of 25 or fewer. After each batch we run a serve
 | 12 | batch-12-research-3.csv | 11 | The Conjurer, Bountiful, Corn/Rustic Delight, Cooking for Blockheads, Ars Instrumentum, Ars Ocultas, Armor of the Ages, Leaves Be Gone, Dynamic FPS, Chat Heads | PASS, Done 184 s | Corn Delight loot fix (KI-49); Armor of the Ages opted out (KI-50) |
 | 13 | batch-13-research-4.csv | 11 | Better Village, Enhanced Celestials (blood moons), Illagers Wear Armor, Wan's Ancient Beasts, Duckling, Starbunclemania, Fruits Delight, Harvest with ease, Pick Up Notifier, Visual Workbench, Inventory HUD+ | PASS, Done 155 s | Alshanex's Familiars removed (dragon pet) and Integrated Villages (needs Create) (KI-53); one Aether Redux startup race (KI-51) |
 | 14 | batch-14-research-5.csv | 15 | Map Atlases, Chalk, Exposure (cameras), Rats, Villages & Pillages, Better End Cities, Illager Additions, Nyf's Spiders, Naturalist Delight, client effects (Subtle Effects, Particular, Enhanced Boss Bars…) | PASS, Done 152 s | Mobs of Mythology removed (Drake); Rats dragon upgrade recipe removed (KI-54) |
+| 15 | batch-15-menus.csv | 2 | Drippy Loading Screen + FancyMenu (with Konkrete, Melody) for Designer Pack 5's loading screen and main menu | PASS (client-only, not on the server) | Needs a client launch to check |
 
-**Total: 394 mod jars + 2 resource packs** (Phase 1 had 121). Batches 1–14 picked 240 mods; the rest are dependencies.
+**Total: 398 mod jars + 2 resource packs** (Phase 1 had 121). Batches 1–15 picked 242 mods; the rest are dependencies.
 
 ## Client-side mods to check by launching the client
 
-The server test can't see client-only problems (KI-7), so a client launch on marko's PC runs every few batches. Client-only picks in Phase 2: Biome Music (batch 1), Medieval Paintings resource pack (batch 7), Not Enough Animations (batch 10), Dynamic FPS and Chat Heads (batch 12), Inventory HUD+ (batch 13), Enhanced Boss Bars, Subtle Effects, Particular, Make Bubbles Pop, Model Gap Fix, Durability Tooltip (batch 14). Every other Phase 2 mod is `both`, so the client launch also covers their renderers, models and animations (GeckoLib errors seen at batch 7 are cosmetic).
+The server test can't see client-only problems (KI-7), so a client launch on marko's PC runs every few batches. Client-only picks in Phase 2: Biome Music (batch 1), Medieval Paintings resource pack (batch 7), Not Enough Animations (batch 10), Dynamic FPS and Chat Heads (batch 12), Inventory HUD+ (batch 13), Enhanced Boss Bars, Subtle Effects, Particular, Make Bubbles Pop, Model Gap Fix, Durability Tooltip (batch 14), Drippy Loading Screen, FancyMenu, Konkrete, Melody (batch 15). Every other Phase 2 mod is `both`, so the client launch also covers their renderers, models and animations (GeckoLib errors seen at batch 7 are cosmetic).
 
 ## Rules we apply while adding mods
 
@@ -36,6 +37,6 @@ The server test can't see client-only problems (KI-7), so a client launch on mar
 
 ## Still to do for the Phase 2 Definition of Done
 
-- Mod count target reached (394 + the custom Crownfall jar once PR #8 merges ≈ 395, i.e. ~400). Research rounds 1–5 became batches 10–14. Further additions only where the design needs them.
+- Mod count target reached (398 + the custom Crownfall jar once PR #8 merges ≈ 400). Research rounds 1–5 became batches 10–14. Further additions only where the design needs them.
 - Configure scaling to spec §8.2 (Auto Leveling, Champions tiers, In Control! safe radius, Enhanced Celestials blood moon frequency) and structure distance tiers (worldgen-decision.md §6).
 - Every mod dimension reachable (portal test), structure tour on the test seed, 2 h soak test, then tag `v0.2`.

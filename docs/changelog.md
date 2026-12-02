@@ -21,4 +21,5 @@
 - 2026-12-01: Batch 12 (research round 3, 0.2.0-alpha.12): 11 picks + Kambrik, Mysterious Mountain Lib, server boot PASS. Corn Delight chest loot fixed via KubeJS data.
 - 2026-12-01: Batch 13 (research round 4, 0.2.0-alpha.13): 11 picks + Cobweb, CorgiLib, Data Anchor, server boot PASS. `boot-test.sh` now kills the whole server process tree after a crash.
 - 2026-12-02: Batch 14 (research round 5, 0.2.0-alpha.14): 15 picks, server boot PASS. Pack at 394 mods: Phase 2 mod-count target reached. Rats' dragon upgrade removed by KubeJS.
+- 2026-12-02: Batch 15 (0.2.0-alpha.15): Drippy Loading Screen and FancyMenu (+ Konkrete, Melody), client-only, for Designer Pack 5's loading screen and main menu.
 - 2026-12-01: Tools: `dragon-audit.py` (no-dragon check on lang files), `update-modlist.py`, `server-test-skip.txt` for download-opt-out mods; boot test now fails fast on datapack load errors.

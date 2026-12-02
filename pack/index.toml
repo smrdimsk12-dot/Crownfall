@@ -553,6 +553,11 @@ hash = "c4bb3e4ea76603fca7b1bf7b7aeebdee6f53d766c90d18de35db9acbc055b196"
 metafile = true
 
 [[files]]
+file = "mods/drippy-loading-screen.pw.toml"
+hash = "73cce6c80201e42a69bd4f61da972a72c7b9632e15f5c3e5960655890b8415bc"
+metafile = true
+
+[[files]]
 file = "mods/duckling.pw.toml"
 hash = "5f40df92e498c4ad7e74115a2f232f8860a3f32b856fddd9a226dee4fbb991c1"
 metafile = true
@@ -705,6 +710,11 @@ metafile = true
 [[files]]
 file = "mods/falling-leaves-forge.pw.toml"
 hash = "ce8c3236059c4405b9bb4b7aafb7a0016fb4a0f48c2a33e420d589d215c520aa"
+metafile = true
+
+[[files]]
+file = "mods/fancymenu.pw.toml"
+hash = "1b58af1cde4d4039a8be4a2c75381098ab884aad889f135be91a71a95d63774a"
 metafile = true
 
 [[files]]
@@ -1018,6 +1028,11 @@ hash = "6f794b39d1a212235889ec0bd428097e49e97967e9ab2bb72c386c7432e6abde"
 metafile = true
 
 [[files]]
+file = "mods/konkrete.pw.toml"
+hash = "4069aa1c96b0a4968c00b8b4d8e7dae0c250b50a17213d32b0e699c7543f2fe0"
+metafile = true
+
+[[files]]
 file = "mods/kotlin-for-forge.pw.toml"
 hash = "59ea83a5ed1164d1be33466465ceb1cc696ad2afe4e0583d6ceef6507bdd5083"
 metafile = true
@@ -1190,6 +1205,11 @@ metafile = true
 [[files]]
 file = "mods/meet-your-fight.pw.toml"
 hash = "56f2bffed8e71cd34912551339625cc1bdbaa770fc6ff2eaf7fb65955691fbd4"
+metafile = true
+
+[[files]]
+file = "mods/melody.pw.toml"
+hash = "bd52722f1417e24a4acee3bf4fc59c5bf074627f7aaaaf8fd33056c7ef170bc3"
 metafile = true
 
 [[files]]
