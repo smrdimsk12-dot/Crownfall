@@ -1,0 +1,1 @@
+Rain uses two crossed alpha-cut planes. The rear puff uses two Box UV halves to keep its full size on the 64×64 atlas. The controller handles movement, wind effects and projectiles.
