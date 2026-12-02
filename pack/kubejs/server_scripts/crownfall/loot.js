@@ -10,12 +10,9 @@
 
 const $LootStageHelper = Java.loadClass('net.darkhax.gamestages.GameStageHelper')
 
-// Tier sets come from gates.js (rebuilt on every reload).
 global.crownfallItemTier = stack => {
-  let sets = global.CROWNFALL_TIER_SETS || global.crownfallBuildTierSets()
-  let item = stack.getItem()
   for (let t = 8; t >= 2; t--) {
-    if (sets[t].contains(item)) return t
+    if (global.crownfallStackHasTier(stack, t)) return t
   }
   return 0
 }

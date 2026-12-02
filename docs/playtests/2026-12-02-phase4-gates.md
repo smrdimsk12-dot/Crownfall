@@ -4,6 +4,8 @@ Pack 0.4.0-alpha.1 (0.2.0-alpha.19 configs + crownfall 0.3.0-alpha.4), fresh wor
 
 Budget check with the caps live (`tools/tier-audit.py --check`): 1,071 melee weapons and 861 armor pieces, **0 above budget** (ranged weapons and our own hand-balanced gear are not part of the check).
 
+Strict server boot test (`tools/boot-test.sh`): **PASS**, Done in ~200 s, no unallowlisted ERRORs.
+
 World: fresh. Player: server-side fake player "CrownfallGateTest".
 
 
@@ -37,8 +39,8 @@ World: fresh. Player: server-side fake player "CrownfallGateTest".
 - PASS: travel to crownfall:shattered_sky is sealed
 - PASS: travel to crownfall:throne_realm is sealed
 - PASS: a real portal trip to the Twilight Forest is cancelled
-- PASS: rolled 1426 chest loot tables x3 (30062 stacks): best item tier T0, expected <= T1
-- PASS: with no player in the context, no chest yields items above its own tier (1426 tables x2, 18812 stacks)
+- PASS: rolled 1426 chest loot tables x3 (30032 stacks): best item tier T0, expected <= T1
+- PASS: with no player in the context, no chest yields items above its own tier (1426 tables x2, 18750 stacks)
 
 ## 2. No skipping
 - PASS: killing the Paladin first does not unlock tier 3 (gates: none)
@@ -53,7 +55,7 @@ World: fresh. Player: server-side fake player "CrownfallGateTest".
 - PASS: T7 items still locked
 - PASS: T8 items still locked
 - PASS: Twilight Forest still sealed
-- PASS: chest loot best item tier T2 (minecraft:crossbow from dungeons_arise:chests/illager_galley/illager_galley_treasure), expected <= T2
+- PASS: chest loot best item tier T2 (minecraft:crossbow from ctov:chests/village/village_smith), expected <= T2
 
 ## 4. After the Fallen Paladin (Knight's Seal in inventory)
 - PASS: Knight's Seal grants gate_2 (gates: 1,2)

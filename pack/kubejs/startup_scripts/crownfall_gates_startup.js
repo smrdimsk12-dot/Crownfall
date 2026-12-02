@@ -101,7 +101,7 @@ ForgeEvents.onEvent('net.minecraftforge.event.ItemAttributeModifierEvent', event
   let nerfs = global.CROWNFALL_NERFS
   if (!nerfs) return
   let stack = event.getItemStack()
-  let nerf = nerfs[String($BuiltInRegistries.ITEM.getKey(stack.getItem()))]
+  let nerf = nerfs[String(stack.getId())]  // getId(): never hand the Item itself to JS (see gates.js)
   if (!nerf) return
   let mods = event.getModifiers()
   for (const key in nerf) {

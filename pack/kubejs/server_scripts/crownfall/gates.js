@@ -104,29 +104,23 @@ EntityEvents.death(event => {
 // Item Stages clears its restrictions whenever datapacks (re)load, so they are
 // added again at server start and after every /reload (OnDatapackSyncEvent with
 // no player; see the startup script hook below).
-const $HashSet = Java.loadClass('java.util.HashSet')
+// Tier tags as the registry's named holder sets. Items are checked with
+// HolderSet.contains(stack.getItemHolder()) and never handed to JavaScript:
+// wrapping some mods' items makes Rhino load their client-only classes on a
+// dedicated server (logs ERRORs), and ItemStack.is(...) is ambiguous in Rhino.
 const $BuiltInRegistries = Java.loadClass('net.minecraft.core.registries.BuiltInRegistries')
-
-// Item sets per tier, rebuilt from the crownfall:tier/N tags after every
-// (re)load. A Java HashSet lookup is cheap enough for Item Stages' per-tick checks.
-global.crownfallBuildTierSets = () => {
-  let sets = {}
-  for (let t = 2; t <= GATE_COUNT + 1; t++) {
-    let key = $TagKey.create($Registries.ITEM, new $ResourceLocation('crownfall', 'tier/' + t))
-    let set = new $HashSet()
-    $BuiltInRegistries.ITEM.getTagOrEmpty(key).forEach(h => set.add(h.value()))
-    sets[t] = set
-  }
-  global.CROWNFALL_TIER_SETS = sets
-  return sets
+global.CROWNFALL_TIER_SETS = {}
+for (let t = 2; t <= GATE_COUNT + 1; t++) {
+  let key = $TagKey.create($Registries.ITEM, new $ResourceLocation('crownfall', 'tier/' + t))
+  global.CROWNFALL_TIER_SETS[t] = $BuiltInRegistries.ITEM.getOrCreateTag(key)
 }
+global.crownfallStackHasTier = (stack, t) => global.CROWNFALL_TIER_SETS[t].contains(stack.getItemHolder())
 
 global.crownfallRegisterRestrictions = () => {
-  let sets = global.crownfallBuildTierSets()
   for (let n = 1; n < GATE_COUNT + 1; n++) {
-    let set = sets[n + 1]
+    let tier = n + 1
     let r = new $Restriction(gateStage(n))
-    r.restrict(stack => set.contains(stack.getItem()))
+    r.restrict(stack => global.crownfallStackHasTier(stack, tier))
     r.setHideInJEI(true)
     $RestrictionManager.INSTANCE.addRestriction(r)
   }
