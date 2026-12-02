@@ -1,6 +1,26 @@
 {
-  "parent": "minecraft:item/handheld",
-  "textures": {
-    "layer0": "crownfall:item/squires_steel_spear"
+  "base": {
+    "parent": "crownfall:item/squires_steel_spear_held"
+  },
+  "loader": "forge:separate_transforms",
+  "perspectives": {
+    "fixed": {
+      "parent": "minecraft:item/generated",
+      "textures": {
+        "layer0": "crownfall:item/squires_steel_spear"
+      }
+    },
+    "ground": {
+      "parent": "minecraft:item/generated",
+      "textures": {
+        "layer0": "crownfall:item/squires_steel_spear"
+      }
+    },
+    "gui": {
+      "parent": "minecraft:item/generated",
+      "textures": {
+        "layer0": "crownfall:item/squires_steel_spear"
+      }
+    }
   }
 }

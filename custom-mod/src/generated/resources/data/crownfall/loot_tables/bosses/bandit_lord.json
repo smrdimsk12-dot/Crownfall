@@ -6,6 +6,56 @@
       "entries": [
         {
           "type": "minecraft:item",
+          "name": "crownfall:squires_spurs"
+        }
+      ],
+      "rolls": 1.0
+    },
+    {
+      "bonus_rolls": 0.0,
+      "entries": [
+        {
+          "type": "minecraft:item",
+          "name": "crownfall:keepsake_bandit_lord"
+        }
+      ],
+      "rolls": 1.0
+    },
+    {
+      "bonus_rolls": 0.0,
+      "entries": [
+        {
+          "type": "minecraft:empty",
+          "weight": 70
+        },
+        {
+          "type": "minecraft:item",
+          "name": "crownfall:lucky_horseshoe",
+          "weight": 8
+        },
+        {
+          "type": "minecraft:item",
+          "name": "crownfall:waywatcher_lantern",
+          "weight": 8
+        },
+        {
+          "type": "minecraft:item",
+          "name": "crownfall:pilgrims_pendant",
+          "weight": 7
+        },
+        {
+          "type": "minecraft:item",
+          "name": "crownfall:squires_belt",
+          "weight": 7
+        }
+      ],
+      "rolls": 1.0
+    },
+    {
+      "bonus_rolls": 0.0,
+      "entries": [
+        {
+          "type": "minecraft:item",
           "functions": [
             {
               "add": false,

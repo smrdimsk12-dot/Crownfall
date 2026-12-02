@@ -1,7 +1,13 @@
 package com.crownfall.registry;
 
 import com.crownfall.Crownfall;
+import com.crownfall.item.PilgrimsPendantItem;
 import com.crownfall.item.ShortbowItem;
+import com.crownfall.item.StoryItem;
+import com.crownfall.item.TrinketItem;
+import com.crownfall.item.WaywatcherLanternItem;
+import net.minecraft.world.entity.ai.attributes.AttributeModifier;
+import net.minecraft.world.entity.ai.attributes.Attributes;
 import net.minecraft.world.item.ArmorItem;
 import net.minecraft.world.item.Item;
 import net.minecraft.world.item.SwordItem;
@@ -40,6 +46,31 @@ public final class ModItems {
     public static final RegistryObject<ShortbowItem> SQUIRES_STEEL_SHORTBOW = ITEMS.register("squires_steel_shortbow",
             () -> new ShortbowItem(new Item.Properties().durability(420)));
 
+    // ---- T1 trinkets (Curios; slot from the item tag) and story items ----
+    public static final RegistryObject<TrinketItem> COPPER_BAND = ITEMS.register("copper_band", () -> new TrinketItem(
+            new Item.Properties(), "item.crownfall.copper_band.desc",
+            new TrinketItem.Bonus(() -> Attributes.ARMOR, 1.0, AttributeModifier.Operation.ADDITION)));
+    public static final RegistryObject<TrinketItem> BANDIT_SIGNET = ITEMS.register("bandit_signet", () -> new TrinketItem(
+            new Item.Properties(), "item.crownfall.bandit_signet.desc",
+            new TrinketItem.Bonus(() -> Attributes.ATTACK_SPEED, 0.05, AttributeModifier.Operation.MULTIPLY_BASE),
+            new TrinketItem.Bonus(() -> Attributes.ARMOR, -1.0, AttributeModifier.Operation.ADDITION)));
+    public static final RegistryObject<PilgrimsPendantItem> PILGRIMS_PENDANT = ITEMS.register("pilgrims_pendant",
+            () -> new PilgrimsPendantItem(new Item.Properties()));
+    public static final RegistryObject<TrinketItem> SQUIRES_BELT = ITEMS.register("squires_belt", () -> new TrinketItem(
+            new Item.Properties(), "item.crownfall.squires_belt.desc",
+            new TrinketItem.Bonus(() -> Attributes.KNOCKBACK_RESISTANCE, 0.1, AttributeModifier.Operation.ADDITION)));
+    public static final RegistryObject<TrinketItem> LUCKY_HORSESHOE = ITEMS.register("lucky_horseshoe", () -> new TrinketItem(
+            new Item.Properties(), "item.crownfall.lucky_horseshoe.desc",
+            new TrinketItem.Bonus(() -> Attributes.LUCK, 1.0, AttributeModifier.Operation.ADDITION)));
+    public static final RegistryObject<WaywatcherLanternItem> WAYWATCHER_LANTERN = ITEMS.register("waywatcher_lantern",
+            () -> new WaywatcherLanternItem(new Item.Properties()));
+    /** T1 gate item: "you've earned your spurs". Phase 4 gates T2 on it. */
+    public static final RegistryObject<StoryItem> SQUIRES_SPURS = ITEMS.register("squires_spurs",
+            () -> new StoryItem(new Item.Properties(), "item.crownfall.squires_spurs", 0));
+    /** The Bandit Lord's Keepsake: a hand-carved wooden toy knight. */
+    public static final RegistryObject<StoryItem> KEEPSAKE_BANDIT_LORD = ITEMS.register("keepsake_bandit_lord",
+            () -> new StoryItem(new Item.Properties(), "item.crownfall.keepsake_bandit_lord", 4));
+
     // ---- spawn eggs ----
     public static final RegistryObject<ForgeSpawnEggItem> BANDIT_SPAWN_EGG = ITEMS.register("bandit_spawn_egg",
             () -> new ForgeSpawnEggItem(ModEntities.BANDIT, 0x7A5232, 0xB02A2A, new Item.Properties()));
@@ -53,6 +84,10 @@ public final class ModItems {
 
     public static List<RegistryObject<? extends Item>> squiresSteelArmor() {
         return List.of(SQUIRES_STEEL_HELMET, SQUIRES_STEEL_CHESTPLATE, SQUIRES_STEEL_LEGGINGS, SQUIRES_STEEL_BOOTS);
+    }
+
+    public static List<RegistryObject<? extends Item>> t1Trinkets() {
+        return List.of(COPPER_BAND, BANDIT_SIGNET, PILGRIMS_PENDANT, SQUIRES_BELT, LUCKY_HORSESHOE, WAYWATCHER_LANTERN);
     }
 
     private static RegistryObject<ArmorItem> armor(String name, ArmorItem.Type type) {

@@ -248,4 +248,42 @@ public final class CrownfallGameTests {
         lord.discard();
         h.succeed();
     }
+
+    // ------------------------------------------------------------------ trinkets and story loot
+
+    @GameTest(template = PLATFORM)
+    public static void trinketsGiveTheirBonuses(GameTestHelper h) {
+        java.util.UUID slot = java.util.UUID.randomUUID();
+        var band = ((com.crownfall.item.TrinketItem) ModItems.COPPER_BAND.get())
+                .getAttributeModifiers(null, slot, new ItemStack(ModItems.COPPER_BAND.get()));
+        h.assertTrue(band.get(Attributes.ARMOR).stream().mapToDouble(m -> m.getAmount()).sum() == 1.0, "copper band: +1 armor");
+        var signet = ((com.crownfall.item.TrinketItem) ModItems.BANDIT_SIGNET.get())
+                .getAttributeModifiers(null, slot, new ItemStack(ModItems.BANDIT_SIGNET.get()));
+        h.assertTrue(signet.get(Attributes.ARMOR).stream().mapToDouble(m -> m.getAmount()).sum() == -1.0, "signet: -1 armor");
+        h.assertTrue(signet.get(Attributes.ATTACK_SPEED).stream().mapToDouble(m -> m.getAmount()).sum() == 0.05, "signet: +5 % attack speed");
+        var belt = ((com.crownfall.item.TrinketItem) ModItems.SQUIRES_BELT.get())
+                .getAttributeModifiers(null, slot, new ItemStack(ModItems.SQUIRES_BELT.get()));
+        h.assertTrue(belt.get(Attributes.KNOCKBACK_RESISTANCE).stream().mapToDouble(m -> m.getAmount()).sum() == 0.1, "belt: +0.1 knockback resistance");
+        h.assertTrue(new ItemStack(ModItems.COPPER_BAND.get()).is(net.minecraft.tags.TagKey.create(net.minecraft.core.registries.Registries.ITEM,
+                net.minecraft.resources.ResourceLocation.fromNamespaceAndPath("curios", "ring"))), "copper band is a curios:ring");
+        h.succeed();
+    }
+
+    @GameTest(template = PLATFORM)
+    public static void lordLootAlwaysHasSpursAndKeepsake(GameTestHelper h) {
+        BanditLordEntity lord = h.spawn(ModEntities.BANDIT_LORD.get(), new BlockPos(10, 1, 10));
+        var table = h.getLevel().getServer().getLootData().getLootTable(BanditLordEntity.PERSONAL_LOOT);
+        for (int i = 0; i < 20; i++) {
+            var params = new net.minecraft.world.level.storage.loot.LootParams.Builder(h.getLevel())
+                    .withParameter(net.minecraft.world.level.storage.loot.parameters.LootContextParams.THIS_ENTITY, lord)
+                    .withParameter(net.minecraft.world.level.storage.loot.parameters.LootContextParams.ORIGIN, lord.position())
+                    .withParameter(net.minecraft.world.level.storage.loot.parameters.LootContextParams.DAMAGE_SOURCE, lord.damageSources().generic())
+                    .create(net.minecraft.world.level.storage.loot.parameters.LootContextParamSets.ENTITY);
+            var items = table.getRandomItems(params);
+            h.assertTrue(items.stream().anyMatch(s -> s.is(ModItems.SQUIRES_SPURS.get())), "every roll gives the Squire's Spurs");
+            h.assertTrue(items.stream().anyMatch(s -> s.is(ModItems.KEEPSAKE_BANDIT_LORD.get())), "every roll gives the Keepsake");
+        }
+        lord.discard();
+        h.succeed();
+    }
 }

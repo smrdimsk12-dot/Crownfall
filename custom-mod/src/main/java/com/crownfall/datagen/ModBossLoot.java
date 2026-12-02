@@ -17,7 +17,7 @@ import java.util.function.BiConsumer;
 
 /**
  * Boss loot, rolled once for every player who fought (BanditLordEntity#givePersonalLoot).
- * The Bandit Lord's Keepsake and the Squire's Spurs join this table with the T1 trinkets (t1-trinkets.md).
+ * Trinkets that will live in fort and watchtower chests (t1-trinkets.md) also drop here until those chests exist.
  */
 public class ModBossLoot implements LootTableSubProvider {
     @Override
@@ -29,7 +29,18 @@ public class ModBossLoot implements LootTableSubProvider {
                 .add(EmptyLootItem.emptyItem().setWeight(70));
         ModItems.squiresSteelArmor().forEach(a -> armor.add(LootItem.lootTableItem(a.get()).setWeight(8)));
 
+        LootPool.Builder trinket = LootPool.lootPool().setRolls(ConstantValue.exactly(1))
+                .add(EmptyLootItem.emptyItem().setWeight(70))
+                .add(LootItem.lootTableItem(ModItems.LUCKY_HORSESHOE.get()).setWeight(8))
+                .add(LootItem.lootTableItem(ModItems.WAYWATCHER_LANTERN.get()).setWeight(8))
+                .add(LootItem.lootTableItem(ModItems.PILGRIMS_PENDANT.get()).setWeight(7))
+                .add(LootItem.lootTableItem(ModItems.SQUIRES_BELT.get()).setWeight(7));
+
         out.accept(BanditLordEntity.PERSONAL_LOOT, LootTable.lootTable()
+                // Every player who fought gets the Spurs (T1 gate) and his Keepsake.
+                .withPool(LootPool.lootPool().setRolls(ConstantValue.exactly(1)).add(LootItem.lootTableItem(ModItems.SQUIRES_SPURS.get())))
+                .withPool(LootPool.lootPool().setRolls(ConstantValue.exactly(1)).add(LootItem.lootTableItem(ModItems.KEEPSAKE_BANDIT_LORD.get())))
+                .withPool(trinket)
                 .withPool(LootPool.lootPool().setRolls(ConstantValue.exactly(1)).add(LootItem.lootTableItem(Items.IRON_INGOT)
                         .apply(SetItemCountFunction.setCount(UniformGenerator.between(4, 8)))))
                 .withPool(LootPool.lootPool().setRolls(ConstantValue.exactly(1)).add(LootItem.lootTableItem(Items.EMERALD)

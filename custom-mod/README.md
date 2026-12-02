@@ -1,19 +1,21 @@
 # `crownfall` — Crownfall's own Forge mod
 
-Minecraft 1.20.1, Forge 47.4.29, Java 17, ForgeGradle 6 + Parchment mappings, GeckoLib 4.8.6, Curios 5.14.1 (API only so far), Better Combat 1.9.0 (data files only). Mod ID `crownfall`, package `com.crownfall`. Licence: MIT for code, All Rights Reserved for art (owned by marko's team).
+Minecraft 1.20.1, Forge 47.4.29, Java 17, ForgeGradle 6 + Parchment mappings, GeckoLib 4.8.6, Curios 5.14.1 (required), Better Combat 1.9.0 (data files only). Mod ID `crownfall`, package `com.crownfall`. Licence: MIT for code, All Rights Reserved for art (owned by marko's team).
 
 ## What is in it (Phase 3 MVP, 0.3.0-alpha.1)
 
 | Feature | Where | Status |
 |---|---|---|
 | **Squire's Steel armor** (T1, vanilla armor layers, designer's textures) | `registry/ModItems`, `registry/ModMaterials` | Done |
-| **Squire's Steel weapons**: longsword, arming sword, mace, spear, dagger, shortbow, each with a Better Combat moveset | `data/crownfall/weapon_attributes/` | Code done, **icons are placeholders** until the designer's files land |
+| **Squire's Steel weapons**: longsword, arming sword, mace, spear, dagger, shortbow, each with a Better Combat moveset | `data/crownfall/weapon_attributes/` | Done, designer's icons; longsword and spear use 3D models in hand |
+| **T1 trinkets** (Curios): Copper Band, Bandit Signet, Pilgrim's Pendant, Squire's Belt, Lucky Horseshoe, Waywatcher Lantern | `item/TrinketItem` + `curios:*` item tags | Done |
+| **Squire's Spurs** (T1 gate item) and the **Bandit Lord's Keepsake** (wooden toy knight, use it to read the memory) | `item/StoryItem` | Done; the Spurs gate nothing until Phase 4 |
 | **Bandit** (4 variants: raider, archer, rogue, brute; 11 animations) | `entity/bandit/` | Done |
 | **The Bandit Lord** (2 phases, 15 animations, intro, death scene) | `entity/lord/` | Done, needs a human playtest |
 | **Scaling engine v1** (spec §8.2 formula, 3 presets) | `scaling/` | Done |
 | **Mob level HUD** ("Lv N" above mobs) | `client/MobLevelHud` | Done |
 | **Bandit Fort** | placeholder Lord's Hall + `/crownfall arena bandit_lord` | Placeholder until the builders' NBT arrives |
-| GameTests (15) | `gametest/CrownfallGameTests` | All pass |
+| GameTests (17) | `gametest/CrownfallGameTests` | All pass |
 
 ## Build, test, data
 
@@ -32,7 +34,7 @@ Needs JDK 17 (`JAVA_HOME`). From this folder:
 Drop exports exactly where the specs say; nothing else needs changing:
 
 - `src/main/resources/assets/crownfall/geo/*.geo.json`, `animations/*.animation.json`, `textures/entity/*.png`
-- Weapon icons: `src/main/resources/assets/crownfall/textures/item/squires_steel_<weapon>.png` (overwrite the placeholders; same names). When the 3D held models for the longsword and spear arrive, the coder switches their item models to `<name>_held` in `datagen/ModItemModels`.
+- Item icons: `textures/item/<item_id>.png`; 3D held models: `models/item/<item_id>_held.json` (the coder wires them in `datagen/ModItemModels`).
 - Sounds: today every `crownfall:entity.*` sound borrows a vanilla sound (`datagen/ModSounds`). Put `.ogg` files in `assets/crownfall/sounds/` and point the event at them.
 - Bandit Fort: builders' `.nbt` pieces go in `src/main/resources/data/crownfall/structures/bandit_fort/` (names in `docs/art/specs/bandit-fort.md`); the jigsaw worldgen gets wired when they arrive.
 

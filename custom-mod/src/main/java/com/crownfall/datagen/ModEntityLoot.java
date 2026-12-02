@@ -3,6 +3,7 @@ package com.crownfall.datagen;
 import com.crownfall.Crownfall;
 import com.crownfall.entity.bandit.BanditVariant;
 import com.crownfall.registry.ModEntities;
+import com.crownfall.registry.ModItems;
 import net.minecraft.data.loot.EntityLootSubProvider;
 import net.minecraft.resources.ResourceLocation;
 import net.minecraft.world.entity.EntityType;
@@ -31,9 +32,9 @@ public class ModEntityLoot extends EntityLootSubProvider {
     public void generate() {
         add(ModEntities.BANDIT.get(), LootTable.lootTable()); // unused: each variant has its own table below
         add(ModEntities.BANDIT_LORD.get(), LootTable.lootTable()); // unused: loot is rolled per player (bosses/bandit_lord)
-        variant(BanditVariant.RAIDER, pool(Items.LEATHER, 0, 1), pool(Items.BREAD, 0, 1), pool(Items.IRON_NUGGET, 0, 2), emerald(0.08f));
+        variant(BanditVariant.RAIDER, pool(Items.LEATHER, 0, 1), pool(Items.BREAD, 0, 1), pool(Items.IRON_NUGGET, 0, 2), emerald(0.08f), signet());
         variant(BanditVariant.ARCHER, pool(Items.ARROW, 0, 3), pool(Items.LEATHER, 0, 1), emerald(0.08f));
-        variant(BanditVariant.ROGUE, pool(Items.IRON_NUGGET, 0, 2), pool(Items.BREAD, 0, 1), emerald(0.12f));
+        variant(BanditVariant.ROGUE, pool(Items.IRON_NUGGET, 0, 2), pool(Items.BREAD, 0, 1), emerald(0.12f), signet());
         variant(BanditVariant.BRUTE, pool(Items.LEATHER, 0, 2), pool(Items.IRON_NUGGET, 1, 3), pool(Items.COOKED_BEEF, 0, 1), emerald(0.08f));
     }
 
@@ -53,6 +54,13 @@ public class ModEntityLoot extends EntityLootSubProvider {
         return LootPool.lootPool().setRolls(ConstantValue.exactly(1)).add(LootItem.lootTableItem(Items.EMERALD))
                 .when(LootItemKilledByPlayerCondition.killedByPlayer())
                 .when(LootItemRandomChanceWithLootingCondition.randomChanceAndLootingBoost(chance, 0.02f));
+    }
+
+    /** Bandit Signet: rare ring from raiders and rogues (2 %, +1 % per Looting level). */
+    private static LootPool.Builder signet() {
+        return LootPool.lootPool().setRolls(ConstantValue.exactly(1)).add(LootItem.lootTableItem(ModItems.BANDIT_SIGNET.get()))
+                .when(LootItemKilledByPlayerCondition.killedByPlayer())
+                .when(LootItemRandomChanceWithLootingCondition.randomChanceAndLootingBoost(0.02f, 0.01f));
     }
 
     @Override

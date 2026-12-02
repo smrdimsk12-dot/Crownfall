@@ -62,6 +62,26 @@ public final class ModTags {
         }
     }
 
+    /** Curios slots come from these item tags (t1-trinkets.md table). */
+    public static class Items extends net.minecraft.data.tags.ItemTagsProvider {
+        public Items(PackOutput out, CompletableFuture<HolderLookup.Provider> lookup,
+                     CompletableFuture<TagsProvider.TagLookup<Block>> blocks, ExistingFileHelper files) {
+            super(out, lookup, blocks, Crownfall.MOD_ID, files);
+        }
+
+        private static TagKey<net.minecraft.world.item.Item> curios(String slot) {
+            return TagKey.create(Registries.ITEM, ResourceLocation.fromNamespaceAndPath("curios", slot));
+        }
+
+        @Override
+        protected void addTags(HolderLookup.Provider provider) {
+            tag(curios("ring")).add(com.crownfall.registry.ModItems.COPPER_BAND.get(), com.crownfall.registry.ModItems.BANDIT_SIGNET.get());
+            tag(curios("necklace")).add(com.crownfall.registry.ModItems.PILGRIMS_PENDANT.get());
+            tag(curios("belt")).add(com.crownfall.registry.ModItems.SQUIRES_BELT.get());
+            tag(curios("charm")).add(com.crownfall.registry.ModItems.LUCKY_HORSESHOE.get(), com.crownfall.registry.ModItems.WAYWATCHER_LANTERN.get());
+        }
+    }
+
     public static class Biomes extends BiomeTagsProvider {
         public Biomes(PackOutput out, CompletableFuture<HolderLookup.Provider> lookup, ExistingFileHelper files) {
             super(out, lookup, Crownfall.MOD_ID, files);

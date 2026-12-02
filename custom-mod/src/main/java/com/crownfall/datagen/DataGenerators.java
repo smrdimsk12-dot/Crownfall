@@ -38,6 +38,7 @@ public final class DataGenerators {
                 new LootTableProvider.SubProviderEntry(ModBossLoot::new, LootContextParamSets.ENTITY))));
         ModTags.Blocks blockTags = new ModTags.Blocks(out, lookup, files);
         gen.addProvider(event.includeServer(), blockTags);
+        gen.addProvider(event.includeServer(), new ModTags.Items(out, lookup, blockTags.contentsGetter(), files));
         gen.addProvider(event.includeServer(), new ModTags.Entities(out, lookup, files));
         gen.addProvider(event.includeServer(), new ModTags.Biomes(out, lookup, files));
         gen.addProvider(event.includeServer(), new ForgeAdvancementProvider(out, lookup, files, List.of(new ModAdvancements())));

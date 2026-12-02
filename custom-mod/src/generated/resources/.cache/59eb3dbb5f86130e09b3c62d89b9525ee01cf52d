@@ -1,8 +1,8 @@
-// 1.20.1	2026-12-01T22:24:35.198153287	Loot Tables
-a4498bfc210e378758a30c9a1cd3698a1c8ed886 data/crownfall/loot_tables/bosses/bandit_lord.json
+// 1.20.1	2026-12-02T11:35:48.326583062	Loot Tables
+75a2685ae5497f333cf348110818e4fac7cdb5d3 data/crownfall/loot_tables/bosses/bandit_lord.json
 bc43ff0b7496f454d293d7ad35733326a3b0c17c data/crownfall/loot_tables/entities/bandit.json
 deaf4ce31b78c3549dc31fe3668069867f386fa4 data/crownfall/loot_tables/entities/bandit/archer.json
 bb3b5a2ed1c23fc6dfb92838b0a855188cc954fc data/crownfall/loot_tables/entities/bandit/brute.json
-e7eaffff77558d25d120006cfb4728874b722776 data/crownfall/loot_tables/entities/bandit/raider.json
-17ca6815e34a47a55499d72524bad74d27577de8 data/crownfall/loot_tables/entities/bandit/rogue.json
+74e4fd42d5734121ef4f56de1b959e952b436754 data/crownfall/loot_tables/entities/bandit/raider.json
+47886be4f55be870e5ab6d05e73d673bc4c50f51 data/crownfall/loot_tables/entities/bandit/rogue.json
 e37ce65f9a96462d368f3ab57619b5c41a6e1ae5 data/crownfall/loot_tables/entities/bandit_lord.json

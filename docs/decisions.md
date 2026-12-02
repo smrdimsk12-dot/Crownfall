@@ -45,3 +45,6 @@ Format: date · decision · why · alternatives rejected. Decisions marked **(de
 | 2026-12-01 | Crownfall sound events **borrow vanilla sounds** in sounds.json until the team records its own | Animation keyframes already name the events | Silent events |
 | 2026-12-01 | Bandit Lord's last line kept: *"Tell the village... I'm sorry. I only wanted them fed."* | marko approved the draft | Rewriting it |
 | 2026-12-01 | **Open (side note):** remove Auto Leveling so the Crownfall engine owns mob levels? marko will decide later; until then the engine stays off while Auto Leveling is installed | Recommended yes after the boss playtest | — |
+| 2026-12-02 | **Curios is now a required dependency** of the crownfall mod; trinket slots come from item tags (`curios:ring/necklace/belt/charm`) and a player slot file | T1 trinkets are Curios items; Curios is already in the pack | Optional integration (more code for no gain) |
+| 2026-12-02 | Longsword and spear use the designer's **3D model in hand and the flat icon in the inventory** (`forge:separate_transforms`) | Spec 4: the length sells the reach | 3D model everywhere |
+| 2026-12-02 | Every player who fought the Bandit Lord gets **the Squire's Spurs and his Keepsake**; trinkets without a world source yet drop from him at 30 % | Spurs are the T1 gate for each player; the Keepsake is the story beat | One shared drop |

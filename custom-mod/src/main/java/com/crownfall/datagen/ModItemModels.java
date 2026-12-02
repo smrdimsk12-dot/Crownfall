@@ -7,6 +7,8 @@ import net.minecraft.resources.ResourceLocation;
 import net.minecraftforge.client.model.generators.ItemModelBuilder;
 import net.minecraftforge.client.model.generators.ItemModelProvider;
 import net.minecraftforge.client.model.generators.ModelFile;
+import net.minecraftforge.client.model.generators.loaders.SeparateTransformsModelBuilder;
+import net.minecraft.world.item.ItemDisplayContext;
 import net.minecraftforge.common.data.ExistingFileHelper;
 import net.minecraftforge.registries.RegistryObject;
 
@@ -21,12 +23,30 @@ public class ModItemModels extends ItemModelProvider {
         for (RegistryObject<?> w : ModItems.squiresSteelWeapons()) {
             if (w == ModItems.SQUIRES_STEEL_SHORTBOW) continue;
             String name = w.getId().getPath();
-            // TODO when the designer's 3D held models land: longsword and spear use <name>_held in hand.
-            withExistingParent(name, mcLoc("item/handheld")).texture("layer0", modLoc("item/" + name));
+            if (w == ModItems.SQUIRES_STEEL_LONGSWORD || w == ModItems.SQUIRES_STEEL_SPEAR) heldModel(name);
+            else withExistingParent(name, mcLoc("item/handheld")).texture("layer0", modLoc("item/" + name));
         }
+        ModItems.t1Trinkets().forEach(i -> basicItem(i.getId()));
+        basicItem(ModItems.SQUIRES_SPURS.getId());
+        basicItem(ModItems.KEEPSAKE_BANDIT_LORD.getId());
         shortbow();
         withExistingParent(ModItems.BANDIT_SPAWN_EGG.getId().getPath(), mcLoc("item/template_spawn_egg"));
         withExistingParent(ModItems.BANDIT_LORD_SPAWN_EGG.getId().getPath(), mcLoc("item/template_spawn_egg"));
+    }
+
+    /** The designer's 3D model in hand (its length sells the reach), the flat icon in the inventory, on the ground and in frames. */
+    private void heldModel(String name) {
+        ModelFile held = new ModelFile.ExistingModelFile(modLoc("item/" + name + "_held"), existingFileHelper);
+        getBuilder(name).customLoader(SeparateTransformsModelBuilder::begin)
+                .base(nested().parent(held))
+                .perspective(ItemDisplayContext.GUI, icon(name))
+                .perspective(ItemDisplayContext.GROUND, icon(name))
+                .perspective(ItemDisplayContext.FIXED, icon(name))
+                .end();
+    }
+
+    private ItemModelBuilder icon(String name) {
+        return nested().parent(new ModelFile.UncheckedModelFile(mcLoc("item/generated"))).texture("layer0", modLoc("item/" + name));
     }
 
     private void shortbow() {

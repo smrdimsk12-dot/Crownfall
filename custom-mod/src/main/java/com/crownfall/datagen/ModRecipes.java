@@ -36,6 +36,13 @@ public class ModRecipes extends RecipeProvider {
                 .pattern(" ST").pattern("I T").pattern(" ST")
                 .define('S', Items.STICK).define('T', Items.STRING).define('I', Items.IRON_INGOT)
                 .unlockedBy("has_iron", has(Items.IRON_INGOT)).save(out);
+
+        ShapedRecipeBuilder.shaped(RecipeCategory.MISC, ModItems.COPPER_BAND.get())
+                .pattern(" C ").pattern("C C").pattern(" C ").define('C', Items.COPPER_INGOT)
+                .unlockedBy("has_copper", has(Items.COPPER_INGOT)).save(out);
+        ShapedRecipeBuilder.shaped(RecipeCategory.MISC, ModItems.SQUIRES_BELT.get())
+                .pattern("LLL").pattern("LI ").define('L', Items.LEATHER).define('I', Items.IRON_INGOT)
+                .unlockedBy("has_leather", has(Items.LEATHER)).save(out);
     }
 
     private static void armor(Consumer<FinishedRecipe> out, ItemLike result, String... pattern) {

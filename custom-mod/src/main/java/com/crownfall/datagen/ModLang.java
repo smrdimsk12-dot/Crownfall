@@ -26,6 +26,30 @@ public class ModLang extends LanguageProvider {
         add(ModItems.SQUIRES_STEEL_DAGGER.get(), "Squire's Steel Dagger");
         add(ModItems.SQUIRES_STEEL_SHORTBOW.get(), "Squire's Steel Shortbow");
         add(ModItems.BANDIT_SPAWN_EGG.get(), "Bandit Spawn Egg");
+
+        add(ModItems.COPPER_BAND.get(), "Copper Band");
+        add("item.crownfall.copper_band.desc", "Dented, a little green inside. Everyone's first ring.");
+        add(ModItems.BANDIT_SIGNET.get(), "Bandit Signet");
+        add("item.crownfall.bandit_signet.desc", "Heavy, flashy and certainly stolen. A red X scratched on the band.");
+        add(ModItems.PILGRIMS_PENDANT.get(), "Pilgrim's Pendant");
+        add("item.crownfall.pilgrims_pendant.desc", "A brass sun on a knotted cord. Mends you slowly when the road is quiet.");
+        add(ModItems.SQUIRES_BELT.get(), "Squire's Belt");
+        add("item.crownfall.squires_belt.desc", "The last hole is stretched. Helps you keep your feet.");
+        add(ModItems.LUCKY_HORSESHOE.get(), "Lucky Horseshoe");
+        add("item.crownfall.lucky_horseshoe.desc", "Open end up, so the luck can't run out.");
+        add(ModItems.WAYWATCHER_LANTERN.get(), "Waywatcher Lantern");
+        add("item.crownfall.waywatcher_lantern.desc", "Use it to light the candle: you see in the dark for a while.");
+        add(ModItems.SQUIRES_SPURS.get(), "Squire's Spurs");
+        add("item.crownfall.squires_spurs.desc", "You've earned your spurs. Ser Aldric will keep his promise.");
+        add(ModItems.KEEPSAKE_BANDIT_LORD.get(), "Wooden Toy Knight");
+        add("item.crownfall.keepsake_bandit_lord.desc", "The Bandit Lord's Keepsake. The paint is worn off the crown.");
+        add("item.crownfall.keepsake_bandit_lord.title", "The Bandit Lord's Keepsake");
+        // Memory text: draft for marko's story team (design-bible.md rule 2).
+        add("item.crownfall.keepsake_bandit_lord.memory.1", "He carved it the winter the Crown stopped sending grain, for a girl who had nothing else to play with.");
+        add("item.crownfall.keepsake_bandit_lord.memory.2", "Her blue tabard was the colour of the knights who never came. He painted it anyway.");
+        add("item.crownfall.keepsake_bandit_lord.memory.3", "She wore the paint off the crown, holding it to sleep. He kept it when the fever took her.");
+        add("item.crownfall.keepsake_bandit_lord.memory.4", "Two letters are cut into the base, too small to read. He never told anyone her name.");
+        add("item.crownfall.read_hint", "Use to remember");
         add(ModItems.BANDIT_LORD_SPAWN_EGG.get(), "Bandit Lord Spawn Egg");
 
         add(ModEntities.BANDIT.get(), "Bandit");

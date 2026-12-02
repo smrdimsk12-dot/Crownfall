@@ -1,4 +1,4 @@
-// 1.20.1	2026-12-01T22:24:35.198334781	Recipes
+// 1.20.1	2026-12-02T11:35:48.327471214	Recipes
 e424b3e8aa932a3ff6283cb613a0ef8395bfff4f data/crownfall/advancements/recipes/combat/squires_steel_arming_sword.json
 ea2bea8f07a00be772e76659ff821ddd5835fe6b data/crownfall/advancements/recipes/combat/squires_steel_boots.json
 d2d8875eca0bdb40d55b7825214972a3ffc31be3 data/crownfall/advancements/recipes/combat/squires_steel_chestplate.json
@@ -9,6 +9,10 @@ c5b16afc34b26a9979a592bc2424f5fe4e0d82cd data/crownfall/advancements/recipes/com
 74ba7406cd42d754f95346b2d77814c7f8436841 data/crownfall/advancements/recipes/combat/squires_steel_mace.json
 684612b9760fbf0330e73962e8938c98bf5a3e08 data/crownfall/advancements/recipes/combat/squires_steel_shortbow.json
 d3a6d9fafde1b6a9f50b0dd8925eac4227251ec1 data/crownfall/advancements/recipes/combat/squires_steel_spear.json
+c4d709b8b2e7d903754179ba00ef6a411dd34d68 data/crownfall/advancements/recipes/misc/copper_band.json
+53d640d850247e6811c3946d182ce2a02e024801 data/crownfall/advancements/recipes/misc/squires_belt.json
+18be8834f476667425d980e37ca8115f26e3f3f5 data/crownfall/recipes/copper_band.json
+8b9b3a968316c757aea0c9632445c9765f918715 data/crownfall/recipes/squires_belt.json
 58f860d26908cff5bbab487060fc7a4bf1b9a350 data/crownfall/recipes/squires_steel_arming_sword.json
 8ebad32f00064c717ce024813516c70d478208a2 data/crownfall/recipes/squires_steel_boots.json
 85ccac6a1804635b0e23b19f72d4fe8bf6f1cfce data/crownfall/recipes/squires_steel_chestplate.json
