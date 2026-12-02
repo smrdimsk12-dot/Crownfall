@@ -86,6 +86,19 @@ Specs for the art team (models, textures, animations). Start with the guide, the
 | [specs/abyssal-armor.md](specs/abyssal-armor.md) | **Asset 77.** Abyssal Iron armor (T6): layered dark plate with teal underlights, 2 layers and 4 icons |
 | [specs/abyssal-weapons.md](specs/abyssal-weapons.md) | **Asset 78.** Abyssal Iron weapons (T6): 3D greatsword and poleaxe with glow, axe, dagger, crossbow, shield |
 | [specs/t6-trinkets.md](specs/t6-trinkets.md) | **Asset 79.** Eight T6 trinkets: four deep, four sky |
+| [specs/witch-queen.md](specs/witch-queen.md) | **Asset 80.** The Witch-Queen, Mother Agnes Fenwick: a giant bog witch boss grown into her mound |
+| [specs/gilded-colossus.md](specs/gilded-colossus.md) | **Asset 81.** The Gilded Colossus: a giant sky statue boss with glowing weak points, plus an Ascended texture |
+| [specs/siege-warlord.md](specs/siege-warlord.md) | **Asset 82.** The Siege Warlord, Captain Varrick: a siege boss with two textures |
+| [specs/void-sovereign.md](specs/void-sovereign.md) | **Asset 83.** The Void Sovereign, Lord Ostrin the Royal Herald: an optional End boss |
+| [specs/hollow-emperor.md](specs/hollow-emperor.md) | **Asset 84.** The Hollow Emperor: the final boss, three phases, plus a small Caedmon model |
+| [specs/elowen.md](specs/elowen.md) | **Asset 85.** Elowen: the princess's spirit for the ending, 6 animations |
+| [specs/crownsteel-armor.md](specs/crownsteel-armor.md) | **Asset 86.** Crownsteel armor (T7): royal purple and gold filigree, 2 layers and 4 icons |
+| [specs/crownsteel-weapons.md](specs/crownsteel-weapons.md) | **Asset 87.** Crownsteel weapons (T7): 3D longsword with gem glow, rapier, mace, spear, bow, shield |
+| [specs/eternium-armor.md](specs/eternium-armor.md) | **Asset 88.** Eternium armor (T8): pale white-gold with prismatic edges, 2 layers, 4 icons, optional Ascended overlay |
+| [specs/eternium-weapons.md](specs/eternium-weapons.md) | **Asset 89.** Eternium weapons (T8): 3D greatsword with glow, sword, glaive, hammer, crossbow, shield |
+| [specs/t7-t8-trinkets.md](specs/t7-t8-trinkets.md) | **Asset 90.** Eight trinkets: four T7 royal, four T8 legendary |
+| [specs/throne-realm-blocks.md](specs/throne-realm-blocks.md) | **Asset 91.** Throne Realm blocks: 16 textures, bruised throne stone, hollow obsidian, eclipse light |
+| [specs/endgame-icons.md](specs/endgame-icons.md) | **Asset 92.** Endgame icons: Ascension cores, Throne Gate pieces and portal, ten title badges |
 | [templates/](templates/) | UV guide images for the armor layers and the shield (real size + labelled large) |
 
 Source files (`.bbmodel`) go in `art/blockbench/`, concept images in `art/concepts/<name>/`. Exported files go in `custom-mod/src/main/resources/assets/crownfall/` as listed in each spec.

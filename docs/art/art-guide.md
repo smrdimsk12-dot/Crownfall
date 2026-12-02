@@ -46,7 +46,7 @@ Rule of thumb: **a T1 thing never uses T5 gold or T7 purple.** If a bandit has a
 
 ### 3.2 Colour ramps (shades of one colour)
 
-Each material is painted with a **ramp of 5 shades**: darkest shadow → shadow → base → light → highlight. New ramps get added here as new specs need them (deer: spec 6; copper, wood and flame: spec 7; Knightsteel, heraldic blue and cursed tarnish: spec 8; goblin: spec 9; holy stone: spec 14; moth: spec 16; Verdant Reach: specs 17–18; Pack 4: specs 20–31; Pack 5: specs 36–49; Pack 6: specs 50–64; Pack 7: specs 65–79).
+Each material is painted with a **ramp of 5 shades**: darkest shadow → shadow → base → light → highlight. New ramps get added here as new specs need them (deer: spec 6; copper, wood and flame: spec 7; Knightsteel, heraldic blue and cursed tarnish: spec 8; goblin: spec 9; holy stone: spec 14; moth: spec 16; Verdant Reach: specs 17–18; Pack 4: specs 20–31; Pack 5: specs 36–49; Pack 6: specs 50–64; Pack 7: specs 65–79; Pack 8: specs 80–92).
 
 | Ramp | 1 darkest | 2 shadow | 3 base | 4 light | 5 highlight |
 |---|---|---|---|---|---|
@@ -109,9 +109,9 @@ Each material is painted with a **ramp of 5 shades**: darkest shadow → shadow 
 | Parchment (UI) | `#7A6440` | `#A88E62` | `#D2BC8E` | `#E8D8B0` | `#F6EDD2` |
 | Deep iron = Abyssal iron (T6) | `#14161E` | `#1E222C` | `#2A2E3A` | `#3E4454` | `#586072` |
 | Crypt teal (T6, glow) | `#14504A` | `#1E7A6E` | `#2EA894` | `#3FE0C5` | `#9AF2E2` |
-| Royal purple (T7, temporary) | `#2A1440` | `#40205E` | `#5A2E8A` | `#7A4AAE` | `#A07ACC` |
-| Crown gold (T7, temporary) | `#7A5A14` | `#A8801E` | `#D2A632` | `#F2C94C` | `#FAE49A` |
-| White-gold (T8, temporary) | `#A8987A` | `#C8B894` | `#E2D4B2` | `#F5EBD0` | `#FCF8EC` |
+| Royal purple (T7) | `#2A1440` | `#40205E` | `#5A2E8A` | `#7A4AAE` | `#A07ACC` |
+| Crown gold (T7) | `#7A5A14` | `#A8801E` | `#D2A632` | `#F2C94C` | `#FAE49A` |
+| White-gold (T8) | `#A8987A` | `#C8B894` | `#E2D4B2` | `#F5EBD0` | `#FCF8EC` |
 | Hollow steel (black-violet) | `#16141C` | `#24202E` | `#363044` | `#4C445E` | `#6A6080` |
 | Emperor purple (faded) | `#2A1630` | `#40224A` | `#583266` | `#744686` | `#9464A6` |
 | Dull gold | `#5A4A22` | `#7A6630` | `#9A8442` | `#B8A05A` | `#D2BC7C` |
@@ -147,6 +147,11 @@ Each material is painted with a **ramp of 5 shades**: darkest shadow → shadow 
 | Sky marble | `#7A8CA2` | `#9EAEC2` | `#C2CEDC` | `#DEE6EE` | `#F2F6FA` |
 | Cloudstone | `#5C6676` | `#7A8494` | `#98A2B0` | `#B6BEC9` | `#D2D8E0` |
 | Abyssal cloth (dark teal) | `#0E2026` | `#163038` | `#20444E` | `#2E5C66` | `#427882` |
+| Eclipse gold (glow) | `#8A4A10` | `#C07018` | `#E8A028` | `#FFC848` | `#FFE8A8` |
+| Elowen's hair (light chestnut) | `#7A5438` | `#9A6E4C` | `#BA8C64` | `#D4AA80` | `#EAC8A2` |
+| Throne stone (bruised) | `#3A3040` | `#56485C` | `#76687A` | `#988A98` | `#BCB0B8` |
+| Throne gold (darkened) | `#4A3418` | `#6E4E22` | `#94702E` | `#B89040` | `#D8B260` |
+| Prism (T8: 5 colours used in order, not shades) | `#F2B8C6` | `#F6D2A8` | `#BFEAD0` | `#B8DCF4` | `#D6C4F2` |
 
 Use all three skin ramps across the bandit textures so the bandits are a mixed crowd.
 
