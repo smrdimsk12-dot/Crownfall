@@ -69,6 +69,7 @@ Done:
 
 Tested:
 - `./gradlew build` OK. **GameTests 25 of 25 pass.** New: base HP and scaling exemption, phase change at 50 % with invulnerability, a freshly raised shield parries (no damage, he staggers), a shield facing away or no shield doesn't, his guard blocks the front but not the back and earns a shield bash, ×1.5 damage while staggered, the loot always has the Seal and Keepsake, the placeholder crossing builds.
+- **Full pack boot** (latest Phase 2 branch, 341 server jars) with alpha.3: **PASS**, Done in 233 s, 0 unallowed errors, none from `crownfall`.
 - **Not tested by humans:** the fight itself, the client side (model, animations, texture swap, particles).
 
 Decisions needed:
