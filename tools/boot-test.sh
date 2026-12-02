@@ -128,6 +128,9 @@ done
 BOOT_SECONDS=$(( $(date +%s) - START ))
 [ "$RESULT" = timeout ] && ! kill -0 $SERVER_PID 2>/dev/null && RESULT=exited
 log "boot result: $RESULT after ${BOOT_SECONDS}s"
+# HOLD=<seconds> keeps a booted server running a little longer (to test
+# scheduled startup scripts) before it is stopped.
+if [ "$RESULT" = done ] && [ -n "${HOLD:-}" ]; then log "holding ${HOLD}s"; sleep "$HOLD"; fi
 if kill -0 $SERVER_PID 2>/dev/null; then
   echo stop >&4
   for _ in $(seq 60); do kill -0 $SERVER_PID 2>/dev/null || break; sleep 1; done

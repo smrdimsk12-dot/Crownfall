@@ -1,0 +1,2 @@
+##[general]
+B:show_customization_overlay = 'false';

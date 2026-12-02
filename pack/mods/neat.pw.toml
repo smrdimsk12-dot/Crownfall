@@ -1,13 +1,14 @@
 name = "Neat"
-filename = "Neat-1.20.1-41-FORGE.jar"
+filename = "Neat-1.20.1-37-FORGE.jar"
 side = "client"
+pin = true
 
 [download]
 hash-format = "sha1"
-hash = "32fe1c807ac0c6aed8045260934f1ba6dc491361"
+hash = "506e7ce26c9d944cc90e0c6295ddf1e9ccfe48d5"
 mode = "metadata:curseforge"
 
 [update]
 [update.curseforge]
-file-id = 5838485
+file-id = 5728641
 project-id = 238372
