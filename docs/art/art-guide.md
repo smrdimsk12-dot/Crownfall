@@ -46,7 +46,7 @@ Rule of thumb: **a T1 thing never uses T5 gold or T7 purple.** If a bandit has a
 
 ### 3.2 Colour ramps (shades of one colour)
 
-Each material is painted with a **ramp of 5 shades**: darkest shadow → shadow → base → light → highlight. New ramps get added here as new specs need them (deer: spec 6; copper, wood and flame: spec 7; Knightsteel, heraldic blue and cursed tarnish: spec 8; goblin: spec 9; holy stone: spec 14; moth: spec 16; Verdant Reach: specs 17–18; Pack 4: specs 20–31).
+Each material is painted with a **ramp of 5 shades**: darkest shadow → shadow → base → light → highlight. New ramps get added here as new specs need them (deer: spec 6; copper, wood and flame: spec 7; Knightsteel, heraldic blue and cursed tarnish: spec 8; goblin: spec 9; holy stone: spec 14; moth: spec 16; Verdant Reach: specs 17–18; Pack 4: specs 20–31; Pack 5: specs 36–49).
 
 | Ramp | 1 darkest | 2 shadow | 3 base | 4 light | 5 highlight |
 |---|---|---|---|---|---|
@@ -103,6 +103,25 @@ Each material is painted with a **ramp of 5 shades**: darkest shadow → shadow 
 | End violet | `#2A1838` | `#44285A` | `#643C80` | `#8A5AA6` | `#B286CC` |
 | Elven marble | `#7A867C` | `#A0AC9E` | `#C4CEBE` | `#DEE5D6` | `#F0F4EA` |
 | Heartwood (the wood inside ancientwood) | `#5A3E1E` | `#7E5A2C` | `#A27A3E` | `#C29A56` | `#DCBC78` |
+| Dawn sky (top to horizon) | `#2E3466` | `#5A4E86` | `#A0688A` | `#E89A78` | `#FAD49A` |
+| Distant blue (far hills, haze) | `#4A5A7E` | `#62749A` | `#8094B4` | `#A2B4CE` | `#C8D4E4` |
+| Frame wood (UI, dark walnut) | `#2A1A10` | `#44301E` | `#5E442C` | `#7A5C3C` | `#987852` |
+| Parchment (UI) | `#7A6440` | `#A88E62` | `#D2BC8E` | `#E8D8B0` | `#F6EDD2` |
+| Deep iron (T6, temporary) | `#14161E` | `#1E222C` | `#2A2E3A` | `#3E4454` | `#586072` |
+| Crypt teal (T6, glow) | `#14504A` | `#1E7A6E` | `#2EA894` | `#3FE0C5` | `#9AF2E2` |
+| Royal purple (T7, temporary) | `#2A1440` | `#40205E` | `#5A2E8A` | `#7A4AAE` | `#A07ACC` |
+| Crown gold (T7, temporary) | `#7A5A14` | `#A8801E` | `#D2A632` | `#F2C94C` | `#FAE49A` |
+| White-gold (T8, temporary) | `#A8987A` | `#C8B894` | `#E2D4B2` | `#F5EBD0` | `#FCF8EC` |
+| Hollow steel (black-violet) | `#16141C` | `#24202E` | `#363044` | `#4C445E` | `#6A6080` |
+| Emperor purple (faded) | `#2A1630` | `#40224A` | `#583266` | `#744686` | `#9464A6` |
+| Dull gold | `#5A4A22` | `#7A6630` | `#9A8442` | `#B8A05A` | `#D2BC7C` |
+| Dwarven bronze | `#4A2E14` | `#6E4620` | `#96642E` | `#BC8840` | `#DCB064` |
+| Basalt | `#1E1C1E` | `#2E2B2E` | `#403C40` | `#565156` | `#6E686C` |
+| Ember (glow and lava) | `#7A2A08` | `#B4440E` | `#E8661A` | `#FF7A1A` | `#FFC070` |
+| Dwarf skin (Brannoc) | `#6A4430` | `#8E5E42` | `#B47E5A` | `#D29E78` | `#E8C09C` |
+| Salamander belly | `#8A4A22` | `#B46A34` | `#D88C4C` | `#ECAE70` | `#F8D29C` |
+| Slag glass | `#14121A` | `#22202C` | `#34303E` | `#4C4658` | `#7A6E86` |
+| Emberforged steel (T4) | `#1A1918` | `#2A2827` | `#3C3A3A` | `#575352` | `#78726E` |
 
 Use all three skin ramps across the bandit textures so the bandits are a mixed crowd.
 

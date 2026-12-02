@@ -41,6 +41,21 @@ Specs for the art team (models, textures, animations). Start with the guide, the
 | [specs/verdant-flora.md](specs/verdant-flora.md) | **Asset 32.** 11 Verdant Reach plant textures: leaves, sapling, starbloom, glowcaps, willow vines, silverfern |
 | [specs/heartwood-glade.md](specs/heartwood-glade.md) | **Asset 33 (builders).** The Heartwood Glade: 3 pieces, the Thornmother's arena rules, stand-in blocks |
 | [specs/goblin-warrens.md](specs/goblin-warrens.md) | **Asset 34 (builders).** The Goblin Warrens: 14 random-dungeon pieces, doorway rules, the Big Heap arena |
+| [specs/logo.md](specs/logo.md) | **Asset 35.** The Crownfall logo (cracked five-shard crown + hand-drawn wordmark) and the pack icon |
+| [specs/main-menu.md](specs/main-menu.md) | **Asset 36.** FancyMenu title screen: pixel-art castle at sunrise (layered), buttons in 3 states, 6 icons, mock-up |
+| [specs/loading-screen.md](specs/loading-screen.md) | **Asset 37.** Loading screen (Drippy Loading Screen): a parchment map of the realm, progress bar textures |
+| [specs/gui-resource-pack.md](specs/gui-resource-pack.md) | **Asset 38.** Medieval GUI resource pack: widgets, options background, inventory, chest, crafting table, furnaces |
+| [specs/quest-hud-icons.md](specs/quest-hud-icons.md) | **Asset 39.** Quest book icons (9 tier badges, 6 realm seals, 8 chapter icons) and HUD pieces (boss bar, ability slot, level badge) |
+| [specs/hollow-host.md](specs/hollow-host.md) | **Asset 40.** T6+ Hollow Knight and Hollow Squire: one `hollow_soldier` model, glow textures, 9 animations |
+| [specs/hollow-cultist.md](specs/hollow-cultist.md) | **Asset 41.** Hollow Cultist casters: acolyte and priest, masks, 8 animations |
+| [specs/forgefather.md](specs/forgefather.md) | **Asset 42.** T4 story boss, second Pentarch: forge golem with Brannoc inside, overheat phase, death scene; Emberforge ramps |
+| [specs/great-forge.md](specs/great-forge.md) | **Asset 43 (builders).** The Great Forge: 3 pieces, lava-channel arena rules (glazed terracotta markers), Brannoc's workshop |
+| [specs/dwarven-automaton.md](specs/dwarven-automaton.md) | **Asset 44.** T4 mob: clockwork dwarven guard, warden and bolter, mechanical animations |
+| [specs/ember-salamander.md](specs/ember-salamander.md) | **Asset 45.** T4 lava creature: segmented salamander (never dragon-like), swim, spit, wall climb |
+| [specs/emberforge-blocks.md](specs/emberforge-blocks.md) | **Asset 46.** 16 Emberforge block textures: basalt, dwarven bronze, ember ore (+ glow layer), slag |
+| [specs/emberforged-armor.md](specs/emberforged-armor.md) | **Asset 47.** T4 Emberforged Steel armor set (vanilla armor layers + 4 icons) |
+| [specs/emberforged-weapons.md](specs/emberforged-weapons.md) | **Asset 48.** T4 weapons: 5 icons, 6 crossbow frames, dwarven shield, 3D warhammer and Forgefather's Hammer |
+| [specs/t3-t4-trinkets.md](specs/t3-t4-trinkets.md) | **Asset 49.** Six elven T3 and six dwarven T4 trinkets: 12 icons |
 | [templates/](templates/) | UV guide images for the armor layers and the shield (real size + labelled large) |
 
 Source files (`.bbmodel`) go in `art/blockbench/`, concept images in `art/concepts/<name>/`. Exported files go in `custom-mod/src/main/resources/assets/crownfall/` as listed in each spec.
