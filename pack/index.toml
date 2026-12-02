@@ -69,10 +69,6 @@ file = "defaultconfigs/champions-server.toml"
 hash = "5d064d34c7b1261af91665a0d6904fb87fbfc57efb6c1c46186b1cc7801cc513"
 
 [[files]]
-file = "defaultconfigs/pmmo-client.toml"
-hash = "0bc05072746936a5e5585175e213d24c957089ece713aa4bb38e8d7faeb00940"
-
-[[files]]
 file = "kubejs/data/aether/leveling_settings/dimensions/the_aether.json"
 hash = "2d594dabfb0fd7c7fde6c7fa3568436084d91668d3859e28d6e9cdf61f6cde77"
 
