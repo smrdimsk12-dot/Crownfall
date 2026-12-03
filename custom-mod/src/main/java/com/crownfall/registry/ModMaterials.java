@@ -84,6 +84,11 @@ public final class ModMaterials {
     public static final ArmorMaterial SUNFORGED_ARMOR = armor("sunforged", new int[]{4, 9, 7, 4}, 40, 18, 3.5f, 0.1f,
             SoundEvents.ARMOR_EQUIP_GOLD, () -> Ingredient.of(com.crownfall.registry.ModItems.SUNFORGED_INGOT.get()));
 
+    /** T6 Abyssal iron (abyssal-armor.md): heavy lamellar from the deep, the toughest plate before the endgame. */
+    public static final Tier ABYSSAL_TIER = tier(2800, 10.0f, 6.0f, 4, 12, () -> Ingredient.of(com.crownfall.registry.ModItems.ABYSSAL_INGOT.get()));
+    public static final ArmorMaterial ABYSSAL_ARMOR = armor("abyssal", new int[]{4, 9, 8, 4}, 44, 12, 4.0f, 0.15f,
+            SoundEvents.ARMOR_EQUIP_NETHERITE, () -> Ingredient.of(com.crownfall.registry.ModItems.ABYSSAL_INGOT.get()));
+
     public static Tier tier(int uses, float speed, float damageBonus, int level, int enchantability, java.util.function.Supplier<Ingredient> repair) {
         return new Tier() {
             @Override public int getUses() { return uses; }

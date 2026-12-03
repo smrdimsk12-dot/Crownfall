@@ -290,6 +290,41 @@ public final class ModItems {
     public static final RegistryObject<TrinketItem> ROPE_KNOT_BELT = ITEMS.register("rope_knot_belt", () -> new TrinketItem(
             new Item.Properties(), "item.crownfall.rope_knot_belt.desc"));
 
+    // ---- T6 Abyssal iron (abyssal-armor.md, abyssal-weapons.md) ----
+    /** Placeholder icon until the designer's spec-93 icons arrive. */
+    public static final RegistryObject<Item> ABYSSAL_INGOT = ITEMS.register("abyssal_ingot", () -> new Item(new Item.Properties().fireResistant()));
+    public static final RegistryObject<ArmorItem> ABYSSAL_HELMET = armor("abyssal_helmet", ModMaterials.ABYSSAL_ARMOR, ArmorItem.Type.HELMET);
+    public static final RegistryObject<ArmorItem> ABYSSAL_CHESTPLATE = armor("abyssal_chestplate", ModMaterials.ABYSSAL_ARMOR, ArmorItem.Type.CHESTPLATE);
+    public static final RegistryObject<ArmorItem> ABYSSAL_LEGGINGS = armor("abyssal_leggings", ModMaterials.ABYSSAL_ARMOR, ArmorItem.Type.LEGGINGS);
+    public static final RegistryObject<ArmorItem> ABYSSAL_BOOTS = armor("abyssal_boots", ModMaterials.ABYSSAL_ARMOR, ArmorItem.Type.BOOTS);
+    /** 15 damage, 1.0 speed (claymore, two hands). */
+    public static final RegistryObject<SwordItem> ABYSSAL_GREATSWORD = sword("abyssal_greatsword", ModMaterials.ABYSSAL_TIER, 8, -3.0f);
+    /** 16 damage, 0.8 speed (halberd). */
+    public static final RegistryObject<SwordItem> ABYSSAL_POLEAXE = sword("abyssal_poleaxe", ModMaterials.ABYSSAL_TIER, 9, -3.2f);
+    /** 13 damage, 1.0 speed (one-handed axe). */
+    public static final RegistryObject<net.minecraft.world.item.AxeItem> ABYSSAL_WARAXE = ITEMS.register("abyssal_waraxe",
+            () -> new net.minecraft.world.item.AxeItem(ModMaterials.ABYSSAL_TIER, 6, -3.0f, new Item.Properties()));
+    /** 9 damage, 2.4 speed (dagger). */
+    public static final RegistryObject<SwordItem> ABYSSAL_DAGGER = sword("abyssal_dagger", ModMaterials.ABYSSAL_TIER, 2, -1.6f);
+    public static final RegistryObject<CrossbowItem> ABYSSAL_CROSSBOW = ITEMS.register("abyssal_crossbow",
+            () -> new CrossbowItem(new Item.Properties().durability(950)));
+    public static final RegistryObject<CrownfallShieldItem> ABYSSAL_SHIELD = ITEMS.register("abyssal_shield",
+            () -> new CrownfallShieldItem(new Item.Properties().durability(800), "abyssal_shield",
+                    () -> Ingredient.of(ABYSSAL_INGOT.get())));
+
+    // ---- T6 trinkets, Necropolis half (t6-trinkets.md); the Shattered Sky four come with that batch ----
+    public static final RegistryObject<TrinketItem> ABYSSAL_SIGNET = ITEMS.register("abyssal_signet", () -> new TrinketItem(
+            new Item.Properties(), "item.crownfall.abyssal_signet.desc",
+            new TrinketItem.Bonus(() -> Attributes.ARMOR, 2.0, AttributeModifier.Operation.ADDITION),
+            new TrinketItem.Bonus(() -> Attributes.KNOCKBACK_RESISTANCE, 0.1, AttributeModifier.Operation.ADDITION)));
+    /** Effects in TrinketEffects (onUndeadTarget, onAttackUndead, houndTagTick). */
+    public static final RegistryObject<TrinketItem> KINGS_GRAVE_COIN = ITEMS.register("kings_grave_coin", () -> new TrinketItem(
+            new Item.Properties(), "item.crownfall.kings_grave_coin.desc"));
+    public static final RegistryObject<BehaviourTrinketItem> HOUND_TAG = ITEMS.register("hound_tag", () -> new BehaviourTrinketItem(
+            new Item.Properties(), "item.crownfall.hound_tag.desc", TrinketEffects::houndTagTick, TrinketEffects::none));
+    public static final RegistryObject<BehaviourTrinketItem> CRYPT_LANTERN_CHARM = ITEMS.register("crypt_lantern_charm", () -> new BehaviourTrinketItem(
+            new Item.Properties(), "item.crownfall.crypt_lantern_charm.desc", TrinketEffects::lanternTick, TrinketEffects::lanternUnequip));
+
     public static final RegistryObject<net.minecraft.world.item.MobBucketItem> LANTERN_FISH_BUCKET = ITEMS.register("lantern_fish_bucket",
             () -> new net.minecraft.world.item.MobBucketItem(ModEntities.LANTERN_FISH, () -> net.minecraft.world.level.material.Fluids.WATER,
                     () -> net.minecraft.sounds.SoundEvents.BUCKET_EMPTY_FISH, new Item.Properties().stacksTo(1)));
@@ -397,6 +432,18 @@ public final class ModItems {
 
     public static List<RegistryObject<? extends Item>> emberforgedWeapons() {
         return List.of(EMBERFORGED_LONGSWORD, EMBERFORGED_WARHAMMER, EMBERFORGED_GREATAXE, EMBERFORGED_MACE);
+    }
+
+    public static List<RegistryObject<? extends Item>> abyssalArmor() {
+        return List.of(ABYSSAL_HELMET, ABYSSAL_CHESTPLATE, ABYSSAL_LEGGINGS, ABYSSAL_BOOTS);
+    }
+
+    public static List<RegistryObject<? extends Item>> abyssalWeapons() {
+        return List.of(ABYSSAL_GREATSWORD, ABYSSAL_POLEAXE, ABYSSAL_WARAXE, ABYSSAL_DAGGER);
+    }
+
+    public static List<RegistryObject<? extends Item>> t6Trinkets() {
+        return List.of(ABYSSAL_SIGNET, KINGS_GRAVE_COIN, HOUND_TAG, CRYPT_LANTERN_CHARM);
     }
 
     public static List<RegistryObject<? extends Item>> sunforgedArmor() {

@@ -46,6 +46,23 @@
     "crownfall:coral_stone_bricks",
     "crownfall:coral_stone_brick_stairs",
     "crownfall:coral_stone_brick_slab",
-    "crownfall:polished_coral_stone"
+    "crownfall:polished_coral_stone",
+    "crownfall:bone_brick",
+    "crownfall:bone_brick_stairs",
+    "crownfall:bone_brick_slab",
+    "crownfall:bone_brick_wall",
+    "crownfall:cracked_bone_brick",
+    "crownfall:chiseled_bone_brick",
+    "crownfall:bone_brick_pillar",
+    "crownfall:polished_bone_brick",
+    "crownfall:tomb_slate",
+    "crownfall:tomb_slate_tiles",
+    "crownfall:tomb_slate_tile_stairs",
+    "crownfall:tomb_slate_tile_slab",
+    "crownfall:polished_tomb_slate",
+    "crownfall:chiseled_tomb_slate",
+    "crownfall:gilded_tomb_slate",
+    "crownfall:crypt_light",
+    "crownfall:crypt_lantern_block"
   ]
 }

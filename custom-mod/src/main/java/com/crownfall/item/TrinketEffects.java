@@ -70,6 +70,11 @@ public final class TrinketEffects {
     public static final float ROPE_BELT_KNOCKBACK = 0.5f;
     /** Lightbringer: undead take this multiplier and burn. Whisper: hits from behind take this multiplier. */
     public static final float LIGHTBRINGER_UNDEAD = 1.5f;
+    /** King's Grave Coin: the undead leave you be until you strike one; then they remember you for this long. */
+    public static final int GRAVE_COIN_GRUDGE_TICKS = 600;
+    /** Hound Tag: night vision while the light where you stand is below this. */
+    public static final int HOUND_TAG_DARK = 5;
+    private static final String GRAVE_COIN_GRUDGE = "crownfall_grave_coin_grudge";
     public static final float WHISPER_BACKSTAB = 1.5f;
 
     private static final UUID TWILIGHT_MODIFIER = UUID.fromString("0f2d6a8e-3b1c-4e7a-9d5f-7a1b2c3d4e5f");
@@ -362,6 +367,36 @@ public final class TrinketEffects {
             net.minecraft.world.phys.Vec3 facing = net.minecraft.world.phys.Vec3.directionFromRotation(0, target.getYRot());
             net.minecraft.world.phys.Vec3 to = p.position().subtract(target.position()).multiply(1, 0, 1);
             if (to.lengthSqr() > 1.0E-4 && to.normalize().dot(facing) < -0.3) event.setAmount(event.getAmount() * WHISPER_BACKSTAB);
+        }
+    }
+
+    // ---------------------------------------------------------------- T6
+
+    /** King's Grave Coin: an undead mob won't pick you as a target unless you've hit an undead lately. */
+    @SubscribeEvent
+    public void onUndeadTarget(net.minecraftforge.event.entity.living.LivingChangeTargetEvent event) {
+        if (!(event.getNewTarget() instanceof Player p) || p.level().isClientSide) return;
+        if (event.getEntity().getMobType() != net.minecraft.world.entity.MobType.UNDEAD || !Trinkets.wears(p, ModItems.KINGS_GRAVE_COIN.get())) return;
+        if (event.getEntity().getType().is(com.crownfall.scaling.MobLevels.SCALING_EXEMPT)) return; // bosses are never fooled
+        long grudge = p.getPersistentData().getLong(GRAVE_COIN_GRUDGE);
+        if (p.level().getGameTime() >= grudge) event.setCanceled(true);
+    }
+
+    /** Striking an undead breaks the coin's peace for a while. */
+    @SubscribeEvent
+    public void onAttackUndead(LivingHurtEvent event) {
+        if (!(event.getSource().getEntity() instanceof Player p) || p.level().isClientSide) return;
+        if (event.getEntity().getMobType() == net.minecraft.world.entity.MobType.UNDEAD) {
+            p.getPersistentData().putLong(GRAVE_COIN_GRUDGE, p.level().getGameTime() + GRAVE_COIN_GRUDGE_TICKS);
+        }
+    }
+
+    /** Hound Tag tick: night vision while you stand in the dark. */
+    public static void houndTagTick(SlotContext slot, ItemStack stack) {
+        LivingEntity e = slot.entity();
+        if (e.level().isClientSide || e.tickCount % 20 != 0) return;
+        if (e.level().getMaxLocalRawBrightness(e.blockPosition()) < HOUND_TAG_DARK) {
+            e.addEffect(new MobEffectInstance(net.minecraft.world.effect.MobEffects.NIGHT_VISION, 260, 0, true, false));
         }
     }
 }

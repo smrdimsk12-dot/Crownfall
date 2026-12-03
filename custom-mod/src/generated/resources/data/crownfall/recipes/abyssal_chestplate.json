@@ -1,0 +1,27 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "equipment",
+  "ingredients": [
+    {
+      "item": "crownfall:sunforged_chestplate"
+    },
+    {
+      "item": "crownfall:abyssal_ingot"
+    },
+    {
+      "item": "crownfall:abyssal_ingot"
+    },
+    {
+      "item": "crownfall:abyssal_ingot"
+    },
+    {
+      "item": "crownfall:abyssal_ingot"
+    },
+    {
+      "item": "crownfall:abyssal_ingot"
+    }
+  ],
+  "result": {
+    "item": "crownfall:abyssal_chestplate"
+  }
+}

@@ -1,0 +1,7 @@
+{
+  "parent": "minecraft:block/template_hanging_lantern",
+  "render_type": "minecraft:cutout",
+  "textures": {
+    "lantern": "crownfall:block/crypt_lantern_block"
+  }
+}

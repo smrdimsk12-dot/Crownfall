@@ -45,6 +45,7 @@ public class ModRecipes extends RecipeProvider {
         verdant(out);
         emberforge(out);
         sunken(out);
+        necropolis(out);
         wildwood(out, ModItems.WILDWOOD_HELMET.get(), ModItems.KNIGHTSTEEL_HELMET.get(), 2, 2);
         wildwood(out, ModItems.WILDWOOD_CHESTPLATE.get(), ModItems.KNIGHTSTEEL_CHESTPLATE.get(), 3, 3);
         wildwood(out, ModItems.WILDWOOD_LEGGINGS.get(), ModItems.KNIGHTSTEEL_LEGGINGS.get(), 3, 2);
@@ -211,6 +212,70 @@ public class ModRecipes extends RecipeProvider {
                 .define('C', Items.COPPER_INGOT).define('E', ModItems.RAW_EMBER_ORE.get()).unlockedBy("has_raw_ember_ore", has(ModItems.RAW_EMBER_ORE.get())).save(out);
         ShapedRecipeBuilder.shaped(RecipeCategory.MISC, ModItems.SMITHS_APRON_BELT.get()).pattern("LLL").pattern("LIL").pattern(" L ")
                 .define('L', Items.LEATHER).define('I', ingot).unlockedBy("has_ingot", has(ingot)).save(out);
+    }
+
+    /**
+     * T6: Abyssal ingots are iron, a Sunforged ingot and an echo shard from the Deep Dark (stand-in until the
+     * Necropolis has its own ore). Abyssal gear re-forges the T5 (or T4) piece. Necropolis blocks have stand-in
+     * recipes from vanilla deep materials until the Necropolis exists.
+     */
+    private void necropolis(Consumer<FinishedRecipe> out) {
+        Item ingot = ModItems.ABYSSAL_INGOT.get();
+        ShapelessRecipeBuilder.shapeless(RecipeCategory.MISC, ingot).requires(Items.IRON_INGOT, 4).requires(ModItems.SUNFORGED_INGOT.get()).requires(Items.ECHO_SHARD)
+                .unlockedBy("has_echo_shard", has(Items.ECHO_SHARD)).save(out);
+        upgrade(out, ModItems.ABYSSAL_HELMET.get(), ModItems.SUNFORGED_HELMET.get(), ingot, 3);
+        upgrade(out, ModItems.ABYSSAL_CHESTPLATE.get(), ModItems.SUNFORGED_CHESTPLATE.get(), ingot, 5);
+        upgrade(out, ModItems.ABYSSAL_LEGGINGS.get(), ModItems.SUNFORGED_LEGGINGS.get(), ingot, 4);
+        upgrade(out, ModItems.ABYSSAL_BOOTS.get(), ModItems.SUNFORGED_BOOTS.get(), ingot, 2);
+        upgrade(out, ModItems.ABYSSAL_GREATSWORD.get(), ModItems.SUNFORGED_LONGSWORD.get(), ingot, 3);
+        upgrade(out, ModItems.ABYSSAL_POLEAXE.get(), ModItems.SUNFORGED_SPEAR.get(), ingot, 3);
+        upgrade(out, ModItems.ABYSSAL_WARAXE.get(), ModItems.EMBERFORGED_GREATAXE.get(), ingot, 2);
+        upgrade(out, ModItems.ABYSSAL_DAGGER.get(), ModItems.SUNFORGED_SABRE.get(), ingot, 1);
+        upgrade(out, ModItems.ABYSSAL_CROSSBOW.get(), ModItems.EMBERFORGED_CROSSBOW.get(), ingot, 2);
+        upgrade(out, ModItems.ABYSSAL_SHIELD.get(), ModItems.SUNFORGED_SHIELD.get(), ingot, 3);
+        Item crypt = com.crownfall.registry.NecropolisBlocks.CRYPT_LIGHT.get().asItem();
+        ShapedRecipeBuilder.shaped(RecipeCategory.MISC, ModItems.ABYSSAL_SIGNET.get()).pattern(" C ").pattern("I I").pattern(" I ")
+                .define('C', crypt).define('I', ingot).unlockedBy("has_abyssal_ingot", has(ingot)).save(out);
+
+        var N = new Object() {
+            Item bone = com.crownfall.registry.NecropolisBlocks.BONE_BRICK.get().asItem();
+            Item slate = com.crownfall.registry.NecropolisBlocks.TOMB_SLATE.get().asItem();
+            Item tiles = com.crownfall.registry.NecropolisBlocks.TOMB_SLATE_TILES.get().asItem();
+        };
+        ShapelessRecipeBuilder.shapeless(RecipeCategory.BUILDING_BLOCKS, N.bone, 4).requires(Items.CALCITE, 2).requires(Items.SMOOTH_SANDSTONE, 2)
+                .unlockedBy("has_calcite", has(Items.CALCITE)).save(out);
+        stairs(out, com.crownfall.registry.NecropolisBlocks.BONE_BRICK_STAIRS.get(), N.bone);
+        slab(out, RecipeCategory.BUILDING_BLOCKS, com.crownfall.registry.NecropolisBlocks.BONE_BRICK_SLAB.get(), N.bone);
+        wall(out, RecipeCategory.DECORATIONS, com.crownfall.registry.NecropolisBlocks.BONE_BRICK_WALL.get(), N.bone);
+        chiseled(out, RecipeCategory.BUILDING_BLOCKS, com.crownfall.registry.NecropolisBlocks.CHISELED_BONE_BRICK.get(),
+                com.crownfall.registry.NecropolisBlocks.BONE_BRICK_SLAB.get());
+        polished(out, RecipeCategory.BUILDING_BLOCKS, com.crownfall.registry.NecropolisBlocks.POLISHED_BONE_BRICK.get(), N.bone);
+        ShapedRecipeBuilder.shaped(RecipeCategory.BUILDING_BLOCKS, com.crownfall.registry.NecropolisBlocks.BONE_BRICK_PILLAR.get(), 2).pattern("B").pattern("B")
+                .define('B', N.bone).unlockedBy("has_bone_brick", has(N.bone)).save(out);
+        net.minecraft.data.recipes.SimpleCookingRecipeBuilder.smelting(net.minecraft.world.item.crafting.Ingredient.of(N.bone), RecipeCategory.BUILDING_BLOCKS,
+                com.crownfall.registry.NecropolisBlocks.CRACKED_BONE_BRICK.get(), 0.1f, 200).unlockedBy("has_bone_brick", has(N.bone)).save(out);
+        ShapelessRecipeBuilder.shapeless(RecipeCategory.BUILDING_BLOCKS, N.slate, 4).requires(Items.COBBLED_DEEPSLATE, 3).requires(Items.LAPIS_LAZULI)
+                .unlockedBy("has_cobbled_deepslate", has(Items.COBBLED_DEEPSLATE)).save(out);
+        polished(out, RecipeCategory.BUILDING_BLOCKS, N.tiles, N.slate);
+        stairs(out, com.crownfall.registry.NecropolisBlocks.TOMB_SLATE_TILE_STAIRS.get(), N.tiles);
+        slab(out, RecipeCategory.BUILDING_BLOCKS, com.crownfall.registry.NecropolisBlocks.TOMB_SLATE_TILE_SLAB.get(), N.tiles);
+        ShapedRecipeBuilder.shaped(RecipeCategory.BUILDING_BLOCKS, com.crownfall.registry.NecropolisBlocks.POLISHED_TOMB_SLATE.get(), 4).pattern("SS").pattern("SS")
+                .define('S', N.tiles).unlockedBy("has_tomb_slate_tiles", has(N.tiles)).save(out);
+        chiseled(out, RecipeCategory.BUILDING_BLOCKS, com.crownfall.registry.NecropolisBlocks.CHISELED_TOMB_SLATE.get(),
+                com.crownfall.registry.NecropolisBlocks.TOMB_SLATE_TILE_SLAB.get());
+        ShapelessRecipeBuilder.shapeless(RecipeCategory.BUILDING_BLOCKS, com.crownfall.registry.NecropolisBlocks.GILDED_TOMB_SLATE.get())
+                .requires(com.crownfall.registry.NecropolisBlocks.POLISHED_TOMB_SLATE.get()).requires(Items.GOLD_NUGGET, 2)
+                .unlockedBy("has_tomb_slate", has(N.slate)).save(out);
+        ShapedRecipeBuilder.shaped(RecipeCategory.BUILDING_BLOCKS, crypt, 2).pattern("SPS").pattern("PEP").pattern("SPS")
+                .define('S', N.slate).define('P', Items.PRISMARINE_CRYSTALS).define('E', Items.ECHO_SHARD)
+                .unlockedBy("has_echo_shard", has(Items.ECHO_SHARD)).save(out);
+        ShapedRecipeBuilder.shaped(RecipeCategory.DECORATIONS, com.crownfall.registry.NecropolisBlocks.CRYPT_LANTERN.get()).pattern("NNN").pattern("NCN").pattern("NNN")
+                .define('N', Items.IRON_NUGGET).define('C', crypt).unlockedBy("has_crypt_light", has(crypt)).save(out);
+        ShapelessRecipeBuilder.shapeless(RecipeCategory.DECORATIONS, com.crownfall.registry.NecropolisBlocks.GRAVE_MOSS.get(), 3)
+                .requires(Items.MOSS_CARPET, 3).requires(Items.GLOW_INK_SAC).unlockedBy("has_moss", has(Items.MOSS_CARPET)).save(out);
+        ShapelessRecipeBuilder.shapeless(RecipeCategory.MISC, ModItems.CRYPT_LANTERN_CHARM.get())
+                .requires(com.crownfall.registry.NecropolisBlocks.CRYPT_LANTERN.get()).requires(Items.CHAIN).requires(ingot)
+                .unlockedBy("has_crypt_lantern", has(com.crownfall.registry.NecropolisBlocks.CRYPT_LANTERN.get())).save(out);
     }
 
     /**

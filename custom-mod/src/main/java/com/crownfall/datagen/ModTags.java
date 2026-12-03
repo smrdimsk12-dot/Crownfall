@@ -72,6 +72,11 @@ public final class ModTags {
             tag(BlockTags.WALLS).add(EmberforgeBlocks.BASALT_BRICK_WALL.get());
             tag(BlockTags.DOORS).add(EmberforgeBlocks.BRONZE_DOOR.get());
             com.crownfall.registry.SunkenBlocks.pickaxe().forEach(b -> tag(BlockTags.MINEABLE_WITH_PICKAXE).add(b.get()));
+            com.crownfall.registry.NecropolisBlocks.pickaxe().forEach(b -> tag(BlockTags.MINEABLE_WITH_PICKAXE).add(b.get()));
+            tag(BlockTags.STAIRS).add(com.crownfall.registry.NecropolisBlocks.BONE_BRICK_STAIRS.get(), com.crownfall.registry.NecropolisBlocks.TOMB_SLATE_TILE_STAIRS.get());
+            tag(BlockTags.SLABS).add(com.crownfall.registry.NecropolisBlocks.BONE_BRICK_SLAB.get(), com.crownfall.registry.NecropolisBlocks.TOMB_SLATE_TILE_SLAB.get());
+            tag(BlockTags.WALLS).add(com.crownfall.registry.NecropolisBlocks.BONE_BRICK_WALL.get());
+            tag(BlockTags.SMALL_FLOWERS).add(com.crownfall.registry.NecropolisBlocks.GRAVE_BLOOM.get());
             tag(BlockTags.STAIRS).add(com.crownfall.registry.SunkenBlocks.DROWNED_MARBLE_BRICK_STAIRS.get(), com.crownfall.registry.SunkenBlocks.CORAL_STONE_BRICK_STAIRS.get());
             tag(BlockTags.SLABS).add(com.crownfall.registry.SunkenBlocks.DROWNED_MARBLE_BRICK_SLAB.get(), com.crownfall.registry.SunkenBlocks.CORAL_STONE_BRICK_SLAB.get());
             tag(BlockTags.WALLS).add(com.crownfall.registry.SunkenBlocks.DROWNED_MARBLE_BRICK_WALL.get());
@@ -176,6 +181,15 @@ public final class ModTags {
             tag(curios("necklace")).add(com.crownfall.registry.ModItems.PALADINS_VOW.get(), com.crownfall.registry.ModItems.PEARL_OF_BREATH.get());
             tag(curios("charm")).add(com.crownfall.registry.ModItems.SUNLIT_CENSER.get(), com.crownfall.registry.ModItems.SKYGLASS_FEATHER.get(), com.crownfall.registry.ModItems.ADMIRALS_COMPASS.get());
             tag(curios("belt")).add(com.crownfall.registry.ModItems.ROPE_KNOT_BELT.get());
+            tag(curios("ring")).add(com.crownfall.registry.ModItems.ABYSSAL_SIGNET.get());
+            tag(curios("necklace")).add(com.crownfall.registry.ModItems.KINGS_GRAVE_COIN.get());
+            tag(curios("charm")).add(com.crownfall.registry.ModItems.HOUND_TAG.get(), com.crownfall.registry.ModItems.CRYPT_LANTERN_CHARM.get());
+            tag(net.minecraftforge.common.Tags.Items.TOOLS_SHIELDS).add(com.crownfall.registry.ModItems.ABYSSAL_SHIELD.get());
+            tag(net.minecraftforge.common.Tags.Items.TOOLS_CROSSBOWS).add(com.crownfall.registry.ModItems.ABYSSAL_CROSSBOW.get());
+            tag(net.minecraft.tags.ItemTags.AXES).add(com.crownfall.registry.ModItems.ABYSSAL_WARAXE.get());
+            tag(net.minecraft.tags.ItemTags.SWORDS).add(com.crownfall.registry.ModItems.ABYSSAL_GREATSWORD.get(), com.crownfall.registry.ModItems.ABYSSAL_POLEAXE.get(), com.crownfall.registry.ModItems.ABYSSAL_DAGGER.get());
+            tag(net.minecraftforge.common.Tags.Items.INGOTS).add(com.crownfall.registry.ModItems.ABYSSAL_INGOT.get());
+            tag(net.minecraft.tags.ItemTags.TRIMMABLE_ARMOR).add(com.crownfall.registry.ModItems.ABYSSAL_HELMET.get(), com.crownfall.registry.ModItems.ABYSSAL_CHESTPLATE.get(), com.crownfall.registry.ModItems.ABYSSAL_LEGGINGS.get(), com.crownfall.registry.ModItems.ABYSSAL_BOOTS.get());
             tag(net.minecraftforge.common.Tags.Items.TOOLS_BOWS).add(com.crownfall.registry.ModItems.SUNFORGED_BOW.get());
             tag(net.minecraftforge.common.Tags.Items.TOOLS_SHIELDS).add(com.crownfall.registry.ModItems.SUNFORGED_SHIELD.get());
             tag(net.minecraft.tags.ItemTags.SWORDS).add(com.crownfall.registry.ModItems.SUNFORGED_LONGSWORD.get(), com.crownfall.registry.ModItems.SUNFORGED_SPEAR.get(), com.crownfall.registry.ModItems.SUNFORGED_MACE.get(), com.crownfall.registry.ModItems.SUNFORGED_SABRE.get(),

@@ -1,0 +1,13 @@
+{
+  "variants": {
+    "type=bottom": {
+      "model": "crownfall:block/tomb_slate_tile_slab"
+    },
+    "type=double": {
+      "model": "crownfall:block/tomb_slate_tiles"
+    },
+    "type=top": {
+      "model": "crownfall:block/tomb_slate_tile_slab_top"
+    }
+  }
+}

@@ -73,6 +73,7 @@ public final class ModBlocks {
         VerdantBlocks.init();
         EmberforgeBlocks.init();
         SunkenBlocks.init();
+        NecropolisBlocks.init();
     }
 
     private ModBlocks() {}

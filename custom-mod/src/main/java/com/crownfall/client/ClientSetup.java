@@ -53,14 +53,15 @@ public final class ClientSetup {
             ItemProperties.register(bow, ResourceLocation.withDefaultNamespace("pulling"), (stack, level, entity, seed) ->
                     entity != null && entity.isUsingItem() && entity.getUseItem() == stack ? 1.0f : 0.0f);
             }
-            for (var shield : List.of(ModItems.KNIGHTSTEEL_SHIELD, ModItems.EMBERFORGED_SHIELD, ModItems.SUNFORGED_SHIELD)) {
+            for (var shield : List.of(ModItems.KNIGHTSTEEL_SHIELD, ModItems.EMBERFORGED_SHIELD, ModItems.SUNFORGED_SHIELD, ModItems.ABYSSAL_SHIELD)) {
                 ItemProperties.register(shield.get(), ResourceLocation.withDefaultNamespace("blocking"), (stack, level, entity, seed) ->
                         entity != null && entity.isUsingItem() && entity.getUseItem() == stack ? 1.0f : 0.0f);
             }
-            for (var crossbow : List.of(ModItems.KNIGHTSTEEL_CROSSBOW, ModItems.EMBERFORGED_CROSSBOW)) crossbowProperties(crossbow.get());
+            for (var crossbow : List.of(ModItems.KNIGHTSTEEL_CROSSBOW, ModItems.EMBERFORGED_CROSSBOW, ModItems.ABYSSAL_CROSSBOW)) crossbowProperties(crossbow.get());
             // The designer's prop models have see-through pixels.
             net.minecraft.client.renderer.ItemBlockRenderTypes.setRenderLayer(com.crownfall.registry.EmberforgeBlocks.BRONZE_GRILLE.get(), net.minecraft.client.renderer.RenderType.cutout());
             net.minecraft.client.renderer.ItemBlockRenderTypes.setRenderLayer(com.crownfall.registry.EmberforgeBlocks.BRONZE_DOOR.get(), net.minecraft.client.renderer.RenderType.cutout());
+            net.minecraft.client.renderer.ItemBlockRenderTypes.setRenderLayer(com.crownfall.registry.NecropolisBlocks.CRYPT_LANTERN.get(), net.minecraft.client.renderer.RenderType.cutout());
             for (var prop : List.of(ModBlocks.SUN_SHRINE, ModBlocks.CANDELABRUM, ModBlocks.RELIQUARY, ModBlocks.KNIGHT_EFFIGY,
                     ModBlocks.GREAT_BELL_CRACKED)) {
                 net.minecraft.client.renderer.ItemBlockRenderTypes.setRenderLayer(prop.get(), net.minecraft.client.renderer.RenderType.cutout());

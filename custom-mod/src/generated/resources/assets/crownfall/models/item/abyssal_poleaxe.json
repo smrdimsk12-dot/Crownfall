@@ -1,0 +1,26 @@
+{
+  "base": {
+    "parent": "crownfall:item/abyssal_poleaxe_held"
+  },
+  "loader": "forge:separate_transforms",
+  "perspectives": {
+    "fixed": {
+      "parent": "minecraft:item/generated",
+      "textures": {
+        "layer0": "crownfall:item/abyssal_poleaxe"
+      }
+    },
+    "ground": {
+      "parent": "minecraft:item/generated",
+      "textures": {
+        "layer0": "crownfall:item/abyssal_poleaxe"
+      }
+    },
+    "gui": {
+      "parent": "minecraft:item/generated",
+      "textures": {
+        "layer0": "crownfall:item/abyssal_poleaxe"
+      }
+    }
+  }
+}

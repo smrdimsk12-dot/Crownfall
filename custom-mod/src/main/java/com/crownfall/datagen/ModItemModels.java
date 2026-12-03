@@ -83,6 +83,16 @@ public class ModItemModels extends ItemModelProvider {
         basicItem(ModItems.SHARD_OF_WATER.getId());
         basicItem(ModItems.KEEPSAKE_SHIP_DRAWING.getId());
         ModItems.t5Trinkets().forEach(i -> basicItem(i.getId()));
+        // Placeholder icon (copied from the vanilla netherite ingot) until the designer's spec-93 icon arrives.
+        withExistingParent("abyssal_ingot", mcLoc("item/generated")).texture("layer0", mcLoc("item/netherite_ingot"));
+        ModItems.abyssalArmor().forEach(i -> basicItem(i.getId()));
+        heldModel(ModItems.ABYSSAL_GREATSWORD.getId().getPath());
+        heldModel(ModItems.ABYSSAL_POLEAXE.getId().getPath());
+        withExistingParent("abyssal_waraxe", mcLoc("item/handheld")).texture("layer0", modLoc("item/abyssal_waraxe"));
+        withExistingParent("abyssal_dagger", mcLoc("item/handheld")).texture("layer0", modLoc("item/abyssal_dagger"));
+        crossbow(ModItems.ABYSSAL_CROSSBOW.getId().getPath());
+        shield(ModItems.ABYSSAL_SHIELD.getId().getPath(), "block/deepslate_tiles");
+        ModItems.t6Trinkets().forEach(i -> basicItem(i.getId()));
         withExistingParent(ModItems.BANDIT_SPAWN_EGG.getId().getPath(), mcLoc("item/template_spawn_egg"));
         withExistingParent(ModItems.BANDIT_LORD_SPAWN_EGG.getId().getPath(), mcLoc("item/template_spawn_egg"));
         withExistingParent(ModItems.FALLEN_PALADIN_SPAWN_EGG.getId().getPath(), mcLoc("item/template_spawn_egg"));

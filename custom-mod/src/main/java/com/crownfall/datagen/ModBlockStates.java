@@ -2,6 +2,7 @@ package com.crownfall.datagen;
 
 import com.crownfall.registry.EmberforgeBlocks;
 import com.crownfall.registry.SunkenBlocks;
+import com.crownfall.registry.NecropolisBlocks;
 
 import com.crownfall.Crownfall;
 import com.crownfall.block.EffigyBlock;
@@ -55,6 +56,44 @@ public class ModBlockStates extends BlockStateProvider {
         verdant();
         emberforge();
         sunken();
+        necropolis();
+    }
+
+    private void necropolis() {
+        cube(NecropolisBlocks.BONE_BRICK.get(), "bone_brick");
+        stairsBlock(NecropolisBlocks.BONE_BRICK_STAIRS.get(), tex("bone_brick"));
+        simpleBlockItem(NecropolisBlocks.BONE_BRICK_STAIRS.get(), models().getExistingFile(modLoc("block/bone_brick_stairs")));
+        slabBlock(NecropolisBlocks.BONE_BRICK_SLAB.get(), modLoc("block/bone_brick"), tex("bone_brick"));
+        simpleBlockItem(NecropolisBlocks.BONE_BRICK_SLAB.get(), models().getExistingFile(modLoc("block/bone_brick_slab")));
+        wallBlock(NecropolisBlocks.BONE_BRICK_WALL.get(), tex("bone_brick"));
+        itemModels().wallInventory("bone_brick_wall", tex("bone_brick"));
+        cube(NecropolisBlocks.CRACKED_BONE_BRICK.get(), "cracked_bone_brick");
+        cube(NecropolisBlocks.CHISELED_BONE_BRICK.get(), "chiseled_bone_brick");
+        axisBlock(NecropolisBlocks.BONE_BRICK_PILLAR.get(), tex("bone_brick_pillar"), tex("bone_brick_pillar_top"));
+        simpleBlockItem(NecropolisBlocks.BONE_BRICK_PILLAR.get(), models().getExistingFile(modLoc("block/bone_brick_pillar")));
+        cube(NecropolisBlocks.POLISHED_BONE_BRICK.get(), "polished_bone_brick");
+        cube(NecropolisBlocks.TOMB_SLATE.get(), "tomb_slate");
+        cube(NecropolisBlocks.TOMB_SLATE_TILES.get(), "tomb_slate_tiles");
+        stairsBlock(NecropolisBlocks.TOMB_SLATE_TILE_STAIRS.get(), tex("tomb_slate_tiles"));
+        simpleBlockItem(NecropolisBlocks.TOMB_SLATE_TILE_STAIRS.get(), models().getExistingFile(modLoc("block/tomb_slate_tile_stairs")));
+        slabBlock(NecropolisBlocks.TOMB_SLATE_TILE_SLAB.get(), modLoc("block/tomb_slate_tiles"), tex("tomb_slate_tiles"));
+        simpleBlockItem(NecropolisBlocks.TOMB_SLATE_TILE_SLAB.get(), models().getExistingFile(modLoc("block/tomb_slate_tile_slab")));
+        cube(NecropolisBlocks.POLISHED_TOMB_SLATE.get(), "polished_tomb_slate");
+        cube(NecropolisBlocks.CHISELED_TOMB_SLATE.get(), "chiseled_tomb_slate");
+        cube(NecropolisBlocks.GILDED_TOMB_SLATE.get(), "gilded_tomb_slate");
+        cube(NecropolisBlocks.CRYPT_LIGHT.get(), "crypt_light");
+        ModelFile standing = models().withExistingParent("crypt_lantern_block", mcLoc("block/template_lantern"))
+                .texture("lantern", tex("crypt_lantern_block")).renderType("cutout");
+        ModelFile hanging = models().withExistingParent("crypt_lantern_block_hanging", mcLoc("block/template_hanging_lantern"))
+                .texture("lantern", tex("crypt_lantern_block")).renderType("cutout");
+        getVariantBuilder(NecropolisBlocks.CRYPT_LANTERN.get()).forAllStatesExcept(s -> ConfiguredModel.builder()
+                .modelFile(s.getValue(net.minecraft.world.level.block.LanternBlock.HANGING) ? hanging : standing).build(),
+                net.minecraft.world.level.block.LanternBlock.WATERLOGGED);
+        itemModels().withExistingParent("crypt_lantern_block", mcLoc("item/generated")).texture("layer0", tex("crypt_lantern_block"));
+        ModelFile moss = models().carpet("grave_moss", tex("grave_moss"));
+        simpleBlock(NecropolisBlocks.GRAVE_MOSS.get(), moss);
+        simpleBlockItem(NecropolisBlocks.GRAVE_MOSS.get(), moss);
+        cross(NecropolisBlocks.GRAVE_BLOOM.get(), "grave_bloom");
     }
 
     private void sunken() {

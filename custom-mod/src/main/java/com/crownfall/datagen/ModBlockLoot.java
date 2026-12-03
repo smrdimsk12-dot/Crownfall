@@ -35,6 +35,9 @@ public class ModBlockLoot extends BlockLootSubProvider {
         add(EmberforgeBlocks.BRONZE_DOOR.get(), this::createDoorTable);
         add(EmberforgeBlocks.EMBER_ORE.get(), b -> createOreDrop(b, ModItems.RAW_EMBER_ORE.get()));
         com.crownfall.registry.SunkenBlocks.dropSelf().forEach(b -> dropSelf(b.get()));
+        com.crownfall.registry.NecropolisBlocks.dropSelf().forEach(b -> dropSelf(b.get()));
+        add(com.crownfall.registry.NecropolisBlocks.BONE_BRICK_SLAB.get(), this::createSlabItemTable);
+        add(com.crownfall.registry.NecropolisBlocks.TOMB_SLATE_TILE_SLAB.get(), this::createSlabItemTable);
         add(com.crownfall.registry.SunkenBlocks.DROWNED_MARBLE_BRICK_SLAB.get(), this::createSlabItemTable);
         add(com.crownfall.registry.SunkenBlocks.CORAL_STONE_BRICK_SLAB.get(), this::createSlabItemTable);
         dropWhenSilkTouch(com.crownfall.registry.SunkenBlocks.SEA_GLASS.get());

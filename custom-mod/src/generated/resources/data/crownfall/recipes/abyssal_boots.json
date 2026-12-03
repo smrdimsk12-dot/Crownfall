@@ -1,0 +1,18 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "equipment",
+  "ingredients": [
+    {
+      "item": "crownfall:sunforged_boots"
+    },
+    {
+      "item": "crownfall:abyssal_ingot"
+    },
+    {
+      "item": "crownfall:abyssal_ingot"
+    }
+  ],
+  "result": {
+    "item": "crownfall:abyssal_boots"
+  }
+}
