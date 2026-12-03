@@ -1,0 +1,22 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "key": {
+    "C": {
+      "item": "crownfall:glowcap_moss"
+    },
+    "R": {
+      "item": "crownfall:ancientwood_log"
+    }
+  },
+  "pattern": [
+    "RRR",
+    "RCR",
+    "RRR"
+  ],
+  "result": {
+    "count": 2,
+    "item": "crownfall:verdant_portal_frame"
+  },
+  "show_notification": true
+}

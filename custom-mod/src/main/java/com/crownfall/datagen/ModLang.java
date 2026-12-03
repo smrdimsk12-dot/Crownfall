@@ -14,6 +14,7 @@ public class ModLang extends LanguageProvider {
     @Override
     protected void addTranslations() {
         add("itemGroup.crownfall", "Crownfall");
+        dimensions();
 
         add(ModItems.SQUIRES_STEEL_HELMET.get(), "Squire's Steel Helmet");
         add(ModItems.SQUIRES_STEEL_CHESTPLATE.get(), "Squire's Steel Chestplate");
@@ -642,5 +643,34 @@ public class ModLang extends LanguageProvider {
         add("subtitles.crownfall.entity.fallen_paladin.armor_step", "Plate armor clanks");
         add("subtitles.crownfall.entity.fallen_paladin.curse_flare", "The curse flares");
         add("subtitles.crownfall.entity.fallen_paladin.visor", "Visor lifts");
+    }
+
+    private void dimensions() {
+        for (var b : com.crownfall.registry.SkyBlocks.dropSelf()) add(b.get(), title(b.getId().getPath()));
+        for (var b : java.util.List.of(com.crownfall.registry.SkyBlocks.STORM_GLASS, com.crownfall.registry.SkyBlocks.STORM_GLASS_PANE,
+                com.crownfall.registry.SkyBlocks.SKYGLASS_ORE)) add(b.get(), title(b.getId().getPath()));
+        for (var b : com.crownfall.registry.ThroneBlocks.dropSelf()) add(b.get(), title(b.getId().getPath()));
+        for (var b : com.crownfall.registry.MaterialBlocks.dropSelf()) add(b.get(), title(b.getId().getPath()));
+        add(com.crownfall.registry.MaterialBlocks.SEA_GLASS_ORE.get(), "Sea-Glass Ore");
+        add(com.crownfall.registry.MaterialBlocks.ABYSSAL_IRON_ORE.get(), "Abyssal Iron Ore");
+        for (var t : com.crownfall.registry.PortalBlocks.all()) {
+            add(t.frame.get(), title(net.minecraftforge.registries.ForgeRegistries.BLOCKS.getKey(t.frame.get()).getPath()));
+            add(t.portal.get(), title(net.minecraftforge.registries.ForgeRegistries.BLOCKS.getKey(t.portal.get()).getPath()));
+        }
+        for (var i : com.crownfall.registry.MaterialItems.flat()) add(i.get(), title(i.getId().getPath()));
+        add("item.crownfall.heart_of_the_end.desc", "Taken from the dragon's egg. It beats once for every kingdom the Crown ruled. It opens the Throne Gate.");
+        add("message.crownfall.portal.mark", "The frame is marked for: %s");
+        add("message.crownfall.portal.incomplete", "The gate stays dark. It wants the Heart of the End and all five Shards about you.");
+        add("message.crownfall.portal.no_opening", "The frame is not closed. It needs an empty opening at least 2 wide and 3 tall.");
+        add("message.crownfall.portal.missing", "The way beyond is not there.");
+    }
+
+    private static String title(String id) {
+        StringBuilder sb = new StringBuilder();
+        for (String w : id.split("_")) {
+            if (sb.length() > 0) sb.append(' ');
+            sb.append(Character.toUpperCase(w.charAt(0))).append(w.substring(1));
+        }
+        return sb.toString();
     }
 }

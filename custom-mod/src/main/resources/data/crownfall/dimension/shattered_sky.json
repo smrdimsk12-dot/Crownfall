@@ -1,0 +1,132 @@
+{
+  "type": "crownfall:shattered_sky",
+  "generator": {
+    "type": "minecraft:noise",
+    "settings": "crownfall:shattered_sky",
+    "biome_source": {
+      "type": "minecraft:multi_noise",
+      "biomes": [
+        {
+          "biome": "crownfall:stormbreak_reach",
+          "parameters": {
+            "temperature": [
+              -2,
+              -0.2
+            ],
+            "humidity": [
+              -2,
+              2
+            ],
+            "continentalness": [
+              -2,
+              2
+            ],
+            "erosion": [
+              -2,
+              2
+            ],
+            "depth": [
+              -2,
+              2
+            ],
+            "weirdness": [
+              -2,
+              2
+            ],
+            "offset": 0.0
+          }
+        },
+        {
+          "biome": "crownfall:skyglass_crags",
+          "parameters": {
+            "temperature": [
+              0.2,
+              2
+            ],
+            "humidity": [
+              -2,
+              0.1
+            ],
+            "continentalness": [
+              -2,
+              2
+            ],
+            "erosion": [
+              -2,
+              2
+            ],
+            "depth": [
+              -2,
+              2
+            ],
+            "weirdness": [
+              -2,
+              2
+            ],
+            "offset": 0.0
+          }
+        },
+        {
+          "biome": "crownfall:marble_gardens",
+          "parameters": {
+            "temperature": [
+              0.2,
+              2
+            ],
+            "humidity": [
+              0.1,
+              2
+            ],
+            "continentalness": [
+              -2,
+              2
+            ],
+            "erosion": [
+              -2,
+              2
+            ],
+            "depth": [
+              -2,
+              2
+            ],
+            "weirdness": [
+              -2,
+              2
+            ],
+            "offset": 0.0
+          }
+        },
+        {
+          "biome": "crownfall:windswept_isles",
+          "parameters": {
+            "temperature": [
+              -0.2,
+              0.2
+            ],
+            "humidity": [
+              -2,
+              2
+            ],
+            "continentalness": [
+              -2,
+              2
+            ],
+            "erosion": [
+              -2,
+              2
+            ],
+            "depth": [
+              -2,
+              2
+            ],
+            "weirdness": [
+              -2,
+              2
+            ],
+            "offset": 0.0
+          }
+        }
+      ]
+    }
+  }
+}

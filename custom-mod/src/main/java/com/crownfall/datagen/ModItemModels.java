@@ -54,6 +54,7 @@ public class ModItemModels extends ItemModelProvider {
         basicItem(ModItems.SHARD_OF_WOOD.getId());
         basicItem(ModItems.KEEPSAKE_CARVED_BIRD.getId());
         ModItems.t3Trinkets().forEach(i -> basicItem(i.getId()));
+        com.crownfall.registry.MaterialItems.flat().forEach(i -> basicItem(i.getId()));
         basicItem(ModItems.RAW_EMBER_ORE.getId());
         basicItem(ModItems.EMBERFORGED_INGOT.getId());
         ModItems.emberforgedArmor().forEach(i -> basicItem(i.getId()));

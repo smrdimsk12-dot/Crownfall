@@ -20,7 +20,7 @@ global.CROWNFALL_DIM_GATES = {
   'undergarden:undergarden': 'crownfall:gate_5',
   'crownfall:hollow_necropolis': 'crownfall:gate_5',
   'minecraft:the_end': 'crownfall:gate_6',
-  'crownfall:shattered_sky': 'crownfall:gate_6',
+  'crownfall:shattered_sky': 'crownfall:gate_5',
   'crownfall:throne_realm': 'crownfall:gate_7'
 }
 

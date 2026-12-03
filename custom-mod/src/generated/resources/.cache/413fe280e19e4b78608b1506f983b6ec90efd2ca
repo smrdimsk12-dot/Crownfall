@@ -1,4 +1,4 @@
-// 1.20.1	2026-12-03T14:23:00.118799966	Item Models: crownfall
+// 1.20.1	2026-12-03T18:11:50.616249771	Item Models: crownfall
 9b52fd1e86d5960cb7a6346f340cd2db0dc93ca5 assets/crownfall/models/item/abyssal_boots.json
 16ce60e0aa2aad91429dc68274a780ae383e5134 assets/crownfall/models/item/abyssal_chestplate.json
 ac94f7afbad688a07f752a7d31f7612a82c9aead assets/crownfall/models/item/abyssal_crossbow.json
@@ -29,6 +29,7 @@ d4c71baced0fe2e0a79a6f9000d832846e9d14ae assets/crownfall/models/item/beard_clas
 7affb54ad7b889a05627afa6b53cb8f2cbb5eac2 assets/crownfall/models/item/cogwork_charm.json
 07d54804f30814d659f9eb7619f4fa21fde261e2 assets/crownfall/models/item/copper_band.json
 63ec6c618a3a23eab4cab9c52d7d3250de9b516e assets/crownfall/models/item/coral_knight_spawn_egg.json
+adea05bbc0ce0ed7a487158dbb11dde9d60841d4 assets/crownfall/models/item/crownsteel_ingot.json
 0665353c3d0a1f0487136ecf019e97bb5461d1ca assets/crownfall/models/item/crypt_lantern_charm.json
 63ec6c618a3a23eab4cab9c52d7d3250de9b516e assets/crownfall/models/item/crypt_lantern_spawn_egg.json
 63ec6c618a3a23eab4cab9c52d7d3250de9b516e assets/crownfall/models/item/cursed_templar_spawn_egg.json
@@ -55,6 +56,8 @@ ba85ca9ee3a3b2714504f01f9f442569c05bbc4e assets/crownfall/models/item/emberforge
 fa1b447b653b7396996311d09203b02c82640c26 assets/crownfall/models/item/emberforged_shield.json
 581f50edcdbeb666ff842ad2036301a4d31fd5c9 assets/crownfall/models/item/emberforged_shield_blocking.json
 eb799b8534f6632719568f65fdf1a6d42d18d744 assets/crownfall/models/item/emberforged_warhammer.json
+5eb1094e3e90a36b972d48c171d91b66eb338b38 assets/crownfall/models/item/eternium_dust.json
+f0f4c466ff0b6b2720e5d8a224b06a61edc600ed assets/crownfall/models/item/eternium_ingot.json
 63ec6c618a3a23eab4cab9c52d7d3250de9b516e assets/crownfall/models/item/fallen_paladin_spawn_egg.json
 63ec6c618a3a23eab4cab9c52d7d3250de9b516e assets/crownfall/models/item/forest_deer_spawn_egg.json
 63ec6c618a3a23eab4cab9c52d7d3250de9b516e assets/crownfall/models/item/forgefather_spawn_egg.json
@@ -67,6 +70,8 @@ c29855ae5684d92051f20ce59877b604b3ab773b assets/crownfall/models/item/glowcap_la
 63ec6c618a3a23eab4cab9c52d7d3250de9b516e assets/crownfall/models/item/grey_stag_spawn_egg.json
 72bbc97f5205afbc1b87fac52b88805b5b3a8241 assets/crownfall/models/item/halcyon_signet.json
 db6a3b476872e97ec336a3691a4b65f2683d339e assets/crownfall/models/item/harpy_bell.json
+6bcca8a13864850ee724cdc30995730c64470c9b assets/crownfall/models/item/heart_of_the_end.json
+b8d23264933748d4188598f48b0cc2114d2e378f assets/crownfall/models/item/heartwood_plank_bundle.json
 8fcec7c97dc97128b182a6a0005b19885e436890 assets/crownfall/models/item/heartwood_seed.json
 63ec6c618a3a23eab4cab9c52d7d3250de9b516e assets/crownfall/models/item/hollow_cultist_spawn_egg.json
 63ec6c618a3a23eab4cab9c52d7d3250de9b516e assets/crownfall/models/item/hollow_king_spawn_egg.json
@@ -93,6 +98,7 @@ f538dc39cf9c4d6852bf96c2675e295ab0e39def assets/crownfall/models/item/knightstee
 9efdc07bd1fa6861eedb12eb658a1581cce7e61f assets/crownfall/models/item/knightsteel_crossbow_pulling_1.json
 a69aef8063c2cefef594bc6293cecc94e05ac4a4 assets/crownfall/models/item/knightsteel_crossbow_pulling_2.json
 ac03edf7ae3c143b1311d55f65b29e35badf7b51 assets/crownfall/models/item/knightsteel_helmet.json
+9753ddf2a9cbdda2f72fa774bb3c66f4d6872cd7 assets/crownfall/models/item/knightsteel_ingot.json
 50aa154254c3f858bb7d00fffffceed30fea5a03 assets/crownfall/models/item/knightsteel_leggings.json
 9db783b360ef902abeafb65704f9ce31c496a2cd assets/crownfall/models/item/knightsteel_longsword.json
 e1f05598455da79889da2c456616aee1b2269b3b assets/crownfall/models/item/knightsteel_mace.json
@@ -112,6 +118,7 @@ f2699b96f182987b30e49b7b80879a84d0add093 assets/crownfall/models/item/pearl_of_b
 58189a4a00dbe23c1348cced9341186ecf27d4c8 assets/crownfall/models/item/pilgrims_pendant.json
 de0d2055326c4a44343fdd1784c5c63d29744e5b assets/crownfall/models/item/prayer_beads.json
 2c6300a3e7b6303f7739ac798569cedc44e9a185 assets/crownfall/models/item/rangers_quiver_belt.json
+ea17a7399b2c505e5c6d66478aaf0002886a1fc9 assets/crownfall/models/item/raw_abyssal_iron.json
 1047dc177ef1f20037454ad5e7630366674d3246 assets/crownfall/models/item/raw_ember_ore.json
 63ec6c618a3a23eab4cab9c52d7d3250de9b516e assets/crownfall/models/item/river_otter_spawn_egg.json
 6aade969cea086129f3c114a17e83dea9e7dc176 assets/crownfall/models/item/rope_knot_belt.json
@@ -132,6 +139,7 @@ d4eba8a886a518b01265108640d335b05268fffb assets/crownfall/models/item/squires_st
 38168b6f88b887eb80256e7932a351f487df8a07 assets/crownfall/models/item/squires_steel_chestplate.json
 8ee4a240fd0c4de3ba53f648b444464f7a0a6f7b assets/crownfall/models/item/squires_steel_dagger.json
 fd258cabacae6c8f23e308e51ec8a224a1d66036 assets/crownfall/models/item/squires_steel_helmet.json
+ee2abdc31d257dc058e9108deb9d09bb3d34f7a4 assets/crownfall/models/item/squires_steel_ingot.json
 d451bb568fe69e1d1322dc13fb54e0c0f0c834ef assets/crownfall/models/item/squires_steel_leggings.json
 14b62c32cba3bd9a85b6490cd3c05cfe3856b3f2 assets/crownfall/models/item/squires_steel_longsword.json
 a34152b84f0277b4cffbe253831a5ed81a8a6d7b assets/crownfall/models/item/squires_steel_mace.json
@@ -168,6 +176,7 @@ e5aa10cad259c8b7619aa9996de39bf72747ac17 assets/crownfall/models/item/thornmothe
 48100c176b10718fe0db602bcf0bc422c8eeeee9 assets/crownfall/models/item/tidebreaker.json
 63ec6c618a3a23eab4cab9c52d7d3250de9b516e assets/crownfall/models/item/treant_spawn_egg.json
 9c5121f64fe3795f22801e5a017f1f7d012b517f assets/crownfall/models/item/twilight_band.json
+2c6f38565344c120e7a081169488e50a831ec5ce assets/crownfall/models/item/twilight_silver_ingot.json
 6ce999b867aa94f44a286c48ff6abdfdf11d14e9 assets/crownfall/models/item/vigil_ring.json
 ea4f00c3055dde463cbbc9e170b846ba83b80f56 assets/crownfall/models/item/waywatcher_lantern.json
 9ad356c33f853d4ab864636731da74828c37b782 assets/crownfall/models/item/whale_song_shell.json

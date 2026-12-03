@@ -1,0 +1,10 @@
+{
+  "variants": {
+    "axis=x": {
+      "model": "crownfall:block/shattered_sky_portal_ns"
+    },
+    "axis=z": {
+      "model": "crownfall:block/shattered_sky_portal_ew"
+    }
+  }
+}

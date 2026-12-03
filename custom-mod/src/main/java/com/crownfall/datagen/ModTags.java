@@ -46,6 +46,19 @@ public final class ModTags {
     public static final TagKey<Biome> SHATTERED_SKY_STANDIN_BIOMES = TagKey.create(Registries.BIOME, ResourceLocation.fromNamespaceAndPath(Crownfall.MOD_ID, "shattered_sky_standin_biomes"));
     public static final TagKey<Biome> BANDIT_SPAWN_BIOMES = TagKey.create(Registries.BIOME, ResourceLocation.fromNamespaceAndPath(Crownfall.MOD_ID, "bandit_spawn_biomes"));
 
+    public static final TagKey<Biome> EMBERFORGE_MOB_SPAWN_BIOMES = biomeTag("emberforge_mob_spawn_biomes");
+    public static final TagKey<Biome> SUNKEN_MOB_SPAWN_BIOMES = biomeTag("sunken_mob_spawn_biomes");
+    public static final TagKey<Biome> NECROPOLIS_MOB_SPAWN_BIOMES = biomeTag("necropolis_mob_spawn_biomes");
+    /** Another helper's sky mobs read this. */
+
+    private static TagKey<Biome> biomeTag(String name) {
+        return TagKey.create(Registries.BIOME, ResourceLocation.fromNamespaceAndPath(Crownfall.MOD_ID, name));
+    }
+
+    private static ResourceLocation rl(String name) {
+        return ResourceLocation.fromNamespaceAndPath(Crownfall.MOD_ID, name);
+    }
+
     public static class Entities extends EntityTypeTagsProvider {
         public Entities(PackOutput out, CompletableFuture<HolderLookup.Provider> lookup, ExistingFileHelper files) {
             super(out, lookup, Crownfall.MOD_ID, files);
@@ -90,6 +103,24 @@ public final class ModTags {
             tag(BlockTags.WALLS).add(com.crownfall.registry.SunkenBlocks.DROWNED_MARBLE_BRICK_WALL.get());
             tag(net.minecraftforge.common.Tags.Blocks.GLASS_PANES).add(com.crownfall.registry.SunkenBlocks.SEA_GLASS_PANE.get());
             tag(BlockTags.MINEABLE_WITH_AXE).add(com.crownfall.registry.SunkenBlocks.BARNACLE_CRUST.get());
+            com.crownfall.registry.SkyBlocks.pickaxe().forEach(b -> tag(BlockTags.MINEABLE_WITH_PICKAXE).add(b.get()));
+            com.crownfall.registry.ThroneBlocks.pickaxe().forEach(b -> tag(BlockTags.MINEABLE_WITH_PICKAXE).add(b.get()));
+            com.crownfall.registry.MaterialBlocks.pickaxe().forEach(b -> tag(BlockTags.MINEABLE_WITH_PICKAXE).add(b.get()));
+            com.crownfall.registry.PortalBlocks.all().forEach(t -> tag(BlockTags.MINEABLE_WITH_PICKAXE).add(t.frame.get()));
+            com.crownfall.registry.PortalBlocks.all().forEach(t -> tag(BlockTags.NEEDS_IRON_TOOL).add(t.frame.get()));
+            tag(BlockTags.MINEABLE_WITH_PICKAXE).add(com.crownfall.registry.ThroneBlocks.ECLIPSE_LANTERN.get());
+            tag(BlockTags.NEEDS_DIAMOND_TOOL).add(com.crownfall.registry.MaterialBlocks.SEA_GLASS_ORE.get(), com.crownfall.registry.MaterialBlocks.ABYSSAL_IRON_ORE.get(),
+                    com.crownfall.registry.SkyBlocks.SKYGLASS_ORE.get());
+            tag(BlockTags.NEEDS_IRON_TOOL).add(com.crownfall.registry.MaterialBlocks.RAW_EMBER_ORE_BLOCK.get(), com.crownfall.registry.MaterialBlocks.RAW_ABYSSAL_IRON_BLOCK.get(),
+                    com.crownfall.registry.SkyBlocks.SKYGLASS_BLOCK.get());
+            tag(net.minecraftforge.common.Tags.Blocks.ORES).add(com.crownfall.registry.MaterialBlocks.SEA_GLASS_ORE.get(), com.crownfall.registry.MaterialBlocks.ABYSSAL_IRON_ORE.get(),
+                    com.crownfall.registry.SkyBlocks.SKYGLASS_ORE.get());
+            // Flowers here grow on our own stone, so it counts as soil for them.
+            tag(BlockTags.DIRT).add(com.crownfall.registry.SkyBlocks.MOSSY_CLOUDSTONE.get(), com.crownfall.registry.ThroneBlocks.THRONE_STONE.get(),
+                    com.crownfall.registry.NecropolisBlocks.TOMB_SLATE_TILES.get(), com.crownfall.registry.NecropolisBlocks.POLISHED_TOMB_SLATE.get());
+            tag(BlockTags.SMALL_FLOWERS).add(com.crownfall.registry.SkyBlocks.WINDFLOWER.get(), com.crownfall.registry.ThroneBlocks.OATH_THORN.get());
+            tag(net.minecraftforge.common.Tags.Blocks.GLASS_PANES).add(com.crownfall.registry.SkyBlocks.STORM_GLASS_PANE.get());
+            tag(BlockTags.MINEABLE_WITH_HOE).add(com.crownfall.registry.SkyBlocks.SKY_MOSS.get(), com.crownfall.registry.ThroneBlocks.ASHEN_PETALS.get());
             // What players pillar up with. Arena stone (stone bricks, andesite) is deliberately not here.
             tag(BanditLordEntity.PILLAR_BREAKABLE)
                     .addTag(BlockTags.DIRT).addTag(BlockTags.SAND).addTag(BlockTags.PLANKS).addTag(BlockTags.LOGS)
@@ -218,6 +249,11 @@ public final class ModTags {
             tag(net.minecraftforge.common.Tags.Items.ORES).add(com.crownfall.registry.EmberforgeBlocks.EMBER_ORE.get().asItem());
             tag(net.minecraftforge.common.Tags.Items.RAW_MATERIALS).add(com.crownfall.registry.ModItems.RAW_EMBER_ORE.get());
             tag(net.minecraftforge.common.Tags.Items.INGOTS).add(com.crownfall.registry.ModItems.EMBERFORGED_INGOT.get());
+            tag(net.minecraftforge.common.Tags.Items.ORES).add(com.crownfall.registry.MaterialBlocks.SEA_GLASS_ORE.get().asItem(),
+                    com.crownfall.registry.MaterialBlocks.ABYSSAL_IRON_ORE.get().asItem(), com.crownfall.registry.SkyBlocks.SKYGLASS_ORE.get().asItem());
+            tag(net.minecraftforge.common.Tags.Items.RAW_MATERIALS).add(com.crownfall.registry.MaterialItems.RAW_ABYSSAL_IRON.get());
+            tag(net.minecraftforge.common.Tags.Items.INGOTS).add(com.crownfall.registry.MaterialItems.SQUIRES_STEEL_INGOT.get(), com.crownfall.registry.MaterialItems.KNIGHTSTEEL_INGOT.get(),
+                    com.crownfall.registry.MaterialItems.TWILIGHT_SILVER_INGOT.get(), com.crownfall.registry.MaterialItems.CROWNSTEEL_INGOT.get(), com.crownfall.registry.MaterialItems.ETERNIUM_INGOT.get());
         }
     }
 
@@ -249,10 +285,20 @@ public final class ModTags {
             tag(OLD_GROWTH_SPAWN_BIOMES).add(net.minecraft.world.level.biome.Biomes.OLD_GROWTH_BIRCH_FOREST, net.minecraft.world.level.biome.Biomes.OLD_GROWTH_PINE_TAIGA, net.minecraft.world.level.biome.Biomes.OLD_GROWTH_SPRUCE_TAIGA,
                     net.minecraft.world.level.biome.Biomes.DARK_FOREST, net.minecraft.world.level.biome.Biomes.FOREST, net.minecraft.world.level.biome.Biomes.FLOWER_FOREST);
             tag(SWAMP_SPAWN_BIOMES).add(net.minecraft.world.level.biome.Biomes.SWAMP, net.minecraft.world.level.biome.Biomes.MANGROVE_SWAMP).addOptionalTag(ResourceLocation.fromNamespaceAndPath("forge", "is_swamp"));
-            tag(SHATTERED_SKY_MOB_SPAWN_BIOMES); // filled by the Shattered Sky dimension (see the field's comment)
             tag(SHATTERED_SKY_STANDIN_BIOMES).add(net.minecraft.world.level.biome.Biomes.JAGGED_PEAKS, net.minecraft.world.level.biome.Biomes.FROZEN_PEAKS,
                     net.minecraft.world.level.biome.Biomes.STONY_PEAKS);
             tag(RIVER_SPAWN_BIOMES).add(net.minecraft.world.level.biome.Biomes.RIVER).addOptionalTag(ResourceLocation.fromNamespaceAndPath("minecraft", "is_river"));
+            // The six dimensions' biomes (the is_<dimension> tags are plain data files). Optional entries: the biome JSON is datapack data.
+            for (String b : new String[] {"ancient_grove", "glowcap_glade", "starbloom_meadow", "willow_mere"}) {
+                tag(VERDANT_MOB_SPAWN_BIOMES).addOptional(rl(b));
+                tag(OLD_GROWTH_SPAWN_BIOMES).addOptional(rl(b));
+            }
+            for (String b : new String[] {"ancient_grove", "starbloom_meadow"}) tag(FOREST_DEER_SPAWN_BIOMES).addOptional(rl(b));
+            for (String b : new String[] {"glowcap_glade", "starbloom_meadow"}) tag(GLOWMOTH_SPAWN_BIOMES).addOptional(rl(b));
+            for (String b : new String[] {"basalt_highlands", "lava_basin", "ashen_slopes", "forge_flats"}) tag(EMBERFORGE_MOB_SPAWN_BIOMES).addOptional(rl(b));
+            for (String b : new String[] {"coral_shallows", "drowned_gardens", "kelp_forest", "marble_shoals"}) tag(SUNKEN_MOB_SPAWN_BIOMES).addOptional(rl(b));
+            for (String b : new String[] {"crypt_halls", "ossuary_caverns", "lantern_depths", "weeping_vaults"}) tag(NECROPOLIS_MOB_SPAWN_BIOMES).addOptional(rl(b));
+            for (String b : new String[] {"windswept_isles", "stormbreak_reach", "marble_gardens", "skyglass_crags"}) tag(SHATTERED_SKY_MOB_SPAWN_BIOMES).addOptional(rl(b));
         }
     }
 }

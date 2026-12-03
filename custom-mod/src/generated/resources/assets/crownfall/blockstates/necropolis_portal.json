@@ -1,0 +1,10 @@
+{
+  "variants": {
+    "axis=x": {
+      "model": "crownfall:block/necropolis_portal_ns"
+    },
+    "axis=z": {
+      "model": "crownfall:block/necropolis_portal_ew"
+    }
+  }
+}

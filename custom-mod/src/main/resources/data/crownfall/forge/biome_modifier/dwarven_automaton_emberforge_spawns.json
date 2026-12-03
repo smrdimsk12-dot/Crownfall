@@ -1,0 +1,10 @@
+{
+  "type": "forge:add_spawns",
+  "biomes": "#crownfall:emberforge_mob_spawn_biomes",
+  "spawners": {
+    "type": "crownfall:dwarven_automaton",
+    "weight": 12,
+    "minCount": 1,
+    "maxCount": 2
+  }
+}

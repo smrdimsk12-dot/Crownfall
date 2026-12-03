@@ -1,0 +1,7 @@
+{
+  "parent": "minecraft:block/cube_column",
+  "textures": {
+    "end": "crownfall:block/shattered_sky_portal_frame_top",
+    "side": "crownfall:block/shattered_sky_portal_frame"
+  }
+}

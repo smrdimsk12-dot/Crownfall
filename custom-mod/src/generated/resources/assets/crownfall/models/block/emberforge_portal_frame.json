@@ -1,0 +1,7 @@
+{
+  "parent": "minecraft:block/cube_column",
+  "textures": {
+    "end": "crownfall:block/emberforge_portal_frame_top",
+    "side": "crownfall:block/emberforge_portal_frame"
+  }
+}
