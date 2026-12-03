@@ -60,7 +60,21 @@ fi
 
 # 2. Pack contents (server side only)
 log "serving pack on :$PORT"
-( cd "$ROOT/pack" && "$PACKWIZ" refresh >/dev/null && exec "$PACKWIZ" serve --port "$PORT" ) > "$OUT/packwiz-serve.log" 2>&1 &
+# Mods whose authors opted out of third-party downloads can't be installed by
+# packwiz-installer. They are listed in tools/server-test-skip.txt and left out
+# of the server test (served from a copy of the pack with side = "client").
+# Players get them through the CurseForge app; server hosts add them by hand.
+TESTPACK="$OUT/pack-test"
+rm -rf "$TESTPACK"; cp -r "$ROOT/pack" "$TESTPACK"
+SKIPPED=0
+if [ -f "$ROOT/tools/server-test-skip.txt" ]; then
+  while read -r meta _; do
+    case "$meta" in ''|'#'*) continue ;; esac
+    [ -f "$TESTPACK/$meta" ] && sed -i 's/^side = "both"/side = "client"/' "$TESTPACK/$meta" && SKIPPED=$((SKIPPED + 1))
+  done < "$ROOT/tools/server-test-skip.txt"
+fi
+log "left out of the server test (download opt-out): $SKIPPED"
+( cd "$TESTPACK" && "$PACKWIZ" refresh >/dev/null && exec "$PACKWIZ" serve --port "$PORT" ) > "$OUT/packwiz-serve.log" 2>&1 &
 SERVE_PID=$!
 trap 'kill $SERVE_PID 2>/dev/null' EXIT
 for _ in $(seq 30); do curl -fs "http://localhost:$PORT/pack.toml" >/dev/null && break; sleep 1; done
@@ -105,17 +119,27 @@ RESULT=timeout
 while kill -0 $SERVER_PID 2>/dev/null; do
   if grep -q 'Done (' logs/latest.log 2>/dev/null; then RESULT=done; break; fi
   if ls crash-reports/*.txt >/dev/null 2>&1; then RESULT=crash; break; fi
+  # A broken datapack stops the server without a crash report, and stray
+  # non-daemon threads keep the JVM alive, so catch it from the log.
+  if grep -q "Failed to load datapacks\|Failed to start the minecraft server" logs/latest.log 2>/dev/null; then RESULT=datapack-fail; break; fi
   [ $(( $(date +%s) - START )) -ge "$TIMEOUT" ] && break
   sleep 2
 done
 BOOT_SECONDS=$(( $(date +%s) - START ))
 [ "$RESULT" = timeout ] && ! kill -0 $SERVER_PID 2>/dev/null && RESULT=exited
 log "boot result: $RESULT after ${BOOT_SECONDS}s"
+# HOLD=<seconds> keeps a booted server running a little longer (to test
+# scheduled startup scripts) before it is stopped.
+if [ "$RESULT" = done ] && [ -n "${HOLD:-}" ]; then log "holding ${HOLD}s"; sleep "$HOLD"; fi
 if kill -0 $SERVER_PID 2>/dev/null; then
   echo stop >&4
   for _ in $(seq 60); do kill -0 $SERVER_PID 2>/dev/null || break; sleep 1; done
   kill $SERVER_PID 2>/dev/null
 fi
+# After a crash the JVM (a grandchild of SERVER_PID) can linger and keep
+# 4–8 GB of heap; kill the whole tree so repeated runs don't run out of memory.
+kill_tree() { local c; for c in $(pgrep -P "$1"); do kill_tree "$c"; done; kill "$1" 2>/dev/null; }
+kill_tree $SERVER_PID
 exec 4>&-
 rm -f console.in
 
@@ -130,7 +154,7 @@ fi
 {
   echo "# Boot test $(date -u +%Y-%m-%dT%H:%MZ)"
   echo
-  echo "- Minecraft $MC, Forge $FORGE, $(ls mods/*.jar 2>/dev/null | wc -l) server-side mod jars"
+  echo "- Minecraft $MC, Forge $FORGE, $(ls mods/*.jar 2>/dev/null | wc -l) server-side mod jars ($SKIPPED opt-out mods left out, see tools/server-test-skip.txt)"
   echo "- Boot result: **$RESULT** after ${BOOT_SECONDS}s"
   echo "- Log scan: $([ $SCAN = 0 ] && echo PASS || echo FAIL) (details in log-scan.md)"
   ls crash-reports/*.txt 2>/dev/null | sed 's/^/- Crash report: /'

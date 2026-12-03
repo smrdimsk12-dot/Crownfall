@@ -1,0 +1,5 @@
+# Crownfall: plain Minecraft title screen (FancyMenu draws ours), no menu-switch button.
+[Menu]
+	"Enable Menu API" = true
+	"Active Menu" = "cumulus_menus:minecraft"
+	"Enables menu selection button" = false

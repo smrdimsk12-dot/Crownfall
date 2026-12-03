@@ -36,7 +36,7 @@ No gate relies on "please don't". Every gate uses one or more of:
 | Mechanism | What it gates | Tool |
 |---|---|---|
 | **Game Stages** | Player has reached tier N (`crownfall:tier_n`) | Granted by the gate boss kill / key item use (custom mod or KubeJS) |
-| **Item gating** | Higher-tier items can't be crafted, equipped or used | KubeJS recipe gating + PMMO requirements (+ Item Stages if available on 1.20.1) |
+| **Item gating** | Higher-tier items can't be crafted, equipped or used | KubeJS recipe gating + Game Stages (PMMO was removed 2026-12-02) |
 | **Dimension gating** | Portals refuse travel without the stage | KubeJS `EntityTravelToDimension` cancel / custom mod; portal frames need key item |
 | **Loot gating** | No tier N+1 materials in tier N chests | LootJS rewrite per structure (see `balance/loot_tiers.csv`) |
 | **Mob gating** | No T5 mobs near spawn | In Control! spawn rules + scaling formula base per dimension |

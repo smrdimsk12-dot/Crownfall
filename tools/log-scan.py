@@ -38,7 +38,7 @@ HARD_FAILURES = [
                                           r"Unknown registry (?:key|element)", re.I)),
     ("crash", re.compile(r"This crash report has been saved to|Crash report saved to|"
                          r"Encountered an unexpected exception|Exception in server tick loop|"
-                         r"Failed to start the minecraft server", re.I)),
+                         r"Failed to start the minecraft server|Failed to load datapacks", re.I)),
     ("mod loading error", re.compile(r"Mod loading has failed|LoadingFailedException|"
                                      r"Failed to load mod|ModLoadingException", re.I)),
 ]

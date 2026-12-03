@@ -1,0 +1,13 @@
+name = "Underground Villages, Stoneholm (Fabric/Forge/NeoForge)"
+filename = "underground_village-1.5.7.jar"
+side = "both"
+
+[download]
+hash-format = "sha1"
+hash = "aab464e56be6dee74f6be8bd87a0ff1d9415745d"
+mode = "metadata:curseforge"
+
+[update]
+[update.curseforge]
+file-id = 7633515
+project-id = 1123746

@@ -1,0 +1,10 @@
+# Crownfall: keep the Aether's buttons off the main menu (the pack has its own title screen).
+[Gui]
+	"Enables Aether menu button" = false
+	"Enables world preview" = false
+	"Enables toggle world button" = false
+	"Enables quick load button" = false
+
+[Miscellaneous]
+	"Disable Cumulus button" = true
+	"Enables server button" = false

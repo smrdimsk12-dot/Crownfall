@@ -20,7 +20,7 @@ Tested:
 
 Problems found:
 - Curios and GeckoLib mixins need refmap remapping in dev runs (fixed in build.gradle).
-- See known issues KI-8 to KI-13 (placeholder icons, borrowed sounds, no human boss test, no Keepsake/Spurs yet, Auto Leveling yield, no fort worldgen).
+- See known issues KI-M1 to KI-M6 (placeholder icons, borrowed sounds, no human boss test, no Keepsake/Spurs yet, Auto Leveling yield, no fort worldgen).
 
 Decisions needed from the team (each with my recommendation):
 1. **Remove Auto Leveling so the Crownfall engine owns mob levels?** Recommend **yes**, after the boss playtest: our engine follows the spec formula, has bosses exempt and the party multiplier, and feeds our HUD. Until then the jar is safe to add: it stays off.
