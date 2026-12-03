@@ -103,6 +103,19 @@ public final class CrownfallConfig {
         public final ForgeConfigSpec.IntValue forgefatherWipeResetSeconds;
         public final ForgeConfigSpec.IntValue forgefatherLevel;
 
+        public final ForgeConfigSpec.DoubleValue drownedKingBaseHealth;
+        public final ForgeConfigSpec.DoubleValue drownedKingArmor;
+        public final ForgeConfigSpec.DoubleValue drownedKingChopDamage;
+        public final ForgeConfigSpec.DoubleValue drownedKingSweepDamage;
+        public final ForgeConfigSpec.DoubleValue drownedKingHookDamage;
+        public final ForgeConfigSpec.DoubleValue drownedKingWaveDamage;
+        public final ForgeConfigSpec.DoubleValue drownedKingPartyPerPlayer;
+        public final ForgeConfigSpec.IntValue drownedKingMaxSailors;
+        public final ForgeConfigSpec.BooleanValue drownedKingFloods;
+        public final ForgeConfigSpec.IntValue drownedKingArenaRadius;
+        public final ForgeConfigSpec.IntValue drownedKingWipeResetSeconds;
+        public final ForgeConfigSpec.IntValue drownedKingLevel;
+
         Common(ForgeConfigSpec.Builder b) {
             b.comment("Crownfall mob scaling engine v1 (spec §8.2). Values per preset are in docs/balance/scaling.csv.").push("scaling");
             scalingEnabled = b.comment("Master switch for the level engine. When off, mobs keep their normal stats and show no level.")
@@ -237,6 +250,28 @@ public final class CrownfallConfig {
                     .defineInRange("wipeResetSeconds", 30, 1, 600);
             forgefatherLevel = b.comment("Level shown for the Forgefather.")
                     .defineInRange("level", 45, 1, 100);
+            b.pop();
+
+            b.comment("The Drowned King, T5 story boss. At half health he calls the tide and the fight moves into water (docs/balance/bosses.csv).").push("drownedKing");
+            drownedKingBaseHealth = b.comment("Max health for one player. Party scaling multiplies this.")
+                    .defineInRange("baseHealth", 2600.0, 1, 100000);
+            drownedKingArmor = b.defineInRange("armor", 12.0, 0, 30);
+            drownedKingChopDamage = b.comment("Halberd chop: a short strip in front of him.").defineInRange("halberdChopDamage", 18.0, 0, 1000);
+            drownedKingSweepDamage = b.comment("Halberd sweep: a wide arc in front of him.").defineInRange("halberdSweepDamage", 14.0, 0, 1000);
+            drownedKingHookDamage = b.comment("Hook pull: drags the target to him.").defineInRange("hookPullDamage", 10.0, 0, 1000);
+            drownedKingWaveDamage = b.comment("Wave slam (phase 2): a long band of water in front of him.").defineInRange("waveSlamDamage", 14.0, 0, 1000);
+            drownedKingPartyPerPlayer = b.comment("Max health multiplier per extra player in the arena: 1 + x * (players - 1).")
+                    .defineInRange("partyHealthPerPlayer", 0.35, 0, 5);
+            drownedKingMaxSailors = b.comment("Most drowned sailors the bell can have up at once (also capped at 2 + players).")
+                    .defineInRange("maxSailors", 6, 0, 20);
+            drownedKingFloods = b.comment("Whether calling the tide floods the arena with real water (drained when the fight ends).")
+                    .define("floodsArena", true);
+            drownedKingArenaRadius = b.comment("Arena radius in blocks around his home point (his spawn).")
+                    .defineInRange("arenaRadius", 18, 8, 64);
+            drownedKingWipeResetSeconds = b.comment("Seconds with no living player in the arena before the fight resets to full health.")
+                    .defineInRange("wipeResetSeconds", 30, 1, 600);
+            drownedKingLevel = b.comment("Level shown for the Drowned King.")
+                    .defineInRange("level", 55, 1, 100);
             b.pop();
         }
     }

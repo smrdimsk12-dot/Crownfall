@@ -1,0 +1,10 @@
+{
+  "type": "forge:add_spawns",
+  "biomes": ["minecraft:beach", "minecraft:stony_shore"],
+  "spawners": {
+    "type": "crownfall:tide_wraith",
+    "weight": 8,
+    "minCount": 1,
+    "maxCount": 1
+  }
+}

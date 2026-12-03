@@ -139,6 +139,23 @@ public final class ModSounds {
     public static final RegistryObject<SoundEvent> FORGEFATHER_LAST_WORDS = reg("entity.forgefather.last_words");
     public static final RegistryObject<SoundEvent> FORGEFATHER_ROAR = reg("entity.forgefather.roar");
     public static final RegistryObject<SoundEvent> FORGEFATHER_SLAM = reg("entity.forgefather.slam");
+    public static final RegistryObject<SoundEvent> CORAL_KNIGHT_BUBBLES = reg("entity.coral_knight.bubbles");
+    public static final RegistryObject<SoundEvent> CORAL_KNIGHT_CLANK = reg("entity.coral_knight.clank");
+    public static final RegistryObject<SoundEvent> CORAL_KNIGHT_SALUTE = reg("entity.coral_knight.salute");
+    public static final RegistryObject<SoundEvent> CORAL_KNIGHT_STEP = reg("entity.coral_knight.step");
+    public static final RegistryObject<SoundEvent> TIDE_WRAITH_CHIME = reg("entity.tide_wraith.chime");
+    public static final RegistryObject<SoundEvent> TIDE_WRAITH_GURGLE = reg("entity.tide_wraith.gurgle");
+    public static final RegistryObject<SoundEvent> TIDE_WRAITH_MOAN = reg("entity.tide_wraith.moan");
+    public static final RegistryObject<SoundEvent> TIDE_WRAITH_SPLASH = reg("entity.tide_wraith.splash");
+    public static final RegistryObject<SoundEvent> LANTERN_FISH_BLUB = reg("entity.lantern_fish.blub");
+    public static final RegistryObject<SoundEvent> LANTERN_FISH_FLOP = reg("entity.lantern_fish.flop");
+    public static final RegistryObject<SoundEvent> DROWNED_KING_BELL = reg("entity.drowned_king.bell");
+    public static final RegistryObject<SoundEvent> DROWNED_KING_BUBBLES = reg("entity.drowned_king.bubbles");
+    public static final RegistryObject<SoundEvent> DROWNED_KING_GROAN = reg("entity.drowned_king.groan");
+    public static final RegistryObject<SoundEvent> DROWNED_KING_LAST_WORDS = reg("entity.drowned_king.last_words");
+    public static final RegistryObject<SoundEvent> DROWNED_KING_STEP = reg("entity.drowned_king.step");
+    public static final RegistryObject<SoundEvent> DROWNED_KING_SWING = reg("entity.drowned_king.swing");
+    public static final RegistryObject<SoundEvent> DROWNED_KING_WAVE = reg("entity.drowned_king.wave");
 
     private static RegistryObject<SoundEvent> reg(String name) {
         return SOUNDS.register(name, () -> SoundEvent.createVariableRangeEvent(ResourceLocation.fromNamespaceAndPath(Crownfall.MOD_ID, name)));

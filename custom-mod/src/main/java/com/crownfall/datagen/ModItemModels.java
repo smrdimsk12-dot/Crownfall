@@ -93,6 +93,11 @@ public class ModItemModels extends ItemModelProvider {
         for (var egg : ModItems.t4SpawnEggs()) {
             withExistingParent(egg.getId().getPath(), mcLoc("item/template_spawn_egg"));
         }
+        for (var egg : ModItems.t5SpawnEggs()) {
+            withExistingParent(egg.getId().getPath(), mcLoc("item/template_spawn_egg"));
+        }
+        // Placeholder until the bucket icon is painted: the vanilla tropical fish bucket.
+        withExistingParent(ModItems.LANTERN_FISH_BUCKET.getId().getPath(), mcLoc("item/tropical_fish_bucket"));
         for (var egg : ModItems.t3SpawnEggs()) {
             withExistingParent(egg.getId().getPath(), mcLoc("item/template_spawn_egg"));
         }

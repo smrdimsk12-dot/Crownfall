@@ -77,6 +77,10 @@ public final class Crownfall {
         event.put(ModEntities.DWARVEN_AUTOMATON.get(), com.crownfall.entity.automaton.DwarvenAutomatonEntity.createAttributes().build());
         event.put(ModEntities.FORGEFATHER.get(), com.crownfall.entity.forgefather.ForgefatherEntity.createAttributes().build());
         event.put(ModEntities.EMBER_SALAMANDER.get(), com.crownfall.entity.salamander.EmberSalamanderEntity.createAttributes().build());
+        event.put(ModEntities.CORAL_KNIGHT.get(), com.crownfall.entity.coralknight.CoralKnightEntity.createAttributes().build());
+        event.put(ModEntities.TIDE_WRAITH.get(), com.crownfall.entity.wraith.TideWraithEntity.createAttributes().build());
+        event.put(ModEntities.LANTERN_FISH.get(), com.crownfall.entity.lanternfish.LanternFishEntity.createAttributes().build());
+        event.put(ModEntities.DROWNED_KING.get(), com.crownfall.entity.drownedking.DrownedKingEntity.createAttributes().build());
     }
 
     private void registerSpawnPlacements(SpawnPlacementRegisterEvent event) {
@@ -101,6 +105,11 @@ public final class Crownfall {
         ground(event, ModEntities.RIVER_OTTER.get(), com.crownfall.entity.otter.RiverOtterEntity::checkOtterSpawnRules);
         ground(event, ModEntities.DWARVEN_AUTOMATON.get(), Monster::checkAnyLightMonsterSpawnRules); // dormant in lit halls too
         ground(event, ModEntities.EMBER_SALAMANDER.get(), com.crownfall.entity.salamander.EmberSalamanderEntity::checkSalamanderSpawnRules);
+        event.register(ModEntities.CORAL_KNIGHT.get(), SpawnPlacements.Type.IN_WATER, Heightmap.Types.OCEAN_FLOOR,
+                com.crownfall.entity.coralknight.CoralKnightEntity::checkCoralKnightSpawnRules, SpawnPlacementRegisterEvent.Operation.REPLACE);
+        ground(event, ModEntities.TIDE_WRAITH.get(), Monster::checkMonsterSpawnRules); // they drift over beaches and shallows at night
+        event.register(ModEntities.LANTERN_FISH.get(), SpawnPlacements.Type.IN_WATER, Heightmap.Types.MOTION_BLOCKING_NO_LEAVES,
+                net.minecraft.world.entity.animal.WaterAnimal::checkSurfaceWaterAnimalSpawnRules, SpawnPlacementRegisterEvent.Operation.REPLACE);
     }
 
     private static <T extends net.minecraft.world.entity.Entity> void ground(SpawnPlacementRegisterEvent event, net.minecraft.world.entity.EntityType<T> type,

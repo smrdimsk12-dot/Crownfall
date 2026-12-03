@@ -51,6 +51,7 @@ public class ModEntityLoot extends EntityLootSubProvider {
         add(ModEntities.GLOWMOTH.get(), tableOf(pool(Items.GLOWSTONE_DUST, 0, 1)));
         verdant();
         emberforge();
+        sunken();
         variant(BanditVariant.RAIDER, pool(Items.LEATHER, 0, 1), pool(Items.BREAD, 0, 1), pool(Items.IRON_NUGGET, 0, 2), emerald(0.08f), signet());
         variant(BanditVariant.ARCHER, pool(Items.ARROW, 0, 3), pool(Items.LEATHER, 0, 1), emerald(0.08f));
         variant(BanditVariant.ROGUE, pool(Items.IRON_NUGGET, 0, 2), pool(Items.BREAD, 0, 1), emerald(0.12f), signet());
@@ -91,6 +92,17 @@ public class ModEntityLoot extends EntityLootSubProvider {
                 pool(rawEmber, 0, 1), chance(ModItems.COGWORK_CHARM.get(), 0.04f), chance(ModItems.CLAN_RING.get(), 0.02f)));
         add(ModEntities.EMBER_SALAMANDER.get(), mob("ember_salamander"), tableOf(pool(Items.MAGMA_CREAM, 0, 2), pool(Items.BLAZE_POWDER, 0, 1),
                 chance(ModItems.EMBER_AMULET.get(), 0.04f)));
+    }
+
+    /** T5 creatures (docs/balance/loot_tiers.csv, T5): prismarine and sea glass, the sea trinkets at low chances. */
+    private void sunken() {
+        add(ModEntities.DROWNED_KING.get(), LootTable.lootTable()); // unused: loot is rolled per player (bosses/drowned_king)
+        add(ModEntities.CORAL_KNIGHT.get(), mob("coral_knight"), tableOf(pool(Items.PRISMARINE_SHARD, 1, 3), pool(Items.IRON_NUGGET, 1, 4),
+                pool(com.crownfall.registry.SunkenBlocks.SEA_GLASS.get().asItem(), 0, 1), chance(ModItems.HALCYON_SIGNET.get(), 0.04f)));
+        add(ModEntities.TIDE_WRAITH.get(), mob("tide_wraith"), tableOf(pool(Items.PRISMARINE_CRYSTALS, 1, 2), pool(Items.GLOW_INK_SAC, 0, 1),
+                chance(ModItems.PEARL_OF_BREATH.get(), 0.03f)));
+        add(ModEntities.LANTERN_FISH.get(), mob("lantern_fish"), tableOf(pool(Items.PRISMARINE_CRYSTALS, 0, 1), pool(Items.COD, 1, 1),
+                chance(ModItems.PEARL_OF_BREATH.get(), 0.02f)));
     }
 
     private static ResourceLocation mob(String path) { return ResourceLocation.fromNamespaceAndPath(Crownfall.MOD_ID, "entities/" + path); }

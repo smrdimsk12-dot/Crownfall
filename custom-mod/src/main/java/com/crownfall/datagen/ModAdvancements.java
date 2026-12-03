@@ -50,5 +50,11 @@ public class ModAdvancements implements ForgeAdvancementProvider.AdvancementGene
                 .addCriterion("killed_forgefather", KilledTrigger.TriggerInstance.playerKilledEntity(
                         EntityPredicate.Builder.entity().of(ModEntities.FORGEFATHER.get())))
                 .save(saver, ResourceLocation.fromNamespaceAndPath(Crownfall.MOD_ID, "forgefather"), files);
+        Advancement.Builder.advancement().parent(root)
+                .display(ModItems.SHARD_OF_WATER.get(), Component.translatable("advancements.crownfall.drowned_king.title"),
+                        Component.translatable("advancements.crownfall.drowned_king.description"), null, FrameType.CHALLENGE, true, true, false)
+                .addCriterion("killed_drowned_king", KilledTrigger.TriggerInstance.playerKilledEntity(
+                        EntityPredicate.Builder.entity().of(ModEntities.DROWNED_KING.get())))
+                .save(saver, ResourceLocation.fromNamespaceAndPath(Crownfall.MOD_ID, "drowned_king"), files);
     }
 }

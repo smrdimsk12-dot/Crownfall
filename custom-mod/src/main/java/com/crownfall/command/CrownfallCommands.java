@@ -28,6 +28,8 @@ import java.util.Optional;
  *       the Thornmother at its heart (no structure yet).</li>
  *   <li>/crownfall arena forgefather — builds a placeholder Great Forge north of you and spawns the
  *       Forgefather at its heart (no structure yet).</li>
+ *   <li>/crownfall arena drowned_king — builds a placeholder flagship deck north of you, walled so the
+ *       tide stays in, and spawns the Drowned King at its heart (no structure yet).</li>
  *   <li>/crownfall arena fallen_paladin — builds the placeholder cathedral crossing around you and
  *       spawns the Fallen Paladin before the altar (docs/art/specs/ruined-cathedral.md).</li>
  * </ul>
@@ -90,6 +92,15 @@ public final class CrownfallCommands {
                         return 0;
                     }
                     src.sendSuccess(() -> Component.literal("Placeholder Great Forge built. The Forgefather stands at its heart, to the north."), true);
+                    return 1;
+                })).then(Commands.literal("drowned_king").executes(ctx -> {
+                    CommandSourceStack src = ctx.getSource();
+                    BlockPos center = BlockPos.containing(src.getPosition()).offset(0, 0, -GLADE_PLAYER_DISTANCE);
+                    if (buildFlagship(src.getLevel(), center) == null) {
+                        src.sendFailure(Component.literal("Could not spawn the Drowned King."));
+                        return 0;
+                    }
+                    src.sendSuccess(() -> Component.literal("Placeholder flagship deck built. The Drowned King waits at its heart, to the north. Step over the rail to start."), true);
                     return 1;
                 }))));
     }
@@ -203,6 +214,45 @@ public final class CrownfallCommands {
             for (int y = 0; y < 10; y++) level.setBlock(base.above(y), pillar, 2);
         }
         com.crownfall.entity.forgefather.ForgefatherEntity boss = ModEntities.FORGEFATHER.get().create(level);
+        if (boss == null) return null;
+        Vec3 at = Vec3.atBottomCenterOf(center);
+        boss.moveTo(at.x, at.y, at.z, 0, 0); // yaw 0 = facing south, toward the way in
+        boss.setHome(center);
+        boss.finalizeSpawn(level, level.getCurrentDifficultyAt(center), MobSpawnType.COMMAND, null, null);
+        level.addFreshEntity(boss);
+        return boss;
+    }
+
+    /**
+     * A code-built stand-in for the Drowned King's sunken flagship (no structure yet): a round deck of
+     * drowned marble tiles with a plank cross for the masts, a one-block marble rail all round (it keeps
+     * his tide in; step over it to enter) and coral-stone posts. Public for GameTests.
+     */
+    public static com.crownfall.entity.drownedking.DrownedKingEntity buildFlagship(ServerLevel level, BlockPos center) {
+        net.minecraft.world.level.block.state.BlockState deck = com.crownfall.registry.SunkenBlocks.DROWNED_MARBLE_TILES.get().defaultBlockState();
+        net.minecraft.world.level.block.state.BlockState planks = net.minecraft.world.level.block.Blocks.SPRUCE_PLANKS.defaultBlockState();
+        net.minecraft.world.level.block.state.BlockState rail = com.crownfall.registry.SunkenBlocks.DROWNED_MARBLE_BRICKS.get().defaultBlockState();
+        net.minecraft.world.level.block.state.BlockState post = com.crownfall.registry.SunkenBlocks.DROWNED_MARBLE_PILLAR.get().defaultBlockState();
+        net.minecraft.world.level.block.state.BlockState air = net.minecraft.world.level.block.Blocks.AIR.defaultBlockState();
+        int r = com.crownfall.config.CrownfallConfig.COMMON.drownedKingArenaRadius.get();
+        int outer = r + 2;
+        for (int dx = -outer; dx <= outer; dx++) {
+            for (int dz = -outer; dz <= outer; dz++) {
+                double d = Math.sqrt(dx * dx + dz * dz);
+                if (d > outer + 0.5) continue;
+                boolean cross = Math.abs(dx) <= 1 || Math.abs(dz) <= 1;
+                level.setBlock(center.offset(dx, -1, dz), cross ? planks : deck, 2);
+                level.setBlock(center.offset(dx, -2, dz), rail, 2);
+                for (int y = 0; y < 12; y++) level.setBlock(center.offset(dx, y, dz), air, 2);
+                if (d > r + 0.5) level.setBlock(center.offset(dx, 0, dz), rail, 2); // the rail ring holds the flood
+            }
+        }
+        for (int i = 0; i < 12; i++) {
+            double ang = i * Math.PI * 2 / 12;
+            BlockPos base = center.offset((int) Math.round(Math.sin(ang) * (r + 2)), 1, (int) Math.round(-Math.cos(ang) * (r + 2)));
+            for (int y = 0; y < 4; y++) level.setBlock(base.above(y), post, 2);
+        }
+        com.crownfall.entity.drownedking.DrownedKingEntity boss = ModEntities.DROWNED_KING.get().create(level);
         if (boss == null) return null;
         Vec3 at = Vec3.atBottomCenterOf(center);
         boss.moveTo(at.x, at.y, at.z, 0, 0); // yaw 0 = facing south, toward the way in

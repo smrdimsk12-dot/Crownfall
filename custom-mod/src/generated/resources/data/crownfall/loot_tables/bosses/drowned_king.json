@@ -1,0 +1,220 @@
+{
+  "type": "minecraft:entity",
+  "pools": [
+    {
+      "bonus_rolls": 0.0,
+      "entries": [
+        {
+          "type": "minecraft:item",
+          "name": "crownfall:shard_of_water"
+        }
+      ],
+      "rolls": 1.0
+    },
+    {
+      "bonus_rolls": 0.0,
+      "entries": [
+        {
+          "type": "minecraft:item",
+          "name": "crownfall:keepsake_ship_drawing"
+        }
+      ],
+      "rolls": 1.0
+    },
+    {
+      "bonus_rolls": 0.0,
+      "entries": [
+        {
+          "type": "minecraft:empty",
+          "weight": 55
+        },
+        {
+          "type": "minecraft:item",
+          "name": "crownfall:dawnstone_ring",
+          "weight": 6
+        },
+        {
+          "type": "minecraft:item",
+          "name": "crownfall:paladins_vow",
+          "weight": 6
+        },
+        {
+          "type": "minecraft:item",
+          "name": "crownfall:sunlit_censer",
+          "weight": 6
+        },
+        {
+          "type": "minecraft:item",
+          "name": "crownfall:skyglass_feather",
+          "weight": 6
+        },
+        {
+          "type": "minecraft:item",
+          "name": "crownfall:halcyon_signet",
+          "weight": 6
+        },
+        {
+          "type": "minecraft:item",
+          "name": "crownfall:admirals_compass",
+          "weight": 6
+        },
+        {
+          "type": "minecraft:item",
+          "name": "crownfall:pearl_of_breath",
+          "weight": 6
+        },
+        {
+          "type": "minecraft:item",
+          "name": "crownfall:rope_knot_belt",
+          "weight": 6
+        }
+      ],
+      "rolls": 1.0
+    },
+    {
+      "bonus_rolls": 0.0,
+      "entries": [
+        {
+          "type": "minecraft:empty",
+          "weight": 60
+        },
+        {
+          "type": "minecraft:item",
+          "name": "crownfall:sunforged_longsword",
+          "weight": 5
+        },
+        {
+          "type": "minecraft:item",
+          "name": "crownfall:sunforged_spear",
+          "weight": 5
+        },
+        {
+          "type": "minecraft:item",
+          "name": "crownfall:sunforged_mace",
+          "weight": 5
+        },
+        {
+          "type": "minecraft:item",
+          "name": "crownfall:sunforged_sabre",
+          "weight": 5
+        },
+        {
+          "type": "minecraft:item",
+          "name": "crownfall:sunforged_helmet",
+          "weight": 3
+        },
+        {
+          "type": "minecraft:item",
+          "name": "crownfall:sunforged_chestplate",
+          "weight": 3
+        },
+        {
+          "type": "minecraft:item",
+          "name": "crownfall:sunforged_leggings",
+          "weight": 3
+        },
+        {
+          "type": "minecraft:item",
+          "name": "crownfall:sunforged_boots",
+          "weight": 3
+        }
+      ],
+      "rolls": 1.0
+    },
+    {
+      "bonus_rolls": 0.0,
+      "entries": [
+        {
+          "type": "minecraft:item",
+          "functions": [
+            {
+              "add": false,
+              "count": {
+                "type": "minecraft:uniform",
+                "max": 4.0,
+                "min": 2.0
+              },
+              "function": "minecraft:set_count"
+            }
+          ],
+          "name": "crownfall:sunforged_ingot"
+        }
+      ],
+      "rolls": 1.0
+    },
+    {
+      "bonus_rolls": 0.0,
+      "entries": [
+        {
+          "type": "minecraft:item",
+          "functions": [
+            {
+              "add": false,
+              "count": {
+                "type": "minecraft:uniform",
+                "max": 5.0,
+                "min": 3.0
+              },
+              "function": "minecraft:set_count"
+            }
+          ],
+          "name": "minecraft:diamond"
+        }
+      ],
+      "rolls": 1.0
+    },
+    {
+      "bonus_rolls": 0.0,
+      "entries": [
+        {
+          "type": "minecraft:item",
+          "functions": [
+            {
+              "add": false,
+              "count": {
+                "type": "minecraft:uniform",
+                "max": 16.0,
+                "min": 10.0
+              },
+              "function": "minecraft:set_count"
+            }
+          ],
+          "name": "minecraft:emerald"
+        }
+      ],
+      "rolls": 1.0
+    },
+    {
+      "bonus_rolls": 0.0,
+      "entries": [
+        {
+          "type": "minecraft:item",
+          "conditions": [
+            {
+              "chance": 0.25,
+              "condition": "minecraft:random_chance"
+            }
+          ],
+          "name": "minecraft:heart_of_the_sea"
+        }
+      ],
+      "rolls": 1.0
+    },
+    {
+      "bonus_rolls": 0.0,
+      "entries": [
+        {
+          "type": "minecraft:empty",
+          "weight": 88
+        },
+        {
+          "type": "minecraft:item",
+          "name": "crownfall:tidebreaker",
+          "weight": 12
+        }
+      ],
+      "rolls": 1.0
+    }
+  ],
+  "random_sequence": "crownfall:bosses/drowned_king"
+}

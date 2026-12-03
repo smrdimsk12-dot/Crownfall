@@ -62,6 +62,7 @@ final class MobRenderers {
                 0.1f, m -> 1.0f, m -> m.textureName() + "_glow"));
         registerBatch2(event);
         registerBatch3(event);
+        registerBatch4(event);
     }
 
     private static final Set<String> ELF_GEAR = Set.of("longbow", "arrow", "quiver", "leaf_blade_right", "leaf_blade_left");
@@ -149,5 +150,33 @@ final class MobRenderers {
                         (d, bone) -> (d.getVariant() == com.crownfall.entity.dwarf.DeepforgeDwarfEntity.Variant.TRADER ? TRADER_PARTS : SMITH_PARTS).contains(bone),
                         "head", d -> !d.isHiding()),
                 0.4f, d -> 1.0f, d -> d.getVariant() == com.crownfall.entity.dwarf.DeepforgeDwarfEntity.Variant.TRADER ? "deepforge_trader_glow" : null));
+    }
+
+    private static final Set<String> SHELLGUARD_PARTS = Set.of("shell_shield", "cutlass");
+    private static final Set<String> PIKEMAN_PARTS = Set.of("pike");
+    private static final Set<String> DROWNED_KING_SCENE = Set.of("bottle", "drawing");
+
+    private static void registerBatch4(EntityRenderersEvent.RegisterRenderers event) {
+        java.util.Set<String> knightBones = new java.util.HashSet<>(SHELLGUARD_PARTS);
+        knightBones.addAll(PIKEMAN_PARTS);
+        event.registerEntityRenderer(ModEntities.CORAL_KNIGHT.get(), ctx -> new SimpleGeoRenderer<>(ctx,
+                new SimpleGeoModel<com.crownfall.entity.coralknight.CoralKnightEntity>("coral_knight",
+                        com.crownfall.entity.coralknight.CoralKnightEntity::textureName, knightBones,
+                        (k, bone) -> (k.getVariant() == com.crownfall.entity.coralknight.CoralKnightEntity.Variant.PIKEMAN ? PIKEMAN_PARTS : SHELLGUARD_PARTS).contains(bone),
+                        "head", k -> !k.isAttacking() && !k.isBlocking()),
+                0.5f, k -> 1.0f, k -> k.textureName() + "_glow"));
+        event.registerEntityRenderer(ModEntities.TIDE_WRAITH.get(), ctx -> new SimpleGeoRenderer<>(ctx,
+                new SimpleGeoModel<com.crownfall.entity.wraith.TideWraithEntity>("tide_wraith", w -> "tide_wraith", Set.of(),
+                        (w, bone) -> true, "head", w -> !w.isAttacking()),
+                0.0f, w -> 1.0f, w -> "tide_wraith_glow"));
+        event.registerEntityRenderer(ModEntities.LANTERN_FISH.get(), ctx -> new SimpleGeoRenderer<>(ctx,
+                new SimpleGeoModel<com.crownfall.entity.lanternfish.LanternFishEntity>("lantern_fish",
+                        com.crownfall.entity.lanternfish.LanternFishEntity::textureName, null),
+                0.15f, f -> 1.0f, f -> f.textureName() + "_glow"));
+        event.registerEntityRenderer(ModEntities.DROWNED_KING.get(), ctx -> new SimpleGeoRenderer<>(ctx,
+                new SimpleGeoModel<com.crownfall.entity.drownedking.DrownedKingEntity>("drowned_king", k -> "drowned_king", DROWNED_KING_SCENE,
+                        (k, bone) -> "drawing".equals(bone) == k.holdsDrawing(), "head",
+                        k -> k.isEngaged() && k.getAction() == com.crownfall.entity.drownedking.DrownedKingAction.NONE),
+                1.4f, k -> 1.0f, k -> "drowned_king_glow"));
     }
 }

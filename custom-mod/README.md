@@ -2,7 +2,7 @@
 
 Minecraft 1.20.1, Forge 47.4.29, Java 17, ForgeGradle 6 + Parchment mappings, GeckoLib 4.8.6, Curios 5.14.1 (required), Better Combat 1.9.0 (data files only). Mod ID `crownfall`, package `com.crownfall`. Licence: MIT for code, All Rights Reserved for art (owned by marko's team).
 
-## What is in it (Phase 3, 0.3.0-alpha.7)
+## What is in it (Phase 3, 0.3.0-alpha.8)
 
 | Feature | Where | Status |
 |---|---|---|
@@ -37,7 +37,14 @@ Minecraft 1.20.1, Forge 47.4.29, Java 17, ForgeGradle 6 + Parchment mappings, Ge
 | **The Forgefather** (T4 story boss, second Pentarch; forging phase 1, overheated phase 2, 9 s death scene) | `entity/forgefather/` | Done, needs a human playtest |
 | **Shard of Fire** (T4 gate item) and the **Forgefather's Keepsake** (the unfinished ring) | `item/StoryItem` | Done; the Phase 4 gates key on `crownfall:shard_of_fire` |
 | **Great Forge** | code-built placeholder + `/crownfall arena forgefather` | Placeholder until the builders' NBT arrives |
-| GameTests (58) | `gametest/CrownfallGameTests`, `MobGameTests`, `VerdantGameTests`, `EmberforgeGameTests` | All pass |
+| **Sunken Kingdom blocks** (T5): drowned marble (bricks, stairs, slab, wall, barnacled, chiseled, pillar, tiles), coral stone bricks (stairs, slab, polished), sea glass + pane, glowing kelp, sea anemone, barnacle crust | `registry/SunkenBlocks`, `block/sunken/` | Done, designer's textures; no raw coral stone texture |
+| **Sunforged** (T5): armor, longsword, spear, mace, sabre, bow, Paladin's Shield; **Tidebreaker** (12 % from the Drowned King), **Lightbringer** (x1.5 to undead, sets them alight), **Whisper** (x1.5 from behind) | `registry/ModItems` | Done, designer's art; ingot and skyglass icons are coder placeholders |
+| **T5 trinkets**: Dawnstone Ring, Paladin's Vow (undead kills heal you and allies), Sunlit Censer (slows undead near you), Skyglass Feather (slow fall while sneaking), Halcyon Signet (swim speed), Admiral's Compass (points to the nearest sunken site), Pearl of Breath, Rope-Knot Belt (half knockback in water) | `item/TrinketEffects`, `item/AdmiralsCompassItem` | Done |
+| **T5 creatures**: **coral knights** (shellguard with a frontal shell, pikeman with a hook pull; salute whoever carries the Shard of Water), **tide wraiths** (fly, water bolt, drag you under, call the others with their lantern), **lantern fish** (3 colours, schools, bucketable) | `entity/coralknight`, `wraith`, `lanternfish` | Done, need a playtest; ocean and beach stand-in spawns |
+| **The Drowned King** (T5 story boss, third Pentarch; deck phase 1, tide phase 2 with a real flood, 9 s death scene) | `entity/drownedking/` | Done, needs a human playtest |
+| **Shard of Water** (T5 gate item) and the **Drowned King's Keepsake** (a child's drawing of a ship) | `item/StoryItem` | Done; the Phase 4 gates key on `crownfall:shard_of_water` |
+| **Sunken flagship** | code-built placeholder + `/crownfall arena drowned_king` | Placeholder until the builders' NBT arrives |
+| GameTests (66) | `gametest/CrownfallGameTests`, `MobGameTests`, `VerdantGameTests`, `EmberforgeGameTests`, `SunkenGameTests` | All pass |
 
 ## How the Thornmother works (for testers and balancers)
 
@@ -60,6 +67,16 @@ Minecraft 1.20.1, Forge 47.4.29, Java 17, ForgeGradle 6 + Parchment mappings, Ge
 - **Fire and lava don't hurt him.** Fire resistance (or the Forgeheart Signet) makes the lava lines and his aura harmless, which is the point of that trinket.
 - **Same arena rules as the Thornmother:** no damage from outside the arena or from 24+ blocks; party scaling 2000 × (1 + 0.35 × (players − 1)); 30 s wipe reset; he can't be leashed, ridden, pushed or knocked back.
 - **Death** (9 s): he cools and sinks to one knee, the glow fades over 4 s, the chest grille opens at 5.2 s, Brannoc's hand reaches out with the ring at 6.0 s, his last line at 7.2 s; then **every player who fought gets the Shard of Fire and his Keepsake**, plus their own roll (`loot_tables/bosses/forgefather.json`). Advancement `crownfall:forgefather`.
+
+## How the Drowned King works (for testers and balancers)
+
+- **Arena:** his home point is where he spawned; radius 18 (config). `/crownfall arena drowned_king` lays a round deck of drowned marble tiles 14 blocks north of you with a one-block marble rail all round (it holds the tide in) and stands him at its heart.
+- **Intro** (2 s): title card "Admiral Corwen Tidesworn, Pentarch of Water", then a hint: "When the tide comes in, don't fight the water. Swim, and watch for the wave."
+- **Phase 1 (100–50 %), on the deck:** halberd chop (circle in front, hit 1.0 s, 18), halberd sweep (wide arc, hit 1.1 s, 14), hook pull (marked strip in front, hit 0.9 s, 10, drags you to him).
+- **Call the tide** at 50 % (5 s, invulnerable): at 3.5 s **the arena floods**: water fills every empty space at deck level inside the radius (waist deep). Turn it off with `drownedKing.floodsArena = false`.
+- **Phase 2, the tide:** he swims fast through the water; adds the **wave slam** (a band 16 long and 8 wide in front of him is marked, hit 1.3 s, 14, a big knockback and 3 s of breath gone) and **ring the bell** (drowned sailors rise next to each player; up to 2 + players alive, max 6).
+- **He can't drown,** and his sailors can't hurt him. Same arena rules as the Forgefather: no damage from outside the arena or from 24+ blocks; party scaling 2600 × (1 + 0.35 × (players − 1)); 30 s wipe reset (the water drains, sailors removed).
+- **Death** (9 s): the tide goes out (the water drains at 1 s), he takes the drawing out of the bottle at 4.4 s and his last line plays at 6.6 s; then **every player who fought gets the Shard of Water and his Keepsake**, plus their own roll (`loot_tables/bosses/drowned_king.json`, with a 25 % Heart of the Sea). Advancement `crownfall:drowned_king`.
 
 ## Build, test, data
 

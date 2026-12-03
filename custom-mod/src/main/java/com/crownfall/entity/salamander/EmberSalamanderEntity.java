@@ -79,7 +79,7 @@ public class EmberSalamanderEntity extends CrownfallMob {
         if (reason == MobSpawnType.SPAWNER) return true;
         if (!level.getBlockState(pos.below()).isSolid()) return false;
         for (BlockPos p : BlockPos.betweenClosed(pos.offset(-4, -2, -4), pos.offset(4, 1, 4))) {
-            if (level.getFluidState(p).is(FluidTags.LAVA)) return true;
+            if (level.hasChunk(p.getX() >> 4, p.getZ() >> 4) && level.getFluidState(p).is(FluidTags.LAVA)) return true;
         }
         return false;
     }

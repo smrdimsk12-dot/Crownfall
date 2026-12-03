@@ -140,6 +140,23 @@ public class ModSounds extends SoundDefinitionsProvider {
         borrow(FORGEFATHER_LAST_WORDS, "block.respawn_anchor.deplete");
         borrow(FORGEFATHER_ROAR, "entity.ravager.roar");
         borrow(FORGEFATHER_SLAM, "entity.generic.explode");
+        borrow(CORAL_KNIGHT_BUBBLES, "entity.drowned.ambient_water");
+        borrow(CORAL_KNIGHT_CLANK, "item.armor.equip_chain");
+        borrow(CORAL_KNIGHT_SALUTE, "item.armor.equip_iron");
+        borrow(CORAL_KNIGHT_STEP, "entity.drowned.step");
+        borrow(TIDE_WRAITH_CHIME, "block.amethyst_block.chime");
+        borrow(TIDE_WRAITH_GURGLE, "entity.drowned.ambient_water");
+        borrow(TIDE_WRAITH_MOAN, "entity.drowned.ambient");
+        borrow(TIDE_WRAITH_SPLASH, "entity.generic.splash");
+        borrow(LANTERN_FISH_BLUB, "entity.tropical_fish.ambient");
+        borrow(LANTERN_FISH_FLOP, "entity.tropical_fish.flop");
+        borrow(DROWNED_KING_BELL, "block.bell.use");
+        borrow(DROWNED_KING_BUBBLES, "block.bubble_column.upwards_ambient");
+        borrow(DROWNED_KING_GROAN, "entity.elder_guardian.ambient");
+        borrow(DROWNED_KING_LAST_WORDS, "ambient.underwater.exit");
+        borrow(DROWNED_KING_STEP, "entity.drowned.step");
+        borrow(DROWNED_KING_SWING, "entity.player.attack.sweep");
+        borrow(DROWNED_KING_WAVE, "entity.elder_guardian.curse");
         borrow(TEMPLAR_WHISPER, "ambient.soul_sand_valley.mood");
     }
 

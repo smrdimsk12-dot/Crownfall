@@ -93,6 +93,7 @@ public class ModBossLoot implements LootTableSubProvider {
                         .apply(SetItemCountFunction.setCount(UniformGenerator.between(1, 2)))))
                 .withPool(unique(ModItems.THORNMOTHERS_EMBRACE.get())));
         forgefather(out);
+        drownedKing(out);
     }
 
     /** The Forgefather: the Shard of Fire (T4 gate) and the unfinished ring for everyone who fought, Emberforge valuables, the T4 trinkets and his Hammer. */
@@ -114,6 +115,29 @@ public class ModBossLoot implements LootTableSubProvider {
                 .withPool(LootPool.lootPool().setRolls(ConstantValue.exactly(1)).add(LootItem.lootTableItem(Items.EMERALD)
                         .apply(SetItemCountFunction.setCount(UniformGenerator.between(8, 14)))))
                 .withPool(unique(ModItems.FORGEFATHERS_HAMMER.get())));
+    }
+
+    /** The Drowned King: the Shard of Water (T5 gate) and the ship drawing for everyone who fought, Sunforged gear, the T5 trinkets and Tidebreaker. */
+    private static void drownedKing(java.util.function.BiConsumer<ResourceLocation, LootTable.Builder> out) {
+        LootPool.Builder t5Trinket = LootPool.lootPool().setRolls(ConstantValue.exactly(1)).add(EmptyLootItem.emptyItem().setWeight(55));
+        ModItems.t5Trinkets().forEach(t -> t5Trinket.add(LootItem.lootTableItem(t.get()).setWeight(6)));
+        LootPool.Builder sunforged = LootPool.lootPool().setRolls(ConstantValue.exactly(1)).add(EmptyLootItem.emptyItem().setWeight(60));
+        ModItems.sunforgedWeapons().forEach(w -> sunforged.add(LootItem.lootTableItem(w.get()).setWeight(5)));
+        ModItems.sunforgedArmor().forEach(a -> sunforged.add(LootItem.lootTableItem(a.get()).setWeight(3)));
+        out.accept(com.crownfall.entity.drownedking.DrownedKingEntity.PERSONAL_LOOT, LootTable.lootTable()
+                .withPool(LootPool.lootPool().setRolls(ConstantValue.exactly(1)).add(LootItem.lootTableItem(ModItems.SHARD_OF_WATER.get())))
+                .withPool(LootPool.lootPool().setRolls(ConstantValue.exactly(1)).add(LootItem.lootTableItem(ModItems.KEEPSAKE_SHIP_DRAWING.get())))
+                .withPool(t5Trinket)
+                .withPool(sunforged)
+                .withPool(LootPool.lootPool().setRolls(ConstantValue.exactly(1)).add(LootItem.lootTableItem(ModItems.SUNFORGED_INGOT.get())
+                        .apply(SetItemCountFunction.setCount(UniformGenerator.between(2, 4)))))
+                .withPool(LootPool.lootPool().setRolls(ConstantValue.exactly(1)).add(LootItem.lootTableItem(Items.DIAMOND)
+                        .apply(SetItemCountFunction.setCount(UniformGenerator.between(3, 5)))))
+                .withPool(LootPool.lootPool().setRolls(ConstantValue.exactly(1)).add(LootItem.lootTableItem(Items.EMERALD)
+                        .apply(SetItemCountFunction.setCount(UniformGenerator.between(10, 16)))))
+                .withPool(LootPool.lootPool().setRolls(ConstantValue.exactly(1)).add(LootItem.lootTableItem(Items.HEART_OF_THE_SEA)
+                        .when(net.minecraft.world.level.storage.loot.predicates.LootItemRandomChanceCondition.randomChance(0.25f))))
+                .withPool(unique(ModItems.TIDEBREAKER.get())));
     }
 
     /** A named unique: 12 % per player per kill. */

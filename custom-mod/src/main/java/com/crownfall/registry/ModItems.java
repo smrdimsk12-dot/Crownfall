@@ -290,6 +290,10 @@ public final class ModItems {
     public static final RegistryObject<TrinketItem> ROPE_KNOT_BELT = ITEMS.register("rope_knot_belt", () -> new TrinketItem(
             new Item.Properties(), "item.crownfall.rope_knot_belt.desc"));
 
+    public static final RegistryObject<net.minecraft.world.item.MobBucketItem> LANTERN_FISH_BUCKET = ITEMS.register("lantern_fish_bucket",
+            () -> new net.minecraft.world.item.MobBucketItem(ModEntities.LANTERN_FISH, () -> net.minecraft.world.level.material.Fluids.WATER,
+                    () -> net.minecraft.sounds.SoundEvents.BUCKET_EMPTY_FISH, new Item.Properties().stacksTo(1)));
+
     // ---- spawn eggs ----
     public static final RegistryObject<ForgeSpawnEggItem> BANDIT_SPAWN_EGG = ITEMS.register("bandit_spawn_egg",
             () -> new ForgeSpawnEggItem(ModEntities.BANDIT, 0x7A5232, 0xB02A2A, new Item.Properties()));
@@ -335,6 +339,19 @@ public final class ModItems {
 
     public static final RegistryObject<ForgeSpawnEggItem> FORGEFATHER_SPAWN_EGG = ITEMS.register("forgefather_spawn_egg",
             () -> new ForgeSpawnEggItem(ModEntities.FORGEFATHER, 0x96642E, 0xFF7A1A, new Item.Properties()));
+
+    public static final RegistryObject<ForgeSpawnEggItem> CORAL_KNIGHT_SPAWN_EGG = ITEMS.register("coral_knight_spawn_egg",
+            () -> new ForgeSpawnEggItem(ModEntities.CORAL_KNIGHT, 0x287694, 0xEC8E7C, new Item.Properties()));
+    public static final RegistryObject<ForgeSpawnEggItem> TIDE_WRAITH_SPAWN_EGG = ITEMS.register("tide_wraith_spawn_egg",
+            () -> new ForgeSpawnEggItem(ModEntities.TIDE_WRAITH, 0xA48C3E, 0x66C8C0, new Item.Properties()));
+    public static final RegistryObject<ForgeSpawnEggItem> LANTERN_FISH_SPAWN_EGG = ITEMS.register("lantern_fish_spawn_egg",
+            () -> new ForgeSpawnEggItem(ModEntities.LANTERN_FISH, 0x3E98B4, 0xCAF4EE, new Item.Properties()));
+    public static final RegistryObject<ForgeSpawnEggItem> DROWNED_KING_SPAWN_EGG = ITEMS.register("drowned_king_spawn_egg",
+            () -> new ForgeSpawnEggItem(ModEntities.DROWNED_KING, 0x2C3E68, 0xD06660, new Item.Properties()));
+
+    public static List<RegistryObject<ForgeSpawnEggItem>> t5SpawnEggs() {
+        return List.of(CORAL_KNIGHT_SPAWN_EGG, TIDE_WRAITH_SPAWN_EGG, LANTERN_FISH_SPAWN_EGG, DROWNED_KING_SPAWN_EGG);
+    }
 
     public static List<RegistryObject<ForgeSpawnEggItem>> t4SpawnEggs() {
         return List.of(DEEPFORGE_DWARF_SPAWN_EGG, DWARVEN_AUTOMATON_SPAWN_EGG, EMBER_SALAMANDER_SPAWN_EGG, FORGEFATHER_SPAWN_EGG);

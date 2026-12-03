@@ -1,0 +1,40 @@
+{
+  "parent": "crownfall:root",
+  "criteria": {
+    "killed_drowned_king": {
+      "conditions": {
+        "entity": [
+          {
+            "condition": "minecraft:entity_properties",
+            "entity": "this",
+            "predicate": {
+              "type": "crownfall:drowned_king"
+            }
+          }
+        ]
+      },
+      "trigger": "minecraft:player_killed_entity"
+    }
+  },
+  "display": {
+    "announce_to_chat": true,
+    "description": {
+      "translate": "advancements.crownfall.drowned_king.description"
+    },
+    "frame": "challenge",
+    "hidden": false,
+    "icon": {
+      "item": "crownfall:shard_of_water"
+    },
+    "show_toast": true,
+    "title": {
+      "translate": "advancements.crownfall.drowned_king.title"
+    }
+  },
+  "requirements": [
+    [
+      "killed_drowned_king"
+    ]
+  ],
+  "sends_telemetry_event": true
+}

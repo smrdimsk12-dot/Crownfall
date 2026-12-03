@@ -98,6 +98,19 @@ public final class ModEntities {
             () -> EntityType.Builder.of(com.crownfall.entity.forgefather.ForgefatherEntity::new, MobCategory.MONSTER)
                     .sized(3.0f, 4.8f).fireImmune().clientTrackingRange(12).build("crownfall:forgefather"));
 
+    // ---------------------------------------------------------------- batch 4 (T5: the Sunken Kingdom)
+
+    public static final RegistryObject<EntityType<com.crownfall.entity.coralknight.CoralKnightEntity>> CORAL_KNIGHT = mob("coral_knight",
+            com.crownfall.entity.coralknight.CoralKnightEntity::new, MobCategory.MONSTER, 0.7f, 2.0f);
+    public static final RegistryObject<EntityType<com.crownfall.entity.wraith.TideWraithEntity>> TIDE_WRAITH = mob("tide_wraith",
+            com.crownfall.entity.wraith.TideWraithEntity::new, MobCategory.MONSTER, 0.8f, 1.9f);
+    public static final RegistryObject<EntityType<com.crownfall.entity.lanternfish.LanternFishEntity>> LANTERN_FISH = mob("lantern_fish",
+            com.crownfall.entity.lanternfish.LanternFishEntity::new, MobCategory.WATER_AMBIENT, 0.4f, 0.35f);
+    /** T5 story boss: 2.2 x 4.4 blocks (drowned-king.md §1). */
+    public static final RegistryObject<EntityType<com.crownfall.entity.drownedking.DrownedKingEntity>> DROWNED_KING = ENTITIES.register("drowned_king",
+            () -> EntityType.Builder.of(com.crownfall.entity.drownedking.DrownedKingEntity::new, MobCategory.MONSTER)
+                    .sized(2.2f, 4.4f).clientTrackingRange(12).build("crownfall:drowned_king"));
+
     private static <T extends net.minecraft.world.entity.Entity> RegistryObject<EntityType<T>> mob(String id, EntityType.EntityFactory<T> factory,
                                                                                                MobCategory category, float w, float h) {
         return ENTITIES.register(id, () -> EntityType.Builder.of(factory, category).sized(w, h).clientTrackingRange(10).build("crownfall:" + id));

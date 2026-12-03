@@ -233,6 +233,42 @@
     ],
     "subtitle": "subtitles.crownfall.entity.bog_troll.throw"
   },
+  "entity.coral_knight.bubbles": {
+    "sounds": [
+      {
+        "type": "event",
+        "name": "entity.drowned.ambient_water"
+      }
+    ],
+    "subtitle": "subtitles.crownfall.entity.coral_knight.bubbles"
+  },
+  "entity.coral_knight.clank": {
+    "sounds": [
+      {
+        "type": "event",
+        "name": "item.armor.equip_chain"
+      }
+    ],
+    "subtitle": "subtitles.crownfall.entity.coral_knight.clank"
+  },
+  "entity.coral_knight.salute": {
+    "sounds": [
+      {
+        "type": "event",
+        "name": "item.armor.equip_iron"
+      }
+    ],
+    "subtitle": "subtitles.crownfall.entity.coral_knight.salute"
+  },
+  "entity.coral_knight.step": {
+    "sounds": [
+      {
+        "type": "event",
+        "name": "entity.drowned.step"
+      }
+    ],
+    "subtitle": "subtitles.crownfall.entity.coral_knight.step"
+  },
   "entity.cursed_templar.clank": {
     "sounds": [
       {
@@ -322,6 +358,69 @@
       }
     ],
     "subtitle": "subtitles.crownfall.entity.deepforge_dwarf.whistle"
+  },
+  "entity.drowned_king.bell": {
+    "sounds": [
+      {
+        "type": "event",
+        "name": "block.bell.use"
+      }
+    ],
+    "subtitle": "subtitles.crownfall.entity.drowned_king.bell"
+  },
+  "entity.drowned_king.bubbles": {
+    "sounds": [
+      {
+        "type": "event",
+        "name": "block.bubble_column.upwards_ambient"
+      }
+    ],
+    "subtitle": "subtitles.crownfall.entity.drowned_king.bubbles"
+  },
+  "entity.drowned_king.groan": {
+    "sounds": [
+      {
+        "type": "event",
+        "name": "entity.elder_guardian.ambient"
+      }
+    ],
+    "subtitle": "subtitles.crownfall.entity.drowned_king.groan"
+  },
+  "entity.drowned_king.last_words": {
+    "sounds": [
+      {
+        "type": "event",
+        "name": "ambient.underwater.exit"
+      }
+    ],
+    "subtitle": "subtitles.crownfall.entity.drowned_king.last_words"
+  },
+  "entity.drowned_king.step": {
+    "sounds": [
+      {
+        "type": "event",
+        "name": "entity.drowned.step"
+      }
+    ],
+    "subtitle": "subtitles.crownfall.entity.drowned_king.step"
+  },
+  "entity.drowned_king.swing": {
+    "sounds": [
+      {
+        "type": "event",
+        "name": "entity.player.attack.sweep"
+      }
+    ],
+    "subtitle": "subtitles.crownfall.entity.drowned_king.swing"
+  },
+  "entity.drowned_king.wave": {
+    "sounds": [
+      {
+        "type": "event",
+        "name": "entity.elder_guardian.curse"
+      }
+    ],
+    "subtitle": "subtitles.crownfall.entity.drowned_king.wave"
   },
   "entity.dwarven_automaton.clunk": {
     "sounds": [
@@ -692,6 +791,24 @@
     ],
     "subtitle": "subtitles.crownfall.entity.grey_stag.stomp"
   },
+  "entity.lantern_fish.blub": {
+    "sounds": [
+      {
+        "type": "event",
+        "name": "entity.tropical_fish.ambient"
+      }
+    ],
+    "subtitle": "subtitles.crownfall.entity.lantern_fish.blub"
+  },
+  "entity.lantern_fish.flop": {
+    "sounds": [
+      {
+        "type": "event",
+        "name": "entity.tropical_fish.flop"
+      }
+    ],
+    "subtitle": "subtitles.crownfall.entity.lantern_fish.flop"
+  },
   "entity.mire_hag.cackle": {
     "sounds": [
       {
@@ -952,6 +1069,42 @@
       }
     ],
     "subtitle": "subtitles.crownfall.entity.thornmother.uproot"
+  },
+  "entity.tide_wraith.chime": {
+    "sounds": [
+      {
+        "type": "event",
+        "name": "block.amethyst_block.chime"
+      }
+    ],
+    "subtitle": "subtitles.crownfall.entity.tide_wraith.chime"
+  },
+  "entity.tide_wraith.gurgle": {
+    "sounds": [
+      {
+        "type": "event",
+        "name": "entity.drowned.ambient_water"
+      }
+    ],
+    "subtitle": "subtitles.crownfall.entity.tide_wraith.gurgle"
+  },
+  "entity.tide_wraith.moan": {
+    "sounds": [
+      {
+        "type": "event",
+        "name": "entity.drowned.ambient"
+      }
+    ],
+    "subtitle": "subtitles.crownfall.entity.tide_wraith.moan"
+  },
+  "entity.tide_wraith.splash": {
+    "sounds": [
+      {
+        "type": "event",
+        "name": "entity.generic.splash"
+      }
+    ],
+    "subtitle": "subtitles.crownfall.entity.tide_wraith.splash"
   },
   "entity.treant.crack": {
     "sounds": [

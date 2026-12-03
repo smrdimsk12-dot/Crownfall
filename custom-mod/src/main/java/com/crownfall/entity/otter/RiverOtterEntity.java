@@ -131,6 +131,8 @@ public class RiverOtterEntity extends TamableAnimal implements GeoEntity {
         if (reason == MobSpawnType.SPAWNER) return true;
         boolean water = false;
         for (BlockPos p : BlockPos.betweenClosed(pos.offset(-3, -2, -3), pos.offset(3, 1, 3))) {
+            // During world generation the level is a one-chunk region: reading outside it crashes the server.
+            if (!level.hasChunk(p.getX() >> 4, p.getZ() >> 4)) continue;
             if (level.getFluidState(p).is(FluidTags.WATER)) {
                 water = true;
                 break;
