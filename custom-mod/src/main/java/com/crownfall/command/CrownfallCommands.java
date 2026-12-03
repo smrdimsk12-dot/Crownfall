@@ -32,6 +32,9 @@ import java.util.Optional;
  *       tide stays in, and spawns the Drowned King at its heart (no structure yet).</li>
  *   <li>/crownfall arena hollow_king — builds a placeholder King's Crypt north of you (tomb slate floor,
  *       bone-brick pillars, lit campfire braziers, a throne) and seats the Hollow King on it.</li>
+ *   <li>/crownfall arena storm_paladin — builds a placeholder sky platform north of you (31 across, 7 sections
+ *       split by cyan seams, lightning rods round the edge, the builders' markers) and the Storm Paladin on its
+ *       north wedge. {@code /crownfall arena storm_paladin spire} places the builders' spire_top.nbt instead.</li>
  *   <li>/crownfall arena fallen_paladin — builds the placeholder cathedral crossing around you and
  *       spawns the Fallen Paladin before the altar (docs/art/specs/ruined-cathedral.md).</li>
  * </ul>
@@ -113,7 +116,24 @@ public final class CrownfallCommands {
                     }
                     src.sendSuccess(() -> Component.literal("Placeholder King's Crypt built. The Hollow King sits on his throne to the north. Bring flint and steel."), true);
                     return 1;
-                }))));
+                })).then(Commands.literal("storm_paladin").executes(ctx -> {
+                    CommandSourceStack src = ctx.getSource();
+                    BlockPos center = BlockPos.containing(src.getPosition()).offset(0, 0, -(STORM_FLOOR_RADIUS + 4));
+                    if (buildSkyPlatform(src.getLevel(), center) == null) {
+                        src.sendFailure(Component.literal("Could not spawn the Storm Paladin."));
+                        return 0;
+                    }
+                    src.sendSuccess(() -> Component.literal("Placeholder sky platform built to the north. The Storm Paladin waits on the far wedge. Keep moving."), true);
+                    return 1;
+                }).then(Commands.literal("spire").executes(ctx -> {
+                    CommandSourceStack src = ctx.getSource();
+                    if (placeSpireTop(src.getLevel(), BlockPos.containing(src.getPosition())) == null) {
+                        src.sendFailure(Component.literal("Could not place " + SPIRE_TOP + " or find its spawn:storm_paladin marker."));
+                        return 0;
+                    }
+                    src.sendSuccess(() -> Component.literal("The builders' spire top placed around you. The Storm Paladin waits on the north wedge."), true);
+                    return 1;
+                })))));
     }
 
     /** Places the placeholder hall with its minimum corner at origin and spawns the Lord. Public for GameTests. */
@@ -324,6 +344,117 @@ public final class CrownfallCommands {
         boss.setHome(center);
         boss.finalizeSpawn(level, level.getCurrentDifficultyAt(center), MobSpawnType.COMMAND, null, null);
         level.addFreshEntity(boss);
+        return boss;
+    }
+
+    // ---------------------------------------------------------------- the Storm Paladin
+
+    /** Spec 72: the fight floor is 31 across. */
+    public static final int STORM_FLOOR_RADIUS = 15;
+    public static final ResourceLocation SPIRE_TOP = ResourceLocation.fromNamespaceAndPath(Crownfall.MOD_ID, "storm_citadel/spire_top");
+
+    /**
+     * A code-built stand-in for the Storm Citadel's spire top (storm-citadel.md §5 D): a flat round floor 31
+     * across (sky marble stand-ins: calcite and quartz bricks), split into a round centre and six wedges by
+     * seams of cyan glazed terracotta, a rim with a broken parapet, six lightning rods on quartz posts, and
+     * the same Data-mode markers the builders place (platform:1-7 under the floor, arena:center,
+     * spawn:storm_paladin on the north wedge, arena:door in the south gap). The ground below is cleared so the
+     * gaps open onto a drop. Public for GameTests.
+     */
+    public static com.crownfall.entity.stormpaladin.StormPaladinEntity buildSkyPlatform(ServerLevel level, BlockPos center) {
+        net.minecraft.world.level.block.state.BlockState marble = net.minecraft.world.level.block.Blocks.CALCITE.defaultBlockState();
+        net.minecraft.world.level.block.state.BlockState bricks = net.minecraft.world.level.block.Blocks.QUARTZ_BRICKS.defaultBlockState();
+        net.minecraft.world.level.block.state.BlockState seam = com.crownfall.entity.stormpaladin.StormArena.SEAM.defaultBlockState();
+        net.minecraft.world.level.block.state.BlockState wall = net.minecraft.world.level.block.Blocks.DIORITE_WALL.defaultBlockState();
+        net.minecraft.world.level.block.state.BlockState post = net.minecraft.world.level.block.Blocks.QUARTZ_PILLAR.defaultBlockState();
+        net.minecraft.world.level.block.state.BlockState rod = net.minecraft.world.level.block.Blocks.LIGHTNING_ROD.defaultBlockState();
+        net.minecraft.world.level.block.state.BlockState air = net.minecraft.world.level.block.Blocks.AIR.defaultBlockState();
+        int r = STORM_FLOOR_RADIUS;
+        for (int dx = -r - 3; dx <= r + 3; dx++) {
+            for (int dz = -r - 3; dz <= r + 3; dz++) {
+                double d = Math.sqrt(dx * dx + dz * dz);
+                if (d > r + 2.5) continue;
+                for (int y = -6; y <= 12; y++) level.setBlock(center.offset(dx, y, dz), air, 2);
+                if (d <= r + 0.5) {
+                    level.setBlock(center.offset(dx, -1, dz), isSeam(dx, dz) ? seam : ((dx + dz) % 2 == 0 ? marble : bricks), 2);
+                    level.setBlock(center.offset(dx, -2, dz), marble, 2);
+                } else {
+                    level.setBlock(center.offset(dx, -1, dz), bricks, 2);
+                    level.setBlock(center.offset(dx, -2, dz), bricks, 2);
+                    boolean door = dz > 0 && Math.abs(dx) <= 1;
+                    boolean broken = Math.floorMod(dx * 7 + dz * 3, 11) == 0;
+                    if (d > r + 1.5 && !door && !broken) level.setBlock(center.offset(dx, 0, dz), wall, 3);
+                }
+            }
+        }
+        // Lightning rods on posts round the edge, one by each seam.
+        for (int k = 0; k < 6; k++) {
+            double a = Math.toRadians(30 + 60 * k);
+            BlockPos base = center.offset((int) Math.round(Math.sin(a) * (r + 2)), 0, (int) Math.round(-Math.cos(a) * (r + 2)));
+            for (int y = 0; y < 5; y++) level.setBlock(base.above(y), post, 2);
+            level.setBlock(base.above(5), rod, 3);
+        }
+        // The builders' markers.
+        placeMarker(level, center.below(2), "platform:1");
+        for (int k = 0; k < 6; k++) {
+            double a = Math.toRadians(60 * k);
+            placeMarker(level, center.offset((int) Math.round(Math.sin(a) * 10), -2, (int) Math.round(-Math.cos(a) * 10)), "platform:" + (k + 2));
+        }
+        placeMarker(level, center, com.crownfall.entity.stormpaladin.StormArena.CENTER);
+        BlockPos spawn = center.offset(0, 0, -10);
+        placeMarker(level, spawn, com.crownfall.entity.stormpaladin.StormArena.SPAWN);
+        placeMarker(level, center.offset(0, 0, r + 2), com.crownfall.entity.stormpaladin.StormArena.DOOR);
+        return spawnStormPaladin(level, spawn, center);
+    }
+
+    /** True for a seam column: the ring round the centre section and six spokes between the wedges. */
+    static boolean isSeam(int dx, int dz) {
+        double d = Math.sqrt(dx * dx + dz * dz);
+        if (d <= 4.5) return false;
+        if (d <= 5.5) return true;
+        double phi = Math.atan2(dx, -dz);
+        for (int k = 0; k < 6; k++) {
+            double s = Math.toRadians(30 + 60 * k);
+            if (Math.cos(phi - s) > 0 && d * Math.abs(Math.sin(phi - s)) < 0.5) return true;
+        }
+        return false;
+    }
+
+    /** A Data-mode structure block with a marker name, as the builders place them. */
+    public static void placeMarker(ServerLevel level, BlockPos pos, String name) {
+        level.setBlock(pos, net.minecraft.world.level.block.Blocks.STRUCTURE_BLOCK.defaultBlockState()
+                .setValue(net.minecraft.world.level.block.StructureBlock.MODE, net.minecraft.world.level.block.state.properties.StructureMode.DATA), 2);
+        if (level.getBlockEntity(pos) instanceof net.minecraft.world.level.block.entity.StructureBlockEntity be) {
+            be.setMode(net.minecraft.world.level.block.state.properties.StructureMode.DATA);
+            be.setMetaData(name);
+            be.setChanged();
+        }
+    }
+
+    /** Places the builders' spire top with its arena:door just south of you and spawns her on spawn:storm_paladin. */
+    public static com.crownfall.entity.stormpaladin.StormPaladinEntity placeSpireTop(ServerLevel level, BlockPos player) {
+        Optional<StructureTemplate> template = level.getStructureManager().get(SPIRE_TOP);
+        if (template.isEmpty()) return null;
+        BlockPos origin = player.offset(-18, -19, -33);
+        template.get().placeInWorld(level, origin, origin, new StructurePlaceSettings(), level.random, 2);
+        BlockPos center = null, spawn = null;
+        for (var m : com.crownfall.entity.stormpaladin.StormArena.findMarkers(level, origin.offset(18, 19, 18), 22, 6, 6)) {
+            if (m.name().equals(com.crownfall.entity.stormpaladin.StormArena.CENTER)) center = m.pos();
+            if (m.name().equals(com.crownfall.entity.stormpaladin.StormArena.SPAWN)) spawn = m.pos();
+        }
+        if (spawn == null) return null;
+        return spawnStormPaladin(level, spawn, center != null ? center : spawn);
+    }
+
+    private static com.crownfall.entity.stormpaladin.StormPaladinEntity spawnStormPaladin(ServerLevel level, BlockPos spawn, BlockPos center) {
+        com.crownfall.entity.stormpaladin.StormPaladinEntity boss = ModEntities.STORM_PALADIN.get().create(level);
+        if (boss == null) return null;
+        Vec3 at = Vec3.atBottomCenterOf(spawn);
+        boss.moveTo(at.x, at.y, at.z, 0, 0); // yaw 0 = facing south, toward the way in
+        boss.setHome(center);
+        boss.finalizeSpawn(level, level.getCurrentDifficultyAt(center), MobSpawnType.COMMAND, null, null);
+        level.addFreshEntity(boss);
+        boss.scanArena(); // reads (and clears) the markers now, so none of them show
         return boss;
     }
 }

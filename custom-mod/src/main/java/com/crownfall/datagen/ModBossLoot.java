@@ -95,6 +95,7 @@ public class ModBossLoot implements LootTableSubProvider {
         forgefather(out);
         drownedKing(out);
         hollowKing(out);
+        stormPaladin(out);
     }
 
     /** The Forgefather: the Shard of Fire (T4 gate) and the unfinished ring for everyone who fought, Emberforge valuables, the T4 trinkets and his Hammer. */
@@ -159,6 +160,32 @@ public class ModBossLoot implements LootTableSubProvider {
                         .apply(SetItemCountFunction.setCount(UniformGenerator.between(3, 6)))))
                 .withPool(LootPool.lootPool().setRolls(ConstantValue.exactly(1)).add(LootItem.lootTableItem(Items.ECHO_SHARD)
                         .apply(SetItemCountFunction.setCount(UniformGenerator.between(2, 4)))))
+                .withPool(LootPool.lootPool().setRolls(ConstantValue.exactly(1)).add(LootItem.lootTableItem(Items.EMERALD)
+                        .apply(SetItemCountFunction.setCount(UniformGenerator.between(12, 18))))));
+    }
+
+    /**
+     * The Storm Paladin: the Shard of Sky (gate_6, like the Shard of Stone) and her ribbon for everyone who fought,
+     * the Shattered Sky trinkets (the storm-glass ring and windrunner sash have no other home yet), Abyssal gear
+     * (T6 has no sky gear set) and valuables.
+     */
+    private static void stormPaladin(java.util.function.BiConsumer<ResourceLocation, LootTable.Builder> out) {
+        LootPool.Builder skyTrinket = LootPool.lootPool().setRolls(ConstantValue.exactly(1)).add(EmptyLootItem.emptyItem().setWeight(50));
+        ModItems.skyTrinkets().forEach(t -> skyTrinket.add(LootItem.lootTableItem(t.get()).setWeight(12)));
+        LootPool.Builder abyssal = LootPool.lootPool().setRolls(ConstantValue.exactly(1)).add(EmptyLootItem.emptyItem().setWeight(55));
+        ModItems.abyssalWeapons().forEach(w -> abyssal.add(LootItem.lootTableItem(w.get()).setWeight(6)));
+        ModItems.abyssalArmor().forEach(a -> abyssal.add(LootItem.lootTableItem(a.get()).setWeight(4)));
+        out.accept(com.crownfall.entity.stormpaladin.StormPaladinEntity.PERSONAL_LOOT, LootTable.lootTable()
+                .withPool(LootPool.lootPool().setRolls(ConstantValue.exactly(1)).add(LootItem.lootTableItem(ModItems.SHARD_OF_SKY.get())))
+                .withPool(LootPool.lootPool().setRolls(ConstantValue.exactly(1)).add(LootItem.lootTableItem(ModItems.KEEPSAKE_SQUIRES_RIBBON.get())))
+                .withPool(skyTrinket)
+                .withPool(abyssal)
+                .withPool(LootPool.lootPool().setRolls(ConstantValue.exactly(1)).add(LootItem.lootTableItem(ModItems.SKYGLASS_SHARD.get())
+                        .apply(SetItemCountFunction.setCount(UniformGenerator.between(3, 6)))))
+                .withPool(LootPool.lootPool().setRolls(ConstantValue.exactly(1)).add(LootItem.lootTableItem(ModItems.ABYSSAL_INGOT.get())
+                        .apply(SetItemCountFunction.setCount(UniformGenerator.between(2, 4)))))
+                .withPool(LootPool.lootPool().setRolls(ConstantValue.exactly(1)).add(LootItem.lootTableItem(Items.DIAMOND)
+                        .apply(SetItemCountFunction.setCount(UniformGenerator.between(3, 6)))))
                 .withPool(LootPool.lootPool().setRolls(ConstantValue.exactly(1)).add(LootItem.lootTableItem(Items.EMERALD)
                         .apply(SetItemCountFunction.setCount(UniformGenerator.between(12, 18))))));
     }

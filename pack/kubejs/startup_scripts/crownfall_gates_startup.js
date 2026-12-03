@@ -31,7 +31,7 @@ global.CROWNFALL_GATE_NAMES = {
   'crownfall:gate_3': 'the Thornmother',
   'crownfall:gate_4': 'the Forgefather',
   'crownfall:gate_5': 'the Drowned King',
-  'crownfall:gate_6': 'the Hollow King',
+  'crownfall:gate_6': 'the Hollow King or the Storm Paladin',
   'crownfall:gate_7': 'the Ender Dragon'
 }
 

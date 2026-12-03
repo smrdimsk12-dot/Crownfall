@@ -1,0 +1,10 @@
+{
+  "type": "forge:add_spawns",
+  "biomes": "#crownfall:shattered_sky_mob_spawn_biomes",
+  "spawners": {
+    "type": "crownfall:sky_whale",
+    "weight": 3,
+    "minCount": 1,
+    "maxCount": 3
+  }
+}

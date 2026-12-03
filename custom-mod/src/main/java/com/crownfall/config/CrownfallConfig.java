@@ -128,6 +128,20 @@ public final class CrownfallConfig {
         public final ForgeConfigSpec.IntValue hollowKingWipeResetSeconds;
         public final ForgeConfigSpec.IntValue hollowKingLevel;
 
+        public final ForgeConfigSpec.DoubleValue stormPaladinBaseHealth;
+        public final ForgeConfigSpec.DoubleValue stormPaladinArmor;
+        public final ForgeConfigSpec.DoubleValue stormPaladinThrustDamage;
+        public final ForgeConfigSpec.DoubleValue stormPaladinSpinDamage;
+        public final ForgeConfigSpec.DoubleValue stormPaladinRisingCutDamage;
+        public final ForgeConfigSpec.DoubleValue stormPaladinLightningDamage;
+        public final ForgeConfigSpec.DoubleValue stormPaladinDashDamage;
+        public final ForgeConfigSpec.DoubleValue stormPaladinWindPush;
+        public final ForgeConfigSpec.DoubleValue stormPaladinPartyPerPlayer;
+        public final ForgeConfigSpec.BooleanValue stormPaladinBreaksFloor;
+        public final ForgeConfigSpec.IntValue stormPaladinArenaRadius;
+        public final ForgeConfigSpec.IntValue stormPaladinWipeResetSeconds;
+        public final ForgeConfigSpec.IntValue stormPaladinLevel;
+
         Common(ForgeConfigSpec.Builder b) {
             b.comment("Crownfall mob scaling engine v1 (spec §8.2). Values per preset are in docs/balance/scaling.csv.").push("scaling");
             scalingEnabled = b.comment("Master switch for the level engine. When off, mobs keep their normal stats and show no level.")
@@ -304,6 +318,28 @@ public final class CrownfallConfig {
                     .defineInRange("wipeResetSeconds", 30, 1, 600);
             hollowKingLevel = b.comment("Level shown for the Hollow King.")
                     .defineInRange("level", 65, 1, 100);
+            b.pop();
+
+            b.comment("The Storm Paladin, T6 story boss. At half health she breaks the floor into platforms and fights as the storm (docs/balance/bosses.csv).").push("stormPaladin");
+            stormPaladinBaseHealth = b.comment("Max health for one player. Party scaling multiplies this.")
+                    .defineInRange("baseHealth", 3000.0, 1, 100000);
+            stormPaladinArmor = b.defineInRange("armor", 12.0, 0, 30);
+            stormPaladinThrustDamage = b.comment("Glaive thrust: a strip in front of her.").defineInRange("glaiveThrustDamage", 18.0, 0, 1000);
+            stormPaladinSpinDamage = b.comment("Glaive spin: a ring round her, hits twice.").defineInRange("glaiveSpinDamage", 13.0, 0, 1000);
+            stormPaladinRisingCutDamage = b.comment("Rising cut: an arc in front that throws the player up.").defineInRange("risingCutDamage", 15.0, 0, 1000);
+            stormPaladinLightningDamage = b.comment("Call lightning (phase 2): everyone on the struck platform.").defineInRange("lightningDamage", 16.0, 0, 1000);
+            stormPaladinDashDamage = b.comment("Bolt dash (phase 2): the shock where she lands.").defineInRange("boltDashDamage", 8.0, 0, 1000);
+            stormPaladinWindPush = b.comment("Phase 2 wind gust: how hard it pushes players sideways.").defineInRange("windPush", 0.6, 0, 5);
+            stormPaladinPartyPerPlayer = b.comment("Max health multiplier per extra player in the arena: 1 + x * (players - 1).")
+                    .defineInRange("partyHealthPerPlayer", 0.35, 0, 5);
+            stormPaladinBreaksFloor = b.comment("Whether phase 2 really breaks the arena floor into platforms (mended when the fight ends).")
+                    .define("breaksFloor", true);
+            stormPaladinArenaRadius = b.comment("Arena radius in blocks around the arena centre (the arena:center marker, or her spawn).")
+                    .defineInRange("arenaRadius", 18, 8, 64);
+            stormPaladinWipeResetSeconds = b.comment("Seconds with no living player in the arena before the fight resets to full health.")
+                    .defineInRange("wipeResetSeconds", 30, 1, 600);
+            stormPaladinLevel = b.comment("Level shown for the Storm Paladin.")
+                    .defineInRange("level", 68, 1, 100);
             b.pop();
         }
     }

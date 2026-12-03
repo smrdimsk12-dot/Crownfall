@@ -85,6 +85,10 @@ public final class Crownfall {
         event.put(ModEntities.GRAVE_HOUND.get(), com.crownfall.entity.hound.GraveHoundEntity.createAttributes().build());
         event.put(ModEntities.CRYPT_LANTERN.get(), com.crownfall.entity.cryptlantern.CryptLanternEntity.createAttributes().build());
         event.put(ModEntities.HOLLOW_KING.get(), com.crownfall.entity.hollowking.HollowKingEntity.createAttributes().build());
+        event.put(ModEntities.SKY_HARPY.get(), com.crownfall.entity.harpy.SkyHarpyEntity.createAttributes().build());
+        event.put(ModEntities.STORM_ELEMENTAL.get(), com.crownfall.entity.stormelemental.StormElementalEntity.createAttributes().build());
+        event.put(ModEntities.SKY_WHALE.get(), com.crownfall.entity.skywhale.SkyWhaleEntity.createAttributes().build());
+        event.put(ModEntities.STORM_PALADIN.get(), com.crownfall.entity.stormpaladin.StormPaladinEntity.createAttributes().build());
     }
 
     private void registerSpawnPlacements(SpawnPlacementRegisterEvent event) {
@@ -115,6 +119,12 @@ public final class Crownfall {
         ground(event, ModEntities.HOLLOW_CULTIST.get(), Monster::checkMonsterSpawnRules);
         ground(event, ModEntities.GRAVE_HOUND.get(), Monster::checkMonsterSpawnRules);
         ground(event, ModEntities.CRYPT_LANTERN.get(), Monster::checkMonsterSpawnRules); // they drift over beaches and shallows at night
+        // The Shattered Sky: harpies and elementals spawn on island (or, for now, peak) ground by day and night;
+        // whales only in open air (biome tag crownfall:shattered_sky_mob_spawn_biomes, filled by the dimension).
+        ground(event, ModEntities.SKY_HARPY.get(), Monster::checkAnyLightMonsterSpawnRules);
+        ground(event, ModEntities.STORM_ELEMENTAL.get(), Monster::checkAnyLightMonsterSpawnRules);
+        event.register(ModEntities.SKY_WHALE.get(), SpawnPlacements.Type.NO_RESTRICTIONS, Heightmap.Types.MOTION_BLOCKING_NO_LEAVES,
+                com.crownfall.entity.skywhale.SkyWhaleEntity::checkWhaleSpawnRules, SpawnPlacementRegisterEvent.Operation.REPLACE);
         event.register(ModEntities.LANTERN_FISH.get(), SpawnPlacements.Type.IN_WATER, Heightmap.Types.MOTION_BLOCKING_NO_LEAVES,
                 net.minecraft.world.entity.animal.WaterAnimal::checkSurfaceWaterAnimalSpawnRules, SpawnPlacementRegisterEvent.Operation.REPLACE);
     }

@@ -1088,6 +1088,186 @@
     ],
     "subtitle": "subtitles.crownfall.entity.river_otter.squeak"
   },
+  "entity.sky_harpy.cackle": {
+    "sounds": [
+      {
+        "type": "event",
+        "name": "entity.witch.celebrate"
+      }
+    ],
+    "subtitle": "subtitles.crownfall.entity.sky_harpy.cackle"
+  },
+  "entity.sky_harpy.flap": {
+    "sounds": [
+      {
+        "type": "event",
+        "name": "entity.parrot.fly"
+      }
+    ],
+    "subtitle": "subtitles.crownfall.entity.sky_harpy.flap"
+  },
+  "entity.sky_harpy.jingle": {
+    "sounds": [
+      {
+        "type": "event",
+        "name": "block.note_block.bell"
+      }
+    ],
+    "subtitle": "subtitles.crownfall.entity.sky_harpy.jingle"
+  },
+  "entity.sky_harpy.screech": {
+    "sounds": [
+      {
+        "type": "event",
+        "name": "entity.phantom.ambient"
+      }
+    ],
+    "subtitle": "subtitles.crownfall.entity.sky_harpy.screech"
+  },
+  "entity.sky_harpy.whoosh": {
+    "sounds": [
+      {
+        "type": "event",
+        "name": "entity.phantom.swoop"
+      }
+    ],
+    "subtitle": "subtitles.crownfall.entity.sky_harpy.whoosh"
+  },
+  "entity.sky_whale.breath": {
+    "sounds": [
+      {
+        "type": "event",
+        "name": "entity.horse.breathe"
+      }
+    ],
+    "subtitle": "subtitles.crownfall.entity.sky_whale.breath"
+  },
+  "entity.sky_whale.song": {
+    "sounds": [
+      {
+        "type": "event",
+        "name": "block.conduit.ambient"
+      }
+    ],
+    "subtitle": "subtitles.crownfall.entity.sky_whale.song"
+  },
+  "entity.sky_whale.swoosh": {
+    "sounds": [
+      {
+        "type": "event",
+        "name": "entity.phantom.flap"
+      }
+    ],
+    "subtitle": "subtitles.crownfall.entity.sky_whale.swoosh"
+  },
+  "entity.storm_elemental.gust": {
+    "sounds": [
+      {
+        "type": "event",
+        "name": "item.elytra.flying"
+      }
+    ],
+    "subtitle": "subtitles.crownfall.entity.storm_elemental.gust"
+  },
+  "entity.storm_elemental.rain": {
+    "sounds": [
+      {
+        "type": "event",
+        "name": "weather.rain"
+      }
+    ],
+    "subtitle": "subtitles.crownfall.entity.storm_elemental.rain"
+  },
+  "entity.storm_elemental.rumble": {
+    "sounds": [
+      {
+        "type": "event",
+        "name": "entity.lightning_bolt.thunder"
+      }
+    ],
+    "subtitle": "subtitles.crownfall.entity.storm_elemental.rumble"
+  },
+  "entity.storm_elemental.thud": {
+    "sounds": [
+      {
+        "type": "event",
+        "name": "block.anvil.land"
+      }
+    ],
+    "subtitle": "subtitles.crownfall.entity.storm_elemental.thud"
+  },
+  "entity.storm_elemental.zap": {
+    "sounds": [
+      {
+        "type": "event",
+        "name": "entity.lightning_bolt.impact"
+      }
+    ],
+    "subtitle": "subtitles.crownfall.entity.storm_elemental.zap"
+  },
+  "entity.storm_paladin.crack": {
+    "sounds": [
+      {
+        "type": "event",
+        "name": "entity.lightning_bolt.impact"
+      }
+    ],
+    "subtitle": "subtitles.crownfall.entity.storm_paladin.crack"
+  },
+  "entity.storm_paladin.last_words": {
+    "sounds": [
+      {
+        "type": "event",
+        "name": "block.amethyst_block.chime"
+      }
+    ],
+    "subtitle": "subtitles.crownfall.entity.storm_paladin.last_words"
+  },
+  "entity.storm_paladin.laugh": {
+    "sounds": [
+      {
+        "type": "event",
+        "name": "entity.vindicator.celebrate"
+      }
+    ],
+    "subtitle": "subtitles.crownfall.entity.storm_paladin.laugh"
+  },
+  "entity.storm_paladin.step": {
+    "sounds": [
+      {
+        "type": "event",
+        "name": "block.chain.step"
+      }
+    ],
+    "subtitle": "subtitles.crownfall.entity.storm_paladin.step"
+  },
+  "entity.storm_paladin.swing": {
+    "sounds": [
+      {
+        "type": "event",
+        "name": "entity.player.attack.sweep"
+      }
+    ],
+    "subtitle": "subtitles.crownfall.entity.storm_paladin.swing"
+  },
+  "entity.storm_paladin.thunder": {
+    "sounds": [
+      {
+        "type": "event",
+        "name": "entity.lightning_bolt.thunder"
+      }
+    ],
+    "subtitle": "subtitles.crownfall.entity.storm_paladin.thunder"
+  },
+  "entity.storm_paladin.wind": {
+    "sounds": [
+      {
+        "type": "event",
+        "name": "item.elytra.flying"
+      }
+    ],
+    "subtitle": "subtitles.crownfall.entity.storm_paladin.wind"
+  },
   "entity.thornling.burrow": {
     "sounds": [
       {
