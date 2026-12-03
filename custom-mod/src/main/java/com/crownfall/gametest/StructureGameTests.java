@@ -147,4 +147,25 @@ public final class StructureGameTests {
         h.assertTrue(!ArenaMarkers.findNear(level, at, "spawn:goblin_boss", 128).isEmpty(), "the Big Heap is at the end of the warrens");
         h.succeed();
     }
+
+    private static void dimStructure(GameTestHelper h, String dim, String build, int y) {
+        ServerLevel level = h.getLevel().getServer().getLevel(net.minecraft.resources.ResourceKey.create(
+                net.minecraft.core.registries.Registries.DIMENSION, ResourceLocation.parse(dim)));
+        h.assertTrue(level != null, "dimension " + dim);
+        BoundingBox bb = com.crownfall.world.StructurePlacer.place(level, id(build), new BlockPos(3000, y, 3000));
+        h.assertTrue(bb != null, build + " starts in " + dim);
+        h.succeed();
+    }
+
+    @GameTest(template = PLATFORM, timeoutTicks = 800)
+    public static void heartwoodGladeGeneratesInTheVerdantReach(GameTestHelper h) { dimStructure(h, "crownfall:verdant_reach", "heartwood_glade", 100); }
+
+    @GameTest(template = PLATFORM, timeoutTicks = 800)
+    public static void drownedThroneGeneratesInTheSunkenKingdom(GameTestHelper h) { dimStructure(h, "crownfall:sunken_kingdom", "drowned_throne", 60); }
+
+    @GameTest(template = PLATFORM, timeoutTicks = 800)
+    public static void eclipseThroneGeneratesInTheThroneRealm(GameTestHelper h) { dimStructure(h, "crownfall:throne_realm", "throne_realm", 60); }
+
+    @GameTest(template = PLATFORM, timeoutTicks = 800)
+    public static void heraldsLandingGeneratesInTheEnd(GameTestHelper h) { dimStructure(h, "minecraft:the_end", "heralds_landing", 60); }
 }
