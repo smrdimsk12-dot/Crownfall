@@ -1,0 +1,21 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "key": {
+    "A": {
+      "item": "minecraft:amethyst_shard"
+    },
+    "C": {
+      "item": "crownfall:crownsteel_ingot"
+    }
+  },
+  "pattern": [
+    " A ",
+    "C C",
+    " C "
+  ],
+  "result": {
+    "item": "crownfall:crownbearers_signet"
+  },
+  "show_notification": true
+}

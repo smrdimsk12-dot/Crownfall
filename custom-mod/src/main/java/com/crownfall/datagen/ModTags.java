@@ -83,6 +83,7 @@ public final class ModTags {
             tag(BlockTags.MINEABLE_WITH_PICKAXE).add(com.crownfall.registry.ModBlocks.SUN_SHRINE.get(), com.crownfall.registry.ModBlocks.CANDELABRUM.get(),
                     com.crownfall.registry.ModBlocks.RELIQUARY.get(), com.crownfall.registry.ModBlocks.KNIGHT_EFFIGY.get(),
                     com.crownfall.registry.ModBlocks.GREAT_BELL_CRACKED.get());
+            tag(BlockTags.MINEABLE_WITH_AXE).add(com.crownfall.registry.EndgameItems.BOUNTY_BOARD.get());
             verdant();
             EmberforgeBlocks.pickaxe().forEach(b -> tag(BlockTags.MINEABLE_WITH_PICKAXE).add(b.get()));
             tag(BlockTags.NEEDS_DIAMOND_TOOL).add(EmberforgeBlocks.EMBER_ORE.get());
@@ -195,6 +196,7 @@ public final class ModTags {
         @Override
         protected void addTags(HolderLookup.Provider provider) {
             copyVerdant(this::copy);
+            EndgameData.tags(this::tag);
             tag(curios("ring")).add(com.crownfall.registry.ModItems.COPPER_BAND.get(), com.crownfall.registry.ModItems.BANDIT_SIGNET.get());
             tag(curios("necklace")).add(com.crownfall.registry.ModItems.PILGRIMS_PENDANT.get());
             tag(curios("belt")).add(com.crownfall.registry.ModItems.SQUIRES_BELT.get());

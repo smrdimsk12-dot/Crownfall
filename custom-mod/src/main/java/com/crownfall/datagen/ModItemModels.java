@@ -101,6 +101,7 @@ public class ModItemModels extends ItemModelProvider {
         basicItem(ModItems.SHARD_OF_SKY.getId());
         basicItem(ModItems.KEEPSAKE_SQUIRES_RIBBON.getId());
         for (var egg : ModItems.skySpawnEggs()) withExistingParent(egg.getId().getPath(), mcLoc("item/template_spawn_egg"));
+        EndgameData.models(this);
         withExistingParent(ModItems.BANDIT_SPAWN_EGG.getId().getPath(), mcLoc("item/template_spawn_egg"));
         withExistingParent(ModItems.BANDIT_LORD_SPAWN_EGG.getId().getPath(), mcLoc("item/template_spawn_egg"));
         withExistingParent(ModItems.FALLEN_PALADIN_SPAWN_EGG.getId().getPath(), mcLoc("item/template_spawn_egg"));
@@ -122,7 +123,7 @@ public class ModItemModels extends ItemModelProvider {
     }
 
     /** The designer's 3D model in hand (its length sells the reach), the flat icon in the inventory, on the ground and in frames. */
-    private void heldModel(String name) {
+    void heldModel(String name) {
         ModelFile held = new ModelFile.ExistingModelFile(modLoc("item/" + name + "_held"), existingFileHelper);
         getBuilder(name).customLoader(SeparateTransformsModelBuilder::begin)
                 .base(nested().parent(held))
@@ -137,11 +138,14 @@ public class ModItemModels extends ItemModelProvider {
     }
 
     /** Vanilla crossbow display and the six frames (standby, pulling 0-2, arrow, firework). */
-    private void crossbow(String name) {
+    void crossbow(String name) {
         ItemModelBuilder bow = withExistingParent(name, mcLoc("item/crossbow")).texture("layer0", modLoc("item/" + name + "_standby"));
         String[] frames = {"pulling_0", "pulling_1", "pulling_2", "arrow", "firework"};
         for (String f : frames) {
-            ModelFile model = withExistingParent(name + "_" + f, mcLoc("item/crossbow")).texture("layer0", modLoc("item/" + name + "_" + f));
+            String tex = name + "_" + f;
+            // Eternium's art batch has no firework frame: the loaded-arrow frame stands in.
+            if (f.equals("firework") && !existingFileHelper.exists(modLoc("item/" + tex), net.minecraft.server.packs.PackType.CLIENT_RESOURCES, ".png", "textures")) tex = name + "_arrow";
+            ModelFile model = withExistingParent(name + "_" + f, mcLoc("item/crossbow")).texture("layer0", modLoc("item/" + tex));
             ItemModelBuilder.OverrideBuilder o = bow.override();
             switch (f) {
                 case "pulling_0" -> o.predicate(mcLoc("pulling"), 1f);
@@ -155,7 +159,7 @@ public class ModItemModels extends ItemModelProvider {
     }
 
     /** Vanilla shield display (drawn by CrownfallShieldRenderer) and the raised-shield pose. */
-    private void shield(String name, String particle) {
+    void shield(String name, String particle) {
         ModelFile blocking = withExistingParent(name + "_blocking", mcLoc("item/shield_blocking")).texture("particle", mcLoc(particle));
         withExistingParent(name, mcLoc("item/shield")).texture("particle", mcLoc(particle))
                 .override().predicate(mcLoc("blocking"), 1f).model(blocking).end();
@@ -165,7 +169,7 @@ public class ModItemModels extends ItemModelProvider {
         bow(ModItems.SQUIRES_STEEL_SHORTBOW.getId().getPath());
     }
 
-    private void bow(String name) {
+    void bow(String name) {
         ItemModelBuilder bow = withExistingParent(name, mcLoc("item/bow")).texture("layer0", modLoc("item/" + name));
         float[] pulls = {0f, 0.65f, 0.9f};
         for (int i = 0; i < 3; i++) {

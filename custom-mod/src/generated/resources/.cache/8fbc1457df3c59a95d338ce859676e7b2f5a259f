@@ -1,4 +1,4 @@
-// 1.20.1	2026-12-03T14:20:57.342433365	Block States: crownfall
+// 1.20.1	2026-12-03T18:13:38.9681281	Block States: crownfall
 fceb0474110376ad7ae1a45fabb4bba5079eca7c assets/crownfall/blockstates/abyssal_ingot_block.json
 4c2066da4481b6476ef850ee1ff3991600c4dc05 assets/crownfall/blockstates/abyssal_iron_ore.json
 f42691a5824fd763c60db43513e185d142ca43fd assets/crownfall/blockstates/ancientwood_door.json
@@ -26,6 +26,7 @@ eb9285a30b1ab4f7cb51804981ed9d9668b10074 assets/crownfall/blockstates/basalt_pil
 493cb958ff035bc1bcc304c45cd45f6267ac5c5c assets/crownfall/blockstates/bone_brick_slab.json
 30cee4631d88036a64993102039deea8cc38dc36 assets/crownfall/blockstates/bone_brick_stairs.json
 634cca41686361c8f756b2cda843fe58f61c4ccc assets/crownfall/blockstates/bone_brick_wall.json
+31151e19f50a4fdb7d5eb347a2ec4f52df0783ce assets/crownfall/blockstates/bounty_board.json
 65be6cf3da20689fcab15c8ae64f5c874670b923 assets/crownfall/blockstates/bronze_block.json
 6a398f1635f186e2a98d15fffcdccc9a929ea63d assets/crownfall/blockstates/bronze_door.json
 08bf41fc6df74546b86e902774925b3f85ecfc79 assets/crownfall/blockstates/bronze_grille.json
@@ -209,6 +210,7 @@ a2be87b0f91b346edb1708277603bd0952ee96b2 assets/crownfall/models/block/bone_bric
 05388f04a0c35f501eaf1a6a55087859091845f6 assets/crownfall/models/block/bone_brick_wall_post.json
 458d284d26ed847f881dbad3aaa14412a8eb0c12 assets/crownfall/models/block/bone_brick_wall_side.json
 fabfcda5bed888468788cca8e1afc89ed9e2ff4c assets/crownfall/models/block/bone_brick_wall_side_tall.json
+7cd844fcd73e64330762befe9e8f7d1a263319a1 assets/crownfall/models/block/bounty_board.json
 5f303aebd9db1ec8288e49a21afd52c0c017b5b4 assets/crownfall/models/block/bronze_block.json
 b7547697922961668af1510ab4fd2b4b70b28bf8 assets/crownfall/models/block/bronze_door_bottom_left.json
 225f2b331191d92b234a5ae59926496c532ee5ff assets/crownfall/models/block/bronze_door_bottom_left_open.json
@@ -411,6 +413,7 @@ c21aeb987330c514084036ae32c62237bb4aad67 assets/crownfall/models/item/basalt_pil
 6544c028f17f72242bf4adf906889830b722cfe3 assets/crownfall/models/item/bone_brick_slab.json
 96d495c3e6c6cb3f5635318bb10b273b4174fe08 assets/crownfall/models/item/bone_brick_stairs.json
 257471e9e90cd2c9461a06a1641b615c31abb1be assets/crownfall/models/item/bone_brick_wall.json
+c0d7c494dcf5b9d924cd2dfb8df12086b13e320b assets/crownfall/models/item/bounty_board.json
 ba11ade58f0f4a1dec86ceb0001ef45e0f2d662a assets/crownfall/models/item/bronze_block.json
 c2645933f72bf9cee632b5f67e3c3c974454ef1e assets/crownfall/models/item/bronze_door.json
 d66397455a310da02bbfed74fdaf30f318612d2c assets/crownfall/models/item/bronze_grille.json

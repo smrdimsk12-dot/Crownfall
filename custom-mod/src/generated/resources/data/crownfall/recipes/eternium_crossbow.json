@@ -1,0 +1,18 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "equipment",
+  "ingredients": [
+    {
+      "item": "crownfall:abyssal_crossbow"
+    },
+    {
+      "item": "crownfall:eternium_ingot"
+    },
+    {
+      "item": "crownfall:eternium_ingot"
+    }
+  ],
+  "result": {
+    "item": "crownfall:eternium_crossbow"
+  }
+}

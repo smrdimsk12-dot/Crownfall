@@ -38,6 +38,7 @@ public final class Crownfall {
 
         ModBlocks.BLOCKS.register(modBus); // before the items: ModBlocks adds its block items to ModItems.ITEMS
         ModItems.ITEMS.register(modBus);
+        com.crownfall.registry.EndgameItems.BANNER_PATTERNS.register(modBus);
         ModEntities.ENTITIES.register(modBus);
         ModSounds.SOUNDS.register(modBus);
         ModCreativeTabs.TABS.register(modBus);
@@ -48,6 +49,7 @@ public final class Crownfall {
 
         MinecraftForge.EVENT_BUS.register(new MobLevelEngine());
         MinecraftForge.EVENT_BUS.register(new com.crownfall.item.TrinketEffects());
+        MinecraftForge.EVENT_BUS.register(new com.crownfall.item.EndgameEffects());
         MinecraftForge.EVENT_BUS.addListener(CrownfallCommands::register);
     }
 

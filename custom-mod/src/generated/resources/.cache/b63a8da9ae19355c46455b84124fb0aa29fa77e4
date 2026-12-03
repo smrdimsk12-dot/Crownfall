@@ -1,4 +1,4 @@
-// 1.20.1	2026-12-03T14:20:57.333314944	Tags for minecraft:block mod id crownfall
+// 1.20.1	2026-12-03T18:13:38.960072371	Tags for minecraft:block mod id crownfall
 25dca5b04bac01b1659959d53b80fc9212211d0b data/crownfall/tags/blocks/ancientwood_logs.json
 15cc86be210bab23acde03b4d47f4078de778049 data/crownfall/tags/blocks/boss_pillar_breakable.json
 f55507a33caf7da310c3ad6b1b520629bb17b05b data/forge/tags/blocks/glass_panes.json
@@ -10,7 +10,7 @@ cd0f0a11ecd338bec79c2dc60bb34c5b84a0c02e data/minecraft/tags/blocks/fence_gates.
 d28a70cc23d0a18d06b6f733cc4e5f425573916c data/minecraft/tags/blocks/flower_pots.json
 83ba0cbb12bf4c440d910983bc326bf1574d92e2 data/minecraft/tags/blocks/leaves.json
 1fc9b6fc1b1c83a914b5ab332b2e17ef74fe20d9 data/minecraft/tags/blocks/logs_that_burn.json
-a4ed3a3a87fe5ca80740c11c8e94dc4bf1962ec8 data/minecraft/tags/blocks/mineable/axe.json
+676099e0d3027348601d387818bfa199240d7d5e data/minecraft/tags/blocks/mineable/axe.json
 6d8980a423d98810ac0688c08623c02c23b5bcac data/minecraft/tags/blocks/mineable/hoe.json
 6085cf2b378209a02495a2b6632f2dac9fa2e2de data/minecraft/tags/blocks/mineable/pickaxe.json
 6c059237e3e1800f3451d489b8067b7d5b2448ad data/minecraft/tags/blocks/needs_diamond_tool.json

@@ -1,0 +1,21 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "key": {
+    "A": {
+      "item": "crownfall:ascension_core_1"
+    },
+    "E": {
+      "item": "crownfall:eternium_ingot"
+    }
+  },
+  "pattern": [
+    " A ",
+    "E E",
+    " E "
+  ],
+  "result": {
+    "item": "crownfall:eternium_band"
+  },
+  "show_notification": true
+}

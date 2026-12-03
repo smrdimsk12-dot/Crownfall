@@ -79,6 +79,7 @@ public final class ModBlocks {
         MaterialBlocks.init();
         PortalBlocks.init();
         MaterialItems.init();
+        EndgameItems.init();
     }
 
     private ModBlocks() {}
