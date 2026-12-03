@@ -1,12 +1,12 @@
 name = "Crownfall"
 author = "Crownfall Team"
-version = "0.4.4-alpha.1"
+version = "0.4.5-alpha.1"
 pack-format = "packwiz:1.1.0"
 
 [index]
 file = "index.toml"
 hash-format = "sha256"
-hash = "89418963193e3533c0003e2435d90dcd4b5e00000ae7b95872ebe7bf58643205"
+hash = "02545816ac829eef8eaa4da9bfcc2845f312842d5ae9af6d1237356abd00bba4"
 
 [versions]
 forge = "47.4.29"

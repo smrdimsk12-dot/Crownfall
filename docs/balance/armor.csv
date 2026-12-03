@@ -690,6 +690,10 @@ cataclysm:ignitium_helmet,cataclysm,T4,HEAD,6,4,0.15,,cataclysm:ignitium,32.0,16
 cataclysm:ignitium_leggings,cataclysm,T4,LEGS,9,4,0.15,,cataclysm:ignitium,32.0,16.0,21,10,60.0,nerf,boss item cataclysm,"set armor 32.0 -> <= 21, toughness 16.0 -> <= 10"
 cataclysm:ignitium_elytra_chestplate,cataclysm,T4,CHEST,11,4,0.15,,cataclysm:ignitium_elytra,27.5,10.0,21,10,31.0,nerf,boss item cataclysm,"set armor 27.5 -> <= 21, toughness 10.0 -> <= 10"
 cataclysm:monstrous_helm,cataclysm,T4,HEAD,3,3,0.10000000149011612,,cataclysm:monstrous,20.0,20.0,21,10,100.0,nerf,boss item cataclysm,"set armor 20.0 -> <= 21, toughness 20.0 -> <= 10"
+crownfall:emberforged_chestplate,crownfall,T4,CHEST,8,3,0.10000000149011612,,crownfall:emberforged,23.0,12.0,21,10,20.0,keep,boss item crownfall,
+crownfall:emberforged_boots,crownfall,T4,FEET,4,3,0.10000000149011612,,crownfall:emberforged,23.0,12.0,21,10,20.0,keep,boss item crownfall,
+crownfall:emberforged_helmet,crownfall,T4,HEAD,4,3,0.10000000149011612,,crownfall:emberforged,23.0,12.0,21,10,20.0,keep,boss item crownfall,
+crownfall:emberforged_leggings,crownfall,T4,LEGS,7,3,0.10000000149011612,,crownfall:emberforged,23.0,12.0,21,10,20.0,keep,boss item crownfall,
 enigmaticlegacy:etherium_chestplate,enigmaticlegacy,T4,CHEST,7,4,0,,enigmaticlegacy:etherium,24.0,16.0,21,10,60.0,nerf,armor stats,"set armor 24.0 -> <= 21, toughness 16.0 -> <= 10"
 enigmaticlegacy:etherium_boots,enigmaticlegacy,T4,FEET,4,4,0,,enigmaticlegacy:etherium,24.0,16.0,21,10,60.0,nerf,armor stats,"set armor 24.0 -> <= 21, toughness 16.0 -> <= 10"
 enigmaticlegacy:etherium_helmet,enigmaticlegacy,T4,HEAD,4,4,0,,enigmaticlegacy:etherium,24.0,16.0,21,10,60.0,nerf,armor stats,"set armor 24.0 -> <= 21, toughness 16.0 -> <= 10"

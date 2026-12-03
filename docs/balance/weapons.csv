@@ -739,6 +739,12 @@ cataclysm:infernal_forge,cataclysm,T4,13,1,13,13,15.5,-16.1,keep,boss item catac
 cataclysm:khopesh,cataclysm,T4,5,1.4,7.0,5,15.5,-54.8,keep,boss item cataclysm,
 cataclysm:the_immolator,cataclysm,T4,8.5,1.6,13.6,8.5,15.5,-12.3,keep,boss item cataclysm,
 cataclysm:the_incinerator,cataclysm,T4,14,1.4,19.6,14,15.5,26.5,nerf,boss item cataclysm,damage 14 -> 11.07
+crownfall:emberforged_crossbow,crownfall,T4,arrow 9,,,,,,keep,boss item crownfall,ranged: tiered by material/mod; draw stats not audited
+crownfall:emberforged_greataxe,crownfall,T4,12.5,0.8,10.0,12.5,15.5,-35.5,keep,boss item crownfall,
+crownfall:emberforged_longsword,crownfall,T4,10.5,1.2,12.6,10.5,15.5,-18.7,keep,boss item crownfall,
+crownfall:emberforged_mace,crownfall,T4,10.5,1.1,11.55,10.5,15.5,-25.5,keep,boss item crownfall,
+crownfall:emberforged_warhammer,crownfall,T4,13.5,0.7,9.45,13.5,15.5,-39.0,keep,boss item crownfall,
+crownfall:forgefathers_hammer,crownfall,T4,14.5,0.7,10.15,14.5,15.5,-34.5,keep,boss item crownfall,
 enigmaticaddons:disaster_sword,enigmaticaddons,T4,10,1.7,17.0,10,15.5,9.7,re-tier,melee stats,
 enigmaticaddons:the_bless,enigmaticaddons,T4,7,2.4,16.8,7,15.5,8.4,re-tier,melee stats,
 enigmaticlegacy:etherium_sword,enigmaticlegacy,T4,12,1.4,16.8,12,15.5,8.4,re-tier,melee stats,
