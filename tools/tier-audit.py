@@ -68,6 +68,7 @@ EXACT_TIER = {
     "minecraft:totem_of_undying": 2,
     # Crownfall key items: a gate item is the tier it unlocks minus one
     "crownfall:squires_spurs": 1, "crownfall:knights_seal": 2,
+    "crownfall:heart_of_the_end": 7, "crownfall:crown_of_dawn": 8,
 }
 # 3. Keywords in the item path (any mod). First match wins, so list specific first.
 KEYWORD_TIER = [

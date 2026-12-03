@@ -51,6 +51,7 @@ public final class Crownfall {
         MinecraftForge.EVENT_BUS.register(new com.crownfall.item.TrinketEffects());
         MinecraftForge.EVENT_BUS.register(new com.crownfall.item.EndgameEffects());
         MinecraftForge.EVENT_BUS.addListener(CrownfallCommands::register);
+        MinecraftForge.EVENT_BUS.addListener(com.crownfall.world.EndgameState::onLogin);
     }
 
     private void commonSetup(FMLCommonSetupEvent event) {
@@ -91,6 +92,11 @@ public final class Crownfall {
         event.put(ModEntities.STORM_ELEMENTAL.get(), com.crownfall.entity.stormelemental.StormElementalEntity.createAttributes().build());
         event.put(ModEntities.SKY_WHALE.get(), com.crownfall.entity.skywhale.SkyWhaleEntity.createAttributes().build());
         event.put(ModEntities.STORM_PALADIN.get(), com.crownfall.entity.stormpaladin.StormPaladinEntity.createAttributes().build());
+        event.put(ModEntities.HOLLOW_SOLDIER.get(), com.crownfall.entity.hollowhost.HollowSoldierEntity.createAttributes().build());
+        event.put(ModEntities.VOID_SOVEREIGN.get(), com.crownfall.entity.voidsovereign.VoidSovereignEntity.createAttributes().build());
+        event.put(ModEntities.HOLLOW_EMPEROR.get(), com.crownfall.entity.emperor.HollowEmperorEntity.createAttributes().build());
+        event.put(ModEntities.CAEDMON.get(), com.crownfall.entity.emperor.EndingSpiritEntity.createAttributes().build());
+        event.put(ModEntities.ELOWEN.get(), com.crownfall.entity.emperor.EndingSpiritEntity.createAttributes().build());
     }
 
     private void registerSpawnPlacements(SpawnPlacementRegisterEvent event) {
@@ -127,6 +133,9 @@ public final class Crownfall {
         ground(event, ModEntities.STORM_ELEMENTAL.get(), Monster::checkAnyLightMonsterSpawnRules);
         event.register(ModEntities.SKY_WHALE.get(), SpawnPlacements.Type.NO_RESTRICTIONS, Heightmap.Types.MOTION_BLOCKING_NO_LEAVES,
                 com.crownfall.entity.skywhale.SkyWhaleEntity::checkWhaleSpawnRules, SpawnPlacementRegisterEvent.Operation.REPLACE);
+        // The Hollow Host marches in the Throne Realm under its eternal eclipse, lit or not
+        // (biome tag crownfall:throne_realm_mob_spawn_biomes, which includes #crownfall:is_throne_realm).
+        ground(event, ModEntities.HOLLOW_SOLDIER.get(), Monster::checkAnyLightMonsterSpawnRules);
         event.register(ModEntities.LANTERN_FISH.get(), SpawnPlacements.Type.IN_WATER, Heightmap.Types.MOTION_BLOCKING_NO_LEAVES,
                 net.minecraft.world.entity.animal.WaterAnimal::checkSurfaceWaterAnimalSpawnRules, SpawnPlacementRegisterEvent.Operation.REPLACE);
     }

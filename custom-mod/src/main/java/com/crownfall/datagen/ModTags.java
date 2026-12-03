@@ -44,6 +44,8 @@ public final class ModTags {
     public static final TagKey<Biome> SHATTERED_SKY_MOB_SPAWN_BIOMES = TagKey.create(Registries.BIOME, ResourceLocation.fromNamespaceAndPath(Crownfall.MOD_ID, "shattered_sky_mob_spawn_biomes"));
     /** T6 stand-ins until the Shattered Sky exists: the Overworld's mountain peaks. Delete with the *_standin_spawns modifiers. */
     public static final TagKey<Biome> SHATTERED_SKY_STANDIN_BIOMES = TagKey.create(Registries.BIOME, ResourceLocation.fromNamespaceAndPath(Crownfall.MOD_ID, "shattered_sky_standin_biomes"));
+    /** Where the Hollow Host spawns: the Throne Realm's biomes (#crownfall:is_throne_realm, made by the dimension). */
+    public static final TagKey<Biome> THRONE_REALM_MOB_SPAWN_BIOMES = TagKey.create(Registries.BIOME, ResourceLocation.fromNamespaceAndPath(Crownfall.MOD_ID, "throne_realm_mob_spawn_biomes"));
     public static final TagKey<Biome> BANDIT_SPAWN_BIOMES = TagKey.create(Registries.BIOME, ResourceLocation.fromNamespaceAndPath(Crownfall.MOD_ID, "bandit_spawn_biomes"));
 
     public static final TagKey<Biome> EMBERFORGE_MOB_SPAWN_BIOMES = biomeTag("emberforge_mob_spawn_biomes");
@@ -67,9 +69,9 @@ public final class ModTags {
         @Override
         protected void addTags(HolderLookup.Provider provider) {
             // Bosses keep fixed tier stats (scaling-mods-decision.md): never levelled by the engine.
-            tag(MobLevels.SCALING_EXEMPT).add(ModEntities.BANDIT_LORD.get(), ModEntities.FALLEN_PALADIN.get(), ModEntities.THORNMOTHER.get(), ModEntities.FORGEFATHER.get(), ModEntities.DROWNED_KING.get(), ModEntities.HOLLOW_KING.get(), ModEntities.STORM_PALADIN.get(), EntityType.ENDER_DRAGON, EntityType.WITHER,
+            tag(MobLevels.SCALING_EXEMPT).add(ModEntities.BANDIT_LORD.get(), ModEntities.FALLEN_PALADIN.get(), ModEntities.THORNMOTHER.get(), ModEntities.FORGEFATHER.get(), ModEntities.DROWNED_KING.get(), ModEntities.HOLLOW_KING.get(), ModEntities.STORM_PALADIN.get(), ModEntities.VOID_SOVEREIGN.get(), ModEntities.HOLLOW_EMPEROR.get(), EntityType.ENDER_DRAGON, EntityType.WITHER,
                     EntityType.WARDEN, EntityType.ELDER_GUARDIAN);
-            tag(MobLevels.ELITES).add(ModEntities.BANDIT_CAPTAIN.get(), ModEntities.GREY_STAG.get());
+            tag(MobLevels.ELITES).add(ModEntities.BANDIT_CAPTAIN.get(), ModEntities.GREY_STAG.get(), ModEntities.HOLLOW_SOLDIER.get());
         }
     }
 
@@ -287,6 +289,8 @@ public final class ModTags {
             tag(OLD_GROWTH_SPAWN_BIOMES).add(net.minecraft.world.level.biome.Biomes.OLD_GROWTH_BIRCH_FOREST, net.minecraft.world.level.biome.Biomes.OLD_GROWTH_PINE_TAIGA, net.minecraft.world.level.biome.Biomes.OLD_GROWTH_SPRUCE_TAIGA,
                     net.minecraft.world.level.biome.Biomes.DARK_FOREST, net.minecraft.world.level.biome.Biomes.FOREST, net.minecraft.world.level.biome.Biomes.FLOWER_FOREST);
             tag(SWAMP_SPAWN_BIOMES).add(net.minecraft.world.level.biome.Biomes.SWAMP, net.minecraft.world.level.biome.Biomes.MANGROVE_SWAMP).addOptionalTag(ResourceLocation.fromNamespaceAndPath("forge", "is_swamp"));
+            tag(SHATTERED_SKY_MOB_SPAWN_BIOMES); // filled by the Shattered Sky dimension (see the field's comment)
+            tag(THRONE_REALM_MOB_SPAWN_BIOMES).addOptionalTag(ResourceLocation.fromNamespaceAndPath(Crownfall.MOD_ID, "is_throne_realm"));
             tag(SHATTERED_SKY_STANDIN_BIOMES).add(net.minecraft.world.level.biome.Biomes.JAGGED_PEAKS, net.minecraft.world.level.biome.Biomes.FROZEN_PEAKS,
                     net.minecraft.world.level.biome.Biomes.STONY_PEAKS);
             tag(RIVER_SPAWN_BIOMES).add(net.minecraft.world.level.biome.Biomes.RIVER).addOptionalTag(ResourceLocation.fromNamespaceAndPath("minecraft", "is_river"));

@@ -65,6 +65,33 @@ final class MobRenderers {
         registerBatch4(event);
         registerBatch5(event);
         registerBatch6(event);
+        registerEndgame(event);
+    }
+
+    private static final Set<String> HOST_GEAR = Set.of("great_helm", "hood", "pauldrons", "cape", "longsword", "spear", "lantern", "tower_shield");
+
+    private static void registerEndgame(EntityRenderersEvent.RegisterRenderers event) {
+        event.registerEntityRenderer(ModEntities.HOLLOW_SOLDIER.get(), ctx -> new SimpleGeoRenderer<>(ctx,
+                new SimpleGeoModel<com.crownfall.entity.hollowhost.HollowSoldierEntity>("hollow_soldier",
+                        com.crownfall.entity.hollowhost.HollowSoldierEntity::textureName, HOST_GEAR, (s, bone) -> s.shows(bone), "head",
+                        s -> !s.isAttacking() && !s.isSaluting()),
+                0.5f, s -> s.getVariant().scale, com.crownfall.entity.hollowhost.HollowSoldierEntity::glowTexture));
+        event.registerEntityRenderer(ModEntities.VOID_SOVEREIGN.get(), ctx -> new SimpleGeoRenderer<>(ctx,
+                new SimpleGeoModel<com.crownfall.entity.voidsovereign.VoidSovereignEntity>("void_sovereign",
+                        com.crownfall.entity.voidsovereign.VoidSovereignEntity::textureName, Set.of(), (b, bone) -> true, "head",
+                        b -> b.isEngaged() && b.isIdle()),
+                0.0f, b -> 1.0f, com.crownfall.entity.voidsovereign.VoidSovereignEntity::glowTexture));
+        event.registerEntityRenderer(ModEntities.HOLLOW_EMPEROR.get(), ctx -> new SimpleGeoRenderer<>(ctx,
+                new SimpleGeoModel<com.crownfall.entity.emperor.HollowEmperorEntity>("hollow_emperor",
+                        com.crownfall.entity.emperor.HollowEmperorEntity::textureName, Set.of(), (b, bone) -> true, "head",
+                        b -> b.isEngaged() && b.isIdle() && b.getPhase() != 2),
+                1.2f, b -> 1.0f, com.crownfall.entity.emperor.HollowEmperorEntity::glowTexture));
+        event.registerEntityRenderer(ModEntities.CAEDMON.get(), ctx -> new SimpleGeoRenderer<>(ctx,
+                new SimpleGeoModel<com.crownfall.entity.emperor.EndingSpiritEntity>("caedmon", e -> "caedmon", null),
+                0.0f, e -> 1.0f, e -> "caedmon_glow"));
+        event.registerEntityRenderer(ModEntities.ELOWEN.get(), ctx -> new SimpleGeoRenderer<>(ctx,
+                new SimpleGeoModel<com.crownfall.entity.emperor.EndingSpiritEntity>("elowen", e -> "elowen", null),
+                0.0f, e -> 1.0f, e -> "elowen_glow"));
     }
 
     private static void registerBatch6(EntityRenderersEvent.RegisterRenderers event) {

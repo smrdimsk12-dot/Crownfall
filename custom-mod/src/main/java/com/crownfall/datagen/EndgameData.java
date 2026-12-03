@@ -162,8 +162,6 @@ final class EndgameData {
         gate(l, EndgameItems.THRONE_GATE_SEAL, "Throne Gate Seal", "An eclipsed sun in stone. It waits to be healed.");
         gate(l, EndgameItems.THRONE_GATE_HEART, "Throne Gate Heart", "A heart of throne gold, the five shards fitted in around it.");
 
-        l.add(EndgameItems.CROWN_OF_DAWN.get(), "Crown of Dawn");
-        l.add("item.crownfall.crown_of_dawn.desc", "Whole again: five shards and a heart, reforged.");
         String[] oathNames = {"Sun", "Tide", "Iron", "Wild", "Ember", "Grave"};
         String[] oathDesc = {"Earned at the Sun shrine. A sun disc with eight rays.", "Earned at the Tide shrine. A wave curling over.",
                 "Earned at the Iron shrine. A small kite shield.", "Earned at the Wild shrine. A three-leaf sprig.",

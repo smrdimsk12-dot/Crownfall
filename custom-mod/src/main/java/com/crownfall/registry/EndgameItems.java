@@ -146,9 +146,8 @@ public final class EndgameItems {
     }
 
     // ================================================================ story items (story-items.md): the ones still missing
-    public static final RegistryObject<StoryItem> HEART_OF_THE_END = MaterialItems.HEART_OF_THE_END;
-    public static final RegistryObject<StoryItem> CROWN_OF_DAWN = flat("crown_of_dawn", () -> new StoryItem(
-            new Item.Properties().stacksTo(1).fireResistant().rarity(Rarity.EPIC), "item.crownfall.crown_of_dawn", 0));
+    public static final RegistryObject<StoryItem> HEART_OF_THE_END = ModItems.HEART_OF_THE_END;
+    public static final RegistryObject<StoryItem> CROWN_OF_DAWN = ModItems.CROWN_OF_DAWN;
     public static final List<String> OATHS = List.of("sun", "tide", "iron", "wild", "ember", "grave");
     public static final List<RegistryObject<StoryItem>> OATH_TOKENS = new ArrayList<>();
     static {

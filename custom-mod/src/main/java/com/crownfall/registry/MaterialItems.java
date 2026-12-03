@@ -26,13 +26,11 @@ public final class MaterialItems {
     public static final RegistryObject<Item> ETERNIUM_INGOT = ModItems.ITEMS.register("eternium_ingot", () -> new Item(new Item.Properties().fireResistant().rarity(Rarity.EPIC)));
     public static final RegistryObject<Item> ETERNIUM_DUST = ModItems.ITEMS.register("eternium_dust", () -> new Item(new Item.Properties().fireResistant().rarity(Rarity.EPIC)));
 
-    /** Crafted from the dragon egg (progression.md). It opens the Throne Gate. */
-    public static final RegistryObject<StoryItem> HEART_OF_THE_END = ModItems.ITEMS.register("heart_of_the_end",
-            () -> new StoryItem(new Item.Properties().stacksTo(1).fireResistant().rarity(Rarity.EPIC), "item.crownfall.heart_of_the_end", 0));
+    public static final RegistryObject<StoryItem> HEART_OF_THE_END = ModItems.HEART_OF_THE_END;
 
     /** Items that only need a flat inventory icon. */
     public static List<RegistryObject<? extends Item>> flat() {
         return List.of(SQUIRES_STEEL_INGOT, KNIGHTSTEEL_INGOT, TWILIGHT_SILVER_INGOT, HEARTWOOD_PLANK_BUNDLE, RAW_ABYSSAL_IRON, CROWNSTEEL_INGOT,
-                ETERNIUM_INGOT, ETERNIUM_DUST, HEART_OF_THE_END);
+                ETERNIUM_INGOT, ETERNIUM_DUST);
     }
 }

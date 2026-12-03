@@ -96,6 +96,33 @@ public class ModBossLoot implements LootTableSubProvider {
         drownedKing(out);
         hollowKing(out);
         stormPaladin(out);
+        endgame(out);
+    }
+
+    /**
+     * The Void Sovereign: the Heart of the End (gate_7, a second way past the Ender Dragon) for everyone who fought,
+     * and valuables. The Hollow Emperor: the Crown of Dawn, restored, for everyone who fought. No T7/T8 gear set
+     * exists in the mod yet, so neither table rolls gear (known issue).
+     */
+    private static void endgame(java.util.function.BiConsumer<ResourceLocation, LootTable.Builder> out) {
+        out.accept(com.crownfall.entity.voidsovereign.VoidSovereignEntity.PERSONAL_LOOT, LootTable.lootTable()
+                .withPool(LootPool.lootPool().setRolls(ConstantValue.exactly(1)).add(LootItem.lootTableItem(ModItems.HEART_OF_THE_END.get())))
+                .withPool(LootPool.lootPool().setRolls(ConstantValue.exactly(1)).add(LootItem.lootTableItem(Items.ENDER_PEARL)
+                        .apply(SetItemCountFunction.setCount(UniformGenerator.between(4, 8)))))
+                .withPool(LootPool.lootPool().setRolls(ConstantValue.exactly(1)).add(LootItem.lootTableItem(Items.DIAMOND)
+                        .apply(SetItemCountFunction.setCount(UniformGenerator.between(4, 8)))))
+                .withPool(LootPool.lootPool().setRolls(ConstantValue.exactly(1)).add(LootItem.lootTableItem(Items.NETHERITE_SCRAP)
+                        .apply(SetItemCountFunction.setCount(UniformGenerator.between(1, 3)))))
+                .withPool(LootPool.lootPool().setRolls(ConstantValue.exactly(1)).add(LootItem.lootTableItem(Items.EMERALD)
+                        .apply(SetItemCountFunction.setCount(UniformGenerator.between(16, 24))))));
+        out.accept(com.crownfall.entity.emperor.HollowEmperorEntity.PERSONAL_LOOT, LootTable.lootTable()
+                .withPool(LootPool.lootPool().setRolls(ConstantValue.exactly(1)).add(LootItem.lootTableItem(ModItems.CROWN_OF_DAWN.get())))
+                .withPool(LootPool.lootPool().setRolls(ConstantValue.exactly(1)).add(LootItem.lootTableItem(Items.NETHERITE_INGOT)
+                        .apply(SetItemCountFunction.setCount(UniformGenerator.between(1, 2)))))
+                .withPool(LootPool.lootPool().setRolls(ConstantValue.exactly(1)).add(LootItem.lootTableItem(Items.DIAMOND)
+                        .apply(SetItemCountFunction.setCount(UniformGenerator.between(6, 10)))))
+                .withPool(LootPool.lootPool().setRolls(ConstantValue.exactly(1)).add(LootItem.lootTableItem(Items.EMERALD)
+                        .apply(SetItemCountFunction.setCount(UniformGenerator.between(24, 32))))));
     }
 
     /** The Forgefather: the Shard of Fire (T4 gate) and the unfinished ring for everyone who fought, Emberforge valuables, the T4 trinkets and his Hammer. */

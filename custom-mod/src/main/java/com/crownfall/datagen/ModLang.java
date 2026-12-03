@@ -246,6 +246,7 @@ public class ModLang extends LanguageProvider {
         add("subtitles.crownfall.entity.storm_paladin.wind", "Wind howls");
         add("subtitles.crownfall.entity.storm_paladin.laugh", "Storm Paladin laughs bitterly");
         add("subtitles.crownfall.entity.storm_paladin.last_words", "The storm clears");
+        endgame();
         add(com.crownfall.registry.NecropolisBlocks.BONE_BRICK.get(), "Bone-Brick");
         add(com.crownfall.registry.NecropolisBlocks.BONE_BRICK_STAIRS.get(), "Bone-Brick Stairs");
         add(com.crownfall.registry.NecropolisBlocks.BONE_BRICK_SLAB.get(), "Bone-Brick Slab");
@@ -659,7 +660,6 @@ public class ModLang extends LanguageProvider {
             add(t.portal.get(), title(net.minecraftforge.registries.ForgeRegistries.BLOCKS.getKey(t.portal.get()).getPath()));
         }
         for (var i : com.crownfall.registry.MaterialItems.flat()) add(i.get(), title(i.getId().getPath()));
-        add("item.crownfall.heart_of_the_end.desc", "Taken from the dragon's egg. It beats once for every kingdom the Crown ruled. It opens the Throne Gate.");
         add("message.crownfall.portal.mark", "The frame is marked for: %s");
         add("message.crownfall.portal.incomplete", "The gate stays dark. It wants the Heart of the End and all five Shards about you.");
         add("message.crownfall.portal.no_opening", "The frame is not closed. It needs an empty opening at least 2 wide and 3 tall.");
@@ -673,5 +673,73 @@ public class ModLang extends LanguageProvider {
             sb.append(Character.toUpperCase(w.charAt(0))).append(w.substring(1));
         }
         return sb.toString();
+    }
+
+    /** T7 and T8: the Hollow Host, the Void Sovereign, the Hollow Emperor and the ending. Lines marked draft in decisions.md. */
+    private void endgame() {
+        add(ModItems.HOLLOW_SOLDIER_SPAWN_EGG.get(), "Hollow Soldier Spawn Egg");
+        add(com.crownfall.registry.ModEntities.HOLLOW_SOLDIER.get(), "Hollow Soldier");
+        add(ModItems.VOID_SOVEREIGN_SPAWN_EGG.get(), "Void Sovereign Spawn Egg");
+        add(com.crownfall.registry.ModEntities.VOID_SOVEREIGN.get(), "The Void Sovereign");
+        add(ModItems.HOLLOW_EMPEROR_SPAWN_EGG.get(), "Hollow Emperor Spawn Egg");
+        add(com.crownfall.registry.ModEntities.HOLLOW_EMPEROR.get(), "The Hollow Emperor");
+        add(com.crownfall.registry.ModEntities.CAEDMON.get(), "Caedmon");
+        add(com.crownfall.registry.ModEntities.ELOWEN.get(), "Elowen");
+        add(ModItems.HEART_OF_THE_END.get(), "Heart of the End");
+        add("item.crownfall.heart_of_the_end.desc", "The Crown's centre stone, violet as the void and warm to hold. The last piece.");
+        add(ModItems.CROWN_OF_DAWN.get(), "Crown of Dawn");
+        add("item.crownfall.crown_of_dawn.desc", "The whole Crown, five shards and the Heart in one band. Wear it, or set it on the head of your own kingdom.");
+        add("item.crownfall.crown_of_dawn.title", "The Crown of Dawn");
+        add("item.crownfall.crown_of_dawn.memory.1", "A girl's laugh, once, very far away. Then quiet.");
+        add("item.crownfall.crown_of_dawn.memory.2", "King Caedmon the Kind wore it for thirty years and never once swore a false oath. Then he swore the only one that mattered.");
+        add("item.crownfall.crown_of_dawn.memory.3", "It is not silent any more. It hums, like the realm is breathing again.");
+        add("item.crownfall.crown_of_dawn.memory.4", "Whoever wears it next: swear honestly.");
+        add("boss.crownfall.void_sovereign.subtitle", "Lord Ostrin, Herald of the Hollow Emperor");
+        add("boss.crownfall.void_sovereign.hint", "Every page of his scroll is a lesson you have already learned.");
+        add("boss.crownfall.void_sovereign.echo.host", "\"Hear ye! The Host of the Crown answers the Emperor's call!\"");
+        add("boss.crownfall.void_sovereign.echo.fire", "\"Hear ye! The ground shall burn where the unworthy stand!\"");
+        add("boss.crownfall.void_sovereign.echo.darkness", "\"Hear ye! Let every lamp in the realm go dark!\"");
+        add("boss.crownfall.void_sovereign.echo.platforms", "\"Hear ye! The floor belongs to the Emperor. Stand only where he allows!\"");
+        add("boss.crownfall.void_sovereign.page", "\"The proclamation... continues.\"");
+        add("boss.crownfall.void_sovereign.last_words", "\"Hear ye. The king is... the king is gone. Go home.\"");
+        add("advancements.crownfall.void_sovereign.title", "Hear Ye");
+        add("advancements.crownfall.void_sovereign.description", "Silence the Void Sovereign at Herald's Landing and take the Heart of the End");
+        add("boss.crownfall.hollow_emperor.subtitle", "Caedmon the Kind, who was King");
+        add("boss.crownfall.hollow_emperor.hint", "Everything you have learned. All of it, now.");
+        add("boss.crownfall.hollow_emperor.rise", "\"You carry my Crown. You will not take her from me.\"");
+        add("boss.crownfall.hollow_emperor.hollowing", "\"Take anything. Take everything...\"");
+        add("boss.crownfall.hollow_emperor.hollow_hint", "The armor guards the empty heart. Strike it when the pieces fly.");
+        add("boss.crownfall.hollow_emperor.remembering", "\"This bracelet... who... who made this?\"");
+        add("boss.crownfall.hollow_emperor.whisper", "A girl's voice, very far away: \"Papa?\"");
+        add("boss.crownfall.hollow_emperor.last_words", "\"Elowen... you're here. I remember now. I remember your name.\"");
+        add("boss.crownfall.hollow_emperor.ending.title", "The Crown of Dawn");
+        add("boss.crownfall.hollow_emperor.ending.subtitle", "is whole again");
+        add("boss.crownfall.hollow_emperor.ending.1", "Caedmon remembered his name. He held his daughter one last time, and then they were both gone.");
+        add("boss.crownfall.hollow_emperor.ending.2", "Over the Throne Realm the eclipse breaks, and for the first time in twenty years the sun is only the sun.");
+        add("boss.crownfall.hollow_emperor.ending.3", "The Crown is yours. Wear it, or set it on the head of your own kingdom. The realm will remember who brought the dawn back.");
+        add("boss.crownfall.hollow_emperor.credits.title", "Crownfall");
+        add("boss.crownfall.hollow_emperor.credits.subtitle", "Thank you for playing");
+        add("advancements.crownfall.story.hollow_emperor.title", "The Crown of Dawn");
+        add("advancements.crownfall.story.hollow_emperor.description", "Free Elowen, give Caedmon back his name, and restore the Crown of Dawn");
+        add("subtitles.crownfall.entity.hollow_soldier.step", "Hollow soldiers march");
+        add("subtitles.crownfall.entity.hollow_soldier.clank", "Empty armor clanks");
+        add("subtitles.crownfall.entity.hollow_soldier.hum", "Cold hum");
+        add("subtitles.crownfall.entity.hollow_soldier.fade", "Hollow light goes out");
+        add("subtitles.crownfall.entity.void_sovereign.proclaim", "The herald proclaims");
+        add("subtitles.crownfall.entity.void_sovereign.bell", "Hand bell rings");
+        add("subtitles.crownfall.entity.void_sovereign.whoosh", "Tablet flies");
+        add("subtitles.crownfall.entity.void_sovereign.page", "Scroll unrolls");
+        add("subtitles.crownfall.entity.void_sovereign.last_words", "The void clears");
+        add("subtitles.crownfall.entity.hollow_emperor.step", "Heavy royal steps");
+        add("subtitles.crownfall.entity.hollow_emperor.armor", "Royal armor grinds");
+        add("subtitles.crownfall.entity.hollow_emperor.swing", "Greatsword swings");
+        add("subtitles.crownfall.entity.hollow_emperor.host", "The Hollow Host answers");
+        add("subtitles.crownfall.entity.hollow_emperor.hum", "A deep choir note");
+        add("subtitles.crownfall.entity.hollow_emperor.break", "Armor breaks apart");
+        add("subtitles.crownfall.entity.hollow_emperor.beam", "Eclipse beam roars");
+        add("subtitles.crownfall.entity.hollow_emperor.heartbeat", "A heartbeat");
+        add("subtitles.crownfall.entity.hollow_emperor.last_words", "The Emperor remembers");
+        add("subtitles.crownfall.entity.elowen.laugh", "A girl laughs");
+        add("subtitles.crownfall.entity.elowen.chime", "Soft chime");
     }
 }

@@ -54,6 +54,7 @@ public class ModEntityLoot extends EntityLootSubProvider {
         sunken();
         necropolis();
         shatteredSky();
+        endgame();
         variant(BanditVariant.RAIDER, pool(Items.LEATHER, 0, 1), pool(Items.BREAD, 0, 1), pool(Items.IRON_NUGGET, 0, 2), emerald(0.08f), signet());
         variant(BanditVariant.ARCHER, pool(Items.ARROW, 0, 3), pool(Items.LEATHER, 0, 1), emerald(0.08f));
         variant(BanditVariant.ROGUE, pool(Items.IRON_NUGGET, 0, 2), pool(Items.BREAD, 0, 1), emerald(0.12f), signet());
@@ -122,6 +123,14 @@ public class ModEntityLoot extends EntityLootSubProvider {
     }
 
     /** T6 Shattered Sky creatures: feathers, sky rock, skyglass, the sky trinkets at low chances. */
+    /** T7-T8: the Hollow Host (no bones: empty armor), and the endgame bosses' unused vanilla tables. */
+    private void endgame() {
+        add(ModEntities.VOID_SOVEREIGN.get(), LootTable.lootTable()); // unused: loot is rolled per player (bosses/void_sovereign)
+        add(ModEntities.HOLLOW_EMPEROR.get(), LootTable.lootTable()); // unused: loot is rolled per player (bosses/hollow_emperor)
+        add(ModEntities.HOLLOW_SOLDIER.get(), tableOf(pool(Items.IRON_NUGGET, 2, 6), pool(Items.GOLD_NUGGET, 1, 4),
+                pool(Items.AMETHYST_SHARD, 0, 2), chance(Items.EMERALD, 0.1f)));
+    }
+
     private void shatteredSky() {
         add(ModEntities.STORM_PALADIN.get(), LootTable.lootTable()); // unused: loot is rolled per player (bosses/storm_paladin)
         add(ModEntities.SKY_HARPY.get(), mob("sky_harpy"), tableOf(pool(Items.FEATHER, 1, 3), pool(Items.GOLD_NUGGET, 0, 2),

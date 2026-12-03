@@ -426,6 +426,25 @@ public final class ModItems {
     public static final RegistryObject<ForgeSpawnEggItem> STORM_PALADIN_SPAWN_EGG = ITEMS.register("storm_paladin_spawn_egg",
             () -> new ForgeSpawnEggItem(ModEntities.STORM_PALADIN, 0x444276, 0x2F5DA8, new Item.Properties()));
 
+    // ---- T7 and T8, the endgame ----
+    public static final RegistryObject<ForgeSpawnEggItem> HOLLOW_SOLDIER_SPAWN_EGG = ITEMS.register("hollow_soldier_spawn_egg",
+            () -> new ForgeSpawnEggItem(ModEntities.HOLLOW_SOLDIER, 0x24202E, 0x3FE0C5, new Item.Properties()));
+    public static final RegistryObject<ForgeSpawnEggItem> VOID_SOVEREIGN_SPAWN_EGG = ITEMS.register("void_sovereign_spawn_egg",
+            () -> new ForgeSpawnEggItem(ModEntities.VOID_SOVEREIGN, 0x44285A, 0xE8A028, new Item.Properties()));
+    public static final RegistryObject<ForgeSpawnEggItem> HOLLOW_EMPEROR_SPAWN_EGG = ITEMS.register("hollow_emperor_spawn_egg",
+            () -> new ForgeSpawnEggItem(ModEntities.HOLLOW_EMPEROR, 0x16141C, 0xFFC848, new Item.Properties()));
+
+    /** The Crown's centre stone (story-items.md): from the dragon egg, or from the Void Sovereign. Phase 4 maps it to gate_7. */
+    public static final RegistryObject<StoryItem> HEART_OF_THE_END = ITEMS.register("heart_of_the_end",
+            () -> new StoryItem(new Item.Properties().stacksTo(1).fireResistant().rarity(Rarity.EPIC), "item.crownfall.heart_of_the_end", 0));
+    /** The whole Crown, restored when the Hollow Emperor falls (hollow-emperor.md §7 death). The last item in the game. */
+    public static final RegistryObject<StoryItem> CROWN_OF_DAWN = ITEMS.register("crown_of_dawn",
+            () -> new StoryItem(new Item.Properties().stacksTo(1).fireResistant().rarity(Rarity.EPIC), "item.crownfall.crown_of_dawn", 4));
+
+    public static List<RegistryObject<ForgeSpawnEggItem>> endgameSpawnEggs() {
+        return List.of(HOLLOW_SOLDIER_SPAWN_EGG, VOID_SOVEREIGN_SPAWN_EGG, HOLLOW_EMPEROR_SPAWN_EGG);
+    }
+
     public static List<RegistryObject<ForgeSpawnEggItem>> skySpawnEggs() {
         return List.of(SKY_HARPY_SPAWN_EGG, STORM_ELEMENTAL_SPAWN_EGG, SKY_WHALE_SPAWN_EGG, STORM_PALADIN_SPAWN_EGG);
     }

@@ -99,6 +99,9 @@ public class ModItemModels extends ItemModelProvider {
         ModItems.t6Trinkets().forEach(i -> basicItem(i.getId()));
         ModItems.skyTrinkets().forEach(i -> basicItem(i.getId()));
         basicItem(ModItems.SHARD_OF_SKY.getId());
+        basicItem(ModItems.HEART_OF_THE_END.getId());
+        basicItem(ModItems.CROWN_OF_DAWN.getId());
+        for (var egg : ModItems.endgameSpawnEggs()) withExistingParent(egg.getId().getPath(), mcLoc("item/template_spawn_egg"));
         basicItem(ModItems.KEEPSAKE_SQUIRES_RIBBON.getId());
         for (var egg : ModItems.skySpawnEggs()) withExistingParent(egg.getId().getPath(), mcLoc("item/template_spawn_egg"));
         EndgameData.models(this);

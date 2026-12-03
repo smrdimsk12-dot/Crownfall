@@ -22,6 +22,8 @@ public final class CrownfallNetwork {
     public static void register() {
         CHANNEL.registerMessage(0, MobLevelPacket.class, MobLevelPacket::encode, MobLevelPacket::decode,
                 MobLevelPacket::handle, Optional.of(NetworkDirection.PLAY_TO_CLIENT));
+        CHANNEL.registerMessage(1, EndgameStatePacket.class, EndgameStatePacket::encode, EndgameStatePacket::decode,
+                EndgameStatePacket::handle, Optional.of(NetworkDirection.PLAY_TO_CLIENT));
     }
 
     public static void sendLevel(ServerPlayer player, Entity entity, int level) {

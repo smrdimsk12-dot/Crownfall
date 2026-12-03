@@ -1,4 +1,4 @@
-// 1.20.1	2026-12-03T18:13:38.954033891	Item Models: crownfall
+// 1.20.1	2026-12-03T18:27:24.351479437	Item Models: crownfall
 9b52fd1e86d5960cb7a6346f340cd2db0dc93ca5 assets/crownfall/models/item/abyssal_boots.json
 16ce60e0aa2aad91429dc68274a780ae383e5134 assets/crownfall/models/item/abyssal_chestplate.json
 ac94f7afbad688a07f752a7d31f7612a82c9aead assets/crownfall/models/item/abyssal_crossbow.json
@@ -133,8 +133,10 @@ b8d23264933748d4188598f48b0cc2114d2e378f assets/crownfall/models/item/heartwood_
 8fcec7c97dc97128b182a6a0005b19885e436890 assets/crownfall/models/item/heartwood_seed.json
 fb214e7279fd3c50b92f079746520aaf6a769b33 assets/crownfall/models/item/heralds_seal.json
 63ec6c618a3a23eab4cab9c52d7d3250de9b516e assets/crownfall/models/item/hollow_cultist_spawn_egg.json
+63ec6c618a3a23eab4cab9c52d7d3250de9b516e assets/crownfall/models/item/hollow_emperor_spawn_egg.json
 aaec93b539f82a37c44c24bc79265c6b7e899a5a assets/crownfall/models/item/hollow_host_banner_pattern.json
 63ec6c618a3a23eab4cab9c52d7d3250de9b516e assets/crownfall/models/item/hollow_king_spawn_egg.json
+63ec6c618a3a23eab4cab9c52d7d3250de9b516e assets/crownfall/models/item/hollow_soldier_spawn_egg.json
 c26cd11cef65fca191929ff66c14246674046556 assets/crownfall/models/item/hound_tag.json
 f0573ace0910cf1374e59539709b6b80b5154b99 assets/crownfall/models/item/keepsake_bandit_lord.json
 1eeba83097c680f93fdc4497300ed8307b5465da assets/crownfall/models/item/keepsake_carved_bird.json
@@ -273,6 +275,7 @@ efc12ff55249bf8914da638dce0de560b9406946 assets/crownfall/models/item/throne_gat
 9c5121f64fe3795f22801e5a017f1f7d012b517f assets/crownfall/models/item/twilight_band.json
 2c6f38565344c120e7a081169488e50a831ec5ce assets/crownfall/models/item/twilight_silver_ingot.json
 6ce999b867aa94f44a286c48ff6abdfdf11d14e9 assets/crownfall/models/item/vigil_ring.json
+63ec6c618a3a23eab4cab9c52d7d3250de9b516e assets/crownfall/models/item/void_sovereign_spawn_egg.json
 283b7918cced5a8108dfa035c838d06e67b3fcbd assets/crownfall/models/item/wayfinder_bow.json
 ea4f00c3055dde463cbbc9e170b846ba83b80f56 assets/crownfall/models/item/waywatcher_lantern.json
 9ad356c33f853d4ab864636731da74828c37b782 assets/crownfall/models/item/whale_song_shell.json
