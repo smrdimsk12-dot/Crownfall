@@ -2,6 +2,11 @@
   "values": [
     "crownfall:abyssal_ingot",
     "crownfall:sunforged_ingot",
-    "crownfall:emberforged_ingot"
+    "crownfall:emberforged_ingot",
+    "crownfall:squires_steel_ingot",
+    "crownfall:knightsteel_ingot",
+    "crownfall:twilight_silver_ingot",
+    "crownfall:crownsteel_ingot",
+    "crownfall:eternium_ingot"
   ]
 }

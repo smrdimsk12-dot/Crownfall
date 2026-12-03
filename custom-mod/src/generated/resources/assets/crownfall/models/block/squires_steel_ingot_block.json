@@ -1,0 +1,6 @@
+{
+  "parent": "minecraft:block/cube_all",
+  "textures": {
+    "all": "crownfall:block/squires_steel_ingot_block"
+  }
+}

@@ -5,6 +5,14 @@
     "minecraft:plains",
     "minecraft:sunflower_plains",
     "minecraft:forest",
-    "minecraft:birch_forest"
+    "minecraft:birch_forest",
+    {
+      "id": "crownfall:glowcap_glade",
+      "required": false
+    },
+    {
+      "id": "crownfall:starbloom_meadow",
+      "required": false
+    }
   ]
 }

@@ -1,0 +1,132 @@
+{
+  "type": "crownfall:verdant_reach",
+  "generator": {
+    "type": "minecraft:noise",
+    "settings": "crownfall:verdant_reach",
+    "biome_source": {
+      "type": "minecraft:multi_noise",
+      "biomes": [
+        {
+          "biome": "crownfall:willow_mere",
+          "parameters": {
+            "temperature": [
+              -2,
+              2
+            ],
+            "humidity": [
+              -2,
+              2
+            ],
+            "continentalness": [
+              -2,
+              -0.3
+            ],
+            "erosion": [
+              -2,
+              2
+            ],
+            "depth": [
+              -2,
+              2
+            ],
+            "weirdness": [
+              -2,
+              2
+            ],
+            "offset": 0.0
+          }
+        },
+        {
+          "biome": "crownfall:glowcap_glade",
+          "parameters": {
+            "temperature": [
+              -2,
+              -0.15
+            ],
+            "humidity": [
+              -2,
+              2
+            ],
+            "continentalness": [
+              -2,
+              2
+            ],
+            "erosion": [
+              -2,
+              2
+            ],
+            "depth": [
+              -2,
+              2
+            ],
+            "weirdness": [
+              -2,
+              2
+            ],
+            "offset": 0.0
+          }
+        },
+        {
+          "biome": "crownfall:starbloom_meadow",
+          "parameters": {
+            "temperature": [
+              0.15,
+              2
+            ],
+            "humidity": [
+              -2,
+              2
+            ],
+            "continentalness": [
+              -2,
+              2
+            ],
+            "erosion": [
+              -2,
+              2
+            ],
+            "depth": [
+              -2,
+              2
+            ],
+            "weirdness": [
+              -2,
+              2
+            ],
+            "offset": 0.0
+          }
+        },
+        {
+          "biome": "crownfall:ancient_grove",
+          "parameters": {
+            "temperature": [
+              -0.15,
+              0.15
+            ],
+            "humidity": [
+              -2,
+              2
+            ],
+            "continentalness": [
+              -2,
+              2
+            ],
+            "erosion": [
+              -2,
+              2
+            ],
+            "depth": [
+              -2,
+              2
+            ],
+            "weirdness": [
+              -2,
+              2
+            ],
+            "offset": 0.0
+          }
+        }
+      ]
+    }
+  }
+}

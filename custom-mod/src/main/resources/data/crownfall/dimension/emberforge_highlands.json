@@ -1,0 +1,132 @@
+{
+  "type": "crownfall:emberforge_highlands",
+  "generator": {
+    "type": "minecraft:noise",
+    "settings": "crownfall:emberforge_highlands",
+    "biome_source": {
+      "type": "minecraft:multi_noise",
+      "biomes": [
+        {
+          "biome": "crownfall:lava_basin",
+          "parameters": {
+            "temperature": [
+              -2,
+              2
+            ],
+            "humidity": [
+              -2,
+              2
+            ],
+            "continentalness": [
+              -2,
+              -0.25
+            ],
+            "erosion": [
+              -2,
+              2
+            ],
+            "depth": [
+              -2,
+              2
+            ],
+            "weirdness": [
+              -2,
+              2
+            ],
+            "offset": 0.0
+          }
+        },
+        {
+          "biome": "crownfall:ashen_slopes",
+          "parameters": {
+            "temperature": [
+              -2,
+              -0.15
+            ],
+            "humidity": [
+              -2,
+              2
+            ],
+            "continentalness": [
+              -2,
+              2
+            ],
+            "erosion": [
+              -2,
+              2
+            ],
+            "depth": [
+              -2,
+              2
+            ],
+            "weirdness": [
+              -2,
+              2
+            ],
+            "offset": 0.0
+          }
+        },
+        {
+          "biome": "crownfall:forge_flats",
+          "parameters": {
+            "temperature": [
+              0.15,
+              2
+            ],
+            "humidity": [
+              -2,
+              2
+            ],
+            "continentalness": [
+              -2,
+              2
+            ],
+            "erosion": [
+              -2,
+              2
+            ],
+            "depth": [
+              -2,
+              2
+            ],
+            "weirdness": [
+              -2,
+              2
+            ],
+            "offset": 0.0
+          }
+        },
+        {
+          "biome": "crownfall:basalt_highlands",
+          "parameters": {
+            "temperature": [
+              -0.15,
+              0.15
+            ],
+            "humidity": [
+              -2,
+              2
+            ],
+            "continentalness": [
+              -2,
+              2
+            ],
+            "erosion": [
+              -2,
+              2
+            ],
+            "depth": [
+              -2,
+              2
+            ],
+            "weirdness": [
+              -2,
+              2
+            ],
+            "offset": 0.0
+          }
+        }
+      ]
+    }
+  }
+}

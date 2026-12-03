@@ -1,0 +1,10 @@
+{
+  "variants": {
+    "hanging=false": {
+      "model": "crownfall:block/eclipse_lantern"
+    },
+    "hanging=true": {
+      "model": "crownfall:block/eclipse_lantern_hanging"
+    }
+  }
+}

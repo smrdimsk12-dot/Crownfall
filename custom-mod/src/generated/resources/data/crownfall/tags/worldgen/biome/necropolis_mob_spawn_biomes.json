@@ -1,0 +1,20 @@
+{
+  "values": [
+    {
+      "id": "crownfall:crypt_halls",
+      "required": false
+    },
+    {
+      "id": "crownfall:ossuary_caverns",
+      "required": false
+    },
+    {
+      "id": "crownfall:lantern_depths",
+      "required": false
+    },
+    {
+      "id": "crownfall:weeping_vaults",
+      "required": false
+    }
+  ]
+}

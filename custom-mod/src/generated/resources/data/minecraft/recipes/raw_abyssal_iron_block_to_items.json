@@ -1,0 +1,13 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "misc",
+  "ingredients": [
+    {
+      "item": "crownfall:raw_abyssal_iron_block"
+    }
+  ],
+  "result": {
+    "count": 9,
+    "item": "crownfall:raw_abyssal_iron"
+  }
+}

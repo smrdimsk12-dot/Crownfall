@@ -1,0 +1,8 @@
+{
+  "parent": "minecraft:block/nether_portal_ns",
+  "render_type": "minecraft:translucent",
+  "textures": {
+    "particle": "crownfall:block/throne_gate_portal",
+    "portal": "crownfall:block/throne_gate_portal"
+  }
+}

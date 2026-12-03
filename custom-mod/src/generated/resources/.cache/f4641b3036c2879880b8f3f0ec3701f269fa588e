@@ -1,8 +1,12 @@
-// 1.20.1	2026-12-02T23:05:48.360694509	Tags for minecraft:worldgen/biome mod id crownfall
+// 1.20.1	2026-12-03T14:20:57.338137114	Tags for minecraft:worldgen/biome mod id crownfall
 20edffeaab70eae19d4f20086206fe1ea0330396 data/crownfall/tags/worldgen/biome/bandit_spawn_biomes.json
-a42de165f543afb58e9f816db5fb58e114e56d67 data/crownfall/tags/worldgen/biome/forest_deer_spawn_biomes.json
-0a5415a830a6aa44d5a64798259d50d33ea403c7 data/crownfall/tags/worldgen/biome/glowmoth_spawn_biomes.json
-538dd5a01399b106bb270888be334372f2cfbe5b data/crownfall/tags/worldgen/biome/old_growth_spawn_biomes.json
+23f00cfedcb98c1979633af0c8f3792237818e04 data/crownfall/tags/worldgen/biome/emberforge_mob_spawn_biomes.json
+2c4448e4f15e6e14a06fd8b8c5f9f2e0baf243d8 data/crownfall/tags/worldgen/biome/forest_deer_spawn_biomes.json
+b8a910d8fd543a55cd401785cb5c8930dbe9d30e data/crownfall/tags/worldgen/biome/glowmoth_spawn_biomes.json
+b63df55dff104feb19bc0bde24b9a3672ce9447b data/crownfall/tags/worldgen/biome/necropolis_mob_spawn_biomes.json
+4a352b0e9d33f126996f52e00066f464a8045a9d data/crownfall/tags/worldgen/biome/old_growth_spawn_biomes.json
 8cd0bec7e10413992f15d18eb11f80a029c24fb8 data/crownfall/tags/worldgen/biome/river_spawn_biomes.json
+7a8e1d3f0b967c75ccc08bb486205025dade5e08 data/crownfall/tags/worldgen/biome/shattered_sky_mob_spawn_biomes.json
+51a0e0b9bff9c99cac11fc7c88893827e7fd8600 data/crownfall/tags/worldgen/biome/sunken_mob_spawn_biomes.json
 43b795f3f28b1ae6fe593eb34a4f978b0c0c3cef data/crownfall/tags/worldgen/biome/swamp_spawn_biomes.json
-2effd34cc153296106d4d7129085db04a168d1aa data/crownfall/tags/worldgen/biome/verdant_mob_spawn_biomes.json
+ba1778e7494cb423d35b8a51f34673e7ad1fe9ac data/crownfall/tags/worldgen/biome/verdant_mob_spawn_biomes.json

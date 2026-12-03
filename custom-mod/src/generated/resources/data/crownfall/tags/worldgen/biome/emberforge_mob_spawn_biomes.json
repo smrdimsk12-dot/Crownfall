@@ -1,0 +1,20 @@
+{
+  "values": [
+    {
+      "id": "crownfall:basalt_highlands",
+      "required": false
+    },
+    {
+      "id": "crownfall:lava_basin",
+      "required": false
+    },
+    {
+      "id": "crownfall:ashen_slopes",
+      "required": false
+    },
+    {
+      "id": "crownfall:forge_flats",
+      "required": false
+    }
+  ]
+}

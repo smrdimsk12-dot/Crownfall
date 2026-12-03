@@ -1,0 +1,10 @@
+{
+  "type": "minecraft:blasting",
+  "category": "misc",
+  "cookingtime": 200,
+  "experience": 1.0,
+  "ingredient": {
+    "item": "crownfall:abyssal_iron_ore"
+  },
+  "result": "crownfall:abyssal_ingot"
+}

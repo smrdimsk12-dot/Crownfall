@@ -1,4 +1,4 @@
-// 1.20.1	2026-12-03T05:30:51.056973191	Tags for minecraft:item mod id crownfall
+// 1.20.1	2026-12-03T14:20:57.334592157	Tags for minecraft:item mod id crownfall
 25dca5b04bac01b1659959d53b80fc9212211d0b data/crownfall/tags/items/ancientwood_logs.json
 7623d8391b462e9ad81e99614477c68373bccd89 data/curios/tags/items/back.json
 4ac13957137d1534860bfeaa7bf3d5d76568f1bb data/curios/tags/items/belt.json
@@ -6,9 +6,9 @@
 e1a0dbae2272d3c1e1741ebc7a099c0a8e19a7e7 data/curios/tags/items/necklace.json
 9eca94e0aad9e955350a2216543829c1bdeaee0d data/curios/tags/items/ring.json
 5da9a3baeccc2b974f86286c173996f53d8445ad data/forge/tags/items/gems.json
-79da922838f062c9eb7c85a3f18414db0fe2f1cf data/forge/tags/items/ingots.json
-52e033e05dcc6ffbdec17becd8736cb16788aaf1 data/forge/tags/items/ores.json
-7b66a846a334a9de5d2caf28f087010c93b5c38a data/forge/tags/items/raw_materials.json
+5b4f7a91e1629513ce77f6074a8f9c08525e2216 data/forge/tags/items/ingots.json
+6c059237e3e1800f3451d489b8067b7d5b2448ad data/forge/tags/items/ores.json
+927988821928d5beea3a60c2b072986884d04b90 data/forge/tags/items/raw_materials.json
 414d9be4755259b660269e5eb6f4629bf6a7abe6 data/forge/tags/items/tools/bows.json
 8029e886b215f3b70ad4d33a74ab7cfdb0fef3ae data/forge/tags/items/tools/crossbows.json
 4cab1ba29c5506858884d142f62b2c7a05cff9ec data/forge/tags/items/tools/shields.json
@@ -18,7 +18,7 @@ e1a0dbae2272d3c1e1741ebc7a099c0a8e19a7e7 data/curios/tags/items/necklace.json
 b2e2177ef3759c6c11a89b62082e069bd3d9763b data/minecraft/tags/items/planks.json
 601a5b25cda383338577c02388a03599d93d10e4 data/minecraft/tags/items/saplings.json
 895ad2036ff9da3d1a884efd7ac27973e7d9e473 data/minecraft/tags/items/slabs.json
-78990028541e956072d6497878ea16d4a6769918 data/minecraft/tags/items/small_flowers.json
+17e4959c125cebaa42adecb1f2937b02f4dc8335 data/minecraft/tags/items/small_flowers.json
 4d80968a0d4170a8ca1682ff6ccd5cb4a5791f3c data/minecraft/tags/items/stairs.json
 6285b18fa21cffe75683ca642e6f4b357c87adc4 data/minecraft/tags/items/swords.json
 bae49a041f92ab0f8f712c524d3bf94ec4c1c1ff data/minecraft/tags/items/trimmable_armor.json
