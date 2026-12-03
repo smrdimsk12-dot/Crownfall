@@ -1,0 +1,394 @@
+{
+  "format_version": "1.12.0",
+  "minecraft:geometry": [
+    {
+      "description": {
+        "identifier": "geometry.storm_elemental",
+        "texture_width": 64,
+        "texture_height": 64,
+        "visible_bounds_width": 4,
+        "visible_bounds_height": 3.5,
+        "visible_bounds_offset": [
+          0,
+          1.25,
+          0
+        ]
+      },
+      "bones": [
+        {
+          "name": "root",
+          "pivot": [
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "name": "cloud",
+          "parent": "root",
+          "pivot": [
+            0,
+            18,
+            0
+          ],
+          "cubes": [
+            {
+              "origin": [
+                -8,
+                12,
+                -7
+              ],
+              "size": [
+                16,
+                12,
+                14
+              ],
+              "uv": [
+                0,
+                0
+              ]
+            }
+          ]
+        },
+        {
+          "name": "puff_top",
+          "parent": "cloud",
+          "pivot": [
+            0,
+            26,
+            0
+          ],
+          "cubes": [
+            {
+              "origin": [
+                -5,
+                23,
+                -5
+              ],
+              "size": [
+                10,
+                7,
+                10
+              ],
+              "uv": [
+                0,
+                45
+              ]
+            }
+          ]
+        },
+        {
+          "name": "puff_right",
+          "parent": "cloud",
+          "pivot": [
+            -8,
+            18,
+            0
+          ],
+          "cubes": [
+            {
+              "origin": [
+                -14,
+                12,
+                -5
+              ],
+              "size": [
+                8,
+                9,
+                10
+              ],
+              "uv": [
+                0,
+                26
+              ]
+            }
+          ]
+        },
+        {
+          "name": "puff_left",
+          "parent": "cloud",
+          "pivot": [
+            8,
+            18,
+            0
+          ],
+          "cubes": [
+            {
+              "origin": [
+                6,
+                12,
+                -5
+              ],
+              "size": [
+                8,
+                9,
+                10
+              ],
+              "uv": [
+                0,
+                26
+              ],
+              "mirror": true
+            }
+          ]
+        },
+        {
+          "name": "puff_back",
+          "parent": "cloud",
+          "pivot": [
+            0,
+            20,
+            6
+          ],
+          "cubes": [
+            {
+              "origin": [
+                0,
+                14,
+                5
+              ],
+              "size": [
+                6,
+                10,
+                6
+              ],
+              "uv": [
+                36,
+                26
+              ]
+            },
+            {
+              "origin": [
+                -6,
+                14,
+                5
+              ],
+              "size": [
+                6,
+                10,
+                6
+              ],
+              "uv": [
+                36,
+                26
+              ],
+              "mirror": true
+            }
+          ]
+        },
+        {
+          "name": "core",
+          "parent": "cloud",
+          "pivot": [
+            0,
+            17,
+            -6
+          ],
+          "cubes": [
+            {
+              "origin": [
+                -2,
+                15,
+                -8
+              ],
+              "size": [
+                4,
+                4,
+                2
+              ],
+              "uv": [
+                0,
+                0
+              ]
+            },
+            {
+              "origin": [
+                -4,
+                15,
+                -7.55
+              ],
+              "size": [
+                8,
+                5,
+                0
+              ],
+              "uv": [
+                46,
+                0
+              ]
+            }
+          ]
+        },
+        {
+          "name": "eyes",
+          "parent": "cloud",
+          "pivot": [
+            0,
+            22,
+            -8
+          ],
+          "cubes": [
+            {
+              "origin": [
+                -4,
+                21,
+                -7.1
+              ],
+              "size": [
+                8,
+                2,
+                0
+              ],
+              "uv": [
+                46,
+                5
+              ]
+            }
+          ]
+        },
+        {
+          "name": "rain",
+          "parent": "cloud",
+          "pivot": [
+            0,
+            10,
+            0
+          ],
+          "cubes": [
+            {
+              "origin": [
+                -5,
+                4,
+                0
+              ],
+              "size": [
+                10,
+                6,
+                0
+              ],
+              "uv": [
+                40,
+                52
+              ]
+            },
+            {
+              "origin": [
+                -5,
+                4,
+                0
+              ],
+              "size": [
+                10,
+                6,
+                0
+              ],
+              "pivot": [
+                0,
+                10,
+                0
+              ],
+              "rotation": [
+                0,
+                -90,
+                0
+              ],
+              "uv": [
+                40,
+                52
+              ],
+              "mirror": true
+            }
+          ]
+        },
+        {
+          "name": "fist_right",
+          "parent": "cloud",
+          "pivot": [
+            -16,
+            16,
+            0
+          ],
+          "cubes": [
+            {
+              "origin": [
+                -18.5,
+                13.5,
+                -2.5
+              ],
+              "size": [
+                5,
+                5,
+                5
+              ],
+              "uv": [
+                31,
+                42
+              ]
+            },
+            {
+              "origin": [
+                -17,
+                10.5,
+                -0.5
+              ],
+              "size": [
+                1,
+                3,
+                1
+              ],
+              "uv": [
+                0,
+                6
+              ]
+            }
+          ]
+        },
+        {
+          "name": "fist_left",
+          "parent": "cloud",
+          "pivot": [
+            16,
+            16,
+            0
+          ],
+          "cubes": [
+            {
+              "origin": [
+                13.5,
+                13.5,
+                -2.5
+              ],
+              "size": [
+                5,
+                5,
+                5
+              ],
+              "uv": [
+                31,
+                42
+              ],
+              "mirror": true
+            },
+            {
+              "origin": [
+                16,
+                10.5,
+                -0.5
+              ],
+              "size": [
+                1,
+                3,
+                1
+              ],
+              "uv": [
+                0,
+                6
+              ],
+              "mirror": true
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,1 @@
+Mist body and face have auxiliary children for independent fading. Existing named gameplay bones and pivots follow the spec. The renderer hides residual mist after the death hold.

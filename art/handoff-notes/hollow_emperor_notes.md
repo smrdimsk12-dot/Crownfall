@@ -1,0 +1,3 @@
+# Hollow Emperor
+
+Includes the independent `core` child bone for controller use. `remembering` swaps to the cracked atlas and glow at 4.50 s. `eclipse_beam` marks the continuous 1.50–2.30 s beam window. `death` coordinates the separate Caedmon and Elowen assets at 6.00 s and 8.00 s, the last line at 11.00 s and their fade at 14.00 s. The crown turns out and back in `hollow_idle` so the loop joins cleanly.

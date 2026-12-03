@@ -1,0 +1,1 @@
+The wing tips are independently keyed. The right talon receives the stolen item from the controller at the snatch marker.

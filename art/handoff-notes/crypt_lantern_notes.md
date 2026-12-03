@@ -1,0 +1,1 @@
+The front panel is open; all other panes have alpha-cut windows. The world light, projectile and blinding effect are timed from the event markers.
