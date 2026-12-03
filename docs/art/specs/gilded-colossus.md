@@ -110,7 +110,7 @@ root                          pivot 0, 0, 0
 | Marble | Sky marble ramps 2–5, carved folds on the cloak (long ramp 2 lines with ramp 5 edges), **cracks** (ramp 1) and **chips** (a ramp 2 shadow and a ramp 4 broken edge), **moss** (moss 2–3) in the deepest folds. |
 | Gold | Sunforged gold ramps 2–5, **spirals** (Spec 76's style), worn bright on the edges. |
 | Face | Marble, calm, noble; the **eyes** blank and glowing (skyglass 4–5). |
-| Weak points | Skyglass ramps 2–5, facets, a ramp-5 sparkle, a gold rim. Paint a **cracked** version of each weak point (skyglass with ramp-1 cracks, dimmer) in a free area of the texture: the code swaps the UV when each one cracks. Say where in your hand-off note. |
+| Weak points | Skyglass ramps 2–5, facets, a ramp-5 sparkle, a gold rim. Paint a **cracked** version of each weak point (skyglass with ramp-1 cracks, dimmer) in a free area of the texture (**delivered** cracked offsets, the same in both textures: knee 90,60; shoulder 80,67; back 94,67; heart 80,74): the code swaps the UV when each one cracks. Say where in your hand-off note. |
 | Nest | Sticks (leather 2), a few white eggs (linen 5). |
 
 **Glow:** the eyes and the weak points (the uncracked ones; the cracked ones glow less: only 1–2 pixels). **Ascended** textures: as §2.

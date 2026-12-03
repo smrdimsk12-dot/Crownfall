@@ -20,6 +20,7 @@
 | 11 | `crownsteel_ingot` | T7 | A purple bar with a **gold filigree curl** and the **five gem pixels** in order on its face | Royal purple 2–5, crown gold 3–5 |
 | 12 | `eternium_ingot` | T8 | A smooth pale bar, the **prism** edge on its top outline | White-gold 2–5, prism |
 | 13 | `eternium_dust` | T8 | A small pile of pale sparkling dust (dropped by the Emperor and Ascension floors) | White-gold 3–5, 3 prism specks |
+| 14 | `lantern_fish_bucket` | T5 | A vanilla-style **water bucket** (copy vanilla's bucket outline) with a small **teal lantern-fish** inside, its bulb a 1-px glint above the water (Spec 54) | Squire steel 2–5, tide blue 3–4, sea-glass 4–5 |
 
 **Ingot shape (all bars):** the vanilla-ingot angle, a trapezoid about 12×6 seen from above-left, a lighter top face, a darker front face, a 1-px ramp-1 outline. **Same outline for every bar** (copy your T1 bar and repaint), so a row of them reads as one ladder.
 
@@ -36,6 +37,8 @@ Each one is the dimension's own stone (Specs 46, 55, 70, 76) with the ore set in
 
 Plus a storage block for each ingot (`<ingot>_block.png`, 8 files for items 1, 2, 3, 6, 7, 10, 11, 12): a 2×2 grid of the bar's top face, the tier's rule repeated once in the middle. Keep them quieter than the items.
 
+And two **raw ore blocks** like vanilla's raw iron block: `raw_ember_ore_block.png` (lumps of basalt with ember veins packed together) and `raw_abyssal_iron_block.png` (dark lumps with teal flecks). A storage block for skyglass, `skyglass_block.png`: packed crystals, the same facets as item 8.
+
 ## 3. Concept prompt
 
 > Item concept sheet on a plain light background: eight metal ingots in a row from humble to legendary, all the same shape: plain grey steel, bright polished steel with a shine line, silver with a wood-grain swirl, dark steel with a glowing orange seam, gold with three small sun rays, dark iron with a teal line, royal purple with a gold filigree curl and five tiny coloured gems, pale white-gold with a thin pastel rainbow edge. Also a pale cyan crystal shard, a bundle of three planks tied with a vine, a lump of black rock with orange veins, a dark rock with teal flecks, a small pile of pale sparkling dust. Bright storybook fantasy style, pixel-art friendly. No text.
@@ -46,8 +49,8 @@ Save picks in `art/concepts/tier_materials/`.
 
 | Files | Size | Folder |
 |---|---|---|
-| The 13 items in §1 | 16×16 | `assets/textures/item/` |
-| 4 ore blocks (+ 2 glow layers), 8 storage blocks | 16×16 | `assets/textures/block/` |
+| The 14 items in §1 | 16×16 | `assets/textures/item/` |
+| 4 ore blocks (+ 2 glow layers), 8 ingot blocks, 2 raw ore blocks, the skyglass block | 16×16 | `assets/textures/block/` |
 | Review sheet `materials_sheet.png` (×8): the 8 bars in tier order, then the rest | | `art/concepts/tier_materials/` |
 
 ## 5. Done when

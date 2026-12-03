@@ -134,7 +134,7 @@ root                          pivot 0, 0, 0
 | Sword | Squire steel 3–5 blade with a **notched edge** and a ramp-5 line, the hilt crusted in slate. |
 | Spur and chain | Squire steel 2–4, worn shiny where he's held it, a tiny star rowel, a scrap of **blue leather strap** (heraldic blue 2). Exactly like Aldric's left spur. |
 | Crystals | Crypt teal 3–5 with a ramp-5 sparkle. |
-| **Face patch** | In a free 6×6 area of the texture, paint the **visor light's death version**: a faint face made of teal light (crypt teal 3–5 on transparent): two closed-then-open eyes, a tired smile, a short beard. Put it on the `visor_light` plane's UV layout but in a separate spot, and say where in your hand-off note; the code swaps it at death. |
+| **Face patch** | In a free 6×6 area of the texture (**delivered** at x 248–253, y 248–253 of both the base and glow textures; it replaces the visor front at x 244, y 37), paint the **visor light's death version**: a faint face made of teal light (crypt teal 3–5 on transparent): two closed-then-open eyes, a tired smile, a short beard. Put it on the `visor_light` plane's UV layout but in a separate spot, and say where in your hand-off note; the code swaps it at death. |
 
 **Glow** (`_glow.png`): every teal pixel: the gaps, the visor, the cracks, the crystals; and the face patch. About 200–300 px.
 

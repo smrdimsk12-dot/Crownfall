@@ -196,7 +196,7 @@ Sounds: `crownfall:entity.drowned_king.step`, `.bubbles`, `.swing`, `.bell`, `.w
 | 3.00 | Sits back on his heels (`body` 5° back), heavy. |
 | 3.60 | His left hand goes to the **bottle**: `left_upper_arm` 20° forward, `left_forearm` 40° in, the hand on the bottle. |
 | 4.40 | **He takes out the drawing:** the code hides `bottle` and shows `drawing`. `left_upper_arm` 60° forward, `left_forearm` 60° up: holding the drawing up in front of his face. `head` 10° down toward it. |
-| 6.60 | A tiny smile: no bone for it. Paint a second version of his mouth area (a smile, 6×2) in a free area of the texture and say where in your hand-off note; the code swaps it. The last line plays. |
+| 6.60 | A tiny smile: no bone for it. Paint a second version of his mouth area (a smile, 6×2) in a free area of the texture; the code swaps it. **Delivered:** the 6×2 smile is at x 248–253, y 254–255; the mouth it replaces starts at x 148, y 15. The last line plays. |
 | 9.0 | Hold. The code drops the Shard of Water and the drawing (his Keepsake). |
 
 ## 8. Done when
