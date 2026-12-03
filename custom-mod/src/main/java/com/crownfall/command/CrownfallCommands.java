@@ -39,6 +39,14 @@ import java.util.Optional;
  *       of you if the mod has it, else a placeholder end-stone floor with 8 platforms, and the Void Sovereign.</li>
  *   <li>/crownfall arena hollow_emperor — places the builders' Eclipse Throne (throne_realm/eclipse_throne.nbt)
  *       north of you if the mod has it, else a placeholder throne hall with six host gates, and seats the Emperor.</li>
+ *   <li>/crownfall arena witch_queen — places the builders' Bog Heart (witch_lair/bog_heart.nbt) north of you, else a
+ *       placeholder bog with four clean springs and five mounds, and the Witch-Queen on her mound.</li>
+ *   <li>/crownfall arena gilded_colossus [ascended] — places the builders' Colossus Court (colossus_court/court.nbt)
+ *       north of you, else a placeholder court with four perches, and the Gilded Colossus (Ascended: the T7 rematch).</li>
+ *   <li>/crownfall arena siege_warlord [tier] — a placeholder walled yard round you and the Siege Warlord outside
+ *       its north gate (tier 1-8; default: your gate stage + 1).</li>
+ *   <li>/crownfall siege start [tier] | stop — starts a Kingdom Siege on your position now (waves, then the Warlord),
+ *       or calls the running one off.</li>
  *   <li>/crownfall npc &lt;elowen|ser_aldric|caedmon|pilgrim|merchant|cliff_goat&gt; [scene] — spawns the story
  *       character (or pilgrim, merchant, cliff goat) two blocks in front of you; scenes force an animation.</li>
  *   <li>/crownfall arena fallen_paladin — builds the placeholder cathedral crossing around you and
@@ -157,7 +165,33 @@ public final class CrownfallCommands {
                     }
                     src.sendSuccess(() -> Component.literal("The Eclipse Throne built to the north. The Hollow Emperor sits on his throne at the far end."), true);
                     return 1;
-                })))
+                })).then(Commands.literal("witch_queen").executes(ctx -> {
+                    CommandSourceStack src = ctx.getSource();
+                    if (buildBogHeart(src.getLevel(), BlockPos.containing(src.getPosition())) == null) {
+                        src.sendFailure(Component.literal("Could not spawn the Witch-Queen."));
+                        return 0;
+                    }
+                    src.sendSuccess(() -> Component.literal("The Bog Heart built to the north. The Witch-Queen waits on her mound. Wash her hexes off in the clean springs."), true);
+                    return 1;
+                })).then(Commands.literal("gilded_colossus").executes(ctx -> arenaColossus(ctx.getSource(), false))
+                        .then(Commands.literal("ascended").executes(ctx -> arenaColossus(ctx.getSource(), true))))
+                        .then(Commands.literal("siege_warlord").executes(ctx -> arenaWarlord(ctx.getSource(), -1))
+                        .then(Commands.argument("tier", com.mojang.brigadier.arguments.IntegerArgumentType.integer(1, 8))
+                                .executes(ctx -> arenaWarlord(ctx.getSource(), com.mojang.brigadier.arguments.IntegerArgumentType.getInteger(ctx, "tier"))))))
+                .then(Commands.literal("siege")
+                        .then(Commands.literal("start").executes(ctx -> siegeStart(ctx.getSource(), -1))
+                                .then(Commands.argument("tier", com.mojang.brigadier.arguments.IntegerArgumentType.integer(1, 8))
+                                        .executes(ctx -> siegeStart(ctx.getSource(), com.mojang.brigadier.arguments.IntegerArgumentType.getInteger(ctx, "tier")))))
+                        .then(Commands.literal("stop").executes(ctx -> {
+                            CommandSourceStack src = ctx.getSource();
+                            net.minecraft.server.level.ServerPlayer p = src.getPlayerOrException();
+                            if (!com.crownfall.world.KingdomSiege.stop(src.getServer(), p.getUUID())) {
+                                src.sendFailure(Component.literal("No siege is running on you."));
+                                return 0;
+                            }
+                            src.sendSuccess(() -> Component.literal("Siege stopped; the raiders withdraw."), true);
+                            return 1;
+                        })))
                 .then(Commands.literal("npc").then(Commands.argument("name", com.mojang.brigadier.arguments.StringArgumentType.word())
                         .suggests((c, b) -> net.minecraft.commands.SharedSuggestionProvider.suggest(NPC_NAMES, b))
                         .executes(ctx -> spawnNpc(ctx.getSource(), com.mojang.brigadier.arguments.StringArgumentType.getString(ctx, "name"), ""))
@@ -705,5 +739,222 @@ public final class CrownfallCommands {
         boss.finalizeSpawn(level, level.getCurrentDifficultyAt(spawn), MobSpawnType.COMMAND, null, null);
         level.addFreshEntity(boss);
         return boss;
+    }
+
+    // ---------------------------------------------------------------- the optional bosses
+
+    public static final ResourceLocation BOG_HEART = ResourceLocation.fromNamespaceAndPath(Crownfall.MOD_ID, "witch_lair/bog_heart");
+    public static final ResourceLocation COLOSSUS_COURT = ResourceLocation.fromNamespaceAndPath(Crownfall.MOD_ID, "colossus_court/court");
+
+    private static int arenaColossus(CommandSourceStack src, boolean ascended) {
+        if (buildColossusCourt(src.getLevel(), BlockPos.containing(src.getPosition()), ascended) == null) {
+            src.sendFailure(Component.literal("Could not spawn the Gilded Colossus."));
+            return 0;
+        }
+        src.sendSuccess(() -> Component.literal("The Colossus Court built to the north" + (ascended ? " (Ascended)" : "")
+                + ". Strike the glowing skyglass; the perches reach its shoulder."), true);
+        return 1;
+    }
+
+    private static int arenaWarlord(CommandSourceStack src, int tier) throws com.mojang.brigadier.exceptions.CommandSyntaxException {
+        net.minecraft.server.level.ServerPlayer p = src.getPlayerOrException();
+        int t = tier > 0 ? tier : com.crownfall.world.KingdomSiege.tierFor(p);
+        if (buildSiegeYard(src.getLevel(), BlockPos.containing(src.getPosition()), t) == null) {
+            src.sendFailure(Component.literal("Could not spawn the Siege Warlord."));
+            return 0;
+        }
+        src.sendSuccess(() -> Component.literal("A walled yard built round you. The Siege Warlord (tier " + t + ") waits outside the north gate."), true);
+        return 1;
+    }
+
+    private static int siegeStart(CommandSourceStack src, int tier) throws com.mojang.brigadier.exceptions.CommandSyntaxException {
+        net.minecraft.server.level.ServerPlayer p = src.getPlayerOrException();
+        int t = tier > 0 ? tier : com.crownfall.world.KingdomSiege.tierFor(p);
+        if (com.crownfall.world.KingdomSiege.start(p, p.blockPosition(), t) == null) {
+            src.sendFailure(Component.literal("No siege: one is already running on you, or the world is on Peaceful."));
+            return 0;
+        }
+        src.sendSuccess(() -> Component.literal("Kingdom Siege (tier " + t + ") started on your position."), true);
+        return 1;
+    }
+
+    /**
+     * The Bog Heart: the builders' bog_heart.nbt (arena:door just north of you) if the mod has it, else a code-built
+     * stand-in: a round mud floor of radius 20 north of you, four clean spring pools round the edge, five mud
+     * mounds (one in the middle where she starts) and four hag-spirit points. Public for GameTests.
+     */
+    public static com.crownfall.entity.witchqueen.WitchQueenEntity buildBogHeart(ServerLevel level, BlockPos player) {
+        Optional<StructureTemplate> template = level.getStructureManager().get(BOG_HEART);
+        if (template.isPresent()) {
+            BlockPos origin = player.offset(-22, -5, -46);
+            template.get().placeInWorld(level, origin, origin, new StructurePlaceSettings(), level.random, 2);
+            var m = takeMarkers(level, origin.offset(22, 9, 22), 26);
+            BlockPos center = first(m, "arena:center", origin.offset(22, 9, 22));
+            BlockPos spawn = first(m, "spawn:witch_queen", center);
+            return spawnWitchQueen(level, spawn, center, m.getOrDefault("spring", java.util.List.of()), m.getOrDefault("mound", java.util.List.of()),
+                    m.getOrDefault("spawn:hag_spirit", java.util.List.of()), m.getOrDefault("spawn:bog_troll", java.util.List.of()));
+        }
+        int r = 20;
+        BlockPos center = player.offset(0, 0, -(r + 3));
+        var mud = net.minecraft.world.level.block.Blocks.MUD.defaultBlockState();
+        var grass = net.minecraft.world.level.block.Blocks.MOSS_BLOCK.defaultBlockState();
+        var packed = net.minecraft.world.level.block.Blocks.PACKED_MUD.defaultBlockState();
+        var roots = net.minecraft.world.level.block.Blocks.MUDDY_MANGROVE_ROOTS.defaultBlockState();
+        var water = net.minecraft.world.level.block.Blocks.WATER.defaultBlockState();
+        var quartz = net.minecraft.world.level.block.Blocks.SMOOTH_QUARTZ.defaultBlockState();
+        var lily = net.minecraft.world.level.block.Blocks.LILY_PAD.defaultBlockState();
+        var lantern = net.minecraft.world.level.block.Blocks.LANTERN.defaultBlockState();
+        var fence = net.minecraft.world.level.block.Blocks.MANGROVE_FENCE.defaultBlockState();
+        var air = net.minecraft.world.level.block.Blocks.AIR.defaultBlockState();
+        for (int dx = -r - 2; dx <= r + 2; dx++) {
+            for (int dz = -r - 2; dz <= r + 2; dz++) {
+                double d = Math.sqrt(dx * dx + dz * dz);
+                if (d > r + 1.5) continue;
+                for (int y = 0; y <= 12; y++) level.setBlock(center.offset(dx, y, dz), air, 2);
+                level.setBlock(center.offset(dx, -1, dz), (dx * 7 + dz * 3) % 5 == 0 ? grass : mud, 2);
+                level.setBlock(center.offset(dx, -2, dz), mud, 2);
+                if (d > r + 0.5) for (int y = 0; y < 3; y++) level.setBlock(center.offset(dx, y, dz), dz > 0 && Math.abs(dx) <= 1 ? air : roots, 2);
+            }
+        }
+        java.util.List<BlockPos> springs = new java.util.ArrayList<>();
+        for (int k = 0; k < 4; k++) {
+            double a = Math.toRadians(90 * k);
+            BlockPos s = center.offset((int) Math.round(Math.sin(a) * 15), 0, (int) Math.round(-Math.cos(a) * 15));
+            for (int px = -2; px <= 2; px++) for (int pz = -2; pz <= 2; pz++) {
+                boolean rim = Math.abs(px) == 2 || Math.abs(pz) == 2;
+                level.setBlock(s.offset(px, -1, pz), rim ? quartz : water, 2);
+                if (!rim) level.setBlock(s.offset(px, -2, pz), quartz, 2);
+            }
+            springs.add(s.below());
+        }
+        java.util.List<BlockPos> mounds = new java.util.ArrayList<>();
+        mounds.add(center);
+        for (int k = 0; k < 4; k++) {
+            double a = Math.toRadians(45 + 90 * k);
+            mounds.add(center.offset((int) Math.round(Math.sin(a) * 9), 0, (int) Math.round(-Math.cos(a) * 9)));
+        }
+        for (BlockPos mo : mounds) {
+            for (int px = -2; px <= 2; px++) for (int pz = -2; pz <= 2; pz++) {
+                if (Math.abs(px) + Math.abs(pz) > 3) continue;
+                level.setBlock(mo.offset(px, 0, pz), Math.abs(px) + Math.abs(pz) <= 1 ? packed : mud, 2);
+            }
+        }
+        java.util.List<BlockPos> stands = new java.util.ArrayList<>();
+        for (BlockPos mo : mounds) stands.add(mo.above());
+        java.util.List<BlockPos> hags = new java.util.ArrayList<>();
+        for (int k = 0; k < 4; k++) {
+            double a = Math.toRadians(45 + 90 * k);
+            BlockPos h = center.offset((int) Math.round(Math.sin(a) * 15), 0, (int) Math.round(-Math.cos(a) * 15));
+            hags.add(h);
+            level.setBlock(h.offset(2, 0, 0), fence, 3);
+            level.setBlock(h.offset(2, 1, 0), lantern, 3);
+            level.setBlock(h.offset(0, -1, 2), water, 2);
+            level.setBlock(h.offset(0, 0, 2), lily, 3);
+        }
+        return spawnWitchQueen(level, center.above(), center, springs, stands, hags, java.util.List.of());
+    }
+
+    private static com.crownfall.entity.witchqueen.WitchQueenEntity spawnWitchQueen(ServerLevel level, BlockPos spawn, BlockPos center,
+            java.util.List<BlockPos> springs, java.util.List<BlockPos> mounds, java.util.List<BlockPos> hags, java.util.List<BlockPos> trolls) {
+        var boss = ModEntities.WITCH_QUEEN.get().create(level);
+        if (boss == null) return null;
+        Vec3 at = Vec3.atBottomCenterOf(spawn);
+        boss.moveTo(at.x, at.y, at.z, 0, 0); // facing south, toward the way in
+        boss.setHome(spawn);
+        boss.setArenaPoints(center, springs, mounds, hags, trolls);
+        boss.finalizeSpawn(level, level.getCurrentDifficultyAt(spawn), MobSpawnType.COMMAND, null, null);
+        level.addFreshEntity(boss);
+        return boss;
+    }
+
+    /**
+     * The Colossus Court: the builders' court.nbt (arena:door just north of you) if the mod has it, else a
+     * code-built stand-in: a round sky-marble floor of radius 21 north of you with four perches (quartz towers
+     * 7 up, ladders on the inside) and the Colossus in the middle. Public for GameTests.
+     */
+    public static com.crownfall.entity.colossus.GildedColossusEntity buildColossusCourt(ServerLevel level, BlockPos player, boolean ascended) {
+        Optional<StructureTemplate> template = level.getStructureManager().get(COLOSSUS_COURT);
+        if (template.isPresent()) {
+            BlockPos origin = player.offset(-23, -13, -49);
+            template.get().placeInWorld(level, origin, origin, new StructurePlaceSettings(), level.random, 2);
+            var m = takeMarkers(level, origin.offset(23, 13, 23), 26);
+            BlockPos center = first(m, "arena:center", origin.offset(23, 13, 23));
+            BlockPos spawn = first(m, "spawn:gilded_colossus", center);
+            return spawnColossus(level, spawn, center, m.getOrDefault("perch", java.util.List.of()), ascended);
+        }
+        int r = 21;
+        BlockPos center = player.offset(0, 0, -(r + 3));
+        var floor = net.minecraft.world.level.block.Blocks.SMOOTH_QUARTZ.defaultBlockState();
+        var band = net.minecraft.world.level.block.Blocks.SMOOTH_SANDSTONE.defaultBlockState();
+        var under = net.minecraft.world.level.block.Blocks.CALCITE.defaultBlockState();
+        var tower = net.minecraft.world.level.block.Blocks.QUARTZ_BRICKS.defaultBlockState();
+        var gold = net.minecraft.world.level.block.Blocks.GOLD_BLOCK.defaultBlockState();
+        var air = net.minecraft.world.level.block.Blocks.AIR.defaultBlockState();
+        for (int dx = -r - 2; dx <= r + 2; dx++) {
+            for (int dz = -r - 2; dz <= r + 2; dz++) {
+                double d = Math.sqrt(dx * dx + dz * dz);
+                if (d > r + 1.5) continue;
+                for (int y = 0; y <= 16; y++) level.setBlock(center.offset(dx, y, dz), air, 2);
+                boolean ring = Math.abs(d - 7) < 0.5 || Math.abs(d - 14) < 0.5;
+                level.setBlock(center.offset(dx, -1, dz), ring ? band : floor, 2);
+                level.setBlock(center.offset(dx, -2, dz), under, 2);
+                if (d > r + 0.5 && !(dz > 0 && Math.abs(dx) <= 1)) for (int y = 0; y < 2; y++) level.setBlock(center.offset(dx, y, dz), tower, 2);
+            }
+        }
+        java.util.List<BlockPos> perches = new java.util.ArrayList<>();
+        for (int k = 0; k < 4; k++) {
+            int sx = k % 2 == 0 ? -11 : 11, sz = k < 2 ? -11 : 11;
+            BlockPos base = center.offset(sx, 0, sz);
+            for (int px = -1; px <= 1; px++) for (int pz = -1; pz <= 1; pz++) for (int y = 0; y < 7; y++) {
+                level.setBlock(base.offset(px, y, pz), y == 6 && px == 0 && pz == 0 ? gold : tower, 2);
+            }
+            // a ladder up the side that faces the middle
+            int lx = sx < 0 ? 2 : -2;
+            var facing = sx < 0 ? net.minecraft.core.Direction.EAST : net.minecraft.core.Direction.WEST;
+            for (int y = 0; y < 7; y++) {
+                level.setBlock(base.offset(lx, y, 0), net.minecraft.world.level.block.Blocks.LADDER.defaultBlockState()
+                        .setValue(net.minecraft.world.level.block.LadderBlock.FACING, facing), 3);
+            }
+            perches.add(base.above(7));
+        }
+        return spawnColossus(level, center, center, perches, ascended);
+    }
+
+    private static com.crownfall.entity.colossus.GildedColossusEntity spawnColossus(ServerLevel level, BlockPos spawn, BlockPos center,
+            java.util.List<BlockPos> perches, boolean ascended) {
+        var boss = ModEntities.GILDED_COLOSSUS.get().create(level);
+        if (boss == null) return null;
+        Vec3 at = Vec3.atBottomCenterOf(spawn);
+        boss.moveTo(at.x, at.y, at.z, 0, 0); // facing south, toward the way in
+        boss.setHome(spawn);
+        boss.setArenaPoints(center, perches);
+        boss.setAscended(ascended);
+        boss.finalizeSpawn(level, level.getCurrentDifficultyAt(spawn), MobSpawnType.COMMAND, null, null);
+        level.addFreshEntity(boss);
+        return boss;
+    }
+
+    /**
+     * A placeholder kingdom to besiege: a cleared grass yard of radius 28 round you with a cobblestone wall of
+     * radius 10 (a gate to the north), and the Siege Warlord 22 blocks north, leashed round you. Public for GameTests.
+     */
+    public static com.crownfall.entity.warlord.SiegeWarlordEntity buildSiegeYard(ServerLevel level, BlockPos player, int tier) {
+        int r = 28;
+        var grass = net.minecraft.world.level.block.Blocks.GRASS_BLOCK.defaultBlockState();
+        var dirt = net.minecraft.world.level.block.Blocks.DIRT.defaultBlockState();
+        var wall = net.minecraft.world.level.block.Blocks.COBBLESTONE.defaultBlockState();
+        var air = net.minecraft.world.level.block.Blocks.AIR.defaultBlockState();
+        for (int dx = -r; dx <= r; dx++) {
+            for (int dz = -r; dz <= r; dz++) {
+                double d = Math.sqrt(dx * dx + dz * dz);
+                if (d > r + 0.5) continue;
+                for (int y = 0; y <= 10; y++) level.setBlock(player.offset(dx, y, dz), air, 2);
+                level.setBlock(player.offset(dx, -1, dz), grass, 2);
+                level.setBlock(player.offset(dx, -2, dz), dirt, 2);
+                boolean gate = dz < 0 && Math.abs(dx) <= 1;
+                if (Math.abs(d - 10) < 0.5 && !gate) for (int y = 0; y < 3; y++) level.setBlock(player.offset(dx, y, dz), wall, 2);
+            }
+        }
+        return com.crownfall.world.KingdomSiege.spawnWarlordAt(level, player.offset(0, 0, -22), player, tier);
     }
 }

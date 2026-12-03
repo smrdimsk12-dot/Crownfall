@@ -150,6 +150,10 @@ public abstract class ArenaBoss extends Monster implements GeoEntity {
     protected float modifyDamage(DamageSource source, float amount) { return amount; }
     /** Whether a player in the arena wakes the boss. */
     protected boolean wakesFor(Player p) { return true; }
+    /** Whether a non-player attacker may hurt the boss (a kingdom's guards against the Siege Warlord). */
+    protected boolean acceptsDamageFrom(Entity attacker) { return false; }
+    /** Whether the boss knocks out pillars under players who tower up (off where the arena is someone's home). */
+    protected boolean breaksPillars() { return true; }
 
     // ================================================================ data
 
@@ -295,7 +299,7 @@ public abstract class ArenaBoss extends Monster implements GeoEntity {
             if (source.isIndirect() && p.distanceTo(this) > 24) return false; // no sniping from the far edge
             participants.add(p.getUUID());
             if (!isEngaged() && level() instanceof ServerLevel sl) engage(sl);
-        } else if (attacker != null && !(attacker instanceof Player)) {
+        } else if (attacker != null && !(attacker instanceof Player) && !acceptsDamageFrom(attacker)) {
             return false; // its own Host, a stray skeleton's arrow: only players hurt it
         }
         if (!isEngaged() || getAction().invulnerable()) return false;
@@ -461,7 +465,7 @@ public abstract class ArenaBoss extends Monster implements GeoEntity {
     /** Anti-cheese: a player who pillars up out of reach gets their pillar knocked out from under them. */
     private void tickPillarBreaking() {
         LivingEntity target = getTarget();
-        if (target == null || !isIdle()) {
+        if (target == null || !isIdle() || !breaksPillars()) {
             pillarTicks = 0;
             return;
         }
@@ -565,8 +569,13 @@ public abstract class ArenaBoss extends Monster implements GeoEntity {
             onParried(e);
             return false;
         }
-        return e.hurt(damageSources().mobAttack(this), (float) damage);
+        boolean hurt = e.hurt(damageSources().mobAttack(this), (float) damage);
+        if (hurt) onHitLanded(e);
+        return hurt;
     }
+
+    /** One of the area hits landed on {@code e} (riders such as hexes or roots go here). */
+    protected void onHitLanded(LivingEntity e) {}
 
     /** A blockable hit was parried. */
     protected void onParried(LivingEntity by) {}

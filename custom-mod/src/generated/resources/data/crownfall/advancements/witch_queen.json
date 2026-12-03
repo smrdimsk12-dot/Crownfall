@@ -1,0 +1,40 @@
+{
+  "parent": "crownfall:root",
+  "criteria": {
+    "killed_witch_queen": {
+      "conditions": {
+        "entity": [
+          {
+            "condition": "minecraft:entity_properties",
+            "entity": "this",
+            "predicate": {
+              "type": "crownfall:witch_queen"
+            }
+          }
+        ]
+      },
+      "trigger": "minecraft:player_killed_entity"
+    }
+  },
+  "display": {
+    "announce_to_chat": true,
+    "description": {
+      "translate": "advancements.crownfall.witch_queen.description"
+    },
+    "frame": "challenge",
+    "hidden": false,
+    "icon": {
+      "item": "crownfall:agnes_thimble"
+    },
+    "show_toast": true,
+    "title": {
+      "translate": "advancements.crownfall.witch_queen.title"
+    }
+  },
+  "requirements": [
+    [
+      "killed_witch_queen"
+    ]
+  ],
+  "sends_telemetry_event": true
+}

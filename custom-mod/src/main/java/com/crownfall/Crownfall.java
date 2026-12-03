@@ -53,6 +53,8 @@ public final class Crownfall {
         MinecraftForge.EVENT_BUS.register(new com.crownfall.item.EndgameEffects());
         MinecraftForge.EVENT_BUS.addListener(CrownfallCommands::register);
         MinecraftForge.EVENT_BUS.addListener(com.crownfall.world.EndgameState::onLogin);
+        MinecraftForge.EVENT_BUS.addListener(com.crownfall.world.KingdomSiege::onServerTick);
+        MinecraftForge.EVENT_BUS.addListener(com.crownfall.world.KingdomSiege::onServerStopped);
     }
 
     private void commonSetup(FMLCommonSetupEvent event) {
@@ -101,6 +103,9 @@ public final class Crownfall {
         event.put(ModEntities.SER_ALDRIC.get(), com.crownfall.entity.npc.NpcEntity.createAttributes().build());
         event.put(ModEntities.PILGRIM_MERCHANT.get(), com.crownfall.entity.npc.PilgrimMerchantEntity.createAttributes().build());
         event.put(ModEntities.CLIFF_GOAT.get(), com.crownfall.entity.goat.CliffGoatEntity.createAttributes().build());
+        event.put(ModEntities.WITCH_QUEEN.get(), com.crownfall.entity.witchqueen.WitchQueenEntity.createAttributes().build());
+        event.put(ModEntities.GILDED_COLOSSUS.get(), com.crownfall.entity.colossus.GildedColossusEntity.createAttributes().build());
+        event.put(ModEntities.SIEGE_WARLORD.get(), com.crownfall.entity.warlord.SiegeWarlordEntity.createAttributes().build());
     }
 
     private void registerSpawnPlacements(SpawnPlacementRegisterEvent event) {

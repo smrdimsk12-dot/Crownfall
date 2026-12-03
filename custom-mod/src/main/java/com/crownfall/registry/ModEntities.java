@@ -159,6 +159,19 @@ public final class ModEntities {
     public static final RegistryObject<EntityType<com.crownfall.entity.emperor.EndingSpiritEntity>> ELOWEN = ENTITIES.register("elowen",
             () -> EntityType.Builder.of(com.crownfall.entity.emperor.EndingSpiritEntity::new, MobCategory.MISC)
                     .sized(0.5f, 1.2f).fireImmune().clientTrackingRange(12).build("crownfall:elowen"));
+    // ---------------------------------------------------------------- the optional bosses
+    /** Optional T3/T4 boss: 3.0 x 3.8 blocks, never walks (witch-queen.md §1). */
+    public static final RegistryObject<EntityType<com.crownfall.entity.witchqueen.WitchQueenEntity>> WITCH_QUEEN = ENTITIES.register("witch_queen",
+            () -> EntityType.Builder.of(com.crownfall.entity.witchqueen.WitchQueenEntity::new, MobCategory.MONSTER)
+                    .sized(3.0f, 3.8f).fireImmune().clientTrackingRange(12).build("crownfall:witch_queen"));
+    /** Optional T5 boss (T7 Ascended): 4.0 x 7.8 blocks (gilded-colossus.md §1). */
+    public static final RegistryObject<EntityType<com.crownfall.entity.colossus.GildedColossusEntity>> GILDED_COLOSSUS = ENTITIES.register("gilded_colossus",
+            () -> EntityType.Builder.of(com.crownfall.entity.colossus.GildedColossusEntity::new, MobCategory.MONSTER)
+                    .sized(4.0f, 7.8f).fireImmune().clientTrackingRange(16).build("crownfall:gilded_colossus"));
+    /** The Kingdom Siege boss, any tier: 1.6 x 2.9 blocks (siege-warlord.md §1). */
+    public static final RegistryObject<EntityType<com.crownfall.entity.warlord.SiegeWarlordEntity>> SIEGE_WARLORD = ENTITIES.register("siege_warlord",
+            () -> EntityType.Builder.of(com.crownfall.entity.warlord.SiegeWarlordEntity::new, MobCategory.MONSTER)
+                    .sized(1.6f, 2.9f).fireImmune().clientTrackingRange(12).build("crownfall:siege_warlord"));
     // ---------------------------------------------------------------- NPCs and the cliff goat
     public static final RegistryObject<EntityType<com.crownfall.entity.npc.SerAldricEntity>> SER_ALDRIC = mob("ser_aldric", com.crownfall.entity.npc.SerAldricEntity::new, MobCategory.MISC, 0.6f, 2.0f);
     public static final RegistryObject<EntityType<com.crownfall.entity.npc.PilgrimMerchantEntity>> PILGRIM_MERCHANT = mob("pilgrim_merchant", com.crownfall.entity.npc.PilgrimMerchantEntity::new, MobCategory.CREATURE, 0.6f, 2.0f);

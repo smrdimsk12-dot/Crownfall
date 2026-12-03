@@ -773,6 +773,51 @@
     ],
     "subtitle": "subtitles.crownfall.entity.forgefather.slam"
   },
+  "entity.gilded_colossus.crack": {
+    "sounds": [
+      {
+        "type": "event",
+        "name": "block.glass.break"
+      }
+    ],
+    "subtitle": "subtitles.crownfall.entity.gilded_colossus.crack"
+  },
+  "entity.gilded_colossus.grind": {
+    "sounds": [
+      {
+        "type": "event",
+        "name": "block.grindstone.use"
+      }
+    ],
+    "subtitle": "subtitles.crownfall.entity.gilded_colossus.grind"
+  },
+  "entity.gilded_colossus.hum": {
+    "sounds": [
+      {
+        "type": "event",
+        "name": "block.beacon.ambient"
+      }
+    ],
+    "subtitle": "subtitles.crownfall.entity.gilded_colossus.hum"
+  },
+  "entity.gilded_colossus.slam": {
+    "sounds": [
+      {
+        "type": "event",
+        "name": "block.anvil.land"
+      }
+    ],
+    "subtitle": "subtitles.crownfall.entity.gilded_colossus.slam"
+  },
+  "entity.gilded_colossus.step": {
+    "sounds": [
+      {
+        "type": "event",
+        "name": "entity.iron_golem.step"
+      }
+    ],
+    "subtitle": "subtitles.crownfall.entity.gilded_colossus.step"
+  },
   "entity.goblin.drum": {
     "sounds": [
       {
@@ -1303,6 +1348,51 @@
       }
     ],
     "subtitle": "subtitles.crownfall.entity.ser_aldric.swing"
+  },
+  "entity.siege_warlord.crash": {
+    "sounds": [
+      {
+        "type": "event",
+        "name": "entity.zombie.break_wooden_door"
+      }
+    ],
+    "subtitle": "subtitles.crownfall.entity.siege_warlord.crash"
+  },
+  "entity.siege_warlord.horn": {
+    "sounds": [
+      {
+        "type": "event",
+        "name": "event.raid.horn"
+      }
+    ],
+    "subtitle": "subtitles.crownfall.entity.siege_warlord.horn"
+  },
+  "entity.siege_warlord.laugh": {
+    "sounds": [
+      {
+        "type": "event",
+        "name": "entity.vindicator.celebrate"
+      }
+    ],
+    "subtitle": "subtitles.crownfall.entity.siege_warlord.laugh"
+  },
+  "entity.siege_warlord.order": {
+    "sounds": [
+      {
+        "type": "event",
+        "name": "entity.pillager.celebrate"
+      }
+    ],
+    "subtitle": "subtitles.crownfall.entity.siege_warlord.order"
+  },
+  "entity.siege_warlord.swing": {
+    "sounds": [
+      {
+        "type": "event",
+        "name": "entity.player.attack.sweep"
+      }
+    ],
+    "subtitle": "subtitles.crownfall.entity.siege_warlord.swing"
   },
   "entity.sky_harpy.cackle": {
     "sounds": [
@@ -1888,5 +1978,68 @@
       }
     ],
     "subtitle": "subtitles.crownfall.entity.wild_elf.slash"
+  },
+  "entity.witch_queen.bubble": {
+    "sounds": [
+      {
+        "type": "event",
+        "name": "block.bubble_column.upwards_ambient"
+      }
+    ],
+    "subtitle": "subtitles.crownfall.entity.witch_queen.bubble"
+  },
+  "entity.witch_queen.cast": {
+    "sounds": [
+      {
+        "type": "event",
+        "name": "entity.witch.throw"
+      }
+    ],
+    "subtitle": "subtitles.crownfall.entity.witch_queen.cast"
+  },
+  "entity.witch_queen.hum": {
+    "sounds": [
+      {
+        "type": "event",
+        "name": "entity.allay.ambient_without_item"
+      }
+    ],
+    "subtitle": "subtitles.crownfall.entity.witch_queen.hum"
+  },
+  "entity.witch_queen.last_words": {
+    "sounds": [
+      {
+        "type": "event",
+        "name": "block.amethyst_block.chime"
+      }
+    ],
+    "subtitle": "subtitles.crownfall.entity.witch_queen.last_words"
+  },
+  "entity.witch_queen.shatter": {
+    "sounds": [
+      {
+        "type": "event",
+        "name": "entity.splash_potion.break"
+      }
+    ],
+    "subtitle": "subtitles.crownfall.entity.witch_queen.shatter"
+  },
+  "entity.witch_queen.sigh": {
+    "sounds": [
+      {
+        "type": "event",
+        "name": "entity.witch.hurt"
+      }
+    ],
+    "subtitle": "subtitles.crownfall.entity.witch_queen.sigh"
+  },
+  "entity.witch_queen.squelch": {
+    "sounds": [
+      {
+        "type": "event",
+        "name": "block.mud.break"
+      }
+    ],
+    "subtitle": "subtitles.crownfall.entity.witch_queen.squelch"
   }
 }

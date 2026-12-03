@@ -1,0 +1,40 @@
+{
+  "parent": "crownfall:root",
+  "criteria": {
+    "killed_gilded_colossus": {
+      "conditions": {
+        "entity": [
+          {
+            "condition": "minecraft:entity_properties",
+            "entity": "this",
+            "predicate": {
+              "type": "crownfall:gilded_colossus"
+            }
+          }
+        ]
+      },
+      "trigger": "minecraft:player_killed_entity"
+    }
+  },
+  "display": {
+    "announce_to_chat": true,
+    "description": {
+      "translate": "advancements.crownfall.gilded_colossus.description"
+    },
+    "frame": "challenge",
+    "hidden": false,
+    "icon": {
+      "item": "crownfall:colossus_heartstone"
+    },
+    "show_toast": true,
+    "title": {
+      "translate": "advancements.crownfall.gilded_colossus.title"
+    }
+  },
+  "requirements": [
+    [
+      "killed_gilded_colossus"
+    ]
+  ],
+  "sends_telemetry_event": true
+}

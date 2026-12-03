@@ -1,4 +1,4 @@
-// 1.20.1	2026-12-03T18:31:26.457746231	Item Models: crownfall
+// 1.20.1	2026-12-03T18:50:49.774628184	Item Models: crownfall
 9b52fd1e86d5960cb7a6346f340cd2db0dc93ca5 assets/crownfall/models/item/abyssal_boots.json
 16ce60e0aa2aad91429dc68274a780ae383e5134 assets/crownfall/models/item/abyssal_chestplate.json
 ac94f7afbad688a07f752a7d31f7612a82c9aead assets/crownfall/models/item/abyssal_crossbow.json
@@ -122,6 +122,7 @@ f11cdbc773b265e4cf24d28427e1484b1e2e1eda assets/crownfall/models/item/eternium_s
 3abf8314789e890394519d1ca18552023e940a78 assets/crownfall/models/item/forgefathers_hammer.json
 5bfa2489a429dc23f6846a30fe057949bfd25117 assets/crownfall/models/item/forgeheart_signet.json
 c7edb1dde4b493ab2a0a0b68fbdb40ea5a261882 assets/crownfall/models/item/free_company_banner_pattern.json
+63ec6c618a3a23eab4cab9c52d7d3250de9b516e assets/crownfall/models/item/gilded_colossus_spawn_egg.json
 c29855ae5684d92051f20ce59877b604b3ab773b assets/crownfall/models/item/glowcap_lantern_charm.json
 63ec6c618a3a23eab4cab9c52d7d3250de9b516e assets/crownfall/models/item/glowmoth_spawn_egg.json
 63ec6c618a3a23eab4cab9c52d7d3250de9b516e assets/crownfall/models/item/goblin_spawn_egg.json
@@ -211,6 +212,7 @@ cd94d8dfee74ab244890ef28c9767937e1670799 assets/crownfall/models/item/shard_of_s
 1f0e53ed5d16e7ee95f8eb6e2b1bfed47e3328f7 assets/crownfall/models/item/shard_of_water.json
 c0d2d1a14fa3533f0eb194f30679a2a3e7fc4938 assets/crownfall/models/item/shard_of_wood.json
 6d1842a9e4877f3334907ac48a29a8b365a7fd2e assets/crownfall/models/item/shard_rosary.json
+63ec6c618a3a23eab4cab9c52d7d3250de9b516e assets/crownfall/models/item/siege_warlord_spawn_egg.json
 91a3ca46e910b0996f70153f2d77b0836dd3f1e8 assets/crownfall/models/item/silver_coin.json
 7b5140786297c8bfafe4945fee99e7462af3590e assets/crownfall/models/item/skill_tome.json
 63ec6c618a3a23eab4cab9c52d7d3250de9b516e assets/crownfall/models/item/sky_harpy_spawn_egg.json
@@ -299,3 +301,4 @@ dd4a18b3662a60bbb0f644ff99eb9e6738aba862 assets/crownfall/models/item/wildwood_l
 0ae002d43ced5f2902b81d98075805e2e78eb2fc assets/crownfall/models/item/wildwood_longsword.json
 4bbc029bd5d7c76456ebfd13897ceff626e312cc assets/crownfall/models/item/wildwood_war_axe.json
 5c4f2147423c90746f7689faa75a0054163fe0cc assets/crownfall/models/item/windrunner_sash.json
+63ec6c618a3a23eab4cab9c52d7d3250de9b516e assets/crownfall/models/item/witch_queen_spawn_egg.json
