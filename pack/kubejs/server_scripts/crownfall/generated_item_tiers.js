@@ -368,7 +368,7 @@ ServerEvents.tags('item', event => {
     'traveloptics:wand_of_final_light',
     'undead_unleashed:plate_helmet',
   ])
-  // T3 Templar: 806 items
+  // T3 Templar: 807 items
   event.add('crownfall:tier/3', [
     'apotheosis:diamond_mining_arrow',
     'aquaculture:diamond_fillet_knife',
@@ -380,6 +380,7 @@ ServerEvents.tags('item', event => {
     'born_in_chaos_v1:diamond_termite_shard',
     'constructionwand:diamond_wand',
     'crownfall:glowcap_lantern_charm',
+    'crownfall:heartwood_seed',
     'crownfall:leafsong_ring',
     'crownfall:rangers_quiver_belt',
     'crownfall:starbloom_pendant',

@@ -1763,6 +1763,7 @@ celestisynth:solaris,T2,crownfall:gate_1,melee stats
 celestisynth:supernal_netherite_ingot,T5,crownfall:gate_4,keyword netherite
 constructionwand:diamond_wand,T3,crownfall:gate_2,keyword diamond
 crownfall:glowcap_lantern_charm,T3,crownfall:gate_2,boss item crownfall
+crownfall:heartwood_seed,T3,crownfall:gate_2,boss item crownfall
 crownfall:knights_pennon,T2,crownfall:gate_1,boss item crownfall
 crownfall:knights_seal,T2,crownfall:gate_1,exact
 crownfall:knights_signet,T2,crownfall:gate_1,boss item crownfall
