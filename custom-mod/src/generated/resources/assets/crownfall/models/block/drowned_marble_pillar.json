@@ -1,0 +1,7 @@
+{
+  "parent": "minecraft:block/cube_column",
+  "textures": {
+    "end": "crownfall:block/drowned_marble_pillar_top",
+    "side": "crownfall:block/drowned_marble_pillar"
+  }
+}

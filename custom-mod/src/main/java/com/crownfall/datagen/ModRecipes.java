@@ -44,6 +44,7 @@ public class ModRecipes extends RecipeProvider {
 
         verdant(out);
         emberforge(out);
+        sunken(out);
         wildwood(out, ModItems.WILDWOOD_HELMET.get(), ModItems.KNIGHTSTEEL_HELMET.get(), 2, 2);
         wildwood(out, ModItems.WILDWOOD_CHESTPLATE.get(), ModItems.KNIGHTSTEEL_CHESTPLATE.get(), 3, 3);
         wildwood(out, ModItems.WILDWOOD_LEGGINGS.get(), ModItems.KNIGHTSTEEL_LEGGINGS.get(), 3, 2);
@@ -210,6 +211,74 @@ public class ModRecipes extends RecipeProvider {
                 .define('C', Items.COPPER_INGOT).define('E', ModItems.RAW_EMBER_ORE.get()).unlockedBy("has_raw_ember_ore", has(ModItems.RAW_EMBER_ORE.get())).save(out);
         ShapedRecipeBuilder.shaped(RecipeCategory.MISC, ModItems.SMITHS_APRON_BELT.get()).pattern("LLL").pattern("LIL").pattern(" L ")
                 .define('L', Items.LEATHER).define('I', ingot).unlockedBy("has_ingot", has(ingot)).save(out);
+    }
+
+    /**
+     * T5: Sunforged ingots are gold, an Emberforged ingot and a skyglass shard; skyglass comes from sea-glass
+     * until the sky realm's ore exists. Sunforged gear re-forges the T4 (or T2) piece. Sunken blocks have
+     * stand-in recipes from vanilla sea materials until the Sunken Kingdom exists.
+     */
+    private void sunken(Consumer<FinishedRecipe> out) {
+        Item ingot = ModItems.SUNFORGED_INGOT.get();
+        Item sky = ModItems.SKYGLASS_SHARD.get();
+        Item seaGlass = com.crownfall.registry.SunkenBlocks.SEA_GLASS.get().asItem();
+        ShapelessRecipeBuilder.shapeless(RecipeCategory.MISC, sky, 2).requires(seaGlass).requires(Items.AMETHYST_SHARD).requires(Items.GLOWSTONE_DUST)
+                .unlockedBy("has_sea_glass", has(seaGlass)).save(out);
+        ShapelessRecipeBuilder.shapeless(RecipeCategory.MISC, ingot).requires(Items.GOLD_INGOT, 4).requires(ModItems.EMBERFORGED_INGOT.get()).requires(sky)
+                .unlockedBy("has_skyglass", has(sky)).save(out);
+        upgrade(out, ModItems.SUNFORGED_HELMET.get(), ModItems.EMBERFORGED_HELMET.get(), ingot, 3);
+        upgrade(out, ModItems.SUNFORGED_CHESTPLATE.get(), ModItems.EMBERFORGED_CHESTPLATE.get(), ingot, 5);
+        upgrade(out, ModItems.SUNFORGED_LEGGINGS.get(), ModItems.EMBERFORGED_LEGGINGS.get(), ingot, 4);
+        upgrade(out, ModItems.SUNFORGED_BOOTS.get(), ModItems.EMBERFORGED_BOOTS.get(), ingot, 2);
+        upgrade(out, ModItems.SUNFORGED_LONGSWORD.get(), ModItems.EMBERFORGED_LONGSWORD.get(), ingot, 2);
+        upgrade(out, ModItems.SUNFORGED_SPEAR.get(), ModItems.KNIGHTSTEEL_SPEAR.get(), ingot, 3);
+        upgrade(out, ModItems.SUNFORGED_MACE.get(), ModItems.EMBERFORGED_MACE.get(), ingot, 2);
+        upgrade(out, ModItems.SUNFORGED_SABRE.get(), ModItems.KNIGHTSTEEL_ARMING_SWORD.get(), ingot, 3);
+        upgrade(out, ModItems.SUNFORGED_BOW.get(), ModItems.WILDWOOD_LONGBOW.get(), ingot, 2);
+        upgrade(out, ModItems.SUNFORGED_SHIELD.get(), ModItems.EMBERFORGED_SHIELD.get(), ingot, 3);
+        ShapedRecipeBuilder.shaped(RecipeCategory.MISC, ModItems.DAWNSTONE_RING.get()).pattern(" S ").pattern("G G").pattern(" G ")
+                .define('S', sky).define('G', ingot).unlockedBy("has_sunforged_ingot", has(ingot)).save(out);
+        ShapelessRecipeBuilder.shapeless(RecipeCategory.MISC, ModItems.ROPE_KNOT_BELT.get()).requires(Items.LEAD).requires(Items.STRING, 2).requires(seaGlass)
+                .unlockedBy("has_sea_glass", has(seaGlass)).save(out);
+
+        var S = new Object() {
+            Item marble = com.crownfall.registry.SunkenBlocks.DROWNED_MARBLE.get().asItem();
+            Item bricks = com.crownfall.registry.SunkenBlocks.DROWNED_MARBLE_BRICKS.get().asItem();
+            Item coral = com.crownfall.registry.SunkenBlocks.CORAL_STONE_BRICKS.get().asItem();
+        };
+        ShapelessRecipeBuilder.shapeless(RecipeCategory.BUILDING_BLOCKS, S.marble, 4).requires(Items.CALCITE, 4).requires(Items.PRISMARINE_SHARD)
+                .unlockedBy("has_prismarine_shard", has(Items.PRISMARINE_SHARD)).save(out);
+        polished(out, RecipeCategory.BUILDING_BLOCKS, S.bricks, S.marble);
+        stairs(out, com.crownfall.registry.SunkenBlocks.DROWNED_MARBLE_BRICK_STAIRS.get(), S.bricks);
+        slab(out, RecipeCategory.BUILDING_BLOCKS, com.crownfall.registry.SunkenBlocks.DROWNED_MARBLE_BRICK_SLAB.get(), S.bricks);
+        wall(out, RecipeCategory.DECORATIONS, com.crownfall.registry.SunkenBlocks.DROWNED_MARBLE_BRICK_WALL.get(), S.bricks);
+        chiseled(out, RecipeCategory.BUILDING_BLOCKS, com.crownfall.registry.SunkenBlocks.CHISELED_DROWNED_MARBLE.get(),
+                com.crownfall.registry.SunkenBlocks.DROWNED_MARBLE_BRICK_SLAB.get());
+        polished(out, RecipeCategory.BUILDING_BLOCKS, com.crownfall.registry.SunkenBlocks.DROWNED_MARBLE_TILES.get(), S.bricks);
+        ShapedRecipeBuilder.shaped(RecipeCategory.BUILDING_BLOCKS, com.crownfall.registry.SunkenBlocks.DROWNED_MARBLE_PILLAR.get(), 2).pattern("B").pattern("B")
+                .define('B', S.marble).unlockedBy("has_drowned_marble", has(S.marble)).save(out);
+        ShapelessRecipeBuilder.shapeless(RecipeCategory.BUILDING_BLOCKS, com.crownfall.registry.SunkenBlocks.BARNACLED_DROWNED_MARBLE_BRICKS.get())
+                .requires(S.bricks).requires(Items.BONE_MEAL).unlockedBy("has_bricks", has(S.bricks)).save(out);
+        ShapedRecipeBuilder.shaped(RecipeCategory.BUILDING_BLOCKS, S.coral, 4).pattern("CC").pattern("CC")
+                .define('C', net.minecraft.world.item.crafting.Ingredient.of(Items.DEAD_BRAIN_CORAL_BLOCK, Items.DEAD_BUBBLE_CORAL_BLOCK,
+                        Items.DEAD_FIRE_CORAL_BLOCK, Items.DEAD_HORN_CORAL_BLOCK, Items.DEAD_TUBE_CORAL_BLOCK))
+                .unlockedBy("has_dead_coral", has(Items.DEAD_BRAIN_CORAL_BLOCK)).save(out);
+        stairs(out, com.crownfall.registry.SunkenBlocks.CORAL_STONE_BRICK_STAIRS.get(), S.coral);
+        slab(out, RecipeCategory.BUILDING_BLOCKS, com.crownfall.registry.SunkenBlocks.CORAL_STONE_BRICK_SLAB.get(), S.coral);
+        polished(out, RecipeCategory.BUILDING_BLOCKS, com.crownfall.registry.SunkenBlocks.POLISHED_CORAL_STONE.get(), S.coral);
+        ShapelessRecipeBuilder.shapeless(RecipeCategory.BUILDING_BLOCKS, seaGlass, 4).requires(Items.GLASS, 4).requires(Items.PRISMARINE_CRYSTALS)
+                .unlockedBy("has_prismarine_crystals", has(Items.PRISMARINE_CRYSTALS)).save(out);
+        ShapedRecipeBuilder.shaped(RecipeCategory.DECORATIONS, com.crownfall.registry.SunkenBlocks.SEA_GLASS_PANE.get(), 16).pattern("GGG").pattern("GGG")
+                .define('G', seaGlass).unlockedBy("has_sea_glass", has(seaGlass)).save(out);
+        ShapelessRecipeBuilder.shapeless(RecipeCategory.DECORATIONS, com.crownfall.registry.SunkenBlocks.GLOWING_KELP.get()).requires(Items.KELP).requires(Items.GLOW_INK_SAC)
+                .unlockedBy("has_glow_ink_sac", has(Items.GLOW_INK_SAC)).save(out);
+    }
+
+    /** A shapeless re-forge: the lower-tier piece plus N ingots. */
+    private static void upgrade(Consumer<FinishedRecipe> out, ItemLike result, ItemLike from, ItemLike ingot, int ingots) {
+        ShapelessRecipeBuilder b = ShapelessRecipeBuilder.shapeless(RecipeCategory.COMBAT, result).requires(from);
+        for (int i = 0; i < ingots; i++) b.requires(ingot);
+        b.unlockedBy("has_" + net.minecraftforge.registries.ForgeRegistries.ITEMS.getKey(ingot.asItem()).getPath(), has(ingot)).save(out);
     }
 
     private static void emberforged(Consumer<FinishedRecipe> out, ItemLike result, ItemLike from, int ingots) {

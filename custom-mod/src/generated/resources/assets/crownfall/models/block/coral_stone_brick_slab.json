@@ -1,0 +1,8 @@
+{
+  "parent": "minecraft:block/slab",
+  "textures": {
+    "bottom": "crownfall:block/coral_stone_bricks",
+    "side": "crownfall:block/coral_stone_bricks",
+    "top": "crownfall:block/coral_stone_bricks"
+  }
+}

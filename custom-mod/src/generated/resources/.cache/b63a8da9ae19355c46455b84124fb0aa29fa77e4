@@ -1,6 +1,7 @@
-// 1.20.1	2026-12-03T03:46:59.193362123	Tags for minecraft:block mod id crownfall
+// 1.20.1	2026-12-03T04:37:36.198774144	Tags for minecraft:block mod id crownfall
 25dca5b04bac01b1659959d53b80fc9212211d0b data/crownfall/tags/blocks/ancientwood_logs.json
 15cc86be210bab23acde03b4d47f4078de778049 data/crownfall/tags/blocks/boss_pillar_breakable.json
+29a83a33195786bbbdd11503c9519d93a9dd8df6 data/forge/tags/blocks/glass_panes.json
 52e033e05dcc6ffbdec17becd8736cb16788aaf1 data/forge/tags/blocks/ores.json
 a74185dac89090f9d8e4cd1f85532ec63b45f208 data/minecraft/tags/blocks/climbable.json
 1f2632bea3c1ac6bd91565cb11443113353d8bc3 data/minecraft/tags/blocks/dirt.json
@@ -9,17 +10,17 @@ cd0f0a11ecd338bec79c2dc60bb34c5b84a0c02e data/minecraft/tags/blocks/fence_gates.
 d28a70cc23d0a18d06b6f733cc4e5f425573916c data/minecraft/tags/blocks/flower_pots.json
 83ba0cbb12bf4c440d910983bc326bf1574d92e2 data/minecraft/tags/blocks/leaves.json
 1fc9b6fc1b1c83a914b5ab332b2e17ef74fe20d9 data/minecraft/tags/blocks/logs_that_burn.json
-d96525a62ae60a5081323bfbd2c1c63666c8bd18 data/minecraft/tags/blocks/mineable/axe.json
+a4ed3a3a87fe5ca80740c11c8e94dc4bf1962ec8 data/minecraft/tags/blocks/mineable/axe.json
 a09c63d6851fd9758e6663f86bf5c862d1b15e33 data/minecraft/tags/blocks/mineable/hoe.json
-3a6d08b611a7c6baab8ecf8e33c0bcbca8e70131 data/minecraft/tags/blocks/mineable/pickaxe.json
+033be57d126048874b0b6e70c308f163259a2f18 data/minecraft/tags/blocks/mineable/pickaxe.json
 52e033e05dcc6ffbdec17becd8736cb16788aaf1 data/minecraft/tags/blocks/needs_diamond_tool.json
 9f0ef671c702214f7ddac91a48fc93c390c362b0 data/minecraft/tags/blocks/needs_iron_tool.json
 b2e2177ef3759c6c11a89b62082e069bd3d9763b data/minecraft/tags/blocks/planks.json
 601a5b25cda383338577c02388a03599d93d10e4 data/minecraft/tags/blocks/saplings.json
-2e12480602d17414c0611de7947b94bc19383f0a data/minecraft/tags/blocks/slabs.json
+34cfb52f4aa5e6b1b17504389e2ca4d9b951466e data/minecraft/tags/blocks/slabs.json
 ae8198a0f38829c5f6ae409a7ada9ae20c9c2526 data/minecraft/tags/blocks/small_flowers.json
-807e78cf5eb0cbfc2412db42251541c5ff83bf54 data/minecraft/tags/blocks/stairs.json
-343c41b2821ad587f57e2d13609180c26cedad5d data/minecraft/tags/blocks/walls.json
+64ecc58c5c889df3de95f7e99ab09aa8ca98909a data/minecraft/tags/blocks/stairs.json
+0125c35c79305544b2b058aeaaf4901469ae5aac data/minecraft/tags/blocks/walls.json
 70ae84c27bf13538bcafbdd9013c4c7797430845 data/minecraft/tags/blocks/wooden_doors.json
 5b9d9359934dedaf2b0bcf573acdb64f7602c39a data/minecraft/tags/blocks/wooden_fences.json
 deda63407ac07d20e9103b979ca480d3e0b751ab data/minecraft/tags/blocks/wooden_slabs.json

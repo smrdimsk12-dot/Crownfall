@@ -59,6 +59,18 @@ public final class TrinketEffects {
     public static final float COGWORK_SPEED = 0.10f;
     public static final float BEARD_CLASP_CHANCE = 0.08f;
     public static final float SMITHS_APRON_SAVE = 0.15f;
+    /** Paladin's Vow: health given to you and every player within VOW_RADIUS when you kill an undead. */
+    public static final float VOW_HEAL = 2.0f;
+    public static final double VOW_RADIUS = 8.0;
+    /** Sunlit Censer: undead within this radius are slowed. */
+    public static final double CENSER_RADIUS = 6.0;
+    /** Pearl of Breath: air is lost this much slower underwater (1 in 2 ticks given back). */
+    public static final int PEARL_EVERY = 2;
+    /** Rope-Knot Belt: knockback taken in water is multiplied by this. */
+    public static final float ROPE_BELT_KNOCKBACK = 0.5f;
+    /** Lightbringer: undead take this multiplier and burn. Whisper: hits from behind take this multiplier. */
+    public static final float LIGHTBRINGER_UNDEAD = 1.5f;
+    public static final float WHISPER_BACKSTAB = 1.5f;
 
     private static final UUID TWILIGHT_MODIFIER = UUID.fromString("0f2d6a8e-3b1c-4e7a-9d5f-7a1b2c3d4e5f");
     private static final String LANTERN_POS = "crownfall_lantern_pos";
@@ -291,5 +303,65 @@ public final class TrinketEffects {
     @SubscribeEvent
     public void onChangeDimension(net.minecraftforge.event.entity.EntityTravelToDimensionEvent event) {
         if (event.getEntity() instanceof LivingEntity l && !l.level().isClientSide) clearLantern(l);
+    }
+
+    // ---------------------------------------------------------------- T5
+
+    /** Paladin's Vow: killing an undead heals you and the players around you a little. */
+    @SubscribeEvent
+    public void onUndeadKill(net.minecraftforge.event.entity.living.LivingDeathEvent event) {
+        if (!(event.getSource().getEntity() instanceof Player p) || p.level().isClientSide) return;
+        if (event.getEntity().getMobType() != net.minecraft.world.entity.MobType.UNDEAD || !Trinkets.wears(p, ModItems.PALADINS_VOW.get())) return;
+        for (Player ally : p.level().getEntitiesOfClass(Player.class, p.getBoundingBox().inflate(VOW_RADIUS), Player::isAlive)) ally.heal(VOW_HEAL);
+    }
+
+    /** Sunlit Censer tick: undead near you are slowed. */
+    public static void censerTick(SlotContext slot, ItemStack stack) {
+        LivingEntity e = slot.entity();
+        if (e.level().isClientSide || e.tickCount % 20 != 0) return;
+        for (LivingEntity u : e.level().getEntitiesOfClass(LivingEntity.class, e.getBoundingBox().inflate(CENSER_RADIUS),
+                u -> u.isAlive() && u.getMobType() == net.minecraft.world.entity.MobType.UNDEAD)) {
+            u.addEffect(new MobEffectInstance(net.minecraft.world.effect.MobEffects.MOVEMENT_SLOWDOWN, 40, 0, false, true));
+        }
+    }
+
+    /** Skyglass Feather tick: sneak while falling to drift down. */
+    public static void featherTick(SlotContext slot, ItemStack stack) {
+        LivingEntity e = slot.entity();
+        if (e.level().isClientSide || !e.isShiftKeyDown() || e.onGround() || e.isInWater() || e.getDeltaMovement().y >= 0) return;
+        e.addEffect(new MobEffectInstance(net.minecraft.world.effect.MobEffects.SLOW_FALLING, 10, 0, false, false));
+    }
+
+    /** Pearl of Breath tick: underwater, every other tick of lost air is given back. */
+    public static void pearlTick(SlotContext slot, ItemStack stack) {
+        LivingEntity e = slot.entity();
+        if (e.level().isClientSide || e.tickCount % PEARL_EVERY != 0) return;
+        if (e.isEyeInFluid(net.minecraft.tags.FluidTags.WATER) && e.getAirSupply() < e.getMaxAirSupply()) {
+            e.setAirSupply(Math.min(e.getMaxAirSupply(), e.getAirSupply() + 1));
+        }
+    }
+
+    /** Rope-Knot Belt: braced against the current, half the knockback in water. */
+    @SubscribeEvent
+    public void onKnockback(net.minecraftforge.event.entity.living.LivingKnockBackEvent event) {
+        if (event.getEntity() instanceof Player p && p.isInWater() && Trinkets.wears(p, ModItems.ROPE_KNOT_BELT.get())) {
+            event.setStrength(event.getStrength() * ROPE_BELT_KNOCKBACK);
+        }
+    }
+
+    /** Lightbringer burns undead; Whisper bites deep from behind. */
+    @SubscribeEvent
+    public void onNamedHit(LivingHurtEvent event) {
+        if (!(event.getSource().getDirectEntity() instanceof Player p) || p.level().isClientSide) return;
+        LivingEntity target = event.getEntity();
+        ItemStack hand = p.getMainHandItem();
+        if (hand.is(ModItems.LIGHTBRINGER.get()) && target.getMobType() == net.minecraft.world.entity.MobType.UNDEAD) {
+            event.setAmount(event.getAmount() * LIGHTBRINGER_UNDEAD);
+            target.setSecondsOnFire(4);
+        } else if (hand.is(ModItems.WHISPER.get())) {
+            net.minecraft.world.phys.Vec3 facing = net.minecraft.world.phys.Vec3.directionFromRotation(0, target.getYRot());
+            net.minecraft.world.phys.Vec3 to = p.position().subtract(target.position()).multiply(1, 0, 1);
+            if (to.lengthSqr() > 1.0E-4 && to.normalize().dot(facing) < -0.3) event.setAmount(event.getAmount() * WHISPER_BACKSTAB);
+        }
     }
 }

@@ -71,6 +71,12 @@ public final class ModTags {
             tag(BlockTags.SLABS).add(EmberforgeBlocks.BASALT_BRICK_SLAB.get());
             tag(BlockTags.WALLS).add(EmberforgeBlocks.BASALT_BRICK_WALL.get());
             tag(BlockTags.DOORS).add(EmberforgeBlocks.BRONZE_DOOR.get());
+            com.crownfall.registry.SunkenBlocks.pickaxe().forEach(b -> tag(BlockTags.MINEABLE_WITH_PICKAXE).add(b.get()));
+            tag(BlockTags.STAIRS).add(com.crownfall.registry.SunkenBlocks.DROWNED_MARBLE_BRICK_STAIRS.get(), com.crownfall.registry.SunkenBlocks.CORAL_STONE_BRICK_STAIRS.get());
+            tag(BlockTags.SLABS).add(com.crownfall.registry.SunkenBlocks.DROWNED_MARBLE_BRICK_SLAB.get(), com.crownfall.registry.SunkenBlocks.CORAL_STONE_BRICK_SLAB.get());
+            tag(BlockTags.WALLS).add(com.crownfall.registry.SunkenBlocks.DROWNED_MARBLE_BRICK_WALL.get());
+            tag(net.minecraftforge.common.Tags.Blocks.GLASS_PANES).add(com.crownfall.registry.SunkenBlocks.SEA_GLASS_PANE.get());
+            tag(BlockTags.MINEABLE_WITH_AXE).add(com.crownfall.registry.SunkenBlocks.BARNACLE_CRUST.get());
             // What players pillar up with. Arena stone (stone bricks, andesite) is deliberately not here.
             tag(BanditLordEntity.PILLAR_BREAKABLE)
                     .addTag(BlockTags.DIRT).addTag(BlockTags.SAND).addTag(BlockTags.PLANKS).addTag(BlockTags.LOGS)
@@ -166,6 +172,17 @@ public final class ModTags {
             tag(net.minecraftforge.common.Tags.Items.TOOLS_SHIELDS).add(com.crownfall.registry.ModItems.KNIGHTSTEEL_SHIELD.get(), com.crownfall.registry.ModItems.EMBERFORGED_SHIELD.get());
             tag(net.minecraftforge.common.Tags.Items.TOOLS_CROSSBOWS).add(com.crownfall.registry.ModItems.KNIGHTSTEEL_CROSSBOW.get(), com.crownfall.registry.ModItems.EMBERFORGED_CROSSBOW.get());
             tag(curios("ring")).add(com.crownfall.registry.ModItems.CLAN_RING.get(), com.crownfall.registry.ModItems.FORGEHEART_SIGNET.get());
+            tag(curios("ring")).add(com.crownfall.registry.ModItems.DAWNSTONE_RING.get(), com.crownfall.registry.ModItems.HALCYON_SIGNET.get());
+            tag(curios("necklace")).add(com.crownfall.registry.ModItems.PALADINS_VOW.get(), com.crownfall.registry.ModItems.PEARL_OF_BREATH.get());
+            tag(curios("charm")).add(com.crownfall.registry.ModItems.SUNLIT_CENSER.get(), com.crownfall.registry.ModItems.SKYGLASS_FEATHER.get(), com.crownfall.registry.ModItems.ADMIRALS_COMPASS.get());
+            tag(curios("belt")).add(com.crownfall.registry.ModItems.ROPE_KNOT_BELT.get());
+            tag(net.minecraftforge.common.Tags.Items.TOOLS_BOWS).add(com.crownfall.registry.ModItems.SUNFORGED_BOW.get());
+            tag(net.minecraftforge.common.Tags.Items.TOOLS_SHIELDS).add(com.crownfall.registry.ModItems.SUNFORGED_SHIELD.get());
+            tag(net.minecraft.tags.ItemTags.SWORDS).add(com.crownfall.registry.ModItems.SUNFORGED_LONGSWORD.get(), com.crownfall.registry.ModItems.SUNFORGED_SPEAR.get(), com.crownfall.registry.ModItems.SUNFORGED_MACE.get(), com.crownfall.registry.ModItems.SUNFORGED_SABRE.get(),
+                    com.crownfall.registry.ModItems.TIDEBREAKER.get(), com.crownfall.registry.ModItems.LIGHTBRINGER.get(), com.crownfall.registry.ModItems.WHISPER.get());
+            tag(net.minecraftforge.common.Tags.Items.INGOTS).add(com.crownfall.registry.ModItems.SUNFORGED_INGOT.get());
+            tag(net.minecraftforge.common.Tags.Items.GEMS).add(com.crownfall.registry.ModItems.SKYGLASS_SHARD.get());
+            tag(net.minecraft.tags.ItemTags.TRIMMABLE_ARMOR).add(com.crownfall.registry.ModItems.SUNFORGED_HELMET.get(), com.crownfall.registry.ModItems.SUNFORGED_CHESTPLATE.get(), com.crownfall.registry.ModItems.SUNFORGED_LEGGINGS.get(), com.crownfall.registry.ModItems.SUNFORGED_BOOTS.get());
             tag(curios("necklace")).add(com.crownfall.registry.ModItems.EMBER_AMULET.get());
             tag(curios("belt")).add(com.crownfall.registry.ModItems.SMITHS_APRON_BELT.get());
             tag(curios("charm")).add(com.crownfall.registry.ModItems.COGWORK_CHARM.get(), com.crownfall.registry.ModItems.BEARD_CLASP.get());

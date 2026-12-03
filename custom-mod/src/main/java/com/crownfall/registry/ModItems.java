@@ -231,6 +231,65 @@ public final class ModItems {
             new Item.Properties(), "item.crownfall.beard_clasp.desc",
             new TrinketItem.Bonus(() -> Attributes.LUCK, 1.0, AttributeModifier.Operation.ADDITION)));
 
+    // ---- T5: the Sunforged gold and the Sunken Kingdom ----
+    public static final RegistryObject<Item> SUNFORGED_INGOT = ITEMS.register("sunforged_ingot", () -> new Item(new Item.Properties().fireResistant()));
+    public static final RegistryObject<Item> SKYGLASS_SHARD = ITEMS.register("skyglass_shard", () -> new Item(new Item.Properties()));
+    public static final RegistryObject<ArmorItem> SUNFORGED_HELMET = armor("sunforged_helmet", ModMaterials.SUNFORGED_ARMOR, ArmorItem.Type.HELMET);
+    public static final RegistryObject<ArmorItem> SUNFORGED_CHESTPLATE = armor("sunforged_chestplate", ModMaterials.SUNFORGED_ARMOR, ArmorItem.Type.CHESTPLATE);
+    public static final RegistryObject<ArmorItem> SUNFORGED_LEGGINGS = armor("sunforged_leggings", ModMaterials.SUNFORGED_ARMOR, ArmorItem.Type.LEGGINGS);
+    public static final RegistryObject<ArmorItem> SUNFORGED_BOOTS = armor("sunforged_boots", ModMaterials.SUNFORGED_ARMOR, ArmorItem.Type.BOOTS);
+    /** 11.5 damage, 1.2 speed (claymore). */
+    public static final RegistryObject<SwordItem> SUNFORGED_LONGSWORD = sword("sunforged_longsword", ModMaterials.SUNFORGED_TIER, 5, -2.8f);
+    /** 9.5 damage, 1.4 speed (spear, long reach from Better Combat). */
+    public static final RegistryObject<SwordItem> SUNFORGED_SPEAR = sword("sunforged_spear", ModMaterials.SUNFORGED_TIER, 3, -2.6f);
+    /** 11.5 damage, 1.1 speed (mace). */
+    public static final RegistryObject<SwordItem> SUNFORGED_MACE = sword("sunforged_mace", ModMaterials.SUNFORGED_TIER, 5, -2.9f);
+    /** 9.5 damage, 1.8 speed (sword). */
+    public static final RegistryObject<SwordItem> SUNFORGED_SABRE = sword("sunforged_sabre", ModMaterials.SUNFORGED_TIER, 3, -2.2f);
+    /** A recurve: full draw in 22 ticks, x1.3 damage, launch speed 3.4. */
+    public static final RegistryObject<ShortbowItem> SUNFORGED_BOW = ITEMS.register("sunforged_bow",
+            () -> new ShortbowItem(new Item.Properties().durability(900), 22, 1.3, 3.4f));
+    public static final RegistryObject<CrownfallShieldItem> SUNFORGED_SHIELD = ITEMS.register("sunforged_shield",
+            () -> new CrownfallShieldItem(new Item.Properties().durability(720), "sunforged_shield",
+                    () -> Ingredient.of(SUNFORGED_INGOT.get())));
+    /** Named unique (12 % from the Drowned King): a halberd, 14.5 damage, 0.8 speed. */
+    public static final RegistryObject<SwordItem> TIDEBREAKER = ITEMS.register("tidebreaker",
+            () -> new SwordItem(ModMaterials.SUNFORGED_TIER, 8, -3.2f, new Item.Properties().rarity(Rarity.EPIC)));
+    /** Named unique (the Church of the Sun's relic): a holy mace, 12.5 damage, 1.1 speed; undead take x1.5 and burn (TrinketEffects#onNamedHit). */
+    public static final RegistryObject<SwordItem> LIGHTBRINGER = ITEMS.register("lightbringer",
+            () -> new SwordItem(ModMaterials.SUNFORGED_TIER, 6, -2.9f, new Item.Properties().rarity(Rarity.EPIC)));
+    /** Named unique (the Bandit Captain's stash): a dagger, 8.5 damage, 2.4 speed; x1.5 from behind (TrinketEffects#onNamedHit). */
+    public static final RegistryObject<SwordItem> WHISPER = ITEMS.register("whisper",
+            () -> new SwordItem(ModMaterials.SUNFORGED_TIER, 2, -1.6f, new Item.Properties().rarity(Rarity.EPIC)));
+    /** T5 gate item: beating the Drowned King. Phase 4 opens T6 on it. */
+    public static final RegistryObject<StoryItem> SHARD_OF_WATER = ITEMS.register("shard_of_water",
+            () -> new StoryItem(new Item.Properties().stacksTo(1).fireResistant().rarity(Rarity.EPIC), "item.crownfall.shard_of_water", 0));
+    /** The Drowned King's Keepsake: his daughter's drawing of his ship. */
+    public static final RegistryObject<StoryItem> KEEPSAKE_SHIP_DRAWING = ITEMS.register("keepsake_ship_drawing",
+            () -> new StoryItem(new Item.Properties(), "item.crownfall.keepsake_ship_drawing", 4));
+
+    // ---- T5 trinkets (t5-trinkets.md: holy and sea) ----
+    public static final RegistryObject<TrinketItem> DAWNSTONE_RING = ITEMS.register("dawnstone_ring", () -> new TrinketItem(
+            new Item.Properties(), "item.crownfall.dawnstone_ring.desc",
+            new TrinketItem.Bonus(() -> Attributes.ARMOR, 2.0, AttributeModifier.Operation.ADDITION),
+            new TrinketItem.Bonus(() -> Attributes.ARMOR_TOUGHNESS, 1.0, AttributeModifier.Operation.ADDITION)));
+    /** Effects for these live in TrinketEffects (onUndeadKill, censerTick, featherTick, pearlTick, onKnockback). */
+    public static final RegistryObject<TrinketItem> PALADINS_VOW = ITEMS.register("paladins_vow", () -> new TrinketItem(
+            new Item.Properties(), "item.crownfall.paladins_vow.desc"));
+    public static final RegistryObject<BehaviourTrinketItem> SUNLIT_CENSER = ITEMS.register("sunlit_censer", () -> new BehaviourTrinketItem(
+            new Item.Properties(), "item.crownfall.sunlit_censer.desc", TrinketEffects::censerTick, TrinketEffects::none));
+    public static final RegistryObject<BehaviourTrinketItem> SKYGLASS_FEATHER = ITEMS.register("skyglass_feather", () -> new BehaviourTrinketItem(
+            new Item.Properties(), "item.crownfall.skyglass_feather.desc", TrinketEffects::featherTick, TrinketEffects::none));
+    public static final RegistryObject<TrinketItem> HALCYON_SIGNET = ITEMS.register("halcyon_signet", () -> new TrinketItem(
+            new Item.Properties(), "item.crownfall.halcyon_signet.desc",
+            new TrinketItem.Bonus(() -> net.minecraftforge.common.ForgeMod.SWIM_SPEED.get(), 0.2, AttributeModifier.Operation.MULTIPLY_BASE)));
+    public static final RegistryObject<com.crownfall.item.AdmiralsCompassItem> ADMIRALS_COMPASS = ITEMS.register("admirals_compass",
+            () -> new com.crownfall.item.AdmiralsCompassItem(new Item.Properties(), "item.crownfall.admirals_compass.desc"));
+    public static final RegistryObject<BehaviourTrinketItem> PEARL_OF_BREATH = ITEMS.register("pearl_of_breath", () -> new BehaviourTrinketItem(
+            new Item.Properties(), "item.crownfall.pearl_of_breath.desc", TrinketEffects::pearlTick, TrinketEffects::none));
+    public static final RegistryObject<TrinketItem> ROPE_KNOT_BELT = ITEMS.register("rope_knot_belt", () -> new TrinketItem(
+            new Item.Properties(), "item.crownfall.rope_knot_belt.desc"));
+
     // ---- spawn eggs ----
     public static final RegistryObject<ForgeSpawnEggItem> BANDIT_SPAWN_EGG = ITEMS.register("bandit_spawn_egg",
             () -> new ForgeSpawnEggItem(ModEntities.BANDIT, 0x7A5232, 0xB02A2A, new Item.Properties()));
@@ -321,6 +380,18 @@ public final class ModItems {
 
     public static List<RegistryObject<? extends Item>> emberforgedWeapons() {
         return List.of(EMBERFORGED_LONGSWORD, EMBERFORGED_WARHAMMER, EMBERFORGED_GREATAXE, EMBERFORGED_MACE);
+    }
+
+    public static List<RegistryObject<? extends Item>> sunforgedArmor() {
+        return List.of(SUNFORGED_HELMET, SUNFORGED_CHESTPLATE, SUNFORGED_LEGGINGS, SUNFORGED_BOOTS);
+    }
+
+    public static List<RegistryObject<? extends Item>> sunforgedWeapons() {
+        return List.of(SUNFORGED_LONGSWORD, SUNFORGED_SPEAR, SUNFORGED_MACE, SUNFORGED_SABRE);
+    }
+
+    public static List<RegistryObject<? extends Item>> t5Trinkets() {
+        return List.of(DAWNSTONE_RING, PALADINS_VOW, SUNLIT_CENSER, SKYGLASS_FEATHER, HALCYON_SIGNET, ADMIRALS_COMPASS, PEARL_OF_BREATH, ROPE_KNOT_BELT);
     }
 
     public static List<RegistryObject<? extends Item>> t4Trinkets() {

@@ -34,6 +34,14 @@ public class ModBlockLoot extends BlockLootSubProvider {
         add(EmberforgeBlocks.BASALT_BRICK_SLAB.get(), this::createSlabItemTable);
         add(EmberforgeBlocks.BRONZE_DOOR.get(), this::createDoorTable);
         add(EmberforgeBlocks.EMBER_ORE.get(), b -> createOreDrop(b, ModItems.RAW_EMBER_ORE.get()));
+        com.crownfall.registry.SunkenBlocks.dropSelf().forEach(b -> dropSelf(b.get()));
+        add(com.crownfall.registry.SunkenBlocks.DROWNED_MARBLE_BRICK_SLAB.get(), this::createSlabItemTable);
+        add(com.crownfall.registry.SunkenBlocks.CORAL_STONE_BRICK_SLAB.get(), this::createSlabItemTable);
+        dropWhenSilkTouch(com.crownfall.registry.SunkenBlocks.SEA_GLASS.get());
+        dropWhenSilkTouch(com.crownfall.registry.SunkenBlocks.SEA_GLASS_PANE.get());
+        dropSelf(com.crownfall.registry.SunkenBlocks.GLOWING_KELP.get());
+        dropOther(com.crownfall.registry.SunkenBlocks.GLOWING_KELP_PLANT.get(), com.crownfall.registry.SunkenBlocks.GLOWING_KELP.get());
+        add(com.crownfall.registry.SunkenBlocks.BARNACLE_CRUST.get(), b -> createMultifaceBlockDrops(b, HAS_SHEARS));
     }
 
     private void verdant() {

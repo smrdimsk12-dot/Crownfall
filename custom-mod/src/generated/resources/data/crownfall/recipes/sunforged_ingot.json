@@ -1,0 +1,27 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "misc",
+  "ingredients": [
+    {
+      "item": "minecraft:gold_ingot"
+    },
+    {
+      "item": "minecraft:gold_ingot"
+    },
+    {
+      "item": "minecraft:gold_ingot"
+    },
+    {
+      "item": "minecraft:gold_ingot"
+    },
+    {
+      "item": "crownfall:emberforged_ingot"
+    },
+    {
+      "item": "crownfall:skyglass_shard"
+    }
+  ],
+  "result": {
+    "item": "crownfall:sunforged_ingot"
+  }
+}

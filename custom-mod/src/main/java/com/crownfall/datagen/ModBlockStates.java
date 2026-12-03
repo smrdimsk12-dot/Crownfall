@@ -1,6 +1,7 @@
 package com.crownfall.datagen;
 
 import com.crownfall.registry.EmberforgeBlocks;
+import com.crownfall.registry.SunkenBlocks;
 
 import com.crownfall.Crownfall;
 import com.crownfall.block.EffigyBlock;
@@ -53,6 +54,46 @@ public class ModBlockStates extends BlockStateProvider {
         itemModels().withExistingParent("sunglass_pane", mcLoc("item/generated")).texture("layer0", modLoc("block/sunglass"));
         verdant();
         emberforge();
+        sunken();
+    }
+
+    private void sunken() {
+        cube(SunkenBlocks.DROWNED_MARBLE.get(), "drowned_marble");
+        cube(SunkenBlocks.DROWNED_MARBLE_BRICKS.get(), "drowned_marble_bricks");
+        stairsBlock(SunkenBlocks.DROWNED_MARBLE_BRICK_STAIRS.get(), tex("drowned_marble_bricks"));
+        simpleBlockItem(SunkenBlocks.DROWNED_MARBLE_BRICK_STAIRS.get(), models().getExistingFile(modLoc("block/drowned_marble_brick_stairs")));
+        slabBlock(SunkenBlocks.DROWNED_MARBLE_BRICK_SLAB.get(), modLoc("block/drowned_marble_bricks"), tex("drowned_marble_bricks"));
+        simpleBlockItem(SunkenBlocks.DROWNED_MARBLE_BRICK_SLAB.get(), models().getExistingFile(modLoc("block/drowned_marble_brick_slab")));
+        wallBlock(SunkenBlocks.DROWNED_MARBLE_BRICK_WALL.get(), tex("drowned_marble_bricks"));
+        itemModels().wallInventory("drowned_marble_brick_wall", tex("drowned_marble_bricks"));
+        cube(SunkenBlocks.BARNACLED_DROWNED_MARBLE_BRICKS.get(), "barnacled_drowned_marble_bricks");
+        cube(SunkenBlocks.CHISELED_DROWNED_MARBLE.get(), "chiseled_drowned_marble");
+        axisBlock(SunkenBlocks.DROWNED_MARBLE_PILLAR.get(), tex("drowned_marble_pillar"), tex("drowned_marble_pillar_top"));
+        simpleBlockItem(SunkenBlocks.DROWNED_MARBLE_PILLAR.get(), models().getExistingFile(modLoc("block/drowned_marble_pillar")));
+        cube(SunkenBlocks.DROWNED_MARBLE_TILES.get(), "drowned_marble_tiles");
+        cube(SunkenBlocks.CORAL_STONE_BRICKS.get(), "coral_stone_bricks");
+        stairsBlock(SunkenBlocks.CORAL_STONE_BRICK_STAIRS.get(), tex("coral_stone_bricks"));
+        simpleBlockItem(SunkenBlocks.CORAL_STONE_BRICK_STAIRS.get(), models().getExistingFile(modLoc("block/coral_stone_brick_stairs")));
+        slabBlock(SunkenBlocks.CORAL_STONE_BRICK_SLAB.get(), modLoc("block/coral_stone_bricks"), tex("coral_stone_bricks"));
+        simpleBlockItem(SunkenBlocks.CORAL_STONE_BRICK_SLAB.get(), models().getExistingFile(modLoc("block/coral_stone_brick_slab")));
+        cube(SunkenBlocks.POLISHED_CORAL_STONE.get(), "polished_coral_stone");
+        cube(SunkenBlocks.SEA_GLASS.get(), "sea_glass");
+        paneBlockWithRenderType(SunkenBlocks.SEA_GLASS_PANE.get(), tex("sea_glass_pane"), tex("sea_glass_pane_top"), "cutout");
+        itemModels().withExistingParent("sea_glass_pane", mcLoc("item/generated")).texture("layer0", tex("sea_glass_pane"));
+        cross(SunkenBlocks.GLOWING_KELP.get(), "glowing_kelp");
+        simpleBlock(SunkenBlocks.GLOWING_KELP_PLANT.get(), models().cross("glowing_kelp_plant", tex("glowing_kelp_plant")).renderType("cutout"));
+        cross(SunkenBlocks.SEA_ANEMONE.get(), "sea_anemone");
+        // Barnacle crust: one face model per side, like glow lichen.
+        ModelFile crust = models().withExistingParent("barnacle_crust", mcLoc("block/glow_lichen"))
+                .texture("glow_lichen", tex("barnacle_crust")).texture("particle", tex("barnacle_crust")).renderType("cutout");
+        var multipart = getMultipartBuilder(SunkenBlocks.BARNACLE_CRUST.get());
+        multipart.part().modelFile(crust).addModel().condition(net.minecraft.world.level.block.state.properties.BlockStateProperties.NORTH, true).end();
+        multipart.part().modelFile(crust).rotationY(90).uvLock(true).addModel().condition(net.minecraft.world.level.block.state.properties.BlockStateProperties.EAST, true).end();
+        multipart.part().modelFile(crust).rotationY(180).uvLock(true).addModel().condition(net.minecraft.world.level.block.state.properties.BlockStateProperties.SOUTH, true).end();
+        multipart.part().modelFile(crust).rotationY(270).uvLock(true).addModel().condition(net.minecraft.world.level.block.state.properties.BlockStateProperties.WEST, true).end();
+        multipart.part().modelFile(crust).rotationX(270).uvLock(true).addModel().condition(net.minecraft.world.level.block.state.properties.BlockStateProperties.UP, true).end();
+        multipart.part().modelFile(crust).rotationX(90).uvLock(true).addModel().condition(net.minecraft.world.level.block.state.properties.BlockStateProperties.DOWN, true).end();
+        itemModels().withExistingParent("barnacle_crust", mcLoc("item/generated")).texture("layer0", tex("barnacle_crust"));
     }
 
     private void emberforge() {

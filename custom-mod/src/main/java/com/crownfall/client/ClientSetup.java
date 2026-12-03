@@ -46,14 +46,14 @@ public final class ClientSetup {
     @SubscribeEvent
     public static void clientSetup(FMLClientSetupEvent event) {
         event.enqueueWork(() -> {
-            for (var bow : List.of(ModItems.SQUIRES_STEEL_SHORTBOW.get(), ModItems.WILDWOOD_LONGBOW.get())) {
+            for (var bow : List.of(ModItems.SQUIRES_STEEL_SHORTBOW.get(), ModItems.WILDWOOD_LONGBOW.get(), ModItems.SUNFORGED_BOW.get())) {
             ItemProperties.register(bow, ResourceLocation.withDefaultNamespace("pull"), (stack, level, entity, seed) ->
                     entity == null || entity.getUseItem() != stack ? 0.0f
                             : (stack.getUseDuration() - entity.getUseItemRemainingTicks()) / (float) ((ShortbowItem) stack.getItem()).drawTicks());
             ItemProperties.register(bow, ResourceLocation.withDefaultNamespace("pulling"), (stack, level, entity, seed) ->
                     entity != null && entity.isUsingItem() && entity.getUseItem() == stack ? 1.0f : 0.0f);
             }
-            for (var shield : List.of(ModItems.KNIGHTSTEEL_SHIELD, ModItems.EMBERFORGED_SHIELD)) {
+            for (var shield : List.of(ModItems.KNIGHTSTEEL_SHIELD, ModItems.EMBERFORGED_SHIELD, ModItems.SUNFORGED_SHIELD)) {
                 ItemProperties.register(shield.get(), ResourceLocation.withDefaultNamespace("blocking"), (stack, level, entity, seed) ->
                         entity != null && entity.isUsingItem() && entity.getUseItem() == stack ? 1.0f : 0.0f);
             }

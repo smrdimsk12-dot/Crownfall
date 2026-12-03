@@ -32,6 +32,19 @@
     "crownfall:bronze_trim",
     "crownfall:bronze_door",
     "crownfall:ember_ore",
-    "crownfall:forge_slag"
+    "crownfall:forge_slag",
+    "crownfall:drowned_marble",
+    "crownfall:drowned_marble_bricks",
+    "crownfall:drowned_marble_brick_stairs",
+    "crownfall:drowned_marble_brick_slab",
+    "crownfall:drowned_marble_brick_wall",
+    "crownfall:barnacled_drowned_marble_bricks",
+    "crownfall:chiseled_drowned_marble",
+    "crownfall:drowned_marble_pillar",
+    "crownfall:drowned_marble_tiles",
+    "crownfall:coral_stone_bricks",
+    "crownfall:coral_stone_brick_stairs",
+    "crownfall:coral_stone_brick_slab",
+    "crownfall:polished_coral_stone"
   ]
 }
