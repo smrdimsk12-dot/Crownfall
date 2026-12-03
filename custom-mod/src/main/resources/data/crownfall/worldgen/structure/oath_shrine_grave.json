@@ -1,0 +1,15 @@
+{
+  "type": "minecraft:jigsaw",
+  "biomes": "#crownfall:has_structure/oath_shrine_grave",
+  "step": "surface_structures",
+  "spawn_overrides": {},
+  "terrain_adaptation": "beard_thin",
+  "start_pool": "crownfall:oath_shrine/grave",
+  "size": 1,
+  "max_distance_from_center": 48,
+  "use_expansion_hack": false,
+  "start_height": {
+    "absolute": -7
+  },
+  "project_start_to_heightmap": "WORLD_SURFACE_WG"
+}

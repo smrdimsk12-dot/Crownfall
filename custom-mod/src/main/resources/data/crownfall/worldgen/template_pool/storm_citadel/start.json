@@ -1,0 +1,15 @@
+{
+  "name": "crownfall:storm_citadel/start",
+  "fallback": "minecraft:empty",
+  "elements": [
+    {
+      "weight": 1,
+      "element": {
+        "element_type": "crownfall:marker_pool_element",
+        "location": "crownfall:storm_citadel/sky_steps",
+        "processors": "crownfall:storm_citadel",
+        "projection": "rigid"
+      }
+    }
+  ]
+}

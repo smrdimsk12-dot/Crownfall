@@ -1,0 +1,16 @@
+{
+  "structures": [
+    {
+      "structure": "crownfall:heartwood_glade",
+      "weight": 1
+    }
+  ],
+  "placement": {
+    "type": "minecraft:concentric_rings",
+    "distance": 0,
+    "spread": 1,
+    "count": 1,
+    "preferred_biomes": "#crownfall:has_structure/heartwood_glade",
+    "salt": 1486007
+  }
+}

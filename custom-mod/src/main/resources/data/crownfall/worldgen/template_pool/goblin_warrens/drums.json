@@ -1,0 +1,15 @@
+{
+  "name": "crownfall:goblin_warrens/drums",
+  "fallback": "minecraft:empty",
+  "elements": [
+    {
+      "weight": 1,
+      "element": {
+        "element_type": "crownfall:marker_pool_element",
+        "location": "crownfall:goblin_warrens/drum_stage",
+        "processors": "crownfall:goblin_warrens",
+        "projection": "rigid"
+      }
+    }
+  ]
+}

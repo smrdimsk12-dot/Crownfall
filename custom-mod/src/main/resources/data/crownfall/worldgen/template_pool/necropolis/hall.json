@@ -1,0 +1,15 @@
+{
+  "name": "crownfall:necropolis/hall",
+  "fallback": "minecraft:empty",
+  "elements": [
+    {
+      "weight": 1,
+      "element": {
+        "element_type": "crownfall:marker_pool_element",
+        "location": "crownfall:necropolis/hall_of_kings",
+        "processors": "crownfall:necropolis",
+        "projection": "rigid"
+      }
+    }
+  ]
+}

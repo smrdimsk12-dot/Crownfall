@@ -1,10 +1,33 @@
 {
   "replace": false,
   "values": [
-    {"id": "#minecraft:shipwreck", "required": false},
-    {"id": "#minecraft:ocean_ruin", "required": false},
-    {"id": "#minecraft:village", "required": false},
-    {"id": "minecraft:ocean_monument", "required": false},
-    {"id": "minecraft:pillager_outpost", "required": false}
+    {
+      "id": "#minecraft:shipwreck",
+      "required": false
+    },
+    {
+      "id": "#minecraft:ocean_ruin",
+      "required": false
+    },
+    {
+      "id": "#minecraft:village",
+      "required": false
+    },
+    {
+      "id": "minecraft:ocean_monument",
+      "required": false
+    },
+    {
+      "id": "minecraft:pillager_outpost",
+      "required": false
+    },
+    {
+      "id": "crownfall:drowned_throne",
+      "required": false
+    },
+    {
+      "id": "crownfall:oath_shrine_tide",
+      "required": false
+    }
   ]
 }

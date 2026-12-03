@@ -1,0 +1,15 @@
+{
+  "name": "crownfall:bandit_fort/barracks",
+  "fallback": "minecraft:empty",
+  "elements": [
+    {
+      "weight": 1,
+      "element": {
+        "element_type": "crownfall:marker_pool_element",
+        "location": "crownfall:bandit_fort/barracks",
+        "processors": "crownfall:bandit_fort",
+        "projection": "rigid"
+      }
+    }
+  ]
+}

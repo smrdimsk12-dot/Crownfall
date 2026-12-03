@@ -1,0 +1,15 @@
+{
+  "name": "crownfall:necropolis/bridge",
+  "fallback": "minecraft:empty",
+  "elements": [
+    {
+      "weight": 1,
+      "element": {
+        "element_type": "crownfall:marker_pool_element",
+        "location": "crownfall:necropolis/lantern_bridge",
+        "processors": "crownfall:necropolis",
+        "projection": "rigid"
+      }
+    }
+  ]
+}

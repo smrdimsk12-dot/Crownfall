@@ -1,0 +1,15 @@
+{
+  "name": "crownfall:great_forge/start",
+  "fallback": "minecraft:empty",
+  "elements": [
+    {
+      "weight": 1,
+      "element": {
+        "element_type": "crownfall:marker_pool_element",
+        "location": "crownfall:great_forge/hall_of_ancestors",
+        "processors": "crownfall:great_forge",
+        "projection": "rigid"
+      }
+    }
+  ]
+}

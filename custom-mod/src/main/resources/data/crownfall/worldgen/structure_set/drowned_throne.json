@@ -1,0 +1,16 @@
+{
+  "structures": [
+    {
+      "structure": "crownfall:drowned_throne",
+      "weight": 1
+    }
+  ],
+  "placement": {
+    "type": "minecraft:concentric_rings",
+    "distance": 0,
+    "spread": 1,
+    "count": 1,
+    "preferred_biomes": "#crownfall:has_structure/drowned_throne",
+    "salt": 1486009
+  }
+}

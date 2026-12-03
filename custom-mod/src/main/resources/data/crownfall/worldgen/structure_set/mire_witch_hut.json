@@ -1,0 +1,15 @@
+{
+  "structures": [
+    {
+      "structure": "crownfall:mire_witch_hut",
+      "weight": 1
+    }
+  ],
+  "placement": {
+    "type": "minecraft:random_spread",
+    "spacing": 34,
+    "separation": 12,
+    "salt": 1486005,
+    "spread_type": "linear"
+  }
+}

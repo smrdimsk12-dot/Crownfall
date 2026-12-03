@@ -1,0 +1,35 @@
+{
+  "structures": [
+    {
+      "structure": "crownfall:oath_shrine_sun",
+      "weight": 1
+    },
+    {
+      "structure": "crownfall:oath_shrine_tide",
+      "weight": 1
+    },
+    {
+      "structure": "crownfall:oath_shrine_iron",
+      "weight": 1
+    },
+    {
+      "structure": "crownfall:oath_shrine_wild",
+      "weight": 1
+    },
+    {
+      "structure": "crownfall:oath_shrine_ember",
+      "weight": 1
+    },
+    {
+      "structure": "crownfall:oath_shrine_grave",
+      "weight": 1
+    }
+  ],
+  "placement": {
+    "type": "minecraft:random_spread",
+    "spacing": 30,
+    "separation": 10,
+    "salt": 1486020,
+    "spread_type": "linear"
+  }
+}

@@ -1,0 +1,60 @@
+{
+  "name": "crownfall:goblin_warrens/rooms",
+  "fallback": "crownfall:goblin_warrens/ends",
+  "elements": [
+    {
+      "weight": 2,
+      "element": {
+        "element_type": "crownfall:marker_pool_element",
+        "location": "crownfall:goblin_warrens/den",
+        "processors": "crownfall:goblin_warrens",
+        "projection": "rigid"
+      }
+    },
+    {
+      "weight": 2,
+      "element": {
+        "element_type": "crownfall:marker_pool_element",
+        "location": "crownfall:goblin_warrens/kitchen",
+        "processors": "crownfall:goblin_warrens",
+        "projection": "rigid"
+      }
+    },
+    {
+      "weight": 2,
+      "element": {
+        "element_type": "crownfall:marker_pool_element",
+        "location": "crownfall:goblin_warrens/mushroom_farm",
+        "processors": "crownfall:goblin_warrens",
+        "projection": "rigid"
+      }
+    },
+    {
+      "weight": 2,
+      "element": {
+        "element_type": "crownfall:marker_pool_element",
+        "location": "crownfall:goblin_warrens/junk_hoard",
+        "processors": "crownfall:goblin_warrens",
+        "projection": "rigid"
+      }
+    },
+    {
+      "weight": 1,
+      "element": {
+        "element_type": "crownfall:marker_pool_element",
+        "location": "crownfall:goblin_warrens/tunnel_bend",
+        "processors": "crownfall:goblin_warrens",
+        "projection": "rigid"
+      }
+    },
+    {
+      "weight": 1,
+      "element": {
+        "element_type": "crownfall:marker_pool_element",
+        "location": "crownfall:goblin_warrens/tunnel_t",
+        "processors": "crownfall:goblin_warrens",
+        "projection": "rigid"
+      }
+    }
+  ]
+}

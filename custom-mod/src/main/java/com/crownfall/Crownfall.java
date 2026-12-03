@@ -41,6 +41,7 @@ public final class Crownfall {
         ModEntities.ENTITIES.register(modBus);
         ModSounds.SOUNDS.register(modBus);
         ModCreativeTabs.TABS.register(modBus);
+        com.crownfall.world.WorldgenRegistries.register(modBus);
 
         modBus.addListener(this::commonSetup);
         modBus.addListener(this::registerAttributes);
@@ -48,6 +49,7 @@ public final class Crownfall {
 
         MinecraftForge.EVENT_BUS.register(new MobLevelEngine());
         MinecraftForge.EVENT_BUS.register(new com.crownfall.item.TrinketEffects());
+        MinecraftForge.EVENT_BUS.register(new com.crownfall.world.AltarEvents());
         MinecraftForge.EVENT_BUS.addListener(CrownfallCommands::register);
     }
 

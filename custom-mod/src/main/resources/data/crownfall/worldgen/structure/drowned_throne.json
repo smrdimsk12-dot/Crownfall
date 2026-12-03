@@ -1,0 +1,15 @@
+{
+  "type": "minecraft:jigsaw",
+  "biomes": "#crownfall:has_structure/drowned_throne",
+  "step": "surface_structures",
+  "spawn_overrides": {},
+  "terrain_adaptation": "none",
+  "start_pool": "crownfall:drowned_throne/start",
+  "size": 4,
+  "max_distance_from_center": 112,
+  "use_expansion_hack": false,
+  "start_height": {
+    "absolute": -4
+  },
+  "project_start_to_heightmap": "OCEAN_FLOOR_WG"
+}

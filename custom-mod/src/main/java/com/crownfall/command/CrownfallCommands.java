@@ -113,7 +113,25 @@ public final class CrownfallCommands {
                     }
                     src.sendSuccess(() -> Component.literal("Placeholder King's Crypt built. The Hollow King sits on his throne to the north. Bring flint and steel."), true);
                     return 1;
-                }))));
+                }))).then(Commands.literal("place").then(Commands.argument("build", com.mojang.brigadier.arguments.StringArgumentType.word())
+                        .suggests((ctx, b) -> net.minecraft.commands.SharedSuggestionProvider.suggest(
+                                ctx.getSource().registryAccess().registryOrThrow(net.minecraft.core.registries.Registries.STRUCTURE).keySet().stream()
+                                        .filter(id -> id.getNamespace().equals(Crownfall.MOD_ID)).map(ResourceLocation::getPath), b))
+                        .executes(ctx -> placeBuild(ctx.getSource(), com.mojang.brigadier.arguments.StringArgumentType.getString(ctx, "build"))))));
+    }
+
+    /** Test-places a worldgen structure (crownfall:&lt;build&gt;) at the command source, like /place structure. */
+    private static int placeBuild(CommandSourceStack src, String build) {
+        BlockPos at = BlockPos.containing(src.getPosition());
+        net.minecraft.world.level.levelgen.structure.BoundingBox bb = com.crownfall.world.StructurePlacer.place(src.getLevel(),
+                ResourceLocation.fromNamespaceAndPath(Crownfall.MOD_ID, build), at);
+        if (bb == null) {
+            src.sendFailure(Component.literal("Could not place crownfall:" + build + " here (unknown structure or it does not fit)."));
+            return 0;
+        }
+        src.sendSuccess(() -> Component.literal("Placed crownfall:" + build + " " + bb.getXSpan() + "x" + bb.getYSpan() + "x" + bb.getZSpan()
+                + " from " + bb.minX() + " " + bb.minY() + " " + bb.minZ()), true);
+        return 1;
     }
 
     /** Places the placeholder hall with its minimum corner at origin and spawns the Lord. Public for GameTests. */

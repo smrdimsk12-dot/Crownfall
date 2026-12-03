@@ -1,0 +1,25 @@
+{
+  "replace": false,
+  "values": [
+    "crownfall:bandit_fort",
+    "crownfall:ruined_cathedral",
+    "crownfall:knight_keep",
+    "crownfall:goblin_warrens",
+    "crownfall:mire_witch_hut",
+    "crownfall:witch_lair",
+    "crownfall:heartwood_glade",
+    "crownfall:great_forge",
+    "crownfall:drowned_throne",
+    "crownfall:necropolis",
+    "crownfall:storm_citadel",
+    "crownfall:colossus_court",
+    "crownfall:heralds_landing",
+    "crownfall:throne_realm",
+    "crownfall:oath_shrine_sun",
+    "crownfall:oath_shrine_tide",
+    "crownfall:oath_shrine_iron",
+    "crownfall:oath_shrine_wild",
+    "crownfall:oath_shrine_ember",
+    "crownfall:oath_shrine_grave"
+  ]
+}

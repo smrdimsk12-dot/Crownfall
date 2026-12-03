@@ -1,0 +1,24 @@
+{
+  "name": "crownfall:ruined_cathedral/chapel",
+  "fallback": "minecraft:empty",
+  "elements": [
+    {
+      "weight": 1,
+      "element": {
+        "element_type": "crownfall:marker_pool_element",
+        "location": "crownfall:ruined_cathedral/chapel_intact",
+        "processors": "crownfall:ruined_cathedral",
+        "projection": "rigid"
+      }
+    },
+    {
+      "weight": 1,
+      "element": {
+        "element_type": "crownfall:marker_pool_element",
+        "location": "crownfall:ruined_cathedral/chapel_collapsed",
+        "processors": "crownfall:ruined_cathedral",
+        "projection": "rigid"
+      }
+    }
+  ]
+}
