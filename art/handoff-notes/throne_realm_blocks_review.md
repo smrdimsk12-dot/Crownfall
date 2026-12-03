@@ -1,0 +1,1 @@
+Spec 91. Includes every named base texture, 17 PNGs including the separately named pillar and brazier tops. Six masks include distinct brazier side and top glow. The courtyard is a Blockbench material study with a night colour pass.

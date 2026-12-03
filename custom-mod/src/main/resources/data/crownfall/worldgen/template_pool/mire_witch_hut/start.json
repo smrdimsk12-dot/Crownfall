@@ -1,0 +1,33 @@
+{
+  "name": "crownfall:mire_witch_hut/start",
+  "fallback": "minecraft:empty",
+  "elements": [
+    {
+      "weight": 3,
+      "element": {
+        "element_type": "crownfall:marker_pool_element",
+        "location": "crownfall:mire_witch_hut/stilt_hut",
+        "processors": "crownfall:mire_witch_hut",
+        "projection": "rigid"
+      }
+    },
+    {
+      "weight": 2,
+      "element": {
+        "element_type": "crownfall:marker_pool_element",
+        "location": "crownfall:mire_witch_hut/twin_huts",
+        "processors": "crownfall:mire_witch_hut",
+        "projection": "rigid"
+      }
+    },
+    {
+      "weight": 1,
+      "element": {
+        "element_type": "crownfall:marker_pool_element",
+        "location": "crownfall:mire_witch_hut/coven_ring",
+        "processors": "crownfall:mire_witch_hut",
+        "projection": "rigid"
+      }
+    }
+  ]
+}

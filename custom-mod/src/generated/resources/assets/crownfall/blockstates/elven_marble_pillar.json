@@ -1,0 +1,16 @@
+{
+  "variants": {
+    "axis=x": {
+      "model": "crownfall:block/elven_marble_pillar_horizontal",
+      "x": 90,
+      "y": 90
+    },
+    "axis=y": {
+      "model": "crownfall:block/elven_marble_pillar"
+    },
+    "axis=z": {
+      "model": "crownfall:block/elven_marble_pillar_horizontal",
+      "x": 90
+    }
+  }
+}

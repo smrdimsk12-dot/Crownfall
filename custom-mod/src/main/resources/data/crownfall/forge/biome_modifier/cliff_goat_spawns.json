@@ -1,0 +1,10 @@
+{
+  "type": "forge:add_spawns",
+  "biomes": "#crownfall:cliff_goat_spawn_biomes",
+  "spawners": {
+    "type": "crownfall:cliff_goat",
+    "weight": 8,
+    "minCount": 2,
+    "maxCount": 5
+  }
+}

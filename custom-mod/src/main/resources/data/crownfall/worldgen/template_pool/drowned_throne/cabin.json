@@ -1,0 +1,15 @@
+{
+  "name": "crownfall:drowned_throne/cabin",
+  "fallback": "minecraft:empty",
+  "elements": [
+    {
+      "weight": 1,
+      "element": {
+        "element_type": "crownfall:marker_pool_element",
+        "location": "crownfall:drowned_throne/cabin",
+        "processors": "crownfall:drowned_throne",
+        "projection": "rigid"
+      }
+    }
+  ]
+}

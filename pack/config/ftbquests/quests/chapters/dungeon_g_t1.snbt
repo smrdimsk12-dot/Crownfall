@@ -1,0 +1,333 @@
+{
+	id: "20E04B29D21F5B82"
+	group: "DDE5DA8DB94DE964"
+	order_index: 29
+	filename: "dungeon_g_t1"
+	title: "Delving I: Ruins and Camps"
+	icon: "minecraft:iron_pickaxe"
+	default_quest_shape: ""
+	default_hide_dependency_lines: false
+	quests: [
+		{
+			title: "Bandit Forts"
+			icon: "minecraft:iron_pickaxe"
+			x: 0.0d
+			y: 0.0d
+			description: ["Smoke, stakes, a banner nobody wants.", "Find it, clear it, loot it."]
+			id: "A54B37F55EABF789"
+			tasks: [
+				{
+					id: "3F7350A6529EE701"
+					type: "structure"
+					structure: "crownfall:bandit_fort"
+				}
+				{
+					id: "A004B3F053B3426D"
+					type: "kill"
+					entity: "crownfall:bandit"
+					value: 6L
+				}
+			]
+			rewards: [
+				{
+					id: "20A3599C05F1ADD6"
+					type: "random"
+					table_id: -1695656693669658701L
+				}
+				{
+					id: "B31C61C26DDBE425"
+					type: "xp"
+					xp: 65
+				}
+			]
+		}
+		{
+			title: "Goblin Warrens"
+			icon: "minecraft:iron_pickaxe"
+			x: 1.5d
+			y: -3.0d
+			description: ["Little tunnels, little knives.", "Find it, clear it, loot it."]
+			dependencies: ["A54B37F55EABF789"]
+			id: "8BB422D9058B42D8"
+			tasks: [
+				{
+					id: "794A53D04A50B00F"
+					type: "structure"
+					structure: "crownfall:goblin_warrens"
+				}
+				{
+					id: "7E0769F74A530C29"
+					type: "kill"
+					entity: "crownfall:goblin"
+					value: 8L
+				}
+			]
+			rewards: [
+				{
+					id: "F3D306D41208C52E"
+					type: "random"
+					table_id: -1695656693669658701L
+				}
+				{
+					id: "3D47CDB6B5944789"
+					type: "xp"
+					xp: 65
+				}
+			]
+		}
+		{
+			title: "Watchtower Chains"
+			icon: "minecraft:iron_pickaxe"
+			x: 1.5d
+			y: -1.5d
+			description: ["A chain of towers that warns nobody.", "Find it, clear it, loot it."]
+			dependencies: ["A54B37F55EABF789"]
+			id: "C54982AE65637F42"
+			tasks: [
+				{
+					id: "41C69177BE496841"
+					type: "structure"
+					structure: "crownfall:bandit_fort"
+				}
+				{
+					id: "5CF31D7B05E293D5"
+					type: "kill"
+					entity: "crownfall:bandit_captain"
+					value: 1L
+				}
+			]
+			rewards: [
+				{
+					id: "9812FA172E4F3E55"
+					type: "random"
+					table_id: -1695656693669658701L
+				}
+				{
+					id: "B6A9AC7BAE31C110"
+					type: "xp"
+					xp: 65
+				}
+			]
+		}
+		{
+			title: "Skeleton Dungeons"
+			icon: "minecraft:iron_pickaxe"
+			x: 1.5d
+			y: 0.0d
+			description: ["Rattling in the dark.", "Find it, clear it, loot it."]
+			dependencies: ["A54B37F55EABF789"]
+			id: "9AEC312B57698578"
+			tasks: [
+				{
+					id: "8E0F1069BDD3E26F"
+					type: "structure"
+					structure: "betterdungeons:skeleton_dungeon"
+				}
+				{
+					id: "9E7E50A9115EB579"
+					type: "kill"
+					entity: "minecraft:skeleton"
+					value: 8L
+				}
+			]
+			rewards: [
+				{
+					id: "997C76413C67F633"
+					type: "random"
+					table_id: -1695656693669658701L
+				}
+				{
+					id: "3AF06C58F3C41B87"
+					type: "xp"
+					xp: 65
+				}
+			]
+		}
+		{
+			title: "Zombie Dungeons"
+			icon: "minecraft:iron_pickaxe"
+			x: 1.5d
+			y: 1.5d
+			description: ["Slow, soft and persistent.", "Find it, clear it, loot it."]
+			dependencies: ["A54B37F55EABF789"]
+			id: "7CC2B49D1DF3FF3F"
+			tasks: [
+				{
+					id: "48C8AAF25BE71A46"
+					type: "structure"
+					structure: "betterdungeons:zombie_dungeon"
+				}
+				{
+					id: "A827A1292C15D7B8"
+					type: "kill"
+					entity: "minecraft:zombie"
+					value: 8L
+				}
+			]
+			rewards: [
+				{
+					id: "38E2A638AE712813"
+					type: "random"
+					table_id: -1695656693669658701L
+				}
+				{
+					id: "30A2D537F7A7FC77"
+					type: "xp"
+					xp: 65
+				}
+			]
+		}
+		{
+			title: "Spider Dungeons"
+			icon: "minecraft:iron_pickaxe"
+			x: 1.5d
+			y: 3.0d
+			description: ["Webs in every corner.", "Find it, clear it, loot it."]
+			dependencies: ["A54B37F55EABF789"]
+			id: "D0A0F1D5D9951C9B"
+			tasks: [
+				{
+					id: "ABDEF08B334DFB8D"
+					type: "structure"
+					structure: "betterdungeons:spider_dungeon"
+				}
+				{
+					id: "AC5128E5A57643D0"
+					type: "kill"
+					entity: "minecraft:spider"
+					value: 8L
+				}
+			]
+			rewards: [
+				{
+					id: "AE19BD244D9115D2"
+					type: "random"
+					table_id: -1695656693669658701L
+				}
+				{
+					id: "73E37DFA4C83128A"
+					type: "xp"
+					xp: 65
+				}
+			]
+		}
+		{
+			title: "Mineshafts"
+			icon: "minecraft:iron_pickaxe"
+			x: 3.0d
+			y: -2.25d
+			description: ["A shaft, a torch, a bad idea.", "Find it, clear it, loot it."]
+			dependencies: ["A54B37F55EABF789"]
+			id: "A5927DEE4CF9301C"
+			tasks: [
+				{
+					id: "A7B695D1EE222554"
+					type: "structure"
+					structure: "bettermineshafts:mineshaft_oak"
+				}
+			]
+			rewards: [
+				{
+					id: "AF247A85DEC38BC2"
+					type: "random"
+					table_id: -1695656693669658701L
+				}
+				{
+					id: "3C52DC38A39A82DC"
+					type: "xp"
+					xp: 65
+				}
+			]
+		}
+		{
+			title: "Illager Watchtowers"
+			icon: "minecraft:iron_pickaxe"
+			x: 3.0d
+			y: -0.75d
+			description: ["They watch, and they wait.", "Find it, clear it, loot it."]
+			dependencies: ["A54B37F55EABF789"]
+			id: "F22DDE1353E6E0C7"
+			tasks: [
+				{
+					id: "17C646507FDA07EE"
+					type: "structure"
+					structure: "dungeons_arise:illager_fort"
+				}
+				{
+					id: "DCDC84C94C48DC46"
+					type: "kill"
+					entity: "minecraft:vindicator"
+					value: 4L
+				}
+			]
+			rewards: [
+				{
+					id: "A97A57D033C17270"
+					type: "random"
+					table_id: -1695656693669658701L
+				}
+				{
+					id: "A07D51A8296D529F"
+					type: "xp"
+					xp: 65
+				}
+			]
+		}
+		{
+			title: "Shipwrecks"
+			icon: "minecraft:iron_pickaxe"
+			x: 3.0d
+			y: 0.75d
+			description: ["A ship that gave up on the sea.", "Find it, clear it, loot it."]
+			dependencies: ["A54B37F55EABF789"]
+			id: "3A3F50DAF48B73EB"
+			tasks: [
+				{
+					id: "C552FD82069C5860"
+					type: "structure"
+					structure: "minecraft:shipwreck"
+				}
+			]
+			rewards: [
+				{
+					id: "A3C57E2C7E721EAA"
+					type: "random"
+					table_id: -1695656693669658701L
+				}
+				{
+					id: "E151865393B131A8"
+					type: "xp"
+					xp: 65
+				}
+			]
+		}
+		{
+			title: "Buried Treasure"
+			icon: "minecraft:iron_pickaxe"
+			x: 3.0d
+			y: 2.25d
+			description: ["X marks nothing on your map, so dig.", "Find it, clear it, loot it."]
+			dependencies: ["A54B37F55EABF789"]
+			id: "25E290A320BD874A"
+			tasks: [
+				{
+					id: "61C09506AF79BCBE"
+					type: "structure"
+					structure: "minecraft:buried_treasure"
+				}
+			]
+			rewards: [
+				{
+					id: "F75B364F25187409"
+					type: "random"
+					table_id: -1695656693669658701L
+				}
+				{
+					id: "B39803D5DA50F5A6"
+					type: "xp"
+					xp: 65
+				}
+			]
+		}
+	]
+}

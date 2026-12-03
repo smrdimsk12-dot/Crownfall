@@ -1,0 +1,19 @@
+{
+  "variants": {
+    "facing=east": {
+      "model": "crownfall:block/reliquary",
+      "y": 90
+    },
+    "facing=north": {
+      "model": "crownfall:block/reliquary"
+    },
+    "facing=south": {
+      "model": "crownfall:block/reliquary",
+      "y": 180
+    },
+    "facing=west": {
+      "model": "crownfall:block/reliquary",
+      "y": 270
+    }
+  }
+}

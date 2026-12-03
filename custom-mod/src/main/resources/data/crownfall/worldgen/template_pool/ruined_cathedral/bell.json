@@ -1,0 +1,15 @@
+{
+  "name": "crownfall:ruined_cathedral/bell",
+  "fallback": "minecraft:empty",
+  "elements": [
+    {
+      "weight": 1,
+      "element": {
+        "element_type": "crownfall:marker_pool_element",
+        "location": "crownfall:ruined_cathedral/bell_tower",
+        "processors": "crownfall:ruined_cathedral",
+        "projection": "rigid"
+      }
+    }
+  ]
+}

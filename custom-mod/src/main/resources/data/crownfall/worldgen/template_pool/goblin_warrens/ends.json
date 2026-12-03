@@ -1,0 +1,42 @@
+{
+  "name": "crownfall:goblin_warrens/ends",
+  "fallback": "crownfall:goblin_warrens/plug",
+  "elements": [
+    {
+      "weight": 2,
+      "element": {
+        "element_type": "crownfall:marker_pool_element",
+        "location": "crownfall:goblin_warrens/dead_end",
+        "processors": "crownfall:goblin_warrens",
+        "projection": "rigid"
+      }
+    },
+    {
+      "weight": 1,
+      "element": {
+        "element_type": "crownfall:marker_pool_element",
+        "location": "crownfall:goblin_warrens/lookout_well",
+        "processors": "crownfall:goblin_warrens",
+        "projection": "rigid"
+      }
+    },
+    {
+      "weight": 1,
+      "element": {
+        "element_type": "crownfall:marker_pool_element",
+        "location": "crownfall:goblin_warrens/tunnel_bend",
+        "processors": "crownfall:goblin_warrens",
+        "projection": "rigid"
+      }
+    },
+    {
+      "weight": 4,
+      "element": {
+        "element_type": "crownfall:marker_pool_element",
+        "location": "crownfall:goblin_warrens/plug",
+        "processors": "crownfall:goblin_warrens",
+        "projection": "rigid"
+      }
+    }
+  ]
+}

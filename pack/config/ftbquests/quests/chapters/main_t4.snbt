@@ -1,0 +1,323 @@
+{
+	id: "8CE0A859E5DDA22F"
+	group: "E2258AA71B17E0A3"
+	order_index: 4
+	filename: "main_t4"
+	title: "Chapter IV: Champion"
+	icon: "crownfall:shard_of_fire"
+	default_quest_shape: ""
+	default_hide_dependency_lines: false
+	quests: [
+		{
+			title: "Down Through the Fire"
+			icon: "minecraft:netherrack"
+			x: 0.0d
+			y: 0.0d
+			description: ["The Nether is the kind of place that hates your boots.", "Step through."]
+			dependencies: ["1F56D54E8D915A62"]
+			id: "78B24E2A4E5C344E"
+			tasks: [
+				{
+					id: "6180B26D329E803A"
+					type: "dimension"
+					dimension: "minecraft:the_nether"
+				}
+			]
+			rewards: [
+				{
+					id: "48EF085E27127148"
+					type: "xp"
+					xp: 150
+				}
+				{
+					id: "E512034C6DEADAEB"
+					type: "item"
+					item: {id: "lightmanscurrency:coin_iron", Count: 1}
+					count: 5
+				}
+			]
+		}
+		{
+			title: "The Old Fortress"
+			icon: "minecraft:nether_bricks"
+			x: 1.5d
+			y: -0.75d
+			description: [
+				"Blackstone and old oaths. Somebody built this to keep something in."
+				"Find a fortress."
+			]
+			dependencies: ["78B24E2A4E5C344E"]
+			id: "9BE52D31FD9CDA1B"
+			tasks: [
+				{
+					id: "D902430DC79ABCCE"
+					type: "structure"
+					structure: "minecraft:fortress"
+				}
+			]
+			rewards: [
+				{
+					id: "4EFA739441355ACE"
+					type: "item"
+					item: {id: "lightmanscurrency:coin_iron", Count: 1}
+					count: 5
+				}
+			]
+		}
+		{
+			title: "Blaze Rods and Bad Ideas"
+			icon: "minecraft:blaze_rod"
+			x: 3.0d
+			y: -1.5d
+			description: ["You need rods. They need you gone.", "Slay blazes."]
+			dependencies: ["9BE52D31FD9CDA1B"]
+			id: "EFFEF77B6951C873"
+			tasks: [
+				{
+					id: "DD0AC5DA5F574E62"
+					type: "kill"
+					entity: "minecraft:blaze"
+					value: 8L
+				}
+			]
+			rewards: [
+				{
+					id: "9E18E236D5758E81"
+					type: "xp"
+					xp: 150
+				}
+			]
+		}
+		{
+			title: "Emberforge Highlands"
+			icon: "crownfall:ember_salamander_spawn_egg"
+			x: 1.5d
+			y: 0.75d
+			description: [
+				"A mountain kingdom of dwarves, lost and still ringing with hammers."
+				"Find the Highlands."
+			]
+			dependencies: ["78B24E2A4E5C344E"]
+			id: "F8FC6AAC25AA70B9"
+			tasks: [
+				{
+					id: "6BD596CBCF4ED876"
+					type: "dimension"
+					dimension: "crownfall:emberforge_highlands"
+				}
+			]
+			rewards: [
+				{
+					id: "EB527194758D80AD"
+					type: "xp"
+					xp: 160
+				}
+				{
+					id: "45147A90B32DD43C"
+					type: "item"
+					item: {id: "lightmanscurrency:coin_gold", Count: 1}
+				}
+			]
+		}
+		{
+			title: "The Rail-Cart Halls"
+			icon: "crownfall:dwarven_automaton_spawn_egg"
+			x: 3.0d
+			y: 0.0d
+			description: [
+				"Their automatons still run their old routes, hammering at nothing."
+				"Break them for good."
+			]
+			dependencies: ["F8FC6AAC25AA70B9"]
+			id: "DD0AA3B150A12C25"
+			tasks: [
+				{
+					id: "6B78A99F06A42716"
+					type: "kill"
+					entity: "crownfall:dwarven_automaton"
+					value: 10L
+				}
+			]
+			rewards: [
+				{
+					id: "BCEA3069F81D504A"
+					type: "item"
+					item: {id: "lightmanscurrency:coin_gold", Count: 1}
+				}
+				{
+					id: "E4CDAFD180E45492"
+					type: "xp"
+					xp: 170
+				}
+			]
+		}
+		{
+			title: "Deepforge Dwarves"
+			icon: "crownfall:deepforge_dwarf_spawn_egg"
+			x: 3.0d
+			y: 1.5d
+			description: [
+				"Aldric: \"They were proud of their craft. They'd have been proud of you, too.\""
+				"Hold off the mad deepforge dwarves."
+			]
+			dependencies: ["F8FC6AAC25AA70B9"]
+			id: "476B73A1D2BF8641"
+			tasks: [
+				{
+					id: "1F5F001AF3B031FD"
+					type: "kill"
+					entity: "crownfall:deepforge_dwarf"
+					value: 8L
+				}
+			]
+			rewards: [
+				{
+					id: "4C8D06072741A2C7"
+					type: "item"
+					item: {id: "lightmanscurrency:coin_gold", Count: 1}
+				}
+				{
+					id: "AB79EC379EB6DB5B"
+					type: "xp"
+					xp: 170
+				}
+			]
+		}
+		{
+			title: "Ignis, the Cursed Knight"
+			icon: "cataclysm:ignis_spawn_egg"
+			x: 4.5d
+			y: -1.5d
+			description: [
+				"A stand-in for the road: Cataclysm's fire-knight also guards the next door."
+				"Either he or the Forgefather will open the way."
+			]
+			dependencies: ["EFFEF77B6951C873"]
+			optional: true
+			id: "B9FF55227DAD26D0"
+			tasks: [
+				{
+					id: "53D19C4451C88E9F"
+					type: "kill"
+					entity: "cataclysm:ignis"
+					value: 1L
+				}
+			]
+			rewards: [
+				{
+					id: "8276F44C74338EFE"
+					type: "random"
+					table_id: 1511911973849219147L
+				}
+				{
+					id: "A2F3045C445BD53E"
+					type: "xp"
+					xp: 300
+				}
+			]
+		}
+		{
+			title: "The Withering"
+			icon: "minecraft:nether_star"
+			x: 4.5d
+			y: 0.0d
+			description: ["The Wither is a lesson. Many learn it only once.", "Defeat it."]
+			dependencies: ["EFFEF77B6951C873"]
+			optional: true
+			id: "CDAD7111C83593BE"
+			tasks: [
+				{
+					id: "19876149A1C56806"
+					type: "kill"
+					entity: "minecraft:wither"
+					value: 1L
+				}
+			]
+			rewards: [
+				{
+					id: "A9634CB6A480746A"
+					type: "item"
+					item: {id: "lightmanscurrency:coin_gold", Count: 1}
+					count: 2
+				}
+				{
+					id: "16FC86E66924140B"
+					type: "xp"
+					xp: 300
+				}
+			]
+		}
+		{
+			title: "Forgefather"
+			icon: "crownfall:forgefather_spawn_egg"
+			x: 4.5d
+			y: 1.5d
+			description: [
+				"\"I made it too well. That was always my problem.\""
+				"Put Brannoc Deepforge to rest."
+			]
+			dependencies: ["DD0AA3B150A12C25", "476B73A1D2BF8641"]
+			size: 1.5d
+			id: "CBAEDF879E7581A2"
+			tasks: [
+				{
+					id: "A256B744E8EC9A7E"
+					type: "kill"
+					entity: "crownfall:forgefather"
+					value: 1L
+				}
+			]
+			rewards: [
+				{
+					id: "E771175E1F4690CA"
+					type: "random"
+					table_id: 1511911973849219147L
+				}
+				{
+					id: "5F63C642C57882CF"
+					type: "xp"
+					xp: 500
+				}
+			]
+		}
+		{
+			title: "The Shard of Fire"
+			icon: "crownfall:shard_of_fire"
+			x: 6.0d
+			y: 0.0d
+			description: [
+				"A tiny unfinished ring, sized for a child, comes with it. You keep it close."
+				"The sky realms open."
+			]
+			dependencies: ["CBAEDF879E7581A2"]
+			size: 1.25d
+			id: "6D1C8104FEC46E1B"
+			tasks: [
+				{
+					id: "E637EBD39739CC90"
+					type: "item"
+					item: {id: "crownfall:shard_of_fire", Count: 1}
+					count: 1L
+				}
+				{
+					id: "B49045E32CC0E6FC"
+					type: "gamestage"
+					stage: "crownfall:gate_4"
+				}
+			]
+			rewards: [
+				{
+					id: "A225849DF5244A22"
+					type: "item"
+					item: {id: "lightmanscurrency:coin_gold", Count: 1}
+					count: 3
+				}
+				{
+					id: "DB2B97FD80D1654D"
+					type: "xp"
+					xp: 450
+				}
+			]
+		}
+	]
+}

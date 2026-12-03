@@ -1,0 +1,19 @@
+{
+  "variants": {
+    "facing=east": {
+      "model": "crownfall:block/great_bell_cracked",
+      "y": 90
+    },
+    "facing=north": {
+      "model": "crownfall:block/great_bell_cracked"
+    },
+    "facing=south": {
+      "model": "crownfall:block/great_bell_cracked",
+      "y": 180
+    },
+    "facing=west": {
+      "model": "crownfall:block/great_bell_cracked",
+      "y": 270
+    }
+  }
+}

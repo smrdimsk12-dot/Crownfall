@@ -1,0 +1,7 @@
+{
+  "parent": "minecraft:block/cube_column",
+  "textures": {
+    "end": "crownfall:block/stripped_ancientwood_log",
+    "side": "crownfall:block/stripped_ancientwood_log"
+  }
+}

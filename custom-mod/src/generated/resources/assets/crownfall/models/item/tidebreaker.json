@@ -1,0 +1,26 @@
+{
+  "base": {
+    "parent": "crownfall:item/tidebreaker_held"
+  },
+  "loader": "forge:separate_transforms",
+  "perspectives": {
+    "fixed": {
+      "parent": "minecraft:item/generated",
+      "textures": {
+        "layer0": "crownfall:item/tidebreaker"
+      }
+    },
+    "ground": {
+      "parent": "minecraft:item/generated",
+      "textures": {
+        "layer0": "crownfall:item/tidebreaker"
+      }
+    },
+    "gui": {
+      "parent": "minecraft:item/generated",
+      "textures": {
+        "layer0": "crownfall:item/tidebreaker"
+      }
+    }
+  }
+}

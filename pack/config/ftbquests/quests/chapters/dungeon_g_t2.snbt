@@ -1,0 +1,321 @@
+{
+	id: "F6DA3540D9E43B5B"
+	group: "DDE5DA8DB94DE964"
+	order_index: 30
+	filename: "dungeon_g_t2"
+	title: "Delving II: Keeps and Crypts"
+	icon: "minecraft:stone_bricks"
+	default_quest_shape: ""
+	default_hide_dependency_lines: false
+	quests: [
+		{
+			title: "Ruined Cathedral"
+			icon: "minecraft:stone_bricks"
+			x: 0.0d
+			y: 0.0d
+			description: ["A seven-hundred-knight order, silent.", "Find it, clear it, loot it."]
+			id: "E5A81ABDD17FFFAB"
+			tasks: [
+				{
+					id: "1EB67DCED8F1511A"
+					type: "structure"
+					structure: "crownfall:ruined_cathedral"
+				}
+				{
+					id: "E5E94EA20D474809"
+					type: "kill"
+					entity: "crownfall:cursed_templar"
+					value: 6L
+				}
+			]
+			rewards: [
+				{
+					id: "121D097B079723BC"
+					type: "random"
+					table_id: -6736341646643989311L
+				}
+				{
+					id: "8BA638ACCAADED88"
+					type: "xp"
+					xp: 90
+				}
+			]
+		}
+		{
+			title: "Knight Order Keeps"
+			icon: "minecraft:stone_bricks"
+			x: 1.5d
+			y: -3.0d
+			description: ["Banner-hung halls of a forgotten order.", "Find it, clear it, loot it."]
+			dependencies: ["E5A81ABDD17FFFAB"]
+			id: "24A334447D37A1E4"
+			tasks: [
+				{
+					id: "A74B4F4752EE7DBD"
+					type: "structure"
+					structure: "crownfall:knight_keep"
+				}
+				{
+					id: "FCBEB66AF6ADD912"
+					type: "kill"
+					entity: "crownfall:cursed_templar"
+					value: 4L
+				}
+			]
+			rewards: [
+				{
+					id: "8D250AF8461479C3"
+					type: "random"
+					table_id: -6736341646643989311L
+				}
+				{
+					id: "8A5644AD10522645"
+					type: "xp"
+					xp: 90
+				}
+			]
+		}
+		{
+			title: "Sunken Crypts"
+			icon: "minecraft:stone_bricks"
+			x: 1.5d
+			y: -1.5d
+			description: ["Wet stone and old promises.", "Find it, clear it, loot it."]
+			dependencies: ["E5A81ABDD17FFFAB"]
+			id: "863D3459F71B9968"
+			tasks: [
+				{
+					id: "54ECC2DE71EF9195"
+					type: "structure"
+					structure: "crownfall:drowned_throne"
+				}
+			]
+			rewards: [
+				{
+					id: "F0B4890538CEEFF2"
+					type: "random"
+					table_id: -6736341646643989311L
+				}
+				{
+					id: "C00436C189AA8FF8"
+					type: "xp"
+					xp: 90
+				}
+			]
+		}
+		{
+			title: "Mire Witch Huts"
+			icon: "minecraft:stone_bricks"
+			x: 1.5d
+			y: 0.0d
+			description: ["The hag is at home.", "Find it, clear it, loot it."]
+			dependencies: ["E5A81ABDD17FFFAB"]
+			id: "2CCFD08E7A5F3130"
+			tasks: [
+				{
+					id: "541F53A7A2B17288"
+					type: "structure"
+					structure: "crownfall:mire_witch_hut"
+				}
+				{
+					id: "6514A29944C6CD8D"
+					type: "kill"
+					entity: "crownfall:mire_hag"
+					value: 1L
+				}
+			]
+			rewards: [
+				{
+					id: "8308D109E7F86160"
+					type: "random"
+					table_id: -6736341646643989311L
+				}
+				{
+					id: "29EA7AD32AAA088A"
+					type: "xp"
+					xp: 90
+				}
+			]
+		}
+		{
+			title: "Strongholds"
+			icon: "minecraft:stone_bricks"
+			x: 1.5d
+			y: 1.5d
+			description: ["Where the portal waits.", "Find it, clear it, loot it."]
+			dependencies: ["E5A81ABDD17FFFAB"]
+			id: "42B6BF76F47780F2"
+			tasks: [
+				{
+					id: "14C10F4887603CA6"
+					type: "structure"
+					structure: "betterstrongholds:stronghold"
+				}
+			]
+			rewards: [
+				{
+					id: "E8D134A910A73C31"
+					type: "random"
+					table_id: -6736341646643989311L
+				}
+				{
+					id: "80BFDF65892B6B15"
+					type: "xp"
+					xp: 90
+				}
+			]
+		}
+		{
+			title: "Desert Temples"
+			icon: "minecraft:stone_bricks"
+			x: 1.5d
+			y: 3.0d
+			description: ["Pressure plates, patient sand.", "Find it, clear it, loot it."]
+			dependencies: ["E5A81ABDD17FFFAB"]
+			id: "85715771AFF16B6F"
+			tasks: [
+				{
+					id: "79C83C1C2CAA55AD"
+					type: "structure"
+					structure: "betterdeserttemples:desert_temple"
+				}
+			]
+			rewards: [
+				{
+					id: "49655FF19B92D701"
+					type: "random"
+					table_id: -6736341646643989311L
+				}
+				{
+					id: "9D6C5D1B1E2B22AA"
+					type: "xp"
+					xp: 90
+				}
+			]
+		}
+		{
+			title: "Jungle Temples"
+			icon: "minecraft:stone_bricks"
+			x: 3.0d
+			y: -2.25d
+			description: ["Roots and riddles.", "Find it, clear it, loot it."]
+			dependencies: ["E5A81ABDD17FFFAB"]
+			id: "5D83BE27FF2E5AD7"
+			tasks: [
+				{
+					id: "3F463274421B44EB"
+					type: "structure"
+					structure: "betterjungletemples:jungle_temple"
+				}
+			]
+			rewards: [
+				{
+					id: "929DA79655F3AC2D"
+					type: "random"
+					table_id: -6736341646643989311L
+				}
+				{
+					id: "EC911B5774105524"
+					type: "xp"
+					xp: 90
+				}
+			]
+		}
+		{
+			title: "Witch Huts"
+			icon: "minecraft:stone_bricks"
+			x: 3.0d
+			y: -0.75d
+			description: ["Cauldrons and bad reviews.", "Find it, clear it, loot it."]
+			dependencies: ["E5A81ABDD17FFFAB"]
+			id: "FA02C0811449F3F2"
+			tasks: [
+				{
+					id: "705E65FC90D93C89"
+					type: "structure"
+					structure: "minecraft:swamp_hut"
+				}
+				{
+					id: "EA5FA2C98DC7C37C"
+					type: "kill"
+					entity: "minecraft:witch"
+					value: 1L
+				}
+			]
+			rewards: [
+				{
+					id: "D820CA8DD4C7ECAC"
+					type: "random"
+					table_id: -6736341646643989311L
+				}
+				{
+					id: "9BAE59B1B87B7786"
+					type: "xp"
+					xp: 90
+				}
+			]
+		}
+		{
+			title: "Igloo Cellars"
+			icon: "minecraft:stone_bricks"
+			x: 3.0d
+			y: 0.75d
+			description: ["Warm inside, if you ignore the lab.", "Find it, clear it, loot it."]
+			dependencies: ["E5A81ABDD17FFFAB"]
+			id: "EB569E245CA3737F"
+			tasks: [
+				{
+					id: "B369269F4B4CB829"
+					type: "structure"
+					structure: "minecraft:igloo"
+				}
+			]
+			rewards: [
+				{
+					id: "8B66711966AB0369"
+					type: "random"
+					table_id: -6736341646643989311L
+				}
+				{
+					id: "785C27BEDE0CB18A"
+					type: "xp"
+					xp: 90
+				}
+			]
+		}
+		{
+			title: "Pillager Outposts"
+			icon: "minecraft:stone_bricks"
+			x: 3.0d
+			y: 2.25d
+			description: ["Crossbows, cages and captains.", "Find it, clear it, loot it."]
+			dependencies: ["E5A81ABDD17FFFAB"]
+			id: "C5C4593257AC2C99"
+			tasks: [
+				{
+					id: "A77E5A21CB98FA67"
+					type: "structure"
+					structure: "minecraft:pillager_outpost"
+				}
+				{
+					id: "57066F78EF606892"
+					type: "kill"
+					entity: "minecraft:pillager"
+					value: 8L
+				}
+			]
+			rewards: [
+				{
+					id: "FB33496A07937D4C"
+					type: "random"
+					table_id: -6736341646643989311L
+				}
+				{
+					id: "77488621D6554FCE"
+					type: "xp"
+					xp: 90
+				}
+			]
+		}
+	]
+}

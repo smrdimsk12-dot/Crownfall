@@ -1,0 +1,13 @@
+name = "Medieval Paintings"
+filename = "Medieval_Paintings-1.19.3-2.0.zip"
+side = "client"
+
+[download]
+hash-format = "sha1"
+hash = "5f37237ddf974e6bb917015390236c9ce1dd538e"
+mode = "metadata:curseforge"
+
+[update]
+[update.curseforge]
+file-id = 4057808
+project-id = 592086

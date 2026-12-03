@@ -1,0 +1,40 @@
+{
+  "parent": "crownfall:root",
+  "criteria": {
+    "killed_siege_warlord": {
+      "conditions": {
+        "entity": [
+          {
+            "condition": "minecraft:entity_properties",
+            "entity": "this",
+            "predicate": {
+              "type": "crownfall:siege_warlord"
+            }
+          }
+        ]
+      },
+      "trigger": "minecraft:player_killed_entity"
+    }
+  },
+  "display": {
+    "announce_to_chat": true,
+    "description": {
+      "translate": "advancements.crownfall.siege_warlord.description"
+    },
+    "frame": "challenge",
+    "hidden": false,
+    "icon": {
+      "item": "crownfall:banner_of_the_realm_item"
+    },
+    "show_toast": true,
+    "title": {
+      "translate": "advancements.crownfall.siege_warlord.title"
+    }
+  },
+  "requirements": [
+    [
+      "killed_siege_warlord"
+    ]
+  ],
+  "sends_telemetry_event": true
+}

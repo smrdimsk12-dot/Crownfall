@@ -1,0 +1,23 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "key": {
+    "A": {
+      "item": "crownfall:ancientwood_planks"
+    },
+    "E": {
+      "item": "minecraft:emerald"
+    },
+    "L": {
+      "item": "minecraft:leather"
+    }
+  },
+  "pattern": [
+    "LAL",
+    "LEL"
+  ],
+  "result": {
+    "item": "crownfall:rangers_quiver_belt"
+  },
+  "show_notification": true
+}

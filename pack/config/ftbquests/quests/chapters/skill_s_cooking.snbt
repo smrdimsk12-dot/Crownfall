@@ -1,0 +1,219 @@
+{
+	id: "7968A699BA8758E0"
+	group: "CBD4F5A1379DA4D1"
+	order_index: 37
+	filename: "skill_s_cooking"
+	title: "Cooking and the Hearth"
+	icon: "farmersdelight:cooking_pot"
+	default_quest_shape: ""
+	default_hide_dependency_lines: false
+	quests: [
+		{
+			title: "The Cooking Pot"
+			icon: "farmersdelight:cooking_pot"
+			x: 0.0d
+			y: 0.0d
+			description: ["A warm meal is half a victory.", "Place a cooking pot."]
+			id: "3B47DAB87F5E6649"
+			tasks: [
+				{
+					id: "A551E3B35ADB4CDF"
+					type: "item"
+					item: {id: "farmersdelight:cooking_pot", Count: 1}
+					count: 1L
+				}
+			]
+			rewards: [
+				{
+					id: "2FB18AE017D51773"
+					type: "item"
+					item: {id: "lightmanscurrency:coin_copper", Count: 1}
+					count: 4
+				}
+				{
+					id: "36963D21829403E5"
+					type: "xp"
+					xp: 30
+				}
+			]
+		}
+		{
+			title: "Hearty Stew"
+			icon: "farmersdelight:cooking_pot"
+			x: 1.5d
+			y: 0.0d
+			description: ["Aldric: \"Soup first, heroics second.\"", "Make a stew or soup."]
+			dependencies: ["3B47DAB87F5E6649"]
+			id: "797A154EE05A497C"
+			tasks: [
+				{
+					id: "B2AA5744D74533B0"
+					type: "item"
+					item: {id: "minecraft:mushroom_stew", Count: 1}
+					count: 1L
+				}
+			]
+			rewards: [
+				{
+					id: "F548B3DDEA11F5A3"
+					type: "item"
+					item: {id: "lightmanscurrency:coin_copper", Count: 1}
+					count: 4
+				}
+				{
+					id: "C21B7F4624361F38"
+					type: "xp"
+					xp: 30
+				}
+			]
+		}
+		{
+			title: "A Balanced Diet"
+			icon: "farmersdelight:cooking_pot"
+			x: 3.0d
+			y: 0.0d
+			description: ["Variety is the spice of survival.", "Eat everything edible."]
+			dependencies: ["797A154EE05A497C"]
+			id: "EB1C06EF470F6888"
+			tasks: [
+				{
+					id: "9B866EB6851B92B1"
+					type: "advancement"
+					advancement: "minecraft:husbandry/balanced_diet"
+					criterion: ""
+				}
+			]
+			rewards: [
+				{
+					id: "5DF246796B72B32E"
+					type: "random"
+					table_id: 3665097527018081091L
+				}
+				{
+					id: "BA1557F28A2DF8DA"
+					type: "xp"
+					xp: 90
+				}
+			]
+		}
+		{
+			title: "Bread and Bakery"
+			icon: "farmersdelight:cooking_pot"
+			x: 4.5d
+			y: 0.0d
+			description: ["Loaves, pastries, a little pride.", "Bake a cake."]
+			dependencies: ["EB1C06EF470F6888"]
+			id: "AA38E997559790F5"
+			tasks: [
+				{
+					id: "A365710D37A41EF4"
+					type: "item"
+					item: {id: "minecraft:cake", Count: 1}
+					count: 1L
+				}
+			]
+			rewards: [
+				{
+					id: "8E318081F1F75842"
+					type: "item"
+					item: {id: "lightmanscurrency:coin_copper", Count: 1}
+					count: 6
+				}
+				{
+					id: "DC0E1195EEDCA9E2"
+					type: "xp"
+					xp: 50
+				}
+			]
+		}
+		{
+			title: "A Feast Fit for Squires"
+			icon: "farmersdelight:cooking_pot"
+			x: 6.0d
+			y: 0.0d
+			description: ["A table set, a story told.", "Cook a feast."]
+			dependencies: ["AA38E997559790F5"]
+			id: "53492A3D620928DB"
+			tasks: [
+				{
+					id: "A75C7A72D65EA5DD"
+					type: "item"
+					item: {id: "farmersdelight:roast_chicken", Count: 1}
+					count: 1L
+				}
+			]
+			rewards: [
+				{
+					id: "AF3A14ACD9FB56F2"
+					type: "item"
+					item: {id: "lightmanscurrency:coin_iron", Count: 1}
+					count: 8
+				}
+				{
+					id: "1DC42AED65697284"
+					type: "xp"
+					xp: 70
+				}
+			]
+		}
+		{
+			title: "Brewer's Cheer"
+			icon: "farmersdelight:cooking_pot"
+			x: 7.5d
+			y: 0.0d
+			description: ["Ale and mead for the weary.", "Brew your first potion of anything."]
+			dependencies: ["53492A3D620928DB"]
+			id: "83769C323ABE9177"
+			tasks: [
+				{
+					id: "FD37D203C332E0C9"
+					type: "advancement"
+					advancement: "minecraft:nether/brew_potion"
+					criterion: ""
+				}
+			]
+			rewards: [
+				{
+					id: "B4A162938A04FBE5"
+					type: "random"
+					table_id: -6736341646643989311L
+				}
+				{
+					id: "FE67C92F833ABC42"
+					type: "xp"
+					xp: 70
+				}
+			]
+		}
+		{
+			title: "The Cook's Collection"
+			icon: "farmersdelight:cooking_pot"
+			x: 9.0d
+			y: 0.0d
+			description: ["Every dish a memory.", "Craft a bowl of rabbit stew."]
+			dependencies: ["83769C323ABE9177"]
+			id: "1D7F29CEB3E8AD35"
+			tasks: [
+				{
+					id: "5AF3D3CFDBC76C3A"
+					type: "item"
+					item: {id: "minecraft:rabbit_stew", Count: 1}
+					count: 1L
+				}
+			]
+			rewards: [
+				{
+					id: "85DD259E875A79B3"
+					type: "item"
+					item: {id: "lightmanscurrency:coin_iron", Count: 1}
+					count: 8
+				}
+				{
+					id: "6BCD61C750DB0731"
+					type: "xp"
+					xp: 70
+				}
+			]
+		}
+	]
+}

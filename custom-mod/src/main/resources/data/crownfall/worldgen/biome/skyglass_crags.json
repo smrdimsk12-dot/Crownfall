@@ -1,0 +1,40 @@
+{
+  "carvers": {},
+  "downfall": 0.3,
+  "effects": {
+    "sky_color": 9486576,
+    "fog_color": 13691135,
+    "water_color": 4174048,
+    "water_fog_color": 1800858
+  },
+  "features": [
+    [],
+    [],
+    [],
+    [],
+    [],
+    [],
+    [
+      "crownfall:ore_skyglass",
+      "crownfall:ore_sky_gold",
+      "crownfall:ore_sky_iron"
+    ],
+    [],
+    [],
+    [],
+    []
+  ],
+  "has_precipitation": false,
+  "spawn_costs": {},
+  "spawners": {
+    "ambient": [],
+    "axolotls": [],
+    "creature": [],
+    "misc": [],
+    "monster": [],
+    "underground_water_creature": [],
+    "water_ambient": [],
+    "water_creature": []
+  },
+  "temperature": 0.6
+}

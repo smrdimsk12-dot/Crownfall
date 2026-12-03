@@ -1,0 +1,21 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "key": {
+    "C": {
+      "item": "crownfall:crypt_light"
+    },
+    "I": {
+      "item": "crownfall:abyssal_ingot"
+    }
+  },
+  "pattern": [
+    " C ",
+    "I I",
+    " I "
+  ],
+  "result": {
+    "item": "crownfall:abyssal_signet"
+  },
+  "show_notification": true
+}

@@ -1,0 +1,252 @@
+{
+	id: "A4A9CD7245CADFB7"
+	group: "CBD4F5A1379DA4D1"
+	order_index: 38
+	filename: "skill_s_smithing"
+	title: "Smithing and the Forge"
+	icon: "minecraft:anvil"
+	default_quest_shape: ""
+	default_hide_dependency_lines: false
+	quests: [
+		{
+			title: "The Forge"
+			icon: "minecraft:anvil"
+			x: 0.0d
+			y: 0.0d
+			description: ["Hammers sing better than swords.", "Smelt iron."]
+			id: "81E66F1451696EC2"
+			tasks: [
+				{
+					id: "47DDAEB793D717DD"
+					type: "advancement"
+					advancement: "minecraft:story/smelt_iron"
+					criterion: ""
+				}
+			]
+			rewards: [
+				{
+					id: "4726248448115235"
+					type: "item"
+					item: {id: "lightmanscurrency:coin_copper", Count: 1}
+					count: 4
+				}
+				{
+					id: "E8A95757D0CFA23F"
+					type: "xp"
+					xp: 30
+				}
+			]
+		}
+		{
+			title: "Iron Tools"
+			icon: "minecraft:anvil"
+			x: 1.5d
+			y: 0.0d
+			description: ["Aldric: \"A good tool will save a bad day.\"", "Craft iron tools."]
+			dependencies: ["81E66F1451696EC2"]
+			id: "43665966B423C09D"
+			tasks: [
+				{
+					id: "83D83E52B6B00C62"
+					type: "advancement"
+					advancement: "minecraft:story/iron_tools"
+					criterion: ""
+				}
+			]
+			rewards: [
+				{
+					id: "CAC4B42FAEBFEF99"
+					type: "item"
+					item: {id: "lightmanscurrency:coin_copper", Count: 1}
+					count: 6
+				}
+				{
+					id: "A3AFAFAF4E728CC8"
+					type: "xp"
+					xp: 50
+				}
+			]
+		}
+		{
+			title: "Squire's Steel"
+			icon: "minecraft:anvil"
+			x: 3.0d
+			y: 0.0d
+			description: ["Steel is iron that listened.", "Craft Squire's Steel armor."]
+			dependencies: ["43665966B423C09D"]
+			id: "2DD0F0D6C17727AB"
+			tasks: [
+				{
+					id: "32C20496F93B30B4"
+					type: "advancement"
+					advancement: "minecraft:story/obtain_armor"
+					criterion: ""
+				}
+			]
+			rewards: [
+				{
+					id: "78F12BC0FB5C430B"
+					type: "random"
+					table_id: -1695656693669658701L
+				}
+				{
+					id: "3E61BF9515AB9D90"
+					type: "xp"
+					xp: 50
+				}
+			]
+		}
+		{
+			title: "Enchanting"
+			icon: "minecraft:anvil"
+			x: 4.5d
+			y: 0.0d
+			description: ["Words in a book that make the blade hum.", "Enchant an item."]
+			dependencies: ["2DD0F0D6C17727AB"]
+			id: "764578AEC5D96742"
+			tasks: [
+				{
+					id: "EF03C3C5225C2645"
+					type: "advancement"
+					advancement: "minecraft:story/enchant_item"
+					criterion: ""
+				}
+			]
+			rewards: [
+				{
+					id: "ECA10D99DF4126A4"
+					type: "item"
+					item: {id: "lightmanscurrency:coin_iron", Count: 1}
+					count: 8
+				}
+				{
+					id: "C4E7AF6E749CC65D"
+					type: "xp"
+					xp: 70
+				}
+			]
+		}
+		{
+			title: "Diamond Hands"
+			icon: "minecraft:anvil"
+			x: 6.0d
+			y: 0.0d
+			description: ["Sparkle and sharpness.", "Mine a diamond."]
+			dependencies: ["764578AEC5D96742"]
+			id: "901860ED3F7525A8"
+			tasks: [
+				{
+					id: "9A0D3BC38371CF20"
+					type: "advancement"
+					advancement: "minecraft:story/mine_diamond"
+					criterion: ""
+				}
+			]
+			rewards: [
+				{
+					id: "AE5ACC3AA19D8D08"
+					type: "item"
+					item: {id: "lightmanscurrency:coin_iron", Count: 1}
+					count: 10
+				}
+				{
+					id: "FCBD4AD696229AA5"
+					type: "xp"
+					xp: 90
+				}
+			]
+		}
+		{
+			title: "Cover Me with Diamonds"
+			icon: "minecraft:anvil"
+			x: 7.5d
+			y: 0.0d
+			description: ["A full set, shined.", "Wear a full diamond set."]
+			dependencies: ["901860ED3F7525A8"]
+			id: "E2A1469BB18DACC4"
+			tasks: [
+				{
+					id: "A969A2B432F90667"
+					type: "advancement"
+					advancement: "minecraft:story/shiny_gear"
+					criterion: ""
+				}
+			]
+			rewards: [
+				{
+					id: "850DF08022CB40F0"
+					type: "random"
+					table_id: 3665097527018081091L
+				}
+				{
+					id: "D8AC8FF807255215"
+					type: "xp"
+					xp: 90
+				}
+			]
+		}
+		{
+			title: "Ember Forging"
+			icon: "minecraft:anvil"
+			x: 9.0d
+			y: 0.0d
+			description: ["The dwarves' craft, borrowed.", "Craft an emberforged ingot."]
+			dependencies: ["E2A1469BB18DACC4"]
+			id: "F036F788C58B0BA9"
+			tasks: [
+				{
+					id: "A02CD63545171AB5"
+					type: "item"
+					item: {id: "crownfall:emberforged_ingot", Count: 1}
+					count: 1L
+				}
+			]
+			rewards: [
+				{
+					id: "BEF486AACA0A8895"
+					type: "item"
+					item: {id: "lightmanscurrency:coin_iron", Count: 1}
+					count: 12
+				}
+				{
+					id: "CE58CE235713C270"
+					type: "xp"
+					xp: 110
+				}
+			]
+		}
+		{
+			title: "Netherite Ascendant"
+			icon: "minecraft:anvil"
+			x: 10.5d
+			y: 0.0d
+			description: [
+				"It was always going to end in netherite."
+				"Obtain a netherite ingot (Tier V)."
+			]
+			dependencies: ["F036F788C58B0BA9"]
+			id: "4B47BDDB7997A75D"
+			tasks: [
+				{
+					id: "C7C673F2C6A816CA"
+					type: "item"
+					item: {id: "minecraft:netherite_ingot", Count: 1}
+					count: 1L
+				}
+			]
+			rewards: [
+				{
+					id: "E24ADA7EA87BE472"
+					type: "item"
+					item: {id: "lightmanscurrency:coin_iron", Count: 1}
+					count: 14
+				}
+				{
+					id: "3C78D45F197EC174"
+					type: "xp"
+					xp: 130
+				}
+			]
+		}
+	]
+}

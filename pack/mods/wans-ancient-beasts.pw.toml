@@ -1,0 +1,13 @@
+name = "Wan's Ancient Beasts"
+filename = "wan_ancient_beasts-forge_1.20.1_1.4.3.jar"
+side = "both"
+
+[download]
+hash-format = "sha1"
+hash = "5523329cc6fae959920bb012fbb4695922eb9f1a"
+mode = "metadata:curseforge"
+
+[update]
+[update.curseforge]
+file-id = 8761414
+project-id = 1108604

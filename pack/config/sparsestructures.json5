@@ -1,0 +1,54 @@
+// ### THE MOD REQUIRES A RESTART OF THE GAME TO APPLY CHANGES ###
+{
+  // this is the main spread factor (default is 2)
+  //
+  // tips: a spread factor can be a decimal number (such as 1.5)
+  //       a spread factor of 1 means all structure's placements are not modified (useful if you want to use only custom spread factors)
+  //       a spread factor above 1 means all structures are rarer
+  //       a spread factor below 1 means all structures are more common
+  //       a spread factor of 0 disables all structures entirely
+  "spreadFactor": 1.8,
+
+  // Some structure mods/datapacks do not specify a custom salt or use the same salt for all their structures, which might cause structure overlap.
+  // Enabling this is supposed to reduce this phenomenon, as all structure sets will have their own salt, hashed from their id.
+  // If unsure, leave this enabled.
+  "idBasedSalt": true,
+
+  // this is a list of custom spread factors
+  "customSpreadFactors": [
+    // example of the mansion being doubled in rarity (the mod's default)
+    {
+      "structure": "minecraft:mansion",
+      "factor": 2
+    },
+    // Crownfall structure tiers (docs/research/worldgen-decision.md section 6):
+    // mega-dungeons and end-game boss arenas are spread further apart so the
+    // first ~1,000 blocks mostly hold small ruins and villages.
+    { "structure": "dungeons_arise:major_structures", "factor": 2.6 },
+    { "structure": "cataclysm:acropolis", "factor": 3.0 },
+    { "structure": "cataclysm:ancient_factory", "factor": 3.0 },
+    { "structure": "cataclysm:cursed_pyramid", "factor": 3.0 },
+    { "structure": "cataclysm:frosted_prison", "factor": 3.0 },
+    { "structure": "cataclysm:sunken_city", "factor": 3.0 },
+    { "structure": "cataclysm:ruined_citadel", "factor": 3.0 },
+    { "structure": "cataclysm:burning_arena", "factor": 2.4 },
+    { "structure": "cataclysm:soul_black_smith", "factor": 2.4 },
+    { "structure": "mowziesmobs:frostmaw_spawns", "factor": 2.2 },
+    { "structure": "mowziesmobs:wrought_chambers", "factor": 2.2 },
+    // add the structures you want to modify in the format:
+    // (don't forget to remove "//", and use dots for decimal numbers)
+    //
+    // {
+    //     "structure": "namespace:structure_name",
+    //     "factor": number
+    // },
+    //
+    // where "structure" is a structure_set or the name of a structure
+    // /!\ if you put the name of a structure, all structures in its set will be modified
+    // (example: "minecraft:village_plains" will modify all structures in the "villages" set)
+    // see https://minecraft.wiki/w/Tutorials/Custom_structures#Structure_Set for more info
+    //
+    // tip: you can dump all structure sets in a file by running the custom command /dumpstructuresets
+    // tip: the same spread factors rules apply here (set to 0 to disable said structure)
+  ]
+}

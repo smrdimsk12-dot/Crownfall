@@ -1,0 +1,15 @@
+{
+  "values": [
+    "crownfall:bronze_block",
+    "crownfall:tarnished_bronze_block",
+    "crownfall:verdant_portal_frame",
+    "crownfall:emberforge_portal_frame",
+    "crownfall:sunken_portal_frame",
+    "crownfall:necropolis_portal_frame",
+    "crownfall:shattered_sky_portal_frame",
+    "crownfall:throne_gate_frame",
+    "crownfall:raw_ember_ore_block",
+    "crownfall:raw_abyssal_iron_block",
+    "crownfall:skyglass_block"
+  ]
+}

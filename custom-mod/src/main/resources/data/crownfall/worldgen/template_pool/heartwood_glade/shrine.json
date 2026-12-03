@@ -1,0 +1,15 @@
+{
+  "name": "crownfall:heartwood_glade/shrine",
+  "fallback": "minecraft:empty",
+  "elements": [
+    {
+      "weight": 1,
+      "element": {
+        "element_type": "crownfall:marker_pool_element",
+        "location": "crownfall:heartwood_glade/shrine",
+        "processors": "crownfall:heartwood_glade",
+        "projection": "rigid"
+      }
+    }
+  ]
+}

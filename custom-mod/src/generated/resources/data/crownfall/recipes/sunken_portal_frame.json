@@ -1,0 +1,22 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "key": {
+    "C": {
+      "item": "crownfall:sea_glass"
+    },
+    "R": {
+      "item": "crownfall:coral_stone_bricks"
+    }
+  },
+  "pattern": [
+    "RRR",
+    "RCR",
+    "RRR"
+  ],
+  "result": {
+    "count": 2,
+    "item": "crownfall:sunken_portal_frame"
+  },
+  "show_notification": true
+}

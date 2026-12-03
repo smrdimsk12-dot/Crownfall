@@ -1,0 +1,15 @@
+{
+  "name": "crownfall:witch_lair/start",
+  "fallback": "minecraft:empty",
+  "elements": [
+    {
+      "weight": 1,
+      "element": {
+        "element_type": "crownfall:marker_pool_element",
+        "location": "crownfall:witch_lair/bog_causeway",
+        "processors": "crownfall:witch_lair",
+        "projection": "rigid"
+      }
+    }
+  ]
+}

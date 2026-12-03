@@ -46,7 +46,7 @@ Rule of thumb: **a T1 thing never uses T5 gold or T7 purple.** If a bandit has a
 
 ### 3.2 Colour ramps (shades of one colour)
 
-Each material is painted with a **ramp of 5 shades**: darkest shadow → shadow → base → light → highlight. Use these ramps for the first three assets; new ramps get added here.
+Each material is painted with a **ramp of 5 shades**: darkest shadow → shadow → base → light → highlight. New ramps get added here as new specs need them (deer: spec 6; copper, wood and flame: spec 7; Knightsteel, heraldic blue and cursed tarnish: spec 8; goblin: spec 9; holy stone: spec 14; moth: spec 16; Verdant Reach: specs 17–18; Pack 4: specs 20–31; Pack 5: specs 36–49; Pack 6: specs 50–64; Pack 7: specs 65–79; Pack 8: specs 80–92; Pack 9 (final): specs 93–96).
 
 | Ramp | 1 darkest | 2 shadow | 3 base | 4 light | 5 highlight |
 |---|---|---|---|---|---|
@@ -64,6 +64,94 @@ Each material is painted with a **ramp of 5 shades**: darkest shadow → shadow 
 | Skin B | `#5E3A22` | `#83532F` | `#A8703F` | `#C48D58` | `#DCAA78` |
 | Skin C | `#3A2318` | `#553324` | `#704632` | `#8C5E44` | `#A87A5C` |
 | Hair grey (Bandit Lord) | `#4F4B47` | `#6E6964` | `#8F8A84` | `#B0ABA5` | `#CFCAC4` |
+| Deer coat | `#4A2E1C` | `#6E4529` | `#9A6338` | `#B98250` | `#D4A46E` |
+| Deer cream | `#8C7656` | `#B39C76` | `#D8C49C` | `#E8D8B4` | `#F4EAD0` |
+| Antler | `#5C4A36` | `#7E6A50` | `#A08C6C` | `#C2AE8C` | `#DCCCAC` |
+| Copper | `#4A2418` | `#7A3E24` | `#A85A34` | `#CC7E4E` | `#E8A878` |
+| Verdigris (old copper green) | `#1E3B36` | `#2F5A50` | `#46806F` | `#66A38E` | `#8EC4AE` |
+| Carved wood (pale) | `#5C4128` | `#7E5B39` | `#A3794D` | `#C49A68` | `#DDBB8C` |
+| Candle flame | `#8A4A14` | `#C46E1E` | `#E89A30` | `#F7C45A` | `#FDE6A0` |
+| Knightsteel (T2) | `#4C525C` | `#7A818C` | `#A3AAB5` | `#C9CED6` | `#EEF1F5` |
+| Heraldic blue (T2) | `#142A52` | `#1F3F7A` | `#2F5DA8` | `#4A7CC4` | `#7AA3DA` |
+| Cursed tarnish | `#1B1D1A` | `#2A2E28` | `#3E443A` | `#58604F` | `#757E69` |
+| Goblin skin | `#2F3A1E` | `#48572B` | `#66783A` | `#86984F` | `#A8B86C` |
+| Goblin cloth (mustard) | `#4A3A14` | `#6E5620` | `#94762E` | `#B8963E` | `#D4B45A` |
+| Moth dust (meadow) | `#5C4E3A` | `#7E6C50` | `#A38E6A` | `#C4AE88` | `#E0CCA8` |
+| Moth dust (reach) | `#2E4440` | `#3F5E58` | `#587C74` | `#7A9E94` | `#A2C2B8` |
+| Moth glow (meadow) | `#C49A3C` | `#DDB452` | `#F0CC6C` | `#FAE096` | `#FFF2C8` |
+| Glowcap (Reach glowmoth glow; also normal paint for Verdant Reach mobs) | `#2E5C5A` | `#3F8A84` | `#5CB8AA` | `#86D8C8` | `#B6F0E2` |
+| Ancientwood bark | `#3A2A1C` | `#55402A` | `#725838` | `#91744C` | `#B09468` |
+| Vine green | `#1F3A1A` | `#2E5426` | `#437035` | `#5E8E48` | `#82AE62` |
+| Thorn red | `#4A2018` | `#6B3022` | `#8C4430` | `#AD5E44` | `#C87E62` |
+| Blossom | `#9A5A6E` | `#C07A8E` | `#E0A2B2` | `#F0C6D0` | `#FAE6EA` |
+| Elf skin (green-gold) | `#5A5A30` | `#7E7E45` | `#A3A262` | `#C2C084` | `#DCDAA8` |
+| Moss | `#2A3C1A` | `#3E5626` | `#557336` | `#70904A` | `#8EAE62` |
+| Willow leaf | `#3C4A22` | `#566A30` | `#728A40` | `#92A858` | `#B4C47A` |
+| Holy stone (white calcite) | `#8E8A80` | `#B3AEA3` | `#D2CDC1` | `#E6E2D8` | `#F4F1EA` |
+| Twilight silver (T3) | `#6E7C84` | `#95A3AA` | `#B8C6CC` | `#D8E3E8` | `#F0F6F8` |
+| Autumn leaf | `#6B2A14` | `#94401C` | `#B85E26` | `#D88236` | `#EEAA52` |
+| Troll skin | `#2C3A34` | `#3E5248` | `#566E60` | `#728C7A` | `#94AA98` |
+| Swamp mud | `#2A2418` | `#3E3422` | `#54482E` | `#6E5E3E` | `#8A7852` |
+| Hex green | `#3A4214` | `#5A661C` | `#7E8C26` | `#A6B43A` | `#CCD866` |
+| Spirit coat (silver) | `#5E626A` | `#80858C` | `#A4A9AF` | `#C8CCD0` | `#E8EBEE` |
+| Spirit glow | `#7C9AA8` | `#9CBAC6` | `#BCD6E0` | `#DAEEF4` | `#F2FAFC` |
+| Otter fur | `#2E1E14` | `#4A3020` | `#6A4630` | `#8C6444` | `#B08A62` |
+| Otter cream | `#8A7458` | `#AE9878` | `#CCB896` | `#E2D2B4` | `#F2E8D4` |
+| Tide blue | `#14384A` | `#1E5470` | `#2E7896` | `#4E9CB8` | `#86C4D8` |
+| Deep stone | `#2A2830` | `#3E3B46` | `#57535F` | `#74707C` | `#96929C` |
+| Sky pale | `#5C7A9A` | `#7E9CBC` | `#A4C0DA` | `#C8DCEE` | `#E8F2FA` |
+| End violet | `#2A1838` | `#44285A` | `#643C80` | `#8A5AA6` | `#B286CC` |
+| Elven marble | `#7A867C` | `#A0AC9E` | `#C4CEBE` | `#DEE5D6` | `#F0F4EA` |
+| Heartwood (the wood inside ancientwood) | `#5A3E1E` | `#7E5A2C` | `#A27A3E` | `#C29A56` | `#DCBC78` |
+| Dawn sky (top to horizon) | `#2E3466` | `#5A4E86` | `#A0688A` | `#E89A78` | `#FAD49A` |
+| Distant blue (far hills, haze) | `#4A5A7E` | `#62749A` | `#8094B4` | `#A2B4CE` | `#C8D4E4` |
+| Frame wood (UI, dark walnut) | `#2A1A10` | `#44301E` | `#5E442C` | `#7A5C3C` | `#987852` |
+| Parchment (UI) | `#7A6440` | `#A88E62` | `#D2BC8E` | `#E8D8B0` | `#F6EDD2` |
+| Deep iron = Abyssal iron (T6) | `#14161E` | `#1E222C` | `#2A2E3A` | `#3E4454` | `#586072` |
+| Crypt teal (T6, glow) | `#14504A` | `#1E7A6E` | `#2EA894` | `#3FE0C5` | `#9AF2E2` |
+| Royal purple (T7) | `#2A1440` | `#40205E` | `#5A2E8A` | `#7A4AAE` | `#A07ACC` |
+| Crown gold (T7) | `#7A5A14` | `#A8801E` | `#D2A632` | `#F2C94C` | `#FAE49A` |
+| White-gold (T8) | `#A8987A` | `#C8B894` | `#E2D4B2` | `#F5EBD0` | `#FCF8EC` |
+| Hollow steel (black-violet) | `#16141C` | `#24202E` | `#363044` | `#4C445E` | `#6A6080` |
+| Emperor purple (faded) | `#2A1630` | `#40224A` | `#583266` | `#744686` | `#9464A6` |
+| Dull gold | `#5A4A22` | `#7A6630` | `#9A8442` | `#B8A05A` | `#D2BC7C` |
+| Dwarven bronze | `#4A2E14` | `#6E4620` | `#96642E` | `#BC8840` | `#DCB064` |
+| Basalt | `#1E1C1E` | `#2E2B2E` | `#403C40` | `#565156` | `#6E686C` |
+| Ember (glow and lava) | `#7A2A08` | `#B4440E` | `#E8661A` | `#FF7A1A` | `#FFC070` |
+| Dwarf skin (Brannoc) | `#6A4430` | `#8E5E42` | `#B47E5A` | `#D29E78` | `#E8C09C` |
+| Salamander belly | `#8A4A22` | `#B46A34` | `#D88C4C` | `#ECAE70` | `#F8D29C` |
+| Slag glass | `#14121A` | `#22202C` | `#34303E` | `#4C4658` | `#7A6E86` |
+| Emberforged steel (T4) | `#1A1918` | `#2A2827` | `#3C3A3A` | `#575352` | `#78726E` |
+| Drowned skin | `#4E6670` | `#6A8490` | `#8AA2AC` | `#AAC0C8` | `#CCDCE2` |
+| Admiral navy (faded) | `#141E36` | `#1E2C4E` | `#2C3E68` | `#42588A` | `#647CAA` |
+| Coral | `#7A2E34` | `#A8444A` | `#D06660` | `#EC8E7C` | `#F8BCA6` |
+| Sea-glass (glow) | `#2E7A78` | `#44A4A0` | `#66C8C0` | `#94E2DA` | `#CAF4EE` |
+| Barnacle | `#5E5A52` | `#7E7A70` | `#A09A8E` | `#BEB8AC` | `#DCD6CA` |
+| Oilskin (faded) | `#5A4A1E` | `#7E6A2C` | `#A48C3E` | `#C4AC58` | `#DCC87E` |
+| Sea blue (Port Halcyon) | `#123A4E` | `#1C5670` | `#287694` | `#3E98B4` | `#6CBCD0` |
+| Drowned marble | `#6A8288` | `#8CA4AA` | `#B0C6CA` | `#D0E0E2` | `#EAF4F4` |
+| Sunforged gold (T5) | `#7A5414` | `#AE7E22` | `#D4A436` | `#E9B949` | `#F6DE8C` |
+| Skyglass (T5) | `#2E7E9A` | `#48A6C2` | `#64C2DC` | `#7FD8F2` | `#C2F0FC` |
+| Goat fleece | `#7C7A74` | `#A6A39A` | `#C9C6BC` | `#E2DFD6` | `#F6F4EE` |
+| Goat horn | `#3E3428` | `#5E5040` | `#7E6E58` | `#A09078` | `#C4B69E` |
+| Auburn hair | `#3E1C10` | `#62301A` | `#8A4626` | `#AE6238` | `#CC8452` |
+| Soot | `#1E1C1C` | `#2E2A2A` | `#403A38` | `#58504C` | `#726864` |
+| Travel grey (cloak) | `#3A3A3C` | `#545456` | `#707072` | `#8E8E8E` | `#AEADAB` |
+| Tomb slate | `#262A30` | `#383E46` | `#4E5660` | `#68727C` | `#8A949E` |
+| Bone-brick (ivory stone) | `#6E6656` | `#948A74` | `#B8AE96` | `#D4CCB6` | `#ECE6D6` |
+| Storm violet | `#1E1C3A` | `#2E2C56` | `#444276` | `#5E5E96` | `#8484B8` |
+| Lightning (glow) | `#4A62C8` | `#6E8AE6` | `#9CB4F6` | `#C8DAFC` | `#F2F6FE` |
+| Storm hair (white-blue) | `#8C96A8` | `#AAB4C4` | `#C8D0DC` | `#E0E6EE` | `#F4F7FA` |
+| Harpy feather (storm blue) | `#1C2A44` | `#2A3E62` | `#3C5684` | `#5674A4` | `#7E98C2` |
+| Sky whale | `#3E5068` | `#566C88` | `#7088A6` | `#90A8C2` | `#B4C8DA` |
+| Sky marble | `#7A8CA2` | `#9EAEC2` | `#C2CEDC` | `#DEE6EE` | `#F2F6FA` |
+| Cloudstone | `#5C6676` | `#7A8494` | `#98A2B0` | `#B6BEC9` | `#D2D8E0` |
+| Abyssal cloth (dark teal) | `#0E2026` | `#163038` | `#20444E` | `#2E5C66` | `#427882` |
+| Eclipse gold (glow) | `#8A4A10` | `#C07018` | `#E8A028` | `#FFC848` | `#FFE8A8` |
+| Elowen's hair (light chestnut) | `#7A5438` | `#9A6E4C` | `#BA8C64` | `#D4AA80` | `#EAC8A2` |
+| Throne stone (bruised) | `#3A3040` | `#56485C` | `#76687A` | `#988A98` | `#BCB0B8` |
+| Throne gold (darkened) | `#4A3418` | `#6E4E22` | `#94702E` | `#B89040` | `#D8B260` |
+| Prism (T8: 5 colours used in order, not shades) | `#F2B8C6` | `#F6D2A8` | `#BFEAD0` | `#B8DCF4` | `#D6C4F2` |
 
 Use all three skin ramps across the bandit textures so the bandits are a mixed crowd.
 
@@ -130,7 +218,7 @@ AI is a **sketchbook**, not a factory. Each spec has a concept prompt. The workf
 ### 6.3 Cubes
 
 - **Whole numbers only** for size and position (Box UV needs this). Sizes like 4×12×4 are fine; 4.5×12×4 is not.
-- To make a layer that sits just outside another (a hood over a head, a jerkin over a body), use the cube's **Inflate** value (0.25, 0.5, 0.75, 1.0). Inflate grows the cube without changing its texture size, so the pixel density stays right.
+- To make a layer that sits just outside another (a hood over a head, a jerkin over a body), use the cube's **Inflate** value. **Only these steps: 0.25, 0.5, 0.75, 1.0** (1.5 only for the vanilla helmet shell). Odd values like 0.55 look fine alone but make layers flicker against each other and break the matching between models. Inflate grows the cube without changing its texture size, so the pixel density stays right.
 - **Cube rotation:** only on cubes that never move on their own, and only in steps of **22.5°** (0, ±22.5, ±45). If something needs to swing, give it its own bone and rotate the bone.
 - **Mirror UV** for left/right pairs: build the right arm, duplicate it, move it, tick **Mirror UV** on the copy. A duplicate keeps the same UV offset, so both sides share one painted area and you paint it once. The specs say which parts share; parts that must look different (e.g. one arm has a buckler strap) get their own UV offset.
 - **Cube budgets:** human-sized mob **≤ 70 cubes**, boss **≤ 150 cubes**. More cubes cost frame rate in big fights.
@@ -167,6 +255,7 @@ All animations are made in Blockbench's **Animate** tab and saved in one animati
 | **Loop mode** | Set in the animation's properties: **Loop** (idle, walk), **Play once** (attacks, hurt), **Hold on last frame** (death, bow draw). The spec says which. |
 | **Seamless loops** | In a looping animation, the **last keyframe equals the first** (copy and paste it). Otherwise it pops every loop. |
 | **In place** | Walk and run animations **don't move `root` forward**. The game moves the mob; the animation only moves its limbs. Same for attacks: no big `root` slides. Small `root` bobs (up/down 0.5 to 1 px) are fine. |
+| **Key poses, not baked** | Put keyframes **only at the times the spec lists** (the key poses) and let Blockbench interpolate between them. Don't bake (a keyframe on every tick): baked animations play the same but nobody can fix one later, because changing a pose means editing 20 keyframes instead of 1. If a tool bakes for you, re-key it by hand before handing over. |
 | **Interpolation** | **Smooth** (Catmull-Rom) for idle, walk and cloth. **Linear** for the strike of an attack so it snaps. |
 | **Telegraphs** | Every attack has three parts: **wind-up** (slow, big, readable: the warning), **strike** (fast: 0.1 to 0.2 s), **recovery** (the punish window). Boss wind-ups at T1 are **at least 0.6 s**. Never make a strike without a wind-up. |
 | **Hit time** | Each attack in a spec has a **hit time**. That is the moment the code deals damage. The weapon must be in the middle of its swing at exactly that time. Don't change it without updating the spec. |
@@ -196,6 +285,8 @@ The mod code reads the exported files from fixed folders. All paths start at the
 | Entity textures | `custom-mod/src/main/resources/assets/crownfall/textures/entity/` | `<texture_name>.png` |
 | Armor layers | `custom-mod/src/main/resources/assets/crownfall/textures/models/armor/` | `<material>_layer_1.png`, `<material>_layer_2.png` |
 | Item icons | `custom-mod/src/main/resources/assets/crownfall/textures/item/` | `<item_name>.png` |
+| 3D item models (held weapons) | `custom-mod/src/main/resources/assets/crownfall/models/item/` | `<item_name>_held.json` |
+| Structures (builds) | `custom-mod/src/main/resources/data/crownfall/structures/<dungeon>/` | `<piece>.nbt` |
 
 **How to hand files over:** the easiest way without learning git is GitHub's website. Open the target folder on GitHub, click *Add file → Upload files*, drag the files in, choose *"Create a new branch for this commit and start a pull request"*, and name the branch `art/<name>` (e.g. `art/bandit-lord`). Or send them to marko and he uploads them.
 

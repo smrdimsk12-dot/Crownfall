@@ -1,0 +1,323 @@
+{
+	id: "8D35C3BFB60359C2"
+	group: "E2258AA71B17E0A3"
+	order_index: 1
+	filename: "main_t1"
+	title: "Chapter I: Squire"
+	icon: "crownfall:squires_spurs"
+	default_quest_shape: ""
+	default_hide_dependency_lines: false
+	quests: [
+		{
+			title: "Squire's Steel"
+			icon: "minecraft:iron_chestplate"
+			x: 0.0d
+			y: 0.0d
+			description: ["Iron is a start. Steel is a promise.", "Bring a good blade to a bad fort."]
+			dependencies: ["65A3AC9BFA237476"]
+			id: "560C4D5B2B889C9C"
+			tasks: [
+				{
+					id: "75B06001E0C17271"
+					type: "advancement"
+					advancement: "minecraft:story/obtain_armor"
+					criterion: ""
+				}
+			]
+			rewards: [
+				{
+					id: "B122E93A40C7B13A"
+					type: "xp"
+					xp: 50
+				}
+			]
+		}
+		{
+			title: "Warren Pests"
+			icon: "crownfall:goblin_spawn_egg"
+			x: 1.5d
+			y: -0.75d
+			description: [
+				"Goblins have been stealing from the roads again. They carry slings. They have opinions."
+				"Clear the pests."
+			]
+			dependencies: ["560C4D5B2B889C9C"]
+			id: "D1A6DEA6F8A4EA44"
+			tasks: [
+				{
+					id: "A171F25EE1DD5A96"
+					type: "kill"
+					entity: "crownfall:goblin"
+					value: 8L
+				}
+			]
+			rewards: [
+				{
+					id: "A64F0D6FE0658CEC"
+					type: "item"
+					item: {id: "lightmanscurrency:coin_copper", Count: 1}
+					count: 12
+				}
+				{
+					id: "FDF535E9102BB1E8"
+					type: "xp"
+					xp: 60
+				}
+			]
+		}
+		{
+			title: "Bandit Scouts"
+			icon: "crownfall:bandit_spawn_egg"
+			x: 1.5d
+			y: 0.75d
+			description: [
+				"The bandits watch the road. So do you, now."
+				"Thin out their lookouts before the fort."
+			]
+			dependencies: ["560C4D5B2B889C9C"]
+			id: "3FC7D6028ADCD9DD"
+			tasks: [
+				{
+					id: "2B72BE05DEA3CF29"
+					type: "kill"
+					entity: "crownfall:bandit"
+					value: 10L
+				}
+			]
+			rewards: [
+				{
+					id: "8E8AC68B714BCB53"
+					type: "item"
+					item: {id: "lightmanscurrency:coin_copper", Count: 1}
+					count: 15
+				}
+				{
+					id: "7D6733EF3A18CD55"
+					type: "xp"
+					xp: 70
+				}
+			]
+		}
+		{
+			title: "Cut Off the Head's Hands"
+			icon: "crownfall:bandit_captain_spawn_egg"
+			x: 3.0d
+			y: -0.75d
+			description: [
+				"Aldric: \"A captain is a clever bandit. Kill the clever ones first.\""
+				"Their captains lead the patrols."
+			]
+			dependencies: ["3FC7D6028ADCD9DD"]
+			id: "ABF271E188AC887D"
+			tasks: [
+				{
+					id: "B69AD9745F017878"
+					type: "kill"
+					entity: "crownfall:bandit_captain"
+					value: 2L
+				}
+			]
+			rewards: [
+				{
+					id: "C0ED69D877FD03F9"
+					type: "item"
+					item: {id: "lightmanscurrency:coin_iron", Count: 1}
+				}
+				{
+					id: "F1B681A429806C94"
+					type: "xp"
+					xp: 90
+				}
+			]
+		}
+		{
+			title: "The Bandit Fort"
+			icon: "minecraft:crossbow"
+			x: 3.0d
+			y: 0.75d
+			description: [
+				"Smoke on the horizon, and a banner that used to be a good one."
+				"Find their fort and stand in its shadow."
+			]
+			dependencies: ["3FC7D6028ADCD9DD"]
+			id: "92505D1AA4D70CED"
+			tasks: [
+				{
+					id: "8A30586FCE2E9988"
+					type: "structure"
+					structure: "crownfall:bandit_fort"
+				}
+			]
+			rewards: [
+				{
+					id: "57DC81E9FB98E0C1"
+					type: "xp"
+					xp: 80
+				}
+				{
+					id: "B671FD9B3E031CE2"
+					type: "item"
+					item: {id: "lightmanscurrency:coin_copper", Count: 1}
+					count: 20
+				}
+			]
+		}
+		{
+			title: "Squire's Preparations"
+			icon: "minecraft:enchanting_table"
+			x: 4.5d
+			y: 0.0d
+			description: [
+				"The Bandit Lord used to be a knight. He still fights like one."
+				"Craft your first Squire's Steel set and bring a few friends if you have them."
+			]
+			dependencies: ["ABF271E188AC887D", "92505D1AA4D70CED"]
+			id: "90859CBD96176DBD"
+			tasks: [
+				{
+					id: "41BF88383FF85386"
+					type: "advancement"
+					advancement: "minecraft:story/enchant_item"
+					criterion: ""
+				}
+			]
+			rewards: [
+				{
+					id: "5CE2E725DE28F240"
+					type: "random"
+					table_id: -1695656693669658701L
+				}
+			]
+		}
+		{
+			title: "The Bandit Lord"
+			icon: "crownfall:bandit_lord_spawn_egg"
+			x: 6.0d
+			y: 0.0d
+			description: [
+				"He turned to banditry to feed his village. It is not an excuse, but it is a reason."
+				"Teach him how to lose with dignity."
+			]
+			dependencies: ["90859CBD96176DBD"]
+			size: 1.5d
+			id: "BBA3BA1AB323A691"
+			tasks: [
+				{
+					id: "83D48ECCDE22C780"
+					type: "kill"
+					entity: "crownfall:bandit_lord"
+					value: 1L
+				}
+			]
+			rewards: [
+				{
+					id: "A91A123C530C99CE"
+					type: "random"
+					table_id: -1312734510405922324L
+				}
+				{
+					id: "4632481FB8AB0985"
+					type: "xp"
+					xp: 200
+				}
+			]
+		}
+		{
+			title: "Earn Your Spurs"
+			icon: "crownfall:squires_spurs"
+			x: 7.5d
+			y: 0.0d
+			description: [
+				"The gold spurs clink as you stand. Aldric stares at them a long moment."
+				"\"Well. Look at that. A squire.\""
+			]
+			dependencies: ["BBA3BA1AB323A691"]
+			size: 1.25d
+			id: "CFE14320FDDABF10"
+			tasks: [
+				{
+					id: "CB179D426EA86E3E"
+					type: "item"
+					item: {id: "crownfall:squires_spurs", Count: 1}
+					count: 1L
+				}
+				{
+					id: "D8E9A8B528032BE3"
+					type: "gamestage"
+					stage: "crownfall:gate_1"
+				}
+			]
+			rewards: [
+				{
+					id: "59071DB924710FDA"
+					type: "item"
+					item: {id: "lightmanscurrency:coin_iron", Count: 1}
+					count: 2
+				}
+				{
+					id: "D6878CAF5F089913"
+					type: "xp"
+					xp: 150
+				}
+			]
+		}
+		{
+			title: "The Tree of Many Paths"
+			icon: "minecraft:oak_sapling"
+			x: 9.0d
+			y: -0.75d
+			description: [
+				"With the Spurs, old skills wake up in you. A tree of them, wide and strange."
+				"Spend your first skill points. Choose carefully, choose bravely."
+			]
+			dependencies: ["CFE14320FDDABF10"]
+			id: "691057BC2F4501C8"
+			tasks: [
+				{
+					id: "D664A2109F841319"
+					type: "checkmark"
+				}
+			]
+			rewards: [
+				{
+					id: "A9F7D86F30B594EC"
+					type: "xp"
+					xp: 100
+				}
+			]
+		}
+		{
+			title: "The Old Roads Remember"
+			icon: "waystones:waystone"
+			x: 9.0d
+			y: 0.75d
+			description: [
+				"Waystones hum as you pass. They know a squire when they feel one."
+				"Find your first waystone and wake it."
+			]
+			dependencies: ["CFE14320FDDABF10"]
+			id: "90057D584EE5E1D5"
+			tasks: [
+				{
+					id: "ED2908D7782E8A2C"
+					type: "advancement"
+					advancement: "minecraft:adventure/adventuring_time"
+					criterion: ""
+				}
+			]
+			rewards: [
+				{
+					id: "10C188F1DC3DE785"
+					type: "item"
+					item: {id: "lightmanscurrency:coin_iron", Count: 1}
+					count: 2
+				}
+				{
+					id: "4080F5EB85A7C605"
+					type: "random"
+					table_id: -1695656693669658701L
+				}
+			]
+		}
+	]
+}

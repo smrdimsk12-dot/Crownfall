@@ -1,0 +1,44 @@
+{
+  "parent": "crownfall:root",
+  "criteria": {
+    "ending": {
+      "trigger": "minecraft:impossible"
+    },
+    "killed_hollow_emperor": {
+      "conditions": {
+        "entity": [
+          {
+            "condition": "minecraft:entity_properties",
+            "entity": "this",
+            "predicate": {
+              "type": "crownfall:hollow_emperor"
+            }
+          }
+        ]
+      },
+      "trigger": "minecraft:player_killed_entity"
+    }
+  },
+  "display": {
+    "announce_to_chat": true,
+    "description": {
+      "translate": "advancements.crownfall.story.hollow_emperor.description"
+    },
+    "frame": "challenge",
+    "hidden": false,
+    "icon": {
+      "item": "crownfall:crown_of_dawn"
+    },
+    "show_toast": true,
+    "title": {
+      "translate": "advancements.crownfall.story.hollow_emperor.title"
+    }
+  },
+  "requirements": [
+    [
+      "ending",
+      "killed_hollow_emperor"
+    ]
+  ],
+  "sends_telemetry_event": true
+}

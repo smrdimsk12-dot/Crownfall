@@ -1,0 +1,15 @@
+{
+  "name": "crownfall:necropolis/crypt",
+  "fallback": "minecraft:empty",
+  "elements": [
+    {
+      "weight": 1,
+      "element": {
+        "element_type": "crownfall:marker_pool_element",
+        "location": "crownfall:necropolis/kings_crypt",
+        "processors": "crownfall:necropolis",
+        "projection": "rigid"
+      }
+    }
+  ]
+}

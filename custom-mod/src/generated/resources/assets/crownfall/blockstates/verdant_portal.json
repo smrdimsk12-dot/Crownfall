@@ -1,0 +1,10 @@
+{
+  "variants": {
+    "axis=x": {
+      "model": "crownfall:block/verdant_portal_ns"
+    },
+    "axis=z": {
+      "model": "crownfall:block/verdant_portal_ew"
+    }
+  }
+}

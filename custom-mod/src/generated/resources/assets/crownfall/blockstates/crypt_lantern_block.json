@@ -1,0 +1,10 @@
+{
+  "variants": {
+    "hanging=false": {
+      "model": "crownfall:block/crypt_lantern_block"
+    },
+    "hanging=true": {
+      "model": "crownfall:block/crypt_lantern_block_hanging"
+    }
+  }
+}

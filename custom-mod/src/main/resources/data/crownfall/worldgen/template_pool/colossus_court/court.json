@@ -1,0 +1,15 @@
+{
+  "name": "crownfall:colossus_court/court",
+  "fallback": "minecraft:empty",
+  "elements": [
+    {
+      "weight": 1,
+      "element": {
+        "element_type": "crownfall:marker_pool_element",
+        "location": "crownfall:colossus_court/court",
+        "processors": "crownfall:colossus_court",
+        "projection": "rigid"
+      }
+    }
+  ]
+}

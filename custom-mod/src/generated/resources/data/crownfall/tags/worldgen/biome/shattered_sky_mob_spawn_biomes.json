@@ -1,0 +1,20 @@
+{
+  "values": [
+    {
+      "id": "crownfall:windswept_isles",
+      "required": false
+    },
+    {
+      "id": "crownfall:stormbreak_reach",
+      "required": false
+    },
+    {
+      "id": "crownfall:marble_gardens",
+      "required": false
+    },
+    {
+      "id": "crownfall:skyglass_crags",
+      "required": false
+    }
+  ]
+}

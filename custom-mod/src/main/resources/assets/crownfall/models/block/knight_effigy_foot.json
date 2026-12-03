@@ -1,0 +1,89 @@
+{
+	"format_version": "1.20.1",
+	"credit": "Made with Blockbench",
+	"texture_size": [64, 64],
+	"textures": {
+		"0": "crownfall:block/knight_effigy"
+	},
+	"elements": [
+		{
+			"name": "plinth",
+			"from": [0, 0, 0],
+			"to": [16, 8, 16],
+			"rotation": {"angle": 0, "axis": "y", "origin": [8, 8, 8]},
+			"faces": {
+				"north": {"uv": [8, 3, 12, 5], "texture": "#0"},
+				"east": {"uv": [0, 4, 4, 6], "texture": "#0"},
+				"south": {"uv": [4, 4, 8, 6], "texture": "#0"},
+				"west": {"uv": [12, 4.5, 16, 6.5], "texture": "#0"},
+				"up": {"uv": [0, 0, 4, 4], "texture": "#0"},
+				"down": {"uv": [4, 0, 8, 4], "texture": "#0"}
+			}
+		},
+		{
+			"name": "legs",
+			"from": [4, 8, 0],
+			"to": [12, 11, 12],
+			"rotation": {"angle": 0, "axis": "y", "origin": [8, 8, 8]},
+			"faces": {
+				"north": {"uv": [3, 8.25, 5, 9], "texture": "#0"},
+				"east": {"uv": [8, 7.75, 11, 8.5], "texture": "#0"},
+				"south": {"uv": [5, 8.25, 7, 9], "texture": "#0"},
+				"west": {"uv": [0, 8.25, 3, 9], "texture": "#0"},
+				"up": {"uv": [8, 0, 10, 3], "texture": "#0"},
+				"down": {"uv": [10, 0, 12, 3], "texture": "#0"}
+			}
+		},
+		{
+			"name": "sword_blade",
+			"from": [7, 11, 0],
+			"to": [9, 12, 12],
+			"rotation": {"angle": 0, "axis": "y", "origin": [8, 8, 8]},
+			"faces": {
+				"north": {"uv": [15.5, 1.5, 16, 1.75], "texture": "#0"},
+				"east": {"uv": [2.5, 9, 5.5, 9.25], "texture": "#0"},
+				"south": {"uv": [15.5, 1.75, 16, 2], "texture": "#0"},
+				"west": {"uv": [11, 9, 14, 9.25], "texture": "#0"},
+				"up": {"uv": [12, 0, 12.5, 3], "texture": "#0"},
+				"down": {"uv": [12.5, 0, 13, 3], "texture": "#0"}
+			}
+		},
+		{
+			"name": "feet",
+			"from": [4, 8, 12],
+			"to": [12, 12, 15],
+			"rotation": {"angle": 0, "axis": "y", "origin": [8, 8, 8]},
+			"faces": {
+				"north": {"uv": [4.5, 7.25, 6.5, 8.25], "texture": "#0"},
+				"east": {"uv": [12, 3, 12.75, 4], "texture": "#0"},
+				"south": {"uv": [11, 7.5, 13, 8.5], "texture": "#0"},
+				"west": {"uv": [11, 5, 11.75, 6], "texture": "#0"},
+				"up": {"uv": [7, 8.5, 9, 9.25], "texture": "#0"},
+				"down": {"uv": [9, 8.5, 11, 9.25], "texture": "#0"}
+			}
+		},
+		{
+			"name": "hound",
+			"from": [5, 8, 15],
+			"to": [11, 12, 16],
+			"rotation": {"angle": 0, "axis": "y", "origin": [8, 8, 8]},
+			"faces": {
+				"north": {"uv": [6.5, 7.25, 8, 8.25], "texture": "#0"},
+				"east": {"uv": [15.5, 0, 15.75, 1], "texture": "#0"},
+				"south": {"uv": [13, 7.5, 14.5, 8.5], "texture": "#0"},
+				"west": {"uv": [15.75, 0, 16, 1], "texture": "#0"},
+				"up": {"uv": [2.5, 9.25, 4, 9.5], "texture": "#0"},
+				"down": {"uv": [4, 9.25, 5.5, 9.5], "texture": "#0"}
+			}
+		}
+	],
+	"display": {
+		"ground": {
+			"scale": [0.25, 0.25, 0.25]
+		},
+		"gui": {
+			"rotation": [30, -135, 0],
+			"scale": [0.625, 0.625, 0.625]
+		}
+	}
+}

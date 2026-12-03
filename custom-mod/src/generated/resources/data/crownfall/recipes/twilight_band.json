@@ -1,0 +1,21 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "key": {
+    "A": {
+      "item": "crownfall:ancientwood_log"
+    },
+    "E": {
+      "item": "minecraft:emerald"
+    }
+  },
+  "pattern": [
+    " E ",
+    "A A",
+    " A "
+  ],
+  "result": {
+    "item": "crownfall:twilight_band"
+  },
+  "show_notification": true
+}

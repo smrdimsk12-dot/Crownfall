@@ -1,0 +1,10 @@
+{
+  "variants": {
+    "half=lower": {
+      "model": "crownfall:block/silverfern_bottom"
+    },
+    "half=upper": {
+      "model": "crownfall:block/silverfern_top"
+    }
+  }
+}

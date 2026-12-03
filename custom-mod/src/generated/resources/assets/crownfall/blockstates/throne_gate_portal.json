@@ -1,0 +1,10 @@
+{
+  "variants": {
+    "axis=x": {
+      "model": "crownfall:block/throne_gate_portal_ns"
+    },
+    "axis=z": {
+      "model": "crownfall:block/throne_gate_portal_ew"
+    }
+  }
+}

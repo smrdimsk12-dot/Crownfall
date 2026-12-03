@@ -1,0 +1,18 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "equipment",
+  "ingredients": [
+    {
+      "item": "crownfall:emberforged_longsword"
+    },
+    {
+      "item": "crownfall:sunforged_ingot"
+    },
+    {
+      "item": "crownfall:sunforged_ingot"
+    }
+  ],
+  "result": {
+    "item": "crownfall:sunforged_longsword"
+  }
+}

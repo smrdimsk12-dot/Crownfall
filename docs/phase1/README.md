@@ -44,4 +44,4 @@ packwiz curseforge export                           # CurseForge zip (run inside
 | Dedicated server boots clean | **Done**: PASS on 2026-12-01 ([report](../playtests/2026-12-01-phase1-boot.md)) |
 | Client boots < 3 min | **Launches** (marko, 2026-12-01, 0.1.1-alpha via CurseForge app); boot time not yet measured |
 | 2-player Essential session | Needs humans |
-| Git tag `v0.1` | After the above |
+| Git tag `v0.1` | Client launch timed by marko (~20 s). 2-player Essential session deferred by marko. Tag must be created on GitHub by marko (cloud sessions cannot push tags) |

@@ -1,0 +1,183 @@
+{
+  "type": "minecraft:entity",
+  "pools": [
+    {
+      "bonus_rolls": 0.0,
+      "entries": [
+        {
+          "type": "minecraft:item",
+          "name": "crownfall:squires_spurs"
+        }
+      ],
+      "rolls": 1.0
+    },
+    {
+      "bonus_rolls": 0.0,
+      "entries": [
+        {
+          "type": "minecraft:item",
+          "name": "crownfall:keepsake_bandit_lord"
+        }
+      ],
+      "rolls": 1.0
+    },
+    {
+      "bonus_rolls": 0.0,
+      "entries": [
+        {
+          "type": "minecraft:empty",
+          "weight": 70
+        },
+        {
+          "type": "minecraft:item",
+          "name": "crownfall:lucky_horseshoe",
+          "weight": 8
+        },
+        {
+          "type": "minecraft:item",
+          "name": "crownfall:waywatcher_lantern",
+          "weight": 8
+        },
+        {
+          "type": "minecraft:item",
+          "name": "crownfall:pilgrims_pendant",
+          "weight": 7
+        },
+        {
+          "type": "minecraft:item",
+          "name": "crownfall:squires_belt",
+          "weight": 7
+        }
+      ],
+      "rolls": 1.0
+    },
+    {
+      "bonus_rolls": 0.0,
+      "entries": [
+        {
+          "type": "minecraft:item",
+          "functions": [
+            {
+              "add": false,
+              "count": {
+                "type": "minecraft:uniform",
+                "max": 8.0,
+                "min": 4.0
+              },
+              "function": "minecraft:set_count"
+            }
+          ],
+          "name": "minecraft:iron_ingot"
+        }
+      ],
+      "rolls": 1.0
+    },
+    {
+      "bonus_rolls": 0.0,
+      "entries": [
+        {
+          "type": "minecraft:item",
+          "functions": [
+            {
+              "add": false,
+              "count": {
+                "type": "minecraft:uniform",
+                "max": 5.0,
+                "min": 2.0
+              },
+              "function": "minecraft:set_count"
+            }
+          ],
+          "name": "minecraft:emerald"
+        }
+      ],
+      "rolls": 1.0
+    },
+    {
+      "bonus_rolls": 0.0,
+      "entries": [
+        {
+          "type": "minecraft:empty",
+          "weight": 65
+        },
+        {
+          "type": "minecraft:item",
+          "name": "crownfall:squires_steel_longsword",
+          "weight": 6
+        },
+        {
+          "type": "minecraft:item",
+          "name": "crownfall:squires_steel_arming_sword",
+          "weight": 6
+        },
+        {
+          "type": "minecraft:item",
+          "name": "crownfall:squires_steel_mace",
+          "weight": 6
+        },
+        {
+          "type": "minecraft:item",
+          "name": "crownfall:squires_steel_spear",
+          "weight": 6
+        },
+        {
+          "type": "minecraft:item",
+          "name": "crownfall:squires_steel_dagger",
+          "weight": 6
+        },
+        {
+          "type": "minecraft:item",
+          "name": "crownfall:squires_steel_shortbow",
+          "weight": 6
+        }
+      ],
+      "rolls": 1.0
+    },
+    {
+      "bonus_rolls": 0.0,
+      "entries": [
+        {
+          "type": "minecraft:empty",
+          "weight": 70
+        },
+        {
+          "type": "minecraft:item",
+          "name": "crownfall:squires_steel_helmet",
+          "weight": 8
+        },
+        {
+          "type": "minecraft:item",
+          "name": "crownfall:squires_steel_chestplate",
+          "weight": 8
+        },
+        {
+          "type": "minecraft:item",
+          "name": "crownfall:squires_steel_leggings",
+          "weight": 8
+        },
+        {
+          "type": "minecraft:item",
+          "name": "crownfall:squires_steel_boots",
+          "weight": 8
+        }
+      ],
+      "rolls": 1.0
+    },
+    {
+      "bonus_rolls": 0.0,
+      "entries": [
+        {
+          "type": "minecraft:empty",
+          "weight": 88
+        },
+        {
+          "type": "minecraft:item",
+          "name": "crownfall:bandit_lords_cleaver",
+          "weight": 12
+        }
+      ],
+      "rolls": 1.0
+    }
+  ],
+  "random_sequence": "crownfall:bosses/bandit_lord"
+}

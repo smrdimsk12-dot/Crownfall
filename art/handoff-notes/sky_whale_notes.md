@@ -1,0 +1,1 @@
+The 28×28×48 trunk alone spans 152 texels in Box UV. The atlas is 256×256 as permitted by the brief. The 60° roll and 20° greeting fin wave retain the specified poses and beats. These exact beats exceed the general 10°/s ceiling during the roll and fin return.

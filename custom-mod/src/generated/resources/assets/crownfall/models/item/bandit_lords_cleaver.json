@@ -1,0 +1,26 @@
+{
+  "base": {
+    "parent": "crownfall:item/bandit_lords_cleaver_held"
+  },
+  "loader": "forge:separate_transforms",
+  "perspectives": {
+    "fixed": {
+      "parent": "minecraft:item/generated",
+      "textures": {
+        "layer0": "crownfall:item/bandit_lords_cleaver"
+      }
+    },
+    "ground": {
+      "parent": "minecraft:item/generated",
+      "textures": {
+        "layer0": "crownfall:item/bandit_lords_cleaver"
+      }
+    },
+    "gui": {
+      "parent": "minecraft:item/generated",
+      "textures": {
+        "layer0": "crownfall:item/bandit_lords_cleaver"
+      }
+    }
+  }
+}

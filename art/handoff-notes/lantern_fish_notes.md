@@ -1,0 +1,1 @@
+All variants use the same Box UV. Each fullbright overlay includes all six bulb faces and both eye glints.

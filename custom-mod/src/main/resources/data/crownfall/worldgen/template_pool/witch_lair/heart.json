@@ -1,0 +1,15 @@
+{
+  "name": "crownfall:witch_lair/heart",
+  "fallback": "minecraft:empty",
+  "elements": [
+    {
+      "weight": 1,
+      "element": {
+        "element_type": "crownfall:marker_pool_element",
+        "location": "crownfall:witch_lair/bog_heart",
+        "processors": "crownfall:witch_lair",
+        "projection": "rigid"
+      }
+    }
+  ]
+}

@@ -1,0 +1,35 @@
+{
+  "parent": "minecraft:recipes/root",
+  "criteria": {
+    "has_crypt_lantern": {
+      "conditions": {
+        "items": [
+          {
+            "items": [
+              "crownfall:crypt_lantern_block"
+            ]
+          }
+        ]
+      },
+      "trigger": "minecraft:inventory_changed"
+    },
+    "has_the_recipe": {
+      "conditions": {
+        "recipe": "crownfall:crypt_lantern_charm"
+      },
+      "trigger": "minecraft:recipe_unlocked"
+    }
+  },
+  "requirements": [
+    [
+      "has_crypt_lantern",
+      "has_the_recipe"
+    ]
+  ],
+  "rewards": {
+    "recipes": [
+      "crownfall:crypt_lantern_charm"
+    ]
+  },
+  "sends_telemetry_event": false
+}

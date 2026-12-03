@@ -1,0 +1,32 @@
+{
+	id: "14FB63EE04F1404B"
+	order_index: 8
+	title: "Boss Cache: Champion"
+	loot_size: 2
+	rewards: [
+		{
+			item: {id: "lightmanscurrency:coin_gold", Count: 2}
+			weight: 2.0f
+		}
+		{
+			item: {id: "minecraft:netherite_scrap", Count: 1}
+			weight: 1.0f
+		}
+		{
+			item: {id: "minecraft:blaze_rod", Count: 3}
+			weight: 1.0f
+		}
+		{
+			item: {id: "minecraft:diamond", Count: 2}
+			weight: 1.0f
+		}
+		{
+			item: {id: "minecraft:golden_apple", Count: 2}
+			weight: 1.0f
+		}
+		{
+			item: {id: "minecraft:experience_bottle", Count: 12}
+			weight: 1.0f
+		}
+	]
+}

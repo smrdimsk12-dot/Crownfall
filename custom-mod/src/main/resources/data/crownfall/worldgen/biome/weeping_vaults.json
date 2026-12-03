@@ -1,0 +1,63 @@
+{
+  "carvers": {
+    "air": [
+      "minecraft:cave"
+    ]
+  },
+  "downfall": 0.5,
+  "effects": {
+    "sky_color": 2769016,
+    "fog_color": 4218016,
+    "water_color": 4169920,
+    "water_fog_color": 1065056,
+    "particle": {
+      "probability": 0.004,
+      "options": {
+        "type": "minecraft:soul"
+      }
+    },
+    "ambient_sound": "minecraft:ambient.soul_sand_valley.loop",
+    "mood_sound": {
+      "block_search_extent": 8,
+      "offset": 2.0,
+      "sound": "minecraft:ambient.cave",
+      "tick_delay": 6000
+    }
+  },
+  "features": [
+    [],
+    [],
+    [],
+    [],
+    [],
+    [],
+    [
+      "crownfall:ore_abyssal_iron",
+      "crownfall:ore_crypt_light",
+      "crownfall:ore_necro_bone",
+      "crownfall:ore_necro_iron",
+      "crownfall:ore_necro_gold",
+      "crownfall:ore_necro_diamond"
+    ],
+    [
+      "crownfall:patch_grave_moss",
+      "crownfall:patch_grave_bloom"
+    ],
+    [],
+    [],
+    []
+  ],
+  "has_precipitation": false,
+  "spawn_costs": {},
+  "spawners": {
+    "ambient": [],
+    "axolotls": [],
+    "creature": [],
+    "misc": [],
+    "monster": [],
+    "underground_water_creature": [],
+    "water_ambient": [],
+    "water_creature": []
+  },
+  "temperature": 0.5
+}

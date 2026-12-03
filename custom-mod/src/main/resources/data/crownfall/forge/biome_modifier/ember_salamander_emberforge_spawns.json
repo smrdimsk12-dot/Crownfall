@@ -1,0 +1,10 @@
+{
+  "type": "forge:add_spawns",
+  "biomes": "#crownfall:emberforge_mob_spawn_biomes",
+  "spawners": {
+    "type": "crownfall:ember_salamander",
+    "weight": 16,
+    "minCount": 1,
+    "maxCount": 3
+  }
+}

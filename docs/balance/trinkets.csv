@@ -1,1 +1,7 @@
 id,name,source_mod,tier,curio_slot,effects,source,budget_note,pct_over_budget,action,notes
+crownfall:copper_band,Copper Band,crownfall,T1,ring,+1 armor,recipe: 4 copper ingots,,,keep,
+crownfall:bandit_signet,Bandit Signet,crownfall,T1,ring,+5% attack speed / -1 armor,raider and rogue drop 2% (+1%/Looting),,,keep,
+crownfall:pilgrims_pendant,Pilgrim's Pendant,crownfall,T1,necklace,1 HP every 4 s after 10 s without damage,Bandit Lord 7% (shrines later),,,keep,
+crownfall:squires_belt,Squire's Belt,crownfall,T1,belt,+0.1 knockback resistance,recipe: 5 leather + 1 iron; Bandit Lord 7%,,,keep,
+crownfall:lucky_horseshoe,Lucky Horseshoe,crownfall,T1,charm,+1 luck,Bandit Lord 8% (fort chests later),,,keep,
+crownfall:waywatcher_lantern,Waywatcher Lantern,crownfall,T1,charm,use: 45 s night vision / 2 min cooldown,Bandit Lord 8% (watchtower chests later),,,keep,

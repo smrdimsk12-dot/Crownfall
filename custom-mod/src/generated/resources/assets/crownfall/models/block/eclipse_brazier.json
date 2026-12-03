@@ -1,0 +1,8 @@
+{
+  "parent": "minecraft:block/cube_bottom_top",
+  "textures": {
+    "bottom": "crownfall:block/eclipse_brazier",
+    "side": "crownfall:block/eclipse_brazier",
+    "top": "crownfall:block/eclipse_brazier_top"
+  }
+}

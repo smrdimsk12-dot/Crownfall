@@ -1,0 +1,28 @@
+{
+	id: "F65AE735891EE56A"
+	order_index: 10
+	title: "Boss Cache: Paladin"
+	loot_size: 2
+	rewards: [
+		{
+			item: {id: "lightmanscurrency:coin_gold", Count: 4}
+			weight: 2.0f
+		}
+		{
+			item: {id: "lightmanscurrency:coin_emerald", Count: 1}
+			weight: 2.0f
+		}
+		{
+			item: {id: "minecraft:netherite_ingot", Count: 1}
+			weight: 1.0f
+		}
+		{
+			item: {id: "minecraft:diamond", Count: 3}
+			weight: 1.0f
+		}
+		{
+			item: {id: "minecraft:experience_bottle", Count: 16}
+			weight: 1.0f
+		}
+	]
+}

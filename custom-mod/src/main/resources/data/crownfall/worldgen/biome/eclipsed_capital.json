@@ -1,0 +1,40 @@
+{
+  "carvers": {},
+  "downfall": 0.0,
+  "effects": {
+    "sky_color": 3811920,
+    "fog_color": 3811920,
+    "water_color": 4864616,
+    "water_fog_color": 2103344
+  },
+  "features": [
+    [],
+    [],
+    [],
+    [],
+    [],
+    [],
+    [
+      "crownfall:ore_throne_gold",
+      "crownfall:ore_throne_cracked",
+      "crownfall:ore_throne_obsidian"
+    ],
+    [],
+    [],
+    [],
+    []
+  ],
+  "has_precipitation": false,
+  "spawn_costs": {},
+  "spawners": {
+    "ambient": [],
+    "axolotls": [],
+    "creature": [],
+    "misc": [],
+    "monster": [],
+    "underground_water_creature": [],
+    "water_ambient": [],
+    "water_creature": []
+  },
+  "temperature": 0.5
+}

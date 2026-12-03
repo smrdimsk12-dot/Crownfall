@@ -1,0 +1,195 @@
+{
+	id: "E5885049FD27D5B1"
+	group: "420247115BC5180C"
+	order_index: 16
+	filename: "dim_d_sunken"
+	title: "The Sunken Kingdom"
+	icon: "crownfall:sunforged_ingot"
+	default_quest_shape: ""
+	default_hide_dependency_lines: false
+	quests: [
+		{
+			title: "Bells Under the Waves"
+			icon: "minecraft:prismarine_bricks"
+			x: 0.0d
+			y: 0.0d
+			description: ["A whole capital, drowned and still ringing.", "Enter the Sunken Kingdom."]
+			id: "51A8800B604BC1F7"
+			tasks: [
+				{
+					id: "31071714CF1C4982"
+					type: "dimension"
+					dimension: "crownfall:sunken_kingdom"
+				}
+			]
+			rewards: [
+				{
+					id: "390001A77ECCC57E"
+					type: "xp"
+					xp: 150
+				}
+				{
+					id: "940DAE37E9AB4334"
+					type: "item"
+					item: {id: "lightmanscurrency:coin_gold", Count: 1}
+					count: 2
+				}
+			]
+		}
+		{
+			title: "Coral Cathedral"
+			icon: "minecraft:brain_coral_block"
+			x: 1.5d
+			y: -0.75d
+			description: ["Pews of coral, hymns in bubbles.", "Find a coral cathedral."]
+			dependencies: ["51A8800B604BC1F7"]
+			id: "812F2080E5A5DB75"
+			tasks: [
+				{
+					id: "F9466C1B52B50E11"
+					type: "structure"
+					structure: "crownfall:ruined_cathedral"
+				}
+			]
+			rewards: [
+				{
+					id: "CB7EDC2F39A2568F"
+					type: "random"
+					table_id: 8513281877547144792L
+				}
+			]
+		}
+		{
+			title: "Air-Pocket Halls"
+			icon: "minecraft:glass"
+			x: 3.0d
+			y: -0.75d
+			description: [
+				"A pocket of breath, a table still laid for supper."
+				"Find an air-pocket hall."
+			]
+			dependencies: ["812F2080E5A5DB75"]
+			id: "2604ECE743D811F7"
+			tasks: [
+				{
+					id: "DD954C9F7A88BF33"
+					type: "structure"
+					structure: "crownfall:drowned_throne"
+				}
+			]
+			rewards: [
+				{
+					id: "26C128201C5BB5E4"
+					type: "item"
+					item: {id: "lightmanscurrency:coin_gold", Count: 1}
+					count: 2
+				}
+			]
+		}
+		{
+			title: "Lantern-Fish"
+			icon: "crownfall:lantern_fish_bucket"
+			x: 1.5d
+			y: 0.75d
+			description: ["Little lamps in the deep. Tame ones glow warm.", "Catch a lantern-fish."]
+			dependencies: ["51A8800B604BC1F7"]
+			id: "3C0B336F2D391425"
+			tasks: [
+				{
+					id: "C43F31C79883649A"
+					type: "kill"
+					entity: "crownfall:lantern_fish"
+					value: 5L
+				}
+			]
+			rewards: [
+				{
+					id: "905ADDCDA3BF493F"
+					type: "xp"
+					xp: 120
+				}
+			]
+		}
+		{
+			title: "Wraith Tides"
+			icon: "crownfall:tide_wraith_spawn_egg"
+			x: 3.0d
+			y: 0.75d
+			description: ["They rise with the tide, and drop with it.", "Slay tide-wraiths."]
+			dependencies: ["812F2080E5A5DB75"]
+			id: "E78FABC607E1BC9B"
+			tasks: [
+				{
+					id: "B899F6D02963C248"
+					type: "kill"
+					entity: "crownfall:tide_wraith"
+					value: 15L
+				}
+			]
+			rewards: [
+				{
+					id: "37D6609C85DC1708"
+					type: "xp"
+					xp: 160
+				}
+			]
+		}
+		{
+			title: "The Admiral's Compass"
+			icon: "crownfall:admirals_compass"
+			x: 4.5d
+			y: -0.75d
+			description: ["It points to a harbour that isn't there any more.", "Find the compass."]
+			dependencies: ["2604ECE743D811F7"]
+			id: "1B8E7D2C892F2E09"
+			tasks: [
+				{
+					id: "84800CC3A9CA910C"
+					type: "item"
+					item: {id: "crownfall:admirals_compass", Count: 1}
+					count: 1L
+				}
+			]
+			rewards: [
+				{
+					id: "CF83966AF5E543E2"
+					type: "xp"
+					xp: 200
+				}
+			]
+		}
+		{
+			title: "The Gilded Colossus"
+			icon: "crownfall:gilded_colossus_spawn_egg"
+			x: 4.5d
+			y: 0.75d
+			description: [
+				"A giant of gold and rust. Hit where it glows."
+				"Defeat the Gilded Colossus (optional)."
+			]
+			dependencies: ["E78FABC607E1BC9B"]
+			optional: true
+			id: "D4503FDB1AADA81A"
+			tasks: [
+				{
+					id: "3125E383C4439133"
+					type: "kill"
+					entity: "crownfall:gilded_colossus"
+					value: 1L
+				}
+			]
+			rewards: [
+				{
+					id: "9FA4FB8B00ACE8DA"
+					type: "random"
+					table_id: -694988975355533974L
+				}
+				{
+					id: "4D2A4EA7A5EBEE63"
+					type: "xp"
+					xp: 350
+				}
+			]
+		}
+	]
+}

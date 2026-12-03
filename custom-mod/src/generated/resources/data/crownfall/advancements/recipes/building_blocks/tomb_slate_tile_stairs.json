@@ -1,0 +1,35 @@
+{
+  "parent": "minecraft:recipes/root",
+  "criteria": {
+    "has_the_recipe": {
+      "conditions": {
+        "recipe": "crownfall:tomb_slate_tile_stairs"
+      },
+      "trigger": "minecraft:recipe_unlocked"
+    },
+    "has_tomb_slate_tiles": {
+      "conditions": {
+        "items": [
+          {
+            "items": [
+              "crownfall:tomb_slate_tiles"
+            ]
+          }
+        ]
+      },
+      "trigger": "minecraft:inventory_changed"
+    }
+  },
+  "requirements": [
+    [
+      "has_tomb_slate_tiles",
+      "has_the_recipe"
+    ]
+  ],
+  "rewards": {
+    "recipes": [
+      "crownfall:tomb_slate_tile_stairs"
+    ]
+  },
+  "sends_telemetry_event": false
+}

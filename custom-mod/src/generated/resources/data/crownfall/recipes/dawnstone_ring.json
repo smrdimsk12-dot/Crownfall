@@ -1,0 +1,21 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "key": {
+    "G": {
+      "item": "crownfall:sunforged_ingot"
+    },
+    "S": {
+      "item": "crownfall:skyglass_shard"
+    }
+  },
+  "pattern": [
+    " S ",
+    "G G",
+    " G "
+  ],
+  "result": {
+    "item": "crownfall:dawnstone_ring"
+  },
+  "show_notification": true
+}

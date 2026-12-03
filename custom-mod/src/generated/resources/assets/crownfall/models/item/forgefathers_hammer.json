@@ -1,0 +1,26 @@
+{
+  "base": {
+    "parent": "crownfall:item/forgefathers_hammer_held"
+  },
+  "loader": "forge:separate_transforms",
+  "perspectives": {
+    "fixed": {
+      "parent": "minecraft:item/generated",
+      "textures": {
+        "layer0": "crownfall:item/forgefathers_hammer"
+      }
+    },
+    "ground": {
+      "parent": "minecraft:item/generated",
+      "textures": {
+        "layer0": "crownfall:item/forgefathers_hammer"
+      }
+    },
+    "gui": {
+      "parent": "minecraft:item/generated",
+      "textures": {
+        "layer0": "crownfall:item/forgefathers_hammer"
+      }
+    }
+  }
+}

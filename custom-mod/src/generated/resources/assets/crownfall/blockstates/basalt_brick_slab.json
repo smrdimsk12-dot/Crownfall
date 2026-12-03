@@ -1,0 +1,13 @@
+{
+  "variants": {
+    "type=bottom": {
+      "model": "crownfall:block/basalt_brick_slab"
+    },
+    "type=double": {
+      "model": "crownfall:block/basalt_bricks"
+    },
+    "type=top": {
+      "model": "crownfall:block/basalt_brick_slab_top"
+    }
+  }
+}

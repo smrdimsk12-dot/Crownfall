@@ -1,0 +1,24 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "equipment",
+  "key": {
+    "I": {
+      "item": "minecraft:iron_ingot"
+    },
+    "L": {
+      "item": "minecraft:leather"
+    },
+    "W": {
+      "item": "minecraft:white_wool"
+    }
+  },
+  "pattern": [
+    "L L",
+    "IWI",
+    "IWI"
+  ],
+  "result": {
+    "item": "crownfall:squires_steel_chestplate"
+  },
+  "show_notification": true
+}

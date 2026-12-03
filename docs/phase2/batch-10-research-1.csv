@@ -1,0 +1,15 @@
+name,cf_slug,category,side,why,cf_id
+Ancient Aether,ancient-aether,dims,both,Aether add-on (also fixes Redux compat errors),
+The Aether: Lost Content,aether-lost-content,dims,both,Aether add-on (also fixes Redux compat errors),
+Doggy Talents Next,doggy-talents-next,mobs,both,Dog companions that level up,
+Exotic Birds,exotic-birds,mobs,both,Birds for a living world,242830
+Critters and Companions,critters-and-companions,mobs,both,Small ambient creatures,
+Domestication Innovation,domestication-innovation,mobs,both,Pet commands and enchants,
+T.O Magic 'n Extras,to-tweaks-irons-spells,magic,both,Iron's Spells add-on with bosses (filename traveloptics),
+Another Furniture,another-furniture,build,both,Furniture,
+Supplementaries Squared,supplementaries-squared,build,both,Supplementaries add-on,
+Miner's Delight +,miners-delight-plus,food,both,Cave food,
+Ocean's Delight,oceans-delight,food,both,Seafood,
+Dungeon Now Loading,dungeon-now-loading,struct,both,Dungeons,
+Grimoire of Gaia,grimoire-of-gaia,mobs,both,"Fantasy creatures (v4 alpha, KI-45)",
+Not Enough Animations,not-enough-animations,audio,client,Third-person animations,

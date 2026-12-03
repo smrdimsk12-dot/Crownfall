@@ -1,0 +1,10 @@
+{
+  "type": "forge:add_spawns",
+  "biomes": "#crownfall:old_growth_spawn_biomes",
+  "spawners": {
+    "type": "crownfall:wild_elf",
+    "weight": 8,
+    "minCount": 2,
+    "maxCount": 3
+  }
+}

@@ -1,0 +1,15 @@
+{
+  "structures": [
+    {
+      "structure": "crownfall:witch_lair",
+      "weight": 1
+    }
+  ],
+  "placement": {
+    "type": "minecraft:random_spread",
+    "spacing": 60,
+    "separation": 24,
+    "salt": 1486006,
+    "spread_type": "linear"
+  }
+}

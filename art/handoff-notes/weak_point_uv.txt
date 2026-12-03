@@ -1,0 +1,5 @@
+Cracked Box UV offsets (u,v), shared by normal and Ascended atlases.
+knee = 90,60
+shoulder = 80,67
+back = 94,67
+heart = 80,74

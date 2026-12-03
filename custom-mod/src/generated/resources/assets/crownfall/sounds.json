@@ -1,0 +1,2045 @@
+{
+  "entity.bandit.bow_release": {
+    "sounds": [
+      {
+        "type": "event",
+        "name": "entity.arrow.shoot"
+      }
+    ],
+    "subtitle": "subtitles.crownfall.entity.bandit.bow_release"
+  },
+  "entity.bandit.swing": {
+    "sounds": [
+      {
+        "type": "event",
+        "name": "entity.player.attack.sweep"
+      }
+    ],
+    "subtitle": "subtitles.crownfall.entity.bandit.swing"
+  },
+  "entity.bandit.whistle": {
+    "sounds": [
+      {
+        "type": "event",
+        "name": "entity.villager.celebrate"
+      }
+    ],
+    "subtitle": "subtitles.crownfall.entity.bandit.whistle"
+  },
+  "entity.bandit_captain.death": {
+    "sounds": [
+      {
+        "type": "event",
+        "name": "entity.pillager.death"
+      }
+    ],
+    "subtitle": "subtitles.crownfall.entity.bandit_captain.death"
+  },
+  "entity.bandit_captain.horn": {
+    "sounds": [
+      {
+        "type": "event",
+        "name": "event.raid.horn"
+      }
+    ],
+    "subtitle": "subtitles.crownfall.entity.bandit_captain.horn"
+  },
+  "entity.bandit_captain.hurt": {
+    "sounds": [
+      {
+        "type": "event",
+        "name": "entity.pillager.hurt"
+      }
+    ],
+    "subtitle": "subtitles.crownfall.entity.bandit_captain.hurt"
+  },
+  "entity.bandit_captain.kick": {
+    "sounds": [
+      {
+        "type": "event",
+        "name": "entity.player.attack.knockback"
+      }
+    ],
+    "subtitle": "subtitles.crownfall.entity.bandit_captain.kick"
+  },
+  "entity.bandit_captain.laugh": {
+    "sounds": [
+      {
+        "type": "event",
+        "name": "entity.pillager.celebrate"
+      }
+    ],
+    "subtitle": "subtitles.crownfall.entity.bandit_captain.laugh"
+  },
+  "entity.bandit_captain.swing": {
+    "sounds": [
+      {
+        "type": "event",
+        "name": "entity.player.attack.sweep"
+      }
+    ],
+    "subtitle": "subtitles.crownfall.entity.bandit_captain.swing"
+  },
+  "entity.bandit_lord.cleaver_drop": {
+    "sounds": [
+      {
+        "type": "event",
+        "name": "block.anvil.land"
+      }
+    ],
+    "subtitle": "subtitles.crownfall.entity.bandit_lord.cleaver_drop"
+  },
+  "entity.bandit_lord.crash": {
+    "sounds": [
+      {
+        "type": "event",
+        "name": "entity.zombie.attack_wooden_door"
+      }
+    ],
+    "subtitle": "subtitles.crownfall.entity.bandit_lord.crash"
+  },
+  "entity.bandit_lord.impact": {
+    "sounds": [
+      {
+        "type": "event",
+        "name": "entity.generic.explode"
+      }
+    ],
+    "subtitle": "subtitles.crownfall.entity.bandit_lord.impact"
+  },
+  "entity.bandit_lord.roar": {
+    "sounds": [
+      {
+        "type": "event",
+        "name": "entity.ravager.roar"
+      }
+    ],
+    "subtitle": "subtitles.crownfall.entity.bandit_lord.roar"
+  },
+  "entity.bandit_lord.scrape": {
+    "sounds": [
+      {
+        "type": "event",
+        "name": "block.gravel.step"
+      }
+    ],
+    "subtitle": "subtitles.crownfall.entity.bandit_lord.scrape"
+  },
+  "entity.bandit_lord.shield_bash": {
+    "sounds": [
+      {
+        "type": "event",
+        "name": "item.shield.block"
+      }
+    ],
+    "subtitle": "subtitles.crownfall.entity.bandit_lord.shield_bash"
+  },
+  "entity.bandit_lord.swing": {
+    "sounds": [
+      {
+        "type": "event",
+        "name": "entity.player.attack.sweep"
+      }
+    ],
+    "subtitle": "subtitles.crownfall.entity.bandit_lord.swing"
+  },
+  "entity.bandit_lord.whistle": {
+    "sounds": [
+      {
+        "type": "event",
+        "name": "event.raid.horn"
+      }
+    ],
+    "subtitle": "subtitles.crownfall.entity.bandit_lord.whistle"
+  },
+  "entity.bandit_lord.windup": {
+    "sounds": [
+      {
+        "type": "event",
+        "name": "entity.ravager.attack"
+      }
+    ],
+    "subtitle": "subtitles.crownfall.entity.bandit_lord.windup"
+  },
+  "entity.bog_troll.death": {
+    "sounds": [
+      {
+        "type": "event",
+        "name": "entity.generic.death"
+      }
+    ],
+    "subtitle": "subtitles.crownfall.entity.bog_troll.death"
+  },
+  "entity.bog_troll.grunt": {
+    "sounds": [
+      {
+        "type": "event",
+        "name": "entity.ravager.ambient"
+      }
+    ],
+    "subtitle": "subtitles.crownfall.entity.bog_troll.grunt"
+  },
+  "entity.bog_troll.hurt": {
+    "sounds": [
+      {
+        "type": "event",
+        "name": "entity.generic.hurt"
+      }
+    ],
+    "subtitle": "subtitles.crownfall.entity.bog_troll.hurt"
+  },
+  "entity.bog_troll.roar": {
+    "sounds": [
+      {
+        "type": "event",
+        "name": "entity.ravager.roar"
+      }
+    ],
+    "subtitle": "subtitles.crownfall.entity.bog_troll.roar"
+  },
+  "entity.bog_troll.smash": {
+    "sounds": [
+      {
+        "type": "event",
+        "name": "entity.ravager.attack"
+      }
+    ],
+    "subtitle": "subtitles.crownfall.entity.bog_troll.smash"
+  },
+  "entity.bog_troll.snore": {
+    "sounds": [
+      {
+        "type": "event",
+        "name": "entity.fox.sleep"
+      }
+    ],
+    "subtitle": "subtitles.crownfall.entity.bog_troll.snore"
+  },
+  "entity.bog_troll.step": {
+    "sounds": [
+      {
+        "type": "event",
+        "name": "entity.iron_golem.step"
+      }
+    ],
+    "subtitle": "subtitles.crownfall.entity.bog_troll.step"
+  },
+  "entity.bog_troll.throw": {
+    "sounds": [
+      {
+        "type": "event",
+        "name": "entity.snowball.throw"
+      }
+    ],
+    "subtitle": "subtitles.crownfall.entity.bog_troll.throw"
+  },
+  "entity.cliff_goat.bleat": {
+    "sounds": [
+      {
+        "type": "event",
+        "name": "entity.goat.ambient"
+      }
+    ],
+    "subtitle": "subtitles.crownfall.entity.cliff_goat.bleat"
+  },
+  "entity.cliff_goat.hoof": {
+    "sounds": [
+      {
+        "type": "event",
+        "name": "block.stone.step"
+      }
+    ],
+    "subtitle": "subtitles.crownfall.entity.cliff_goat.hoof"
+  },
+  "entity.cliff_goat.leap": {
+    "sounds": [
+      {
+        "type": "event",
+        "name": "entity.goat.long_jump"
+      }
+    ],
+    "subtitle": "subtitles.crownfall.entity.cliff_goat.leap"
+  },
+  "entity.cliff_goat.ram": {
+    "sounds": [
+      {
+        "type": "event",
+        "name": "entity.goat.ram_impact"
+      }
+    ],
+    "subtitle": "subtitles.crownfall.entity.cliff_goat.ram"
+  },
+  "entity.coral_knight.bubbles": {
+    "sounds": [
+      {
+        "type": "event",
+        "name": "entity.drowned.ambient_water"
+      }
+    ],
+    "subtitle": "subtitles.crownfall.entity.coral_knight.bubbles"
+  },
+  "entity.coral_knight.clank": {
+    "sounds": [
+      {
+        "type": "event",
+        "name": "item.armor.equip_chain"
+      }
+    ],
+    "subtitle": "subtitles.crownfall.entity.coral_knight.clank"
+  },
+  "entity.coral_knight.salute": {
+    "sounds": [
+      {
+        "type": "event",
+        "name": "item.armor.equip_iron"
+      }
+    ],
+    "subtitle": "subtitles.crownfall.entity.coral_knight.salute"
+  },
+  "entity.coral_knight.step": {
+    "sounds": [
+      {
+        "type": "event",
+        "name": "entity.drowned.step"
+      }
+    ],
+    "subtitle": "subtitles.crownfall.entity.coral_knight.step"
+  },
+  "entity.crypt_lantern.creak": {
+    "sounds": [
+      {
+        "type": "event",
+        "name": "block.chain.step"
+      }
+    ],
+    "subtitle": "subtitles.crownfall.entity.crypt_lantern.creak"
+  },
+  "entity.crypt_lantern.fizzle": {
+    "sounds": [
+      {
+        "type": "event",
+        "name": "block.fire.extinguish"
+      }
+    ],
+    "subtitle": "subtitles.crownfall.entity.crypt_lantern.fizzle"
+  },
+  "entity.crypt_lantern.flare": {
+    "sounds": [
+      {
+        "type": "event",
+        "name": "entity.blaze.shoot"
+      }
+    ],
+    "subtitle": "subtitles.crownfall.entity.crypt_lantern.flare"
+  },
+  "entity.crypt_lantern.zap": {
+    "sounds": [
+      {
+        "type": "event",
+        "name": "entity.shulker.shoot"
+      }
+    ],
+    "subtitle": "subtitles.crownfall.entity.crypt_lantern.zap"
+  },
+  "entity.cursed_templar.clank": {
+    "sounds": [
+      {
+        "type": "event",
+        "name": "entity.iron_golem.step"
+      }
+    ],
+    "subtitle": "subtitles.crownfall.entity.cursed_templar.clank"
+  },
+  "entity.cursed_templar.collapse": {
+    "sounds": [
+      {
+        "type": "event",
+        "name": "entity.zombie.break_wooden_door"
+      }
+    ],
+    "subtitle": "subtitles.crownfall.entity.cursed_templar.collapse"
+  },
+  "entity.cursed_templar.glint": {
+    "sounds": [
+      {
+        "type": "event",
+        "name": "block.amethyst_block.chime"
+      }
+    ],
+    "subtitle": "subtitles.crownfall.entity.cursed_templar.glint"
+  },
+  "entity.cursed_templar.rise": {
+    "sounds": [
+      {
+        "type": "event",
+        "name": "item.armor.equip_chain"
+      }
+    ],
+    "subtitle": "subtitles.crownfall.entity.cursed_templar.rise"
+  },
+  "entity.cursed_templar.swing": {
+    "sounds": [
+      {
+        "type": "event",
+        "name": "entity.player.attack.sweep"
+      }
+    ],
+    "subtitle": "subtitles.crownfall.entity.cursed_templar.swing"
+  },
+  "entity.cursed_templar.whisper": {
+    "sounds": [
+      {
+        "type": "event",
+        "name": "ambient.soul_sand_valley.mood"
+      }
+    ],
+    "subtitle": "subtitles.crownfall.entity.cursed_templar.whisper"
+  },
+  "entity.deepforge_dwarf.clang": {
+    "sounds": [
+      {
+        "type": "event",
+        "name": "block.anvil.use"
+      }
+    ],
+    "subtitle": "subtitles.crownfall.entity.deepforge_dwarf.clang"
+  },
+  "entity.deepforge_dwarf.greet": {
+    "sounds": [
+      {
+        "type": "event",
+        "name": "entity.villager.ambient"
+      }
+    ],
+    "subtitle": "subtitles.crownfall.entity.deepforge_dwarf.greet"
+  },
+  "entity.deepforge_dwarf.laugh": {
+    "sounds": [
+      {
+        "type": "event",
+        "name": "entity.villager.yes"
+      }
+    ],
+    "subtitle": "subtitles.crownfall.entity.deepforge_dwarf.laugh"
+  },
+  "entity.deepforge_dwarf.whistle": {
+    "sounds": [
+      {
+        "type": "event",
+        "name": "block.note_block.flute"
+      }
+    ],
+    "subtitle": "subtitles.crownfall.entity.deepforge_dwarf.whistle"
+  },
+  "entity.drowned_king.bell": {
+    "sounds": [
+      {
+        "type": "event",
+        "name": "block.bell.use"
+      }
+    ],
+    "subtitle": "subtitles.crownfall.entity.drowned_king.bell"
+  },
+  "entity.drowned_king.bubbles": {
+    "sounds": [
+      {
+        "type": "event",
+        "name": "block.bubble_column.upwards_ambient"
+      }
+    ],
+    "subtitle": "subtitles.crownfall.entity.drowned_king.bubbles"
+  },
+  "entity.drowned_king.groan": {
+    "sounds": [
+      {
+        "type": "event",
+        "name": "entity.elder_guardian.ambient"
+      }
+    ],
+    "subtitle": "subtitles.crownfall.entity.drowned_king.groan"
+  },
+  "entity.drowned_king.last_words": {
+    "sounds": [
+      {
+        "type": "event",
+        "name": "ambient.underwater.exit"
+      }
+    ],
+    "subtitle": "subtitles.crownfall.entity.drowned_king.last_words"
+  },
+  "entity.drowned_king.step": {
+    "sounds": [
+      {
+        "type": "event",
+        "name": "entity.drowned.step"
+      }
+    ],
+    "subtitle": "subtitles.crownfall.entity.drowned_king.step"
+  },
+  "entity.drowned_king.swing": {
+    "sounds": [
+      {
+        "type": "event",
+        "name": "entity.player.attack.sweep"
+      }
+    ],
+    "subtitle": "subtitles.crownfall.entity.drowned_king.swing"
+  },
+  "entity.drowned_king.wave": {
+    "sounds": [
+      {
+        "type": "event",
+        "name": "entity.elder_guardian.curse"
+      }
+    ],
+    "subtitle": "subtitles.crownfall.entity.drowned_king.wave"
+  },
+  "entity.dwarven_automaton.clunk": {
+    "sounds": [
+      {
+        "type": "event",
+        "name": "block.anvil.land"
+      }
+    ],
+    "subtitle": "subtitles.crownfall.entity.dwarven_automaton.clunk"
+  },
+  "entity.dwarven_automaton.hiss": {
+    "sounds": [
+      {
+        "type": "event",
+        "name": "block.fire.extinguish"
+      }
+    ],
+    "subtitle": "subtitles.crownfall.entity.dwarven_automaton.hiss"
+  },
+  "entity.dwarven_automaton.step": {
+    "sounds": [
+      {
+        "type": "event",
+        "name": "entity.iron_golem.step"
+      }
+    ],
+    "subtitle": "subtitles.crownfall.entity.dwarven_automaton.step"
+  },
+  "entity.dwarven_automaton.tick": {
+    "sounds": [
+      {
+        "type": "event",
+        "name": "block.comparator.click"
+      }
+    ],
+    "subtitle": "subtitles.crownfall.entity.dwarven_automaton.tick"
+  },
+  "entity.dwarven_automaton.whir": {
+    "sounds": [
+      {
+        "type": "event",
+        "name": "block.piston.extend"
+      }
+    ],
+    "subtitle": "subtitles.crownfall.entity.dwarven_automaton.whir"
+  },
+  "entity.elowen.chime": {
+    "sounds": [
+      {
+        "type": "event",
+        "name": "block.amethyst_block.chime"
+      }
+    ],
+    "subtitle": "subtitles.crownfall.entity.elowen.chime"
+  },
+  "entity.elowen.laugh": {
+    "sounds": [
+      {
+        "type": "event",
+        "name": "entity.allay.ambient_with_item"
+      }
+    ],
+    "subtitle": "subtitles.crownfall.entity.elowen.laugh"
+  },
+  "entity.ember_salamander.gulp": {
+    "sounds": [
+      {
+        "type": "event",
+        "name": "entity.generic.drink"
+      }
+    ],
+    "subtitle": "subtitles.crownfall.entity.ember_salamander.gulp"
+  },
+  "entity.ember_salamander.hiss": {
+    "sounds": [
+      {
+        "type": "event",
+        "name": "entity.strider.hurt"
+      }
+    ],
+    "subtitle": "subtitles.crownfall.entity.ember_salamander.hiss"
+  },
+  "entity.ember_salamander.spit": {
+    "sounds": [
+      {
+        "type": "event",
+        "name": "entity.blaze.shoot"
+      }
+    ],
+    "subtitle": "subtitles.crownfall.entity.ember_salamander.spit"
+  },
+  "entity.fallen_paladin.armor_step": {
+    "sounds": [
+      {
+        "type": "event",
+        "name": "entity.iron_golem.step"
+      }
+    ],
+    "subtitle": "subtitles.crownfall.entity.fallen_paladin.armor_step"
+  },
+  "entity.fallen_paladin.chant": {
+    "sounds": [
+      {
+        "type": "event",
+        "name": "block.beacon.ambient"
+      }
+    ],
+    "subtitle": "subtitles.crownfall.entity.fallen_paladin.chant"
+  },
+  "entity.fallen_paladin.curse_flare": {
+    "sounds": [
+      {
+        "type": "event",
+        "name": "block.respawn_anchor.deplete"
+      }
+    ],
+    "subtitle": "subtitles.crownfall.entity.fallen_paladin.curse_flare"
+  },
+  "entity.fallen_paladin.glint": {
+    "sounds": [
+      {
+        "type": "event",
+        "name": "block.amethyst_block.chime"
+      }
+    ],
+    "subtitle": "subtitles.crownfall.entity.fallen_paladin.glint"
+  },
+  "entity.fallen_paladin.leap": {
+    "sounds": [
+      {
+        "type": "event",
+        "name": "entity.player.attack.knockback"
+      }
+    ],
+    "subtitle": "subtitles.crownfall.entity.fallen_paladin.leap"
+  },
+  "entity.fallen_paladin.shield_bash": {
+    "sounds": [
+      {
+        "type": "event",
+        "name": "item.shield.block"
+      }
+    ],
+    "subtitle": "subtitles.crownfall.entity.fallen_paladin.shield_bash"
+  },
+  "entity.fallen_paladin.shield_up": {
+    "sounds": [
+      {
+        "type": "event",
+        "name": "item.armor.equip_chain"
+      }
+    ],
+    "subtitle": "subtitles.crownfall.entity.fallen_paladin.shield_up"
+  },
+  "entity.fallen_paladin.slam": {
+    "sounds": [
+      {
+        "type": "event",
+        "name": "entity.generic.explode"
+      }
+    ],
+    "subtitle": "subtitles.crownfall.entity.fallen_paladin.slam"
+  },
+  "entity.fallen_paladin.stagger": {
+    "sounds": [
+      {
+        "type": "event",
+        "name": "entity.iron_golem.damage"
+      }
+    ],
+    "subtitle": "subtitles.crownfall.entity.fallen_paladin.stagger"
+  },
+  "entity.fallen_paladin.swing": {
+    "sounds": [
+      {
+        "type": "event",
+        "name": "entity.player.attack.sweep"
+      }
+    ],
+    "subtitle": "subtitles.crownfall.entity.fallen_paladin.swing"
+  },
+  "entity.fallen_paladin.thrust": {
+    "sounds": [
+      {
+        "type": "event",
+        "name": "item.trident.throw"
+      }
+    ],
+    "subtitle": "subtitles.crownfall.entity.fallen_paladin.thrust"
+  },
+  "entity.fallen_paladin.visor": {
+    "sounds": [
+      {
+        "type": "event",
+        "name": "block.iron_trapdoor.open"
+      }
+    ],
+    "subtitle": "subtitles.crownfall.entity.fallen_paladin.visor"
+  },
+  "entity.fallen_paladin.windup": {
+    "sounds": [
+      {
+        "type": "event",
+        "name": "item.armor.equip_iron"
+      }
+    ],
+    "subtitle": "subtitles.crownfall.entity.fallen_paladin.windup"
+  },
+  "entity.forgefather.anvil": {
+    "sounds": [
+      {
+        "type": "event",
+        "name": "block.anvil.place"
+      }
+    ],
+    "subtitle": "subtitles.crownfall.entity.forgefather.anvil"
+  },
+  "entity.forgefather.bellows": {
+    "sounds": [
+      {
+        "type": "event",
+        "name": "entity.blaze.burn"
+      }
+    ],
+    "subtitle": "subtitles.crownfall.entity.forgefather.bellows"
+  },
+  "entity.forgefather.clank": {
+    "sounds": [
+      {
+        "type": "event",
+        "name": "entity.iron_golem.step"
+      }
+    ],
+    "subtitle": "subtitles.crownfall.entity.forgefather.clank"
+  },
+  "entity.forgefather.cool": {
+    "sounds": [
+      {
+        "type": "event",
+        "name": "block.lava.extinguish"
+      }
+    ],
+    "subtitle": "subtitles.crownfall.entity.forgefather.cool"
+  },
+  "entity.forgefather.hiss": {
+    "sounds": [
+      {
+        "type": "event",
+        "name": "block.fire.extinguish"
+      }
+    ],
+    "subtitle": "subtitles.crownfall.entity.forgefather.hiss"
+  },
+  "entity.forgefather.last_words": {
+    "sounds": [
+      {
+        "type": "event",
+        "name": "block.respawn_anchor.deplete"
+      }
+    ],
+    "subtitle": "subtitles.crownfall.entity.forgefather.last_words"
+  },
+  "entity.forgefather.roar": {
+    "sounds": [
+      {
+        "type": "event",
+        "name": "entity.ravager.roar"
+      }
+    ],
+    "subtitle": "subtitles.crownfall.entity.forgefather.roar"
+  },
+  "entity.forgefather.slam": {
+    "sounds": [
+      {
+        "type": "event",
+        "name": "entity.generic.explode"
+      }
+    ],
+    "subtitle": "subtitles.crownfall.entity.forgefather.slam"
+  },
+  "entity.gilded_colossus.crack": {
+    "sounds": [
+      {
+        "type": "event",
+        "name": "block.glass.break"
+      }
+    ],
+    "subtitle": "subtitles.crownfall.entity.gilded_colossus.crack"
+  },
+  "entity.gilded_colossus.grind": {
+    "sounds": [
+      {
+        "type": "event",
+        "name": "block.grindstone.use"
+      }
+    ],
+    "subtitle": "subtitles.crownfall.entity.gilded_colossus.grind"
+  },
+  "entity.gilded_colossus.hum": {
+    "sounds": [
+      {
+        "type": "event",
+        "name": "block.beacon.ambient"
+      }
+    ],
+    "subtitle": "subtitles.crownfall.entity.gilded_colossus.hum"
+  },
+  "entity.gilded_colossus.slam": {
+    "sounds": [
+      {
+        "type": "event",
+        "name": "block.anvil.land"
+      }
+    ],
+    "subtitle": "subtitles.crownfall.entity.gilded_colossus.slam"
+  },
+  "entity.gilded_colossus.step": {
+    "sounds": [
+      {
+        "type": "event",
+        "name": "entity.iron_golem.step"
+      }
+    ],
+    "subtitle": "subtitles.crownfall.entity.gilded_colossus.step"
+  },
+  "entity.goblin.drum": {
+    "sounds": [
+      {
+        "type": "event",
+        "name": "block.note_block.basedrum"
+      }
+    ],
+    "subtitle": "subtitles.crownfall.entity.goblin.drum"
+  },
+  "entity.goblin.giggle": {
+    "sounds": [
+      {
+        "type": "event",
+        "name": "entity.piglin.ambient"
+      }
+    ],
+    "subtitle": "subtitles.crownfall.entity.goblin.giggle"
+  },
+  "entity.goblin.screech": {
+    "sounds": [
+      {
+        "type": "event",
+        "name": "entity.piglin.hurt"
+      }
+    ],
+    "subtitle": "subtitles.crownfall.entity.goblin.screech"
+  },
+  "entity.goblin.sling_release": {
+    "sounds": [
+      {
+        "type": "event",
+        "name": "entity.snowball.throw"
+      }
+    ],
+    "subtitle": "subtitles.crownfall.entity.goblin.sling_release"
+  },
+  "entity.goblin.sling_whirl": {
+    "sounds": [
+      {
+        "type": "event",
+        "name": "entity.player.attack.nodamage"
+      }
+    ],
+    "subtitle": "subtitles.crownfall.entity.goblin.sling_whirl"
+  },
+  "entity.goblin.stab": {
+    "sounds": [
+      {
+        "type": "event",
+        "name": "entity.player.attack.weak"
+      }
+    ],
+    "subtitle": "subtitles.crownfall.entity.goblin.stab"
+  },
+  "entity.grave_hound.bay": {
+    "sounds": [
+      {
+        "type": "event",
+        "name": "entity.wolf.howl"
+      }
+    ],
+    "subtitle": "subtitles.crownfall.entity.grave_hound.bay"
+  },
+  "entity.grave_hound.bite": {
+    "sounds": [
+      {
+        "type": "event",
+        "name": "entity.wolf.growl"
+      }
+    ],
+    "subtitle": "subtitles.crownfall.entity.grave_hound.bite"
+  },
+  "entity.grave_hound.growl": {
+    "sounds": [
+      {
+        "type": "event",
+        "name": "entity.wolf.growl"
+      }
+    ],
+    "subtitle": "subtitles.crownfall.entity.grave_hound.growl"
+  },
+  "entity.grave_hound.whine": {
+    "sounds": [
+      {
+        "type": "event",
+        "name": "entity.wolf.whine"
+      }
+    ],
+    "subtitle": "subtitles.crownfall.entity.grave_hound.whine"
+  },
+  "entity.grave_hound.whoosh": {
+    "sounds": [
+      {
+        "type": "event",
+        "name": "entity.phantom.flap"
+      }
+    ],
+    "subtitle": "subtitles.crownfall.entity.grave_hound.whoosh"
+  },
+  "entity.grey_stag.bellow": {
+    "sounds": [
+      {
+        "type": "event",
+        "name": "entity.goat.screaming.ambient"
+      }
+    ],
+    "subtitle": "subtitles.crownfall.entity.grey_stag.bellow"
+  },
+  "entity.grey_stag.charge": {
+    "sounds": [
+      {
+        "type": "event",
+        "name": "entity.horse.gallop"
+      }
+    ],
+    "subtitle": "subtitles.crownfall.entity.grey_stag.charge"
+  },
+  "entity.grey_stag.chime": {
+    "sounds": [
+      {
+        "type": "event",
+        "name": "block.amethyst_block.chime"
+      }
+    ],
+    "subtitle": "subtitles.crownfall.entity.grey_stag.chime"
+  },
+  "entity.grey_stag.fade": {
+    "sounds": [
+      {
+        "type": "event",
+        "name": "block.amethyst_block.resonate"
+      }
+    ],
+    "subtitle": "subtitles.crownfall.entity.grey_stag.fade"
+  },
+  "entity.grey_stag.snort": {
+    "sounds": [
+      {
+        "type": "event",
+        "name": "entity.horse.breathe"
+      }
+    ],
+    "subtitle": "subtitles.crownfall.entity.grey_stag.snort"
+  },
+  "entity.grey_stag.stomp": {
+    "sounds": [
+      {
+        "type": "event",
+        "name": "entity.ravager.step"
+      }
+    ],
+    "subtitle": "subtitles.crownfall.entity.grey_stag.stomp"
+  },
+  "entity.hollow_cultist.cast": {
+    "sounds": [
+      {
+        "type": "event",
+        "name": "entity.evoker.cast_spell"
+      }
+    ],
+    "subtitle": "subtitles.crownfall.entity.hollow_cultist.cast"
+  },
+  "entity.hollow_cultist.chant": {
+    "sounds": [
+      {
+        "type": "event",
+        "name": "entity.evoker.prepare_summon"
+      }
+    ],
+    "subtitle": "subtitles.crownfall.entity.hollow_cultist.chant"
+  },
+  "entity.hollow_cultist.fade": {
+    "sounds": [
+      {
+        "type": "event",
+        "name": "entity.vex.death"
+      }
+    ],
+    "subtitle": "subtitles.crownfall.entity.hollow_cultist.fade"
+  },
+  "entity.hollow_cultist.whisper": {
+    "sounds": [
+      {
+        "type": "event",
+        "name": "entity.vex.ambient"
+      }
+    ],
+    "subtitle": "subtitles.crownfall.entity.hollow_cultist.whisper"
+  },
+  "entity.hollow_emperor.armor": {
+    "sounds": [
+      {
+        "type": "event",
+        "name": "item.armor.equip_netherite"
+      }
+    ],
+    "subtitle": "subtitles.crownfall.entity.hollow_emperor.armor"
+  },
+  "entity.hollow_emperor.beam": {
+    "sounds": [
+      {
+        "type": "event",
+        "name": "block.beacon.activate"
+      }
+    ],
+    "subtitle": "subtitles.crownfall.entity.hollow_emperor.beam"
+  },
+  "entity.hollow_emperor.break": {
+    "sounds": [
+      {
+        "type": "event",
+        "name": "entity.zombie.break_wooden_door"
+      }
+    ],
+    "subtitle": "subtitles.crownfall.entity.hollow_emperor.break"
+  },
+  "entity.hollow_emperor.heartbeat": {
+    "sounds": [
+      {
+        "type": "event",
+        "name": "entity.warden.heartbeat"
+      }
+    ],
+    "subtitle": "subtitles.crownfall.entity.hollow_emperor.heartbeat"
+  },
+  "entity.hollow_emperor.host": {
+    "sounds": [
+      {
+        "type": "event",
+        "name": "entity.wither.spawn"
+      }
+    ],
+    "subtitle": "subtitles.crownfall.entity.hollow_emperor.host"
+  },
+  "entity.hollow_emperor.hum": {
+    "sounds": [
+      {
+        "type": "event",
+        "name": "block.beacon.power_select"
+      }
+    ],
+    "subtitle": "subtitles.crownfall.entity.hollow_emperor.hum"
+  },
+  "entity.hollow_emperor.last_words": {
+    "sounds": [
+      {
+        "type": "event",
+        "name": "block.amethyst_block.resonate"
+      }
+    ],
+    "subtitle": "subtitles.crownfall.entity.hollow_emperor.last_words"
+  },
+  "entity.hollow_emperor.step": {
+    "sounds": [
+      {
+        "type": "event",
+        "name": "entity.iron_golem.step"
+      }
+    ],
+    "subtitle": "subtitles.crownfall.entity.hollow_emperor.step"
+  },
+  "entity.hollow_emperor.swing": {
+    "sounds": [
+      {
+        "type": "event",
+        "name": "entity.player.attack.sweep"
+      }
+    ],
+    "subtitle": "subtitles.crownfall.entity.hollow_emperor.swing"
+  },
+  "entity.hollow_king.armor": {
+    "sounds": [
+      {
+        "type": "event",
+        "name": "item.armor.equip_netherite"
+      }
+    ],
+    "subtitle": "subtitles.crownfall.entity.hollow_king.armor"
+  },
+  "entity.hollow_king.bash": {
+    "sounds": [
+      {
+        "type": "event",
+        "name": "item.shield.block"
+      }
+    ],
+    "subtitle": "subtitles.crownfall.entity.hollow_king.bash"
+  },
+  "entity.hollow_king.douse": {
+    "sounds": [
+      {
+        "type": "event",
+        "name": "block.candle.extinguish"
+      }
+    ],
+    "subtitle": "subtitles.crownfall.entity.hollow_king.douse"
+  },
+  "entity.hollow_king.hum": {
+    "sounds": [
+      {
+        "type": "event",
+        "name": "block.beacon.ambient"
+      }
+    ],
+    "subtitle": "subtitles.crownfall.entity.hollow_king.hum"
+  },
+  "entity.hollow_king.last_words": {
+    "sounds": [
+      {
+        "type": "event",
+        "name": "block.respawn_anchor.deplete"
+      }
+    ],
+    "subtitle": "subtitles.crownfall.entity.hollow_king.last_words"
+  },
+  "entity.hollow_king.step": {
+    "sounds": [
+      {
+        "type": "event",
+        "name": "entity.iron_golem.step"
+      }
+    ],
+    "subtitle": "subtitles.crownfall.entity.hollow_king.step"
+  },
+  "entity.hollow_king.stomp": {
+    "sounds": [
+      {
+        "type": "event",
+        "name": "entity.ravager.stunned"
+      }
+    ],
+    "subtitle": "subtitles.crownfall.entity.hollow_king.stomp"
+  },
+  "entity.hollow_king.swing": {
+    "sounds": [
+      {
+        "type": "event",
+        "name": "entity.player.attack.sweep"
+      }
+    ],
+    "subtitle": "subtitles.crownfall.entity.hollow_king.swing"
+  },
+  "entity.hollow_soldier.clank": {
+    "sounds": [
+      {
+        "type": "event",
+        "name": "entity.iron_golem.hurt"
+      }
+    ],
+    "subtitle": "subtitles.crownfall.entity.hollow_soldier.clank"
+  },
+  "entity.hollow_soldier.fade": {
+    "sounds": [
+      {
+        "type": "event",
+        "name": "block.soul_sand.break"
+      }
+    ],
+    "subtitle": "subtitles.crownfall.entity.hollow_soldier.fade"
+  },
+  "entity.hollow_soldier.hum": {
+    "sounds": [
+      {
+        "type": "event",
+        "name": "block.beacon.ambient"
+      }
+    ],
+    "subtitle": "subtitles.crownfall.entity.hollow_soldier.hum"
+  },
+  "entity.hollow_soldier.step": {
+    "sounds": [
+      {
+        "type": "event",
+        "name": "block.netherite_block.step"
+      }
+    ],
+    "subtitle": "subtitles.crownfall.entity.hollow_soldier.step"
+  },
+  "entity.lantern_fish.blub": {
+    "sounds": [
+      {
+        "type": "event",
+        "name": "entity.tropical_fish.ambient"
+      }
+    ],
+    "subtitle": "subtitles.crownfall.entity.lantern_fish.blub"
+  },
+  "entity.lantern_fish.flop": {
+    "sounds": [
+      {
+        "type": "event",
+        "name": "entity.tropical_fish.flop"
+      }
+    ],
+    "subtitle": "subtitles.crownfall.entity.lantern_fish.flop"
+  },
+  "entity.mire_hag.cackle": {
+    "sounds": [
+      {
+        "type": "event",
+        "name": "entity.witch.celebrate"
+      }
+    ],
+    "subtitle": "subtitles.crownfall.entity.mire_hag.cackle"
+  },
+  "entity.mire_hag.chant": {
+    "sounds": [
+      {
+        "type": "event",
+        "name": "entity.evoker.prepare_attack"
+      }
+    ],
+    "subtitle": "subtitles.crownfall.entity.mire_hag.chant"
+  },
+  "entity.mire_hag.death": {
+    "sounds": [
+      {
+        "type": "event",
+        "name": "entity.generic.death"
+      }
+    ],
+    "subtitle": "subtitles.crownfall.entity.mire_hag.death"
+  },
+  "entity.mire_hag.emerge": {
+    "sounds": [
+      {
+        "type": "event",
+        "name": "block.rooted_dirt.break"
+      }
+    ],
+    "subtitle": "subtitles.crownfall.entity.mire_hag.emerge"
+  },
+  "entity.mire_hag.hurt": {
+    "sounds": [
+      {
+        "type": "event",
+        "name": "entity.generic.hurt"
+      }
+    ],
+    "subtitle": "subtitles.crownfall.entity.mire_hag.hurt"
+  },
+  "entity.mire_hag.mutter": {
+    "sounds": [
+      {
+        "type": "event",
+        "name": "entity.witch.ambient"
+      }
+    ],
+    "subtitle": "subtitles.crownfall.entity.mire_hag.mutter"
+  },
+  "entity.mire_hag.sink": {
+    "sounds": [
+      {
+        "type": "event",
+        "name": "block.mud.break"
+      }
+    ],
+    "subtitle": "subtitles.crownfall.entity.mire_hag.sink"
+  },
+  "entity.mire_hag.throw": {
+    "sounds": [
+      {
+        "type": "event",
+        "name": "entity.snowball.throw"
+      }
+    ],
+    "subtitle": "subtitles.crownfall.entity.mire_hag.throw"
+  },
+  "entity.river_otter.chirp": {
+    "sounds": [
+      {
+        "type": "event",
+        "name": "entity.fox.ambient"
+      }
+    ],
+    "subtitle": "subtitles.crownfall.entity.river_otter.chirp"
+  },
+  "entity.river_otter.squeak": {
+    "sounds": [
+      {
+        "type": "event",
+        "name": "entity.bat.hurt"
+      }
+    ],
+    "subtitle": "subtitles.crownfall.entity.river_otter.squeak"
+  },
+  "entity.ser_aldric.grunt": {
+    "sounds": [
+      {
+        "type": "event",
+        "name": "entity.villager.hurt"
+      }
+    ],
+    "subtitle": "subtitles.crownfall.entity.ser_aldric.grunt"
+  },
+  "entity.ser_aldric.hm": {
+    "sounds": [
+      {
+        "type": "event",
+        "name": "entity.villager.ambient"
+      }
+    ],
+    "subtitle": "subtitles.crownfall.entity.ser_aldric.hm"
+  },
+  "entity.ser_aldric.laugh": {
+    "sounds": [
+      {
+        "type": "event",
+        "name": "entity.villager.yes"
+      }
+    ],
+    "subtitle": "subtitles.crownfall.entity.ser_aldric.laugh"
+  },
+  "entity.ser_aldric.sigh": {
+    "sounds": [
+      {
+        "type": "event",
+        "name": "entity.villager.no"
+      }
+    ],
+    "subtitle": "subtitles.crownfall.entity.ser_aldric.sigh"
+  },
+  "entity.ser_aldric.swing": {
+    "sounds": [
+      {
+        "type": "event",
+        "name": "entity.player.attack.sweep"
+      }
+    ],
+    "subtitle": "subtitles.crownfall.entity.ser_aldric.swing"
+  },
+  "entity.siege_warlord.crash": {
+    "sounds": [
+      {
+        "type": "event",
+        "name": "entity.zombie.break_wooden_door"
+      }
+    ],
+    "subtitle": "subtitles.crownfall.entity.siege_warlord.crash"
+  },
+  "entity.siege_warlord.horn": {
+    "sounds": [
+      {
+        "type": "event",
+        "name": "event.raid.horn"
+      }
+    ],
+    "subtitle": "subtitles.crownfall.entity.siege_warlord.horn"
+  },
+  "entity.siege_warlord.laugh": {
+    "sounds": [
+      {
+        "type": "event",
+        "name": "entity.vindicator.celebrate"
+      }
+    ],
+    "subtitle": "subtitles.crownfall.entity.siege_warlord.laugh"
+  },
+  "entity.siege_warlord.order": {
+    "sounds": [
+      {
+        "type": "event",
+        "name": "entity.pillager.celebrate"
+      }
+    ],
+    "subtitle": "subtitles.crownfall.entity.siege_warlord.order"
+  },
+  "entity.siege_warlord.swing": {
+    "sounds": [
+      {
+        "type": "event",
+        "name": "entity.player.attack.sweep"
+      }
+    ],
+    "subtitle": "subtitles.crownfall.entity.siege_warlord.swing"
+  },
+  "entity.sky_harpy.cackle": {
+    "sounds": [
+      {
+        "type": "event",
+        "name": "entity.witch.celebrate"
+      }
+    ],
+    "subtitle": "subtitles.crownfall.entity.sky_harpy.cackle"
+  },
+  "entity.sky_harpy.flap": {
+    "sounds": [
+      {
+        "type": "event",
+        "name": "entity.parrot.fly"
+      }
+    ],
+    "subtitle": "subtitles.crownfall.entity.sky_harpy.flap"
+  },
+  "entity.sky_harpy.jingle": {
+    "sounds": [
+      {
+        "type": "event",
+        "name": "block.note_block.bell"
+      }
+    ],
+    "subtitle": "subtitles.crownfall.entity.sky_harpy.jingle"
+  },
+  "entity.sky_harpy.screech": {
+    "sounds": [
+      {
+        "type": "event",
+        "name": "entity.phantom.ambient"
+      }
+    ],
+    "subtitle": "subtitles.crownfall.entity.sky_harpy.screech"
+  },
+  "entity.sky_harpy.whoosh": {
+    "sounds": [
+      {
+        "type": "event",
+        "name": "entity.phantom.swoop"
+      }
+    ],
+    "subtitle": "subtitles.crownfall.entity.sky_harpy.whoosh"
+  },
+  "entity.sky_whale.breath": {
+    "sounds": [
+      {
+        "type": "event",
+        "name": "entity.horse.breathe"
+      }
+    ],
+    "subtitle": "subtitles.crownfall.entity.sky_whale.breath"
+  },
+  "entity.sky_whale.song": {
+    "sounds": [
+      {
+        "type": "event",
+        "name": "block.conduit.ambient"
+      }
+    ],
+    "subtitle": "subtitles.crownfall.entity.sky_whale.song"
+  },
+  "entity.sky_whale.swoosh": {
+    "sounds": [
+      {
+        "type": "event",
+        "name": "entity.phantom.flap"
+      }
+    ],
+    "subtitle": "subtitles.crownfall.entity.sky_whale.swoosh"
+  },
+  "entity.storm_elemental.gust": {
+    "sounds": [
+      {
+        "type": "event",
+        "name": "item.elytra.flying"
+      }
+    ],
+    "subtitle": "subtitles.crownfall.entity.storm_elemental.gust"
+  },
+  "entity.storm_elemental.rain": {
+    "sounds": [
+      {
+        "type": "event",
+        "name": "weather.rain"
+      }
+    ],
+    "subtitle": "subtitles.crownfall.entity.storm_elemental.rain"
+  },
+  "entity.storm_elemental.rumble": {
+    "sounds": [
+      {
+        "type": "event",
+        "name": "entity.lightning_bolt.thunder"
+      }
+    ],
+    "subtitle": "subtitles.crownfall.entity.storm_elemental.rumble"
+  },
+  "entity.storm_elemental.thud": {
+    "sounds": [
+      {
+        "type": "event",
+        "name": "block.anvil.land"
+      }
+    ],
+    "subtitle": "subtitles.crownfall.entity.storm_elemental.thud"
+  },
+  "entity.storm_elemental.zap": {
+    "sounds": [
+      {
+        "type": "event",
+        "name": "entity.lightning_bolt.impact"
+      }
+    ],
+    "subtitle": "subtitles.crownfall.entity.storm_elemental.zap"
+  },
+  "entity.storm_paladin.crack": {
+    "sounds": [
+      {
+        "type": "event",
+        "name": "entity.lightning_bolt.impact"
+      }
+    ],
+    "subtitle": "subtitles.crownfall.entity.storm_paladin.crack"
+  },
+  "entity.storm_paladin.last_words": {
+    "sounds": [
+      {
+        "type": "event",
+        "name": "block.amethyst_block.chime"
+      }
+    ],
+    "subtitle": "subtitles.crownfall.entity.storm_paladin.last_words"
+  },
+  "entity.storm_paladin.laugh": {
+    "sounds": [
+      {
+        "type": "event",
+        "name": "entity.vindicator.celebrate"
+      }
+    ],
+    "subtitle": "subtitles.crownfall.entity.storm_paladin.laugh"
+  },
+  "entity.storm_paladin.step": {
+    "sounds": [
+      {
+        "type": "event",
+        "name": "block.chain.step"
+      }
+    ],
+    "subtitle": "subtitles.crownfall.entity.storm_paladin.step"
+  },
+  "entity.storm_paladin.swing": {
+    "sounds": [
+      {
+        "type": "event",
+        "name": "entity.player.attack.sweep"
+      }
+    ],
+    "subtitle": "subtitles.crownfall.entity.storm_paladin.swing"
+  },
+  "entity.storm_paladin.thunder": {
+    "sounds": [
+      {
+        "type": "event",
+        "name": "entity.lightning_bolt.thunder"
+      }
+    ],
+    "subtitle": "subtitles.crownfall.entity.storm_paladin.thunder"
+  },
+  "entity.storm_paladin.wind": {
+    "sounds": [
+      {
+        "type": "event",
+        "name": "item.elytra.flying"
+      }
+    ],
+    "subtitle": "subtitles.crownfall.entity.storm_paladin.wind"
+  },
+  "entity.thornling.burrow": {
+    "sounds": [
+      {
+        "type": "event",
+        "name": "block.rooted_dirt.place"
+      }
+    ],
+    "subtitle": "subtitles.crownfall.entity.thornling.burrow"
+  },
+  "entity.thornling.emerge": {
+    "sounds": [
+      {
+        "type": "event",
+        "name": "block.rooted_dirt.break"
+      }
+    ],
+    "subtitle": "subtitles.crownfall.entity.thornling.emerge"
+  },
+  "entity.thornling.rustle": {
+    "sounds": [
+      {
+        "type": "event",
+        "name": "block.azalea_leaves.step"
+      }
+    ],
+    "subtitle": "subtitles.crownfall.entity.thornling.rustle"
+  },
+  "entity.thornling.snap": {
+    "sounds": [
+      {
+        "type": "event",
+        "name": "entity.fox.bite"
+      }
+    ],
+    "subtitle": "subtitles.crownfall.entity.thornling.snap"
+  },
+  "entity.thornling.spit": {
+    "sounds": [
+      {
+        "type": "event",
+        "name": "entity.llama.spit"
+      }
+    ],
+    "subtitle": "subtitles.crownfall.entity.thornling.spit"
+  },
+  "entity.thornling.squeak": {
+    "sounds": [
+      {
+        "type": "event",
+        "name": "entity.bat.hurt"
+      }
+    ],
+    "subtitle": "subtitles.crownfall.entity.thornling.squeak"
+  },
+  "entity.thornmother.bow_draw": {
+    "sounds": [
+      {
+        "type": "event",
+        "name": "item.crossbow.loading_middle"
+      }
+    ],
+    "subtitle": "subtitles.crownfall.entity.thornmother.bow_draw"
+  },
+  "entity.thornmother.call": {
+    "sounds": [
+      {
+        "type": "event",
+        "name": "entity.allay.item_given"
+      }
+    ],
+    "subtitle": "subtitles.crownfall.entity.thornmother.call"
+  },
+  "entity.thornmother.creak": {
+    "sounds": [
+      {
+        "type": "event",
+        "name": "block.wood.step"
+      }
+    ],
+    "subtitle": "subtitles.crownfall.entity.thornmother.creak"
+  },
+  "entity.thornmother.lash": {
+    "sounds": [
+      {
+        "type": "event",
+        "name": "entity.player.attack.sweep"
+      }
+    ],
+    "subtitle": "subtitles.crownfall.entity.thornmother.lash"
+  },
+  "entity.thornmother.roar": {
+    "sounds": [
+      {
+        "type": "event",
+        "name": "entity.ravager.roar"
+      }
+    ],
+    "subtitle": "subtitles.crownfall.entity.thornmother.roar"
+  },
+  "entity.thornmother.root_step": {
+    "sounds": [
+      {
+        "type": "event",
+        "name": "block.root.place"
+      }
+    ],
+    "subtitle": "subtitles.crownfall.entity.thornmother.root_step"
+  },
+  "entity.thornmother.rumble": {
+    "sounds": [
+      {
+        "type": "event",
+        "name": "entity.warden.dig"
+      }
+    ],
+    "subtitle": "subtitles.crownfall.entity.thornmother.rumble"
+  },
+  "entity.thornmother.seed_burst": {
+    "sounds": [
+      {
+        "type": "event",
+        "name": "block.azalea.break"
+      }
+    ],
+    "subtitle": "subtitles.crownfall.entity.thornmother.seed_burst"
+  },
+  "entity.thornmother.sigh": {
+    "sounds": [
+      {
+        "type": "event",
+        "name": "entity.allay.ambient_without_item"
+      }
+    ],
+    "subtitle": "subtitles.crownfall.entity.thornmother.sigh"
+  },
+  "entity.thornmother.spikes": {
+    "sounds": [
+      {
+        "type": "event",
+        "name": "block.pointed_dripstone.break"
+      }
+    ],
+    "subtitle": "subtitles.crownfall.entity.thornmother.spikes"
+  },
+  "entity.thornmother.starlings": {
+    "sounds": [
+      {
+        "type": "event",
+        "name": "entity.parrot.fly"
+      }
+    ],
+    "subtitle": "subtitles.crownfall.entity.thornmother.starlings"
+  },
+  "entity.thornmother.thorn_shot": {
+    "sounds": [
+      {
+        "type": "event",
+        "name": "entity.llama.spit"
+      }
+    ],
+    "subtitle": "subtitles.crownfall.entity.thornmother.thorn_shot"
+  },
+  "entity.thornmother.uproot": {
+    "sounds": [
+      {
+        "type": "event",
+        "name": "block.rooted_dirt.break"
+      }
+    ],
+    "subtitle": "subtitles.crownfall.entity.thornmother.uproot"
+  },
+  "entity.tide_wraith.chime": {
+    "sounds": [
+      {
+        "type": "event",
+        "name": "block.amethyst_block.chime"
+      }
+    ],
+    "subtitle": "subtitles.crownfall.entity.tide_wraith.chime"
+  },
+  "entity.tide_wraith.gurgle": {
+    "sounds": [
+      {
+        "type": "event",
+        "name": "entity.drowned.ambient_water"
+      }
+    ],
+    "subtitle": "subtitles.crownfall.entity.tide_wraith.gurgle"
+  },
+  "entity.tide_wraith.moan": {
+    "sounds": [
+      {
+        "type": "event",
+        "name": "entity.drowned.ambient"
+      }
+    ],
+    "subtitle": "subtitles.crownfall.entity.tide_wraith.moan"
+  },
+  "entity.tide_wraith.splash": {
+    "sounds": [
+      {
+        "type": "event",
+        "name": "entity.generic.splash"
+      }
+    ],
+    "subtitle": "subtitles.crownfall.entity.tide_wraith.splash"
+  },
+  "entity.traveller.gasp": {
+    "sounds": [
+      {
+        "type": "event",
+        "name": "entity.wandering_trader.hurt"
+      }
+    ],
+    "subtitle": "subtitles.crownfall.entity.traveller.gasp"
+  },
+  "entity.traveller.greet": {
+    "sounds": [
+      {
+        "type": "event",
+        "name": "entity.wandering_trader.yes"
+      }
+    ],
+    "subtitle": "subtitles.crownfall.entity.traveller.greet"
+  },
+  "entity.traveller.hum": {
+    "sounds": [
+      {
+        "type": "event",
+        "name": "entity.wandering_trader.ambient"
+      }
+    ],
+    "subtitle": "subtitles.crownfall.entity.traveller.hum"
+  },
+  "entity.traveller.jingle": {
+    "sounds": [
+      {
+        "type": "event",
+        "name": "block.chain.step"
+      }
+    ],
+    "subtitle": "subtitles.crownfall.entity.traveller.jingle"
+  },
+  "entity.treant.crack": {
+    "sounds": [
+      {
+        "type": "event",
+        "name": "block.wood.break"
+      }
+    ],
+    "subtitle": "subtitles.crownfall.entity.treant.crack"
+  },
+  "entity.treant.creak": {
+    "sounds": [
+      {
+        "type": "event",
+        "name": "block.wood.step"
+      }
+    ],
+    "subtitle": "subtitles.crownfall.entity.treant.creak"
+  },
+  "entity.treant.fall": {
+    "sounds": [
+      {
+        "type": "event",
+        "name": "entity.zombie.break_wooden_door"
+      }
+    ],
+    "subtitle": "subtitles.crownfall.entity.treant.fall"
+  },
+  "entity.treant.groan": {
+    "sounds": [
+      {
+        "type": "event",
+        "name": "entity.ravager.ambient"
+      }
+    ],
+    "subtitle": "subtitles.crownfall.entity.treant.groan"
+  },
+  "entity.treant.slam": {
+    "sounds": [
+      {
+        "type": "event",
+        "name": "entity.generic.explode"
+      }
+    ],
+    "subtitle": "subtitles.crownfall.entity.treant.slam"
+  },
+  "entity.treant.step": {
+    "sounds": [
+      {
+        "type": "event",
+        "name": "entity.iron_golem.step"
+      }
+    ],
+    "subtitle": "subtitles.crownfall.entity.treant.step"
+  },
+  "entity.treant.swish": {
+    "sounds": [
+      {
+        "type": "event",
+        "name": "entity.player.attack.sweep"
+      }
+    ],
+    "subtitle": "subtitles.crownfall.entity.treant.swish"
+  },
+  "entity.void_sovereign.bell": {
+    "sounds": [
+      {
+        "type": "event",
+        "name": "block.bell.use"
+      }
+    ],
+    "subtitle": "subtitles.crownfall.entity.void_sovereign.bell"
+  },
+  "entity.void_sovereign.last_words": {
+    "sounds": [
+      {
+        "type": "event",
+        "name": "block.bell.resonate"
+      }
+    ],
+    "subtitle": "subtitles.crownfall.entity.void_sovereign.last_words"
+  },
+  "entity.void_sovereign.page": {
+    "sounds": [
+      {
+        "type": "event",
+        "name": "item.book.page_turn"
+      }
+    ],
+    "subtitle": "subtitles.crownfall.entity.void_sovereign.page"
+  },
+  "entity.void_sovereign.proclaim": {
+    "sounds": [
+      {
+        "type": "event",
+        "name": "entity.evoker.prepare_summon"
+      }
+    ],
+    "subtitle": "subtitles.crownfall.entity.void_sovereign.proclaim"
+  },
+  "entity.void_sovereign.whoosh": {
+    "sounds": [
+      {
+        "type": "event",
+        "name": "entity.ender_pearl.throw"
+      }
+    ],
+    "subtitle": "subtitles.crownfall.entity.void_sovereign.whoosh"
+  },
+  "entity.wild_elf.bow_draw": {
+    "sounds": [
+      {
+        "type": "event",
+        "name": "item.crossbow.loading_middle"
+      }
+    ],
+    "subtitle": "subtitles.crownfall.entity.wild_elf.bow_draw"
+  },
+  "entity.wild_elf.bow_release": {
+    "sounds": [
+      {
+        "type": "event",
+        "name": "entity.arrow.shoot"
+      }
+    ],
+    "subtitle": "subtitles.crownfall.entity.wild_elf.bow_release"
+  },
+  "entity.wild_elf.death": {
+    "sounds": [
+      {
+        "type": "event",
+        "name": "entity.generic.death"
+      }
+    ],
+    "subtitle": "subtitles.crownfall.entity.wild_elf.death"
+  },
+  "entity.wild_elf.hurt": {
+    "sounds": [
+      {
+        "type": "event",
+        "name": "entity.generic.hurt"
+      }
+    ],
+    "subtitle": "subtitles.crownfall.entity.wild_elf.hurt"
+  },
+  "entity.wild_elf.leap": {
+    "sounds": [
+      {
+        "type": "event",
+        "name": "entity.goat.long_jump"
+      }
+    ],
+    "subtitle": "subtitles.crownfall.entity.wild_elf.leap"
+  },
+  "entity.wild_elf.slash": {
+    "sounds": [
+      {
+        "type": "event",
+        "name": "entity.player.attack.sweep"
+      }
+    ],
+    "subtitle": "subtitles.crownfall.entity.wild_elf.slash"
+  },
+  "entity.witch_queen.bubble": {
+    "sounds": [
+      {
+        "type": "event",
+        "name": "block.bubble_column.upwards_ambient"
+      }
+    ],
+    "subtitle": "subtitles.crownfall.entity.witch_queen.bubble"
+  },
+  "entity.witch_queen.cast": {
+    "sounds": [
+      {
+        "type": "event",
+        "name": "entity.witch.throw"
+      }
+    ],
+    "subtitle": "subtitles.crownfall.entity.witch_queen.cast"
+  },
+  "entity.witch_queen.hum": {
+    "sounds": [
+      {
+        "type": "event",
+        "name": "entity.allay.ambient_without_item"
+      }
+    ],
+    "subtitle": "subtitles.crownfall.entity.witch_queen.hum"
+  },
+  "entity.witch_queen.last_words": {
+    "sounds": [
+      {
+        "type": "event",
+        "name": "block.amethyst_block.chime"
+      }
+    ],
+    "subtitle": "subtitles.crownfall.entity.witch_queen.last_words"
+  },
+  "entity.witch_queen.shatter": {
+    "sounds": [
+      {
+        "type": "event",
+        "name": "entity.splash_potion.break"
+      }
+    ],
+    "subtitle": "subtitles.crownfall.entity.witch_queen.shatter"
+  },
+  "entity.witch_queen.sigh": {
+    "sounds": [
+      {
+        "type": "event",
+        "name": "entity.witch.hurt"
+      }
+    ],
+    "subtitle": "subtitles.crownfall.entity.witch_queen.sigh"
+  },
+  "entity.witch_queen.squelch": {
+    "sounds": [
+      {
+        "type": "event",
+        "name": "block.mud.break"
+      }
+    ],
+    "subtitle": "subtitles.crownfall.entity.witch_queen.squelch"
+  }
+}

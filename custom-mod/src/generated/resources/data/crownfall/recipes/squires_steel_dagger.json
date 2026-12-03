@@ -1,0 +1,20 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "equipment",
+  "key": {
+    "I": {
+      "item": "minecraft:iron_ingot"
+    },
+    "L": {
+      "item": "minecraft:leather"
+    }
+  },
+  "pattern": [
+    "I",
+    "L"
+  ],
+  "result": {
+    "item": "crownfall:squires_steel_dagger"
+  },
+  "show_notification": true
+}

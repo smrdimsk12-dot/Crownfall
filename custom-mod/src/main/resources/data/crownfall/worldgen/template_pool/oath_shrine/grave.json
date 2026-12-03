@@ -1,0 +1,15 @@
+{
+  "name": "crownfall:oath_shrine/grave",
+  "fallback": "minecraft:empty",
+  "elements": [
+    {
+      "weight": 1,
+      "element": {
+        "element_type": "crownfall:marker_pool_element",
+        "location": "crownfall:oath_shrine/grave",
+        "processors": "crownfall:oath_shrine",
+        "projection": "rigid"
+      }
+    }
+  ]
+}

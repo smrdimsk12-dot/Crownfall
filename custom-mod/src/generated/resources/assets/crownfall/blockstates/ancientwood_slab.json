@@ -1,0 +1,13 @@
+{
+  "variants": {
+    "type=bottom": {
+      "model": "crownfall:block/ancientwood_slab"
+    },
+    "type=double": {
+      "model": "crownfall:block/ancientwood_planks"
+    },
+    "type=top": {
+      "model": "crownfall:block/ancientwood_slab_top"
+    }
+  }
+}

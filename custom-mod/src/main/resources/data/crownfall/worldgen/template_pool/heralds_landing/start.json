@@ -1,0 +1,15 @@
+{
+  "name": "crownfall:heralds_landing/start",
+  "fallback": "minecraft:empty",
+  "elements": [
+    {
+      "weight": 1,
+      "element": {
+        "element_type": "crownfall:marker_pool_element",
+        "location": "crownfall:heralds_landing/landing",
+        "processors": "crownfall:heralds_landing",
+        "projection": "rigid"
+      }
+    }
+  ]
+}

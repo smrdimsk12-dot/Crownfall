@@ -1,0 +1,40 @@
+{
+  "parent": "crownfall:root",
+  "criteria": {
+    "killed_thornmother": {
+      "conditions": {
+        "entity": [
+          {
+            "condition": "minecraft:entity_properties",
+            "entity": "this",
+            "predicate": {
+              "type": "crownfall:thornmother"
+            }
+          }
+        ]
+      },
+      "trigger": "minecraft:player_killed_entity"
+    }
+  },
+  "display": {
+    "announce_to_chat": true,
+    "description": {
+      "translate": "advancements.crownfall.thornmother.description"
+    },
+    "frame": "challenge",
+    "hidden": false,
+    "icon": {
+      "item": "crownfall:shard_of_wood"
+    },
+    "show_toast": true,
+    "title": {
+      "translate": "advancements.crownfall.thornmother.title"
+    }
+  },
+  "requirements": [
+    [
+      "killed_thornmother"
+    ]
+  ],
+  "sends_telemetry_event": true
+}

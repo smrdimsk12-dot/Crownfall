@@ -1,0 +1,10 @@
+{
+  "type": "forge:add_spawns",
+  "biomes": "#crownfall:glowmoth_spawn_biomes",
+  "spawners": {
+    "type": "crownfall:glowmoth",
+    "weight": 10,
+    "minCount": 2,
+    "maxCount": 4
+  }
+}

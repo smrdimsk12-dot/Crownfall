@@ -1,0 +1,24 @@
+{
+  "name": "crownfall:bandit_fort/tower",
+  "fallback": "minecraft:empty",
+  "elements": [
+    {
+      "weight": 1,
+      "element": {
+        "element_type": "crownfall:marker_pool_element",
+        "location": "crownfall:bandit_fort/tower_intact",
+        "processors": "crownfall:bandit_fort",
+        "projection": "rigid"
+      }
+    },
+    {
+      "weight": 1,
+      "element": {
+        "element_type": "crownfall:marker_pool_element",
+        "location": "crownfall:bandit_fort/tower_ruined",
+        "processors": "crownfall:bandit_fort",
+        "projection": "rigid"
+      }
+    }
+  ]
+}

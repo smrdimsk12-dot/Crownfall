@@ -1,0 +1,124 @@
+{
+	"format_version": "1.20.1",
+	"credit": "Made with Blockbench",
+	"texture_size": [64, 64],
+	"textures": {
+		"0": "crownfall:item/eternium_greatsword_held"
+	},
+	"elements": [
+		{
+			"name": "pommel",
+			"from": [7, 0, 7],
+			"to": [9, 2, 9],
+			"rotation": {"angle": 0, "axis": "y", "origin": [8, 8, 8]},
+			"faces": {
+				"north": {"uv": [11, 0, 11.5, 0.5], "texture": "#0"},
+				"east": {"uv": [11.5, 0, 12, 0.5], "texture": "#0"},
+				"south": {"uv": [12, 0, 12.5, 0.5], "texture": "#0"},
+				"west": {"uv": [12.5, 0, 13, 0.5], "texture": "#0"},
+				"up": {"uv": [13, 0, 13.5, 0.5], "texture": "#0"},
+				"down": {"uv": [13.5, 0, 14, 0.5], "texture": "#0"}
+			}
+		},
+		{
+			"name": "grip",
+			"from": [7, 2, 7],
+			"to": [9, 10, 9],
+			"rotation": {"angle": 0, "axis": "y", "origin": [8, 8, 8]},
+			"faces": {
+				"north": {"uv": [2, 0, 2.5, 2], "texture": "#0"},
+				"east": {"uv": [2.5, 0, 3, 2], "texture": "#0"},
+				"south": {"uv": [3, 0, 3.5, 2], "texture": "#0"},
+				"west": {"uv": [3.5, 0, 4, 2], "texture": "#0"},
+				"up": {"uv": [14, 0, 14.5, 0.5], "texture": "#0"},
+				"down": {"uv": [14.5, 0, 15, 0.5], "texture": "#0"}
+			}
+		},
+		{
+			"name": "guard",
+			"from": [4, 10, 7],
+			"to": [12, 11, 9],
+			"rotation": {"angle": 0, "axis": "y", "origin": [8, 8, 8]},
+			"faces": {
+				"north": {"uv": [7, 0.5, 9, 0.75], "texture": "#0"},
+				"east": {"uv": [12.5, 0.5, 13, 0.75], "texture": "#0"},
+				"south": {"uv": [9, 0.5, 11, 0.75], "texture": "#0"},
+				"west": {"uv": [13, 0.5, 13.5, 0.75], "texture": "#0"},
+				"up": {"uv": [7, 0, 9, 0.5], "texture": "#0"},
+				"down": {"uv": [9, 0, 11, 0.5], "texture": "#0"}
+			}
+		},
+		{
+			"name": "star",
+			"from": [6.5, 10.5, 6.5],
+			"to": [9.5, 13.5, 7.5],
+			"rotation": {"angle": 0, "axis": "y", "origin": [8, 8, 8]},
+			"faces": {
+				"north": {"uv": [4, 0, 4.75, 0.75], "texture": "#0"},
+				"east": {"uv": [5.5, 0, 5.75, 0.75], "texture": "#0"},
+				"south": {"uv": [4.75, 0, 5.5, 0.75], "texture": "#0"},
+				"west": {"uv": [5.75, 0, 6, 0.75], "texture": "#0"},
+				"up": {"uv": [15, 0, 15.75, 0.25], "texture": "#0"},
+				"down": {"uv": [15, 0.25, 15.75, 0.5], "texture": "#0"}
+			}
+		},
+		{
+			"name": "blade",
+			"from": [6.5, 11, 7.5],
+			"to": [9.5, 29, 8.5],
+			"rotation": {"angle": 0, "axis": "y", "origin": [8, 8, 8]},
+			"faces": {
+				"north": {"uv": [0, 0, 0.75, 4.5], "texture": "#0"},
+				"east": {"uv": [1.5, 0, 1.75, 4.5], "texture": "#0"},
+				"south": {"uv": [0.75, 0, 1.5, 4.5], "texture": "#0"},
+				"west": {"uv": [1.75, 0, 2, 4.5], "texture": "#0"},
+				"up": {"uv": [11, 0.5, 11.75, 0.75], "texture": "#0"},
+				"down": {"uv": [11.75, 0.5, 12.5, 0.75], "texture": "#0"}
+			}
+		},
+		{
+			"name": "tip",
+			"from": [7.5, 29, 7.5],
+			"to": [8.5, 32, 8.5],
+			"rotation": {"angle": 0, "axis": "y", "origin": [8, 8, 8]},
+			"faces": {
+				"north": {"uv": [6, 0, 6.25, 0.75], "texture": "#0"},
+				"east": {"uv": [6.25, 0, 6.5, 0.75], "texture": "#0"},
+				"south": {"uv": [6.5, 0, 6.75, 0.75], "texture": "#0"},
+				"west": {"uv": [6.75, 0, 7, 0.75], "texture": "#0"},
+				"up": {"uv": [15.75, 0, 16, 0.25], "texture": "#0"},
+				"down": {"uv": [15.75, 0.25, 16, 0.5], "texture": "#0"}
+			}
+		}
+	],
+	"display": {
+		"thirdperson_righthand": {
+			"rotation": [0, -90, 10],
+			"translation": [0, -0.23, -3.93],
+			"scale": [0.85, 0.85, 0.85]
+		},
+		"thirdperson_lefthand": {
+			"rotation": [0, 90, -10],
+			"translation": [0, -0.23, -3.93],
+			"scale": [0.85, 0.85, 0.85]
+		},
+		"firstperson_righthand": {
+			"rotation": [0, -90, -20],
+			"translation": [1.13, 2.04, -3.63],
+			"scale": [0.68, 0.68, 0.68]
+		},
+		"firstperson_lefthand": {
+			"rotation": [0, 90, 20],
+			"translation": [1.13, 2.04, -3.63],
+			"scale": [0.68, 0.68, 0.68]
+		},
+		"ground": {
+			"translation": [0, 2, 0],
+			"scale": [0.5, 0.5, 0.5]
+		},
+		"fixed": {
+			"rotation": [0, 0, -45],
+			"scale": [0.5, 0.5, 0.5]
+		}
+	}
+}

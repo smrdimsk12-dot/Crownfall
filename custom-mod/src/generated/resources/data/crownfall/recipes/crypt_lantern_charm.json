@@ -1,0 +1,18 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "misc",
+  "ingredients": [
+    {
+      "item": "crownfall:crypt_lantern_block"
+    },
+    {
+      "item": "minecraft:chain"
+    },
+    {
+      "item": "crownfall:abyssal_ingot"
+    }
+  ],
+  "result": {
+    "item": "crownfall:crypt_lantern_charm"
+  }
+}

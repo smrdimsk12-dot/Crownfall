@@ -1,0 +1,758 @@
+{
+  "format_version": "1.12.0",
+  "minecraft:geometry": [
+    {
+      "description": {
+        "identifier": "geometry.hollow_soldier",
+        "texture_width": 64,
+        "texture_height": 64,
+        "visible_bounds_width": 3,
+        "visible_bounds_height": 3.5,
+        "visible_bounds_offset": [
+          0,
+          1.25,
+          0
+        ]
+      },
+      "bones": [
+        {
+          "name": "root",
+          "pivot": [
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "name": "right_thigh",
+          "parent": "root",
+          "pivot": [
+            -2,
+            12,
+            0
+          ],
+          "cubes": [
+            {
+              "origin": [
+                -4,
+                6,
+                -2
+              ],
+              "size": [
+                4,
+                6,
+                4
+              ],
+              "inflate": 0.25,
+              "uv": [
+                48,
+                0
+              ]
+            }
+          ]
+        },
+        {
+          "name": "right_shin",
+          "parent": "right_thigh",
+          "pivot": [
+            -2,
+            6,
+            0
+          ],
+          "cubes": [
+            {
+              "origin": [
+                -4,
+                0,
+                -2
+              ],
+              "size": [
+                4,
+                6,
+                4
+              ],
+              "inflate": 0.25,
+              "uv": [
+                0,
+                0
+              ]
+            },
+            {
+              "origin": [
+                -4,
+                0,
+                -3
+              ],
+              "size": [
+                4,
+                2,
+                5
+              ],
+              "inflate": 0.5,
+              "uv": [
+                19,
+                56
+              ]
+            }
+          ]
+        },
+        {
+          "name": "left_thigh",
+          "parent": "root",
+          "pivot": [
+            2,
+            12,
+            0
+          ],
+          "cubes": [
+            {
+              "origin": [
+                0,
+                6,
+                -2
+              ],
+              "size": [
+                4,
+                6,
+                4
+              ],
+              "inflate": 0.25,
+              "uv": [
+                48,
+                0
+              ],
+              "mirror": true
+            }
+          ]
+        },
+        {
+          "name": "left_shin",
+          "parent": "left_thigh",
+          "pivot": [
+            2,
+            6,
+            0
+          ],
+          "cubes": [
+            {
+              "origin": [
+                0,
+                0,
+                -2
+              ],
+              "size": [
+                4,
+                6,
+                4
+              ],
+              "inflate": 0.25,
+              "uv": [
+                0,
+                0
+              ],
+              "mirror": true
+            },
+            {
+              "origin": [
+                0,
+                0,
+                -3
+              ],
+              "size": [
+                4,
+                2,
+                5
+              ],
+              "inflate": 0.5,
+              "uv": [
+                19,
+                56
+              ],
+              "mirror": true
+            }
+          ]
+        },
+        {
+          "name": "body",
+          "parent": "root",
+          "pivot": [
+            0,
+            12,
+            0
+          ],
+          "cubes": [
+            {
+              "origin": [
+                -4,
+                12,
+                -2
+              ],
+              "size": [
+                8,
+                12,
+                4
+              ],
+              "inflate": 0.25,
+              "uv": [
+                40,
+                34
+              ]
+            },
+            {
+              "origin": [
+                -4,
+                12,
+                -2
+              ],
+              "size": [
+                8,
+                10,
+                4
+              ],
+              "inflate": 0.5,
+              "uv": [
+                0,
+                40
+              ]
+            }
+          ]
+        },
+        {
+          "name": "fauld",
+          "parent": "body",
+          "pivot": [
+            0,
+            12,
+            0
+          ],
+          "cubes": [
+            {
+              "origin": [
+                -4,
+                9,
+                -2
+              ],
+              "size": [
+                8,
+                3,
+                4
+              ],
+              "inflate": 0.75,
+              "uv": [
+                0,
+                54
+              ]
+            }
+          ]
+        },
+        {
+          "name": "cape",
+          "parent": "body",
+          "pivot": [
+            0,
+            24,
+            2.5
+          ],
+          "cubes": [
+            {
+              "origin": [
+                -4.5,
+                4,
+                2.5
+              ],
+              "size": [
+                9,
+                20,
+                1
+              ],
+              "uv": [
+                0,
+                18
+              ]
+            }
+          ]
+        },
+        {
+          "name": "lantern",
+          "parent": "body",
+          "pivot": [
+            4,
+            12,
+            -1
+          ],
+          "cubes": [
+            {
+              "origin": [
+                2.5,
+                7,
+                -2.5
+              ],
+              "size": [
+                3,
+                4,
+                3
+              ],
+              "uv": [
+                50,
+                10
+              ]
+            },
+            {
+              "origin": [
+                3.5,
+                11,
+                -1.5
+              ],
+              "size": [
+                1,
+                2,
+                1
+              ],
+              "uv": [
+                0,
+                0
+              ]
+            }
+          ]
+        },
+        {
+          "name": "head",
+          "parent": "body",
+          "pivot": [
+            0,
+            24,
+            0
+          ],
+          "cubes": [
+            {
+              "origin": [
+                -3,
+                24,
+                -3
+              ],
+              "size": [
+                6,
+                7,
+                6
+              ],
+              "uv": [
+                24,
+                0
+              ]
+            }
+          ]
+        },
+        {
+          "name": "great_helm",
+          "parent": "head",
+          "pivot": [
+            0,
+            24,
+            0
+          ],
+          "cubes": [
+            {
+              "origin": [
+                -4,
+                24,
+                -4
+              ],
+              "size": [
+                8,
+                9,
+                8
+              ],
+              "inflate": 0.25,
+              "uv": [
+                26,
+                10
+              ]
+            },
+            {
+              "origin": [
+                -4,
+                33,
+                -0.5
+              ],
+              "size": [
+                8,
+                2,
+                1
+              ],
+              "uv": [
+                40,
+                27
+              ]
+            }
+          ]
+        },
+        {
+          "name": "hood",
+          "parent": "head",
+          "pivot": [
+            0,
+            24,
+            0
+          ],
+          "cubes": [
+            {
+              "origin": [
+                -4,
+                23,
+                -4
+              ],
+              "size": [
+                8,
+                9,
+                8
+              ],
+              "inflate": 0.5,
+              "uv": [
+                0,
+                23
+              ]
+            },
+            {
+              "origin": [
+                -5,
+                22,
+                -3
+              ],
+              "size": [
+                10,
+                2,
+                6
+              ],
+              "inflate": 0.5,
+              "uv": [
+                24,
+                13
+              ]
+            }
+          ]
+        },
+        {
+          "name": "pauldrons",
+          "parent": "body",
+          "pivot": [
+            0,
+            22,
+            0
+          ],
+          "cubes": [
+            {
+              "origin": [
+                -9,
+                20,
+                -3
+              ],
+              "size": [
+                6,
+                4,
+                6
+              ],
+              "inflate": 0.25,
+              "uv": [
+                18,
+                0
+              ]
+            },
+            {
+              "origin": [
+                3,
+                20,
+                -3
+              ],
+              "size": [
+                6,
+                4,
+                6
+              ],
+              "inflate": 0.25,
+              "uv": [
+                18,
+                0
+              ],
+              "mirror": true
+            }
+          ]
+        },
+        {
+          "name": "right_upper_arm",
+          "parent": "body",
+          "pivot": [
+            -5,
+            22,
+            0
+          ],
+          "cubes": [
+            {
+              "origin": [
+                -8,
+                17,
+                -2
+              ],
+              "size": [
+                4,
+                5,
+                4
+              ],
+              "inflate": 0.25,
+              "uv": [
+                36,
+                50
+              ]
+            }
+          ]
+        },
+        {
+          "name": "right_forearm",
+          "parent": "right_upper_arm",
+          "pivot": [
+            -6,
+            17,
+            0
+          ],
+          "cubes": [
+            {
+              "origin": [
+                -8,
+                11,
+                -2
+              ],
+              "size": [
+                4,
+                6,
+                4
+              ],
+              "inflate": 0.25,
+              "uv": [
+                24,
+                44
+              ]
+            }
+          ]
+        },
+        {
+          "name": "longsword",
+          "parent": "right_forearm",
+          "pivot": [
+            -6,
+            13,
+            0
+          ],
+          "cubes": [
+            {
+              "origin": [
+                -6.5,
+                12.5,
+                -1
+              ],
+              "size": [
+                1,
+                1,
+                4
+              ],
+              "uv": [
+                36,
+                0
+              ]
+            },
+            {
+              "origin": [
+                -9,
+                12.5,
+                -2
+              ],
+              "size": [
+                6,
+                1,
+                1
+              ],
+              "uv": [
+                0,
+                10
+              ]
+            },
+            {
+              "origin": [
+                -6.5,
+                12,
+                -18
+              ],
+              "size": [
+                1,
+                2,
+                16
+              ],
+              "uv": [
+                0,
+                0
+              ]
+            }
+          ]
+        },
+        {
+          "name": "spear",
+          "parent": "right_forearm",
+          "pivot": [
+            -6,
+            13,
+            0
+          ],
+          "cubes": [
+            {
+              "origin": [
+                -6.5,
+                12.5,
+                -22
+              ],
+              "size": [
+                1,
+                1,
+                22
+              ],
+              "uv": [
+                0,
+                0
+              ]
+            },
+            {
+              "origin": [
+                -6.5,
+                12.5,
+                0
+              ],
+              "size": [
+                1,
+                1,
+                12
+              ],
+              "uv": [
+                34,
+                21
+              ]
+            },
+            {
+              "origin": [
+                -6.5,
+                11,
+                -27
+              ],
+              "size": [
+                1,
+                4,
+                5
+              ],
+              "uv": [
+                0,
+                10
+              ]
+            },
+            {
+              "origin": [
+                -6.5,
+                13.5,
+                -22
+              ],
+              "size": [
+                1,
+                4,
+                4
+              ],
+              "uv": [
+                12,
+                6
+              ]
+            }
+          ]
+        },
+        {
+          "name": "left_upper_arm",
+          "parent": "body",
+          "pivot": [
+            5,
+            22,
+            0
+          ],
+          "cubes": [
+            {
+              "origin": [
+                4,
+                17,
+                -2
+              ],
+              "size": [
+                4,
+                5,
+                4
+              ],
+              "inflate": 0.25,
+              "uv": [
+                36,
+                50
+              ],
+              "mirror": true
+            }
+          ]
+        },
+        {
+          "name": "left_forearm",
+          "parent": "left_upper_arm",
+          "pivot": [
+            6,
+            17,
+            0
+          ],
+          "cubes": [
+            {
+              "origin": [
+                4,
+                11,
+                -2
+              ],
+              "size": [
+                4,
+                6,
+                4
+              ],
+              "inflate": 0.25,
+              "uv": [
+                24,
+                44
+              ],
+              "mirror": true
+            }
+          ]
+        },
+        {
+          "name": "tower_shield",
+          "parent": "left_forearm",
+          "pivot": [
+            6,
+            14,
+            -3
+          ],
+          "cubes": [
+            {
+              "origin": [
+                1.5,
+                8,
+                -4
+              ],
+              "size": [
+                9,
+                16,
+                1
+              ],
+              "uv": [
+                20,
+                27
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

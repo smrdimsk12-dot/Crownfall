@@ -1,0 +1,190 @@
+{
+  "type": "minecraft:entity",
+  "pools": [
+    {
+      "bonus_rolls": 0.0,
+      "entries": [
+        {
+          "type": "minecraft:item",
+          "name": "crownfall:shard_of_stone"
+        }
+      ],
+      "rolls": 1.0
+    },
+    {
+      "bonus_rolls": 0.0,
+      "entries": [
+        {
+          "type": "minecraft:item",
+          "name": "crownfall:keepsake_old_spur"
+        }
+      ],
+      "rolls": 1.0
+    },
+    {
+      "bonus_rolls": 0.0,
+      "entries": [
+        {
+          "type": "minecraft:empty",
+          "weight": 55
+        },
+        {
+          "type": "minecraft:item",
+          "name": "crownfall:abyssal_signet",
+          "weight": 11
+        },
+        {
+          "type": "minecraft:item",
+          "name": "crownfall:kings_grave_coin",
+          "weight": 11
+        },
+        {
+          "type": "minecraft:item",
+          "name": "crownfall:hound_tag",
+          "weight": 11
+        },
+        {
+          "type": "minecraft:item",
+          "name": "crownfall:crypt_lantern_charm",
+          "weight": 11
+        }
+      ],
+      "rolls": 1.0
+    },
+    {
+      "bonus_rolls": 0.0,
+      "entries": [
+        {
+          "type": "minecraft:empty",
+          "weight": 55
+        },
+        {
+          "type": "minecraft:item",
+          "name": "crownfall:abyssal_greatsword",
+          "weight": 6
+        },
+        {
+          "type": "minecraft:item",
+          "name": "crownfall:abyssal_poleaxe",
+          "weight": 6
+        },
+        {
+          "type": "minecraft:item",
+          "name": "crownfall:abyssal_waraxe",
+          "weight": 6
+        },
+        {
+          "type": "minecraft:item",
+          "name": "crownfall:abyssal_dagger",
+          "weight": 6
+        },
+        {
+          "type": "minecraft:item",
+          "name": "crownfall:abyssal_helmet",
+          "weight": 4
+        },
+        {
+          "type": "minecraft:item",
+          "name": "crownfall:abyssal_chestplate",
+          "weight": 4
+        },
+        {
+          "type": "minecraft:item",
+          "name": "crownfall:abyssal_leggings",
+          "weight": 4
+        },
+        {
+          "type": "minecraft:item",
+          "name": "crownfall:abyssal_boots",
+          "weight": 4
+        }
+      ],
+      "rolls": 1.0
+    },
+    {
+      "bonus_rolls": 0.0,
+      "entries": [
+        {
+          "type": "minecraft:item",
+          "functions": [
+            {
+              "add": false,
+              "count": {
+                "type": "minecraft:uniform",
+                "max": 4.0,
+                "min": 2.0
+              },
+              "function": "minecraft:set_count"
+            }
+          ],
+          "name": "crownfall:abyssal_ingot"
+        }
+      ],
+      "rolls": 1.0
+    },
+    {
+      "bonus_rolls": 0.0,
+      "entries": [
+        {
+          "type": "minecraft:item",
+          "functions": [
+            {
+              "add": false,
+              "count": {
+                "type": "minecraft:uniform",
+                "max": 6.0,
+                "min": 3.0
+              },
+              "function": "minecraft:set_count"
+            }
+          ],
+          "name": "minecraft:diamond"
+        }
+      ],
+      "rolls": 1.0
+    },
+    {
+      "bonus_rolls": 0.0,
+      "entries": [
+        {
+          "type": "minecraft:item",
+          "functions": [
+            {
+              "add": false,
+              "count": {
+                "type": "minecraft:uniform",
+                "max": 4.0,
+                "min": 2.0
+              },
+              "function": "minecraft:set_count"
+            }
+          ],
+          "name": "minecraft:echo_shard"
+        }
+      ],
+      "rolls": 1.0
+    },
+    {
+      "bonus_rolls": 0.0,
+      "entries": [
+        {
+          "type": "minecraft:item",
+          "functions": [
+            {
+              "add": false,
+              "count": {
+                "type": "minecraft:uniform",
+                "max": 18.0,
+                "min": 12.0
+              },
+              "function": "minecraft:set_count"
+            }
+          ],
+          "name": "minecraft:emerald"
+        }
+      ],
+      "rolls": 1.0
+    }
+  ],
+  "random_sequence": "crownfall:bosses/hollow_king"
+}

@@ -1,0 +1,315 @@
+{
+	id: "FD29EAB964B63114"
+	group: "E2258AA71B17E0A3"
+	order_index: 2
+	filename: "main_t2"
+	title: "Chapter II: Knight"
+	icon: "crownfall:knights_seal"
+	default_quest_shape: ""
+	default_hide_dependency_lines: false
+	quests: [
+		{
+			title: "The Ruined Cathedral"
+			icon: "minecraft:bell"
+			x: 0.0d
+			y: 0.0d
+			description: [
+				"Aldric: \"There was an order here once. Seven hundred knights, and a bell that rang for all of them.\""
+				"Find the cathedral."
+			]
+			dependencies: ["CFE14320FDDABF10"]
+			id: "63106C8ECDBD7662"
+			tasks: [
+				{
+					id: "5B0C4B7C67A22262"
+					type: "structure"
+					structure: "crownfall:ruined_cathedral"
+				}
+			]
+			rewards: [
+				{
+					id: "8DAAA3B9B247F564"
+					type: "xp"
+					xp: 100
+				}
+			]
+		}
+		{
+			title: "The Cursed Order"
+			icon: "crownfall:cursed_templar_spawn_egg"
+			x: 1.5d
+			y: -0.75d
+			description: [
+				"Their armor still stands, but the knights inside forgot why."
+				"Put the cursed templars to rest."
+			]
+			dependencies: ["63106C8ECDBD7662"]
+			id: "E0F516888E5FEFD3"
+			tasks: [
+				{
+					id: "ADE70FE6AFB90B44"
+					type: "kill"
+					entity: "crownfall:cursed_templar"
+					value: 10L
+				}
+			]
+			rewards: [
+				{
+					id: "E88ABF0BCD0502EB"
+					type: "item"
+					item: {id: "lightmanscurrency:coin_iron", Count: 1}
+					count: 2
+				}
+				{
+					id: "20273B36FCDA3353"
+					type: "xp"
+					xp: 120
+				}
+			]
+		}
+		{
+			title: "Beneath the Old Stones"
+			icon: "minecraft:stone_bricks"
+			x: 1.5d
+			y: 0.75d
+			description: [
+				"Every kingdom keeps its secrets deep. Find a stronghold and read its walls."
+				"Aldric won't come down. \"Bad memories,\" he says."
+			]
+			dependencies: ["63106C8ECDBD7662"]
+			id: "BDD9CB1F815FCDAC"
+			tasks: [
+				{
+					id: "75B01E243FD853E6"
+					type: "structure"
+					structure: "minecraft:stronghold"
+				}
+			]
+			rewards: [
+				{
+					id: "D2F30E65F85AC8D7"
+					type: "item"
+					item: {id: "lightmanscurrency:coin_iron", Count: 1}
+					count: 2
+				}
+			]
+		}
+		{
+			title: "Raise Your Shield"
+			icon: "minecraft:shield"
+			x: 3.0d
+			y: -0.75d
+			description: [
+				"The Paladin's lesson is simple: a good shield is a second sword."
+				"Block, parry, and strike back."
+			]
+			dependencies: ["E0F516888E5FEFD3"]
+			id: "820A1C29233D4AE7"
+			tasks: [
+				{
+					id: "2E76DEB1A0993014"
+					type: "advancement"
+					advancement: "minecraft:adventure/shoot_arrow"
+					criterion: ""
+				}
+			]
+			rewards: [
+				{
+					id: "6AA6F4102D82C3F6"
+					type: "xp"
+					xp: 80
+				}
+			]
+		}
+		{
+			title: "Knightsteel"
+			icon: "crownfall:knightsteel_shield"
+			x: 4.5d
+			y: 0.0d
+			description: [
+				"Heavier, truer, and somehow warm to the touch."
+				"Craft a knightsteel crossbow or shield."
+			]
+			dependencies: ["820A1C29233D4AE7"]
+			id: "1AFD5DFC7FD633F4"
+			tasks: [
+				{
+					id: "2E53AC1624B7A1FB"
+					type: "item"
+					item: {id: "crownfall:knightsteel_shield", Count: 1}
+					count: 1L
+				}
+			]
+			rewards: [
+				{
+					id: "D28D3359BEFA5114"
+					type: "item"
+					item: {id: "lightmanscurrency:coin_iron", Count: 1}
+					count: 2
+				}
+				{
+					id: "CD837AB2AE80DD3E"
+					type: "xp"
+					xp: 90
+				}
+			]
+		}
+		{
+			title: "A Hag in the Mire"
+			icon: "crownfall:mire_hag_spawn_egg"
+			x: 3.0d
+			y: 0.75d
+			description: [
+				"The swamp has opinions about trespassers, mostly voiced by hags."
+				"Clear a hag out of the bog."
+			]
+			dependencies: ["E0F516888E5FEFD3"]
+			id: "5E61162E134B6F88"
+			tasks: [
+				{
+					id: "78ACD51A5B7EA9CC"
+					type: "kill"
+					entity: "crownfall:mire_hag"
+					value: 3L
+				}
+			]
+			rewards: [
+				{
+					id: "71A5008C54796FB7"
+					type: "item"
+					item: {id: "lightmanscurrency:coin_iron", Count: 1}
+					count: 2
+				}
+				{
+					id: "A8F66003258DCA06"
+					type: "xp"
+					xp: 100
+				}
+			]
+		}
+		{
+			title: "A Knight's Resolve"
+			icon: "minecraft:diamond"
+			x: 6.0d
+			y: 0.0d
+			description: [
+				"The Fallen Paladin will not strike first. He is waiting for someone brave enough to ask."
+				"Gather yourself, then walk in."
+			]
+			dependencies: ["1AFD5DFC7FD633F4", "BDD9CB1F815FCDAC"]
+			id: "A4994CFA878D8186"
+			tasks: [
+				{
+					id: "A02C997508466F37"
+					type: "advancement"
+					advancement: "minecraft:story/mine_diamond"
+					criterion: ""
+				}
+			]
+			rewards: [
+				{
+					id: "9441F3A3A37580C0"
+					type: "random"
+					table_id: -6736341646643989311L
+				}
+			]
+		}
+		{
+			title: "The Fallen Paladin"
+			icon: "crownfall:fallen_paladin_spawn_egg"
+			x: 7.5d
+			y: 0.0d
+			description: [
+				"He dies thanking you. Aldric bows his head and says nothing at all."
+				"Break the curse."
+			]
+			dependencies: ["A4994CFA878D8186"]
+			size: 1.5d
+			id: "F0EEF591B8FE806B"
+			tasks: [
+				{
+					id: "32D6C69866B442E6"
+					type: "kill"
+					entity: "crownfall:fallen_paladin"
+					value: 1L
+				}
+			]
+			rewards: [
+				{
+					id: "A2D4A0817C74CD17"
+					type: "random"
+					table_id: -8616538735237555846L
+				}
+				{
+					id: "AFE8E463BDDD0AA5"
+					type: "xp"
+					xp: 300
+				}
+			]
+		}
+		{
+			title: "Arise, Knight"
+			icon: "crownfall:knights_seal"
+			x: 9.0d
+			y: 0.0d
+			description: [
+				"The Knight's Seal is warm. \"Seek the Twilight,\" the Paladin whispered, \"and the green kingdom of roots.\""
+				"You are a Knight now."
+			]
+			dependencies: ["F0EEF591B8FE806B"]
+			size: 1.25d
+			id: "1EB1B254A75E5258"
+			tasks: [
+				{
+					id: "F0EEA898C6795B1D"
+					type: "item"
+					item: {id: "crownfall:knights_seal", Count: 1}
+					count: 1L
+				}
+				{
+					id: "884C19338FC52EA5"
+					type: "gamestage"
+					stage: "crownfall:gate_2"
+				}
+			]
+			rewards: [
+				{
+					id: "994A64EB28008E41"
+					type: "item"
+					item: {id: "lightmanscurrency:coin_iron", Count: 1}
+					count: 4
+				}
+				{
+					id: "37D7AD56CAB62F60"
+					type: "xp"
+					xp: 250
+				}
+			]
+		}
+		{
+			title: "Doors to Elsewhere"
+			icon: "minecraft:ender_pearl"
+			x: 10.5d
+			y: 0.0d
+			description: [
+				"Two realms stand open: the Twilight Forest and the Verdant Reach."
+				"Aldric tightens his belt. \"Don't touch anything glowing.\""
+			]
+			dependencies: ["1EB1B254A75E5258"]
+			id: "B08918B7B459CCB9"
+			tasks: [
+				{
+					id: "5CF9084C65344B32"
+					type: "checkmark"
+				}
+			]
+			rewards: [
+				{
+					id: "65C14CFB328EDA87"
+					type: "random"
+					table_id: -6736341646643989311L
+				}
+			]
+		}
+	]
+}

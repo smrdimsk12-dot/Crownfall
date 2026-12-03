@@ -1,0 +1,745 @@
+{
+	id: "8DA94FB30CF71A2C"
+	group: "57A160EEDE43C0F9"
+	order_index: 43
+	filename: "kingdom_k_kingdom"
+	title: "Your Kingdom"
+	icon: "minecraft:white_banner"
+	default_quest_shape: ""
+	default_hide_dependency_lines: false
+	quests: [
+		{
+			title: "The Banner of the Realm"
+			icon: "minecraft:white_banner"
+			x: 0.0d
+			y: 0.0d
+			description: [
+				"Plant the banner on bare ground, and call it home."
+				"Aldric: \"Every kingdom starts with a flag and a lie.\""
+			]
+			id: "A9F4B32AD3AB51AB"
+			tasks: [
+				{
+					id: "63767A4ED1ADFA2A"
+					type: "item"
+					item: {id: "crownfall:banner_of_the_realm_item", Count: 1}
+					count: 1L
+				}
+			]
+			rewards: [
+				{
+					id: "B16B2C2F05BDD58E"
+					type: "item"
+					item: {id: "lightmanscurrency:coin_iron", Count: 1}
+				}
+				{
+					id: "34E4A8483BC198FA"
+					type: "xp"
+					xp: 60
+				}
+			]
+		}
+		{
+			title: "Raise a Town Hall"
+			x: 1.5d
+			y: 0.0d
+			description: ["A hall with a roof is a promise.", "Place a Town Hall."]
+			dependencies: ["A9F4B32AD3AB51AB"]
+			id: "8DEE3284C274D7FF"
+			tasks: [
+				{
+					id: "3A23CC8C67E9EC3F"
+					type: "item"
+					item: {id: "minecolonies:blockhuttownhall", Count: 1}
+					count: 1L
+				}
+			]
+			rewards: [
+				{
+					id: "43DB6EE17868CA2C"
+					type: "item"
+					item: {id: "lightmanscurrency:coin_iron", Count: 1}
+					count: 2
+				}
+				{
+					id: "A7DDF810619193B4"
+					type: "xp"
+					xp: 80
+				}
+			]
+		}
+		{
+			title: "A Builder's Hut"
+			x: 3.0d
+			y: -3.75d
+			description: ["Every town needs hammers.", "Place a Builder's Hut."]
+			dependencies: ["8DEE3284C274D7FF"]
+			id: "5FCB0BC55B643C27"
+			tasks: [
+				{
+					id: "A196173ABD59FC2D"
+					type: "item"
+					item: {id: "minecolonies:blockhutbuilder", Count: 1}
+					count: 1L
+				}
+			]
+			rewards: [
+				{
+					id: "B84E1113764D5E39"
+					type: "xp"
+					xp: 60
+				}
+			]
+		}
+		{
+			title: "First Citizens"
+			x: 3.0d
+			y: -2.25d
+			description: ["They arrive hungry and hopeful.", "Hire your first citizens."]
+			dependencies: ["8DEE3284C274D7FF"]
+			id: "B70822629736C2DA"
+			tasks: [
+				{
+					id: "A0A584B67F5DF82C"
+					type: "checkmark"
+				}
+			]
+			rewards: [
+				{
+					id: "51930DB93AB46766"
+					type: "item"
+					item: {id: "lightmanscurrency:coin_iron", Count: 1}
+					count: 2
+				}
+			]
+		}
+		{
+			title: "A Fed Town"
+			x: 3.0d
+			y: -0.75d
+			description: ["A kingdom marches on its stomach.", "Place a Farmer's Hut."]
+			dependencies: ["8DEE3284C274D7FF"]
+			id: "C3593764F0C930C1"
+			tasks: [
+				{
+					id: "1AF14B17EE7FE726"
+					type: "item"
+					item: {id: "minecolonies:blockhutfarmer", Count: 1}
+					count: 1L
+				}
+			]
+			rewards: [
+				{
+					id: "396DFAE7EC691CAD"
+					type: "xp"
+					xp: 60
+				}
+			]
+		}
+		{
+			title: "The Warehouse"
+			x: 3.0d
+			y: 0.75d
+			description: ["Shelves for everything.", "Place a Warehouse."]
+			dependencies: ["8DEE3284C274D7FF"]
+			id: "C4753F103E8D6279"
+			tasks: [
+				{
+					id: "999BA384764339EA"
+					type: "item"
+					item: {id: "minecolonies:blockhutwarehouse", Count: 1}
+					count: 1L
+				}
+			]
+			rewards: [
+				{
+					id: "C5D12D83F130A882"
+					type: "item"
+					item: {id: "lightmanscurrency:coin_iron", Count: 1}
+					count: 2
+				}
+			]
+		}
+		{
+			title: "Hire a Guard"
+			x: 3.0d
+			y: 2.25d
+			description: ["The night is long, the walls short.", "Place a Guard Tower."]
+			dependencies: ["8DEE3284C274D7FF"]
+			id: "36CA3A60D59C34A6"
+			tasks: [
+				{
+					id: "3680BC5D23036824"
+					type: "item"
+					item: {id: "minecolonies:blockhutguardtower", Count: 1}
+					count: 1L
+				}
+			]
+			rewards: [
+				{
+					id: "D8B50A62FF41CBDD"
+					type: "xp"
+					xp: 80
+				}
+			]
+		}
+		{
+			title: "A Barracks"
+			x: 4.5d
+			y: -3.75d
+			description: ["A roof for those who hold the line.", "Place a Barracks."]
+			dependencies: ["36CA3A60D59C34A6"]
+			id: "2D5A95E452D7E1CE"
+			tasks: [
+				{
+					id: "7EF3496DA9B049B3"
+					type: "item"
+					item: {id: "minecolonies:blockhutbarracks", Count: 1}
+					count: 1L
+				}
+			]
+			rewards: [
+				{
+					id: "B30A0DF92A1B963C"
+					type: "random"
+					table_id: -6736341646643989311L
+				}
+			]
+		}
+		{
+			title: "The First Raid"
+			x: 4.5d
+			y: -2.25d
+			description: ["They come at dusk, with torches.", "Defeat raiders attacking your colony."]
+			dependencies: ["36CA3A60D59C34A6"]
+			id: "9DA589B0050496DA"
+			tasks: [
+				{
+					id: "589A61C2B878EB3D"
+					type: "kill"
+					entity: "minecolonies:barbarian"
+					value: 10L
+				}
+			]
+			rewards: [
+				{
+					id: "5EF4CCE69A9B3272"
+					type: "random"
+					table_id: -6736341646643989311L
+				}
+				{
+					id: "589E7F35576EE731"
+					type: "xp"
+					xp: 150
+				}
+			]
+		}
+		{
+			title: "Archers on the Wall"
+			x: 4.5d
+			y: -0.75d
+			description: ["Drive off the archers on the ridge.", "Defeat archer raiders."]
+			dependencies: ["36CA3A60D59C34A6"]
+			id: "78A58BAEF41CBE9C"
+			tasks: [
+				{
+					id: "93A87F58B03B10F5"
+					type: "kill"
+					entity: "minecolonies:archerbarbarian"
+					value: 10L
+				}
+			]
+			rewards: [
+				{
+					id: "A2122A19EA21CBA5"
+					type: "item"
+					item: {id: "lightmanscurrency:coin_iron", Count: 1}
+					count: 3
+				}
+				{
+					id: "BC0CF5A6F4874884"
+					type: "xp"
+					xp: 150
+				}
+			]
+		}
+		{
+			title: "The Chieftain"
+			x: 4.5d
+			y: 0.75d
+			description: ["He bellows. You bellow louder.", "Defeat the raider chief."]
+			dependencies: ["36CA3A60D59C34A6"]
+			id: "C714FC277A698B4F"
+			tasks: [
+				{
+					id: "711973418A32B110"
+					type: "kill"
+					entity: "minecolonies:chiefbarbarian"
+					value: 2L
+				}
+			]
+			rewards: [
+				{
+					id: "93A58892C498E4C8"
+					type: "random"
+					table_id: 3665097527018081091L
+				}
+				{
+					id: "536730D373013DE0"
+					type: "xp"
+					xp: 200
+				}
+			]
+		}
+		{
+			title: "Pirate Season"
+			x: 4.5d
+			y: 2.25d
+			description: ["The sea sends trouble to those who build near it.", "Defeat pirates."]
+			dependencies: ["36CA3A60D59C34A6"]
+			id: "99286664792F8590"
+			tasks: [
+				{
+					id: "D0E372CE182D46D0"
+					type: "kill"
+					entity: "minecolonies:pirate"
+					value: 10L
+				}
+			]
+			rewards: [
+				{
+					id: "F9D9938921F6E452"
+					type: "item"
+					item: {id: "lightmanscurrency:coin_gold", Count: 1}
+				}
+			]
+		}
+		{
+			title: "Sworn Swords"
+			x: 7.5d
+			y: -4.5d
+			description: ["Recruits don't ask why; they ask where.", "Recruit a soldier."]
+			dependencies: ["2D5A95E452D7E1CE"]
+			id: "24F38AD2CB61A4F4"
+			tasks: [
+				{
+					id: "66F7FB836C182576"
+					type: "checkmark"
+				}
+			]
+			rewards: [
+				{
+					id: "A253D38881D9CFAE"
+					type: "item"
+					item: {id: "lightmanscurrency:coin_iron", Count: 1}
+					count: 2
+				}
+			]
+		}
+		{
+			title: "Bowmen of the Banner"
+			x: 7.5d
+			y: -3.0d
+			description: ["Rows of arrows are a language.", "Recruit a bowman."]
+			dependencies: ["2D5A95E452D7E1CE"]
+			id: "97E983C0822446D1"
+			tasks: [
+				{
+					id: "541D2FF3A11C14B8"
+					type: "checkmark"
+				}
+			]
+			rewards: [
+				{
+					id: "F5ED9B09DF3132E8"
+					type: "item"
+					item: {id: "lightmanscurrency:coin_iron", Count: 1}
+					count: 2
+				}
+			]
+		}
+		{
+			title: "Shield Wall"
+			x: 7.5d
+			y: -1.5d
+			description: ["A wall of oak and iron.", "Recruit a shieldman."]
+			dependencies: ["2D5A95E452D7E1CE"]
+			id: "1C66355AD011BEEE"
+			tasks: [
+				{
+					id: "161285D8854A6576"
+					type: "checkmark"
+				}
+			]
+			rewards: [
+				{
+					id: "49518E26846234CB"
+					type: "item"
+					item: {id: "lightmanscurrency:coin_iron", Count: 1}
+					count: 2
+				}
+			]
+		}
+		{
+			title: "Cavalry Charge"
+			x: 7.5d
+			y: 0.0d
+			description: ["Pennons, hoofbeats, thunder.", "Recruit a horseman."]
+			dependencies: ["2D5A95E452D7E1CE"]
+			id: "F70F145E2B3CBCFA"
+			tasks: [
+				{
+					id: "BC9052ECA9E3EF9C"
+					type: "checkmark"
+				}
+			]
+			rewards: [
+				{
+					id: "BBB8F982CCCDBD42"
+					type: "item"
+					item: {id: "lightmanscurrency:coin_iron", Count: 1}
+					count: 3
+				}
+			]
+		}
+		{
+			title: "The Lance Line"
+			x: 7.5d
+			y: 1.5d
+			description: ["Spears set, courage high.", "Recruit a nomad."]
+			dependencies: ["2D5A95E452D7E1CE"]
+			id: "4AE343BF2189C194"
+			tasks: [
+				{
+					id: "C616D1867D325BD4"
+					type: "checkmark"
+				}
+			]
+			rewards: [
+				{
+					id: "21058651F1C05666"
+					type: "item"
+					item: {id: "lightmanscurrency:coin_iron", Count: 1}
+					count: 3
+				}
+			]
+		}
+		{
+			title: "A Hundred Swords"
+			x: 9.0d
+			y: -1.5d
+			description: [
+				"A hundred people believe in your banner."
+				"Reach a hundred citizens or recruits."
+			]
+			dependencies: [
+				"24F38AD2CB61A4F4"
+				"97E983C0822446D1"
+				"1C66355AD011BEEE"
+				"F70F145E2B3CBCFA"
+				"4AE343BF2189C194"
+			]
+			id: "5DFCE53E25F55E7E"
+			tasks: [
+				{
+					id: "319D8A4A0E3E9C86"
+					type: "checkmark"
+				}
+			]
+			rewards: [
+				{
+					id: "770BBFDDDDEE98F0"
+					type: "random"
+					table_id: 3229382233231291281L
+				}
+				{
+					id: "6FC6FEB408C03384"
+					type: "xp"
+					xp: 250
+				}
+			]
+		}
+		{
+			title: "A Fort"
+			x: 3.0d
+			y: 3.75d
+			description: [
+				"Walls, a gate, and a flag that actually means something."
+				"Place twenty hut buildings."
+			]
+			dependencies: ["8DEE3284C274D7FF"]
+			id: "1C66DB86900A1C5F"
+			tasks: [
+				{
+					id: "E859A22C2E0EBE38"
+					type: "checkmark"
+				}
+			]
+			rewards: [
+				{
+					id: "B47D2CF3C6820143"
+					type: "random"
+					table_id: 3665097527018081091L
+				}
+			]
+		}
+		{
+			title: "Siege Warlord"
+			x: 7.5d
+			y: 3.0d
+			description: [
+				"He comes for every kingdom that grows too proud."
+				"Repel the Siege Warlord."
+			]
+			dependencies: ["C714FC277A698B4F"]
+			id: "E9AD73DB5DF9D7AF"
+			tasks: [
+				{
+					id: "68F05F06145E53AB"
+					type: "kill"
+					entity: "crownfall:siege_warlord"
+					value: 1L
+				}
+			]
+			rewards: [
+				{
+					id: "B43F11F1776674CC"
+					type: "random"
+					table_id: -694988975355533974L
+				}
+				{
+					id: "2E8528B8C3B5B2B2"
+					type: "xp"
+					xp: 800
+				}
+			]
+		}
+		{
+			title: "Siege Ascended"
+			x: 9.0d
+			y: 0.0d
+			description: ["He is back, and he brought friends.", "Repel the ascended Siege Warlord."]
+			dependencies: ["E9AD73DB5DF9D7AF"]
+			id: "C277CFE8473487A7"
+			tasks: [
+				{
+					id: "D1C9E7A0FB17B37D"
+					type: "kill"
+					entity: "crownfall:siege_warlord"
+					value: 1L
+				}
+			]
+			rewards: [
+				{
+					id: "5DCF175732C4CA0D"
+					type: "random"
+					table_id: 3846517538521064725L
+				}
+				{
+					id: "7D6ED75CCBAE42CE"
+					type: "item"
+					item: {id: "lightmanscurrency:coin_emerald", Count: 1}
+				}
+			]
+		}
+		{
+			title: "The Tavern"
+			x: 4.5d
+			y: 3.75d
+			description: ["Songs make a town.", "Place a tavern."]
+			dependencies: ["C4753F103E8D6279"]
+			id: "4C7AB60C0110F1A2"
+			tasks: [
+				{
+					id: "D9244FC280E62887"
+					type: "item"
+					item: {id: "minecolonies:blockhuttavern", Count: 1}
+					count: 1L
+				}
+			]
+			rewards: [
+				{
+					id: "AE515AADA96831CD"
+					type: "item"
+					item: {id: "lightmanscurrency:coin_iron", Count: 1}
+					count: 3
+				}
+			]
+		}
+		{
+			title: "The Hospital"
+			x: 6.0d
+			y: -3.0d
+			description: ["Cleric's blessings, nurse's patience.", "Place a hospital."]
+			dependencies: ["C4753F103E8D6279"]
+			id: "C99094D880C68986"
+			tasks: [
+				{
+					id: "398D82E71C19BE3B"
+					type: "item"
+					item: {id: "minecolonies:blockhuthospital", Count: 1}
+					count: 1L
+				}
+			]
+			rewards: [
+				{
+					id: "86665185265FA3A2"
+					type: "item"
+					item: {id: "lightmanscurrency:coin_iron", Count: 1}
+					count: 3
+				}
+			]
+		}
+		{
+			title: "The Library"
+			x: 6.0d
+			y: -1.5d
+			description: ["A town that reads is a town that grows.", "Place a library."]
+			dependencies: ["C4753F103E8D6279"]
+			id: "A52E6850BA347814"
+			tasks: [
+				{
+					id: "27B29CD70CA4AA25"
+					type: "item"
+					item: {id: "minecolonies:blockhutlibrary", Count: 1}
+					count: 1L
+				}
+			]
+			rewards: [
+				{
+					id: "C2855141AA477AFB"
+					type: "item"
+					item: {id: "lightmanscurrency:coin_iron", Count: 1}
+					count: 3
+				}
+			]
+		}
+		{
+			title: "The School"
+			x: 6.0d
+			y: 0.0d
+			description: ["Teach the children the old songs.", "Place a school."]
+			dependencies: ["C4753F103E8D6279"]
+			id: "64ACD918B7FDF242"
+			tasks: [
+				{
+					id: "1671C4AF1A8698EF"
+					type: "item"
+					item: {id: "minecolonies:blockhutschool", Count: 1}
+					count: 1L
+				}
+			]
+			rewards: [
+				{
+					id: "300EE14F54D09F34"
+					type: "item"
+					item: {id: "lightmanscurrency:coin_iron", Count: 1}
+					count: 3
+				}
+			]
+		}
+		{
+			title: "A Miner's Hut"
+			x: 6.0d
+			y: 1.5d
+			description: ["Deep seams, deep pride.", "Place a Miner's Hut."]
+			dependencies: ["C4753F103E8D6279"]
+			id: "46B8EDC802BDCE64"
+			tasks: [
+				{
+					id: "A21014E6AC45D35D"
+					type: "item"
+					item: {id: "minecolonies:blockhutminer", Count: 1}
+					count: 1L
+				}
+			]
+			rewards: [
+				{
+					id: "EE4685ADFD7E7AD4"
+					type: "item"
+					item: {id: "lightmanscurrency:coin_iron", Count: 1}
+					count: 3
+				}
+			]
+		}
+		{
+			title: "The Blacksmith"
+			x: 6.0d
+			y: 3.0d
+			description: ["Anvils for the town.", "Place a blacksmith."]
+			dependencies: ["C4753F103E8D6279"]
+			id: "83CEB1297BEB082F"
+			tasks: [
+				{
+					id: "5952A036484BC3CA"
+					type: "item"
+					item: {id: "minecolonies:blockhutblacksmith", Count: 1}
+					count: 1L
+				}
+			]
+			rewards: [
+				{
+					id: "7D5904D652F9B9E6"
+					type: "item"
+					item: {id: "lightmanscurrency:coin_iron", Count: 1}
+					count: 3
+				}
+			]
+		}
+		{
+			title: "Home at Last"
+			x: 7.5d
+			y: 4.5d
+			description: [
+				"You sit on the town hall steps. Somewhere, a kettle is singing."
+				"Spend a night in your kingdom."
+			]
+			dependencies: ["4C7AB60C0110F1A2", "C99094D880C68986"]
+			id: "94F3731125548BBA"
+			tasks: [
+				{
+					id: "A76992CCFE732A3F"
+					type: "advancement"
+					advancement: "minecraft:adventure/sleep_in_bed"
+					criterion: ""
+				}
+			]
+			rewards: [
+				{
+					id: "B4C003AC348562AF"
+					type: "random"
+					table_id: 3229382233231291281L
+				}
+				{
+					id: "2FD42E840D5960E5"
+					type: "xp"
+					xp: 200
+				}
+			]
+		}
+		{
+			title: "A Crown for the Realm"
+			x: 9.0d
+			y: 1.5d
+			description: [
+				"The Crown can sit on your head, or on your kingdom's."
+				"Place the Crown in your throne room."
+			]
+			dependencies: ["94F3731125548BBA"]
+			id: "CAE4C590D4A88CAC"
+			tasks: [
+				{
+					id: "ADCECD885F0A6786"
+					type: "checkmark"
+				}
+			]
+			rewards: [
+				{
+					id: "1F32B48F64433D51"
+					type: "random"
+					table_id: -7762297480290204604L
+				}
+			]
+		}
+	]
+}

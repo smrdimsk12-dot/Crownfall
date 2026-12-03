@@ -5,3 +5,63 @@ Removed \d+ missing powers from medievalorigins:
 # KI-4: Medieval Origins Revival 6.6.0 data bug in revenant/summon_scaling (Origins Forge codec)
 Error loading power "medievalorigins:revenant/summon_scaling"
 Loading for all instances of power medievalorigins:revenant/summon_scaling failed
+# KI-8: Galosphere 1.5.x ships 1.21-style advancement icons and a disabled experimental block (block_comparator); those advancements and that recipe just don't load
+galosphere:block_comparator
+galosphere:blocks/block_comparator
+Parsing error loading custom advancement galosphere:
+# KI-11: CTOV ships optional tags for the Wares mod, which we don't use
+Couldn't load tag ctov:wares/
+# KI-15: YACL mixin config has no minVersion (cosmetic)
+Mixin config yacl.mixins.json does not specify "minVersion" property
+# KI-16: Aquamirae's access transformer makes Biome.climateSettings public, so Forge's field_to_method biome coremod can't redirect it
+Error occurred applying transform of coremod coremods/field_to_method.js function biome
+# KI-17: Brutal Bosses' sample rabbit boss uses a horse-only attribute
+Bad attribute id:minecraft:generic.jump_strength in:brutalbosses:rabbitboss
+# KI-20: Relics declares a client-screen mixin as common; on a dedicated server it is skipped
+Attempted to load class net/minecraft/client/gui/screens/Screen for invalid dist DEDICATED_SERVER
+# KI-22: Small Ships declares a client-only zoom mixin as common; skipped on servers
+Attempted to load class net/minecraft/client/renderer/entity/EntityRenderDispatcher for invalid dist DEDICATED_SERVER
+# KI-23: Cultural Delights ships empty overrides for 4 vanilla soup recipes (removes them from the crafting table on purpose) and loot tables for blocks it doesn't register
+Couldn't parse data file minecraft:(beetroot_soup|mushroom_stew|rabbit_stew_from_brown_mushroom|rabbit_stew_from_red_mushroom) from
+Couldn't parse element loot_tables:culturaldelights:blocks/
+# KI-24: Alex's Delight compat recipe for a mod we don't ship
+alexsdelight:barbecue_on_a_stick: .*Unknown item 'amfd:
+# KI-26: an anti-reupload check (TrustManager) can't read where a jar was downloaded from on a server install; it then trusts the jar
+Could not determine mod trust worthiness, Assuming Jar was downloaded from trusted source!
+# KI-27: a woodcutter compat recipe for a Decorative Blocks beam that doesn't exist
+conditional:decorative_blocks/wood_cutter/pine_beam_woodcutter
+# KI-28: Celestisynth mixin config has no minVersion (cosmetic)
+Mixin config celestisynth.mixins.json does not specify "minVersion" property
+# KI-29: Unusual End ships tags pointing at items/structures it doesn't register
+Couldn't load tag (blueprint:generates_overrides|minecraft:void_tracker_located|unusualend:void_tracker_located) as it is missing following references: .*unusualend
+# KI-30: Forbidden and Arcanus 2.2.6: 9 wood fence/gate/chest-boat recipes and one pixie recipe don't load
+Parsing error loading recipe forbidden_arcanus:
+# KI-31: Spartan Shields compat advancements for Ender IO / Mekanism (not shipped)
+Parsing error loading custom advancement spartanshields:recipes/.*Unknown item id '(enderio|mekanism):
+# KI-34: Enigmatic Legacy can't fetch its supporter list from GitHub on this network
+\[Enigmatic Legacy/(ERROR|CATCHING)\]: (Encountered exception when trying to fetch devoted believers|Catching|No backup found\.)
+# KI-35: Aether Redux and the Aether family ship compat data for Aether add-ons we don't ship
+Couldn't load tag aether_redux:|Unknown item '(aether_genesis|aether_treasure_reforging|ancient_aether|lost_aether_content):|loot_tables:(lost_aether_content|ancient_aether):|aether_redux:recipes/genesis_dark_gummy_swet
+# KI-36: Underground Villages (Stoneholm) worker loot tables reference Create items
+Couldn't parse element loot_tables:stoneholm:
+# KI-37: Enigmatic Addons advancement for an item gated off in Enigmatic Legacy
+enigmaticaddons:recipes/generic/the_bless
+# KI-38: Bumblezone trade data for optional mods (rats, thermal, Apotheosis vials)
+Trade result entry is set to required but .* item does not exist\.
+# KI-42: Dungeon Now Loading's client-only mixin probed on the dedicated server (harmless)
+invalid dist DEDICATED_SERVER
+# KI-43: Traveloptics optional-compat tag references L_Ender's Cataclysm (not in the pack)
+Couldn.t load tag traveloptics:\S+ as it is missing following references: cataclysm:
+Couldn't parse element loot_tables:traveloptics:chests/abyssal_ruins_additions
+Failed parsing gems file traveloptics:
+# Apotheosis prints this right after each failed file; the file name line above is what names the cause
+\[Apotheosis : Adventure/\]: Underlying Exception:\s*$
+# KI-46: Crabber's Delight lanternfish recipes need Sully's Mod (not in the pack)
+Parsing error loading recipe crabbersdelight:lanternfish_
+# KI-48: Moonlight can't pair Ars Elemental's yellow archwood leaves with a log (WARN level, its text contains "ERROR")
+Failed to find child for LeavesType: ars_elemental:yellow_archwood
+# KI-52: batch 13 data noise: one Starbunclemania block loot table; Better Village compat notices (informational, logged as ERROR)
+Couldn't parse element loot_tables:starbunclemania:blocks/crucible_wixie_cauldron
+compatibility is not enabled for Better Village and
+# KI-55: Improved Mobs can't weigh Enigmatic Addons' Unknown sword (NPE inside Enigmatic Legacy during setup; seen in some runs only)
+Error calculating default weights for item unknown_sword
