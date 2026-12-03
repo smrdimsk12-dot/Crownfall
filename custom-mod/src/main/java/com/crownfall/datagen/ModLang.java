@@ -16,6 +16,7 @@ public class ModLang extends LanguageProvider {
         add("itemGroup.crownfall", "Crownfall");
         dimensions();
         EndgameData.lang(this);
+        OptionalBossData.lang(this);
 
         add(ModItems.SQUIRES_STEEL_HELMET.get(), "Squire's Steel Helmet");
         add(ModItems.SQUIRES_STEEL_CHESTPLATE.get(), "Squire's Steel Chestplate");

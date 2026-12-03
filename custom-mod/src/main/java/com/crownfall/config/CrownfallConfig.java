@@ -168,6 +168,59 @@ public final class CrownfallConfig {
         public final ForgeConfigSpec.IntValue hollowEmperorWipeResetSeconds;
         public final ForgeConfigSpec.IntValue hollowEmperorLevel;
 
+        // ---- the optional bosses and the Kingdom Siege ----
+        public final ForgeConfigSpec.DoubleValue witchQueenBaseHealth;
+        public final ForgeConfigSpec.DoubleValue witchQueenArmor;
+        public final ForgeConfigSpec.DoubleValue witchQueenHexThrowDamage;
+        public final ForgeConfigSpec.DoubleValue witchQueenHexWaveDamage;
+        public final ForgeConfigSpec.DoubleValue witchQueenStaffSweepDamage;
+        public final ForgeConfigSpec.DoubleValue witchQueenMudGrabDamage;
+        public final ForgeConfigSpec.IntValue witchQueenHexLimit;
+        public final ForgeConfigSpec.DoubleValue witchQueenHexBurstDamage;
+        public final ForgeConfigSpec.DoubleValue witchQueenPartyPerPlayer;
+        public final ForgeConfigSpec.IntValue witchQueenMaxCoven;
+        public final ForgeConfigSpec.IntValue witchQueenArenaRadius;
+        public final ForgeConfigSpec.IntValue witchQueenWipeResetSeconds;
+        public final ForgeConfigSpec.IntValue witchQueenLevel;
+
+        public final ForgeConfigSpec.DoubleValue colossusBaseHealth;
+        public final ForgeConfigSpec.DoubleValue colossusArmor;
+        public final ForgeConfigSpec.DoubleValue colossusArmoredDamageTaken;
+        public final ForgeConfigSpec.DoubleValue colossusWeakPointMultiplier;
+        public final ForgeConfigSpec.DoubleValue colossusPalmSlamDamage;
+        public final ForgeConfigSpec.DoubleValue colossusSpearThrustDamage;
+        public final ForgeConfigSpec.DoubleValue colossusStompDamage;
+        public final ForgeConfigSpec.DoubleValue colossusSpinSweepDamage;
+        public final ForgeConfigSpec.DoubleValue colossusPartyPerPlayer;
+        public final ForgeConfigSpec.DoubleValue colossusAscendedHealthMultiplier;
+        public final ForgeConfigSpec.IntValue colossusArenaRadius;
+        public final ForgeConfigSpec.IntValue colossusWipeResetSeconds;
+        public final ForgeConfigSpec.IntValue colossusLevel;
+        public final ForgeConfigSpec.IntValue colossusAscendedLevel;
+
+        public final ForgeConfigSpec.ConfigValue<List<? extends Double>> warlordTierHealth;
+        public final ForgeConfigSpec.ConfigValue<List<? extends Integer>> warlordTierLevel;
+        public final ForgeConfigSpec.DoubleValue warlordDamagePerTier;
+        public final ForgeConfigSpec.DoubleValue warlordRamSwingDamage;
+        public final ForgeConfigSpec.DoubleValue warlordWallBreakerDamage;
+        public final ForgeConfigSpec.DoubleValue warlordChargeDamage;
+        public final ForgeConfigSpec.DoubleValue warlordTroopDamageTaken;
+        public final ForgeConfigSpec.DoubleValue warlordPartyPerPlayer;
+        public final ForgeConfigSpec.IntValue warlordMaxTroops;
+        public final ForgeConfigSpec.BooleanValue warlordBreaksWalls;
+        public final ForgeConfigSpec.DoubleValue warlordMaxBlockHardness;
+        public final ForgeConfigSpec.IntValue warlordArenaRadius;
+        public final ForgeConfigSpec.IntValue warlordWipeResetSeconds;
+
+        public final ForgeConfigSpec.BooleanValue siegesEnabled;
+        public final ForgeConfigSpec.IntValue siegeIntervalDays;
+        public final ForgeConfigSpec.IntValue siegeFirstDay;
+        public final ForgeConfigSpec.IntValue siegeWaves;
+        public final ForgeConfigSpec.IntValue siegeWaveBaseSize;
+        public final ForgeConfigSpec.IntValue siegeSpawnDistance;
+        public final ForgeConfigSpec.IntValue siegeBaseRange;
+        public final ForgeConfigSpec.IntValue siegeMaxMinutes;
+
         Common(ForgeConfigSpec.Builder b) {
             b.comment("Crownfall mob scaling engine v1 (spec §8.2). Values per preset are in docs/balance/scaling.csv.").push("scaling");
             scalingEnabled = b.comment("Master switch for the level engine. When off, mobs keep their normal stats and show no level.")
@@ -405,6 +458,68 @@ public final class CrownfallConfig {
             hollowEmperorWipeResetSeconds = b.comment("Seconds with no living player in the arena before the fight resets to full health.")
                     .defineInRange("wipeResetSeconds", 30, 1, 600);
             hollowEmperorLevel = b.comment("Level shown for the Hollow Emperor.").defineInRange("level", 95, 1, 100);
+            b.pop();
+
+            b.comment("The Witch-Queen of the Mire, optional T3/T4 boss in the Bog Heart. Every hit hexes; wash hexes off at the clean springs (docs/balance/bosses.csv).").push("witchQueen");
+            witchQueenBaseHealth = b.comment("Max health for one player. Party scaling multiplies this.").defineInRange("baseHealth", 1700.0, 1, 100000);
+            witchQueenArmor = b.defineInRange("armor", 8.0, 0, 30);
+            witchQueenHexThrowDamage = b.comment("Hex bottle: the marked circle where it lands.").defineInRange("hexThrowDamage", 8.0, 0, 1000);
+            witchQueenHexWaveDamage = b.comment("Hex wave (phase 1): the spreading ring; jump it.").defineInRange("hexWaveDamage", 7.0, 0, 1000);
+            witchQueenStaffSweepDamage = b.comment("Staff sweep: a circle round her (block it).").defineInRange("staffSweepDamage", 12.0, 0, 1000);
+            witchQueenMudGrabDamage = b.comment("Mud grab (phase 2): the marked circle where the hand closes.").defineInRange("mudGrabDamage", 15.0, 0, 1000);
+            witchQueenHexLimit = b.comment("Hexes a player can carry; one more and the bog claims them (hex burst) and the count starts again.").defineInRange("hexLimit", 5, 1, 20);
+            witchQueenHexBurstDamage = b.comment("Hex burst: magic damage when a player goes over the hex limit.").defineInRange("hexBurstDamage", 12.0, 0, 1000);
+            witchQueenPartyPerPlayer = b.comment("Max health multiplier per extra player in the arena: 1 + x * (players - 1).").defineInRange("partyHealthPerPlayer", 0.35, 0, 5);
+            witchQueenMaxCoven = b.comment("Most mire hags her coven call can have up at once.").defineInRange("maxCoven", 4, 0, 12);
+            witchQueenArenaRadius = b.comment("Arena radius in blocks around the arena centre (the arena:center marker, or her spawn).").defineInRange("arenaRadius", 22, 8, 64);
+            witchQueenWipeResetSeconds = b.comment("Seconds with no living player in the arena before the fight resets to full health.").defineInRange("wipeResetSeconds", 30, 1, 600);
+            witchQueenLevel = b.comment("Level shown for the Witch-Queen.").defineInRange("level", 40, 1, 100);
+            b.pop();
+
+            b.comment("The Gilded Colossus, optional T5 boss in the Shattered Sky's Colossus Court. Only its skyglass weak points take full damage (docs/balance/bosses.csv).").push("gildedColossus");
+            colossusBaseHealth = b.comment("Max health for one player. Party scaling multiplies this.").defineInRange("baseHealth", 2800.0, 1, 100000);
+            colossusArmor = b.defineInRange("armor", 14.0, 0, 30);
+            colossusArmoredDamageTaken = b.comment("Share of damage that marble and gold let through (hits that miss the weak points).").defineInRange("armoredDamageTaken", 0.1, 0, 1);
+            colossusWeakPointMultiplier = b.comment("Damage multiplier on a weak point hit.").defineInRange("weakPointMultiplier", 1.5, 0, 10);
+            colossusPalmSlamDamage = b.comment("Palm slam: the marked circle in front of it.").defineInRange("palmSlamDamage", 18.0, 0, 1000);
+            colossusSpearThrustDamage = b.comment("Spear thrust: a long strip in front (block it).").defineInRange("spearThrustDamage", 16.0, 0, 1000);
+            colossusStompDamage = b.comment("Stomp: the shockwave round it; jump it.").defineInRange("stompDamage", 12.0, 0, 1000);
+            colossusSpinSweepDamage = b.comment("Spin sweep (phase 2): a wide circle round it.").defineInRange("spinSweepDamage", 16.0, 0, 1000);
+            colossusPartyPerPlayer = b.comment("Max health multiplier per extra player in the arena: 1 + x * (players - 1).").defineInRange("partyHealthPerPlayer", 0.35, 0, 5);
+            colossusAscendedHealthMultiplier = b.comment("Health multiplier for the Ascended (T7) Colossus (NBT Ascended:1b).").defineInRange("ascendedHealthMultiplier", 2.0, 1, 20);
+            colossusArenaRadius = b.comment("Arena radius in blocks around the arena centre (the arena:center marker, or its spawn).").defineInRange("arenaRadius", 23, 8, 64);
+            colossusWipeResetSeconds = b.comment("Seconds with no living player in the arena before the fight resets to full health.").defineInRange("wipeResetSeconds", 30, 1, 600);
+            colossusLevel = b.comment("Level shown for the Gilded Colossus.").defineInRange("level", 55, 1, 100);
+            colossusAscendedLevel = b.comment("Level shown for the Ascended Colossus.").defineInRange("ascendedLevel", 82, 1, 100);
+            b.pop();
+
+            b.comment("The Siege Warlord, the Kingdom Siege boss. He scales with the defending player's gate stage (tier 1 to 8); from tier 6 he is Hollow-bought.").push("siegeWarlord");
+            warlordTierHealth = b.comment("Max health for one player at tier 1..8. Party scaling multiplies this.")
+                    .defineList("tierHealth", List.of(450.0, 800.0, 1200.0, 1700.0, 2300.0, 2900.0, 3700.0, 4800.0), o -> o instanceof Double d && d > 0);
+            warlordTierLevel = b.comment("Level shown at tier 1..8.")
+                    .defineList("tierLevel", List.of(15, 25, 35, 45, 55, 65, 80, 90), o -> o instanceof Integer i && i > 0 && i <= 100);
+            warlordDamagePerTier = b.comment("Damage multiplier per tier above 1: x (1 + this * (tier - 1)).").defineInRange("damagePerTier", 0.22, 0, 5);
+            warlordRamSwingDamage = b.comment("Ram swing at tier 1: an arc in front (block it).").defineInRange("ramSwingDamage", 10.0, 0, 1000);
+            warlordWallBreakerDamage = b.comment("Wall breaker at tier 1: a strip in front; also breaks the wall.").defineInRange("wallBreakerDamage", 11.0, 0, 1000);
+            warlordChargeDamage = b.comment("Shoulder charge at tier 1: where the charge ends.").defineInRange("shoulderChargeDamage", 8.0, 0, 1000);
+            warlordTroopDamageTaken = b.comment("Phase 1: share of damage he takes while his troops still stand (beat the waves first).").defineInRange("troopDamageTaken", 0.3, 0, 1);
+            warlordPartyPerPlayer = b.comment("Max health multiplier per extra player in the arena: 1 + x * (players - 1).").defineInRange("partyHealthPerPlayer", 0.35, 0, 5);
+            warlordMaxTroops = b.comment("Most bandits his horn can have up at once.").defineInRange("maxTroops", 8, 0, 30);
+            warlordBreaksWalls = b.comment("Whether his wall breaker really breaks blocks (also needs mobGriefing).").define("breaksWalls", true);
+            warlordMaxBlockHardness = b.comment("Hardest block the wall breaker breaks (stone bricks 1.5, iron block 5, obsidian 50). Blocks with contents are never broken.").defineInRange("maxBlockHardness", 3.0, 0, 100);
+            warlordArenaRadius = b.comment("Leash radius in blocks around the base being besieged.").defineInRange("arenaRadius", 40, 16, 96);
+            warlordWipeResetSeconds = b.comment("Seconds with no living player near the base before he resets to full health.").defineInRange("wipeResetSeconds", 45, 1, 600);
+            b.pop();
+
+            b.comment("Kingdom Siege events (spec 6.7): waves of Free Company bandits and then the Siege Warlord march on a player's colony. Never in Peaceful.").push("kingdomSiege");
+            siegesEnabled = b.comment("Master switch for automatic sieges (the /crownfall siege command works either way).").define("enabled", true);
+            siegeIntervalDays = b.comment("In-game days between sieges on the same player.").defineInRange("intervalDays", 7, 1, 1000);
+            siegeFirstDay = b.comment("No automatic siege before this world day.").defineInRange("firstDay", 10, 0, 100000);
+            siegeWaves = b.comment("Bandit waves before the Warlord himself comes.").defineInRange("waves", 3, 0, 10);
+            siegeWaveBaseSize = b.comment("Bandits in the first wave; each later wave and every two gate stages add one.").defineInRange("waveBaseSize", 3, 1, 20);
+            siegeSpawnDistance = b.comment("How far from the base the raiders gather, in blocks.").defineInRange("spawnDistance", 28, 12, 64);
+            siegeBaseRange = b.comment("An automatic siege only starts while the player is within this many blocks of their colony centre.").defineInRange("baseRange", 96, 16, 512);
+            siegeMaxMinutes = b.comment("A siege nobody defends ends after this many minutes (the raiders withdraw).").defineInRange("maxMinutes", 15, 1, 120);
             b.pop();
         }
     }

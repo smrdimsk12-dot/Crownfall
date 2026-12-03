@@ -441,6 +441,18 @@ public final class ModItems {
     public static final RegistryObject<StoryItem> CROWN_OF_DAWN = ITEMS.register("crown_of_dawn",
             () -> new StoryItem(new Item.Properties().stacksTo(1).fireResistant().rarity(Rarity.EPIC), "item.crownfall.crown_of_dawn", 4));
 
+    // ---- the optional bosses ----
+    public static final RegistryObject<ForgeSpawnEggItem> WITCH_QUEEN_SPAWN_EGG = ITEMS.register("witch_queen_spawn_egg",
+            () -> new ForgeSpawnEggItem(ModEntities.WITCH_QUEEN, 0x5B4A32, 0x7CF05A, new Item.Properties()));
+    public static final RegistryObject<ForgeSpawnEggItem> GILDED_COLOSSUS_SPAWN_EGG = ITEMS.register("gilded_colossus_spawn_egg",
+            () -> new ForgeSpawnEggItem(ModEntities.GILDED_COLOSSUS, 0xDCE6F0, 0xE8B83A, new Item.Properties()));
+    public static final RegistryObject<ForgeSpawnEggItem> SIEGE_WARLORD_SPAWN_EGG = ITEMS.register("siege_warlord_spawn_egg",
+            () -> new ForgeSpawnEggItem(ModEntities.SIEGE_WARLORD, 0xA8322A, 0xD9A63A, new Item.Properties()));
+
+    public static List<RegistryObject<ForgeSpawnEggItem>> optionalBossSpawnEggs() {
+        return List.of(WITCH_QUEEN_SPAWN_EGG, GILDED_COLOSSUS_SPAWN_EGG, SIEGE_WARLORD_SPAWN_EGG);
+    }
+
     public static List<RegistryObject<ForgeSpawnEggItem>> endgameSpawnEggs() {
         return List.of(HOLLOW_SOLDIER_SPAWN_EGG, VOID_SOVEREIGN_SPAWN_EGG, HOLLOW_EMPEROR_SPAWN_EGG);
     }

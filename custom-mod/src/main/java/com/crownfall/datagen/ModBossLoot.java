@@ -97,6 +97,7 @@ public class ModBossLoot implements LootTableSubProvider {
         hollowKing(out);
         stormPaladin(out);
         endgame(out);
+        OptionalBossData.loot(out);
     }
 
     /**

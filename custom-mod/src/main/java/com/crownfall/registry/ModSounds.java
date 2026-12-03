@@ -218,6 +218,24 @@ public final class ModSounds {
     public static final RegistryObject<SoundEvent> HOLLOW_EMPEROR_LAST_WORDS = reg("entity.hollow_emperor.last_words");
     public static final RegistryObject<SoundEvent> ELOWEN_LAUGH = reg("entity.elowen.laugh");
     public static final RegistryObject<SoundEvent> ELOWEN_CHIME = reg("entity.elowen.chime");
+    // ---- the optional bosses (witch-queen.md, gilded-colossus.md, siege-warlord.md) ----
+    public static final RegistryObject<SoundEvent> WITCH_QUEEN_HUM = reg("entity.witch_queen.hum");
+    public static final RegistryObject<SoundEvent> WITCH_QUEEN_BUBBLE = reg("entity.witch_queen.bubble");
+    public static final RegistryObject<SoundEvent> WITCH_QUEEN_CAST = reg("entity.witch_queen.cast");
+    public static final RegistryObject<SoundEvent> WITCH_QUEEN_SHATTER = reg("entity.witch_queen.shatter");
+    public static final RegistryObject<SoundEvent> WITCH_QUEEN_SQUELCH = reg("entity.witch_queen.squelch");
+    public static final RegistryObject<SoundEvent> WITCH_QUEEN_SIGH = reg("entity.witch_queen.sigh");
+    public static final RegistryObject<SoundEvent> WITCH_QUEEN_LAST_WORDS = reg("entity.witch_queen.last_words");
+    public static final RegistryObject<SoundEvent> GILDED_COLOSSUS_STEP = reg("entity.gilded_colossus.step");
+    public static final RegistryObject<SoundEvent> GILDED_COLOSSUS_GRIND = reg("entity.gilded_colossus.grind");
+    public static final RegistryObject<SoundEvent> GILDED_COLOSSUS_SLAM = reg("entity.gilded_colossus.slam");
+    public static final RegistryObject<SoundEvent> GILDED_COLOSSUS_CRACK = reg("entity.gilded_colossus.crack");
+    public static final RegistryObject<SoundEvent> GILDED_COLOSSUS_HUM = reg("entity.gilded_colossus.hum");
+    public static final RegistryObject<SoundEvent> SIEGE_WARLORD_HORN = reg("entity.siege_warlord.horn");
+    public static final RegistryObject<SoundEvent> SIEGE_WARLORD_SWING = reg("entity.siege_warlord.swing");
+    public static final RegistryObject<SoundEvent> SIEGE_WARLORD_CRASH = reg("entity.siege_warlord.crash");
+    public static final RegistryObject<SoundEvent> SIEGE_WARLORD_LAUGH = reg("entity.siege_warlord.laugh");
+    public static final RegistryObject<SoundEvent> SIEGE_WARLORD_ORDER = reg("entity.siege_warlord.order");
 
     // NPCs, the pilgrim merchant and the cliff goat (animation keyframes name these)
     public static final RegistryObject<SoundEvent> ALDRIC_HM = reg("entity.ser_aldric.hm");

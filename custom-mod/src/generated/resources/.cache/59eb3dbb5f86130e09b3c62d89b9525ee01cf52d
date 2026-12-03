@@ -1,4 +1,4 @@
-// 1.20.1	2026-12-03T18:31:26.46881986	Loot Tables
+// 1.20.1	2026-12-03T18:50:49.778069127	Loot Tables
 17330fef193e03a296223c1a937f89dcf58d7927 data/crownfall/loot_tables/blocks/abyssal_ingot_block.json
 295da35db241c6e0891090726b34b09665b773c6 data/crownfall/loot_tables/blocks/abyssal_iron_ore.json
 4dc987b4c59bf6c946a335d43ffa464a8e9f494d data/crownfall/loot_tables/blocks/ancientwood_door.json
@@ -151,11 +151,15 @@ ed51c815d98294e204a9b4f133e677c50b1b5551 data/crownfall/loot_tables/blocks/windf
 cb42534517a1ff3bf9be6dfcac179970e9694014 data/crownfall/loot_tables/bosses/drowned_king.json
 7ffd7aeeb0d2cfe21df28767508413c0729fe89c data/crownfall/loot_tables/bosses/fallen_paladin.json
 4a544496876521900c6ae1d515364500fe836540 data/crownfall/loot_tables/bosses/forgefather.json
+db008824ab0772fd02120c4179088f316483a7b8 data/crownfall/loot_tables/bosses/gilded_colossus.json
 dbd90011b4a98dcb6a906660ced11d9263b532a3 data/crownfall/loot_tables/bosses/hollow_emperor.json
 0430ef9100cde21662dc55eff988a00626e13643 data/crownfall/loot_tables/bosses/hollow_king.json
+c439b86120a48c314734b868df5b0ede8c894bbf data/crownfall/loot_tables/bosses/siege_warlord.json
+4e6365c025d4c8024f65dd36afbd543dafe878b6 data/crownfall/loot_tables/bosses/siege_warlord_hollow.json
 948774a484ac620464988d1a7ed8593c131d6c62 data/crownfall/loot_tables/bosses/storm_paladin.json
 5d7479b9d5042e0f1f04c6b5b38de06bb8191eaa data/crownfall/loot_tables/bosses/thornmother.json
 170f054304d5d6ceca128f44ce43eea3d542a31d data/crownfall/loot_tables/bosses/void_sovereign.json
+2dec11e0216eff1ffb236ed519866e7e5e54db93 data/crownfall/loot_tables/bosses/witch_queen.json
 bc43ff0b7496f454d293d7ad35733326a3b0c17c data/crownfall/loot_tables/entities/bandit.json
 deaf4ce31b78c3549dc31fe3668069867f386fa4 data/crownfall/loot_tables/entities/bandit/archer.json
 bb3b5a2ed1c23fc6dfb92838b0a855188cc954fc data/crownfall/loot_tables/entities/bandit/brute.json
@@ -176,6 +180,7 @@ df0c7de1ace31cd9aac7d14f86d1764e93b252f0 data/crownfall/loot_tables/entities/dwa
 92f4a46ff9dd015c1154129877d1a29343cc2b37 data/crownfall/loot_tables/entities/fallen_paladin.json
 8d1dac9e09460f77b4013fa89f376caaf7f7ff0a data/crownfall/loot_tables/entities/forest_deer.json
 0dfe74dc38329f12c3912874738a8fe648802cc3 data/crownfall/loot_tables/entities/forgefather.json
+9a077bdaf6f8fd687639255ced0a3f2099529c69 data/crownfall/loot_tables/entities/gilded_colossus.json
 fdfa34800a9f810c77bc8571c21aefbf53932050 data/crownfall/loot_tables/entities/glowmoth.json
 6bfc4ad801860959866fc0c876e6ef871b1e6a4e data/crownfall/loot_tables/entities/goblin.json
 9f5049f76d0573366358d0a6a63e2bfadd44d8ff data/crownfall/loot_tables/entities/goblin/cutter.json
@@ -193,6 +198,7 @@ f4513da8becb56ae29123d95456e202151eca8fc data/crownfall/loot_tables/entities/hol
 a8b468af7f207a3f465d5ebc2e7155d9f34c66d6 data/crownfall/loot_tables/entities/mire_hag.json
 9d457c6fcfe1b697b3d8ab8f047f9fa9f77e7958 data/crownfall/loot_tables/entities/pilgrim_merchant.json
 61d03c9c5d08f8379920686cea1aa327faab0eb8 data/crownfall/loot_tables/entities/river_otter.json
+184e640595b3e181a5757495f5a5230a57f01ca9 data/crownfall/loot_tables/entities/siege_warlord.json
 e806d34794e0052a519cc8328710bd88de023f79 data/crownfall/loot_tables/entities/sky_harpy.json
 3cc0e87f68933efea45ab43b15b366ac1e0fcdac data/crownfall/loot_tables/entities/sky_whale.json
 7921170bede8006e294abafedf79341ce61cc638 data/crownfall/loot_tables/entities/storm_elemental.json
@@ -206,3 +212,4 @@ a4db4ca7e3fe878d2b3f31133298b93757a37aac data/crownfall/loot_tables/entities/voi
 79fe4c2a2882b819776206e9e6d4cb882b571b25 data/crownfall/loot_tables/entities/wild_elf.json
 b410c8acbdb2b76b42e17e02813a8dd0d3995749 data/crownfall/loot_tables/entities/wild_elf_archer.json
 9b327c9512e23a2121b84e698eecaaa2527cf6af data/crownfall/loot_tables/entities/wild_elf_dancer.json
+4ec8ae8d835059939ecb1aad18e77e69411f3e7d data/crownfall/loot_tables/entities/witch_queen.json

@@ -93,6 +93,27 @@ final class MobRenderers {
                 new SimpleGeoModel<com.crownfall.entity.emperor.EndingSpiritEntity>("elowen", e -> "elowen", null),
                 0.0f, e -> 1.0f, e -> "elowen_glow"));
         registerNpcs(event);
+        registerOptionalBosses(event);
+    }
+
+    private static final Set<String> COLOSSUS_PARTS = Set.of("weak_knee", "weak_shoulder", "weak_back", "chest_plate");
+
+    /** The Witch-Queen, the Gilded Colossus and the Siege Warlord. */
+    private static void registerOptionalBosses(EntityRenderersEvent.RegisterRenderers event) {
+        event.registerEntityRenderer(ModEntities.WITCH_QUEEN.get(), ctx -> new SimpleGeoRenderer<>(ctx,
+                new SimpleGeoModel<com.crownfall.entity.witchqueen.WitchQueenEntity>("witch_queen", b -> "witch_queen",
+                        Set.of("mud_hand"), (b, bone) -> b.showsMudHand(), "head", b -> b.isIdle() && b.getPhase() == 1),
+                2.0f, b -> 1.0f, b -> "witch_queen_glow"));
+        event.registerEntityRenderer(ModEntities.GILDED_COLOSSUS.get(), ctx -> new SimpleGeoRenderer<>(ctx,
+                new SimpleGeoModel<com.crownfall.entity.colossus.GildedColossusEntity>("gilded_colossus",
+                        com.crownfall.entity.colossus.GildedColossusEntity::textureName, COLOSSUS_PARTS, (b, bone) -> b.shows(bone), "head",
+                        b -> b.isEngaged() && b.isIdle()),
+                2.5f, b -> 1.0f, com.crownfall.entity.colossus.GildedColossusEntity::glowTexture));
+        event.registerEntityRenderer(ModEntities.SIEGE_WARLORD.get(), ctx -> new SimpleGeoRenderer<>(ctx,
+                new SimpleGeoModel<com.crownfall.entity.warlord.SiegeWarlordEntity>("siege_warlord",
+                        com.crownfall.entity.warlord.SiegeWarlordEntity::textureName, Set.of("hollow_crest"), (b, bone) -> b.shows(bone), "head",
+                        b -> b.isIdle()),
+                1.0f, b -> 1.0f, com.crownfall.entity.warlord.SiegeWarlordEntity::glowTexture));
     }
 
     /** Story characters, the pilgrim merchant and the cliff goat. */

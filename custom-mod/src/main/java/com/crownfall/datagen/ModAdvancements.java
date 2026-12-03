@@ -74,6 +74,7 @@ public class ModAdvancements implements ForgeAdvancementProvider.AdvancementGene
                 .addCriterion("killed_void_sovereign", KilledTrigger.TriggerInstance.playerKilledEntity(
                         EntityPredicate.Builder.entity().of(ModEntities.VOID_SOVEREIGN.get())))
                 .save(saver, ResourceLocation.fromNamespaceAndPath(Crownfall.MOD_ID, "void_sovereign"), files);
+        OptionalBossData.advancements(root, saver, files);
         // The ending: granted by the Emperor's death scene to everyone who fought ("ending"), or a kill.
         Advancement.Builder.advancement().parent(root)
                 .display(ModItems.CROWN_OF_DAWN.get(), Component.translatable("advancements.crownfall.story.hollow_emperor.title"),

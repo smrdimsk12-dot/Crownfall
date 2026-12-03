@@ -130,6 +130,9 @@ public class ModEntityLoot extends EntityLootSubProvider {
     private void endgame() {
         add(ModEntities.VOID_SOVEREIGN.get(), LootTable.lootTable()); // unused: loot is rolled per player (bosses/void_sovereign)
         add(ModEntities.HOLLOW_EMPEROR.get(), LootTable.lootTable()); // unused: loot is rolled per player (bosses/hollow_emperor)
+        add(ModEntities.WITCH_QUEEN.get(), LootTable.lootTable()); // unused: loot is rolled per player (bosses/witch_queen)
+        add(ModEntities.GILDED_COLOSSUS.get(), LootTable.lootTable()); // unused: loot is rolled per player (bosses/gilded_colossus)
+        add(ModEntities.SIEGE_WARLORD.get(), LootTable.lootTable()); // unused: loot is rolled per player (bosses/siege_warlord)
         add(ModEntities.HOLLOW_SOLDIER.get(), tableOf(pool(Items.IRON_NUGGET, 2, 6), pool(Items.GOLD_NUGGET, 1, 4),
                 pool(Items.AMETHYST_SHARD, 0, 2), chance(Items.EMERALD, 0.1f)));
     }

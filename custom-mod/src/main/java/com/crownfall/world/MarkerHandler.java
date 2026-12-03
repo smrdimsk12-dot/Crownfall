@@ -42,6 +42,9 @@ public final class MarkerHandler {
             "drowned_king", "hollow_king", "storm_paladin", "witch_queen", "gilded_colossus", "void_sovereign",
             "hollow_emperor", "siege_warlord", "goblin_boss", "keep_champion");
 
+    /** Markers that only mark a summon point: the boss spawns these itself (Witch Queen's hag spirits and trolls). */
+    private static final Set<String> RECORD_ONLY = Set.of("hag_spirit", "bog_troll");
+
     private static final Set<String> VANILLA = Set.of("villager");
 
     private MarkerHandler() {}
@@ -81,7 +84,7 @@ public final class MarkerHandler {
                 }
                 if (ALTAR_BOSSES.contains(mob)) {
                     placeAltar(level, pos, mob, build, door == null ? centre : door);
-                } else {
+                } else if (!RECORD_ONLY.contains(mob)) {
                     spawnMob(level, mob, pos, count);
                 }
             } else if (meta.equals("reward_chest") && !hasAltar) {

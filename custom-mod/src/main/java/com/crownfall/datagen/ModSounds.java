@@ -220,6 +220,7 @@ public class ModSounds extends SoundDefinitionsProvider {
         borrow(ELOWEN_CHIME, "block.amethyst_block.chime");
         borrow(TEMPLAR_WHISPER, "ambient.soul_sand_valley.mood");
         npcSounds();
+        OptionalBossData.sounds(this);
     }
 
     private void npcSounds() {
@@ -238,7 +239,7 @@ public class ModSounds extends SoundDefinitionsProvider {
         borrow(CLIFF_GOAT_HOOF, "block.stone.step");
     }
 
-    private void borrow(RegistryObject<SoundEvent> event, String vanillaEvent) {
+    void borrow(RegistryObject<SoundEvent> event, String vanillaEvent) {
         add(event, SoundDefinition.definition()
                 .subtitle("subtitles.crownfall." + event.getId().getPath())
                 .with(SoundDefinition.Sound.sound(ResourceLocation.withDefaultNamespace(vanillaEvent), SoundDefinition.SoundType.EVENT)));
