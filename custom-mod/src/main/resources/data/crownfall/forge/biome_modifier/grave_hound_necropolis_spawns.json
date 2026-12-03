@@ -1,0 +1,10 @@
+{
+  "type": "forge:add_spawns",
+  "biomes": "#crownfall:necropolis_mob_spawn_biomes",
+  "spawners": {
+    "type": "crownfall:grave_hound",
+    "weight": 14,
+    "minCount": 2,
+    "maxCount": 3
+  }
+}

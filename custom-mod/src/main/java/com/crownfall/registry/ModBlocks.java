@@ -74,6 +74,12 @@ public final class ModBlocks {
         EmberforgeBlocks.init();
         SunkenBlocks.init();
         NecropolisBlocks.init();
+        SkyBlocks.init();
+        ThroneBlocks.init();
+        MaterialBlocks.init();
+        PortalBlocks.init();
+        MaterialItems.init();
+        EndgameItems.init();
     }
 
     private ModBlocks() {}

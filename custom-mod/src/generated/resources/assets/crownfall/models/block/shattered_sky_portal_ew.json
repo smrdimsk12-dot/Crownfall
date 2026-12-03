@@ -1,0 +1,8 @@
+{
+  "parent": "minecraft:block/nether_portal_ew",
+  "render_type": "minecraft:translucent",
+  "textures": {
+    "particle": "crownfall:block/shattered_sky_portal",
+    "portal": "crownfall:block/shattered_sky_portal"
+  }
+}

@@ -64,6 +64,71 @@ final class MobRenderers {
         registerBatch3(event);
         registerBatch4(event);
         registerBatch5(event);
+        registerBatch6(event);
+        registerEndgame(event);
+    }
+
+    private static final Set<String> HOST_GEAR = Set.of("great_helm", "hood", "pauldrons", "cape", "longsword", "spear", "lantern", "tower_shield");
+
+    private static void registerEndgame(EntityRenderersEvent.RegisterRenderers event) {
+        event.registerEntityRenderer(ModEntities.HOLLOW_SOLDIER.get(), ctx -> new SimpleGeoRenderer<>(ctx,
+                new SimpleGeoModel<com.crownfall.entity.hollowhost.HollowSoldierEntity>("hollow_soldier",
+                        com.crownfall.entity.hollowhost.HollowSoldierEntity::textureName, HOST_GEAR, (s, bone) -> s.shows(bone), "head",
+                        s -> !s.isAttacking() && !s.isSaluting()),
+                0.5f, s -> s.getVariant().scale, com.crownfall.entity.hollowhost.HollowSoldierEntity::glowTexture));
+        event.registerEntityRenderer(ModEntities.VOID_SOVEREIGN.get(), ctx -> new SimpleGeoRenderer<>(ctx,
+                new SimpleGeoModel<com.crownfall.entity.voidsovereign.VoidSovereignEntity>("void_sovereign",
+                        com.crownfall.entity.voidsovereign.VoidSovereignEntity::textureName, Set.of(), (b, bone) -> true, "head",
+                        b -> b.isEngaged() && b.isIdle()),
+                0.0f, b -> 1.0f, com.crownfall.entity.voidsovereign.VoidSovereignEntity::glowTexture));
+        event.registerEntityRenderer(ModEntities.HOLLOW_EMPEROR.get(), ctx -> new SimpleGeoRenderer<>(ctx,
+                new SimpleGeoModel<com.crownfall.entity.emperor.HollowEmperorEntity>("hollow_emperor",
+                        com.crownfall.entity.emperor.HollowEmperorEntity::textureName, Set.of(), (b, bone) -> true, "head",
+                        b -> b.isEngaged() && b.isIdle() && b.getPhase() != 2),
+                1.2f, b -> 1.0f, com.crownfall.entity.emperor.HollowEmperorEntity::glowTexture));
+        event.registerEntityRenderer(ModEntities.CAEDMON.get(), ctx -> new SimpleGeoRenderer<>(ctx,
+                new SimpleGeoModel<com.crownfall.entity.emperor.EndingSpiritEntity>("caedmon", e -> "caedmon", null),
+                0.0f, e -> 1.0f, e -> "caedmon_glow"));
+        event.registerEntityRenderer(ModEntities.ELOWEN.get(), ctx -> new SimpleGeoRenderer<>(ctx,
+                new SimpleGeoModel<com.crownfall.entity.emperor.EndingSpiritEntity>("elowen", e -> "elowen", null),
+                0.0f, e -> 1.0f, e -> "elowen_glow"));
+        registerNpcs(event);
+    }
+
+    /** Story characters, the pilgrim merchant and the cliff goat. */
+    private static void registerNpcs(EntityRenderersEvent.RegisterRenderers event) {
+        event.registerEntityRenderer(ModEntities.SER_ALDRIC.get(), ctx -> new SimpleGeoRenderer<>(ctx,
+                new SimpleGeoModel<com.crownfall.entity.npc.SerAldricEntity>("ser_aldric", a -> "ser_aldric",
+                        Set.of("drawn_sword", "spur_right"), (a, bone) -> false, "head", a -> a.getScene().isEmpty()),
+                0.5f, a -> 1.0f, null));
+        event.registerEntityRenderer(ModEntities.PILGRIM_MERCHANT.get(), ctx -> new SimpleGeoRenderer<>(ctx,
+                new SimpleGeoModel<com.crownfall.entity.npc.PilgrimMerchantEntity>("traveller", com.crownfall.entity.npc.PilgrimMerchantEntity::textureName,
+                        Set.of("pilgrim_hat", "pilgrim_staff", "sun_pendant", "backpack", "birdcage", "merchant_cap", "coin_purse"),
+                        (t, bone) -> t.isPilgrim() == (bone.startsWith("pilgrim") || bone.equals("sun_pendant")), "head", t -> true),
+                0.5f, t -> t.isBaby() ? 0.5f : 1.0f, null));
+        event.registerEntityRenderer(ModEntities.CLIFF_GOAT.get(), ctx -> new SimpleGeoRenderer<>(ctx,
+                new SimpleGeoModel<com.crownfall.entity.goat.CliffGoatEntity>("cliff_goat", com.crownfall.entity.goat.CliffGoatEntity::textureName,
+                        Set.of("fleece"), (g, bone) -> !g.isSheared(), "head", g -> !g.isAggressive()),
+                0.6f, g -> g.isBaby() ? 0.55f : 1.0f, null));
+    }
+
+    private static void registerBatch6(EntityRenderersEvent.RegisterRenderers event) {
+        event.registerEntityRenderer(ModEntities.SKY_HARPY.get(), ctx -> new SimpleGeoRenderer<>(ctx,
+                new SimpleGeoModel<com.crownfall.entity.harpy.SkyHarpyEntity>("sky_harpy", h -> "sky_harpy", Set.of(), (h, bone) -> true,
+                        "head", h -> !h.isAttacking()),
+                0.5f, h -> 1.0f, null));
+        event.registerEntityRenderer(ModEntities.STORM_ELEMENTAL.get(), ctx -> new SimpleGeoRenderer<>(ctx,
+                new SimpleGeoModel<com.crownfall.entity.stormelemental.StormElementalEntity>("storm_elemental", e -> "storm_elemental", null),
+                0.0f, e -> 1.0f, e -> e.isDeadOrDying() ? null : "storm_elemental_glow"));
+        event.registerEntityRenderer(ModEntities.SKY_WHALE.get(), ctx -> new SimpleGeoRenderer<>(ctx,
+                new SimpleGeoModel<com.crownfall.entity.skywhale.SkyWhaleEntity>("sky_whale", w -> "sky_whale", null),
+                0.0f, w -> w.isCalf() ? 0.5f : 1.0f, w -> "sky_whale_glow"));
+        event.registerEntityRenderer(ModEntities.STORM_PALADIN.get(), ctx -> new SimpleGeoRenderer<>(ctx,
+                new SimpleGeoModel<com.crownfall.entity.stormpaladin.StormPaladinEntity>("storm_paladin",
+                        com.crownfall.entity.stormpaladin.StormPaladinEntity::textureName, Set.of("ribbon"),
+                        (p, bone) -> p.showsRibbon(), "head",
+                        p -> p.isEngaged() && p.getAction() == com.crownfall.entity.stormpaladin.StormPaladinAction.NONE),
+                0.6f, p -> 1.0f, com.crownfall.entity.stormpaladin.StormPaladinEntity::glowTexture));
     }
 
     private static final Set<String> ELF_GEAR = Set.of("longbow", "arrow", "quiver", "leaf_blade_right", "leaf_blade_left");

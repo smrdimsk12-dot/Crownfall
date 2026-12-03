@@ -1,0 +1,32 @@
+{
+	id: "182EF31D3B9FC0BE"
+	order_index: 6
+	title: "Boss Cache: Templar"
+	loot_size: 2
+	rewards: [
+		{
+			item: {id: "lightmanscurrency:coin_iron", Count: 6}
+			weight: 2.0f
+		}
+		{
+			item: {id: "lightmanscurrency:coin_gold", Count: 1}
+			weight: 2.0f
+		}
+		{
+			item: {id: "minecraft:diamond", Count: 1}
+			weight: 1.0f
+		}
+		{
+			item: {id: "minecraft:experience_bottle", Count: 12}
+			weight: 1.0f
+		}
+		{
+			item: {id: "minecraft:golden_apple", Count: 1}
+			weight: 1.0f
+		}
+		{
+			item: {id: "minecraft:ender_pearl", Count: 2}
+			weight: 1.0f
+		}
+	]
+}

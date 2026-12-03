@@ -1,0 +1,28 @@
+{
+	id: "A0B65AB931E9DA0D"
+	order_index: 13
+	title: "Bounty Crate: Crownbearer"
+	loot_size: 1
+	rewards: [
+		{
+			item: {id: "lightmanscurrency:coin_emerald", Count: 3}
+			weight: 2.0f
+		}
+		{
+			item: {id: "minecraft:ender_pearl", Count: 4}
+			weight: 1.0f
+		}
+		{
+			item: {id: "minecraft:shulker_shell", Count: 2}
+			weight: 1.0f
+		}
+		{
+			item: {id: "minecraft:experience_bottle", Count: 24}
+			weight: 1.0f
+		}
+		{
+			item: {id: "minecraft:netherite_ingot", Count: 2}
+			weight: 1.0f
+		}
+	]
+}

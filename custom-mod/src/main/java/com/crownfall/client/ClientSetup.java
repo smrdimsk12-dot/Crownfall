@@ -46,18 +46,23 @@ public final class ClientSetup {
     @SubscribeEvent
     public static void clientSetup(FMLClientSetupEvent event) {
         event.enqueueWork(() -> {
-            for (var bow : List.of(ModItems.SQUIRES_STEEL_SHORTBOW.get(), ModItems.WILDWOOD_LONGBOW.get(), ModItems.SUNFORGED_BOW.get())) {
+            for (var bow : List.of(ModItems.SQUIRES_STEEL_SHORTBOW.get(), ModItems.WILDWOOD_LONGBOW.get(), ModItems.SUNFORGED_BOW.get(),
+                    com.crownfall.registry.EndgameItems.CROWNSTEEL_BOW.get(), com.crownfall.registry.EndgameItems.WAYFINDER_BOW.get())) {
             ItemProperties.register(bow, ResourceLocation.withDefaultNamespace("pull"), (stack, level, entity, seed) ->
                     entity == null || entity.getUseItem() != stack ? 0.0f
                             : (stack.getUseDuration() - entity.getUseItemRemainingTicks()) / (float) ((ShortbowItem) stack.getItem()).drawTicks());
             ItemProperties.register(bow, ResourceLocation.withDefaultNamespace("pulling"), (stack, level, entity, seed) ->
                     entity != null && entity.isUsingItem() && entity.getUseItem() == stack ? 1.0f : 0.0f);
             }
-            for (var shield : List.of(ModItems.KNIGHTSTEEL_SHIELD, ModItems.EMBERFORGED_SHIELD, ModItems.SUNFORGED_SHIELD, ModItems.ABYSSAL_SHIELD)) {
+            for (var shield : List.of(ModItems.KNIGHTSTEEL_SHIELD, ModItems.EMBERFORGED_SHIELD, ModItems.SUNFORGED_SHIELD, ModItems.ABYSSAL_SHIELD,
+                    com.crownfall.registry.EndgameItems.CROWNSTEEL_SHIELD, com.crownfall.registry.EndgameItems.ETERNIUM_SHIELD)) {
                 ItemProperties.register(shield.get(), ResourceLocation.withDefaultNamespace("blocking"), (stack, level, entity, seed) ->
                         entity != null && entity.isUsingItem() && entity.getUseItem() == stack ? 1.0f : 0.0f);
             }
-            for (var crossbow : List.of(ModItems.KNIGHTSTEEL_CROSSBOW, ModItems.EMBERFORGED_CROSSBOW, ModItems.ABYSSAL_CROSSBOW)) crossbowProperties(crossbow.get());
+            for (var crossbow : List.of(ModItems.KNIGHTSTEEL_CROSSBOW, ModItems.EMBERFORGED_CROSSBOW, ModItems.ABYSSAL_CROSSBOW, com.crownfall.registry.EndgameItems.ETERNIUM_CROSSBOW)) crossbowProperties(crossbow.get());
+            for (var tabard : com.crownfall.registry.EndgameItems.TABARDS) {
+                top.theillusivec4.curios.api.client.CuriosRendererRegistry.register(tabard.get(), TabardCurioRenderer::new);
+            }
             // The designer's prop models have see-through pixels.
             net.minecraft.client.renderer.ItemBlockRenderTypes.setRenderLayer(com.crownfall.registry.EmberforgeBlocks.BRONZE_GRILLE.get(), net.minecraft.client.renderer.RenderType.cutout());
             net.minecraft.client.renderer.ItemBlockRenderTypes.setRenderLayer(com.crownfall.registry.EmberforgeBlocks.BRONZE_DOOR.get(), net.minecraft.client.renderer.RenderType.cutout());

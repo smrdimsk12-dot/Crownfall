@@ -178,6 +178,62 @@ public final class ModSounds {
     public static final RegistryObject<SoundEvent> HOLLOW_KING_STOMP = reg("entity.hollow_king.stomp");
     public static final RegistryObject<SoundEvent> HOLLOW_KING_SWING = reg("entity.hollow_king.swing");
 
+    public static final RegistryObject<SoundEvent> SKY_HARPY_SCREECH = reg("entity.sky_harpy.screech");
+    public static final RegistryObject<SoundEvent> SKY_HARPY_CACKLE = reg("entity.sky_harpy.cackle");
+    public static final RegistryObject<SoundEvent> SKY_HARPY_FLAP = reg("entity.sky_harpy.flap");
+    public static final RegistryObject<SoundEvent> SKY_HARPY_WHOOSH = reg("entity.sky_harpy.whoosh");
+    public static final RegistryObject<SoundEvent> SKY_HARPY_JINGLE = reg("entity.sky_harpy.jingle");
+    public static final RegistryObject<SoundEvent> SKY_WHALE_SONG = reg("entity.sky_whale.song");
+    public static final RegistryObject<SoundEvent> SKY_WHALE_BREATH = reg("entity.sky_whale.breath");
+    public static final RegistryObject<SoundEvent> SKY_WHALE_SWOOSH = reg("entity.sky_whale.swoosh");
+    public static final RegistryObject<SoundEvent> STORM_ELEMENTAL_RUMBLE = reg("entity.storm_elemental.rumble");
+    public static final RegistryObject<SoundEvent> STORM_ELEMENTAL_GUST = reg("entity.storm_elemental.gust");
+    public static final RegistryObject<SoundEvent> STORM_ELEMENTAL_ZAP = reg("entity.storm_elemental.zap");
+    public static final RegistryObject<SoundEvent> STORM_ELEMENTAL_THUD = reg("entity.storm_elemental.thud");
+    public static final RegistryObject<SoundEvent> STORM_ELEMENTAL_RAIN = reg("entity.storm_elemental.rain");
+    public static final RegistryObject<SoundEvent> STORM_PALADIN_STEP = reg("entity.storm_paladin.step");
+    public static final RegistryObject<SoundEvent> STORM_PALADIN_SWING = reg("entity.storm_paladin.swing");
+    public static final RegistryObject<SoundEvent> STORM_PALADIN_THUNDER = reg("entity.storm_paladin.thunder");
+    public static final RegistryObject<SoundEvent> STORM_PALADIN_CRACK = reg("entity.storm_paladin.crack");
+    public static final RegistryObject<SoundEvent> STORM_PALADIN_WIND = reg("entity.storm_paladin.wind");
+    public static final RegistryObject<SoundEvent> STORM_PALADIN_LAUGH = reg("entity.storm_paladin.laugh");
+    public static final RegistryObject<SoundEvent> STORM_PALADIN_LAST_WORDS = reg("entity.storm_paladin.last_words");
+    public static final RegistryObject<SoundEvent> HOLLOW_SOLDIER_STEP = reg("entity.hollow_soldier.step");
+    public static final RegistryObject<SoundEvent> HOLLOW_SOLDIER_CLANK = reg("entity.hollow_soldier.clank");
+    public static final RegistryObject<SoundEvent> HOLLOW_SOLDIER_HUM = reg("entity.hollow_soldier.hum");
+    public static final RegistryObject<SoundEvent> HOLLOW_SOLDIER_FADE = reg("entity.hollow_soldier.fade");
+    public static final RegistryObject<SoundEvent> VOID_SOVEREIGN_PROCLAIM = reg("entity.void_sovereign.proclaim");
+    public static final RegistryObject<SoundEvent> VOID_SOVEREIGN_BELL = reg("entity.void_sovereign.bell");
+    public static final RegistryObject<SoundEvent> VOID_SOVEREIGN_WHOOSH = reg("entity.void_sovereign.whoosh");
+    public static final RegistryObject<SoundEvent> VOID_SOVEREIGN_PAGE = reg("entity.void_sovereign.page");
+    public static final RegistryObject<SoundEvent> VOID_SOVEREIGN_LAST_WORDS = reg("entity.void_sovereign.last_words");
+    public static final RegistryObject<SoundEvent> HOLLOW_EMPEROR_STEP = reg("entity.hollow_emperor.step");
+    public static final RegistryObject<SoundEvent> HOLLOW_EMPEROR_ARMOR = reg("entity.hollow_emperor.armor");
+    public static final RegistryObject<SoundEvent> HOLLOW_EMPEROR_SWING = reg("entity.hollow_emperor.swing");
+    public static final RegistryObject<SoundEvent> HOLLOW_EMPEROR_HOST = reg("entity.hollow_emperor.host");
+    public static final RegistryObject<SoundEvent> HOLLOW_EMPEROR_HUM = reg("entity.hollow_emperor.hum");
+    public static final RegistryObject<SoundEvent> HOLLOW_EMPEROR_BREAK = reg("entity.hollow_emperor.break");
+    public static final RegistryObject<SoundEvent> HOLLOW_EMPEROR_BEAM = reg("entity.hollow_emperor.beam");
+    public static final RegistryObject<SoundEvent> HOLLOW_EMPEROR_HEARTBEAT = reg("entity.hollow_emperor.heartbeat");
+    public static final RegistryObject<SoundEvent> HOLLOW_EMPEROR_LAST_WORDS = reg("entity.hollow_emperor.last_words");
+    public static final RegistryObject<SoundEvent> ELOWEN_LAUGH = reg("entity.elowen.laugh");
+    public static final RegistryObject<SoundEvent> ELOWEN_CHIME = reg("entity.elowen.chime");
+
+    // NPCs, the pilgrim merchant and the cliff goat (animation keyframes name these)
+    public static final RegistryObject<SoundEvent> ALDRIC_HM = reg("entity.ser_aldric.hm");
+    public static final RegistryObject<SoundEvent> ALDRIC_LAUGH = reg("entity.ser_aldric.laugh");
+    public static final RegistryObject<SoundEvent> ALDRIC_SIGH = reg("entity.ser_aldric.sigh");
+    public static final RegistryObject<SoundEvent> ALDRIC_SWING = reg("entity.ser_aldric.swing");
+    public static final RegistryObject<SoundEvent> ALDRIC_GRUNT = reg("entity.ser_aldric.grunt");
+    public static final RegistryObject<SoundEvent> TRAVELLER_GREET = reg("entity.traveller.greet");
+    public static final RegistryObject<SoundEvent> TRAVELLER_HUM = reg("entity.traveller.hum");
+    public static final RegistryObject<SoundEvent> TRAVELLER_JINGLE = reg("entity.traveller.jingle");
+    public static final RegistryObject<SoundEvent> TRAVELLER_GASP = reg("entity.traveller.gasp");
+    public static final RegistryObject<SoundEvent> CLIFF_GOAT_BLEAT = reg("entity.cliff_goat.bleat");
+    public static final RegistryObject<SoundEvent> CLIFF_GOAT_LEAP = reg("entity.cliff_goat.leap");
+    public static final RegistryObject<SoundEvent> CLIFF_GOAT_RAM = reg("entity.cliff_goat.ram");
+    public static final RegistryObject<SoundEvent> CLIFF_GOAT_HOOF = reg("entity.cliff_goat.hoof");
+
     private static RegistryObject<SoundEvent> reg(String name) {
         return SOUNDS.register(name, () -> SoundEvent.createVariableRangeEvent(ResourceLocation.fromNamespaceAndPath(Crownfall.MOD_ID, name)));
     }

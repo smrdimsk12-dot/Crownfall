@@ -1,4 +1,9 @@
 {
   "replace": false,
-  "values": []
+  "values": [
+    "crownfall:ossuary_caverns",
+    "crownfall:lantern_depths",
+    "crownfall:weeping_vaults",
+    "crownfall:crypt_halls"
+  ]
 }

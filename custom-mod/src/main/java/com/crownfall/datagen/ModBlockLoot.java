@@ -23,6 +23,7 @@ public class ModBlockLoot extends BlockLootSubProvider {
     @Override
     protected void generate() {
         dropSelf(ModBlocks.SUN_SHRINE.get());
+        dropSelf(com.crownfall.registry.EndgameItems.BOUNTY_BOARD.get());
         dropSelf(ModBlocks.CANDELABRUM.get());
         dropSelf(ModBlocks.RELIQUARY.get());
         dropSelf(ModBlocks.GREAT_BELL_CRACKED.get());
@@ -30,6 +31,7 @@ public class ModBlockLoot extends BlockLootSubProvider {
         dropWhenSilkTouch(ModBlocks.SUNGLASS.get());
         dropWhenSilkTouch(ModBlocks.SUNGLASS_PANE.get());
         verdant();
+        dimensions();
         EmberforgeBlocks.dropSelf().forEach(b -> dropSelf(b.get()));
         add(EmberforgeBlocks.BASALT_BRICK_SLAB.get(), this::createSlabItemTable);
         add(EmberforgeBlocks.BRONZE_DOOR.get(), this::createDoorTable);
@@ -45,6 +47,28 @@ public class ModBlockLoot extends BlockLootSubProvider {
         dropSelf(com.crownfall.registry.SunkenBlocks.GLOWING_KELP.get());
         dropOther(com.crownfall.registry.SunkenBlocks.GLOWING_KELP_PLANT.get(), com.crownfall.registry.SunkenBlocks.GLOWING_KELP.get());
         add(com.crownfall.registry.SunkenBlocks.BARNACLE_CRUST.get(), b -> createMultifaceBlockDrops(b, HAS_SHEARS));
+    }
+
+    /** Shattered Sky, Throne Realm, tier ores and storage blocks, portals. */
+    private void dimensions() {
+        com.crownfall.registry.SkyBlocks.dropSelf().forEach(b -> dropSelf(b.get()));
+        dropWhenSilkTouch(com.crownfall.registry.SkyBlocks.STORM_GLASS.get());
+        dropWhenSilkTouch(com.crownfall.registry.SkyBlocks.STORM_GLASS_PANE.get());
+        add(com.crownfall.registry.SkyBlocks.SKYGLASS_ORE.get(), b -> multiOre(b, ModItems.SKYGLASS_SHARD.get(), 1.0f, 3.0f));
+        com.crownfall.registry.ThroneBlocks.dropSelf().forEach(b -> dropSelf(b.get()));
+        com.crownfall.registry.MaterialBlocks.dropSelf().forEach(b -> dropSelf(b.get()));
+        add(com.crownfall.registry.MaterialBlocks.SEA_GLASS_ORE.get(), b -> multiOre(b, com.crownfall.registry.SunkenBlocks.SEA_GLASS.get().asItem(), 1.0f, 3.0f));
+        add(com.crownfall.registry.MaterialBlocks.ABYSSAL_IRON_ORE.get(), b -> createOreDrop(b, com.crownfall.registry.MaterialItems.RAW_ABYSSAL_IRON.get()));
+        for (var t : com.crownfall.registry.PortalBlocks.all()) {
+            dropSelf(t.frame.get());
+        }
+    }
+
+    private net.minecraft.world.level.storage.loot.LootTable.Builder multiOre(Block b, net.minecraft.world.item.Item item, float min, float max) {
+        return createSilkTouchDispatchTable(b, applyExplosionDecay(b, net.minecraft.world.level.storage.loot.entries.LootItem.lootTableItem(item)
+                .apply(net.minecraft.world.level.storage.loot.functions.SetItemCountFunction.setCount(
+                        net.minecraft.world.level.storage.loot.providers.number.UniformGenerator.between(min, max)))
+                .apply(net.minecraft.world.level.storage.loot.functions.ApplyBonusCount.addOreBonusCount(net.minecraft.world.item.enchantment.Enchantments.BLOCK_FORTUNE))));
     }
 
     private void verdant() {

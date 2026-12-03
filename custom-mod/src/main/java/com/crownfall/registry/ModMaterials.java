@@ -89,6 +89,16 @@ public final class ModMaterials {
     public static final ArmorMaterial ABYSSAL_ARMOR = armor("abyssal", new int[]{4, 9, 8, 4}, 44, 12, 4.0f, 0.15f,
             SoundEvents.ARMOR_EQUIP_NETHERITE, () -> Ingredient.of(com.crownfall.registry.ModItems.ABYSSAL_INGOT.get()));
 
+    /** T7 Crownsteel (crownsteel-armor.md): royal plate for the Crownbearer. Armor 5/9/8/4 = 26, toughness 4 x 4 = 16 (docs/balance/player_budget.csv). */
+    public static final Tier CROWNSTEEL_TIER = tier(3400, 11.0f, 7.0f, 4, 25, () -> Ingredient.of(com.crownfall.registry.EndgameItems.CROWNSTEEL_INGOT.get()));
+    public static final ArmorMaterial CROWNSTEEL_ARMOR = armor("crownsteel", new int[]{5, 9, 8, 4}, 48, 25, 4.0f, 0.15f,
+            SoundEvents.ARMOR_EQUIP_NETHERITE, () -> Ingredient.of(com.crownfall.registry.EndgameItems.CROWNSTEEL_INGOT.get()));
+
+    /** T8 Eternium (eternium-armor.md): the Legend's plate. Armor 5/10/9/4 = 28, toughness 4.5 x 4 = 18. */
+    public static final Tier ETERNIUM_TIER = tier(4200, 12.0f, 8.0f, 4, 30, () -> Ingredient.of(com.crownfall.registry.EndgameItems.ETERNIUM_INGOT.get()));
+    public static final ArmorMaterial ETERNIUM_ARMOR = armor("eternium", new int[]{5, 10, 9, 4}, 52, 30, 4.5f, 0.2f,
+            SoundEvents.ARMOR_EQUIP_NETHERITE, () -> Ingredient.of(com.crownfall.registry.EndgameItems.ETERNIUM_INGOT.get()));
+
     public static Tier tier(int uses, float speed, float damageBonus, int level, int enchantability, java.util.function.Supplier<Ingredient> repair) {
         return new Tier() {
             @Override public int getUses() { return uses; }

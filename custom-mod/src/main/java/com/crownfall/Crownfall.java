@@ -37,7 +37,9 @@ public final class Crownfall {
         context.registerConfig(ModConfig.Type.CLIENT, CrownfallConfig.CLIENT_SPEC);
 
         ModBlocks.BLOCKS.register(modBus); // before the items: ModBlocks adds its block items to ModItems.ITEMS
+        com.crownfall.registry.NpcItems.init(); // adds the NPC spawn eggs and the goat fleece to ModItems.ITEMS
         ModItems.ITEMS.register(modBus);
+        com.crownfall.registry.EndgameItems.BANNER_PATTERNS.register(modBus);
         ModEntities.ENTITIES.register(modBus);
         ModSounds.SOUNDS.register(modBus);
         ModCreativeTabs.TABS.register(modBus);
@@ -50,7 +52,9 @@ public final class Crownfall {
         MinecraftForge.EVENT_BUS.register(new MobLevelEngine());
         MinecraftForge.EVENT_BUS.register(new com.crownfall.item.TrinketEffects());
         MinecraftForge.EVENT_BUS.register(new com.crownfall.world.AltarEvents());
+        MinecraftForge.EVENT_BUS.register(new com.crownfall.item.EndgameEffects());
         MinecraftForge.EVENT_BUS.addListener(CrownfallCommands::register);
+        MinecraftForge.EVENT_BUS.addListener(com.crownfall.world.EndgameState::onLogin);
     }
 
     private void commonSetup(FMLCommonSetupEvent event) {
@@ -87,6 +91,18 @@ public final class Crownfall {
         event.put(ModEntities.GRAVE_HOUND.get(), com.crownfall.entity.hound.GraveHoundEntity.createAttributes().build());
         event.put(ModEntities.CRYPT_LANTERN.get(), com.crownfall.entity.cryptlantern.CryptLanternEntity.createAttributes().build());
         event.put(ModEntities.HOLLOW_KING.get(), com.crownfall.entity.hollowking.HollowKingEntity.createAttributes().build());
+        event.put(ModEntities.SKY_HARPY.get(), com.crownfall.entity.harpy.SkyHarpyEntity.createAttributes().build());
+        event.put(ModEntities.STORM_ELEMENTAL.get(), com.crownfall.entity.stormelemental.StormElementalEntity.createAttributes().build());
+        event.put(ModEntities.SKY_WHALE.get(), com.crownfall.entity.skywhale.SkyWhaleEntity.createAttributes().build());
+        event.put(ModEntities.STORM_PALADIN.get(), com.crownfall.entity.stormpaladin.StormPaladinEntity.createAttributes().build());
+        event.put(ModEntities.HOLLOW_SOLDIER.get(), com.crownfall.entity.hollowhost.HollowSoldierEntity.createAttributes().build());
+        event.put(ModEntities.VOID_SOVEREIGN.get(), com.crownfall.entity.voidsovereign.VoidSovereignEntity.createAttributes().build());
+        event.put(ModEntities.HOLLOW_EMPEROR.get(), com.crownfall.entity.emperor.HollowEmperorEntity.createAttributes().build());
+        event.put(ModEntities.CAEDMON.get(), com.crownfall.entity.emperor.EndingSpiritEntity.createAttributes().build());
+        event.put(ModEntities.ELOWEN.get(), com.crownfall.entity.emperor.EndingSpiritEntity.createAttributes().build());
+        event.put(ModEntities.SER_ALDRIC.get(), com.crownfall.entity.npc.NpcEntity.createAttributes().build());
+        event.put(ModEntities.PILGRIM_MERCHANT.get(), com.crownfall.entity.npc.PilgrimMerchantEntity.createAttributes().build());
+        event.put(ModEntities.CLIFF_GOAT.get(), com.crownfall.entity.goat.CliffGoatEntity.createAttributes().build());
     }
 
     private void registerSpawnPlacements(SpawnPlacementRegisterEvent event) {
@@ -117,8 +133,19 @@ public final class Crownfall {
         ground(event, ModEntities.HOLLOW_CULTIST.get(), Monster::checkMonsterSpawnRules);
         ground(event, ModEntities.GRAVE_HOUND.get(), Monster::checkMonsterSpawnRules);
         ground(event, ModEntities.CRYPT_LANTERN.get(), Monster::checkMonsterSpawnRules); // they drift over beaches and shallows at night
+        // The Shattered Sky: harpies and elementals spawn on island (or, for now, peak) ground by day and night;
+        // whales only in open air (biome tag crownfall:shattered_sky_mob_spawn_biomes, filled by the dimension).
+        ground(event, ModEntities.SKY_HARPY.get(), Monster::checkAnyLightMonsterSpawnRules);
+        ground(event, ModEntities.STORM_ELEMENTAL.get(), Monster::checkAnyLightMonsterSpawnRules);
+        event.register(ModEntities.SKY_WHALE.get(), SpawnPlacements.Type.NO_RESTRICTIONS, Heightmap.Types.MOTION_BLOCKING_NO_LEAVES,
+                com.crownfall.entity.skywhale.SkyWhaleEntity::checkWhaleSpawnRules, SpawnPlacementRegisterEvent.Operation.REPLACE);
+        // The Hollow Host marches in the Throne Realm under its eternal eclipse, lit or not
+        // (biome tag crownfall:throne_realm_mob_spawn_biomes, which includes #crownfall:is_throne_realm).
+        ground(event, ModEntities.HOLLOW_SOLDIER.get(), Monster::checkAnyLightMonsterSpawnRules);
         event.register(ModEntities.LANTERN_FISH.get(), SpawnPlacements.Type.IN_WATER, Heightmap.Types.MOTION_BLOCKING_NO_LEAVES,
                 net.minecraft.world.entity.animal.WaterAnimal::checkSurfaceWaterAnimalSpawnRules, SpawnPlacementRegisterEvent.Operation.REPLACE);
+        ground(event, ModEntities.CLIFF_GOAT.get(), com.crownfall.entity.goat.CliffGoatEntity::checkGoatSpawnRules);
+        ground(event, ModEntities.PILGRIM_MERCHANT.get(), net.minecraft.world.entity.Mob::checkMobSpawnRules); // by day or night, like the wandering trader
     }
 
     private static <T extends net.minecraft.world.entity.Entity> void ground(SpawnPlacementRegisterEvent event, net.minecraft.world.entity.EntityType<T> type,

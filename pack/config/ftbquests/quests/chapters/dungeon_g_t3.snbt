@@ -1,0 +1,309 @@
+{
+	id: "EB50D56CA114D6FB"
+	group: "DDE5DA8DB94DE964"
+	order_index: 31
+	filename: "dungeon_g_t3"
+	title: "Delving III: Mega-Dungeons"
+	icon: "minecraft:chiseled_stone_bricks"
+	default_quest_shape: ""
+	default_hide_dependency_lines: false
+	quests: [
+		{
+			title: "Woodland Mansions"
+			icon: "minecraft:chiseled_stone_bricks"
+			x: 0.0d
+			y: 0.0d
+			description: ["Illagers at tea.", "Find it, clear it, loot it."]
+			id: "59C4686735B7DED2"
+			tasks: [
+				{
+					id: "50A2FE09D6FA51BB"
+					type: "structure"
+					structure: "minecraft:mansion"
+				}
+				{
+					id: "15301F5F957F7160"
+					type: "kill"
+					entity: "minecraft:evoker"
+					value: 2L
+				}
+			]
+			rewards: [
+				{
+					id: "60BC322C0674C580"
+					type: "random"
+					table_id: 3665097527018081091L
+				}
+				{
+					id: "94E6C5EE87B9D9D8"
+					type: "xp"
+					xp: 115
+				}
+			]
+		}
+		{
+			title: "Ocean Monuments"
+			icon: "minecraft:chiseled_stone_bricks"
+			x: 1.5d
+			y: -3.0d
+			description: ["Elders, sponges, and wet feet.", "Find it, clear it, loot it."]
+			dependencies: ["59C4686735B7DED2"]
+			id: "1C1880609BD59BFF"
+			tasks: [
+				{
+					id: "163583AED9F42AA3"
+					type: "structure"
+					structure: "minecraft:monument"
+				}
+				{
+					id: "78C465CACE800290"
+					type: "kill"
+					entity: "minecraft:guardian"
+					value: 6L
+				}
+			]
+			rewards: [
+				{
+					id: "A4A1B1FE95218563"
+					type: "random"
+					table_id: 3665097527018081091L
+				}
+				{
+					id: "4383FB38E502B1E5"
+					type: "xp"
+					xp: 115
+				}
+			]
+		}
+		{
+			title: "Hollow Hills"
+			icon: "minecraft:chiseled_stone_bricks"
+			x: 1.5d
+			y: -1.5d
+			description: ["Mounds in the Twilight.", "Find it, clear it, loot it."]
+			dependencies: ["59C4686735B7DED2"]
+			id: "21F244CD048E4704"
+			tasks: [
+				{
+					id: "7D9EEE286005ED2C"
+					type: "structure"
+					structure: "twilightforest:hollow_hill"
+				}
+			]
+			rewards: [
+				{
+					id: "81B205081EE827E8"
+					type: "random"
+					table_id: 3665097527018081091L
+				}
+				{
+					id: "561EE89827D0068A"
+					type: "xp"
+					xp: 115
+				}
+			]
+		}
+		{
+			title: "Naga Courtyards"
+			icon: "minecraft:chiseled_stone_bricks"
+			x: 1.5d
+			y: 0.0d
+			description: ["A serpent's yard.", "Find it, clear it, loot it."]
+			dependencies: ["59C4686735B7DED2"]
+			id: "AC133BBFDCE30E11"
+			tasks: [
+				{
+					id: "BF20E1CB03D233E2"
+					type: "structure"
+					structure: "twilightforest:naga_courtyard"
+				}
+			]
+			rewards: [
+				{
+					id: "27BF15A73C5FB22D"
+					type: "random"
+					table_id: 3665097527018081091L
+				}
+				{
+					id: "35DD668AFA818AE3"
+					type: "xp"
+					xp: 115
+				}
+			]
+		}
+		{
+			title: "Lich Towers"
+			icon: "minecraft:chiseled_stone_bricks"
+			x: 1.5d
+			y: 1.5d
+			description: ["A tower of four crowns.", "Find it, clear it, loot it."]
+			dependencies: ["59C4686735B7DED2"]
+			id: "2C3EE5C9BA3428EA"
+			tasks: [
+				{
+					id: "AFF04AD21C65268D"
+					type: "structure"
+					structure: "twilightforest:lich_tower"
+				}
+			]
+			rewards: [
+				{
+					id: "8C19DB0735940535"
+					type: "random"
+					table_id: 3665097527018081091L
+				}
+				{
+					id: "1C2AD870DF11777C"
+					type: "xp"
+					xp: 115
+				}
+			]
+		}
+		{
+			title: "Verdant Canopy"
+			icon: "minecraft:chiseled_stone_bricks"
+			x: 1.5d
+			y: 3.0d
+			description: ["Elven halls in the leaves.", "Find it, clear it, loot it."]
+			dependencies: ["59C4686735B7DED2"]
+			id: "FFDB195A9B02FF24"
+			tasks: [
+				{
+					id: "6E8928075F6DDCC6"
+					type: "structure"
+					structure: "crownfall:canopy_ruins"
+				}
+			]
+			rewards: [
+				{
+					id: "9D0A298917A37F82"
+					type: "random"
+					table_id: 3665097527018081091L
+				}
+				{
+					id: "242BA876E2C3D4A2"
+					type: "xp"
+					xp: 115
+				}
+			]
+		}
+		{
+			title: "Root Tunnels"
+			icon: "minecraft:chiseled_stone_bricks"
+			x: 3.0d
+			y: -2.25d
+			description: ["Eaten by the forest.", "Find it, clear it, loot it."]
+			dependencies: ["59C4686735B7DED2"]
+			id: "A24CBF5237C53BDA"
+			tasks: [
+				{
+					id: "683BBBF966BB0005"
+					type: "structure"
+					structure: "crownfall:root_tunnel"
+				}
+			]
+			rewards: [
+				{
+					id: "2CF9929A44C82339"
+					type: "random"
+					table_id: 3665097527018081091L
+				}
+				{
+					id: "2691F8A625E2BF79"
+					type: "xp"
+					xp: 115
+				}
+			]
+		}
+		{
+			title: "Illager Forts"
+			icon: "minecraft:chiseled_stone_bricks"
+			x: 3.0d
+			y: -0.75d
+			description: ["A fort the size of a village.", "Find it, clear it, loot it."]
+			dependencies: ["59C4686735B7DED2"]
+			id: "74F99D44B2743CE8"
+			tasks: [
+				{
+					id: "CAD2D44D550D74C3"
+					type: "structure"
+					structure: "dungeons_arise:illager_fort"
+				}
+				{
+					id: "B61DA8C99F8C080F"
+					type: "kill"
+					entity: "minecraft:vindicator"
+					value: 10L
+				}
+			]
+			rewards: [
+				{
+					id: "5B11C5F2B5F8E688"
+					type: "random"
+					table_id: 3665097527018081091L
+				}
+				{
+					id: "F352BC3B3360B150"
+					type: "xp"
+					xp: 115
+				}
+			]
+		}
+		{
+			title: "Shiverstone Citadel"
+			icon: "minecraft:chiseled_stone_bricks"
+			x: 3.0d
+			y: 0.75d
+			description: ["Cold and old.", "Find it, clear it, loot it."]
+			dependencies: ["59C4686735B7DED2"]
+			id: "23B77DF9E58B9F42"
+			tasks: [
+				{
+					id: "6B5ADF1427CA19D5"
+					type: "structure"
+					structure: "dungeons_arise:shiverstone_citadel"
+				}
+			]
+			rewards: [
+				{
+					id: "1F5A27F678B6A9E4"
+					type: "random"
+					table_id: 3665097527018081091L
+				}
+				{
+					id: "58532922F2B03D08"
+					type: "xp"
+					xp: 115
+				}
+			]
+		}
+		{
+			title: "Heavenly Challenger"
+			icon: "minecraft:chiseled_stone_bricks"
+			x: 3.0d
+			y: 2.25d
+			description: ["A tower in the clouds.", "Find it, clear it, loot it."]
+			dependencies: ["59C4686735B7DED2"]
+			id: "82A5051F63AADDFF"
+			tasks: [
+				{
+					id: "2E82ACAFCC13EF0D"
+					type: "structure"
+					structure: "dungeons_arise:heavenly_challenger"
+				}
+			]
+			rewards: [
+				{
+					id: "28732008B22B3D15"
+					type: "random"
+					table_id: 3665097527018081091L
+				}
+				{
+					id: "110F6E831D9B5CA9"
+					type: "xp"
+					xp: 115
+				}
+			]
+		}
+	]
+}

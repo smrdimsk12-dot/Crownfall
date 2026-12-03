@@ -178,7 +178,64 @@ public class ModSounds extends SoundDefinitionsProvider {
         borrow(HOLLOW_KING_STEP, "entity.iron_golem.step");
         borrow(HOLLOW_KING_STOMP, "entity.ravager.stunned");
         borrow(HOLLOW_KING_SWING, "entity.player.attack.sweep");
+        borrow(SKY_HARPY_SCREECH, "entity.phantom.ambient");
+        borrow(SKY_HARPY_CACKLE, "entity.witch.celebrate");
+        borrow(SKY_HARPY_FLAP, "entity.parrot.fly");
+        borrow(SKY_HARPY_WHOOSH, "entity.phantom.swoop");
+        borrow(SKY_HARPY_JINGLE, "block.note_block.bell");
+        borrow(SKY_WHALE_SONG, "block.conduit.ambient");
+        borrow(SKY_WHALE_BREATH, "entity.horse.breathe");
+        borrow(SKY_WHALE_SWOOSH, "entity.phantom.flap");
+        borrow(STORM_ELEMENTAL_RUMBLE, "entity.lightning_bolt.thunder");
+        borrow(STORM_ELEMENTAL_GUST, "item.elytra.flying");
+        borrow(STORM_ELEMENTAL_ZAP, "entity.lightning_bolt.impact");
+        borrow(STORM_ELEMENTAL_THUD, "block.anvil.land");
+        borrow(STORM_ELEMENTAL_RAIN, "weather.rain");
+        borrow(STORM_PALADIN_STEP, "block.chain.step");
+        borrow(STORM_PALADIN_SWING, "entity.player.attack.sweep");
+        borrow(STORM_PALADIN_THUNDER, "entity.lightning_bolt.thunder");
+        borrow(STORM_PALADIN_CRACK, "entity.lightning_bolt.impact");
+        borrow(STORM_PALADIN_WIND, "item.elytra.flying");
+        borrow(STORM_PALADIN_LAUGH, "entity.vindicator.celebrate");
+        borrow(STORM_PALADIN_LAST_WORDS, "block.amethyst_block.chime");
+        borrow(HOLLOW_SOLDIER_STEP, "block.netherite_block.step");
+        borrow(HOLLOW_SOLDIER_CLANK, "entity.iron_golem.hurt");
+        borrow(HOLLOW_SOLDIER_HUM, "block.beacon.ambient");
+        borrow(HOLLOW_SOLDIER_FADE, "block.soul_sand.break");
+        borrow(VOID_SOVEREIGN_PROCLAIM, "entity.evoker.prepare_summon");
+        borrow(VOID_SOVEREIGN_BELL, "block.bell.use");
+        borrow(VOID_SOVEREIGN_WHOOSH, "entity.ender_pearl.throw");
+        borrow(VOID_SOVEREIGN_PAGE, "item.book.page_turn");
+        borrow(VOID_SOVEREIGN_LAST_WORDS, "block.bell.resonate");
+        borrow(HOLLOW_EMPEROR_STEP, "entity.iron_golem.step");
+        borrow(HOLLOW_EMPEROR_ARMOR, "item.armor.equip_netherite");
+        borrow(HOLLOW_EMPEROR_SWING, "entity.player.attack.sweep");
+        borrow(HOLLOW_EMPEROR_HOST, "entity.wither.spawn");
+        borrow(HOLLOW_EMPEROR_HUM, "block.beacon.power_select");
+        borrow(HOLLOW_EMPEROR_BREAK, "entity.zombie.break_wooden_door");
+        borrow(HOLLOW_EMPEROR_BEAM, "block.beacon.activate");
+        borrow(HOLLOW_EMPEROR_HEARTBEAT, "entity.warden.heartbeat");
+        borrow(HOLLOW_EMPEROR_LAST_WORDS, "block.amethyst_block.resonate");
+        borrow(ELOWEN_LAUGH, "entity.allay.ambient_with_item");
+        borrow(ELOWEN_CHIME, "block.amethyst_block.chime");
         borrow(TEMPLAR_WHISPER, "ambient.soul_sand_valley.mood");
+        npcSounds();
+    }
+
+    private void npcSounds() {
+        borrow(ALDRIC_HM, "entity.villager.ambient");
+        borrow(ALDRIC_LAUGH, "entity.villager.yes");
+        borrow(ALDRIC_SIGH, "entity.villager.no");
+        borrow(ALDRIC_SWING, "entity.player.attack.sweep");
+        borrow(ALDRIC_GRUNT, "entity.villager.hurt");
+        borrow(TRAVELLER_GREET, "entity.wandering_trader.yes");
+        borrow(TRAVELLER_HUM, "entity.wandering_trader.ambient");
+        borrow(TRAVELLER_JINGLE, "block.chain.step");
+        borrow(TRAVELLER_GASP, "entity.wandering_trader.hurt");
+        borrow(CLIFF_GOAT_BLEAT, "entity.goat.ambient");
+        borrow(CLIFF_GOAT_LEAP, "entity.goat.long_jump");
+        borrow(CLIFF_GOAT_RAM, "entity.goat.ram_impact");
+        borrow(CLIFF_GOAT_HOOF, "block.stone.step");
     }
 
     private void borrow(RegistryObject<SoundEvent> event, String vanillaEvent) {

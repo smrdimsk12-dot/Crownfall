@@ -54,6 +54,7 @@ public class ModItemModels extends ItemModelProvider {
         basicItem(ModItems.SHARD_OF_WOOD.getId());
         basicItem(ModItems.KEEPSAKE_CARVED_BIRD.getId());
         ModItems.t3Trinkets().forEach(i -> basicItem(i.getId()));
+        com.crownfall.registry.MaterialItems.flat().forEach(i -> basicItem(i.getId()));
         basicItem(ModItems.RAW_EMBER_ORE.getId());
         basicItem(ModItems.EMBERFORGED_INGOT.getId());
         ModItems.emberforgedArmor().forEach(i -> basicItem(i.getId()));
@@ -96,6 +97,14 @@ public class ModItemModels extends ItemModelProvider {
         crossbow(ModItems.ABYSSAL_CROSSBOW.getId().getPath());
         shield(ModItems.ABYSSAL_SHIELD.getId().getPath(), "block/deepslate_tiles");
         ModItems.t6Trinkets().forEach(i -> basicItem(i.getId()));
+        ModItems.skyTrinkets().forEach(i -> basicItem(i.getId()));
+        basicItem(ModItems.SHARD_OF_SKY.getId());
+        basicItem(ModItems.HEART_OF_THE_END.getId());
+        basicItem(ModItems.CROWN_OF_DAWN.getId());
+        for (var egg : ModItems.endgameSpawnEggs()) withExistingParent(egg.getId().getPath(), mcLoc("item/template_spawn_egg"));
+        basicItem(ModItems.KEEPSAKE_SQUIRES_RIBBON.getId());
+        for (var egg : ModItems.skySpawnEggs()) withExistingParent(egg.getId().getPath(), mcLoc("item/template_spawn_egg"));
+        EndgameData.models(this);
         withExistingParent(ModItems.BANDIT_SPAWN_EGG.getId().getPath(), mcLoc("item/template_spawn_egg"));
         withExistingParent(ModItems.BANDIT_LORD_SPAWN_EGG.getId().getPath(), mcLoc("item/template_spawn_egg"));
         withExistingParent(ModItems.FALLEN_PALADIN_SPAWN_EGG.getId().getPath(), mcLoc("item/template_spawn_egg"));
@@ -103,6 +112,9 @@ public class ModItemModels extends ItemModelProvider {
                 ModItems.FOREST_DEER_SPAWN_EGG, ModItems.GLOWMOTH_SPAWN_EGG)) {
             withExistingParent(egg.getId().getPath(), mcLoc("item/template_spawn_egg"));
         }
+        for (var egg : com.crownfall.registry.NpcItems.spawnEggs()) withExistingParent(egg.getId().getPath(), mcLoc("item/template_spawn_egg"));
+        // Placeholder icon until the fleece is painted: white wool.
+        withExistingParent(com.crownfall.registry.NpcItems.CLIFF_GOAT_FLEECE.getId().getPath(), mcLoc("item/generated")).texture("layer0", mcLoc("block/white_wool"));
         for (var egg : ModItems.t4SpawnEggs()) {
             withExistingParent(egg.getId().getPath(), mcLoc("item/template_spawn_egg"));
         }
@@ -117,7 +129,7 @@ public class ModItemModels extends ItemModelProvider {
     }
 
     /** The designer's 3D model in hand (its length sells the reach), the flat icon in the inventory, on the ground and in frames. */
-    private void heldModel(String name) {
+    void heldModel(String name) {
         ModelFile held = new ModelFile.ExistingModelFile(modLoc("item/" + name + "_held"), existingFileHelper);
         getBuilder(name).customLoader(SeparateTransformsModelBuilder::begin)
                 .base(nested().parent(held))
@@ -132,11 +144,14 @@ public class ModItemModels extends ItemModelProvider {
     }
 
     /** Vanilla crossbow display and the six frames (standby, pulling 0-2, arrow, firework). */
-    private void crossbow(String name) {
+    void crossbow(String name) {
         ItemModelBuilder bow = withExistingParent(name, mcLoc("item/crossbow")).texture("layer0", modLoc("item/" + name + "_standby"));
         String[] frames = {"pulling_0", "pulling_1", "pulling_2", "arrow", "firework"};
         for (String f : frames) {
-            ModelFile model = withExistingParent(name + "_" + f, mcLoc("item/crossbow")).texture("layer0", modLoc("item/" + name + "_" + f));
+            String tex = name + "_" + f;
+            // Eternium's art batch has no firework frame: the loaded-arrow frame stands in.
+            if (f.equals("firework") && !existingFileHelper.exists(modLoc("item/" + tex), net.minecraft.server.packs.PackType.CLIENT_RESOURCES, ".png", "textures")) tex = name + "_arrow";
+            ModelFile model = withExistingParent(name + "_" + f, mcLoc("item/crossbow")).texture("layer0", modLoc("item/" + tex));
             ItemModelBuilder.OverrideBuilder o = bow.override();
             switch (f) {
                 case "pulling_0" -> o.predicate(mcLoc("pulling"), 1f);
@@ -150,7 +165,7 @@ public class ModItemModels extends ItemModelProvider {
     }
 
     /** Vanilla shield display (drawn by CrownfallShieldRenderer) and the raised-shield pose. */
-    private void shield(String name, String particle) {
+    void shield(String name, String particle) {
         ModelFile blocking = withExistingParent(name + "_blocking", mcLoc("item/shield_blocking")).texture("particle", mcLoc(particle));
         withExistingParent(name, mcLoc("item/shield")).texture("particle", mcLoc(particle))
                 .override().predicate(mcLoc("blocking"), 1f).model(blocking).end();
@@ -160,7 +175,7 @@ public class ModItemModels extends ItemModelProvider {
         bow(ModItems.SQUIRES_STEEL_SHORTBOW.getId().getPath());
     }
 
-    private void bow(String name) {
+    void bow(String name) {
         ItemModelBuilder bow = withExistingParent(name, mcLoc("item/bow")).texture("layer0", modLoc("item/" + name));
         float[] pulls = {0f, 0.65f, 0.9f};
         for (int i = 0; i < 3; i++) {

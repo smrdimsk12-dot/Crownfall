@@ -1,0 +1,186 @@
+{
+	id: "79DF00915661D053"
+	group: "420247115BC5180C"
+	order_index: 20
+	filename: "dim_d_shattered_sky"
+	title: "The Shattered Sky"
+	icon: "minecraft:elytra"
+	default_quest_shape: ""
+	default_hide_dependency_lines: false
+	quests: [
+		{
+			title: "Fallen Heavens"
+			icon: "minecraft:cloud"
+			x: 0.0d
+			y: 0.0d
+			description: ["An empire of islands, still falling.", "Enter the Shattered Sky."]
+			id: "A36D5935F2039320"
+			tasks: [
+				{
+					id: "B5419EF921C44C16"
+					type: "dimension"
+					dimension: "crownfall:shattered_sky"
+				}
+			]
+			rewards: [
+				{
+					id: "25ED9452137050EC"
+					type: "xp"
+					xp: 300
+				}
+				{
+					id: "656172163C77896D"
+					type: "item"
+					item: {id: "lightmanscurrency:coin_gold", Count: 1}
+					count: 4
+				}
+			]
+		}
+		{
+			title: "Sky Ruins"
+			icon: "minecraft:quartz_pillar"
+			x: 1.5d
+			y: -1.5d
+			description: ["Marble bridges between nothing and nothing.", "Find sky ruins."]
+			dependencies: ["A36D5935F2039320"]
+			id: "6A1E021D095ECD8B"
+			tasks: [
+				{
+					id: "A628B147AE5740EA"
+					type: "structure"
+					structure: "crownfall:sky_ruins"
+				}
+			]
+			rewards: [
+				{
+					id: "A03A8016AB7456E4"
+					type: "random"
+					table_id: 1998301533090082370L
+				}
+			]
+		}
+		{
+			title: "Sky Harpies"
+			icon: "crownfall:sky_harpy_spawn_egg"
+			x: 1.5d
+			y: 0.0d
+			description: ["Screech, swoop, regret.", "Slay sky harpies."]
+			dependencies: ["A36D5935F2039320"]
+			id: "5DED21FE04F0A3F9"
+			tasks: [
+				{
+					id: "D962A65C4CF2AEE4"
+					type: "kill"
+					entity: "crownfall:sky_harpy"
+					value: 12L
+				}
+			]
+			rewards: [
+				{
+					id: "6C6B6EF3B94B069C"
+					type: "xp"
+					xp: 220
+				}
+			]
+		}
+		{
+			title: "Storm Elementals"
+			icon: "crownfall:storm_elemental_spawn_egg"
+			x: 3.0d
+			y: -0.75d
+			description: ["Lightning with a grudge.", "Slay storm elementals."]
+			dependencies: ["5DED21FE04F0A3F9"]
+			id: "CAC4BB5C1F95C49E"
+			tasks: [
+				{
+					id: "45B3E4AE4213535A"
+					type: "kill"
+					entity: "crownfall:storm_elemental"
+					value: 10L
+				}
+			]
+			rewards: [
+				{
+					id: "20D9CEE3BCF202EA"
+					type: "xp"
+					xp: 250
+				}
+			]
+		}
+		{
+			title: "Sky Whales"
+			icon: "minecraft:cod_bucket"
+			x: 1.5d
+			y: 1.5d
+			description: ["Gentle, huge and lonely. Don't hit them.", "Find a sky whale."]
+			dependencies: ["A36D5935F2039320"]
+			optional: true
+			id: "5245BDD8E94D8260"
+			tasks: [
+				{
+					id: "EFE41DBEF184A6EB"
+					type: "checkmark"
+				}
+			]
+			rewards: [
+				{
+					id: "29231BECDFAAE56E"
+					type: "xp"
+					xp: 100
+				}
+			]
+		}
+		{
+			title: "The Storm Citadel"
+			icon: "minecraft:lightning_rod"
+			x: 3.0d
+			y: 0.75d
+			description: ["Her fortress of thunder.", "Find the citadel."]
+			dependencies: ["6A1E021D095ECD8B"]
+			id: "73190A6072AD56AE"
+			tasks: [
+				{
+					id: "404FF7A2903F4FE4"
+					type: "structure"
+					structure: "crownfall:storm_citadel"
+				}
+			]
+			rewards: [
+				{
+					id: "74EB012CB4838CC3"
+					type: "random"
+					table_id: 1998301533090082370L
+				}
+			]
+		}
+		{
+			title: "The Storm Paladin"
+			icon: "crownfall:storm_paladin_spawn_egg"
+			x: 4.5d
+			y: 0.0d
+			description: ["\"I wanted you to be proud of me.\"", "Defeat Dame Seraphine."]
+			dependencies: ["73190A6072AD56AE", "CAC4BB5C1F95C49E"]
+			id: "903C68BEBD8AA9F8"
+			tasks: [
+				{
+					id: "35C3ACCC966A17CA"
+					type: "kill"
+					entity: "crownfall:storm_paladin"
+					value: 1L
+				}
+			]
+			rewards: [
+				{
+					id: "80482B3E68118541"
+					type: "random"
+					table_id: 3846517538521064725L
+				}
+				{
+					id: "7B3FFC9E4D45072E"
+					type: "xp"
+					xp: 600
+				}
+			]
+		}
+	]
+}

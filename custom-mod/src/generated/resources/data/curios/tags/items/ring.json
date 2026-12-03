@@ -1,5 +1,7 @@
 {
   "values": [
+    "crownfall:crownbearers_signet",
+    "crownfall:eternium_band",
     "crownfall:copper_band",
     "crownfall:bandit_signet",
     "crownfall:knights_signet",
@@ -10,6 +12,7 @@
     "crownfall:forgeheart_signet",
     "crownfall:dawnstone_ring",
     "crownfall:halcyon_signet",
-    "crownfall:abyssal_signet"
+    "crownfall:abyssal_signet",
+    "crownfall:storm_glass_ring"
   ]
 }

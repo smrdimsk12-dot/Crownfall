@@ -1,0 +1,206 @@
+{
+	id: "8B5BC0A188275D72"
+	group: "420247115BC5180C"
+	order_index: 11
+	filename: "dim_d_verdant"
+	title: "The Verdant Reach"
+	icon: "crownfall:heartwood_seed"
+	default_quest_shape: ""
+	default_hide_dependency_lines: false
+	quests: [
+		{
+			title: "The Elven Kingdom"
+			icon: "minecraft:vine"
+			x: 0.0d
+			y: 0.0d
+			description: [
+				"Roots the size of cathedrals, bridges of living wood."
+				"Enter the Verdant Reach."
+			]
+			id: "FDC8AC03268AC1A1"
+			tasks: [
+				{
+					id: "47BC70CE507D1F0F"
+					type: "dimension"
+					dimension: "crownfall:verdant_reach"
+				}
+			]
+			rewards: [
+				{
+					id: "7FEA1F931B96DD9A"
+					type: "xp"
+					xp: 100
+				}
+				{
+					id: "EE588E1B421407E7"
+					type: "item"
+					item: {id: "lightmanscurrency:coin_iron", Count: 1}
+					count: 2
+				}
+			]
+		}
+		{
+			title: "Canopy Ruins"
+			icon: "minecraft:oak_log"
+			x: 1.5d
+			y: 0.0d
+			description: [
+				"A city in the leaves. It has been a long time since anyone lit its lamps."
+				"Find the canopy ruins."
+			]
+			dependencies: ["FDC8AC03268AC1A1"]
+			id: "E225C9F9B5738ED5"
+			tasks: [
+				{
+					id: "4F8DB946C605E1BB"
+					type: "structure"
+					structure: "crownfall:canopy_ruins"
+				}
+			]
+			rewards: [
+				{
+					id: "F64B686475767EEB"
+					type: "item"
+					item: {id: "lightmanscurrency:coin_iron", Count: 1}
+					count: 3
+				}
+			]
+		}
+		{
+			title: "Root Tunnels"
+			icon: "minecraft:mangrove_roots"
+			x: 3.0d
+			y: -1.5d
+			description: [
+				"The roots have eaten the old road. You walk in their gut."
+				"Find a root tunnel."
+			]
+			dependencies: ["E225C9F9B5738ED5"]
+			id: "91AABA257751AF27"
+			tasks: [
+				{
+					id: "8778463B38809CF8"
+					type: "structure"
+					structure: "crownfall:root_tunnel"
+				}
+			]
+			rewards: [
+				{
+					id: "134DBD1F89FCE34C"
+					type: "item"
+					item: {id: "lightmanscurrency:coin_iron", Count: 1}
+					count: 3
+				}
+			]
+		}
+		{
+			title: "Thorn and Grief"
+			icon: "crownfall:thornling_spawn_egg"
+			x: 3.0d
+			y: 0.0d
+			description: ["They grow where she cries.", "Slay thornlings."]
+			dependencies: ["E225C9F9B5738ED5"]
+			id: "DC8504D030723123"
+			tasks: [
+				{
+					id: "2BEA020AAE86554C"
+					type: "kill"
+					entity: "crownfall:thornling"
+					value: 20L
+				}
+			]
+			rewards: [
+				{
+					id: "5CB39DDDAB1210F4"
+					type: "xp"
+					xp: 150
+				}
+			]
+		}
+		{
+			title: "The Grey Stag"
+			icon: "crownfall:grey_stag_spawn_egg"
+			x: 4.5d
+			y: 0.0d
+			description: [
+				"A forest spirit that appears only to those who walk quietly."
+				"Find and defeat the Grey Stag."
+			]
+			dependencies: ["91AABA257751AF27"]
+			optional: true
+			id: "2DB5C6577FC28B1A"
+			tasks: [
+				{
+					id: "44DBF0B39E9E958C"
+					type: "kill"
+					entity: "crownfall:grey_stag"
+					value: 1L
+				}
+			]
+			rewards: [
+				{
+					id: "4A1D16EDB54C86EA"
+					type: "random"
+					table_id: 3665097527018081091L
+				}
+				{
+					id: "AFF7422994D3792E"
+					type: "xp"
+					xp: 200
+				}
+			]
+		}
+		{
+			title: "Glowmoth Meadow"
+			icon: "crownfall:glowmoth_spawn_egg"
+			x: 3.0d
+			y: 1.5d
+			description: ["Little lights that follow you home.", "Find glowmoths."]
+			dependencies: ["E225C9F9B5738ED5"]
+			id: "2BC47A8B8151C704"
+			tasks: [
+				{
+					id: "F9005D3DE9962AD8"
+					type: "kill"
+					entity: "crownfall:glowmoth"
+					value: 3L
+				}
+			]
+			rewards: [
+				{
+					id: "82D567908CBDADEC"
+					type: "item"
+					item: {id: "lightmanscurrency:coin_iron", Count: 1}
+					count: 2
+				}
+			]
+		}
+		{
+			title: "Heartwood"
+			icon: "crownfall:heartwood_seed"
+			x: 6.0d
+			y: 0.0d
+			description: [
+				"It's the same wood the Thornmother grew from, grown gentle."
+				"Gather a heartwood seed."
+			]
+			dependencies: ["2DB5C6577FC28B1A", "DC8504D030723123"]
+			id: "9CAF738F5B792AAF"
+			tasks: [
+				{
+					id: "7CDA3CBDD239263A"
+					type: "item"
+					item: {id: "crownfall:heartwood_seed", Count: 1}
+					count: 1L
+				}
+			]
+			rewards: [
+				{
+					id: "AAE9A536ECF886C4"
+					type: "xp"
+					xp: 100
+				}
+			]
+		}
+	]
+}

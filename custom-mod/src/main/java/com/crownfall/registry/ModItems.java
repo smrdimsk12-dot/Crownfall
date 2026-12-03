@@ -332,6 +332,23 @@ public final class ModItems {
     public static final RegistryObject<BehaviourTrinketItem> CRYPT_LANTERN_CHARM = ITEMS.register("crypt_lantern_charm", () -> new BehaviourTrinketItem(
             new Item.Properties(), "item.crownfall.crypt_lantern_charm.desc", TrinketEffects::lanternTick, TrinketEffects::lanternUnequip));
 
+    // ---- T6 trinkets, Shattered Sky half (t6-trinkets.md); effects in TrinketEffects ----
+    public static final RegistryObject<TrinketItem> HARPY_BELL = ITEMS.register("harpy_bell", () -> new TrinketItem(
+            new Item.Properties(), "item.crownfall.harpy_bell.desc"));
+    public static final RegistryObject<TrinketItem> STORM_GLASS_RING = ITEMS.register("storm_glass_ring", () -> new TrinketItem(
+            new Item.Properties(), "item.crownfall.storm_glass_ring.desc"));
+    public static final RegistryObject<BehaviourTrinketItem> WHALE_SONG_SHELL = ITEMS.register("whale_song_shell", () -> new BehaviourTrinketItem(
+            new Item.Properties(), "item.crownfall.whale_song_shell.desc", TrinketEffects::whaleShellTick, TrinketEffects::none));
+    public static final RegistryObject<BehaviourTrinketItem> WINDRUNNER_SASH = ITEMS.register("windrunner_sash", () -> new BehaviourTrinketItem(
+            new Item.Properties(), "item.crownfall.windrunner_sash.desc", TrinketEffects::sashTick, TrinketEffects::sashUnequip));
+
+    /** The Storm Paladin's gate item: the fifth shard. Phase 4 maps it to gate_6 like the Shard of Stone. */
+    public static final RegistryObject<StoryItem> SHARD_OF_SKY = ITEMS.register("shard_of_sky",
+            () -> new StoryItem(new Item.Properties().stacksTo(1).fireResistant().rarity(Rarity.EPIC), "item.crownfall.shard_of_sky", 0));
+    /** The Storm Paladin's Keepsake: the faded blue ribbon Aldric tied round her arm. */
+    public static final RegistryObject<StoryItem> KEEPSAKE_SQUIRES_RIBBON = ITEMS.register("keepsake_squires_ribbon",
+            () -> new StoryItem(new Item.Properties(), "item.crownfall.keepsake_squires_ribbon", 4));
+
     public static final RegistryObject<net.minecraft.world.item.MobBucketItem> LANTERN_FISH_BUCKET = ITEMS.register("lantern_fish_bucket",
             () -> new net.minecraft.world.item.MobBucketItem(ModEntities.LANTERN_FISH, () -> net.minecraft.world.level.material.Fluids.WATER,
                     () -> net.minecraft.sounds.SoundEvents.BUCKET_EMPTY_FISH, new Item.Properties().stacksTo(1)));
@@ -399,6 +416,42 @@ public final class ModItems {
             () -> new ForgeSpawnEggItem(ModEntities.CRYPT_LANTERN, 0x262A30, 0x5ED8C8, new Item.Properties()));
     public static final RegistryObject<ForgeSpawnEggItem> HOLLOW_KING_SPAWN_EGG = ITEMS.register("hollow_king_spawn_egg",
             () -> new ForgeSpawnEggItem(ModEntities.HOLLOW_KING, 0x4E5660, 0x5ED8C8, new Item.Properties()));
+
+    public static final RegistryObject<ForgeSpawnEggItem> SKY_HARPY_SPAWN_EGG = ITEMS.register("sky_harpy_spawn_egg",
+            () -> new ForgeSpawnEggItem(ModEntities.SKY_HARPY, 0x3C5684, 0xE0E6EE, new Item.Properties()));
+    public static final RegistryObject<ForgeSpawnEggItem> STORM_ELEMENTAL_SPAWN_EGG = ITEMS.register("storm_elemental_spawn_egg",
+            () -> new ForgeSpawnEggItem(ModEntities.STORM_ELEMENTAL, 0x444276, 0x9CB4F6, new Item.Properties()));
+    public static final RegistryObject<ForgeSpawnEggItem> SKY_WHALE_SPAWN_EGG = ITEMS.register("sky_whale_spawn_egg",
+            () -> new ForgeSpawnEggItem(ModEntities.SKY_WHALE, 0x7088A6, 0xF2E6A0, new Item.Properties()));
+    public static final RegistryObject<ForgeSpawnEggItem> STORM_PALADIN_SPAWN_EGG = ITEMS.register("storm_paladin_spawn_egg",
+            () -> new ForgeSpawnEggItem(ModEntities.STORM_PALADIN, 0x444276, 0x2F5DA8, new Item.Properties()));
+
+    // ---- T7 and T8, the endgame ----
+    public static final RegistryObject<ForgeSpawnEggItem> HOLLOW_SOLDIER_SPAWN_EGG = ITEMS.register("hollow_soldier_spawn_egg",
+            () -> new ForgeSpawnEggItem(ModEntities.HOLLOW_SOLDIER, 0x24202E, 0x3FE0C5, new Item.Properties()));
+    public static final RegistryObject<ForgeSpawnEggItem> VOID_SOVEREIGN_SPAWN_EGG = ITEMS.register("void_sovereign_spawn_egg",
+            () -> new ForgeSpawnEggItem(ModEntities.VOID_SOVEREIGN, 0x44285A, 0xE8A028, new Item.Properties()));
+    public static final RegistryObject<ForgeSpawnEggItem> HOLLOW_EMPEROR_SPAWN_EGG = ITEMS.register("hollow_emperor_spawn_egg",
+            () -> new ForgeSpawnEggItem(ModEntities.HOLLOW_EMPEROR, 0x16141C, 0xFFC848, new Item.Properties()));
+
+    /** The Crown's centre stone (story-items.md): from the dragon egg, or from the Void Sovereign. Phase 4 maps it to gate_7. */
+    public static final RegistryObject<StoryItem> HEART_OF_THE_END = ITEMS.register("heart_of_the_end",
+            () -> new StoryItem(new Item.Properties().stacksTo(1).fireResistant().rarity(Rarity.EPIC), "item.crownfall.heart_of_the_end", 0));
+    /** The whole Crown, restored when the Hollow Emperor falls (hollow-emperor.md §7 death). The last item in the game. */
+    public static final RegistryObject<StoryItem> CROWN_OF_DAWN = ITEMS.register("crown_of_dawn",
+            () -> new StoryItem(new Item.Properties().stacksTo(1).fireResistant().rarity(Rarity.EPIC), "item.crownfall.crown_of_dawn", 4));
+
+    public static List<RegistryObject<ForgeSpawnEggItem>> endgameSpawnEggs() {
+        return List.of(HOLLOW_SOLDIER_SPAWN_EGG, VOID_SOVEREIGN_SPAWN_EGG, HOLLOW_EMPEROR_SPAWN_EGG);
+    }
+
+    public static List<RegistryObject<ForgeSpawnEggItem>> skySpawnEggs() {
+        return List.of(SKY_HARPY_SPAWN_EGG, STORM_ELEMENTAL_SPAWN_EGG, SKY_WHALE_SPAWN_EGG, STORM_PALADIN_SPAWN_EGG);
+    }
+
+    public static List<RegistryObject<? extends Item>> skyTrinkets() {
+        return List.of(HARPY_BELL, STORM_GLASS_RING, WHALE_SONG_SHELL, WINDRUNNER_SASH);
+    }
 
     public static List<RegistryObject<ForgeSpawnEggItem>> t6SpawnEggs() {
         return List.of(HOLLOW_CULTIST_SPAWN_EGG, GRAVE_HOUND_SPAWN_EGG, CRYPT_LANTERN_SPAWN_EGG, HOLLOW_KING_SPAWN_EGG);
@@ -490,19 +543,19 @@ public final class ModItems {
         return List.of(KNIGHTS_SIGNET, VIGIL_RING, SUN_MEDALLION, KNIGHTS_SWORD_BELT, PRAYER_BEADS, KNIGHTS_PENNON);
     }
 
-    private static RegistryObject<ArmorItem> armor(String name, ArmorItem.Type type) {
+    static RegistryObject<ArmorItem> armor(String name, ArmorItem.Type type) {
         return armor(name, ModMaterials.SQUIRES_STEEL_ARMOR, type);
     }
 
-    private static RegistryObject<ArmorItem> armor(String name, ArmorMaterial material, ArmorItem.Type type) {
+    static RegistryObject<ArmorItem> armor(String name, ArmorMaterial material, ArmorItem.Type type) {
         return ITEMS.register(name, () -> new ArmorItem(material, type, new Item.Properties()));
     }
 
-    private static RegistryObject<SwordItem> sword(String name, int damage, float speed) {
+    static RegistryObject<SwordItem> sword(String name, int damage, float speed) {
         return sword(name, ModMaterials.SQUIRES_STEEL_TIER, damage, speed);
     }
 
-    private static RegistryObject<SwordItem> sword(String name, Tier tier, int damage, float speed) {
+    static RegistryObject<SwordItem> sword(String name, Tier tier, int damage, float speed) {
         return ITEMS.register(name, () -> new SwordItem(tier, damage, speed, new Item.Properties()));
     }
 

@@ -1,0 +1,20 @@
+{
+  "values": [
+    {
+      "id": "crownfall:coral_shallows",
+      "required": false
+    },
+    {
+      "id": "crownfall:drowned_gardens",
+      "required": false
+    },
+    {
+      "id": "crownfall:kelp_forest",
+      "required": false
+    },
+    {
+      "id": "crownfall:marble_shoals",
+      "required": false
+    }
+  ]
+}

@@ -1,0 +1,235 @@
+{
+	id: "10C2D3E6052D7532"
+	group: "83F21731E8370B9A"
+	order_index: 47
+	filename: "collect_c_oaths"
+	title: "Oath Trials"
+	icon: "minecraft:lectern"
+	default_quest_shape: ""
+	default_hide_dependency_lines: false
+	quests: [
+		{
+			title: "Shrines of the Realm"
+			icon: "minecraft:lectern"
+			x: 0.0d
+			y: 0.0d
+			description: [
+				"Shrines stand along old roads. Each asks a question and answers with a perk and a drawback."
+				"Find any Oath shrine."
+			]
+			id: "CCE79C74A4A63657"
+			tasks: [
+				{
+					id: "E882111D6D508257"
+					type: "checkmark"
+				}
+			]
+			rewards: [
+				{
+					id: "1C84F960380AA5C7"
+					type: "item"
+					item: {id: "lightmanscurrency:coin_iron", Count: 1}
+					count: 2
+				}
+			]
+		}
+		{
+			title: "Oath of the Sun"
+			icon: "minecraft:sunflower"
+			x: 1.5d
+			y: -3.75d
+			description: ["Holy, healing, warm.", "Pass the shrine's trial, then swear."]
+			dependencies: ["CCE79C74A4A63657"]
+			id: "C53BCFB81ECEC3A0"
+			tasks: [
+				{
+					id: "A52003826F64E2BB"
+					type: "kill"
+					entity: "minecraft:zombie"
+					value: 12L
+				}
+			]
+			rewards: [
+				{
+					id: "AA0B45AAC07FD21B"
+					type: "random"
+					table_id: 3665097527018081091L
+				}
+				{
+					id: "7A8079AAEB1D2B8B"
+					type: "xp"
+					xp: 200
+				}
+			]
+		}
+		{
+			title: "Oath of the Tide"
+			icon: "minecraft:prismarine_shard"
+			x: 1.5d
+			y: -2.25d
+			description: ["Water, mobility.", "Pass the shrine's trial, then swear."]
+			dependencies: ["CCE79C74A4A63657"]
+			id: "FB55256E7EC1F04B"
+			tasks: [
+				{
+					id: "BD6E83724CC89725"
+					type: "kill"
+					entity: "minecraft:drowned"
+					value: 12L
+				}
+			]
+			rewards: [
+				{
+					id: "794D1BE3BC447123"
+					type: "random"
+					table_id: 3665097527018081091L
+				}
+				{
+					id: "36E9DDDE11E7A202"
+					type: "xp"
+					xp: 200
+				}
+			]
+		}
+		{
+			title: "Oath of Iron"
+			icon: "minecraft:iron_block"
+			x: 1.5d
+			y: -0.75d
+			description: ["Defence, discipline.", "Pass the shrine's trial, then swear."]
+			dependencies: ["CCE79C74A4A63657"]
+			id: "ED790CD152AB4179"
+			tasks: [
+				{
+					id: "EFE6F0F48AD38C4F"
+					type: "kill"
+					entity: "minecraft:iron_golem"
+					value: 12L
+				}
+			]
+			rewards: [
+				{
+					id: "BC74CD28E77827DA"
+					type: "random"
+					table_id: 3665097527018081091L
+				}
+				{
+					id: "F6EB23FEF35955AF"
+					type: "xp"
+					xp: 200
+				}
+			]
+		}
+		{
+			title: "Oath of the Wild"
+			icon: "minecraft:oak_sapling"
+			x: 1.5d
+			y: 0.75d
+			description: ["Nature, regeneration.", "Pass the shrine's trial, then swear."]
+			dependencies: ["CCE79C74A4A63657"]
+			id: "3EE51449EACAC7D5"
+			tasks: [
+				{
+					id: "3749361DFE9E4B63"
+					type: "kill"
+					entity: "crownfall:thornling"
+					value: 12L
+				}
+			]
+			rewards: [
+				{
+					id: "6E0322A5F3FEF111"
+					type: "random"
+					table_id: 3665097527018081091L
+				}
+				{
+					id: "AE40CD7772F75F01"
+					type: "xp"
+					xp: 200
+				}
+			]
+		}
+		{
+			title: "Oath of the Ember"
+			icon: "minecraft:blaze_powder"
+			x: 1.5d
+			y: 2.25d
+			description: ["Fire, damage.", "Pass the shrine's trial, then swear."]
+			dependencies: ["CCE79C74A4A63657"]
+			id: "E68E7000E0417626"
+			tasks: [
+				{
+					id: "4B61F9C43C5A834A"
+					type: "kill"
+					entity: "minecraft:blaze"
+					value: 12L
+				}
+			]
+			rewards: [
+				{
+					id: "CDFBDAE1AF58E6EC"
+					type: "random"
+					table_id: 3665097527018081091L
+				}
+				{
+					id: "135B6FC67A9FDDB9"
+					type: "xp"
+					xp: 200
+				}
+			]
+		}
+		{
+			title: "Oath of the Grave"
+			icon: "minecraft:bone"
+			x: 1.5d
+			y: 3.75d
+			description: ["Lifesteal, less healing.", "Pass the shrine's trial, then swear."]
+			dependencies: ["CCE79C74A4A63657"]
+			id: "EF31C9D028E7DF08"
+			tasks: [
+				{
+					id: "7C5443FD12BFE3A6"
+					type: "kill"
+					entity: "crownfall:grave_hound"
+					value: 12L
+				}
+			]
+			rewards: [
+				{
+					id: "C13A7183A4BFCD8D"
+					type: "random"
+					table_id: 3665097527018081091L
+				}
+				{
+					id: "1E5FB852C4E95B3C"
+					type: "xp"
+					xp: 200
+				}
+			]
+		}
+		{
+			title: "A Change of Heart"
+			icon: "minecraft:book"
+			x: 3.0d
+			y: 0.0d
+			description: ["You may swear a new Oath, for a price.", "Change your Oath once."]
+			dependencies: ["C53BCFB81ECEC3A0", "FB55256E7EC1F04B"]
+			optional: true
+			id: "B855D846AD11249C"
+			tasks: [
+				{
+					id: "81A63D86D65F3C91"
+					type: "checkmark"
+				}
+			]
+			rewards: [
+				{
+					id: "44B4CC486159936D"
+					type: "item"
+					item: {id: "lightmanscurrency:coin_iron", Count: 1}
+					count: 2
+				}
+			]
+		}
+	]
+}

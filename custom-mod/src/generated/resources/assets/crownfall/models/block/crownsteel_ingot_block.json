@@ -1,0 +1,6 @@
+{
+  "parent": "minecraft:block/cube_all",
+  "textures": {
+    "all": "crownfall:block/crownsteel_ingot_block"
+  }
+}

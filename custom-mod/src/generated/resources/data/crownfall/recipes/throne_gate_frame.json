@@ -1,0 +1,22 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "key": {
+    "C": {
+      "item": "crownfall:throne_gold_block"
+    },
+    "R": {
+      "item": "crownfall:throne_stone_bricks"
+    }
+  },
+  "pattern": [
+    "RRR",
+    "RCR",
+    "RRR"
+  ],
+  "result": {
+    "count": 2,
+    "item": "crownfall:throne_gate_frame"
+  },
+  "show_notification": true
+}

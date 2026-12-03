@@ -1,0 +1,223 @@
+{
+	id: "5A1935268FC7DFD3"
+	group: "420247115BC5180C"
+	order_index: 9
+	filename: "dim_d_overworld"
+	title: "The Realm: Overworld"
+	icon: "minecraft:grass_block"
+	default_quest_shape: ""
+	default_hide_dependency_lines: false
+	quests: [
+		{
+			title: "Where People Still Live"
+			icon: "minecraft:bell"
+			x: 0.0d
+			y: 0.0d
+			description: [
+				"Smoke from a chimney. Bread. A dog that barks at you and then loves you."
+				"Find a village."
+			]
+			id: "A9773B9B80B3145C"
+			tasks: [
+				{
+					id: "61DC94815ACCE0B8"
+					type: "structure"
+					structure: "minecraft:village_plains"
+				}
+			]
+			rewards: [
+				{
+					id: "21A8FE41A2D1C52A"
+					type: "item"
+					item: {id: "lightmanscurrency:coin_copper", Count: 1}
+					count: 5
+				}
+			]
+		}
+		{
+			title: "Outposts"
+			icon: "minecraft:crossbow"
+			x: 1.5d
+			y: 0.0d
+			description: [
+				"Pillagers don't build for beauty. They build for watching."
+				"Find an outpost."
+			]
+			dependencies: ["A9773B9B80B3145C"]
+			id: "658A300A7A8D42C9"
+			tasks: [
+				{
+					id: "334A087FB3509E48"
+					type: "structure"
+					structure: "minecraft:pillager_outpost"
+				}
+			]
+			rewards: [
+				{
+					id: "D82E36B13122CA3B"
+					type: "xp"
+					xp: 50
+				}
+				{
+					id: "312B992A208DB2BB"
+					type: "item"
+					item: {id: "lightmanscurrency:coin_copper", Count: 1}
+					count: 8
+				}
+			]
+		}
+		{
+			title: "The Woodland Mansion"
+			icon: "minecraft:totem_of_undying"
+			x: 3.0d
+			y: 0.0d
+			description: ["Somebody lives there. Nobody should.", "Find a woodland mansion."]
+			dependencies: ["658A300A7A8D42C9"]
+			id: "DF9D715E6139946A"
+			tasks: [
+				{
+					id: "F52D616CC0F04E65"
+					type: "structure"
+					structure: "minecraft:mansion"
+				}
+			]
+			rewards: [
+				{
+					id: "C1621CD00613D1C8"
+					type: "random"
+					table_id: -6736341646643989311L
+				}
+				{
+					id: "57DA94693FEA0DF5"
+					type: "xp"
+					xp: 150
+				}
+			]
+		}
+		{
+			title: "Ocean Monument"
+			icon: "minecraft:prismarine"
+			x: 4.5d
+			y: 0.0d
+			description: ["Deep, wet, and watched by elders.", "Find an ocean monument."]
+			dependencies: ["DF9D715E6139946A"]
+			id: "F2CDC6BD8A252BEB"
+			tasks: [
+				{
+					id: "326B6BF406E4D2C1"
+					type: "structure"
+					structure: "minecraft:monument"
+				}
+			]
+			rewards: [
+				{
+					id: "35F123EDD9A7768F"
+					type: "random"
+					table_id: -6736341646643989311L
+				}
+				{
+					id: "A5B19C94DEC4774A"
+					type: "xp"
+					xp: 150
+				}
+			]
+		}
+		{
+			title: "Ancient City"
+			icon: "minecraft:sculk_shrieker"
+			x: 6.0d
+			y: 0.0d
+			description: ["Don't breathe loudly.", "Find an ancient city."]
+			dependencies: ["F2CDC6BD8A252BEB"]
+			id: "C90DC73B984A2830"
+			tasks: [
+				{
+					id: "8C9BFFCC78A55377"
+					type: "structure"
+					structure: "minecraft:ancient_city"
+				}
+			]
+			rewards: [
+				{
+					id: "37E0FDA3FC580299"
+					type: "random"
+					table_id: 3229382233231291281L
+				}
+			]
+		}
+		{
+			title: "Trail Ruins"
+			icon: "minecraft:brush"
+			x: 7.5d
+			y: 0.0d
+			description: [
+				"Someone dug here a thousand years ago, and left their dreams buried."
+				"Find trail ruins."
+			]
+			dependencies: ["C90DC73B984A2830"]
+			id: "71D3CBBC4149E130"
+			tasks: [
+				{
+					id: "F8C42846B9D05A17"
+					type: "structure"
+					structure: "minecraft:trail_ruins"
+				}
+			]
+			rewards: [
+				{
+					id: "72112F85863904BD"
+					type: "random"
+					table_id: -1695656693669658701L
+				}
+			]
+		}
+		{
+			title: "Jungle Temple"
+			icon: "minecraft:mossy_cobblestone"
+			x: 9.0d
+			y: 0.0d
+			description: ["Vines, arrows, a lever with a mind of its own.", "Find a jungle temple."]
+			dependencies: ["71D3CBBC4149E130"]
+			id: "860A13F4D28993EE"
+			tasks: [
+				{
+					id: "1BC6E0DCB078C736"
+					type: "structure"
+					structure: "minecraft:jungle_pyramid"
+				}
+			]
+			rewards: [
+				{
+					id: "817BEF36CA8D9E1B"
+					type: "item"
+					item: {id: "lightmanscurrency:coin_copper", Count: 1}
+					count: 12
+				}
+			]
+		}
+		{
+			title: "Desert Temple"
+			icon: "minecraft:sandstone"
+			x: 10.5d
+			y: 0.0d
+			description: ["Sand covers the bones of a fine idea.", "Find a desert pyramid."]
+			dependencies: ["860A13F4D28993EE"]
+			id: "FFA0CD4F3747F731"
+			tasks: [
+				{
+					id: "4C5F18AA3E267D2E"
+					type: "structure"
+					structure: "minecraft:desert_pyramid"
+				}
+			]
+			rewards: [
+				{
+					id: "198F90098F9F12D1"
+					type: "item"
+					item: {id: "lightmanscurrency:coin_copper", Count: 1}
+					count: 12
+				}
+			]
+		}
+	]
+}

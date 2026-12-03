@@ -1,0 +1,10 @@
+{
+  "variants": {
+    "axis=x": {
+      "model": "crownfall:block/emberforge_portal_ns"
+    },
+    "axis=z": {
+      "model": "crownfall:block/emberforge_portal_ew"
+    }
+  }
+}

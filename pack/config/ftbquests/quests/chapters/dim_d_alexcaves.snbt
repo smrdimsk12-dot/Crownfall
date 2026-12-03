@@ -1,0 +1,235 @@
+{
+	id: "C328E48074C7FD35"
+	group: "420247115BC5180C"
+	order_index: 24
+	filename: "dim_d_alexcaves"
+	title: "Alex's Caves"
+	icon: "minecraft:glow_berries"
+	default_quest_shape: ""
+	default_hide_dependency_lines: false
+	quests: [
+		{
+			title: "Magnetic Caves"
+			icon: "minecraft:iron_block"
+			x: 0.0d
+			y: -3.75d
+			description: ["Iron hums, the floor pulls at your boots.", "Find the Magnetic Caves."]
+			id: "4E089B4457DA26D4"
+			tasks: [
+				{
+					id: "9AEA033DD82D9BF1"
+					type: "biome"
+					biome: "alexscaves:magnetic_caves"
+				}
+			]
+			rewards: [
+				{
+					id: "8C139FCA173E6812"
+					type: "xp"
+					xp: 100
+				}
+				{
+					id: "207A3269D4131FF3"
+					type: "item"
+					item: {id: "lightmanscurrency:coin_iron", Count: 1}
+					count: 3
+				}
+			]
+		}
+		{
+			title: "Candy Cavity"
+			icon: "minecraft:sugar"
+			x: 0.0d
+			y: -2.25d
+			description: ["Sweet. Dangerously so.", "Find the Candy Cavity."]
+			id: "369A460E08EDA3C7"
+			tasks: [
+				{
+					id: "CC587D0F59DF58A4"
+					type: "biome"
+					biome: "alexscaves:candy_cavity"
+				}
+			]
+			rewards: [
+				{
+					id: "92484F43A1F00663"
+					type: "xp"
+					xp: 100
+				}
+				{
+					id: "BE09A10F5D29DFF5"
+					type: "item"
+					item: {id: "lightmanscurrency:coin_iron", Count: 1}
+					count: 3
+				}
+			]
+		}
+		{
+			title: "Toxic Caves"
+			icon: "minecraft:slime_ball"
+			x: 0.0d
+			y: -0.75d
+			description: ["Glowing, green, ill-advised.", "Find the Toxic Caves."]
+			id: "649F5D32E76ECE02"
+			tasks: [
+				{
+					id: "AD886BB01CB7294B"
+					type: "biome"
+					biome: "alexscaves:toxic_caves"
+				}
+			]
+			rewards: [
+				{
+					id: "17EDE8A698CA9FC1"
+					type: "xp"
+					xp: 120
+				}
+				{
+					id: "877C0744C8EF8AC1"
+					type: "item"
+					item: {id: "lightmanscurrency:coin_gold", Count: 1}
+				}
+			]
+		}
+		{
+			title: "Abyssal Chasm"
+			icon: "minecraft:prismarine_crystals"
+			x: 0.0d
+			y: 0.75d
+			description: ["The deep sea has a deeper floor.", "Find the Abyssal Chasm."]
+			id: "D297D1DB377F66B2"
+			tasks: [
+				{
+					id: "87B8E222A5835D11"
+					type: "biome"
+					biome: "alexscaves:abyssal_chasm"
+				}
+			]
+			rewards: [
+				{
+					id: "A2AD3E97BF250E61"
+					type: "xp"
+					xp: 150
+				}
+				{
+					id: "221D5B3D074B6735"
+					type: "item"
+					item: {id: "lightmanscurrency:coin_gold", Count: 1}
+					count: 2
+				}
+			]
+		}
+		{
+			title: "Forlorn Hollows"
+			icon: "minecraft:soul_sand"
+			x: 0.0d
+			y: 2.25d
+			description: ["Dark, dry, and watching.", "Find the Forlorn Hollows."]
+			id: "9A6E56DB65EA9621"
+			tasks: [
+				{
+					id: "8F2424D4817A925C"
+					type: "biome"
+					biome: "alexscaves:forlorn_hollows"
+				}
+			]
+			rewards: [
+				{
+					id: "D6EB244AE2E89DAD"
+					type: "xp"
+					xp: 150
+				}
+				{
+					id: "904CF438C724712C"
+					type: "item"
+					item: {id: "lightmanscurrency:coin_gold", Count: 1}
+					count: 2
+				}
+			]
+		}
+		{
+			title: "Primordial Caves"
+			icon: "minecraft:bone"
+			x: 0.0d
+			y: 3.75d
+			description: ["Dinosaurs? In a cave? Of course.", "Find the Primordial Caves."]
+			id: "936246AF3F2D9315"
+			tasks: [
+				{
+					id: "7407B5135B0D00B9"
+					type: "biome"
+					biome: "alexscaves:primordial_caves"
+				}
+			]
+			rewards: [
+				{
+					id: "98FA5EAB888C37D4"
+					type: "xp"
+					xp: 150
+				}
+				{
+					id: "6EDE0482E0E13C0C"
+					type: "item"
+					item: {id: "lightmanscurrency:coin_gold", Count: 1}
+					count: 2
+				}
+			]
+		}
+		{
+			title: "Cave Cartographer"
+			icon: "minecraft:map"
+			x: 1.5d
+			y: 0.0d
+			description: ["Six caves, six stories.", "Visit all six."]
+			dependencies: [
+				"4E089B4457DA26D4"
+				"369A460E08EDA3C7"
+				"649F5D32E76ECE02"
+				"D297D1DB377F66B2"
+				"9A6E56DB65EA9621"
+				"936246AF3F2D9315"
+			]
+			size: 1.5d
+			id: "9EB42BC6AB8C231C"
+			tasks: [
+				{
+					id: "6DAF9854F55F592E"
+					type: "biome"
+					biome: "alexscaves:magnetic_caves"
+				}
+				{
+					id: "62E5484C51653F49"
+					type: "biome"
+					biome: "alexscaves:candy_cavity"
+				}
+				{
+					id: "85952AECEF3B3E38"
+					type: "biome"
+					biome: "alexscaves:toxic_caves"
+				}
+				{
+					id: "DB355C45AEAB6E58"
+					type: "biome"
+					biome: "alexscaves:abyssal_chasm"
+				}
+				{
+					id: "E7D539A444602469"
+					type: "biome"
+					biome: "alexscaves:forlorn_hollows"
+				}
+				{
+					id: "A841131609FB82A3"
+					type: "biome"
+					biome: "alexscaves:primordial_caves"
+				}
+			]
+			rewards: [
+				{
+					id: "F1121678A4BDCB5F"
+					type: "random"
+					table_id: 3229382233231291281L
+				}
+			]
+		}
+	]
+}

@@ -1,4 +1,9 @@
 {
   "replace": false,
-  "values": []
+  "values": [
+    "crownfall:willow_mere",
+    "crownfall:glowcap_glade",
+    "crownfall:starbloom_meadow",
+    "crownfall:ancient_grove"
+  ]
 }

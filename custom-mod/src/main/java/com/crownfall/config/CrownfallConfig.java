@@ -128,6 +128,46 @@ public final class CrownfallConfig {
         public final ForgeConfigSpec.IntValue hollowKingWipeResetSeconds;
         public final ForgeConfigSpec.IntValue hollowKingLevel;
 
+        public final ForgeConfigSpec.DoubleValue stormPaladinBaseHealth;
+        public final ForgeConfigSpec.DoubleValue stormPaladinArmor;
+        public final ForgeConfigSpec.DoubleValue stormPaladinThrustDamage;
+        public final ForgeConfigSpec.DoubleValue stormPaladinSpinDamage;
+        public final ForgeConfigSpec.DoubleValue stormPaladinRisingCutDamage;
+        public final ForgeConfigSpec.DoubleValue stormPaladinLightningDamage;
+        public final ForgeConfigSpec.DoubleValue stormPaladinDashDamage;
+        public final ForgeConfigSpec.DoubleValue stormPaladinWindPush;
+        public final ForgeConfigSpec.DoubleValue stormPaladinPartyPerPlayer;
+        public final ForgeConfigSpec.BooleanValue stormPaladinBreaksFloor;
+        public final ForgeConfigSpec.IntValue stormPaladinArenaRadius;
+        public final ForgeConfigSpec.IntValue stormPaladinWipeResetSeconds;
+        public final ForgeConfigSpec.IntValue stormPaladinLevel;
+
+        public final ForgeConfigSpec.DoubleValue voidSovereignBaseHealth;
+        public final ForgeConfigSpec.DoubleValue voidSovereignArmor;
+        public final ForgeConfigSpec.DoubleValue voidSovereignStaffDamage;
+        public final ForgeConfigSpec.DoubleValue voidSovereignTabletDamage;
+        public final ForgeConfigSpec.DoubleValue voidSovereignFireDamage;
+        public final ForgeConfigSpec.DoubleValue voidSovereignVoidFloorDamage;
+        public final ForgeConfigSpec.DoubleValue voidSovereignPartyPerPlayer;
+        public final ForgeConfigSpec.IntValue voidSovereignMaxEchoes;
+        public final ForgeConfigSpec.IntValue voidSovereignArenaRadius;
+        public final ForgeConfigSpec.IntValue voidSovereignWipeResetSeconds;
+        public final ForgeConfigSpec.IntValue voidSovereignLevel;
+
+        public final ForgeConfigSpec.DoubleValue hollowEmperorBaseHealth;
+        public final ForgeConfigSpec.DoubleValue hollowEmperorArmor;
+        public final ForgeConfigSpec.DoubleValue hollowEmperorCleaveDamage;
+        public final ForgeConfigSpec.DoubleValue hollowEmperorSweepDamage;
+        public final ForgeConfigSpec.DoubleValue hollowEmperorThrustDamage;
+        public final ForgeConfigSpec.DoubleValue hollowEmperorStormDamage;
+        public final ForgeConfigSpec.DoubleValue hollowEmperorBeamDamage;
+        public final ForgeConfigSpec.DoubleValue hollowEmperorHollowResist;
+        public final ForgeConfigSpec.DoubleValue hollowEmperorPartyPerPlayer;
+        public final ForgeConfigSpec.IntValue hollowEmperorMaxHost;
+        public final ForgeConfigSpec.IntValue hollowEmperorArenaRadius;
+        public final ForgeConfigSpec.IntValue hollowEmperorWipeResetSeconds;
+        public final ForgeConfigSpec.IntValue hollowEmperorLevel;
+
         Common(ForgeConfigSpec.Builder b) {
             b.comment("Crownfall mob scaling engine v1 (spec §8.2). Values per preset are in docs/balance/scaling.csv.").push("scaling");
             scalingEnabled = b.comment("Master switch for the level engine. When off, mobs keep their normal stats and show no level.")
@@ -304,6 +344,67 @@ public final class CrownfallConfig {
                     .defineInRange("wipeResetSeconds", 30, 1, 600);
             hollowKingLevel = b.comment("Level shown for the Hollow King.")
                     .defineInRange("level", 65, 1, 100);
+            b.pop();
+
+            b.comment("The Storm Paladin, T6 story boss. At half health she breaks the floor into platforms and fights as the storm (docs/balance/bosses.csv).").push("stormPaladin");
+            stormPaladinBaseHealth = b.comment("Max health for one player. Party scaling multiplies this.")
+                    .defineInRange("baseHealth", 3000.0, 1, 100000);
+            stormPaladinArmor = b.defineInRange("armor", 12.0, 0, 30);
+            stormPaladinThrustDamage = b.comment("Glaive thrust: a strip in front of her.").defineInRange("glaiveThrustDamage", 18.0, 0, 1000);
+            stormPaladinSpinDamage = b.comment("Glaive spin: a ring round her, hits twice.").defineInRange("glaiveSpinDamage", 13.0, 0, 1000);
+            stormPaladinRisingCutDamage = b.comment("Rising cut: an arc in front that throws the player up.").defineInRange("risingCutDamage", 15.0, 0, 1000);
+            stormPaladinLightningDamage = b.comment("Call lightning (phase 2): everyone on the struck platform.").defineInRange("lightningDamage", 16.0, 0, 1000);
+            stormPaladinDashDamage = b.comment("Bolt dash (phase 2): the shock where she lands.").defineInRange("boltDashDamage", 8.0, 0, 1000);
+            stormPaladinWindPush = b.comment("Phase 2 wind gust: how hard it pushes players sideways.").defineInRange("windPush", 0.6, 0, 5);
+            stormPaladinPartyPerPlayer = b.comment("Max health multiplier per extra player in the arena: 1 + x * (players - 1).")
+                    .defineInRange("partyHealthPerPlayer", 0.35, 0, 5);
+            stormPaladinBreaksFloor = b.comment("Whether phase 2 really breaks the arena floor into platforms (mended when the fight ends).")
+                    .define("breaksFloor", true);
+            stormPaladinArenaRadius = b.comment("Arena radius in blocks around the arena centre (the arena:center marker, or her spawn).")
+                    .defineInRange("arenaRadius", 18, 8, 64);
+            stormPaladinWipeResetSeconds = b.comment("Seconds with no living player in the arena before the fight resets to full health.")
+                    .defineInRange("wipeResetSeconds", 30, 1, 600);
+            stormPaladinLevel = b.comment("Level shown for the Storm Paladin.")
+                    .defineInRange("level", 68, 1, 100);
+            b.pop();
+
+            b.comment("The Void Sovereign, optional T7 boss in the outer End (Herald's Landing). Each page of his scroll calls up echoes of earlier lessons (docs/balance/bosses.csv).").push("voidSovereign");
+            voidSovereignBaseHealth = b.comment("Max health for one player. Party scaling multiplies this.")
+                    .defineInRange("baseHealth", 4200.0, 1, 100000);
+            voidSovereignArmor = b.defineInRange("armor", 14.0, 0, 30);
+            voidSovereignStaffDamage = b.comment("Staff strike: an arc in front of him (parry it).").defineInRange("staffStrikeDamage", 22.0, 0, 1000);
+            voidSovereignTabletDamage = b.comment("Tablet volley: each of the four tablets where it lands.").defineInRange("tabletDamage", 14.0, 0, 1000);
+            voidSovereignFireDamage = b.comment("Echo of fire: each marked circle when it erupts.").defineInRange("echoFireDamage", 16.0, 0, 1000);
+            voidSovereignVoidFloorDamage = b.comment("Echo of the platforms: every half second on the floor while the void covers it.").defineInRange("voidFloorDamage", 6.0, 0, 1000);
+            voidSovereignPartyPerPlayer = b.comment("Max health multiplier per extra player in the arena: 1 + x * (players - 1).")
+                    .defineInRange("partyHealthPerPlayer", 0.35, 0, 5);
+            voidSovereignMaxEchoes = b.comment("Most Hollow Host echoes (soldiers) he can have up at once.").defineInRange("maxEchoSoldiers", 6, 0, 20);
+            voidSovereignArenaRadius = b.comment("Arena radius in blocks around the arena centre (the arena:center marker, or his spawn).")
+                    .defineInRange("arenaRadius", 24, 8, 64);
+            voidSovereignWipeResetSeconds = b.comment("Seconds with no living player in the arena before the fight resets to full health.")
+                    .defineInRange("wipeResetSeconds", 30, 1, 600);
+            voidSovereignLevel = b.comment("Level shown for the Void Sovereign.").defineInRange("level", 85, 1, 100);
+            b.pop();
+
+            b.comment("The Hollow Emperor, the T8 final boss in the Throne Realm (the Eclipse Throne). Three phases (docs/balance/bosses.csv).").push("hollowEmperor");
+            hollowEmperorBaseHealth = b.comment("Max health for one player. Party scaling multiplies this.")
+                    .defineInRange("baseHealth", 6000.0, 1, 100000);
+            hollowEmperorArmor = b.defineInRange("armor", 16.0, 0, 30);
+            hollowEmperorCleaveDamage = b.comment("Royal cleave: a strip straight in front of him.").defineInRange("royalCleaveDamage", 26.0, 0, 1000);
+            hollowEmperorSweepDamage = b.comment("Sweep: a wide arc in front (parry it).").defineInRange("sweepDamage", 20.0, 0, 1000);
+            hollowEmperorThrustDamage = b.comment("Desperate thrust (phase 3): a long strip in front (parry it).").defineInRange("desperateThrustDamage", 24.0, 0, 1000);
+            hollowEmperorStormDamage = b.comment("Hollow storm (phase 2): each armor piece where it strikes.").defineInRange("hollowStormDamage", 18.0, 0, 1000);
+            hollowEmperorBeamDamage = b.comment("Eclipse beam (phase 2): every quarter second in the beam.").defineInRange("eclipseBeamDamage", 7.0, 0, 1000);
+            hollowEmperorHollowResist = b.comment("Phase 2: the share of damage the floating armor lets through outside his open windows.")
+                    .defineInRange("hollowDamageTaken", 0.35, 0, 1);
+            hollowEmperorPartyPerPlayer = b.comment("Max health multiplier per extra player in the arena: 1 + x * (players - 1).")
+                    .defineInRange("partyHealthPerPlayer", 0.35, 0, 5);
+            hollowEmperorMaxHost = b.comment("Most Hollow Host soldiers up at once in his fight.").defineInRange("maxHost", 8, 0, 30);
+            hollowEmperorArenaRadius = b.comment("Arena radius in blocks around the arena centre (the arena:center marker, or his throne).")
+                    .defineInRange("arenaRadius", 24, 8, 64);
+            hollowEmperorWipeResetSeconds = b.comment("Seconds with no living player in the arena before the fight resets to full health.")
+                    .defineInRange("wipeResetSeconds", 30, 1, 600);
+            hollowEmperorLevel = b.comment("Level shown for the Hollow Emperor.").defineInRange("level", 95, 1, 100);
             b.pop();
         }
     }

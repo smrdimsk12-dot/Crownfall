@@ -1,0 +1,66 @@
+{
+  "carvers": {
+    "air": [
+      "minecraft:cave",
+      "minecraft:cave_extra_underground",
+      "minecraft:canyon"
+    ]
+  },
+  "downfall": 0.7,
+  "effects": {
+    "sky_color": 7389432,
+    "fog_color": 11593976,
+    "water_color": 3127520,
+    "water_fog_color": 2001064
+  },
+  "features": [
+    [],
+    [],
+    [],
+    [],
+    [],
+    [],
+    [
+      "crownfall:ore_sea_glass",
+      "crownfall:ore_sunken_iron",
+      "crownfall:ore_sunken_gold",
+      "crownfall:ore_sunken_coal",
+      "crownfall:ore_sunken_diamond",
+      "minecraft:disk_gravel"
+    ],
+    [],
+    [],
+    [
+      "minecraft:kelp_warm",
+      "crownfall:patch_glowing_kelp"
+    ],
+    []
+  ],
+  "has_precipitation": false,
+  "spawn_costs": {},
+  "spawners": {
+    "ambient": [],
+    "axolotls": [],
+    "creature": [],
+    "misc": [],
+    "monster": [],
+    "underground_water_creature": [],
+    "water_ambient": [
+      {
+        "type": "minecraft:tropical_fish",
+        "weight": 25,
+        "minCount": 8,
+        "maxCount": 8
+      }
+    ],
+    "water_creature": [
+      {
+        "type": "minecraft:cod",
+        "weight": 10,
+        "minCount": 3,
+        "maxCount": 6
+      }
+    ]
+  },
+  "temperature": 0.6
+}

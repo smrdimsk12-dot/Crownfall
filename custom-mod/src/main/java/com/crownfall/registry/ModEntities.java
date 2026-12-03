@@ -123,6 +123,47 @@ public final class ModEntities {
             () -> EntityType.Builder.of(com.crownfall.entity.hollowking.HollowKingEntity::new, MobCategory.MONSTER)
                     .sized(2.4f, 4.4f).fireImmune().clientTrackingRange(12).build("crownfall:hollow_king"));
 
+    // ---- T6, the Shattered Sky ----
+    /** 1.0 x 1.4 blocks (sky-harpy.md §1). */
+    public static final RegistryObject<EntityType<com.crownfall.entity.harpy.SkyHarpyEntity>> SKY_HARPY = mob("sky_harpy",
+            com.crownfall.entity.harpy.SkyHarpyEntity::new, MobCategory.MONSTER, 1.0f, 1.4f);
+    /** 1.6 x 1.6 blocks (storm-elemental.md §1). */
+    public static final RegistryObject<EntityType<com.crownfall.entity.stormelemental.StormElementalEntity>> STORM_ELEMENTAL = mob("storm_elemental",
+            com.crownfall.entity.stormelemental.StormElementalEntity::new, MobCategory.MONSTER, 1.6f, 1.6f);
+    /** About 8 blocks long and 3 tall: the box is the walkable middle of the back (sky-whale.md §1). A calf is half size. */
+    public static final RegistryObject<EntityType<com.crownfall.entity.skywhale.SkyWhaleEntity>> SKY_WHALE = ENTITIES.register("sky_whale",
+            () -> EntityType.Builder.of(com.crownfall.entity.skywhale.SkyWhaleEntity::new, MobCategory.CREATURE)
+                    .sized(5.0f, 2.75f).clientTrackingRange(16).build("crownfall:sky_whale"));
+    /** T6 story boss: 1.0 x 2.9 blocks, light and quick (storm-paladin.md §1). */
+    public static final RegistryObject<EntityType<com.crownfall.entity.stormpaladin.StormPaladinEntity>> STORM_PALADIN = ENTITIES.register("storm_paladin",
+            () -> EntityType.Builder.of(com.crownfall.entity.stormpaladin.StormPaladinEntity::new, MobCategory.MONSTER)
+                    .sized(1.0f, 2.9f).fireImmune().clientTrackingRange(12).build("crownfall:storm_paladin"));
+
+    // ---- T7 and T8, the endgame ----
+    /** The Hollow Host (hollow-host.md): 0.7 x 2.2 blocks; a Hollow Knight is 1.15x (its own getDimensions). */
+    public static final RegistryObject<EntityType<com.crownfall.entity.hollowhost.HollowSoldierEntity>> HOLLOW_SOLDIER = mob("hollow_soldier",
+            com.crownfall.entity.hollowhost.HollowSoldierEntity::new, MobCategory.MONSTER, 0.7f, 2.2f);
+    /** T7 optional boss: 1.8 x 4.0 blocks, floating (void-sovereign.md §1). */
+    public static final RegistryObject<EntityType<com.crownfall.entity.voidsovereign.VoidSovereignEntity>> VOID_SOVEREIGN = ENTITIES.register("void_sovereign",
+            () -> EntityType.Builder.of(com.crownfall.entity.voidsovereign.VoidSovereignEntity::new, MobCategory.MONSTER)
+                    .sized(1.8f, 4.0f).fireImmune().clientTrackingRange(14).build("crownfall:void_sovereign"));
+    /** T8 final boss: 2.6 x 4.9 blocks (hollow-emperor.md §1). */
+    public static final RegistryObject<EntityType<com.crownfall.entity.emperor.HollowEmperorEntity>> HOLLOW_EMPEROR = ENTITIES.register("hollow_emperor",
+            () -> EntityType.Builder.of(com.crownfall.entity.emperor.HollowEmperorEntity::new, MobCategory.MONSTER)
+                    .sized(2.6f, 4.9f).fireImmune().clientTrackingRange(16).build("crownfall:hollow_emperor"));
+    /** The Emperor's death scene: Caedmon, player-sized, made of light (hollow-emperor.md §5.3). */
+    public static final RegistryObject<EntityType<com.crownfall.entity.emperor.EndingSpiritEntity>> CAEDMON = ENTITIES.register("caedmon",
+            () -> EntityType.Builder.of(com.crownfall.entity.emperor.EndingSpiritEntity::new, MobCategory.MISC)
+                    .sized(0.6f, 1.9f).fireImmune().clientTrackingRange(12).build("crownfall:caedmon"));
+    /** The Emperor's death scene: Elowen, a child of 1.2 blocks (elowen.md §1). */
+    public static final RegistryObject<EntityType<com.crownfall.entity.emperor.EndingSpiritEntity>> ELOWEN = ENTITIES.register("elowen",
+            () -> EntityType.Builder.of(com.crownfall.entity.emperor.EndingSpiritEntity::new, MobCategory.MISC)
+                    .sized(0.5f, 1.2f).fireImmune().clientTrackingRange(12).build("crownfall:elowen"));
+    // ---------------------------------------------------------------- NPCs and the cliff goat
+    public static final RegistryObject<EntityType<com.crownfall.entity.npc.SerAldricEntity>> SER_ALDRIC = mob("ser_aldric", com.crownfall.entity.npc.SerAldricEntity::new, MobCategory.MISC, 0.6f, 2.0f);
+    public static final RegistryObject<EntityType<com.crownfall.entity.npc.PilgrimMerchantEntity>> PILGRIM_MERCHANT = mob("pilgrim_merchant", com.crownfall.entity.npc.PilgrimMerchantEntity::new, MobCategory.CREATURE, 0.6f, 2.0f);
+    public static final RegistryObject<EntityType<com.crownfall.entity.goat.CliffGoatEntity>> CLIFF_GOAT = mob("cliff_goat", com.crownfall.entity.goat.CliffGoatEntity::new, MobCategory.CREATURE, 0.9f, 1.3f);
+
     private static <T extends net.minecraft.world.entity.Entity> RegistryObject<EntityType<T>> mob(String id, EntityType.EntityFactory<T> factory,
                                                                                                MobCategory category, float w, float h) {
         return ENTITIES.register(id, () -> EntityType.Builder.of(factory, category).sized(w, h).clientTrackingRange(10).build("crownfall:" + id));

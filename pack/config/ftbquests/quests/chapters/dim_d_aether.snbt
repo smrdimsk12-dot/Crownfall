@@ -1,0 +1,226 @@
+{
+	id: "36AA458EC5934B76"
+	group: "420247115BC5180C"
+	order_index: 14
+	filename: "dim_d_aether"
+	title: "Aether and Deep Aether"
+	icon: "aether:golden_amber"
+	default_quest_shape: ""
+	default_hide_dependency_lines: false
+	quests: [
+		{
+			title: "Glowstone and Light"
+			icon: "aether:aether_portal_frame"
+			x: 0.0d
+			y: 0.0d
+			description: [
+				"A portal of glowstone leads upward. Do not look down."
+				"Enter the Aether."
+			]
+			id: "30E388EE62B88144"
+			tasks: [
+				{
+					id: "513BE41968DA2E22"
+					type: "dimension"
+					dimension: "aether:the_aether"
+				}
+			]
+			rewards: [
+				{
+					id: "B593E2A0478990C7"
+					type: "xp"
+					xp: 150
+				}
+				{
+					id: "50E04094C08C4AD8"
+					type: "item"
+					item: {id: "lightmanscurrency:coin_gold", Count: 1}
+					count: 2
+				}
+			]
+		}
+		{
+			title: "Bronze Dungeon"
+			icon: "aether:carved_stone"
+			x: 1.5d
+			y: 0.0d
+			description: ["Brass bolts, mimic chests and bad lighting.", "Find a bronze dungeon."]
+			dependencies: ["30E388EE62B88144"]
+			id: "D5EB00DF9B55395C"
+			tasks: [
+				{
+					id: "5A9AC9C680520EC1"
+					type: "structure"
+					structure: "aether:bronze_dungeon"
+				}
+			]
+			rewards: [
+				{
+					id: "A929213B61388F5F"
+					type: "random"
+					table_id: 8513281877547144792L
+				}
+			]
+		}
+		{
+			title: "The Slider"
+			icon: "aether:slider_spawn_egg"
+			x: 3.0d
+			y: -0.75d
+			description: ["Do not stand still.", "Defeat the Slider."]
+			dependencies: ["D5EB00DF9B55395C"]
+			id: "33B7B23982120F1A"
+			tasks: [
+				{
+					id: "AAF872A56FB8FD0E"
+					type: "kill"
+					entity: "aether:slider"
+					value: 1L
+				}
+			]
+			rewards: [
+				{
+					id: "AA6432428709B487"
+					type: "random"
+					table_id: 8513281877547144792L
+				}
+				{
+					id: "BE08B4A7362EA293"
+					type: "xp"
+					xp: 250
+				}
+			]
+		}
+		{
+			title: "Silver Dungeon"
+			icon: "aether:valkyrie_spawn_egg"
+			x: 4.5d
+			y: 0.0d
+			description: ["Valkyrie halls, quiet and gold.", "Find a silver dungeon."]
+			dependencies: ["33B7B23982120F1A"]
+			id: "A7C86C1ED5F4AA26"
+			tasks: [
+				{
+					id: "99BD841683D45A2C"
+					type: "structure"
+					structure: "aether:silver_dungeon"
+				}
+			]
+			rewards: [
+				{
+					id: "7570CDDA7252A53C"
+					type: "random"
+					table_id: 8513281877547144792L
+				}
+			]
+		}
+		{
+			title: "The Valkyrie Queen"
+			icon: "aether:valkyrie_queen_spawn_egg"
+			x: 6.0d
+			y: 0.0d
+			description: ["She is the best swordswoman in the sky. She's also lonely.", "Defeat her."]
+			dependencies: ["A7C86C1ED5F4AA26"]
+			id: "895AF4788FC31E4C"
+			tasks: [
+				{
+					id: "45BDEFEEC253684A"
+					type: "kill"
+					entity: "aether:valkyrie_queen"
+					value: 1L
+				}
+			]
+			rewards: [
+				{
+					id: "23735B6458820211"
+					type: "random"
+					table_id: -694988975355533974L
+				}
+				{
+					id: "AA2221C075733EA2"
+					type: "xp"
+					xp: 300
+				}
+			]
+		}
+		{
+			title: "The Sun Spirit"
+			icon: "aether:sun_spirit_spawn_egg"
+			x: 7.5d
+			y: 0.0d
+			description: ["Tonight, you stop the sun from falling.", "Defeat the Sun Spirit."]
+			dependencies: ["895AF4788FC31E4C"]
+			id: "7FCA22BF4EF2D962"
+			tasks: [
+				{
+					id: "EE82832258278B8B"
+					type: "kill"
+					entity: "aether:sun_spirit"
+					value: 1L
+				}
+			]
+			rewards: [
+				{
+					id: "74706904CC29C034"
+					type: "random"
+					table_id: -694988975355533974L
+				}
+				{
+					id: "6755E896D71AD771"
+					type: "xp"
+					xp: 400
+				}
+			]
+		}
+		{
+			title: "Deep Aether"
+			icon: "deep_aether:aerglow_sapling"
+			x: 3.0d
+			y: 0.75d
+			description: [
+				"Past the golden skies lies a wilder green."
+				"Visit the Deep Aether's wild biomes."
+			]
+			dependencies: ["D5EB00DF9B55395C"]
+			id: "307C41A398BCF433"
+			tasks: [
+				{
+					id: "D65DAEB53AC75329"
+					type: "biome"
+					biome: "deep_aether:skyroot_grove"
+				}
+			]
+			rewards: [
+				{
+					id: "D5083DC6E1FDADC1"
+					type: "xp"
+					xp: 200
+				}
+			]
+		}
+		{
+			title: "Gold Dungeon"
+			icon: "aether:sun_altar"
+			x: 9.0d
+			y: 0.0d
+			description: ["The crown of the Aether is a shrine to light.", "Find the gold dungeon."]
+			dependencies: ["7FCA22BF4EF2D962"]
+			optional: true
+			id: "59F17424294E05B7"
+			tasks: [
+				{
+					id: "C882DEF1CB71E305"
+					type: "structure"
+					structure: "aether:gold_dungeon"
+				}
+			]
+			rewards: [
+				{
+					id: "AF7823DAC6DC5A9E"
+					type: "random"
+					table_id: 8513281877547144792L
+				}
+			]
+		}
+	]
+}

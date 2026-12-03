@@ -53,6 +53,8 @@ public class ModEntityLoot extends EntityLootSubProvider {
         emberforge();
         sunken();
         necropolis();
+        shatteredSky();
+        endgame();
         variant(BanditVariant.RAIDER, pool(Items.LEATHER, 0, 1), pool(Items.BREAD, 0, 1), pool(Items.IRON_NUGGET, 0, 2), emerald(0.08f), signet());
         variant(BanditVariant.ARCHER, pool(Items.ARROW, 0, 3), pool(Items.LEATHER, 0, 1), emerald(0.08f));
         variant(BanditVariant.ROGUE, pool(Items.IRON_NUGGET, 0, 2), pool(Items.BREAD, 0, 1), emerald(0.12f), signet());
@@ -84,6 +86,9 @@ public class ModEntityLoot extends EntityLootSubProvider {
         add(ModEntities.GREY_STAG.get(), mob("grey_stag"), tableOf(pool(Items.BONE, 2, 4), pool(starbloom, 1, 3), pool(Items.EMERALD, 2, 5),
                 chance(ModItems.TWILIGHT_BAND.get(), 0.10f), chance(ModItems.HEARTWOOD_SEED.get(), 0.05f)));
         add(ModEntities.RIVER_OTTER.get(), mob("river_otter"), tableOf(meat(Items.COD, 0, 1)));
+        add(ModEntities.CLIFF_GOAT.get(), tableOf(meat(Items.MUTTON, 1, 2), pool(Items.LEATHER, 0, 1),
+                chance(com.crownfall.registry.NpcItems.CLIFF_GOAT_FLEECE.get(), 0.25f)));
+        add(ModEntities.PILGRIM_MERCHANT.get(), LootTable.lootTable()); // travellers carry nothing worth taking: their wares are for trade
     }
 
     /** T4 creatures (docs/balance/loot_tiers.csv, T4): ember ore, copper and iron, and the T4 trinkets at low chances. */
@@ -118,6 +123,25 @@ public class ModEntityLoot extends EntityLootSubProvider {
                 pool(Items.ECHO_SHARD, 0, 1)));
         add(ModEntities.CRYPT_LANTERN.get(), mob("crypt_lantern"), tableOf(pool(Items.GLOWSTONE_DUST, 1, 3), pool(Items.SOUL_SAND, 0, 1),
                 chance(ModItems.CRYPT_LANTERN_CHARM.get(), 0.03f)));
+    }
+
+    /** T6 Shattered Sky creatures: feathers, sky rock, skyglass, the sky trinkets at low chances. */
+    /** T7-T8: the Hollow Host (no bones: empty armor), and the endgame bosses' unused vanilla tables. */
+    private void endgame() {
+        add(ModEntities.VOID_SOVEREIGN.get(), LootTable.lootTable()); // unused: loot is rolled per player (bosses/void_sovereign)
+        add(ModEntities.HOLLOW_EMPEROR.get(), LootTable.lootTable()); // unused: loot is rolled per player (bosses/hollow_emperor)
+        add(ModEntities.HOLLOW_SOLDIER.get(), tableOf(pool(Items.IRON_NUGGET, 2, 6), pool(Items.GOLD_NUGGET, 1, 4),
+                pool(Items.AMETHYST_SHARD, 0, 2), chance(Items.EMERALD, 0.1f)));
+    }
+
+    private void shatteredSky() {
+        add(ModEntities.STORM_PALADIN.get(), LootTable.lootTable()); // unused: loot is rolled per player (bosses/storm_paladin)
+        add(ModEntities.SKY_HARPY.get(), mob("sky_harpy"), tableOf(pool(Items.FEATHER, 1, 3), pool(Items.GOLD_NUGGET, 0, 2),
+                chance(ModItems.HARPY_BELL.get(), 0.04f)));
+        add(ModEntities.STORM_ELEMENTAL.get(), mob("storm_elemental"), tableOf(pool(Items.TUFF, 0, 2), pool(Items.GLOWSTONE_DUST, 0, 2),
+                pool(Items.COPPER_INGOT, 0, 1), chance(ModItems.SKYGLASS_SHARD.get(), 0.15f), chance(ModItems.STORM_GLASS_RING.get(), 0.02f)));
+        add(ModEntities.SKY_WHALE.get(), mob("sky_whale"), tableOf(pool(Items.MOSS_BLOCK, 1, 3), pool(Items.BONE_MEAL, 1, 3),
+                chance(ModItems.SKYGLASS_SHARD.get(), 0.10f)));
     }
 
     private static ResourceLocation mob(String path) { return ResourceLocation.fromNamespaceAndPath(Crownfall.MOD_ID, "entities/" + path); }

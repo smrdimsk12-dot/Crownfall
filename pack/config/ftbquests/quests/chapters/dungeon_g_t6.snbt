@@ -1,0 +1,265 @@
+{
+	id: "CF1A47C4A401728C"
+	group: "DDE5DA8DB94DE964"
+	order_index: 34
+	filename: "dungeon_g_t6"
+	title: "Delving VI: Deep and Dark"
+	icon: "minecraft:deepslate_bricks"
+	default_quest_shape: ""
+	default_hide_dependency_lines: false
+	quests: [
+		{
+			title: "Ancient Cities"
+			icon: "minecraft:deepslate_bricks"
+			x: 0.0d
+			y: 0.0d
+			description: ["Quiet, quiet, quiet.", "Find it, clear it, loot it."]
+			id: "BA26BD5214DF812D"
+			tasks: [
+				{
+					id: "9AD08EC337E19548"
+					type: "structure"
+					structure: "minecraft:ancient_city"
+				}
+				{
+					id: "5D790071C157C94F"
+					type: "kill"
+					entity: "minecraft:warden"
+					value: 1L
+				}
+			]
+			rewards: [
+				{
+					id: "FFE2AFE68F0E074B"
+					type: "random"
+					table_id: 1998301533090082370L
+				}
+				{
+					id: "A893CEEF67FE5A58"
+					type: "xp"
+					xp: 190
+				}
+			]
+		}
+		{
+			title: "Kings' Crypts"
+			icon: "minecraft:deepslate_bricks"
+			x: 1.5d
+			y: -4.5d
+			description: ["The kings of false oaths.", "Find it, clear it, loot it."]
+			dependencies: ["BA26BD5214DF812D"]
+			id: "A51B23F632E1D47A"
+			tasks: [
+				{
+					id: "A8755196612B543A"
+					type: "structure"
+					structure: "crownfall:kings_crypt"
+				}
+				{
+					id: "32A31A009783EEE0"
+					type: "kill"
+					entity: "crownfall:hollow_cultist"
+					value: 8L
+				}
+			]
+			rewards: [
+				{
+					id: "51F67AF8BA160474"
+					type: "random"
+					table_id: 1998301533090082370L
+				}
+				{
+					id: "890ACFFBD519325B"
+					type: "xp"
+					xp: 190
+				}
+			]
+		}
+		{
+			title: "Undergarden Catacombs"
+			icon: "minecraft:deepslate_bricks"
+			x: 1.5d
+			y: -3.0d
+			description: ["Old and soft.", "Find it, clear it, loot it."]
+			dependencies: ["BA26BD5214DF812D"]
+			id: "E2368360CFBD0E4F"
+			tasks: [
+				{
+					id: "4F07D6E2AA347FAA"
+					type: "structure"
+					structure: "undergarden:catacombs"
+				}
+			]
+			rewards: [
+				{
+					id: "371321157C7AF8A0"
+					type: "random"
+					table_id: 1998301533090082370L
+				}
+				{
+					id: "75016412B8B35219"
+					type: "xp"
+					xp: 190
+				}
+			]
+		}
+		{
+			title: "Sky Ruins"
+			icon: "minecraft:deepslate_bricks"
+			x: 1.5d
+			y: -1.5d
+			description: ["Marble over nothing.", "Find it, clear it, loot it."]
+			dependencies: ["BA26BD5214DF812D"]
+			id: "1B3640275BF29892"
+			tasks: [
+				{
+					id: "F1BB4308AA24C9C8"
+					type: "structure"
+					structure: "crownfall:sky_ruins"
+				}
+				{
+					id: "B5E8C3F73C69CEE1"
+					type: "kill"
+					entity: "crownfall:sky_harpy"
+					value: 6L
+				}
+			]
+			rewards: [
+				{
+					id: "209876C17D85DA28"
+					type: "random"
+					table_id: 1998301533090082370L
+				}
+				{
+					id: "E877BBB0CDDA448B"
+					type: "xp"
+					xp: 190
+				}
+			]
+		}
+		{
+			title: "Storm Citadel"
+			icon: "minecraft:deepslate_bricks"
+			x: 1.5d
+			y: 0.0d
+			description: ["Thunder in the walls.", "Find it, clear it, loot it."]
+			dependencies: ["BA26BD5214DF812D"]
+			id: "9F69647F8579F6FF"
+			tasks: [
+				{
+					id: "377DCED9F6B2EF8A"
+					type: "structure"
+					structure: "crownfall:storm_citadel"
+				}
+			]
+			rewards: [
+				{
+					id: "9805E2676A884E6E"
+					type: "random"
+					table_id: 1998301533090082370L
+				}
+				{
+					id: "527D5EF2C1EA6222"
+					type: "xp"
+					xp: 190
+				}
+			]
+		}
+		{
+			title: "End Cities"
+			icon: "minecraft:deepslate_bricks"
+			x: 1.5d
+			y: 1.5d
+			description: ["Purple, tall, shulked.", "Find it, clear it, loot it."]
+			dependencies: ["BA26BD5214DF812D"]
+			id: "D16F015BDBC58AD9"
+			tasks: [
+				{
+					id: "DCDD5C791626E51F"
+					type: "structure"
+					structure: "minecraft:end_city"
+				}
+				{
+					id: "28818436F546536C"
+					type: "kill"
+					entity: "minecraft:shulker"
+					value: 6L
+				}
+			]
+			rewards: [
+				{
+					id: "BC8F9FA33F80ADDB"
+					type: "random"
+					table_id: 1998301533090082370L
+				}
+				{
+					id: "354AB92F1D74D775"
+					type: "xp"
+					xp: 190
+				}
+			]
+		}
+		{
+			title: "Hall of Kings"
+			icon: "minecraft:deepslate_bricks"
+			x: 1.5d
+			y: 3.0d
+			description: ["Empty thrones in a row.", "Find it, clear it, loot it."]
+			dependencies: ["BA26BD5214DF812D"]
+			id: "40CA3BF7582DD97B"
+			tasks: [
+				{
+					id: "98866217BB754906"
+					type: "structure"
+					structure: "crownfall:throne_hall"
+				}
+				{
+					id: "86BFEAF3F6098A1A"
+					type: "kill"
+					entity: "crownfall:hollow_knight"
+					value: 10L
+				}
+			]
+			rewards: [
+				{
+					id: "995D2C0393D5B7D2"
+					type: "random"
+					table_id: 1998301533090082370L
+				}
+				{
+					id: "C0A365972AE3E5CE"
+					type: "xp"
+					xp: 190
+				}
+			]
+		}
+		{
+			title: "Outer End Ruins"
+			icon: "minecraft:deepslate_bricks"
+			x: 1.5d
+			y: 4.5d
+			description: ["Where the Void Sovereign waits.", "Find it, clear it, loot it."]
+			dependencies: ["BA26BD5214DF812D"]
+			id: "3E4D891F76CEC7CA"
+			tasks: [
+				{
+					id: "DF0B7709A75CD947"
+					type: "structure"
+					structure: "moogs_end_structures:end_ruins"
+				}
+			]
+			rewards: [
+				{
+					id: "B9BB74C59F7859D3"
+					type: "random"
+					table_id: 1998301533090082370L
+				}
+				{
+					id: "21B96917D008E24D"
+					type: "xp"
+					xp: 190
+				}
+			]
+		}
+	]
+}

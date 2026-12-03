@@ -1,0 +1,10 @@
+{
+  "type": "forge:add_spawns",
+  "biomes": "#crownfall:shattered_sky_standin_biomes",
+  "spawners": {
+    "type": "crownfall:sky_harpy",
+    "weight": 6,
+    "minCount": 2,
+    "maxCount": 3
+  }
+}

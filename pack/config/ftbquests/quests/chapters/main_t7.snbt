@@ -1,0 +1,361 @@
+{
+	id: "8B7454384C644750"
+	group: "E2258AA71B17E0A3"
+	order_index: 7
+	filename: "main_t7"
+	title: "Chapter VII: Crownbearer"
+	icon: "minecraft:dragon_egg"
+	default_quest_shape: ""
+	default_hide_dependency_lines: false
+	quests: [
+		{
+			title: "The Storm Paladin"
+			icon: "minecraft:lightning_rod"
+			x: 0.0d
+			y: 0.0d
+			description: [
+				"\"I wanted you to be proud of me. That's all it ever was.\""
+				"Dame Seraphine Vale waits in the citadel above the clouds."
+			]
+			dependencies: ["F39CB21DD7F3F693"]
+			size: 1.5d
+			id: "A422C7DDBDA786EC"
+			tasks: [
+				{
+					id: "420B7CC4BD4C594B"
+					type: "kill"
+					entity: "crownfall:storm_paladin"
+					value: 1L
+				}
+			]
+			rewards: [
+				{
+					id: "77A66B618C094991"
+					type: "random"
+					table_id: 3846517538521064725L
+				}
+				{
+					id: "1A4D676F02970583"
+					type: "xp"
+					xp: 1000
+				}
+			]
+		}
+		{
+			title: "The Shard of Sky"
+			icon: "crownfall:shard_of_sky"
+			x: 1.5d
+			y: 0.0d
+			description: [
+				"Her squire's ribbon, wound once around the shard. Aldric turns away."
+				"Four shards held. One to go."
+			]
+			dependencies: ["A422C7DDBDA786EC"]
+			id: "211A906647AE17DE"
+			tasks: [
+				{
+					id: "519E800C2D765CA4"
+					type: "item"
+					item: {id: "crownfall:shard_of_sky", Count: 1}
+					count: 1L
+				}
+			]
+			rewards: [
+				{
+					id: "C8F70A13991CF200"
+					type: "item"
+					item: {id: "lightmanscurrency:coin_gold", Count: 1}
+					count: 6
+				}
+				{
+					id: "43B21681B74F0DA8"
+					type: "xp"
+					xp: 800
+				}
+			]
+		}
+		{
+			title: "The End"
+			icon: "minecraft:end_stone"
+			x: 3.0d
+			y: 0.0d
+			description: [
+				"Where the world's edges go to be forgotten."
+				"Take the stronghold's gate."
+			]
+			dependencies: ["211A906647AE17DE"]
+			id: "55CE92B411C9E6EE"
+			tasks: [
+				{
+					id: "38B5FDD967553A14"
+					type: "dimension"
+					dimension: "minecraft:the_end"
+				}
+			]
+			rewards: [
+				{
+					id: "B3E1C715D1688044"
+					type: "xp"
+					xp: 400
+				}
+				{
+					id: "DB990BE1C1FA3FA9"
+					type: "item"
+					item: {id: "lightmanscurrency:coin_emerald", Count: 1}
+				}
+			]
+		}
+		{
+			title: "A City at the Edge"
+			icon: "minecraft:purpur_block"
+			x: 4.5d
+			y: 0.0d
+			description: [
+				"Purple towers and a ship in the sky. Take what the void left."
+				"Find an End City."
+			]
+			dependencies: ["55CE92B411C9E6EE"]
+			id: "AE362C2716A1A65B"
+			tasks: [
+				{
+					id: "A346B1BD63B3BCBE"
+					type: "structure"
+					structure: "minecraft:end_city"
+				}
+			]
+			rewards: [
+				{
+					id: "F040306E474D7052"
+					type: "item"
+					item: {id: "lightmanscurrency:coin_gold", Count: 1}
+					count: 6
+				}
+			]
+		}
+		{
+			title: "Ender Guardian"
+			icon: "cataclysm:ender_guardian_spawn_egg"
+			x: 6.0d
+			y: -1.5d
+			description: [
+				"Cataclysm's void-warden doesn't care how many shards you hold."
+				"Optional, but memorable."
+			]
+			dependencies: ["AE362C2716A1A65B"]
+			optional: true
+			id: "35BBF0445891666C"
+			tasks: [
+				{
+					id: "8E7883FB76A68D4F"
+					type: "kill"
+					entity: "cataclysm:ender_guardian"
+					value: 1L
+				}
+			]
+			rewards: [
+				{
+					id: "20A9BB3C20828FD9"
+					type: "random"
+					table_id: -6680517496088181263L
+				}
+				{
+					id: "16D3DB520F8FCC09"
+					type: "xp"
+					xp: 800
+				}
+			]
+		}
+		{
+			title: "The Void Sovereign"
+			icon: "crownfall:void_sovereign_spawn_egg"
+			x: 6.0d
+			y: 0.0d
+			description: [
+				"The Emperor's herald waits in the outer islands, holding a door that doesn't lead anywhere."
+				"Put him down."
+			]
+			dependencies: ["AE362C2716A1A65B"]
+			optional: true
+			id: "477C886F23CCA4AB"
+			tasks: [
+				{
+					id: "E6F7DDA6880797FC"
+					type: "kill"
+					entity: "crownfall:void_sovereign"
+					value: 1L
+				}
+			]
+			rewards: [
+				{
+					id: "A1C7F5EC57691AD5"
+					type: "random"
+					table_id: -6680517496088181263L
+				}
+				{
+					id: "3E286D46DE3408C5"
+					type: "xp"
+					xp: 1200
+				}
+			]
+		}
+		{
+			title: "The Ender Dragon"
+			icon: "minecraft:dragon_head"
+			x: 6.0d
+			y: 1.5d
+			description: [
+				"The oldest beast the world has. Aldric nods, once. \"Hit it where it hurts.\""
+				"Slay the Ender Dragon."
+			]
+			dependencies: ["AE362C2716A1A65B"]
+			size: 1.5d
+			id: "4127B72B50DD2E58"
+			tasks: [
+				{
+					id: "A1DA574B5D0AEAA7"
+					type: "kill"
+					entity: "minecraft:ender_dragon"
+					value: 1L
+				}
+			]
+			rewards: [
+				{
+					id: "FDE8E332822CCAE0"
+					type: "random"
+					table_id: -6680517496088181263L
+				}
+				{
+					id: "E203B914411FF1C6"
+					type: "xp"
+					xp: 1500
+				}
+			]
+		}
+		{
+			title: "Heart of the End"
+			icon: "crownfall:heart_of_the_end"
+			x: 7.5d
+			y: 0.0d
+			description: [
+				"Hewn from the dragon egg, a heart that beats a few seconds behind yours."
+				"Take it."
+			]
+			dependencies: ["4127B72B50DD2E58"]
+			size: 1.25d
+			id: "30AA821274EED2D5"
+			tasks: [
+				{
+					id: "E4624B340277A1FF"
+					type: "item"
+					item: {id: "crownfall:heart_of_the_end", Count: 1}
+					count: 1L
+				}
+				{
+					id: "FE7E55DB6B022A1B"
+					type: "gamestage"
+					stage: "crownfall:gate_7"
+				}
+			]
+			rewards: [
+				{
+					id: "56A1F9B3F900664A"
+					type: "item"
+					item: {id: "lightmanscurrency:coin_emerald", Count: 1}
+					count: 2
+				}
+				{
+					id: "C3BC4270C93D72E4"
+					type: "xp"
+					xp: 1200
+				}
+			]
+		}
+		{
+			title: "Wings at Last"
+			icon: "minecraft:elytra"
+			x: 9.0d
+			y: -0.75d
+			description: ["You stand on the edge of an End ship and step off.", "The sky is yours."]
+			dependencies: ["30AA821274EED2D5"]
+			id: "93061E9BEF8B9D4F"
+			tasks: [
+				{
+					id: "B376A0D304AD7CBB"
+					type: "advancement"
+					advancement: "minecraft:end/elytra"
+					criterion: ""
+				}
+			]
+			rewards: [
+				{
+					id: "EF53A772D88D651E"
+					type: "item"
+					item: {id: "lightmanscurrency:coin_gold", Count: 1}
+					count: 6
+				}
+				{
+					id: "25A9AD4100AE3A45"
+					type: "xp"
+					xp: 500
+				}
+			]
+		}
+		{
+			title: "Reforge the Crown"
+			icon: "crownfall:crown_of_the_realm"
+			x: 9.0d
+			y: 0.75d
+			description: [
+				"Five shards, one heart. The Crown is whole but silent. Inside it, a girl's voice, very far away."
+				"She says: \"Please hurry.\""
+			]
+			dependencies: ["30AA821274EED2D5"]
+			size: 1.25d
+			id: "8171C5F3A8D55AE0"
+			tasks: [
+				{
+					id: "B0FD16D9B78204C0"
+					type: "item"
+					item: {id: "crownfall:shard_of_wood", Count: 1}
+					count: 1L
+				}
+				{
+					id: "A76E076C0BB9941F"
+					type: "item"
+					item: {id: "crownfall:shard_of_fire", Count: 1}
+					count: 1L
+				}
+				{
+					id: "E99F3336FC25D92B"
+					type: "item"
+					item: {id: "crownfall:shard_of_water", Count: 1}
+					count: 1L
+				}
+				{
+					id: "814E151B6704EAC9"
+					type: "item"
+					item: {id: "crownfall:shard_of_stone", Count: 1}
+					count: 1L
+				}
+				{
+					id: "387641D5E1499838"
+					type: "item"
+					item: {id: "crownfall:shard_of_sky", Count: 1}
+					count: 1L
+				}
+			]
+			rewards: [
+				{
+					id: "8CA2D622E97CEBC8"
+					type: "random"
+					table_id: -6866200830426883571L
+				}
+				{
+					id: "3A9D4628F991C84F"
+					type: "xp"
+					xp: 1000
+				}
+			]
+		}
+	]
+}

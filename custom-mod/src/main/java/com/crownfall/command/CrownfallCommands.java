@@ -32,6 +32,15 @@ import java.util.Optional;
  *       tide stays in, and spawns the Drowned King at its heart (no structure yet).</li>
  *   <li>/crownfall arena hollow_king — builds a placeholder King's Crypt north of you (tomb slate floor,
  *       bone-brick pillars, lit campfire braziers, a throne) and seats the Hollow King on it.</li>
+ *   <li>/crownfall arena storm_paladin — builds a placeholder sky platform north of you (31 across, 7 sections
+ *       split by cyan seams, lightning rods round the edge, the builders' markers) and the Storm Paladin on its
+ *       north wedge. {@code /crownfall arena storm_paladin spire} places the builders' spire_top.nbt instead.</li>
+ *   <li>/crownfall arena void_sovereign — places the builders' Herald's Landing (heralds_landing/landing.nbt) north
+ *       of you if the mod has it, else a placeholder end-stone floor with 8 platforms, and the Void Sovereign.</li>
+ *   <li>/crownfall arena hollow_emperor — places the builders' Eclipse Throne (throne_realm/eclipse_throne.nbt)
+ *       north of you if the mod has it, else a placeholder throne hall with six host gates, and seats the Emperor.</li>
+ *   <li>/crownfall npc &lt;elowen|ser_aldric|caedmon|pilgrim|merchant|cliff_goat&gt; [scene] — spawns the story
+ *       character (or pilgrim, merchant, cliff goat) two blocks in front of you; scenes force an animation.</li>
  *   <li>/crownfall arena fallen_paladin — builds the placeholder cathedral crossing around you and
  *       spawns the Fallen Paladin before the altar (docs/art/specs/ruined-cathedral.md).</li>
  * </ul>
@@ -113,11 +122,82 @@ public final class CrownfallCommands {
                     }
                     src.sendSuccess(() -> Component.literal("Placeholder King's Crypt built. The Hollow King sits on his throne to the north. Bring flint and steel."), true);
                     return 1;
-                }))).then(Commands.literal("place").then(Commands.argument("build", com.mojang.brigadier.arguments.StringArgumentType.word())
+                })).then(Commands.literal("storm_paladin").executes(ctx -> {
+                    CommandSourceStack src = ctx.getSource();
+                    BlockPos center = BlockPos.containing(src.getPosition()).offset(0, 0, -(STORM_FLOOR_RADIUS + 4));
+                    if (buildSkyPlatform(src.getLevel(), center) == null) {
+                        src.sendFailure(Component.literal("Could not spawn the Storm Paladin."));
+                        return 0;
+                    }
+                    src.sendSuccess(() -> Component.literal("Placeholder sky platform built to the north. The Storm Paladin waits on the far wedge. Keep moving."), true);
+                    return 1;
+                }).then(Commands.literal("spire").executes(ctx -> {
+                    CommandSourceStack src = ctx.getSource();
+                    if (placeSpireTop(src.getLevel(), BlockPos.containing(src.getPosition())) == null) {
+                        src.sendFailure(Component.literal("Could not place " + SPIRE_TOP + " or find its spawn:storm_paladin marker."));
+                        return 0;
+                    }
+                    src.sendSuccess(() -> Component.literal("The builders' spire top placed around you. The Storm Paladin waits on the north wedge."), true);
+                    return 1;
+                }))).then(Commands.literal("void_sovereign").executes(ctx -> {
+                    CommandSourceStack src = ctx.getSource();
+                    var boss = buildHeraldsLanding(src.getLevel(), BlockPos.containing(src.getPosition()));
+                    if (boss == null) {
+                        src.sendFailure(Component.literal("Could not spawn the Void Sovereign."));
+                        return 0;
+                    }
+                    src.sendSuccess(() -> Component.literal("Herald's Landing built to the north. The Void Sovereign waits at the far end. Climb the platforms when the void comes."), true);
+                    return 1;
+                })).then(Commands.literal("hollow_emperor").executes(ctx -> {
+                    CommandSourceStack src = ctx.getSource();
+                    var boss = buildEclipseThrone(src.getLevel(), BlockPos.containing(src.getPosition()));
+                    if (boss == null) {
+                        src.sendFailure(Component.literal("Could not spawn the Hollow Emperor."));
+                        return 0;
+                    }
+                    src.sendSuccess(() -> Component.literal("The Eclipse Throne built to the north. The Hollow Emperor sits on his throne at the far end."), true);
+                    return 1;
+                })))
+                .then(Commands.literal("npc").then(Commands.argument("name", com.mojang.brigadier.arguments.StringArgumentType.word())
+                        .suggests((c, b) -> net.minecraft.commands.SharedSuggestionProvider.suggest(NPC_NAMES, b))
+                        .executes(ctx -> spawnNpc(ctx.getSource(), com.mojang.brigadier.arguments.StringArgumentType.getString(ctx, "name"), ""))
+                        .then(Commands.argument("scene", com.mojang.brigadier.arguments.StringArgumentType.word())
+                                .suggests((c, b) -> net.minecraft.commands.SharedSuggestionProvider.suggest(
+                                        java.util.List.of("appear", "idle", "run_to", "hug", "wave", "fade", "embrace"), b))
+                                .executes(ctx -> spawnNpc(ctx.getSource(), com.mojang.brigadier.arguments.StringArgumentType.getString(ctx, "name"),
+                                        com.mojang.brigadier.arguments.StringArgumentType.getString(ctx, "scene")))))))
+                .then(Commands.literal("place").then(Commands.argument("build", com.mojang.brigadier.arguments.StringArgumentType.word())
                         .suggests((ctx, b) -> net.minecraft.commands.SharedSuggestionProvider.suggest(
                                 ctx.getSource().registryAccess().registryOrThrow(net.minecraft.core.registries.Registries.STRUCTURE).keySet().stream()
                                         .filter(id -> id.getNamespace().equals(Crownfall.MOD_ID)).map(ResourceLocation::getPath), b))
                         .executes(ctx -> placeBuild(ctx.getSource(), com.mojang.brigadier.arguments.StringArgumentType.getString(ctx, "build"))))));
+    }
+
+    public static final java.util.List<String> NPC_NAMES = java.util.List.of("elowen", "ser_aldric", "caedmon", "pilgrim", "merchant", "cliff_goat");
+
+    /** /crownfall npc &lt;name&gt; [scene]: spawns a story character in front of you (for testing). Scenes run on Elowen and Caedmon. */
+    private static int spawnNpc(CommandSourceStack src, String name, String scene) {
+        ServerLevel level = src.getLevel();
+        net.minecraft.world.entity.Mob mob = switch (name) {
+            case "elowen" -> ModEntities.ELOWEN.get().create(level);
+            case "ser_aldric" -> ModEntities.SER_ALDRIC.get().create(level);
+            case "caedmon" -> ModEntities.CAEDMON.get().create(level);
+            case "pilgrim", "merchant", "pilgrim_merchant" -> ModEntities.PILGRIM_MERCHANT.get().create(level);
+            case "cliff_goat" -> ModEntities.CLIFF_GOAT.get().create(level);
+            default -> null;
+        };
+        if (mob == null) {
+            src.sendFailure(Component.literal("Unknown name " + name + ". Try: " + String.join(", ", NPC_NAMES)));
+            return 0;
+        }
+        Vec3 at = src.getPosition().add(Vec3.directionFromRotation(0, src.getRotation().y).scale(2));
+        mob.moveTo(at.x, at.y, at.z, src.getRotation().y + 180, 0);
+        mob.finalizeSpawn(level, level.getCurrentDifficultyAt(BlockPos.containing(at)), MobSpawnType.COMMAND, null, null);
+        if (mob instanceof com.crownfall.entity.npc.PilgrimMerchantEntity t) t.setPilgrim(name.equals("pilgrim"));
+        if (mob instanceof com.crownfall.entity.npc.NpcEntity npc && !scene.isEmpty()) npc.setScene(scene, 0);
+        level.addFreshEntity(mob);
+        src.sendSuccess(() -> Component.literal("Spawned " + name + (scene.isEmpty() ? "" : " (scene " + scene + ")") + "."), true);
+        return 1;
     }
 
     /** Test-places a worldgen structure (crownfall:&lt;build&gt;) at the command source, like /place structure. */
@@ -341,6 +421,307 @@ public final class CrownfallCommands {
         boss.moveTo(at.x, at.y, at.z, 0, 0); // yaw 0 = facing south, toward the way in
         boss.setHome(center);
         boss.finalizeSpawn(level, level.getCurrentDifficultyAt(center), MobSpawnType.COMMAND, null, null);
+        level.addFreshEntity(boss);
+        return boss;
+    }
+
+    // ---------------------------------------------------------------- the Storm Paladin
+
+    /** Spec 72: the fight floor is 31 across. */
+    public static final int STORM_FLOOR_RADIUS = 15;
+    public static final ResourceLocation SPIRE_TOP = ResourceLocation.fromNamespaceAndPath(Crownfall.MOD_ID, "storm_citadel/spire_top");
+
+    /**
+     * A code-built stand-in for the Storm Citadel's spire top (storm-citadel.md §5 D): a flat round floor 31
+     * across (sky marble stand-ins: calcite and quartz bricks), split into a round centre and six wedges by
+     * seams of cyan glazed terracotta, a rim with a broken parapet, six lightning rods on quartz posts, and
+     * the same Data-mode markers the builders place (platform:1-7 under the floor, arena:center,
+     * spawn:storm_paladin on the north wedge, arena:door in the south gap). The ground below is cleared so the
+     * gaps open onto a drop. Public for GameTests.
+     */
+    public static com.crownfall.entity.stormpaladin.StormPaladinEntity buildSkyPlatform(ServerLevel level, BlockPos center) {
+        net.minecraft.world.level.block.state.BlockState marble = net.minecraft.world.level.block.Blocks.CALCITE.defaultBlockState();
+        net.minecraft.world.level.block.state.BlockState bricks = net.minecraft.world.level.block.Blocks.QUARTZ_BRICKS.defaultBlockState();
+        net.minecraft.world.level.block.state.BlockState seam = com.crownfall.entity.stormpaladin.StormArena.SEAM.defaultBlockState();
+        net.minecraft.world.level.block.state.BlockState wall = net.minecraft.world.level.block.Blocks.DIORITE_WALL.defaultBlockState();
+        net.minecraft.world.level.block.state.BlockState post = net.minecraft.world.level.block.Blocks.QUARTZ_PILLAR.defaultBlockState();
+        net.minecraft.world.level.block.state.BlockState rod = net.minecraft.world.level.block.Blocks.LIGHTNING_ROD.defaultBlockState();
+        net.minecraft.world.level.block.state.BlockState air = net.minecraft.world.level.block.Blocks.AIR.defaultBlockState();
+        int r = STORM_FLOOR_RADIUS;
+        for (int dx = -r - 3; dx <= r + 3; dx++) {
+            for (int dz = -r - 3; dz <= r + 3; dz++) {
+                double d = Math.sqrt(dx * dx + dz * dz);
+                if (d > r + 2.5) continue;
+                for (int y = -6; y <= 12; y++) level.setBlock(center.offset(dx, y, dz), air, 2);
+                if (d <= r + 0.5) {
+                    level.setBlock(center.offset(dx, -1, dz), isSeam(dx, dz) ? seam : ((dx + dz) % 2 == 0 ? marble : bricks), 2);
+                    level.setBlock(center.offset(dx, -2, dz), marble, 2);
+                } else {
+                    level.setBlock(center.offset(dx, -1, dz), bricks, 2);
+                    level.setBlock(center.offset(dx, -2, dz), bricks, 2);
+                    boolean door = dz > 0 && Math.abs(dx) <= 1;
+                    boolean broken = Math.floorMod(dx * 7 + dz * 3, 11) == 0;
+                    if (d > r + 1.5 && !door && !broken) level.setBlock(center.offset(dx, 0, dz), wall, 3);
+                }
+            }
+        }
+        // Lightning rods on posts round the edge, one by each seam.
+        for (int k = 0; k < 6; k++) {
+            double a = Math.toRadians(30 + 60 * k);
+            BlockPos base = center.offset((int) Math.round(Math.sin(a) * (r + 2)), 0, (int) Math.round(-Math.cos(a) * (r + 2)));
+            for (int y = 0; y < 5; y++) level.setBlock(base.above(y), post, 2);
+            level.setBlock(base.above(5), rod, 3);
+        }
+        // The builders' markers.
+        placeMarker(level, center.below(2), "platform:1");
+        for (int k = 0; k < 6; k++) {
+            double a = Math.toRadians(60 * k);
+            placeMarker(level, center.offset((int) Math.round(Math.sin(a) * 10), -2, (int) Math.round(-Math.cos(a) * 10)), "platform:" + (k + 2));
+        }
+        placeMarker(level, center, com.crownfall.entity.stormpaladin.StormArena.CENTER);
+        BlockPos spawn = center.offset(0, 0, -10);
+        placeMarker(level, spawn, com.crownfall.entity.stormpaladin.StormArena.SPAWN);
+        placeMarker(level, center.offset(0, 0, r + 2), com.crownfall.entity.stormpaladin.StormArena.DOOR);
+        return spawnStormPaladin(level, spawn, center);
+    }
+
+    /** True for a seam column: the ring round the centre section and six spokes between the wedges. */
+    static boolean isSeam(int dx, int dz) {
+        double d = Math.sqrt(dx * dx + dz * dz);
+        if (d <= 4.5) return false;
+        if (d <= 5.5) return true;
+        double phi = Math.atan2(dx, -dz);
+        for (int k = 0; k < 6; k++) {
+            double s = Math.toRadians(30 + 60 * k);
+            if (Math.cos(phi - s) > 0 && d * Math.abs(Math.sin(phi - s)) < 0.5) return true;
+        }
+        return false;
+    }
+
+    /** A Data-mode structure block with a marker name, as the builders place them. */
+    public static void placeMarker(ServerLevel level, BlockPos pos, String name) {
+        level.setBlock(pos, net.minecraft.world.level.block.Blocks.STRUCTURE_BLOCK.defaultBlockState()
+                .setValue(net.minecraft.world.level.block.StructureBlock.MODE, net.minecraft.world.level.block.state.properties.StructureMode.DATA), 2);
+        if (level.getBlockEntity(pos) instanceof net.minecraft.world.level.block.entity.StructureBlockEntity be) {
+            be.setMode(net.minecraft.world.level.block.state.properties.StructureMode.DATA);
+            be.setMetaData(name);
+            be.setChanged();
+        }
+    }
+
+    /** Places the builders' spire top with its arena:door just south of you and spawns her on spawn:storm_paladin. */
+    public static com.crownfall.entity.stormpaladin.StormPaladinEntity placeSpireTop(ServerLevel level, BlockPos player) {
+        Optional<StructureTemplate> template = level.getStructureManager().get(SPIRE_TOP);
+        if (template.isEmpty()) return null;
+        BlockPos origin = player.offset(-18, -19, -33);
+        template.get().placeInWorld(level, origin, origin, new StructurePlaceSettings(), level.random, 2);
+        BlockPos center = null, spawn = null;
+        for (var m : com.crownfall.entity.stormpaladin.StormArena.findMarkers(level, origin.offset(18, 19, 18), 22, 6, 6)) {
+            if (m.name().equals(com.crownfall.entity.stormpaladin.StormArena.CENTER)) center = m.pos();
+            if (m.name().equals(com.crownfall.entity.stormpaladin.StormArena.SPAWN)) spawn = m.pos();
+        }
+        if (spawn == null) return null;
+        return spawnStormPaladin(level, spawn, center != null ? center : spawn);
+    }
+
+    private static com.crownfall.entity.stormpaladin.StormPaladinEntity spawnStormPaladin(ServerLevel level, BlockPos spawn, BlockPos center) {
+        com.crownfall.entity.stormpaladin.StormPaladinEntity boss = ModEntities.STORM_PALADIN.get().create(level);
+        if (boss == null) return null;
+        Vec3 at = Vec3.atBottomCenterOf(spawn);
+        boss.moveTo(at.x, at.y, at.z, 0, 0); // yaw 0 = facing south, toward the way in
+        boss.setHome(center);
+        boss.finalizeSpawn(level, level.getCurrentDifficultyAt(center), MobSpawnType.COMMAND, null, null);
+        level.addFreshEntity(boss);
+        boss.scanArena(); // reads (and clears) the markers now, so none of them show
+        return boss;
+    }
+
+    // ---------------------------------------------------------------- the endgame bosses
+
+    public static final ResourceLocation HERALDS_LANDING = ResourceLocation.fromNamespaceAndPath(Crownfall.MOD_ID, "heralds_landing/landing");
+    public static final ResourceLocation ECLIPSE_THRONE = ResourceLocation.fromNamespaceAndPath(Crownfall.MOD_ID, "throne_realm/eclipse_throne");
+    public static final int ENDGAME_ARENA_RADIUS = 20;
+
+    /** The builders' markers in a placed template, by name (numbered ones sorted), cleared so none shows. */
+    private static java.util.Map<String, java.util.List<BlockPos>> takeMarkers(ServerLevel level, BlockPos center, int radius) {
+        java.util.Map<String, java.util.List<BlockPos>> out = new java.util.HashMap<>();
+        java.util.List<com.crownfall.entity.stormpaladin.StormArena.Marker> markers =
+                new java.util.ArrayList<>(com.crownfall.entity.stormpaladin.StormArena.findMarkers(level, center, radius, 16, 24));
+        markers.sort(java.util.Comparator.comparingInt(m -> {
+            int c = m.name().lastIndexOf(':');
+            try {
+                return c < 0 ? 0 : Integer.parseInt(m.name().substring(c + 1).trim());
+            } catch (NumberFormatException e) {
+                return 0;
+            }
+        }));
+        for (var m : markers) {
+            String name = m.name();
+            int c = name.lastIndexOf(':');
+            if (c > 0 && name.substring(c + 1).trim().matches("\\d+")) name = name.substring(0, c);
+            out.computeIfAbsent(name, k -> new java.util.ArrayList<>()).add(m.pos());
+            net.minecraft.world.level.block.state.BlockState fill = net.minecraft.world.level.block.Blocks.AIR.defaultBlockState();
+            if (!level.getBlockState(m.pos().above()).isAir()) {
+                for (BlockPos n : new BlockPos[]{m.pos().north(), m.pos().south(), m.pos().east(), m.pos().west()}) {
+                    var st = level.getBlockState(n);
+                    if (!st.isAir() && !st.is(net.minecraft.world.level.block.Blocks.STRUCTURE_BLOCK) && st.isCollisionShapeFullBlock(level, n)) {
+                        fill = st;
+                        break;
+                    }
+                }
+            }
+            level.setBlock(m.pos(), fill, 3);
+        }
+        return out;
+    }
+
+    private static BlockPos first(java.util.Map<String, java.util.List<BlockPos>> m, String name, BlockPos fallback) {
+        var l = m.get(name);
+        return l == null || l.isEmpty() ? fallback : l.get(0);
+    }
+
+    /**
+     * Herald's Landing: the builders' landing.nbt (arena:door just north of you) if the mod has it, else a
+     * code-built stand-in: a round end-stone floor of radius 20 north of you, eight purpur platforms 4 up round
+     * the edge (the platforms echo), four echo points round the middle and end-rod lamps. Public for GameTests.
+     */
+    public static com.crownfall.entity.voidsovereign.VoidSovereignEntity buildHeraldsLanding(ServerLevel level, BlockPos player) {
+        Optional<StructureTemplate> template = level.getStructureManager().get(HERALDS_LANDING);
+        if (template.isPresent()) {
+            BlockPos origin = player.offset(-23, -9, -45);
+            template.get().placeInWorld(level, origin, origin, new StructurePlaceSettings(), level.random, 2);
+            var m = takeMarkers(level, origin.offset(23, 9, 23), 26);
+            BlockPos center = first(m, "arena:center", origin.offset(23, 9, 23));
+            BlockPos spawn = first(m, "spawn:void_sovereign", center.offset(0, 0, -14));
+            return spawnVoidSovereign(level, spawn, center, m.getOrDefault("spawn:echo", java.util.List.of()),
+                    m.getOrDefault("platform", java.util.List.of()), m.getOrDefault("light:lamp", java.util.List.of()));
+        }
+        int r = ENDGAME_ARENA_RADIUS;
+        BlockPos center = player.offset(0, 0, -(r + 4));
+        var floor = net.minecraft.world.level.block.Blocks.END_STONE_BRICKS.defaultBlockState();
+        var under = net.minecraft.world.level.block.Blocks.END_STONE.defaultBlockState();
+        var purpur = net.minecraft.world.level.block.Blocks.PURPUR_BLOCK.defaultBlockState();
+        var pillar = net.minecraft.world.level.block.Blocks.PURPUR_PILLAR.defaultBlockState();
+        var rod = net.minecraft.world.level.block.Blocks.END_ROD.defaultBlockState();
+        var air = net.minecraft.world.level.block.Blocks.AIR.defaultBlockState();
+        for (int dx = -r - 2; dx <= r + 2; dx++) {
+            for (int dz = -r - 2; dz <= r + 2; dz++) {
+                double d = Math.sqrt(dx * dx + dz * dz);
+                if (d > r + 1.5) continue;
+                for (int y = 0; y <= 14; y++) level.setBlock(center.offset(dx, y, dz), air, 2);
+                level.setBlock(center.offset(dx, -1, dz), (dx * dx + dz * dz) % 7 == 0 ? purpur : floor, 2);
+                level.setBlock(center.offset(dx, -2, dz), under, 2);
+            }
+        }
+        java.util.List<BlockPos> platforms = new java.util.ArrayList<>();
+        for (int k = 0; k < 8; k++) {
+            double a = Math.toRadians(22.5 + 45 * k);
+            BlockPos base = center.offset((int) Math.round(Math.sin(a) * (r - 3)), 0, (int) Math.round(-Math.cos(a) * (r - 3)));
+            for (int px = -1; px <= 1; px++) for (int pz = -1; pz <= 1; pz++) for (int y = 0; y < 4; y++) {
+                level.setBlock(base.offset(px, y, pz), y == 3 ? purpur : pillar, 2);
+            }
+            platforms.add(base.above(4));
+        }
+        java.util.List<BlockPos> lamps = new java.util.ArrayList<>();
+        for (int k = 0; k < 8; k++) {
+            double a = Math.toRadians(45 * k);
+            BlockPos base = center.offset((int) Math.round(Math.sin(a) * (r - 7)), 0, (int) Math.round(-Math.cos(a) * (r - 7)));
+            level.setBlock(base, pillar, 2);
+            level.setBlock(base.above(), rod, 3);
+            lamps.add(base.above());
+        }
+        java.util.List<BlockPos> echoes = new java.util.ArrayList<>();
+        for (int k = 0; k < 4; k++) {
+            double a = Math.toRadians(45 + 90 * k);
+            echoes.add(center.offset((int) Math.round(Math.sin(a) * 5.5), 0, (int) Math.round(-Math.cos(a) * 5.5)));
+        }
+        return spawnVoidSovereign(level, center.offset(0, 0, -12), center, echoes, platforms, lamps);
+    }
+
+    private static com.crownfall.entity.voidsovereign.VoidSovereignEntity spawnVoidSovereign(ServerLevel level, BlockPos spawn, BlockPos center,
+            java.util.List<BlockPos> echoes, java.util.List<BlockPos> platforms, java.util.List<BlockPos> lamps) {
+        var boss = ModEntities.VOID_SOVEREIGN.get().create(level);
+        if (boss == null) return null;
+        Vec3 at = Vec3.atBottomCenterOf(spawn);
+        boss.moveTo(at.x, at.y, at.z, 0, 0); // facing south, toward the way in
+        boss.setHome(spawn);
+        boss.setArenaPoints(center, echoes, platforms, lamps);
+        boss.finalizeSpawn(level, level.getCurrentDifficultyAt(spawn), MobSpawnType.COMMAND, null, null);
+        level.addFreshEntity(boss);
+        return boss;
+    }
+
+    /**
+     * The Eclipse Throne: the builders' eclipse_throne.nbt (arena:door just north of you) if the mod has it,
+     * else a code-built stand-in: a round blackstone hall of radius 20 north of you, gilded rings, six host gates
+     * (crying obsidian arches) round the wall, soul braziers, and a gold throne at the north end where the
+     * Emperor sits. Public for GameTests.
+     */
+    public static com.crownfall.entity.emperor.HollowEmperorEntity buildEclipseThrone(ServerLevel level, BlockPos player) {
+        Optional<StructureTemplate> template = level.getStructureManager().get(ECLIPSE_THRONE);
+        if (template.isPresent()) {
+            BlockPos origin = player.offset(-23, -3, -47);
+            template.get().placeInWorld(level, origin, origin, new StructurePlaceSettings(), level.random, 2);
+            var m = takeMarkers(level, origin.offset(23, 3, 23), 26);
+            BlockPos center = first(m, "arena:center", origin.offset(23, 3, 23));
+            BlockPos spawn = first(m, "spawn:hollow_emperor", center.offset(0, 3, -17));
+            return spawnHollowEmperor(level, spawn, center, m.getOrDefault("host_gate", java.util.List.of()));
+        }
+        int r = ENDGAME_ARENA_RADIUS;
+        BlockPos center = player.offset(0, 0, -(r + 3));
+        var floor = net.minecraft.world.level.block.Blocks.POLISHED_BLACKSTONE_BRICKS.defaultBlockState();
+        var gilded = net.minecraft.world.level.block.Blocks.GILDED_BLACKSTONE.defaultBlockState();
+        var wall = net.minecraft.world.level.block.Blocks.BLACKSTONE.defaultBlockState();
+        var arch = net.minecraft.world.level.block.Blocks.CRYING_OBSIDIAN.defaultBlockState();
+        var gold = net.minecraft.world.level.block.Blocks.GOLD_BLOCK.defaultBlockState();
+        var fire = net.minecraft.world.level.block.Blocks.SOUL_CAMPFIRE.defaultBlockState();
+        var air = net.minecraft.world.level.block.Blocks.AIR.defaultBlockState();
+        for (int dx = -r - 2; dx <= r + 2; dx++) {
+            for (int dz = -r - 2; dz <= r + 2; dz++) {
+                double d = Math.sqrt(dx * dx + dz * dz);
+                if (d > r + 2.5) continue;
+                for (int y = 0; y <= 14; y++) level.setBlock(center.offset(dx, y, dz), air, 2);
+                boolean ring = Math.abs(d - 8) < 0.5 || Math.abs(d - 15) < 0.5;
+                level.setBlock(center.offset(dx, -1, dz), ring ? gilded : floor, 2);
+                level.setBlock(center.offset(dx, -2, dz), wall, 2);
+                boolean door = dz > 0 && Math.abs(dx) <= 1;
+                if (d > r + 1.5 && !door) for (int y = 0; y < 6; y++) level.setBlock(center.offset(dx, y, dz), wall, 2);
+            }
+        }
+        java.util.List<BlockPos> gates = new java.util.ArrayList<>();
+        for (int k = 0; k < 6; k++) {
+            double a = Math.toRadians(30 + 60 * k);
+            double sx = Math.sin(a), sz = -Math.cos(a);
+            for (int w = -2; w <= 2; w++) {
+                BlockPos col = center.offset((int) Math.round(sx * (r + 2) + Math.cos(a) * w), 0, (int) Math.round(sz * (r + 2) + Math.sin(a) * w));
+                for (int y = 0; y < 5; y++) level.setBlock(col.above(y), Math.abs(w) == 2 || y == 4 ? arch : air, 2);
+            }
+            gates.add(center.offset((int) Math.round(sx * (r - 1)), 0, (int) Math.round(sz * (r - 1))));
+        }
+        for (int k = 0; k < 8; k++) {
+            double a = Math.toRadians(22.5 + 45 * k);
+            BlockPos base = center.offset((int) Math.round(Math.sin(a) * (r - 6)), 0, (int) Math.round(-Math.cos(a) * (r - 6)));
+            level.setBlock(base, gilded, 2);
+            level.setBlock(base.above(), fire, 3);
+        }
+        BlockPos throne = center.offset(0, 0, -17);
+        for (int dx = -2; dx <= 2; dx++) for (int y = 0; y < 7; y++) level.setBlock(throne.offset(dx, y, -2), y == 6 && dx % 2 == 0 ? gold : gilded, 2);
+        for (int dz = -1; dz <= 0; dz++) {
+            level.setBlock(throne.offset(-2, 0, dz), gold, 2);
+            level.setBlock(throne.offset(2, 0, dz), gold, 2);
+        }
+        return spawnHollowEmperor(level, throne, center, gates);
+    }
+
+    private static com.crownfall.entity.emperor.HollowEmperorEntity spawnHollowEmperor(ServerLevel level, BlockPos spawn, BlockPos center,
+                                                                                       java.util.List<BlockPos> gates) {
+        var boss = ModEntities.HOLLOW_EMPEROR.get().create(level);
+        if (boss == null) return null;
+        Vec3 at = Vec3.atBottomCenterOf(spawn);
+        boss.moveTo(at.x, at.y, at.z, 0, 0); // seated, facing south down the hall
+        boss.setHome(spawn);
+        boss.setArenaPoints(center, gates);
+        boss.finalizeSpawn(level, level.getCurrentDifficultyAt(spawn), MobSpawnType.COMMAND, null, null);
         level.addFreshEntity(boss);
         return boss;
     }

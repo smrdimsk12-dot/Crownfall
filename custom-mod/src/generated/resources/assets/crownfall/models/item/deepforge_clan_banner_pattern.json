@@ -1,0 +1,6 @@
+{
+  "parent": "minecraft:item/generated",
+  "textures": {
+    "layer0": "crownfall:item/deepforge_clan_banner_pattern"
+  }
+}

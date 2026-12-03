@@ -1,0 +1,22 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "key": {
+    "C": {
+      "item": "crownfall:bronze_block"
+    },
+    "R": {
+      "item": "crownfall:basalt_bricks"
+    }
+  },
+  "pattern": [
+    "RRR",
+    "RCR",
+    "RRR"
+  ],
+  "result": {
+    "count": 2,
+    "item": "crownfall:emberforge_portal_frame"
+  },
+  "show_notification": true
+}

@@ -1,0 +1,10 @@
+{
+  "type": "forge:add_spawns",
+  "biomes": "#crownfall:necropolis_mob_spawn_biomes",
+  "spawners": {
+    "type": "crownfall:hollow_cultist",
+    "weight": 12,
+    "minCount": 1,
+    "maxCount": 3
+  }
+}

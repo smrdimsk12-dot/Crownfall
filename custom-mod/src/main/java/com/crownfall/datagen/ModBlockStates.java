@@ -53,10 +53,20 @@ public class ModBlockStates extends BlockStateProvider {
         simpleBlockItem(ModBlocks.SUNGLASS.get(), glass);
         paneBlockWithRenderType(ModBlocks.SUNGLASS_PANE.get(), modLoc("block/sunglass"), modLoc("block/sunglass_pane_top"), "translucent");
         itemModels().withExistingParent("sunglass_pane", mcLoc("item/generated")).texture("layer0", modLoc("block/sunglass"));
+        {
+            var board = com.crownfall.registry.EndgameItems.BOUNTY_BOARD.get();
+            ModelFile model = models().orientable("bounty_board", modLoc("block/bounty_board_side"), modLoc("block/bounty_board"), modLoc("block/bounty_board_top"));
+            horizontalBlock(board, model);
+            simpleBlockItem(board, model);
+        }
         verdant();
         emberforge();
         sunken();
         necropolis();
+        sky();
+        throne();
+        materials();
+        portals();
     }
 
     private void necropolis() {
@@ -160,6 +170,81 @@ public class ModBlockStates extends BlockStateProvider {
         itemModels().withExistingParent("bronze_door", mcLoc("item/generated")).texture("layer0", tex("bronze_door_top"));
         cube(EmberforgeBlocks.EMBER_ORE.get(), "ember_ore");
         cube(EmberforgeBlocks.FORGE_SLAG.get(), "forge_slag");
+    }
+
+    private void sky() {
+        for (var b : java.util.List.of(com.crownfall.registry.SkyBlocks.SKY_MARBLE, com.crownfall.registry.SkyBlocks.SKY_MARBLE_BRICKS,
+                com.crownfall.registry.SkyBlocks.CRACKED_SKY_MARBLE_BRICKS, com.crownfall.registry.SkyBlocks.CHISELED_SKY_MARBLE,
+                com.crownfall.registry.SkyBlocks.SKY_MARBLE_TILES, com.crownfall.registry.SkyBlocks.GILDED_SKY_BRICKS, com.crownfall.registry.SkyBlocks.STORM_GLASS,
+                com.crownfall.registry.SkyBlocks.CLOUDSTONE, com.crownfall.registry.SkyBlocks.CLOUDSTONE_BRICKS, com.crownfall.registry.SkyBlocks.SKYGLASS_ORE,
+                com.crownfall.registry.SkyBlocks.SKYGLASS_BLOCK)) {
+            cube(b.get(), b.getId().getPath());
+        }
+        axisBlock(com.crownfall.registry.SkyBlocks.SKY_MARBLE_PILLAR.get(), tex("sky_marble_pillar"), tex("sky_marble_pillar_top"));
+        simpleBlockItem(com.crownfall.registry.SkyBlocks.SKY_MARBLE_PILLAR.get(), models().getExistingFile(modLoc("block/sky_marble_pillar")));
+        ModelFile mossy = models().cubeBottomTop("mossy_cloudstone", tex("mossy_cloudstone"), tex("cloudstone"), tex("sky_moss"));
+        simpleBlock(com.crownfall.registry.SkyBlocks.MOSSY_CLOUDSTONE.get(), mossy);
+        simpleBlockItem(com.crownfall.registry.SkyBlocks.MOSSY_CLOUDSTONE.get(), mossy);
+        paneBlockWithRenderType(com.crownfall.registry.SkyBlocks.STORM_GLASS_PANE.get(), tex("storm_glass_pane"), tex("storm_glass_pane_top"), "cutout");
+        itemModels().withExistingParent("storm_glass_pane", mcLoc("item/generated")).texture("layer0", tex("storm_glass_pane"));
+        ModelFile moss = models().carpet("sky_moss", tex("sky_moss"));
+        simpleBlock(com.crownfall.registry.SkyBlocks.SKY_MOSS.get(), moss);
+        simpleBlockItem(com.crownfall.registry.SkyBlocks.SKY_MOSS.get(), moss);
+        cross(com.crownfall.registry.SkyBlocks.WINDFLOWER.get(), "windflower");
+    }
+
+    private void throne() {
+        for (var b : java.util.List.of(com.crownfall.registry.ThroneBlocks.THRONE_STONE, com.crownfall.registry.ThroneBlocks.THRONE_STONE_BRICKS,
+                com.crownfall.registry.ThroneBlocks.CRACKED_THRONE_STONE_BRICKS, com.crownfall.registry.ThroneBlocks.CHISELED_THRONE_STONE,
+                com.crownfall.registry.ThroneBlocks.ECLIPSE_THRONE_STONE, com.crownfall.registry.ThroneBlocks.HOLLOW_OBSIDIAN,
+                com.crownfall.registry.ThroneBlocks.POLISHED_HOLLOW_OBSIDIAN, com.crownfall.registry.ThroneBlocks.THRONE_GOLD_BLOCK,
+                com.crownfall.registry.ThroneBlocks.THRONE_GOLD_TRIM)) {
+            cube(b.get(), b.getId().getPath());
+        }
+        axisBlock(com.crownfall.registry.ThroneBlocks.THRONE_STONE_PILLAR.get(), tex("throne_stone_pillar"), tex("throne_stone_pillar_top"));
+        simpleBlockItem(com.crownfall.registry.ThroneBlocks.THRONE_STONE_PILLAR.get(), models().getExistingFile(modLoc("block/throne_stone_pillar")));
+        ModelFile brazier = models().cubeBottomTop("eclipse_brazier", tex("eclipse_brazier"), tex("eclipse_brazier"), tex("eclipse_brazier_top"));
+        simpleBlock(com.crownfall.registry.ThroneBlocks.ECLIPSE_BRAZIER.get(), brazier);
+        simpleBlockItem(com.crownfall.registry.ThroneBlocks.ECLIPSE_BRAZIER.get(), brazier);
+        ModelFile standing = models().withExistingParent("eclipse_lantern", mcLoc("block/template_lantern"))
+                .texture("lantern", tex("eclipse_lantern")).renderType("cutout");
+        ModelFile hanging = models().withExistingParent("eclipse_lantern_hanging", mcLoc("block/template_hanging_lantern"))
+                .texture("lantern", tex("eclipse_lantern")).renderType("cutout");
+        getVariantBuilder(com.crownfall.registry.ThroneBlocks.ECLIPSE_LANTERN.get()).forAllStatesExcept(s -> ConfiguredModel.builder()
+                .modelFile(s.getValue(net.minecraft.world.level.block.LanternBlock.HANGING) ? hanging : standing).build(),
+                net.minecraft.world.level.block.LanternBlock.WATERLOGGED);
+        itemModels().withExistingParent("eclipse_lantern", mcLoc("item/generated")).texture("layer0", tex("eclipse_lantern"));
+        ModelFile petals = models().carpet("ashen_petals", tex("ashen_petals")).renderType("cutout");
+        simpleBlock(com.crownfall.registry.ThroneBlocks.ASHEN_PETALS.get(), petals);
+        simpleBlockItem(com.crownfall.registry.ThroneBlocks.ASHEN_PETALS.get(), petals);
+        cross(com.crownfall.registry.ThroneBlocks.OATH_THORN.get(), "oath_thorn");
+    }
+
+    private void materials() {
+        for (var b : com.crownfall.registry.MaterialBlocks.dropSelf()) cube(b.get(), b.getId().getPath());
+        cube(com.crownfall.registry.MaterialBlocks.SEA_GLASS_ORE.get(), "sea_glass_ore");
+        cube(com.crownfall.registry.MaterialBlocks.ABYSSAL_IRON_ORE.get(), "abyssal_iron_ore");
+    }
+
+    private void portals() {
+        for (var t : com.crownfall.registry.PortalBlocks.all()) {
+            String frame = name(t.frame.get());
+            if (t == com.crownfall.registry.PortalBlocks.THRONE_GATE) {
+                cube((net.minecraft.world.level.block.Block) t.frame.get(), "eclipse_throne_stone");
+            } else {
+                ModelFile m = models().cubeColumn(frame, tex(frame), tex(frame + "_top"));
+                simpleBlock((net.minecraft.world.level.block.Block) t.frame.get(), m);
+                simpleBlockItem((net.minecraft.world.level.block.Block) t.frame.get(), m);
+            }
+            net.minecraft.world.level.block.Block portal = (net.minecraft.world.level.block.Block) t.portal.get();
+            String pn = name(portal);
+            ModelFile ns = models().withExistingParent(pn + "_ns", mcLoc("block/nether_portal_ns"))
+                    .texture("portal", tex(pn)).texture("particle", tex(pn)).renderType("translucent");
+            ModelFile ew = models().withExistingParent(pn + "_ew", mcLoc("block/nether_portal_ew"))
+                    .texture("portal", tex(pn)).texture("particle", tex(pn)).renderType("translucent");
+            getVariantBuilder(portal).forAllStates(s -> ConfiguredModel.builder()
+                    .modelFile(s.getValue(com.crownfall.portal.DimensionPortalBlock.AXIS) == net.minecraft.core.Direction.Axis.X ? ns : ew).build());
+        }
     }
 
     private net.minecraft.resources.ResourceLocation tex(String name) { return modLoc("block/" + name); }

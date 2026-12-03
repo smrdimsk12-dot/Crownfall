@@ -14,6 +14,8 @@ public class ModLang extends LanguageProvider {
     @Override
     protected void addTranslations() {
         add("itemGroup.crownfall", "Crownfall");
+        dimensions();
+        EndgameData.lang(this);
 
         add(ModItems.SQUIRES_STEEL_HELMET.get(), "Squire's Steel Helmet");
         add(ModItems.SQUIRES_STEEL_CHESTPLATE.get(), "Squire's Steel Chestplate");
@@ -191,6 +193,60 @@ public class ModLang extends LanguageProvider {
         add(ModItems.KINGS_GRAVE_COIN.get(), "King's Grave Coin");
         add(ModItems.HOUND_TAG.get(), "Hound Tag");
         add(ModItems.CRYPT_LANTERN_CHARM.get(), "Crypt Lantern Charm");
+        // ---- batch 6: the Shattered Sky ----
+        add(ModItems.HARPY_BELL.get(), "Harpy Bell");
+        add(ModItems.STORM_GLASS_RING.get(), "Storm-Glass Ring");
+        add(ModItems.WHALE_SONG_SHELL.get(), "Whale-Song Shell");
+        add(ModItems.WINDRUNNER_SASH.get(), "Windrunner Sash");
+        add("item.crownfall.harpy_bell.desc", "A little brass bell a harpy stole and someone stole back. You jump a little higher, and it rings when you land.");
+        add("item.crownfall.storm_glass_ring.desc", "Storm glass on a Sunforged band, a frozen crack of lightning inside. Now and then a hit calls the lightning down.");
+        add("item.crownfall.whale_song_shell.desc", "A gift from a sky whale. When a long fall begins, you drift for 3 seconds.");
+        add("item.crownfall.windrunner_sash.desc", "Pale blue and white, the sky-folk's runners wore these. +10 % speed while sprinting.");
+        add(ModItems.SHARD_OF_SKY.get(), "Shard of Sky");
+        add("item.crownfall.shard_of_sky.desc", "The fifth shard of the broken Crown. Light as a breath, and it hums before a storm.");
+        add(ModItems.KEEPSAKE_SQUIRES_RIBBON.get(), "Squire's Ribbon");
+        add("item.crownfall.keepsake_squires_ribbon.desc", "The Storm Paladin's Keepsake. A faded blue ribbon, one tail frayed: the twin of the one on Aldric's sword.");
+        add("item.crownfall.keepsake_squires_ribbon.title", "The Storm Paladin's Keepsake");
+        // Draft memory lines for the story team (storm-paladin.md, story-items.md).
+        add("item.crownfall.keepsake_squires_ribbon.memory.1", "The morning Aldric took her as his squire, he tied this round her arm. \"So the others know you're mine to teach.\"");
+        add("item.crownfall.keepsake_squires_ribbon.memory.2", "She was the fastest squire in the yard. She only ever looked back to see if he was watching.");
+        add("item.crownfall.keepsake_squires_ribbon.memory.3", "When Aldric walked away from the king, he did not ask her to come. She never forgave him for that.");
+        add("item.crownfall.keepsake_squires_ribbon.memory.4", "Twenty years as the storm, and she never once untied it.");
+        add(ModItems.SKY_HARPY_SPAWN_EGG.get(), "Sky Harpy Spawn Egg");
+        add(com.crownfall.registry.ModEntities.SKY_HARPY.get(), "Sky Harpy");
+        add(ModItems.STORM_ELEMENTAL_SPAWN_EGG.get(), "Storm Elemental Spawn Egg");
+        add(com.crownfall.registry.ModEntities.STORM_ELEMENTAL.get(), "Storm Elemental");
+        add(ModItems.SKY_WHALE_SPAWN_EGG.get(), "Sky Whale Spawn Egg");
+        add(com.crownfall.registry.ModEntities.SKY_WHALE.get(), "Sky Whale");
+        add(ModItems.STORM_PALADIN_SPAWN_EGG.get(), "Storm Paladin Spawn Egg");
+        add(com.crownfall.registry.ModEntities.STORM_PALADIN.get(), "The Storm Paladin");
+        add("boss.crownfall.storm_paladin.subtitle", "Dame Seraphine Vale, Pentarch of Sky");
+        add("boss.crownfall.storm_paladin.hint", "She never stands still. Neither can you.");
+        add("boss.crownfall.storm_paladin.break", "\"You want to fight the storm? Then stand in it!\"");
+        add("boss.crownfall.storm_paladin.last_words", "\"I wanted you to be proud of me. That's all it ever was.\"");
+        add("advancements.crownfall.storm_paladin.title", "Proud of You");
+        add("advancements.crownfall.storm_paladin.description", "Calm the Storm Paladin atop the Storm Citadel and recover the Shard of Sky");
+        add("subtitles.crownfall.entity.sky_harpy.screech", "Harpy screeches");
+        add("subtitles.crownfall.entity.sky_harpy.cackle", "Harpy cackles");
+        add("subtitles.crownfall.entity.sky_harpy.flap", "Wings flap");
+        add("subtitles.crownfall.entity.sky_harpy.whoosh", "Harpy dives");
+        add("subtitles.crownfall.entity.sky_harpy.jingle", "Little bell jingles");
+        add("subtitles.crownfall.entity.sky_whale.song", "Sky whale sings");
+        add("subtitles.crownfall.entity.sky_whale.breath", "Sky whale breathes");
+        add("subtitles.crownfall.entity.sky_whale.swoosh", "Sky whale swims");
+        add("subtitles.crownfall.entity.storm_elemental.rumble", "Storm cloud rumbles");
+        add("subtitles.crownfall.entity.storm_elemental.gust", "Gust of wind");
+        add("subtitles.crownfall.entity.storm_elemental.zap", "Lightning zaps");
+        add("subtitles.crownfall.entity.storm_elemental.thud", "Rock fist slams");
+        add("subtitles.crownfall.entity.storm_elemental.rain", "Storm cloud rains out");
+        add("subtitles.crownfall.entity.storm_paladin.step", "Quick armored steps");
+        add("subtitles.crownfall.entity.storm_paladin.swing", "Glaive swings");
+        add("subtitles.crownfall.entity.storm_paladin.thunder", "Thunder");
+        add("subtitles.crownfall.entity.storm_paladin.crack", "Lightning cracks");
+        add("subtitles.crownfall.entity.storm_paladin.wind", "Wind howls");
+        add("subtitles.crownfall.entity.storm_paladin.laugh", "Storm Paladin laughs bitterly");
+        add("subtitles.crownfall.entity.storm_paladin.last_words", "The storm clears");
+        endgame();
         add(com.crownfall.registry.NecropolisBlocks.BONE_BRICK.get(), "Bone-Brick");
         add(com.crownfall.registry.NecropolisBlocks.BONE_BRICK_STAIRS.get(), "Bone-Brick Stairs");
         add(com.crownfall.registry.NecropolisBlocks.BONE_BRICK_SLAB.get(), "Bone-Brick Slab");
@@ -491,6 +547,58 @@ public class ModLang extends LanguageProvider {
         add("subtitles.crownfall.entity.grey_stag.stomp", "Grey Stag stomps");
         add("subtitles.crownfall.entity.grey_stag.fade", "Grey Stag fades");
         add("subtitles.crownfall.entity.grey_stag.chime", "Grey Stag chimes");
+
+        // NPCs, the pilgrim merchant and the cliff goat. Every dialogue line is a DRAFT (docs/decisions.md) except where the spec gives one.
+        add("dialogue.crownfall.speaker", "<%1$s> %2$s");
+        add("dialogue.crownfall.ser_aldric.follow", "Lead on. I'll keep up.");
+        add("dialogue.crownfall.ser_aldric.wait", "I'll wait here. Shout if you need me.");
+        add("dialogue.crownfall.ser_aldric.1", "Easy, lad. You hold that rusty blade like a fishing rod. Here. Thumb along the grip, like so.");
+        add("dialogue.crownfall.ser_aldric.2", "Earn your spurs and I'll show you where the shards went. That's a promise, and I'm too old to break one.");
+        add("dialogue.crownfall.ser_aldric.3", "Twenty years of walking, and the road still finds new ways to surprise me. Mostly puddles.");
+        add("dialogue.crownfall.ser_aldric.4", "Don't stare at the scratches on my chest. A man's allowed one thing he can't forgive himself for. Well. One or two.");
+        add("dialogue.crownfall.ser_aldric.5", "Hollin kept my other spur. Stubborn man. He'd laugh to see me limp about on one boot.");
+        add("dialogue.crownfall.ser_aldric.6", "Keep your shield up and your temper down. That's all the fighting advice an old knight has.");
+        add("dialogue.crownfall.ser_aldric.7", "The ribbon? It was someone's, a long time ago. Ask me again by a fire.");
+        add("dialogue.crownfall.ser_aldric.8", "Whatever waits at the end of this road, you won't walk it alone. Not while this old back holds.");
+        add("dialogue.crownfall.elowen.1", "Hello! Are you the one who found Papa?");
+        add("dialogue.crownfall.elowen.2", "Look, I kept my bird. It's the one thing I'd never let go of.");
+        add("dialogue.crownfall.elowen.3", "I climbed the tallest tree once. Maelis said I'd fall. I didn't. Well. Not far.");
+        add("dialogue.crownfall.elowen.4", "It was dark and warm for a long time. Then somebody started to sing.");
+        add("dialogue.crownfall.elowen.5", "Thank you for the light. I think it's time to go home.");
+        add("dialogue.crownfall.caedmon.1", "Elowen. Is it really you?");
+        add("dialogue.crownfall.caedmon.2", "I remember now. My name. It was never 'Emperor'.");
+        add("dialogue.crownfall.caedmon.3", "I swore an oath no one should swear, and I would swear it again. That is my shame.");
+        add("dialogue.crownfall.caedmon.4", "Thank you, stranger. You gave me back the one thing I asked the Crown to take.");
+        add("dialogue.crownfall.caedmon.5", "Come, little one. Take my hand. It is a long road, and we have so much to catch up on.");
+        add("dialogue.crownfall.pilgrim.1", "The Sun keep you, traveller. The road is long, but the shrines are kind.");
+        add("dialogue.crownfall.pilgrim.2", "They say the Crown of Dawn was never meant to be worn. Only held, like a candle.");
+        add("dialogue.crownfall.pilgrim.3", "I walk from shrine to shrine. Some say they're empty. I say they're listening.");
+        add("dialogue.crownfall.pilgrim.4", "If you meet a grey knight on the road, be kind to him. He carries more than his pack.");
+        add("dialogue.crownfall.pilgrim.5", "Bless you, and mind the bandits. Prayer is good, but it doesn't stop arrows.");
+        add(ModEntities.SER_ALDRIC.get(), "Ser Aldric");
+        add(ModEntities.PILGRIM_MERCHANT.get(), "Travelling Merchant");
+        add("entity.crownfall.pilgrim", "Wandering Pilgrim");
+        add(ModEntities.CLIFF_GOAT.get(), "Cliff Goat");
+        add(com.crownfall.registry.NpcItems.SER_ALDRIC_SPAWN_EGG.get(), "Ser Aldric Spawn Egg");
+        add(com.crownfall.registry.NpcItems.PILGRIM_MERCHANT_SPAWN_EGG.get(), "Travelling Merchant Spawn Egg");
+        add(com.crownfall.registry.NpcItems.CLIFF_GOAT_SPAWN_EGG.get(), "Cliff Goat Spawn Egg");
+        add(com.crownfall.registry.NpcItems.CLIFF_GOAT_FLEECE.get(), "Cliff Goat Fleece");
+        add("item.crownfall.cliff_goat_fleece.desc", "Long, thick and warm. Spun into cold-weather clothes.");
+        add("advancements.crownfall.npc.met_aldric.title", "A Grey Knight");
+        add("advancements.crownfall.npc.met_aldric.description", "Speak to Ser Aldric, who found you in the ashes");
+        add("subtitles.crownfall.entity.ser_aldric.hm", "Ser Aldric hums");
+        add("subtitles.crownfall.entity.ser_aldric.laugh", "Ser Aldric laughs");
+        add("subtitles.crownfall.entity.ser_aldric.sigh", "Ser Aldric sighs");
+        add("subtitles.crownfall.entity.ser_aldric.swing", "Ser Aldric swings");
+        add("subtitles.crownfall.entity.ser_aldric.grunt", "Ser Aldric grunts");
+        add("subtitles.crownfall.entity.traveller.greet", "Traveller greets");
+        add("subtitles.crownfall.entity.traveller.hum", "Traveller hums");
+        add("subtitles.crownfall.entity.traveller.jingle", "Pots and coins jingle");
+        add("subtitles.crownfall.entity.traveller.gasp", "Traveller gasps");
+        add("subtitles.crownfall.entity.cliff_goat.bleat", "Cliff goat bleats");
+        add("subtitles.crownfall.entity.cliff_goat.leap", "Cliff goat leaps");
+        add("subtitles.crownfall.entity.cliff_goat.ram", "Cliff goat rams");
+        add("subtitles.crownfall.entity.cliff_goat.hoof", "Hooves clack");
         add("subtitles.crownfall.entity.river_otter.chirp", "Otter chirps");
         add("subtitles.crownfall.entity.river_otter.squeak", "Otter squeaks");
         add("subtitles.crownfall.entity.thornmother.creak", "Thornmother creaks");
@@ -589,5 +697,101 @@ public class ModLang extends LanguageProvider {
         add("subtitles.crownfall.entity.fallen_paladin.armor_step", "Plate armor clanks");
         add("subtitles.crownfall.entity.fallen_paladin.curse_flare", "The curse flares");
         add("subtitles.crownfall.entity.fallen_paladin.visor", "Visor lifts");
+    }
+
+    private void dimensions() {
+        for (var b : com.crownfall.registry.SkyBlocks.dropSelf()) add(b.get(), title(b.getId().getPath()));
+        for (var b : java.util.List.of(com.crownfall.registry.SkyBlocks.STORM_GLASS, com.crownfall.registry.SkyBlocks.STORM_GLASS_PANE,
+                com.crownfall.registry.SkyBlocks.SKYGLASS_ORE)) add(b.get(), title(b.getId().getPath()));
+        for (var b : com.crownfall.registry.ThroneBlocks.dropSelf()) add(b.get(), title(b.getId().getPath()));
+        for (var b : com.crownfall.registry.MaterialBlocks.dropSelf()) add(b.get(), title(b.getId().getPath()));
+        add(com.crownfall.registry.MaterialBlocks.SEA_GLASS_ORE.get(), "Sea-Glass Ore");
+        add(com.crownfall.registry.MaterialBlocks.ABYSSAL_IRON_ORE.get(), "Abyssal Iron Ore");
+        for (var t : com.crownfall.registry.PortalBlocks.all()) {
+            add(t.frame.get(), title(net.minecraftforge.registries.ForgeRegistries.BLOCKS.getKey(t.frame.get()).getPath()));
+            add(t.portal.get(), title(net.minecraftforge.registries.ForgeRegistries.BLOCKS.getKey(t.portal.get()).getPath()));
+        }
+        for (var i : com.crownfall.registry.MaterialItems.flat()) add(i.get(), title(i.getId().getPath()));
+        add("message.crownfall.portal.mark", "The frame is marked for: %s");
+        add("message.crownfall.portal.incomplete", "The gate stays dark. It wants the Heart of the End and all five Shards about you.");
+        add("message.crownfall.portal.no_opening", "The frame is not closed. It needs an empty opening at least 2 wide and 3 tall.");
+        add("message.crownfall.portal.missing", "The way beyond is not there.");
+    }
+
+    private static String title(String id) {
+        StringBuilder sb = new StringBuilder();
+        for (String w : id.split("_")) {
+            if (sb.length() > 0) sb.append(' ');
+            sb.append(Character.toUpperCase(w.charAt(0))).append(w.substring(1));
+        }
+        return sb.toString();
+    }
+
+    /** T7 and T8: the Hollow Host, the Void Sovereign, the Hollow Emperor and the ending. Lines marked draft in decisions.md. */
+    private void endgame() {
+        add(ModItems.HOLLOW_SOLDIER_SPAWN_EGG.get(), "Hollow Soldier Spawn Egg");
+        add(com.crownfall.registry.ModEntities.HOLLOW_SOLDIER.get(), "Hollow Soldier");
+        add(ModItems.VOID_SOVEREIGN_SPAWN_EGG.get(), "Void Sovereign Spawn Egg");
+        add(com.crownfall.registry.ModEntities.VOID_SOVEREIGN.get(), "The Void Sovereign");
+        add(ModItems.HOLLOW_EMPEROR_SPAWN_EGG.get(), "Hollow Emperor Spawn Egg");
+        add(com.crownfall.registry.ModEntities.HOLLOW_EMPEROR.get(), "The Hollow Emperor");
+        add(com.crownfall.registry.ModEntities.CAEDMON.get(), "Caedmon");
+        add(com.crownfall.registry.ModEntities.ELOWEN.get(), "Elowen");
+        add(ModItems.HEART_OF_THE_END.get(), "Heart of the End");
+        add("item.crownfall.heart_of_the_end.desc", "The Crown's centre stone, violet as the void and warm to hold. The last piece.");
+        add(ModItems.CROWN_OF_DAWN.get(), "Crown of Dawn");
+        add("item.crownfall.crown_of_dawn.desc", "The whole Crown, five shards and the Heart in one band. Wear it, or set it on the head of your own kingdom.");
+        add("item.crownfall.crown_of_dawn.title", "The Crown of Dawn");
+        add("item.crownfall.crown_of_dawn.memory.1", "A girl's laugh, once, very far away. Then quiet.");
+        add("item.crownfall.crown_of_dawn.memory.2", "King Caedmon the Kind wore it for thirty years and never once swore a false oath. Then he swore the only one that mattered.");
+        add("item.crownfall.crown_of_dawn.memory.3", "It is not silent any more. It hums, like the realm is breathing again.");
+        add("item.crownfall.crown_of_dawn.memory.4", "Whoever wears it next: swear honestly.");
+        add("boss.crownfall.void_sovereign.subtitle", "Lord Ostrin, Herald of the Hollow Emperor");
+        add("boss.crownfall.void_sovereign.hint", "Every page of his scroll is a lesson you have already learned.");
+        add("boss.crownfall.void_sovereign.echo.host", "\"Hear ye! The Host of the Crown answers the Emperor's call!\"");
+        add("boss.crownfall.void_sovereign.echo.fire", "\"Hear ye! The ground shall burn where the unworthy stand!\"");
+        add("boss.crownfall.void_sovereign.echo.darkness", "\"Hear ye! Let every lamp in the realm go dark!\"");
+        add("boss.crownfall.void_sovereign.echo.platforms", "\"Hear ye! The floor belongs to the Emperor. Stand only where he allows!\"");
+        add("boss.crownfall.void_sovereign.page", "\"The proclamation... continues.\"");
+        add("boss.crownfall.void_sovereign.last_words", "\"Hear ye. The king is... the king is gone. Go home.\"");
+        add("advancements.crownfall.void_sovereign.title", "Hear Ye");
+        add("advancements.crownfall.void_sovereign.description", "Silence the Void Sovereign at Herald's Landing and take the Heart of the End");
+        add("boss.crownfall.hollow_emperor.subtitle", "Caedmon the Kind, who was King");
+        add("boss.crownfall.hollow_emperor.hint", "Everything you have learned. All of it, now.");
+        add("boss.crownfall.hollow_emperor.rise", "\"You carry my Crown. You will not take her from me.\"");
+        add("boss.crownfall.hollow_emperor.hollowing", "\"Take anything. Take everything...\"");
+        add("boss.crownfall.hollow_emperor.hollow_hint", "The armor guards the empty heart. Strike it when the pieces fly.");
+        add("boss.crownfall.hollow_emperor.remembering", "\"This bracelet... who... who made this?\"");
+        add("boss.crownfall.hollow_emperor.whisper", "A girl's voice, very far away: \"Papa?\"");
+        add("boss.crownfall.hollow_emperor.last_words", "\"Elowen... you're here. I remember now. I remember your name.\"");
+        add("boss.crownfall.hollow_emperor.ending.title", "The Crown of Dawn");
+        add("boss.crownfall.hollow_emperor.ending.subtitle", "is whole again");
+        add("boss.crownfall.hollow_emperor.ending.1", "Caedmon remembered his name. He held his daughter one last time, and then they were both gone.");
+        add("boss.crownfall.hollow_emperor.ending.2", "Over the Throne Realm the eclipse breaks, and for the first time in twenty years the sun is only the sun.");
+        add("boss.crownfall.hollow_emperor.ending.3", "The Crown is yours. Wear it, or set it on the head of your own kingdom. The realm will remember who brought the dawn back.");
+        add("boss.crownfall.hollow_emperor.credits.title", "Crownfall");
+        add("boss.crownfall.hollow_emperor.credits.subtitle", "Thank you for playing");
+        add("advancements.crownfall.story.hollow_emperor.title", "The Crown of Dawn");
+        add("advancements.crownfall.story.hollow_emperor.description", "Free Elowen, give Caedmon back his name, and restore the Crown of Dawn");
+        add("subtitles.crownfall.entity.hollow_soldier.step", "Hollow soldiers march");
+        add("subtitles.crownfall.entity.hollow_soldier.clank", "Empty armor clanks");
+        add("subtitles.crownfall.entity.hollow_soldier.hum", "Cold hum");
+        add("subtitles.crownfall.entity.hollow_soldier.fade", "Hollow light goes out");
+        add("subtitles.crownfall.entity.void_sovereign.proclaim", "The herald proclaims");
+        add("subtitles.crownfall.entity.void_sovereign.bell", "Hand bell rings");
+        add("subtitles.crownfall.entity.void_sovereign.whoosh", "Tablet flies");
+        add("subtitles.crownfall.entity.void_sovereign.page", "Scroll unrolls");
+        add("subtitles.crownfall.entity.void_sovereign.last_words", "The void clears");
+        add("subtitles.crownfall.entity.hollow_emperor.step", "Heavy royal steps");
+        add("subtitles.crownfall.entity.hollow_emperor.armor", "Royal armor grinds");
+        add("subtitles.crownfall.entity.hollow_emperor.swing", "Greatsword swings");
+        add("subtitles.crownfall.entity.hollow_emperor.host", "The Hollow Host answers");
+        add("subtitles.crownfall.entity.hollow_emperor.hum", "A deep choir note");
+        add("subtitles.crownfall.entity.hollow_emperor.break", "Armor breaks apart");
+        add("subtitles.crownfall.entity.hollow_emperor.beam", "Eclipse beam roars");
+        add("subtitles.crownfall.entity.hollow_emperor.heartbeat", "A heartbeat");
+        add("subtitles.crownfall.entity.hollow_emperor.last_words", "The Emperor remembers");
+        add("subtitles.crownfall.entity.elowen.laugh", "A girl laughs");
+        add("subtitles.crownfall.entity.elowen.chime", "Soft chime");
     }
 }

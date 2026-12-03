@@ -42,10 +42,12 @@ public class ModRecipes extends RecipeProvider {
                 .define('S', Items.STICK).define('T', Items.STRING).define('I', Items.IRON_INGOT)
                 .unlockedBy("has_iron", has(Items.IRON_INGOT)).save(out);
 
+        EndgameData.recipes(out);
         verdant(out);
         emberforge(out);
         sunken(out);
         necropolis(out);
+        dimensions(out);
         wildwood(out, ModItems.WILDWOOD_HELMET.get(), ModItems.KNIGHTSTEEL_HELMET.get(), 2, 2);
         wildwood(out, ModItems.WILDWOOD_CHESTPLATE.get(), ModItems.KNIGHTSTEEL_CHESTPLATE.get(), 3, 3);
         wildwood(out, ModItems.WILDWOOD_LEGGINGS.get(), ModItems.KNIGHTSTEEL_LEGGINGS.get(), 3, 2);
@@ -167,6 +169,46 @@ public class ModRecipes extends RecipeProvider {
      * The Emberforge: raw ember ore only gives up its metal in a blast furnace; Emberforged gear is the
      * Wildwood or Knightsteel piece re-forged with Emberforged ingots (Phase 4 gates it behind the Shard of Wood).
      */
+    private void dimensions(Consumer<FinishedRecipe> out) {
+        storage(out, com.crownfall.registry.MaterialBlocks.SQUIRES_STEEL_INGOT_BLOCK.get(), com.crownfall.registry.MaterialItems.SQUIRES_STEEL_INGOT.get());
+        storage(out, com.crownfall.registry.MaterialBlocks.KNIGHTSTEEL_INGOT_BLOCK.get(), com.crownfall.registry.MaterialItems.KNIGHTSTEEL_INGOT.get());
+        storage(out, com.crownfall.registry.MaterialBlocks.TWILIGHT_SILVER_INGOT_BLOCK.get(), com.crownfall.registry.MaterialItems.TWILIGHT_SILVER_INGOT.get());
+        storage(out, com.crownfall.registry.MaterialBlocks.EMBERFORGED_INGOT_BLOCK.get(), ModItems.EMBERFORGED_INGOT.get());
+        storage(out, com.crownfall.registry.MaterialBlocks.SUNFORGED_INGOT_BLOCK.get(), ModItems.SUNFORGED_INGOT.get());
+        storage(out, com.crownfall.registry.MaterialBlocks.ABYSSAL_INGOT_BLOCK.get(), ModItems.ABYSSAL_INGOT.get());
+        storage(out, com.crownfall.registry.MaterialBlocks.CROWNSTEEL_INGOT_BLOCK.get(), com.crownfall.registry.MaterialItems.CROWNSTEEL_INGOT.get());
+        storage(out, com.crownfall.registry.MaterialBlocks.ETERNIUM_INGOT_BLOCK.get(), com.crownfall.registry.MaterialItems.ETERNIUM_INGOT.get());
+        storage(out, com.crownfall.registry.MaterialBlocks.RAW_EMBER_ORE_BLOCK.get(), ModItems.RAW_EMBER_ORE.get());
+        storage(out, com.crownfall.registry.MaterialBlocks.RAW_ABYSSAL_IRON_BLOCK.get(), com.crownfall.registry.MaterialItems.RAW_ABYSSAL_IRON.get());
+        storage(out, com.crownfall.registry.SkyBlocks.SKYGLASS_BLOCK.get(), ModItems.SKYGLASS_SHARD.get());
+        // Abyssal iron: ore or raw lumps smelt straight into the T6 bar (the echo-shard recipe stays as the ore-less route).
+        net.minecraft.data.recipes.SimpleCookingRecipeBuilder.blasting(net.minecraft.world.item.crafting.Ingredient.of(com.crownfall.registry.MaterialItems.RAW_ABYSSAL_IRON.get()),
+                RecipeCategory.MISC, ModItems.ABYSSAL_INGOT.get(), 1.0f, 200).unlockedBy("has_raw_abyssal_iron", has(com.crownfall.registry.MaterialItems.RAW_ABYSSAL_IRON.get()))
+                .save(out, "abyssal_ingot_from_blasting_raw_abyssal_iron");
+        net.minecraft.data.recipes.SimpleCookingRecipeBuilder.blasting(net.minecraft.world.item.crafting.Ingredient.of(com.crownfall.registry.MaterialBlocks.ABYSSAL_IRON_ORE.get()),
+                RecipeCategory.MISC, ModItems.ABYSSAL_INGOT.get(), 1.0f, 200).unlockedBy("has_abyssal_iron_ore", has(com.crownfall.registry.MaterialBlocks.ABYSSAL_IRON_ORE.get()))
+                .save(out, "abyssal_ingot_from_blasting_abyssal_iron_ore");
+        // Portal frames: eight blocks of the realm's stone round a token of it.
+        frame(out, com.crownfall.registry.PortalBlocks.VERDANT.frame.get(), com.crownfall.registry.VerdantBlocks.ANCIENTWOOD_LOG.get(), com.crownfall.registry.VerdantBlocks.GLOWCAP_MOSS.get());
+        frame(out, com.crownfall.registry.PortalBlocks.EMBERFORGE.frame.get(), EmberforgeBlocks.BASALT_BRICKS.get(), EmberforgeBlocks.BRONZE_BLOCK.get());
+        frame(out, com.crownfall.registry.PortalBlocks.SUNKEN.frame.get(), com.crownfall.registry.SunkenBlocks.CORAL_STONE_BRICKS.get(), com.crownfall.registry.SunkenBlocks.SEA_GLASS.get());
+        frame(out, com.crownfall.registry.PortalBlocks.NECROPOLIS.frame.get(), com.crownfall.registry.NecropolisBlocks.BONE_BRICK.get(), com.crownfall.registry.NecropolisBlocks.TOMB_SLATE.get());
+        frame(out, com.crownfall.registry.PortalBlocks.SHATTERED_SKY.frame.get(), com.crownfall.registry.SkyBlocks.SKY_MARBLE_BRICKS.get(), com.crownfall.registry.SkyBlocks.GILDED_SKY_BRICKS.get());
+        frame(out, com.crownfall.registry.PortalBlocks.THRONE_GATE.frame.get(), com.crownfall.registry.ThroneBlocks.THRONE_STONE_BRICKS.get(), com.crownfall.registry.ThroneBlocks.THRONE_GOLD_BLOCK.get());
+    }
+
+    private static void frame(Consumer<FinishedRecipe> out, ItemLike result, ItemLike ring, ItemLike centre) {
+        ShapedRecipeBuilder.shaped(RecipeCategory.DECORATIONS, result, 2).pattern("RRR").pattern("RCR").pattern("RRR")
+                .define('R', ring).define('C', centre).unlockedBy("has_ring", has(ring)).save(out);
+    }
+
+    private static void storage(Consumer<FinishedRecipe> out, ItemLike block, ItemLike item) {
+        String name = net.minecraftforge.registries.ForgeRegistries.ITEMS.getKey(block.asItem()).getPath();
+        ShapedRecipeBuilder.shaped(RecipeCategory.BUILDING_BLOCKS, block).pattern("III").pattern("III").pattern("III").define('I', item)
+                .unlockedBy("has_item", has(item)).save(out);
+        ShapelessRecipeBuilder.shapeless(RecipeCategory.MISC, item, 9).requires(block).unlockedBy("has_block", has(block)).save(out, name + "_to_items");
+    }
+
     private void emberforge(Consumer<FinishedRecipe> out) {
         Item ingot = ModItems.EMBERFORGED_INGOT.get();
         net.minecraft.data.recipes.SimpleCookingRecipeBuilder.blasting(net.minecraft.world.item.crafting.Ingredient.of(ModItems.RAW_EMBER_ORE.get()),

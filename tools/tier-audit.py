@@ -68,6 +68,7 @@ EXACT_TIER = {
     "minecraft:totem_of_undying": 2,
     # Crownfall key items: a gate item is the tier it unlocks minus one
     "crownfall:squires_spurs": 1, "crownfall:knights_seal": 2,
+    "crownfall:heart_of_the_end": 7, "crownfall:crown_of_dawn": 8,
 }
 # 3. Keywords in the item path (any mod). First match wins, so list specific first.
 KEYWORD_TIER = [
@@ -110,6 +111,12 @@ BOSS_ITEM_TIER = [
     ("crownfall", r"sunforged|tidebreaker|lightbringer|^whisper$|skyglass|dawnstone_ring|paladins_vow|sunlit_censer|halcyon_signet|admirals_compass|pearl_of_breath|rope_knot_belt", 5),
     # Hollow Necropolis / Hollow King gear, trinkets and materials (custom mod 0.3.0-alpha.10+).
     ("crownfall", r"abyssal|kings_grave_coin|hound_tag|crypt_lantern_charm", 6),
+    ("crownfall", r"harpy_bell|storm_glass_ring|whale_song_shell|windrunner_sash", 6),
+    # T7 Crownsteel and T8 Eternium gear, trinkets and the endgame items (custom mod: batch "gear").
+    ("crownfall", r"crownsteel|crownbearers_signet|shard_rosary|heralds_seal|agnes_thimble|crown_of_dawn|heart_of_the_end", 7),
+    ("crownfall", r"eternium|ascension_core|throne_gate|eclipse_pendant|elowens_ribbon|colossus_heartstone", 8),
+    # Class weapons and tabards are handed out by the class quest at T2 (races-and-classes.md).
+    ("crownfall", r"dawn_maul|wayfinder_bow|bloodless_axe|quiet_knife|arcane_edge|lantern_mace|bulwark_hammer|pennant_lance|runed_saber|^tabard_", 2),
 ]
 # 5. Removed outright (Item Obliterator): creative/debug items, and dragon
 #    content the team rule forbids (known-issues KI-10) that isn't from the

@@ -1,8 +1,12 @@
-// 1.20.1	2026-12-03T05:38:06.738783144	Advancements
+// 1.20.1	2026-12-03T18:31:26.474991065	Advancements
 fe332760f52bdaf019b25cfd29fc31c4a50c7f47 data/crownfall/advancements/bandit_lord.json
 22420d28559737b31f26fee542885412c5f8c0f2 data/crownfall/advancements/drowned_king.json
 c7310bed9ba5e251421f0a6b9fb30ff03f78dd00 data/crownfall/advancements/fallen_paladin.json
 47b13b0afd1bfbc2ade704564dbca6156a25fa2f data/crownfall/advancements/forgefather.json
 1f725f33d59cd11d43db2a679400bba5f17227a1 data/crownfall/advancements/hollow_king.json
+1e8315e5ab1084c8740b600d203fa3a9d8f51c05 data/crownfall/advancements/npc/met_aldric.json
 6997075ece85ff76f2038100b8e15673fc794f86 data/crownfall/advancements/root.json
+8bcb7316df2f1a2ee0f62510c0093fec798b2fa5 data/crownfall/advancements/storm_paladin.json
+ee66732c48de9571fe759e6f9fc68bd4de55027e data/crownfall/advancements/story/hollow_emperor.json
 8cf92349060755d8250d093ca3fcec1b2fc2e4ed data/crownfall/advancements/thornmother.json
+d21c2f3eb6b9c62d1078130f1e6eacfb03839437 data/crownfall/advancements/void_sovereign.json
