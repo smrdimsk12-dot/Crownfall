@@ -19,7 +19,7 @@ t = []
 for k, n, T, a, b, c in CUSTOM:
     t.append(Q(k, n, [a, "Defeat " + n + "."], kill("crownfall:" + k), [crate("boss_t%d" % T), xpr(120 * T + 100)], after=[], icon="crownfall:%s_spawn_egg" % k))
 for k, n, T, a, b, c in CUSTOM:
-    t.append(Q(k + "_asc", n + " (Ascended)", [b, "Return when you are stronger. The Ascension variant scales endlessly."], kill("crownfall:ascended_" + k), [crate("boss_t%d" % min(8, T + 1)), coins("crown", 1), xpr(200 * T)], after=[k], icon="crownfall:%s_spawn_egg" % k, optional=True))
+    t.append(Q(k + "_asc", n + " (Ascended)", [b, "Return when you are stronger and defeat " + n + " again. (The Ascended variant is a world flag, not a separate mob.)"], kill("crownfall:" + k), [crate("boss_t%d" % min(8, T + 1)), coins("crown", 1), xpr(200 * T)], after=[k], icon="crownfall:%s_spawn_egg" % k, optional=True))
 t.append(Q("first_blood", "First Blood", ["Every legend starts with a first kill.", "Defeat any story boss."], kill("crownfall:bandit_lord"), [xpr(50)], after=[], icon="minecraft:iron_sword"))
 t.append(Q("master", "Master of Bounties", ["The board is clear. The realm sleeps easier.", "Defeat every custom boss."], [kill("crownfall:" + c[0]) for c in CUSTOM], [crate("crate_t8"), coins("crown", 3)], after=[c[0] for c in CUSTOM], icon="minecraft:wither_skeleton_skull", size=1.5))
 custom = chapter("b_custom", "Boss Bounties: Crownfall's Twelve", "crownfall:hollow_emperor_spawn_egg", t)
@@ -27,9 +27,9 @@ custom = chapter("b_custom", "Boss Bounties: Crownfall's Twelve", "crownfall:hol
 M = []
 def mb(key, title, ent, T, flav, icon, after=None, opt=True):
     M.append(Q(key, title, [flav, "Defeat " + title + "."], kill(ent), [crate("boss_t%d" % T), xpr(100 * T + 100)], after=[] if after is None else after, optional=opt, icon=icon))
-mb("wroughtnaut", "Ferrous Wroughtnaut", "mowziesmobs:ferrous_wroughtnaut", 1, "Iron, anger and a very big axe.", "mowziesmobs:ferrous_wroughtnaut_spawn_egg")
+mb("wroughtnaut", "Ferrous Wroughtnaut", "mowziesmobs:ferrous_wroughtnaut", 1, "Iron, anger and a very big axe.", "mowziesmobs:wroughtnaut_spawn_egg")
 mb("frostmaw", "Frostmaw", "mowziesmobs:frostmaw", 2, "A mammoth of the frozen north.", "mowziesmobs:frostmaw_spawn_egg")
-mb("barako", "Barako, the Sun Chief", "mowziesmobs:barako", 3, "He wants a fair fight. You will want a fair fight too.", "mowziesmobs:barako_spawn_egg")
+mb("barako", "Barako, the Sun Chief", "mowziesmobs:umvuthi", 3, "He wants a fair fight. You will want a fair fight too.", "mowziesmobs:umvuthi_spawn_egg")
 mb("cornelia", "Captain Cornelia", "aquamirae:captain_cornelia", 2, "A ghost pirate captain with a frozen heart.", "aquamirae:captain_cornelia_spawn_egg")
 mb("ignis", "Ignis", "cataclysm:ignis", 4, "A knight whose sword is a flame.", "cataclysm:ignis_spawn_egg")
 mb("monstrosity", "Netherite Monstrosity", "cataclysm:netherite_monstrosity", 4, "Molten and furious.", "cataclysm:netherite_monstrosity_spawn_egg")
@@ -38,10 +38,10 @@ mb("remnant", "Ancient Remnant", "cataclysm:ancient_remnant", 6, "A sand-wrapped
 mb("leviathan", "The Leviathan", "cataclysm:the_leviathan", 5, "It rules the deep sea like a bad dream.", "cataclysm:the_leviathan_spawn_egg")
 mb("maledictus", "Maledictus", "cataclysm:maledictus", 6, "Cursed sands and a cursed grin.", "cataclysm:maledictus_spawn_egg")
 mb("guardian", "Ender Guardian", "cataclysm:ender_guardian", 7, "A void-warden who never sleeps.", "cataclysm:ender_guardian_spawn_egg")
-mb("lich", "The Night Lich", "bosses_of_mass_destruction:lich", 3, "Magic, missiles, moonlight.", "bosses_of_mass_destruction:lich_spawn_egg")
-mb("obsidilith", "Obsidilith", "bosses_of_mass_destruction:obsidilith", 4, "A pillar of fury in the Nether.", "bosses_of_mass_destruction:obsidilith_spawn_egg")
-mb("blossom", "Void Blossom", "bosses_of_mass_destruction:void_blossom", 7, "It blooms where the world ends.", "bosses_of_mass_destruction:void_blossom_spawn_egg")
-mb("gauntlet", "The Gauntlet", "bosses_of_mass_destruction:gauntlet", 6, "A fist the size of a house.", "bosses_of_mass_destruction:gauntlet_spawn_egg")
+mb("lich", "The Night Lich", "bosses_of_mass_destruction:lich", 3, "Magic, missiles, moonlight.", "bosses_of_mass_destruction:soul_star")
+mb("obsidilith", "Obsidilith", "bosses_of_mass_destruction:obsidilith", 4, "A pillar of fury in the Nether.", "bosses_of_mass_destruction:obsidilith_rune")
+mb("blossom", "Void Blossom", "bosses_of_mass_destruction:void_blossom", 7, "It blooms where the world ends.", "bosses_of_mass_destruction:void_blossom")
+mb("gauntlet", "The Gauntlet", "bosses_of_mass_destruction:gauntlet", 6, "A fist the size of a house.", "bosses_of_mass_destruction:gauntlet_blackstone")
 mb("wither", "The Wither", "minecraft:wither", 4, "A lesson in humility.", "minecraft:nether_star", opt=False)
 mb("elder", "Elder Guardian", "minecraft:elder_guardian", 2, "An ancient eye that never closes.", "minecraft:elder_guardian_spawn_egg")
 mb("warden", "The Warden", "minecraft:warden", 6, "A creature of silence.", "minecraft:warden_spawn_egg")

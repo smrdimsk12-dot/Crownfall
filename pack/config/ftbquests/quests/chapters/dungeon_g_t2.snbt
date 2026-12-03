@@ -53,7 +53,7 @@
 				{
 					id: "A74B4F4752EE7DBD"
 					type: "structure"
-					structure: "crownfall:knight_order_keep"
+					structure: "crownfall:knight_keep"
 				}
 				{
 					id: "FCBEB66AF6ADD912"
@@ -87,7 +87,7 @@
 				{
 					id: "54ECC2DE71EF9195"
 					type: "structure"
-					structure: "crownfall:sunken_crypt"
+					structure: "crownfall:drowned_throne"
 				}
 			]
 			rewards: [

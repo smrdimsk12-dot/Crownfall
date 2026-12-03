@@ -8,7 +8,7 @@ def seq(key, title, icon, rows, pre):
     return chapter(pre + key, title, icon, qs)
 
 K = [
- ("banner", "The Banner of the Realm", ["Plant the banner on bare ground, and call it home.", "Aldric: \"Every kingdom starts with a flag and a lie.\""], item("crownfall:banner_of_the_realm"), [coins("silver", 1), xpr(60)]),
+ ("banner", "The Banner of the Realm", ["Plant the banner on bare ground, and call it home.", "Aldric: \"Every kingdom starts with a flag and a lie.\""], item("crownfall:banner_of_the_realm_item"), [coins("silver", 1), xpr(60)]),
  ("hall", "Raise a Town Hall", ["A hall with a roof is a promise.", "Place a Town Hall."], item("minecolonies:blockhuttownhall"), [coins("silver", 2), xpr(80)]),
  ("builder", "A Builder's Hut", ["Every town needs hammers.", "Place a Builder's Hut."], item("minecolonies:blockhutbuilder"), [xpr(60)]),
  ("citizen", "First Citizens", ["They arrive hungry and hopeful.", "Hire your first citizens."], check(), [coins("silver", 2)]),
@@ -28,7 +28,7 @@ K = [
  ("hundred", "A Hundred Swords", ["A hundred people believe in your banner.", "Reach a hundred citizens or recruits."], check(), [crate("crate_t4"), xpr(250)]),
  ("fort", "A Fort", ["Walls, a gate, and a flag that actually means something.", "Place twenty hut buildings."], check(), [crate("crate_t3")]),
  ("siege", "Siege Warlord", ["He comes for every kingdom that grows too proud.", "Repel the Siege Warlord."], kill("crownfall:siege_warlord", 1), [crate("boss_t5"), xpr(800)]),
- ("siege_asc", "Siege Ascended", ["He is back, and he brought friends.", "Repel the ascended Siege Warlord."], kill("crownfall:ascended_siege_warlord", 1), [crate("boss_t6"), coins("crown", 1)]),
+ ("siege_asc", "Siege Ascended", ["He is back, and he brought friends.", "Repel the ascended Siege Warlord."], kill("crownfall:siege_warlord", 1), [crate("boss_t6"), coins("crown", 1)]),
  ("inn", "The Tavern", ["Songs make a town.", "Place a tavern."], item("minecolonies:blockhuttavern"), [coins("silver", 3)]),
  ("hospital", "The Hospital", ["Cleric's blessings, nurse's patience.", "Place a hospital."], item("minecolonies:blockhuthospital"), [coins("silver", 3)]),
  ("library", "The Library", ["A town that reads is a town that grows.", "Place a library."], item("minecolonies:blockhutlibrary"), [coins("silver", 3)]),

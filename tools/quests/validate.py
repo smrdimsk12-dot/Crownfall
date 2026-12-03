@@ -24,7 +24,7 @@ NS = {
  "betterdungeons": "yungs-better-dungeons", "betterstrongholds": "yungs-better-strongholds",
  "betterdeserttemples": "yungs-better-desert-temples", "betterjungletemples": "yungs-better-jungle-temples",
  "bettermineshafts": "yungs-better-mineshafts-forge", "dungeons_arise": "when-dungeons-arise", "incendium": "incendium",
- "mns_moogs_nether_structures": "mns-moogs-nether-structures", "moogs_end_structures": "moogs-end-structures",
+ "mns_moogs_nether_structures": "mns-moogs-nether-structures", "moogs_end_structures": "moogs-end-structures", "mns": "mns-moogs-nether-structures", "medievalend": "moogs-end-structures",
 }
 
 # ---- tiny SNBT parser ----
@@ -138,7 +138,9 @@ def main():
     custom = ROOT / "custom-mod/src"
     lang = ""
     for p in custom.rglob("en_us.json"): lang += p.read_text()
-    reg_src = "".join(p.read_text() for p in (custom / "main/java/com/crownfall/registry").glob("*.java"))
+    reg_src = "".join(p.read_text() for p in (custom / "main/java/com/crownfall").rglob("*.java"))
+    # data-driven ids: dimensions and structures are JSON files, not Java registrations
+    reg_src += " ".join(p.stem for sub in ("dimension", "worldgen/structure") for p in (custom / "main/resources/data/crownfall" / sub).glob("*.json"))
     unlisted = sorted(c for c in crown if c not in pend and c.split(":")[1].replace("_spawn_egg", "") not in reg_src and ("." + c.split(":")[1] + '"') not in lang)
     if "--write-pending" in sys.argv:
         kinds = {"dimension": "dimension (custom mod, being built)", "structure": "structure (custom mod worldgen)", "item": "item/entity (custom mod, being built)"}

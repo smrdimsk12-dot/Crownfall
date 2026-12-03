@@ -4,7 +4,7 @@
 	order_index: 15
 	filename: "dim_d_everbright"
 	title: "Blue Skies: Everbright and Everdawn"
-	icon: "blue_skies:diaspore"
+	icon: "blue_skies:diopside_gem"
 	default_quest_shape: ""
 	default_hide_dependency_lines: false
 	quests: [

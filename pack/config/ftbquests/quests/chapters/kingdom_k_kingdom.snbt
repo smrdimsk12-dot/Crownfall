@@ -22,7 +22,7 @@
 				{
 					id: "63767A4ED1ADFA2A"
 					type: "item"
-					item: {id: "crownfall:banner_of_the_realm", Count: 1}
+					item: {id: "crownfall:banner_of_the_realm_item", Count: 1}
 					count: 1L
 				}
 			]
@@ -525,7 +525,7 @@
 				{
 					id: "D1C9E7A0FB17B37D"
 					type: "kill"
-					entity: "crownfall:ascended_siege_warlord"
+					entity: "crownfall:siege_warlord"
 					value: 1L
 				}
 			]

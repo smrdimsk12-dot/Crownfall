@@ -1034,12 +1034,6 @@ global.CROWNFALL_NERFS = {
   "armor": 5.4,
   "armor_toughness": 1.5
  },
- "rats:feral_bagh_nakhs": {
-  "attack_damage": 1.6
- },
- "rats:plague_scythe": {
-  "attack_damage": 6.43
- },
  "royalvariations:royal_knight_boots": {
   "armor": 2.7,
   "armor_toughness": 2.0

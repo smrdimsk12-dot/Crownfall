@@ -54,7 +54,7 @@
 				{
 					id: "4F8DB946C605E1BB"
 					type: "structure"
-					structure: "crownfall:canopy_ruins"
+					structure: "crownfall:heartwood_glade"
 				}
 			]
 			rewards: [
@@ -81,7 +81,7 @@
 				{
 					id: "8778463B38809CF8"
 					type: "structure"
-					structure: "crownfall:root_tunnel"
+					structure: "crownfall:heartwood_glade"
 				}
 			]
 			rewards: [

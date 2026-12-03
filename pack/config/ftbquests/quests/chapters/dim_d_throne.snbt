@@ -4,13 +4,13 @@
 	order_index: 22
 	filename: "dim_d_throne"
 	title: "The Throne Realm"
-	icon: "crownfall:crown_of_the_realm"
+	icon: "crownfall:crown_of_dawn"
 	default_quest_shape: ""
 	default_hide_dependency_lines: false
 	quests: [
 		{
 			title: "The Final Door"
-			icon: "crownfall:throne_gate_key"
+			icon: "crownfall:throne_gate_keystone"
 			x: 0.0d
 			y: 0.0d
 			description: ["The Throne Gate, open at last.", "Enter the Throne Realm."]
@@ -38,7 +38,7 @@
 		}
 		{
 			title: "The Hollow Host"
-			icon: "crownfall:hollow_knight_spawn_egg"
+			icon: "crownfall:hollow_soldier_spawn_egg"
 			x: 1.5d
 			y: 0.0d
 			description: ["A legion that doesn't know it's dead.", "Slay hollow knights."]
@@ -48,7 +48,7 @@
 				{
 					id: "4D5E20F3898C42B0"
 					type: "kill"
-					entity: "crownfall:hollow_knight"
+					entity: "crownfall:hollow_soldier"
 					value: 30L
 				}
 			]
@@ -68,7 +68,7 @@
 		}
 		{
 			title: "Hollow Squires"
-			icon: "crownfall:hollow_squire_spawn_egg"
+			icon: "crownfall:hollow_soldier_spawn_egg"
 			x: 3.0d
 			y: -0.75d
 			description: [
@@ -81,7 +81,7 @@
 				{
 					id: "D2717A538B4F80E9"
 					type: "kill"
-					entity: "crownfall:hollow_squire"
+					entity: "crownfall:hollow_soldier"
 					value: 20L
 				}
 			]
@@ -106,7 +106,7 @@
 				{
 					id: "7668E4E2355B14DF"
 					type: "structure"
-					structure: "crownfall:throne_hall"
+					structure: "crownfall:throne_realm"
 				}
 			]
 			rewards: [

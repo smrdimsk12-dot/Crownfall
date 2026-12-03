@@ -230,7 +230,7 @@
 				{
 					id: "22215325782D3114"
 					type: "kill"
-					entity: "crownfall:hollow_knight"
+					entity: "crownfall:hollow_soldier"
 					value: 30L
 				}
 			]

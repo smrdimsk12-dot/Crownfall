@@ -10,7 +10,7 @@ RP = [
  ("elites5", "Paladin's Patrol", "Tide-wraiths rise with each tide.", kill("crownfall:tide_wraith", 20), 5, DAY),
  ("elites6", "Warlord's Patrol", "Hollow cultists, again and again.", kill("crownfall:hollow_cultist", 25), 6, DAY),
  ("elites7", "Crownbearer's Patrol", "The void shifts its shulkers.", kill("minecraft:shulker", 20), 7, DAY),
- ("elites8", "Legend's Patrol", "The Host never rests.", kill("crownfall:hollow_knight", 30), 8, DAY),
+ ("elites8", "Legend's Patrol", "The Host never rests.", kill("crownfall:hollow_soldier", 30), 8, DAY),
  ("hunt_t3", "Mire Hunt", "The hags keep multiplying.", kill("crownfall:mire_hag", 8), 3, WEEK),
  ("hunt_t4", "Ember Hunt", "The salamanders get bolder.", kill("crownfall:ember_salamander", 20), 4, WEEK),
  ("hunt_t5", "Coral Hunt", "Clear the coral knights.", kill("crownfall:coral_knight", 15), 5, WEEK),

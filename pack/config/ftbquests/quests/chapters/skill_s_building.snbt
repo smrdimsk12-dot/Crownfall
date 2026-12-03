@@ -138,7 +138,7 @@
 				{
 					id: "513C497ACCE7A42D"
 					type: "item"
-					item: {id: "domum_ornamentum:architects_cutter", Count: 1}
+					item: {id: "domum_ornamentum:architectscutter", Count: 1}
 					count: 1L
 				}
 			]

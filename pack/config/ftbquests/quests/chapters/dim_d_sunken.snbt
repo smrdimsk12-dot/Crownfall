@@ -48,7 +48,7 @@
 				{
 					id: "F9466C1B52B50E11"
 					type: "structure"
-					structure: "crownfall:coral_cathedral"
+					structure: "crownfall:ruined_cathedral"
 				}
 			]
 			rewards: [
@@ -74,7 +74,7 @@
 				{
 					id: "DD954C9F7A88BF33"
 					type: "structure"
-					structure: "crownfall:air_pocket_hall"
+					structure: "crownfall:drowned_throne"
 				}
 			]
 			rewards: [

@@ -53,7 +53,7 @@
 				{
 					id: "1647081A15BF2C11"
 					type: "structure"
-					structure: "crownfall:rail_cart_dungeon"
+					structure: "crownfall:great_forge"
 				}
 			]
 			rewards: [
@@ -79,7 +79,7 @@
 				{
 					id: "A9C65EB4E6961CC7"
 					type: "structure"
-					structure: "crownfall:basalt_city"
+					structure: "crownfall:great_forge"
 				}
 			]
 			rewards: [

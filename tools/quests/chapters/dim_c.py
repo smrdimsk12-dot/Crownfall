@@ -21,9 +21,9 @@ wonders = D("wonders", "Wonders of the Realm", "minecraft:spyglass", 2, [
 ])
 
 aqua = D("aquamirae", "The Frozen Sea", "aquamirae:shell_horn", 2, [
- Q("sea", "The Frozen Sea", ["Ghost ships in an ice-sealed harbour.", "Find the frozen sea."], biome("aquamirae:frozen_deep"), [xpr(100), coins("silver", 2)], after=[], icon="minecraft:blue_ice"),
+ Q("sea", "The Frozen Sea", ["Ghost ships in an ice-sealed harbour.", "Find the frozen sea."], biome("aquamirae:ice_maze"), [xpr(100), coins("silver", 2)], after=[], icon="minecraft:blue_ice"),
  Q("maw", "Maw of the Deep", ["Something big lives down there.", "Defeat an eel."], kill("aquamirae:maw", 3), [coins("silver", 3)], icon="aquamirae:maw_spawn_egg"),
- Q("ship", "A Frozen Ship", ["It has been sailing since before the Crown.", "Find a ghost ship."], struct("aquamirae:ship"), [crate("crate_t2")], after=["sea"], icon="minecraft:oak_boat"),
+ Q("ship", "A Frozen Ship", ["It has been sailing since before the Crown.", "Find a ghost ship."], struct("aquamirae:pirate_ship"), [crate("crate_t2")], after=["sea"], icon="minecraft:oak_boat"),
  Q("cornelia", "Captain Cornelia", ["She's very, very proud of the ship.", "Defeat Captain Cornelia."], kill("aquamirae:captain_cornelia", 1), [crate("boss_t2"), xpr(200)], after=["ship"], icon="aquamirae:captain_cornelia_spawn_egg"),
  Q("tortured", "Tortured Souls", ["Drowned sailors, still on duty.", "Slay the souls."], kill("aquamirae:tortured_soul", 6), [xpr(100)], after=["ship"], icon="minecraft:soul_lantern"),
 ])

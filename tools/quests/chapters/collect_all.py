@@ -10,7 +10,7 @@ HOSTILE = [
  ("ember_salamander", "Ember Salamander", 4, "Lava's favourite pet."), ("coral_knight", "Coral Knight", 5, "An honour guard, overgrown."),
  ("tide_wraith", "Tide Wraith", 5, "Drowned sailors."), ("hollow_cultist", "Hollow Cultist", 6, "A name nobody remembers."),
  ("grave_hound", "Grave Hound", 6, "Loyal past death."), ("crypt_lantern", "Crypt Lantern", 6, "A light that leads you down."),
- ("hollow_knight", "Hollow Knight", 8, "A suit of armor, nothing inside."), ("hollow_squire", "Hollow Squire", 8, "Carries a shield for no one."),
+ ("hollow_soldier", "Hollow Soldier", 8, "A suit of armor, nothing inside."),
  ("sky_harpy", "Sky Harpy", 6, "Screech and swoop."), ("storm_elemental", "Storm Elemental", 6, "Thunder with a temper."),
 ]
 PEACEFUL = [
@@ -60,12 +60,12 @@ oaths = chapter("c_oaths", "Oath Trials", "minecraft:lectern", oq)
 TOMES = [
  ("prologue", "Tome: The Burned Village", "A notebook found in the ashes. Someone was writing to a daughter.", struct("minecraft:village_plains")),
  ("pentarchy", "Tome: The Pentarchy", "Five guardians, five oaths, one king.", struct("crownfall:ruined_cathedral")),
- ("elowen", "Tome: Elowen's Songs", "A child's songbook. The last page is torn out.", struct("crownfall:canopy_ruins")),
- ("brannoc", "Tome: Brannoc's Regret", "A smith's log. \"I made it too well.\"", struct("crownfall:rail_cart_dungeon")),
- ("corwen", "Tome: The Admiral's Log", "A ship's log with a little drawing at the bottom.", struct("crownfall:coral_cathedral")),
- ("hollin", "Tome: Hollin's Letters", "Letters to a friend who didn't write back.", struct("crownfall:kings_crypt")),
+ ("elowen", "Tome: Elowen's Songs", "A child's songbook. The last page is torn out.", struct("crownfall:heartwood_glade")),
+ ("brannoc", "Tome: Brannoc's Regret", "A smith's log. \"I made it too well.\"", struct("crownfall:great_forge")),
+ ("corwen", "Tome: The Admiral's Log", "A ship's log with a little drawing at the bottom.", struct("crownfall:ruined_cathedral")),
+ ("hollin", "Tome: Hollin's Letters", "Letters to a friend who didn't write back.", struct("crownfall:necropolis")),
  ("seraphine", "Tome: A Squire's Diary", "She idolised him. It's all over the pages.", struct("crownfall:storm_citadel")),
- ("caedmon", "Tome: The King's Bargain", "What he wrote when no one would read it.", struct("crownfall:throne_hall")),
+ ("caedmon", "Tome: The King's Bargain", "What he wrote when no one would read it.", struct("crownfall:throne_realm")),
 ]
 tomq = []
 for i, (k, n, f, g) in enumerate(TOMES):

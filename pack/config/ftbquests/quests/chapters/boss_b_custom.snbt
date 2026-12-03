@@ -375,7 +375,7 @@
 			y: -4.5d
 			description: [
 				"He remembers the first fight, and is a little ashamed of it."
-				"Return when you are stronger. The Ascension variant scales endlessly."
+				"Return when you are stronger and defeat The Bandit Lord again. (The Ascended variant is a world flag, not a separate mob.)"
 			]
 			dependencies: ["9FC67E60796E941B"]
 			optional: true
@@ -384,7 +384,7 @@
 				{
 					id: "7EF76F6A68ABE1CA"
 					type: "kill"
-					entity: "crownfall:ascended_bandit_lord"
+					entity: "crownfall:bandit_lord"
 					value: 1L
 				}
 			]
@@ -413,7 +413,7 @@
 			y: -3.0d
 			description: [
 				"Cursed again, and gladder for it. Hit harder this time."
-				"Return when you are stronger. The Ascension variant scales endlessly."
+				"Return when you are stronger and defeat The Fallen Paladin again. (The Ascended variant is a world flag, not a separate mob.)"
 			]
 			dependencies: ["6D4048E3B9D73774"]
 			optional: true
@@ -422,7 +422,7 @@
 				{
 					id: "B7151D9A4BFEC0D8"
 					type: "kill"
-					entity: "crownfall:ascended_fallen_paladin"
+					entity: "crownfall:fallen_paladin"
 					value: 1L
 				}
 			]
@@ -451,7 +451,7 @@
 			y: -1.5d
 			description: [
 				"The forest grew back thorned. It remembers you."
-				"Return when you are stronger. The Ascension variant scales endlessly."
+				"Return when you are stronger and defeat The Thornmother again. (The Ascended variant is a world flag, not a separate mob.)"
 			]
 			dependencies: ["8F679A90B941AFE7"]
 			optional: true
@@ -460,7 +460,7 @@
 				{
 					id: "556F5690783C4C69"
 					type: "kill"
-					entity: "crownfall:ascended_thornmother"
+					entity: "crownfall:thornmother"
 					value: 1L
 				}
 			]
@@ -489,7 +489,7 @@
 			y: 0.0d
 			description: [
 				"Her mire has deepened. Bring cleansing."
-				"Return when you are stronger. The Ascension variant scales endlessly."
+				"Return when you are stronger and defeat The Witch-Queen of the Mire again. (The Ascended variant is a world flag, not a separate mob.)"
 			]
 			dependencies: ["ADC57A3FA17C1034"]
 			optional: true
@@ -498,7 +498,7 @@
 				{
 					id: "4507D99D7939C740"
 					type: "kill"
-					entity: "crownfall:ascended_witch_queen"
+					entity: "crownfall:witch_queen"
 					value: 1L
 				}
 			]
@@ -527,7 +527,7 @@
 			y: 1.5d
 			description: [
 				"He welded himself even tighter. Break the new plating."
-				"Return when you are stronger. The Ascension variant scales endlessly."
+				"Return when you are stronger and defeat Forgefather again. (The Ascended variant is a world flag, not a separate mob.)"
 			]
 			dependencies: ["F8BA5A1C613AE6B1"]
 			optional: true
@@ -536,7 +536,7 @@
 				{
 					id: "8867E3D5B049EF51"
 					type: "kill"
-					entity: "crownfall:ascended_forgefather"
+					entity: "crownfall:forgefather"
 					value: 1L
 				}
 			]
@@ -565,7 +565,7 @@
 			y: 3.0d
 			description: [
 				"The tide rises faster. The promise is the same."
-				"Return when you are stronger. The Ascension variant scales endlessly."
+				"Return when you are stronger and defeat The Drowned King again. (The Ascended variant is a world flag, not a separate mob.)"
 			]
 			dependencies: ["9FB4E2A702C7B5E7"]
 			optional: true
@@ -574,7 +574,7 @@
 				{
 					id: "3293A3EB7ED7950A"
 					type: "kill"
-					entity: "crownfall:ascended_drowned_king"
+					entity: "crownfall:drowned_king"
 					value: 1L
 				}
 			]
@@ -603,7 +603,7 @@
 			y: 4.5d
 			description: [
 				"More gold, less patience. Aim well."
-				"Return when you are stronger. The Ascension variant scales endlessly."
+				"Return when you are stronger and defeat The Gilded Colossus again. (The Ascended variant is a world flag, not a separate mob.)"
 			]
 			dependencies: ["ED76DCFB1C9369A0"]
 			optional: true
@@ -612,7 +612,7 @@
 				{
 					id: "23C1D95A04D7D900"
 					type: "kill"
-					entity: "crownfall:ascended_gilded_colossus"
+					entity: "crownfall:gilded_colossus"
 					value: 1L
 				}
 			]
@@ -641,7 +641,7 @@
 			y: -3.75d
 			description: [
 				"She is louder now, and not by choice."
-				"Return when you are stronger. The Ascension variant scales endlessly."
+				"Return when you are stronger and defeat The Storm Paladin again. (The Ascended variant is a world flag, not a separate mob.)"
 			]
 			dependencies: ["50647A3AAD5D5E8E"]
 			optional: true
@@ -650,7 +650,7 @@
 				{
 					id: "9C7816E0C42E8D68"
 					type: "kill"
-					entity: "crownfall:ascended_storm_paladin"
+					entity: "crownfall:storm_paladin"
 					value: 1L
 				}
 			]
@@ -679,7 +679,7 @@
 			y: -2.25d
 			description: [
 				"He remembers less each time. You remember for him."
-				"Return when you are stronger. The Ascension variant scales endlessly."
+				"Return when you are stronger and defeat The Hollow King again. (The Ascended variant is a world flag, not a separate mob.)"
 			]
 			dependencies: ["32416D3DD3D8FD25"]
 			optional: true
@@ -688,7 +688,7 @@
 				{
 					id: "39C41CE4D5BA87D7"
 					type: "kill"
-					entity: "crownfall:ascended_hollow_king"
+					entity: "crownfall:hollow_king"
 					value: 1L
 				}
 			]
@@ -717,7 +717,7 @@
 			y: -0.75d
 			description: [
 				"The door opens wider. Mind the edge."
-				"Return when you are stronger. The Ascension variant scales endlessly."
+				"Return when you are stronger and defeat The Void Sovereign again. (The Ascended variant is a world flag, not a separate mob.)"
 			]
 			dependencies: ["5C73CEF1EAD3F3E9"]
 			optional: true
@@ -726,7 +726,7 @@
 				{
 					id: "5E63E57684C3BC12"
 					type: "kill"
-					entity: "crownfall:ascended_void_sovereign"
+					entity: "crownfall:void_sovereign"
 					value: 1L
 				}
 			]
@@ -755,7 +755,7 @@
 			y: 0.75d
 			description: [
 				"The siege returns, bigger. Hold the walls."
-				"Return when you are stronger. The Ascension variant scales endlessly."
+				"Return when you are stronger and defeat The Siege Warlord again. (The Ascended variant is a world flag, not a separate mob.)"
 			]
 			dependencies: ["ED8E207B9F5A83EC"]
 			optional: true
@@ -764,7 +764,7 @@
 				{
 					id: "DE445339ADBA28E7"
 					type: "kill"
-					entity: "crownfall:ascended_siege_warlord"
+					entity: "crownfall:siege_warlord"
 					value: 1L
 				}
 			]
@@ -793,7 +793,7 @@
 			y: 2.25d
 			description: [
 				"He hasn't forgotten you. He's learned."
-				"Return when you are stronger. The Ascension variant scales endlessly."
+				"Return when you are stronger and defeat The Hollow Emperor again. (The Ascended variant is a world flag, not a separate mob.)"
 			]
 			dependencies: ["A1377F4A58D007E5"]
 			optional: true
@@ -802,7 +802,7 @@
 				{
 					id: "6DBBB1F4FF22FC02"
 					type: "kill"
-					entity: "crownfall:ascended_hollow_emperor"
+					entity: "crownfall:hollow_emperor"
 					value: 1L
 				}
 			]

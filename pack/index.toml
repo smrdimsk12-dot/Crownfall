@@ -37,6 +37,282 @@ file = "config/fancymenu/options.txt"
 hash = "b7fc7dd6d1b19838d7e36ff4b2db4b714ef43d55ecb099e7b08df59ebdc3c558"
 
 [[files]]
+file = "config/ftbquests/quests/chapter_groups.snbt"
+hash = "e273fa3d2bc0716a08bc7fdf476ae0d1336333ef51814e7aa418bfcdcb8c339a"
+
+[[files]]
+file = "config/ftbquests/quests/chapters/boss_b_custom.snbt"
+hash = "e4d9cd1391dc5f8e381eb35424b75a4431272fa896dc0829d156bc531595d477"
+
+[[files]]
+file = "config/ftbquests/quests/chapters/boss_b_modded.snbt"
+hash = "dacc8c56a3ad04ad07bb8a4f8b856ae062b7bbcfac840b559682af33c676b82f"
+
+[[files]]
+file = "config/ftbquests/quests/chapters/collect_c_bestiary.snbt"
+hash = "0e1da900bd706374fc038cc13faa302afdda6d96d122182cb5b1331b7c50d38d"
+
+[[files]]
+file = "config/ftbquests/quests/chapters/collect_c_oaths.snbt"
+hash = "37ae5e129b345f21468298569eee0bca9752865abb6731370d9477a841648af9"
+
+[[files]]
+file = "config/ftbquests/quests/chapters/collect_c_tomes.snbt"
+hash = "6a5eba04ae94cd985ecab0209f4336a24a88578ced7d6714d5d6d6465c66abe1"
+
+[[files]]
+file = "config/ftbquests/quests/chapters/collect_c_trinkets.snbt"
+hash = "aac6e4dc1aedcf71bfe1d8099ec9d24f57d62f19623c33f97f8a6324828df763"
+
+[[files]]
+file = "config/ftbquests/quests/chapters/dim_d_aether.snbt"
+hash = "1287eeba8ccef65dc95a787fc0f81798adb51e0838d714dce0276536dfe45898"
+
+[[files]]
+file = "config/ftbquests/quests/chapters/dim_d_alexcaves.snbt"
+hash = "3a8c1b7ba9e7e04b1fbabe5852e1f0a04f2e490cf85dc8b9906398fe90c0fc54"
+
+[[files]]
+file = "config/ftbquests/quests/chapters/dim_d_aquamirae.snbt"
+hash = "251d72a787e76dd972ed188eb154002d488aa688c4c49f762c52647950c8c5de"
+
+[[files]]
+file = "config/ftbquests/quests/chapters/dim_d_bumblezone.snbt"
+hash = "7aa6a0421e0a0131e8d43c69fb0148ac22eab0f0aa8baa7232ae007fcbc2f092"
+
+[[files]]
+file = "config/ftbquests/quests/chapters/dim_d_emberforge.snbt"
+hash = "7cca503f0b2aa6debac8a346b396068faa58dcc6c3fe88db20e381c0c5ac41ff"
+
+[[files]]
+file = "config/ftbquests/quests/chapters/dim_d_end.snbt"
+hash = "f022550405b6ba2593e83abec4bb160374d9dce066955afe99fffbe04f4fa263"
+
+[[files]]
+file = "config/ftbquests/quests/chapters/dim_d_everbright.snbt"
+hash = "f1cfd1942c2fc68ba33540b5a176733e5ee827843a194266eef476e7589d38d3"
+
+[[files]]
+file = "config/ftbquests/quests/chapters/dim_d_necropolis.snbt"
+hash = "5703e71f105e45c80363810f3c499c8784993d32a6c46ac5a9bd30efaa2b6a12"
+
+[[files]]
+file = "config/ftbquests/quests/chapters/dim_d_nether.snbt"
+hash = "8005ed1c14e697e6504a279ee305f87e5a161d213255f0f61495905837050c97"
+
+[[files]]
+file = "config/ftbquests/quests/chapters/dim_d_otherside.snbt"
+hash = "235304fcfa3ec2992cb2f366a43ba567eac47d1f60e6d9c494b45c23a2132f15"
+
+[[files]]
+file = "config/ftbquests/quests/chapters/dim_d_overworld.snbt"
+hash = "f840d14b86ee447245e16b0dfc0a0cab5bc2abc315e81bb31b2b5dc687ec4c9d"
+
+[[files]]
+file = "config/ftbquests/quests/chapters/dim_d_shattered_sky.snbt"
+hash = "3193f2472fa9e7879d3ffd8bb2edb3af863d344daa454b77ed1ed7880542a6a6"
+
+[[files]]
+file = "config/ftbquests/quests/chapters/dim_d_sunken.snbt"
+hash = "17b50eedd9294e2873a3b9b8f8bcccfb67db5b82247faaf07b725a292435e3c9"
+
+[[files]]
+file = "config/ftbquests/quests/chapters/dim_d_throne.snbt"
+hash = "2ac7b9db9d906bcb86717ade97991c0c963b4c5e4384304036d632e836bbf085"
+
+[[files]]
+file = "config/ftbquests/quests/chapters/dim_d_twilight.snbt"
+hash = "2a7ce8d83ae8d57f98170a2b444b46838575f185cc4a23b710d4d28747ba9c26"
+
+[[files]]
+file = "config/ftbquests/quests/chapters/dim_d_undergarden.snbt"
+hash = "84ae911bb259b7b1e44ac5b3c420cc9b9eac5ac70c84465e11790ca5440701f2"
+
+[[files]]
+file = "config/ftbquests/quests/chapters/dim_d_verdant.snbt"
+hash = "0e0157209e61b042f451623f25decce19ae91e859990689304c81fa85f05a2fe"
+
+[[files]]
+file = "config/ftbquests/quests/chapters/dim_d_wonders.snbt"
+hash = "33b5e37a2f14ffefb7d5deb0da839dbd36548dfb8dc670b3992a3ed790f72d8e"
+
+[[files]]
+file = "config/ftbquests/quests/chapters/dungeon_g_t1.snbt"
+hash = "6309767b7bd1e56caec9e8639ebfc3b26147371c39a8b2e158dca20ff743b83e"
+
+[[files]]
+file = "config/ftbquests/quests/chapters/dungeon_g_t2.snbt"
+hash = "65541c06cc9e3a22b495e1545ada15c3ea7c62a4978776a168e136861136bcf1"
+
+[[files]]
+file = "config/ftbquests/quests/chapters/dungeon_g_t3.snbt"
+hash = "c1a6f1275160efbb6723345a20f024580f320ff2e2225803f5cc7072003eaee3"
+
+[[files]]
+file = "config/ftbquests/quests/chapters/dungeon_g_t4.snbt"
+hash = "4b8aa505c9669f977aeb78de0555e1b3c4545f7007d67ba34ee61439d342c18e"
+
+[[files]]
+file = "config/ftbquests/quests/chapters/dungeon_g_t5.snbt"
+hash = "23ae4183ba210c8b9bc4b699725391c9a4dedb11acd0b75f209288c1535dd7e8"
+
+[[files]]
+file = "config/ftbquests/quests/chapters/dungeon_g_t6.snbt"
+hash = "a6bbfdf8c107828ff93abfe6168c141f390d979cd70e0024fafe24a85209a8de"
+
+[[files]]
+file = "config/ftbquests/quests/chapters/kingdom_k_kingdom.snbt"
+hash = "571d5b1f190c863d4029124189f0c4aa9bc58ffd05b2a351c2b0f718b5d03f99"
+
+[[files]]
+file = "config/ftbquests/quests/chapters/magic_m_magic.snbt"
+hash = "e1981a39c504cadb49b2bbf9eb5935f2d605b7799dc1dd8521a65a6baa18e74d"
+
+[[files]]
+file = "config/ftbquests/quests/chapters/main_t0.snbt"
+hash = "d5243f25fa8bd51167c6e094f2cc35345ba8be43bc5e4ceec0e3caec7c73747d"
+
+[[files]]
+file = "config/ftbquests/quests/chapters/main_t1.snbt"
+hash = "b23aad089c925a3b0afb91d2a614ecc4c2f862511474dc2b33e2971cd8ff5566"
+
+[[files]]
+file = "config/ftbquests/quests/chapters/main_t2.snbt"
+hash = "b69fcd3a39332657575eb9e0c43c62d0ecf203d2f9e9f8ae58f461d44745df9d"
+
+[[files]]
+file = "config/ftbquests/quests/chapters/main_t3.snbt"
+hash = "4f1b26047fbd87d336d963b34e0e72085c41f69b324eb206056cce234b4fe513"
+
+[[files]]
+file = "config/ftbquests/quests/chapters/main_t4.snbt"
+hash = "772655c62b6b2e26217993b88952a37f37fa73bbd770443782dd9a0e9e300c4b"
+
+[[files]]
+file = "config/ftbquests/quests/chapters/main_t5.snbt"
+hash = "c6fe63f4853428e77450272a513f93b88c73a7912bb12ddbe7d967489a06b2bb"
+
+[[files]]
+file = "config/ftbquests/quests/chapters/main_t6.snbt"
+hash = "162a4ef4cf1d4402faa797a60207babe863848eafb19bd388ccd78000448d65a"
+
+[[files]]
+file = "config/ftbquests/quests/chapters/main_t7.snbt"
+hash = "3e88ae3f6a4451b79bbeeeea8ec2494d245d1b4c5df4988e2927f237c7489f07"
+
+[[files]]
+file = "config/ftbquests/quests/chapters/main_t8.snbt"
+hash = "c0593948e57abf92651959c98f6d22b6a65acd89e98cefa91df7164fd203d8c9"
+
+[[files]]
+file = "config/ftbquests/quests/chapters/race_r_classes.snbt"
+hash = "261303b77947dcb8eee2f6cc10cb79d2a9020a6d1c797ec424f2f2c66d5644b5"
+
+[[files]]
+file = "config/ftbquests/quests/chapters/race_r_races.snbt"
+hash = "3ed2a6960fb2937ea22f07567fdd0ef7bd741d1ffb730716b66c8a2b390a14dd"
+
+[[files]]
+file = "config/ftbquests/quests/chapters/repeat_rp_board.snbt"
+hash = "d4e3efd17ccef9fdd8b7b6a9b28b64eaace754e32c9454f0dce337721ff19e54"
+
+[[files]]
+file = "config/ftbquests/quests/chapters/skill_s_alchemy.snbt"
+hash = "b3b5e48c158ad4b114a37ce19af5f1c131b27f44c8c1c0dc4478b560907bb612"
+
+[[files]]
+file = "config/ftbquests/quests/chapters/skill_s_building.snbt"
+hash = "1b5611927479c9cf1b546fd1c12985e48b11b75452bbf40c8f78914a8d128fee"
+
+[[files]]
+file = "config/ftbquests/quests/chapters/skill_s_cooking.snbt"
+hash = "10744a5b3cf351fb8ce90bb7114a243c5bafb72169472b126ed21268c68c148a"
+
+[[files]]
+file = "config/ftbquests/quests/chapters/skill_s_farming.snbt"
+hash = "09cffa8b325509afb371ec9a789f0aa534a600bdfedc37aba0a2b136c950dce5"
+
+[[files]]
+file = "config/ftbquests/quests/chapters/skill_s_fishing.snbt"
+hash = "cda0f2fc6e5e27be84f2976d0034c15f60f7cc79bdeefd26ed0cb5826c4af4f7"
+
+[[files]]
+file = "config/ftbquests/quests/chapters/skill_s_smithing.snbt"
+hash = "158e0e19487cc8dc7fa36139ccd75ffed4add545d34070de979ce8c4c0bf1a7c"
+
+[[files]]
+file = "config/ftbquests/quests/data.snbt"
+hash = "a152dfacc3fa47f7f22e8caa9f1c082f18838f726bfacc63eca78ebff4397a6c"
+
+[[files]]
+file = "config/ftbquests/quests/reward_tables/boss_t1.snbt"
+hash = "dbfde69854178dba89ed86f152900e13599c031824795c6430911e44c5246381"
+
+[[files]]
+file = "config/ftbquests/quests/reward_tables/boss_t2.snbt"
+hash = "c8cd263f110c2f1573e44028f74757a7de540636b621b32ac7f2a6faeef4a659"
+
+[[files]]
+file = "config/ftbquests/quests/reward_tables/boss_t3.snbt"
+hash = "0f0011e8e7b66155fb0fc7959f05f4c5bc6001152b850a499ff091424e2e28c8"
+
+[[files]]
+file = "config/ftbquests/quests/reward_tables/boss_t4.snbt"
+hash = "443f45740e02d3858b266fa94bcbb69a99598dc8b071e2f579e080b5ee1f6cf4"
+
+[[files]]
+file = "config/ftbquests/quests/reward_tables/boss_t5.snbt"
+hash = "e855a2c0f66e194694c41c4a76acb0bdc8884ad87b647cfe9f1b3216b67d64db"
+
+[[files]]
+file = "config/ftbquests/quests/reward_tables/boss_t6.snbt"
+hash = "7575aa680a50156c74917a82040d07dbfdc201e0cac131f14b1da516c912455a"
+
+[[files]]
+file = "config/ftbquests/quests/reward_tables/boss_t7.snbt"
+hash = "75132f3a8efa451282f288b8d1a8d1be8db74d61decb2c0808787276c23dbbca"
+
+[[files]]
+file = "config/ftbquests/quests/reward_tables/boss_t8.snbt"
+hash = "9f2542d305291f972d8cd9dbe9f5dfc714618bf64bf2650be40d387cfa7b4254"
+
+[[files]]
+file = "config/ftbquests/quests/reward_tables/crate_t0.snbt"
+hash = "ddf8f61df7de12e033cc3b77e7b806d849ad117b30f3b18d56a52d00f484e184"
+
+[[files]]
+file = "config/ftbquests/quests/reward_tables/crate_t1.snbt"
+hash = "7f63dc518ff96f5566f88ae6b42969868ae35e69f1a59a8507135f1098d4c180"
+
+[[files]]
+file = "config/ftbquests/quests/reward_tables/crate_t2.snbt"
+hash = "e132337b7bfd9f1fc59492964eab8bd6449339755b3155165ab4901719207071"
+
+[[files]]
+file = "config/ftbquests/quests/reward_tables/crate_t3.snbt"
+hash = "c51018869f2eb3a0cb03a7d953525eef20c7b9ebc5508c83b004ee99361a03cb"
+
+[[files]]
+file = "config/ftbquests/quests/reward_tables/crate_t4.snbt"
+hash = "195ef8b15d17b343a15c5810364b99d713675990669b53d750e51e19b4c74463"
+
+[[files]]
+file = "config/ftbquests/quests/reward_tables/crate_t5.snbt"
+hash = "eece4eb56953c7ca26836a9d2b58d7d98fedd83ab9a4893a0c8ace5ebf50e89e"
+
+[[files]]
+file = "config/ftbquests/quests/reward_tables/crate_t6.snbt"
+hash = "1a7f44f03d98f5823add5e728e507ff94f64d380e408e25493887ab38b00a873"
+
+[[files]]
+file = "config/ftbquests/quests/reward_tables/crate_t7.snbt"
+hash = "98b545ad01bbf895afea1f073fc27a68ed29b00182d2316908adef1c3102594c"
+
+[[files]]
+file = "config/ftbquests/quests/reward_tables/crate_t8.snbt"
+hash = "e727811d55ff0e785c48781b4ebc814b16549662871f4093d769aa561c3d3294"
+
+[[files]]
 file = "config/gamestages/known_stages.json"
 hash = "3b02d5df996a089cfe3a76bb4e7cb17a40dbcda6c0a7ddf263bb4389d9137ae2"
 
@@ -142,15 +418,15 @@ hash = "f7af1be0cf7afcef9c7af0320c7c61383a3fb1f2519835f8bf21a237d537e779"
 
 [[files]]
 file = "kubejs/server_scripts/crownfall/gates.js"
-hash = "627d2f6a0e77d1248ea92d9f235475abd2e50ed5cc4685792f80a67f74b71e68"
+hash = "5d8dbb0521d0312257ffc1b5477af25b8a6d0e9acb061bae1b41ad01c32320ec"
 
 [[files]]
 file = "kubejs/server_scripts/crownfall/generated_item_tiers.js"
-hash = "9dbaf9e07e53874086597e718be431f6569af46c5c47c9e4a75d0a4e25a5c45e"
+hash = "470b4dd2c8ef88d6148b0b76d215479c836fcc65ec9cffc43bf03e44861c2280"
 
 [[files]]
 file = "kubejs/server_scripts/crownfall/generated_loot_tiers.js"
-hash = "a5a07df18926c55222b6da126aea0d4b20f81850fadcdccfed9d67ac2d560e2d"
+hash = "a50bedc4ac698e7a83c26d7bbca9204a22af31d19c7520887821196c2268a352"
 
 [[files]]
 file = "kubejs/server_scripts/crownfall/loot.js"
@@ -162,11 +438,11 @@ hash = "b43adc2c6ba19baec8e0332e11890a73f62c8ec5405f6e633925c18eb54a0eba"
 
 [[files]]
 file = "kubejs/startup_scripts/crownfall_gates_startup.js"
-hash = "5233aa45173a39cafbd5241120db4db5e2694a3664f01f515a93514e80de1c79"
+hash = "f620bf990026793266af735b8df121bb64e5d7b5cc031592de3f942f254e2328"
 
 [[files]]
 file = "kubejs/startup_scripts/crownfall_generated_nerfs.js"
-hash = "eb586f456bf905ff2875df8052dc3ed61df30eb85f21d66c9644a1268399387e"
+hash = "90c4053303c7fa41b9033ebe033d5dc2e41f1d588b4606cc389e6e69688a8850"
 
 [[files]]
 file = "mods/additional-structures.pw.toml"
@@ -574,8 +850,8 @@ hash = "6a62d8663df5fe33f18c8a0d3784a3aab183b252c620c45fc98e677a71b06cde"
 metafile = true
 
 [[files]]
-file = "mods/crownfall-0.3.0-alpha.10.jar"
-hash = "b00a05a6a20daebbbb1754ad5accd4ecf90c88e2f9cd2ddd6c82bded5d10ec40"
+file = "mods/crownfall-0.3.0-alpha.12.jar"
+hash = "17b12d559c45b54edb1d7ca975bcb528c21adc68fae755d7a0caf128b0a35d83"
 
 [[files]]
 file = "mods/cultural-delights.pw.toml"

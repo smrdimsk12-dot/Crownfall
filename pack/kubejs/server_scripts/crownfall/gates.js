@@ -60,6 +60,10 @@ const GATE_BOSSES = {
   'crownfall:hollow_emperor': 8  // the final boss; the Crown of Dawn is not a key item (it may be reforged earlier)
 }
 
+// Read by the dev-only gate test (tools/kubejs-test/crownfall_gatetest.js).
+global.CROWNFALL_KEY_ITEMS = KEY_ITEMS
+global.CROWNFALL_GATE_BOSSES = GATE_BOSSES
+
 function gateStage(n) { return 'crownfall:gate_' + n }
 
 // Grants gate n (and only if the player has gate n-1). Returns true if new.

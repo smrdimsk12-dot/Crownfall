@@ -55,7 +55,7 @@ build = S("building", "Building and Construction", "minecraft:bricks", [
  ("beacon", "Beaconator", ["A pillar of light.", "Create a beacon."], adv("minecraft:nether/create_beacon"), 4),
  ("macaws", "Macaw's Craft", ["Fancy doors and fencing.", "Craft a Macaw's door."], item("mcwdoors:oak_cottage_door"), 1),
  ("waystone", "Waystone Roads", ["Light the way.", "Craft a waystone."], item("waystones:waystone"), 1),
- ("domum", "Architect's Hand", ["Domum Ornamentum carves your dreams.", "Craft an architect's cutter."], item("domum_ornamentum:architects_cutter"), 2),
+ ("domum", "Architect's Hand", ["Domum Ornamentum carves your dreams.", "Craft an architect's cutter."], item("domum_ornamentum:architectscutter"), 2),
  ("structurize", "Blueprint", ["A build tool, a promise.", "Craft a build tool."], item("structurize:sceptergold"), 2),
  ("handcrafted", "Handcrafted Home", ["Cosy tables, warm lamps.", "Craft a handcrafted bench."], item("handcrafted:oak_bench"), 1),
 ])

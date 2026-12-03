@@ -1,7 +1,7 @@
 from qdsl import *
 
 RACES = [
- ("human", "Human", "Stubborn, adaptable, always one more try.", "minecraft:zombie", "minecraft:villager", "Humans earn skill points faster. Prove that you deserve them: level up in the wild."),
+ ("human", "Human", "Stubborn, adaptable, always one more try.", "minecraft:zombie", "minecraft:villager_spawn_egg", "Humans earn skill points faster. Prove that you deserve them: level up in the wild."),
  ("wood_elf", "Wood Elf", "Quiet steps, quick arrows.", "crownfall:wild_elf", "minecraft:arrow", "You draw faster and fall softly. Hunt wild elves in their own woods."),
  ("dwarf", "Dwarf", "Stone is a conversation, and you start it.", "crownfall:dwarven_automaton", "minecraft:iron_pickaxe", "Mining speed is yours. Put the ringing automatons to rest."),
  ("orc", "Half-Orc", "Strength and a short temper.", "minecraft:vindicator", "minecraft:iron_axe", "Mobs flee when you roar. Test it on vindicators."),

@@ -1,7 +1,7 @@
 from qdsl import *
 from dim_a import D
 
-blue = D("everbright", "Blue Skies: Everbright and Everdawn", "blue_skies:diaspore", 5, [
+blue = D("everbright", "Blue Skies: Everbright and Everdawn", "blue_skies:diopside_gem", 5, [
  Q("everbright", "Everbright", ["A sky of blue and bright. No night, only more light.", "Enter Everbright."], dim("blue_skies:everbright"), [xpr(150), coins("gold", 2)], after=[], icon="blue_skies:everbright_portal"),
  Q("summoner", "The Summoner", ["He calls a thousand shadows to every fight.", "Defeat the Summoner."], kill("blue_skies:summoner", 1), [crate("boss_t5"), xpr(300)], icon="blue_skies:summoner_spawn_egg"),
  Q("alchemist", "The Alchemist", ["A brewer who experiments on visitors.", "Defeat the Alchemist."], kill("blue_skies:alchemist", 1), [crate("boss_t5"), xpr(300)], after=["everbright"], icon="blue_skies:alchemist_spawn_egg"),
@@ -14,8 +14,8 @@ blue["quests"].insert(3, Q("t5_gate", "Beyond the Water", ["Everdawn lies past t
 
 sunken = D("sunken", "The Sunken Kingdom", "crownfall:sunforged_ingot", 5, [
  Q("enter", "Bells Under the Waves", ["A whole capital, drowned and still ringing.", "Enter the Sunken Kingdom."], dim("crownfall:sunken_kingdom"), [xpr(150), coins("gold", 2)], after=[], icon="minecraft:prismarine_bricks"),
- Q("cathedral", "Coral Cathedral", ["Pews of coral, hymns in bubbles.", "Find a coral cathedral."], struct("crownfall:coral_cathedral"), [crate("crate_t5")], icon="minecraft:brain_coral_block"),
- Q("airhall", "Air-Pocket Halls", ["A pocket of breath, a table still laid for supper.", "Find an air-pocket hall."], struct("crownfall:air_pocket_hall"), [coins("gold", 2)], icon="minecraft:glass"),
+ Q("cathedral", "Coral Cathedral", ["Pews of coral, hymns in bubbles.", "Find a coral cathedral."], struct("crownfall:ruined_cathedral"), [crate("crate_t5")], icon="minecraft:brain_coral_block"),
+ Q("airhall", "Air-Pocket Halls", ["A pocket of breath, a table still laid for supper.", "Find an air-pocket hall."], struct("crownfall:drowned_throne"), [coins("gold", 2)], icon="minecraft:glass"),
  Q("lantern", "Lantern-Fish", ["Little lamps in the deep. Tame ones glow warm.", "Catch a lantern-fish."], kill("crownfall:lantern_fish", 5), [xpr(120)], after=["enter"], icon="crownfall:lantern_fish_bucket"),
  Q("wraiths", "Wraith Tides", ["They rise with the tide, and drop with it.", "Slay tide-wraiths."], kill("crownfall:tide_wraith", 15), [xpr(160)], after=["cathedral"], icon="crownfall:tide_wraith_spawn_egg"),
  Q("compass", "The Admiral's Compass", ["It points to a harbour that isn't there any more.", "Find the compass."], item("crownfall:admirals_compass"), [xpr(200)], after=["airhall"], icon="crownfall:admirals_compass"),
@@ -35,14 +35,14 @@ ug = D("undergarden", "The Undergarden", "undergarden:depthrock", 6, [
  Q("enter", "Fungus Skies", ["No sun, only bright mushrooms.", "Enter the Undergarden."], dim("undergarden:undergarden"), [xpr(200), coins("gold", 3)], after=[], icon="undergarden:catalyst"),
  Q("rotwalkers", "Rotwalkers", ["Slow, soft and very patient.", "Slay rotwalkers."], kill("undergarden:rotwalker", 10), [xpr(150)], icon="undergarden:rotwalker_spawn_egg"),
  Q("scintling", "Scintlings", ["They glow, then they bite.", "Slay scintlings."], kill("undergarden:scintling", 6), [xpr(150)], icon="undergarden:scintling_spawn_egg"),
- Q("masticator", "The Masticator", ["A mouth with legs. Run.", "Defeat the Masticator."], kill("undergarden:masticator", 1), [crate("crate_t6"), xpr(250)], after=["rotwalkers"], icon="undergarden:masticator_spawn_egg"),
+ Q("masticator", "The Muncher", ["A mouth with legs. Run.", "Defeat a Muncher."], kill("undergarden:muncher", 1), [crate("crate_t6"), xpr(250)], after=["rotwalkers"], icon="undergarden:muncher_spawn_egg"),
  Q("guardian", "Forgotten Guardian", ["It guards the oldest door.", "Defeat the Forgotten Guardian."], kill("undergarden:forgotten_guardian", 1), [crate("boss_t6"), xpr(400)], after=["masticator", "scintling"], icon="undergarden:forgotten_guardian_spawn_egg"),
  Q("catacombs", "The Catacombs", ["Long dead, still keeping house.", "Find a catacomb."], struct("undergarden:catacombs"), [crate("crate_t6")], after=["enter"], icon="undergarden:forgotten_block"),
 ])
 
 necro = D("necropolis", "The Hollow Necropolis", "crownfall:kings_grave_coin", 6, [
  Q("enter", "The Tomb of Kings", ["A city of the dead, built for kings who swore false.", "Enter the Hollow Necropolis."], dim("crownfall:hollow_necropolis"), [xpr(250), coins("gold", 3)], after=[], icon="minecraft:soul_lantern"),
- Q("crypt", "The Kings' Crypt", ["Each coffin has a name. Most are scratched out.", "Find a crypt."], struct("crownfall:kings_crypt"), [crate("crate_t6")], icon="minecraft:deepslate_bricks"),
+ Q("crypt", "The Kings' Crypt", ["Each coffin has a name. Most are scratched out.", "Find a crypt."], struct("crownfall:necropolis"), [crate("crate_t6")], icon="minecraft:deepslate_bricks"),
  Q("hounds", "Bone Hounds", ["Loyal to the end, which is now.", "Slay grave hounds."], kill("crownfall:grave_hound", 15), [xpr(200)], after=["enter"], icon="crownfall:grave_hound_spawn_egg"),
  Q("cultists", "Cultists", ["Chanting a name no one else remembers.", "Slay hollow cultists."], kill("crownfall:hollow_cultist", 15), [xpr(200)], after=["enter"], icon="crownfall:hollow_cultist_spawn_egg"),
  Q("lanterns", "Lamps for the Dead", ["They light the way down.", "Slay crypt-lanterns."], kill("crownfall:crypt_lantern", 10), [coins("gold", 3)], after=["crypt"], icon="crownfall:crypt_lantern_spawn_egg"),
@@ -51,8 +51,8 @@ necro = D("necropolis", "The Hollow Necropolis", "crownfall:kings_grave_coin", 6
 ])
 
 sky = D("shattered_sky", "The Shattered Sky", "minecraft:elytra", 6, [
- Q("enter", "Fallen Heavens", ["An empire of islands, still falling.", "Enter the Shattered Sky."], dim("crownfall:shattered_sky"), [xpr(300), coins("gold", 4)], after=[], icon="minecraft:cloud"),
- Q("ruins", "Sky Ruins", ["Marble bridges between nothing and nothing.", "Find sky ruins."], struct("crownfall:sky_ruins"), [crate("crate_t6")], icon="minecraft:quartz_pillar"),
+ Q("enter", "Fallen Heavens", ["An empire of islands, still falling.", "Enter the Shattered Sky."], dim("crownfall:shattered_sky"), [xpr(300), coins("gold", 4)], after=[], icon="minecraft:white_wool"),
+ Q("ruins", "Sky Ruins", ["Marble bridges between nothing and nothing.", "Find sky ruins."], struct("crownfall:storm_citadel"), [crate("crate_t6")], icon="minecraft:quartz_pillar"),
  Q("harpies", "Sky Harpies", ["Screech, swoop, regret.", "Slay sky harpies."], kill("crownfall:sky_harpy", 12), [xpr(220)], after=["enter"], icon="crownfall:sky_harpy_spawn_egg"),
  Q("storm_el", "Storm Elementals", ["Lightning with a grudge.", "Slay storm elementals."], kill("crownfall:storm_elemental", 10), [xpr(250)], after=["harpies"], icon="crownfall:storm_elemental_spawn_egg"),
  Q("whale", "Sky Whales", ["Gentle, huge and lonely. Don't hit them.", "Find a sky whale."], check(), [xpr(100)], after=["enter"], optional=True, icon="minecraft:cod_bucket"),
@@ -69,11 +69,11 @@ end = D("end", "The End", "minecraft:end_stone", 7, [
  Q("sov", "The Void Sovereign", ["The herald of the Emperor holds an empty door open.", "Defeat the Void Sovereign (optional)."], kill("crownfall:void_sovereign", 1), [crate("boss_t7"), xpr(1000)], after=["outer"], optional=True, icon="crownfall:void_sovereign_spawn_egg"),
 ])
 
-throne = D("throne", "The Throne Realm", "crownfall:crown_of_the_realm", 8, [
- Q("enter", "The Final Door", ["The Throne Gate, open at last.", "Enter the Throne Realm."], dim("crownfall:throne_realm"), [xpr(500), coins("crown", 2)], after=[], icon="crownfall:throne_gate_key"),
- Q("host", "The Hollow Host", ["A legion that doesn't know it's dead.", "Slay hollow knights."], kill("crownfall:hollow_knight", 30), [coins("crown", 2), xpr(500)], icon="crownfall:hollow_knight_spawn_egg"),
- Q("squires", "Hollow Squires", ["They carried a king's shield and never put it down.", "Slay hollow squires."], kill("crownfall:hollow_squire", 20), [coins("crown", 2)], icon="crownfall:hollow_squire_spawn_egg"),
- Q("hall", "Hall of Kings", ["Empty thrones in a row.", "Find the hall."], struct("crownfall:throne_hall"), [crate("crate_t8")], after=["host"], icon="minecraft:gold_block"),
+throne = D("throne", "The Throne Realm", "crownfall:crown_of_dawn", 8, [
+ Q("enter", "The Final Door", ["The Throne Gate, open at last.", "Enter the Throne Realm."], dim("crownfall:throne_realm"), [xpr(500), coins("crown", 2)], after=[], icon="crownfall:throne_gate_keystone"),
+ Q("host", "The Hollow Host", ["A legion that doesn't know it's dead.", "Slay hollow knights."], kill("crownfall:hollow_soldier", 30), [coins("crown", 2), xpr(500)], icon="crownfall:hollow_soldier_spawn_egg"),
+ Q("squires", "Hollow Squires", ["They carried a king's shield and never put it down.", "Slay hollow squires."], kill("crownfall:hollow_soldier", 20), [coins("crown", 2)], icon="crownfall:hollow_soldier_spawn_egg"),
+ Q("hall", "Hall of Kings", ["Empty thrones in a row.", "Find the hall."], struct("crownfall:throne_realm"), [crate("crate_t8")], after=["host"], icon="minecraft:gold_block"),
  Q("emperor", "The Emperor Falls", ["He was a father first.", "Defeat the Hollow Emperor."], kill("crownfall:hollow_emperor", 1), [crate("boss_t8"), xpr(2500)], after=["hall", "squires"], icon="crownfall:hollow_emperor_spawn_egg"),
  Q("ascend", "Ascend", ["The Throne Realm rises again. Climb.", "Begin the Ascension."], check(), [crate("crate_t8")], after=["emperor"], icon="minecraft:nether_star"),
 ])

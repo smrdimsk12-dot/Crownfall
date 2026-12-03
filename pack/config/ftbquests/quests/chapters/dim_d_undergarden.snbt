@@ -85,18 +85,18 @@
 			]
 		}
 		{
-			title: "The Masticator"
-			icon: "undergarden:masticator_spawn_egg"
+			title: "The Muncher"
+			icon: "undergarden:muncher_spawn_egg"
 			x: 3.0d
 			y: 0.75d
-			description: ["A mouth with legs. Run.", "Defeat the Masticator."]
+			description: ["A mouth with legs. Run.", "Defeat a Muncher."]
 			dependencies: ["54DE27CCED082F5A"]
 			id: "F8265F944B07A3AE"
 			tasks: [
 				{
 					id: "65AB02392C092642"
 					type: "kill"
-					entity: "undergarden:masticator"
+					entity: "undergarden:muncher"
 					value: 1L
 				}
 			]

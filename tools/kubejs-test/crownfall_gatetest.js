@@ -99,7 +99,7 @@ function gtRun(server) {
   }
   let fp = $GTFakePlayerFactory.get(level, new $GTGameProfile($GTUUID.fromString('c0ffee00-0000-4000-8000-00000000cf01'), GT_NAME))
   fp.getInventory().clearContent()  // the factory reuses the same fake player between runs
-  let gates = () => { const s = []; for (let n = 1; n <= 7; n++) if ($GTStages.hasStage(fp, 'crownfall:gate_' + n)) s.push(n); return s.join(',') || 'none' }
+  let gates = () => { const s = []; for (let n = 1; n <= 8; n++) if ($GTStages.hasStage(fp, 'crownfall:gate_' + n)) s.push(n); return s.join(',') || 'none' }
 
   // ---- 1. fresh player
   lines.push('', '## 1. New player (no gates)')
@@ -155,6 +155,53 @@ function gtRun(server) {
   check(global.crownfallMissingDimGate(fp, 'twilightforest:twilight_forest') == null, 'Twilight Forest is open')
   check(global.crownfallMissingDimGate(fp, 'minecraft:the_nether') != null, 'Nether still sealed')
   check(gtRestrictedCount(fp, gtTagItems(4))[0] == gtTagItems(4).length, 'T4 items still locked')
+
+  // ---- 6. the rest of the ladder: key items, boss table, every dimension gate
+  lines.push('', '## 6. Gates 3 to 8 (key items, bosses, dimensions)')
+  const wantKeys = {
+    'crownfall:shard_of_wood': 3, 'crownfall:shard_of_fire': 4, 'crownfall:shard_of_water': 5,
+    'crownfall:shard_of_stone': 6, 'crownfall:shard_of_sky': 6, 'crownfall:heart_of_the_end': 7
+  }
+  for (const id in wantKeys) {
+    check(global.CROWNFALL_KEY_ITEMS[id] == wantKeys[id], id + ' is the key item of gate_' + wantKeys[id])
+    check($GTRegistries.ITEM.containsKey(new $GTRL(id)), id + ' exists in the item registry')
+  }
+  const wantBosses = {
+    'crownfall:storm_paladin': 6, 'crownfall:hollow_king': 6, 'crownfall:void_sovereign': 7,
+    'minecraft:ender_dragon': 7, 'crownfall:hollow_emperor': 8
+  }
+  for (const id in wantBosses) {
+    check(global.CROWNFALL_GATE_BOSSES[id] == wantBosses[id], id + ' grants gate_' + wantBosses[id])
+    check($GTRegistries.ENTITY_TYPE.containsKey(new $GTRL(id)), id + ' exists in the entity registry')
+  }
+  // The six custom dimensions are gated, and each exists as a level.
+  const customDims = ['verdant_reach', 'emberforge_highlands', 'sunken_kingdom', 'hollow_necropolis', 'shattered_sky', 'throne_realm']
+  let levels = []
+  server.getAllLevels().forEach(l => levels.push(String(l.dimension)))
+  customDims.forEach(d => {
+    let id = 'crownfall:' + d
+    check(global.CROWNFALL_DIM_GATES[id] != null, id + ' has a dimension gate (' + global.CROWNFALL_DIM_GATES[id] + ')')
+    check(levels.indexOf(id) >= 0, id + ' is a loaded level')
+  })
+  // Walk up the ladder with key items: after each gate the dimensions that need it open and no later one does.
+  const steps = [['crownfall:shard_of_wood', 3], ['crownfall:shard_of_fire', 4], ['crownfall:shard_of_water', 5],
+                 ['crownfall:shard_of_sky', 6], ['crownfall:heart_of_the_end', 7]]
+  steps.forEach(([item, n]) => {
+    fp.getInventory().add(Item.of(item))
+    global.crownfallCheckKeyItems(fp)
+    check(gates() == (() => { const a = []; for (let g = 1; g <= n; g++) a.push(g); return a.join(',') })(), item + ' grants gate_' + n + ' (gates: ' + gates() + ')')
+    for (const dim in global.CROWNFALL_DIM_GATES) {
+      let need = parseInt(String(global.CROWNFALL_DIM_GATES[dim]).split('_')[1])
+      let open = global.crownfallMissingDimGate(fp, dim) == null
+      check(open == (need <= n), dim + ' is ' + (need <= n ? 'open' : 'sealed') + ' after gate_' + n)
+    }
+    if (n < 8) {
+      let nextTier = gtTagItems(n + 2)
+      check(gtRestrictedCount(fp, gtTagItems(n + 1))[0] == 0, 'T' + (n + 1) + ' items are usable after gate_' + n)
+      if (nextTier.length) check(gtRestrictedCount(fp, nextTier)[0] == nextTier.length, 'T' + (n + 2) + ' items still locked after gate_' + n)
+    }
+  })
+  check(global.crownfallGrantGate(fp, 8, 'test: hollow_emperor') && gates() == '1,2,3,4,5,6,7,8', 'the Hollow Emperor grants gate_8 (gates: ' + gates() + ')')
 
   // ---- 5. nerfs are live
   lines.push('', '## 5. Gear caps')

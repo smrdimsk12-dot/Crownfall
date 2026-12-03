@@ -87,7 +87,7 @@
 				{
 					id: "7D9EEE286005ED2C"
 					type: "structure"
-					structure: "twilightforest:hollow_hill"
+					structure: "twilightforest:large_hollow_hill"
 				}
 			]
 			rewards: [
@@ -171,7 +171,7 @@
 				{
 					id: "6E8928075F6DDCC6"
 					type: "structure"
-					structure: "crownfall:canopy_ruins"
+					structure: "crownfall:heartwood_glade"
 				}
 			]
 			rewards: [
@@ -199,7 +199,7 @@
 				{
 					id: "683BBBF966BB0005"
 					type: "structure"
-					structure: "crownfall:root_tunnel"
+					structure: "crownfall:heartwood_glade"
 				}
 			]
 			rewards: [
@@ -261,7 +261,7 @@
 				{
 					id: "6B5ADF1427CA19D5"
 					type: "structure"
-					structure: "dungeons_arise:shiverstone_citadel"
+					structure: "dungeons_arise:keep_kayra"
 				}
 			]
 			rewards: [

@@ -86,7 +86,7 @@
 				{
 					id: "A60F88A01D6E3A39"
 					type: "structure"
-					structure: "crownfall:canopy_ruins"
+					structure: "crownfall:heartwood_glade"
 				}
 			]
 			rewards: [
@@ -118,7 +118,7 @@
 				{
 					id: "56DB8A44C2E02BC9"
 					type: "structure"
-					structure: "crownfall:rail_cart_dungeon"
+					structure: "crownfall:great_forge"
 				}
 			]
 			rewards: [
@@ -150,7 +150,7 @@
 				{
 					id: "DD77C35FD79BF9A1"
 					type: "structure"
-					structure: "crownfall:coral_cathedral"
+					structure: "crownfall:ruined_cathedral"
 				}
 			]
 			rewards: [
@@ -182,7 +182,7 @@
 				{
 					id: "397996052639F171"
 					type: "structure"
-					structure: "crownfall:kings_crypt"
+					structure: "crownfall:necropolis"
 				}
 			]
 			rewards: [
@@ -246,7 +246,7 @@
 				{
 					id: "36F529AF5AAB0C3A"
 					type: "structure"
-					structure: "crownfall:throne_hall"
+					structure: "crownfall:throne_realm"
 				}
 			]
 			rewards: [

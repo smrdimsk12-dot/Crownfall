@@ -547,7 +547,7 @@
 				{
 					id: "346B76A3B374B250"
 					type: "item"
-					item: {id: "occultism:dowsing_rod", Count: 1}
+					item: {id: "occultism:divination_rod", Count: 1}
 					count: 1L
 				}
 			]

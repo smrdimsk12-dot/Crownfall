@@ -109,7 +109,7 @@
 				{
 					id: "1F14813088772F2F"
 					type: "structure"
-					structure: "blue_skies:summoner_house"
+					structure: "blue_skies:nature_dungeon"
 				}
 			]
 			rewards: [
@@ -137,7 +137,7 @@
 				{
 					id: "F3E57D993132EDAE"
 					type: "structure"
-					structure: "crownfall:coral_cathedral"
+					structure: "crownfall:ruined_cathedral"
 				}
 				{
 					id: "597A099AC64C1785"
@@ -171,7 +171,7 @@
 				{
 					id: "12E0AD9D24C8E3B8"
 					type: "structure"
-					structure: "crownfall:air_pocket_hall"
+					structure: "crownfall:drowned_throne"
 				}
 				{
 					id: "D0B543F4A97C6AF6"
@@ -233,7 +233,7 @@
 				{
 					id: "F75B58ECCA3A4556"
 					type: "structure"
-					structure: "aquamirae:ship"
+					structure: "aquamirae:pirate_ship"
 				}
 			]
 			rewards: [

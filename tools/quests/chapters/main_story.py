@@ -76,7 +76,7 @@ t4 = chapter("t4", "Chapter IV: Champion", "crownfall:shard_of_fire", [
 # ---------------- T5 Paladin ----------------
 t5 = chapter("t5", "Chapter V: Paladin", "crownfall:shard_of_water", [
  Q("aether", "Above the Clouds", ["Gold clouds, blue silence. Even Aldric is quiet.", "Rise to the Aether."], dim("aether:the_aether"), [xpr(200), coins("gold", 2)], after=["t4:shard_fire"], icon="aether:blue_aercloud"),
- Q("everbright", "Everbright", ["A sky realm of glass and endless noon.", "Enter Blue Skies' Everbright."], dim("blue_skies:everbright"), [xpr(200)], after=["t4:shard_fire"], icon="blue_skies:diaspore_ore"),
+ Q("everbright", "Everbright", ["A sky realm of glass and endless noon.", "Enter Blue Skies' Everbright."], dim("blue_skies:everbright"), [xpr(200)], after=["t4:shard_fire"], icon="blue_skies:everbright_diopside_ore"),
  Q("sunken", "The Sunken Kingdom", ["A capital under the waves, its bells still ringing.", "Dive into the Sunken Kingdom."], dim("crownfall:sunken_kingdom"), [xpr(200), coins("gold", 2)], after=["t4:shard_fire"], icon="crownfall:coral_knight_spawn_egg"),
  Q("wraiths", "Tide-Wraiths", ["Drowned sailors with long memories.", "Dispel the tide-wraiths."], kill("crownfall:tide_wraith", 12), [coins("gold", 2), xpr(220)], after=["sunken"], icon="crownfall:tide_wraith_spawn_egg"),
  Q("coral", "Coral Knights", ["The Admiral's honour guard, grown over with reef.", "Break their line."], kill("crownfall:coral_knight", 8), [coins("gold", 2), xpr(230)], after=["sunken"], icon="crownfall:coral_knight_spawn_egg"),
@@ -112,16 +112,16 @@ t7 = chapter("t7", "Chapter VII: Crownbearer", "minecraft:dragon_egg", [
  Q("dragon", "The Ender Dragon", ["The oldest beast the world has. Aldric nods, once. \"Hit it where it hurts.\"", "Slay the Ender Dragon."], kill("minecraft:ender_dragon", 1), [crate("boss_t7"), xpr(1500)], after=["end_city"], size=1.5, icon="minecraft:dragon_head"),
  Q("heart", "Heart of the End", ["Hewn from the dragon egg, a heart that beats a few seconds behind yours.", "Take it."], [item("crownfall:heart_of_the_end"), gate(7)], [coins("crown", 2), xpr(1200)], after=["dragon"], size=1.25, icon="crownfall:heart_of_the_end"),
  Q("elytra", "Wings at Last", ["You stand on the edge of an End ship and step off.", "The sky is yours."], adv("minecraft:end/elytra"), [coins("gold", 6), xpr(500)], after=["heart"], icon="minecraft:elytra"),
- Q("reforge", "Reforge the Crown", ["Five shards, one heart. The Crown is whole but silent. Inside it, a girl's voice, very far away.", "She says: \"Please hurry.\""], [item("crownfall:shard_of_wood"), item("crownfall:shard_of_fire"), item("crownfall:shard_of_water"), item("crownfall:shard_of_stone"), item("crownfall:shard_of_sky")], [crate("crate_t7"), xpr(1000)], after=["heart"], size=1.25, icon="crownfall:crown_of_the_realm"),
+ Q("reforge", "Reforge the Crown", ["Five shards, one heart. The Crown is whole but silent. Inside it, a girl's voice, very far away.", "She says: \"Please hurry.\""], [item("crownfall:shard_of_wood"), item("crownfall:shard_of_fire"), item("crownfall:shard_of_water"), item("crownfall:shard_of_stone"), item("crownfall:shard_of_sky")], [crate("crate_t7"), xpr(1000)], after=["heart"], size=1.25, icon="crownfall:crown_of_dawn"),
 ])
 
 # ---------------- T8 Legend ----------------
-t8 = chapter("t8", "Chapter VIII: Legend", "crownfall:crown_of_the_realm", [
- Q("throne_gate", "The Throne Gate", ["Five shards, a heart, and a bad feeling. Assemble the Gate.", "Aldric stands with his back to the arch."], item("crownfall:throne_gate_key"), [xpr(1000)], after=["t7:reforge"], icon="crownfall:throne_gate_key"),
+t8 = chapter("t8", "Chapter VIII: Legend", "crownfall:crown_of_dawn", [
+ Q("throne_gate", "The Throne Gate", ["Five shards, a heart, and a bad feeling. Assemble the Gate.", "Aldric stands with his back to the arch."], item("crownfall:throne_gate_keystone"), [xpr(1000)], after=["t7:reforge"], icon="crownfall:throne_gate_keystone"),
  Q("last_words", "What Aldric Said", ["\"Go. I have held a door open before. This time I'll do it right.\"", "You do not look back. You do, a little."], check(), [coins("crown", 2)], after=["throne_gate"], icon="minecraft:white_banner"),
  Q("throne_realm", "The Throne Realm", ["A palace where the floors remember.", "Cross the gate."], dim("crownfall:throne_realm"), [coins("crown", 2), xpr(1500)], after=["last_words"], icon="crownfall:hollow_cultist_spawn_egg"),
- Q("host", "The Hollow Host", ["They kneel to a king who isn't there.", "Cut your way through the Host."], kill("crownfall:hollow_knight", 20), [coins("crown", 3), xpr(1600)], after=["throne_realm"], icon="crownfall:hollow_knight_spawn_egg"),
- Q("hall", "The Hall of Kings", ["Every throne holds an empty suit of armor.", "Walk the Hall."], struct("crownfall:throne_hall"), [coins("crown", 3)], after=["host"], icon="minecraft:gold_block"),
+ Q("host", "The Hollow Host", ["They kneel to a king who isn't there.", "Cut your way through the Host."], kill("crownfall:hollow_soldier", 20), [coins("crown", 3), xpr(1600)], after=["throne_realm"], icon="crownfall:hollow_soldier_spawn_egg"),
+ Q("hall", "The Hall of Kings", ["Every throne holds an empty suit of armor.", "Walk the Hall."], struct("crownfall:throne_realm"), [coins("crown", 3)], after=["host"], icon="minecraft:gold_block"),
  Q("emperor", "The Hollow Emperor", ["In his last phase you see Caedmon, just for a moment.", "To end it, you must release Elowen from the Crown."], kill("crownfall:hollow_emperor", 1), [crate("boss_t8"), xpr(5000)], after=["hall"], size=1.5, icon="crownfall:hollow_emperor_spawn_egg"),
  Q("release", "Elowen", ["She laughs once, like the shard did. Caedmon remembers his name, and holds her. Both are gone.", "The Crown is yours."], check(), [coins("crown", 5), xpr(3000)], after=["emperor"], icon="minecraft:amethyst_shard"),
  Q("wear", "Wear the Crown", ["Or set it on the head of a kingdom that doesn't exist yet.", "Choose. Either is allowed."], check(), [crate("crate_t8")], after=["release"], icon="minecraft:golden_helmet"),

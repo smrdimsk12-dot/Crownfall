@@ -39,7 +39,7 @@
 		}
 		{
 			title: "Everbright"
-			icon: "blue_skies:diaspore_ore"
+			icon: "blue_skies:everbright_diopside_ore"
 			x: 0.0d
 			y: 0.0d
 			description: ["A sky realm of glass and endless noon.", "Enter Blue Skies' Everbright."]

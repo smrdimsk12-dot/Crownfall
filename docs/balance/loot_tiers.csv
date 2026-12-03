@@ -74,9 +74,6 @@ aquamirae:chests/frozen_chest,aquamirae,T2,L2,T2,cap (crownfall/loot.js),yes,dim
 aquamirae:chests/maze_camp_chest,aquamirae,T2,L2,T2,cap (crownfall/loot.js),yes,dimension/mod aquamirae
 aquamirae:chests/ship_1,aquamirae,T2,L2,T2,cap (crownfall/loot.js),yes,dimension/mod aquamirae
 aquamirae:chests/ship_2,aquamirae,T2,L2,T2,cap (crownfall/loot.js),yes,dimension/mod aquamirae
-ars_additions:chests/arcane_library,ars_additions,T2,L2,T2,cap (crownfall/loot.js),yes,overworld default
-ars_additions:chests/nexus_tower,ars_additions,T2,L2,T2,cap (crownfall/loot.js),yes,overworld default
-ars_additions:chests/ruined_portal,ars_additions,T2,L2,T2,cap (crownfall/loot.js),yes,overworld default
 ars_nouveau:blocks/archwood_chest,ars_nouveau,T2,L2,T2,cap (crownfall/loot.js),yes,overworld default
 artifacts:chests/campsite_barrel,artifacts,T2,L2,T2,cap (crownfall/loot.js),yes,overworld default
 artifacts:chests/campsite_barrel/cobblestone,artifacts,T2,L2,T2,cap (crownfall/loot.js),yes,overworld default
@@ -315,6 +312,34 @@ chalk:chests/desert_pyramid_chalk_loot,chalk,T2,L2,T2,cap (crownfall/loot.js),ye
 chalk:chests/simple_dungeon_chalk_loot,chalk,T2,L2,T2,cap (crownfall/loot.js),yes,overworld default
 chalk:chests/village_chalk_loot,chalk,T2,L2,T2,cap (crownfall/loot.js),yes,overworld default
 conjurer_illager:chests/dressing_room,conjurer_illager,T2,L2,T2,cap (crownfall/loot.js),yes,overworld default
+crownfall:chests/bandit_fort,crownfall,T2,L2,T2,cap (crownfall/loot.js),yes,overworld default
+crownfall:chests/bandit_fort_reward,crownfall,T3,L3,T3,cap (crownfall/loot.js),yes,keyword elite
+crownfall:chests/colossus_court,crownfall,T2,L2,T2,cap (crownfall/loot.js),yes,overworld default
+crownfall:chests/colossus_court_reward,crownfall,T3,L3,T3,cap (crownfall/loot.js),yes,keyword elite
+crownfall:chests/drowned_throne,crownfall,T3,L3,T3,cap (crownfall/loot.js),yes,keyword elite
+crownfall:chests/drowned_throne_reward,crownfall,T3,L3,T3,cap (crownfall/loot.js),yes,keyword elite
+crownfall:chests/goblin_warrens,crownfall,T2,L2,T2,cap (crownfall/loot.js),yes,overworld default
+crownfall:chests/goblin_warrens_reward,crownfall,T3,L3,T3,cap (crownfall/loot.js),yes,keyword elite
+crownfall:chests/great_forge,crownfall,T2,L2,T2,cap (crownfall/loot.js),yes,overworld default
+crownfall:chests/great_forge_reward,crownfall,T3,L3,T3,cap (crownfall/loot.js),yes,keyword elite
+crownfall:chests/heartwood_glade,crownfall,T2,L2,T2,cap (crownfall/loot.js),yes,overworld default
+crownfall:chests/heartwood_glade_reward,crownfall,T3,L3,T3,cap (crownfall/loot.js),yes,keyword elite
+crownfall:chests/heralds_landing,crownfall,T2,L2,T2,cap (crownfall/loot.js),yes,overworld default
+crownfall:chests/heralds_landing_reward,crownfall,T3,L3,T3,cap (crownfall/loot.js),yes,keyword elite
+crownfall:chests/knight_keep,crownfall,T2,L2,T2,cap (crownfall/loot.js),yes,overworld default
+crownfall:chests/knight_keep_reward,crownfall,T3,L3,T3,cap (crownfall/loot.js),yes,keyword elite
+crownfall:chests/mire_witch_hut,crownfall,T2,L2,T2,cap (crownfall/loot.js),yes,overworld default
+crownfall:chests/necropolis,crownfall,T2,L2,T2,cap (crownfall/loot.js),yes,overworld default
+crownfall:chests/necropolis_reward,crownfall,T3,L3,T3,cap (crownfall/loot.js),yes,keyword elite
+crownfall:chests/oath_shrine,crownfall,T2,L2,T2,cap (crownfall/loot.js),yes,overworld default
+crownfall:chests/ruined_cathedral,crownfall,T2,L2,T2,cap (crownfall/loot.js),yes,overworld default
+crownfall:chests/ruined_cathedral_reward,crownfall,T3,L3,T3,cap (crownfall/loot.js),yes,keyword elite
+crownfall:chests/storm_citadel,crownfall,T2,L2,T2,cap (crownfall/loot.js),yes,overworld default
+crownfall:chests/storm_citadel_reward,crownfall,T3,L3,T3,cap (crownfall/loot.js),yes,keyword elite
+crownfall:chests/throne_realm,crownfall,T3,L3,T3,cap (crownfall/loot.js),yes,keyword elite
+crownfall:chests/throne_realm_reward,crownfall,T3,L3,T3,cap (crownfall/loot.js),yes,keyword elite
+crownfall:chests/witch_lair,crownfall,T2,L2,T2,cap (crownfall/loot.js),yes,overworld default
+crownfall:chests/witch_lair_reward,crownfall,T3,L3,T3,cap (crownfall/loot.js),yes,keyword elite
 ctov:chests/village/village_badlands_house,ctov,T2,L2,T2,cap (crownfall/loot.js),yes,overworld default
 ctov:chests/village/village_bakery,ctov,T2,L2,T2,cap (crownfall/loot.js),yes,overworld default
 ctov:chests/village/village_beach_house,ctov,T2,L2,T2,cap (crownfall/loot.js),yes,overworld default
@@ -664,13 +689,6 @@ exposure:chests/shipwreck_map,exposure,T2,L2,T2,cap (crownfall/loot.js),yes,over
 exposure:chests/simple_dungeon,exposure,T2,L2,T2,cap (crownfall/loot.js),yes,overworld default
 exposure:chests/stronghold_crossing,exposure,T2,L2,T2,cap (crownfall/loot.js),yes,overworld default
 exposure:chests/village_plains_house,exposure,T2,L2,T2,cap (crownfall/loot.js),yes,overworld default
-fantasyfurniture:blocks/bone/skeleton/chest,fantasyfurniture,T2,L2,T2,cap (crownfall/loot.js),yes,overworld default
-fantasyfurniture:blocks/bone/wither/chest,fantasyfurniture,T2,L2,T2,cap (crownfall/loot.js),yes,overworld default
-fantasyfurniture:blocks/dunmer/chest,fantasyfurniture,T2,L2,T2,cap (crownfall/loot.js),yes,overworld default
-fantasyfurniture:blocks/necrolord/chest,fantasyfurniture,T2,L2,T2,cap (crownfall/loot.js),yes,overworld default
-fantasyfurniture:blocks/nordic/chest,fantasyfurniture,T2,L2,T2,cap (crownfall/loot.js),yes,overworld default
-fantasyfurniture:blocks/royal/chest,fantasyfurniture,T2,L2,T2,cap (crownfall/loot.js),yes,overworld default
-fantasyfurniture:blocks/venthyr/chest,fantasyfurniture,T2,L2,T2,cap (crownfall/loot.js),yes,overworld default
 farmersdelight:chests/fd_abandoned_mineshaft,farmersdelight,T2,L2,T2,cap (crownfall/loot.js),yes,overworld default
 farmersdelight:chests/fd_bastion_hoglin_stable,farmersdelight,T4,L4,T4,cap (crownfall/loot.js),yes,keyword nether
 farmersdelight:chests/fd_bastion_treasure,farmersdelight,T4,L4,T4,cap (crownfall/loot.js),yes,keyword nether
@@ -721,8 +739,6 @@ graveyard:chests/small_loot,graveyard,T2,L2,T2,cap (crownfall/loot.js),yes,overw
 graveyard:chests/swamp_graveyard_loot,graveyard,T2,L2,T2,cap (crownfall/loot.js),yes,overworld default
 graveyard:chests/totem_loot,graveyard,T2,L2,T2,cap (crownfall/loot.js),yes,overworld default
 graveyard:chests/vase_loot,graveyard,T2,L2,T2,cap (crownfall/loot.js),yes,overworld default
-grimoireofgaia:entities/chest,grimoireofgaia,T2,L2,T2,cap (crownfall/loot.js),yes,overworld default
-grimoireofgaia:entities/chest_tables,grimoireofgaia,T2,L2,T2,cap (crownfall/loot.js),yes,overworld default
 hopo:chests/portal/better_ruined_portal,hopo,T2,L2,T2,cap (crownfall/loot.js),yes,overworld default
 hopo:chests/portal/dripstone_portal,hopo,T2,L2,T2,cap (crownfall/loot.js),yes,overworld default
 hopo:chests/portal/lush_portal,hopo,T2,L2,T2,cap (crownfall/loot.js),yes,overworld default
@@ -914,7 +930,6 @@ minecraft:chests/village/village_temple,minecraft,T0,L0,T0,cap (crownfall/loot.j
 minecraft:chests/village/village_toolsmith,minecraft,T0,L0,T0,cap (crownfall/loot.js),yes,vanilla
 minecraft:chests/village/village_weaponsmith,minecraft,T0,L0,T0,cap (crownfall/loot.js),yes,vanilla
 minecraft:chests/woodland_mansion,minecraft,T2,L2,T2,cap (crownfall/loot.js),yes,vanilla
-miners_delight:chests/md_abandoned_mineshaft,miners_delight,T2,L2,T2,cap (crownfall/loot.js),yes,overworld default
 mns:chests/dragon_arena/epic,mns,T2,L2,T2,cap (crownfall/loot.js),yes,overworld default
 mns:chests/dragon_arena/main_barrel,mns,T2,L2,T2,cap (crownfall/loot.js),yes,overworld default
 mns:chests/dragon_arena/mid,mns,T2,L2,T2,cap (crownfall/loot.js),yes,overworld default
@@ -1093,12 +1108,6 @@ quark:blocks/spruce_chest,quark,T2,L2,T2,cap (crownfall/loot.js),yes,overworld d
 quark:blocks/spruce_trapped_chest,quark,T2,L2,T2,cap (crownfall/loot.js),yes,overworld default
 quark:blocks/warped_chest,quark,T4,L4,T4,cap (crownfall/loot.js),yes,keyword nether
 quark:blocks/warped_trapped_chest,quark,T4,L4,T4,cap (crownfall/loot.js),yes,keyword nether
-rats:chest/hammocks,rats,T2,L2,T2,cap (crownfall/loot.js),yes,overworld default
-rats:chest/igloos,rats,T2,L2,T2,cap (crownfall/loot.js),yes,overworld default
-rats:chest/pet_shop,rats,T2,L2,T2,cap (crownfall/loot.js),yes,overworld default
-rats:chest/pet_shop_upstairs,rats,T2,L2,T2,cap (crownfall/loot.js),yes,overworld default
-rats:chest/plague_doctor_hut,rats,T2,L2,T2,cap (crownfall/loot.js),yes,overworld default
-rats:chest/tubes,rats,T2,L2,T2,cap (crownfall/loot.js),yes,overworld default
 repurposed_structures:chests/ancient_cities/end,repurposed_structures,T7,L7,T7,cap (crownfall/loot.js),yes,keyword end_city
 repurposed_structures:chests/ancient_cities/end_spawner_box,repurposed_structures,T7,L7,T7,cap (crownfall/loot.js),yes,keyword end_city
 repurposed_structures:chests/ancient_cities/nether,repurposed_structures,T4,L4,T4,cap (crownfall/loot.js),yes,keyword nether

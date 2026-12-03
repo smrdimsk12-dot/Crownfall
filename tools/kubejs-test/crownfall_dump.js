@@ -60,7 +60,20 @@ function crownfallDump(server) {
   let dims = []
   let dit = server.levelKeys().iterator()
   while (dit.hasNext()) dims.push(String(dit.next().location()))
-  JsonIO.write('kubejs/exports/crownfall_dump.json', { items: items, entities: entities, lootTables: tables, dimensions: dims })
+  // Registries the quest book refers to (tools/quests/check_ids.py).
+  let Registries = Java.loadClass('net.minecraft.core.registries.Registries')
+  let keysOf = key => {
+    let out = []
+    let kit = server.registryAccess().registryOrThrow(key).keySet().iterator()
+    while (kit.hasNext()) out.push(String(kit.next()))
+    return out
+  }
+  let structures = keysOf(Registries.STRUCTURE)
+  let biomes = keysOf(Registries.BIOME)
+  let advancements = []
+  let ait = server.getAdvancements().getAllAdvancements().iterator()
+  while (ait.hasNext()) advancements.push(String(ait.next().getId()))
+  JsonIO.write('kubejs/exports/crownfall_dump.json', { items: items, entities: entities, lootTables: tables, dimensions: dims, structures: structures, biomes: biomes, advancements: advancements })
   console.info('[crownfall-dump] items=' + items.length + ' entities=' + entities.length + ' tables=' + tables.length + ' dims=' + dims.length)
 }
 

@@ -19,7 +19,7 @@
 				{
 					id: "63877CD0AC5431EA"
 					type: "biome"
-					biome: "aquamirae:frozen_deep"
+					biome: "aquamirae:ice_maze"
 				}
 			]
 			rewards: [
@@ -73,7 +73,7 @@
 				{
 					id: "432ADFB0DE8E3070"
 					type: "structure"
-					structure: "aquamirae:ship"
+					structure: "aquamirae:pirate_ship"
 				}
 			]
 			rewards: [

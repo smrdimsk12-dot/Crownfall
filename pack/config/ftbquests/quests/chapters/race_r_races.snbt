@@ -40,7 +40,7 @@
 		}
 		{
 			title: "Human: Trial"
-			icon: "minecraft:villager"
+			icon: "minecraft:villager_spawn_egg"
 			x: 3.0d
 			y: -3.0d
 			description: [

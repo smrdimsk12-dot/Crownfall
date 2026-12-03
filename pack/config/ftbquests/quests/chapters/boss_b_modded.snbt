@@ -10,7 +10,7 @@
 	quests: [
 		{
 			title: "Ferrous Wroughtnaut"
-			icon: "mowziesmobs:ferrous_wroughtnaut_spawn_egg"
+			icon: "mowziesmobs:wroughtnaut_spawn_egg"
 			x: 0.0d
 			y: -4.5d
 			description: ["Iron, anger and a very big axe.", "Defeat Ferrous Wroughtnaut."]
@@ -68,7 +68,7 @@
 		}
 		{
 			title: "Barako, the Sun Chief"
-			icon: "mowziesmobs:barako_spawn_egg"
+			icon: "mowziesmobs:umvuthi_spawn_egg"
 			x: 0.0d
 			y: -1.5d
 			description: [
@@ -81,7 +81,7 @@
 				{
 					id: "A1DD7933265B9DBF"
 					type: "kill"
-					entity: "mowziesmobs:barako"
+					entity: "mowziesmobs:umvuthi"
 					value: 1L
 				}
 			]
@@ -335,7 +335,7 @@
 		}
 		{
 			title: "The Night Lich"
-			icon: "bosses_of_mass_destruction:lich_spawn_egg"
+			icon: "bosses_of_mass_destruction:soul_star"
 			x: 1.5d
 			y: 1.5d
 			description: ["Magic, missiles, moonlight.", "Defeat The Night Lich."]
@@ -364,7 +364,7 @@
 		}
 		{
 			title: "Obsidilith"
-			icon: "bosses_of_mass_destruction:obsidilith_spawn_egg"
+			icon: "bosses_of_mass_destruction:obsidilith_rune"
 			x: 1.5d
 			y: 3.0d
 			description: ["A pillar of fury in the Nether.", "Defeat Obsidilith."]
@@ -393,7 +393,7 @@
 		}
 		{
 			title: "Void Blossom"
-			icon: "bosses_of_mass_destruction:void_blossom_spawn_egg"
+			icon: "bosses_of_mass_destruction:void_blossom"
 			x: 1.5d
 			y: 4.5d
 			description: ["It blooms where the world ends.", "Defeat Void Blossom."]
@@ -422,7 +422,7 @@
 		}
 		{
 			title: "The Gauntlet"
-			icon: "bosses_of_mass_destruction:gauntlet_spawn_egg"
+			icon: "bosses_of_mass_destruction:gauntlet_blackstone"
 			x: 3.0d
 			y: -4.5d
 			description: ["A fist the size of a house.", "Defeat The Gauntlet."]

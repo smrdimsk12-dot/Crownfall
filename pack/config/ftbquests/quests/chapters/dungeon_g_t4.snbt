@@ -19,7 +19,7 @@
 				{
 					id: "3BE0CC5394F833E7"
 					type: "structure"
-					structure: "crownfall:rail_cart_dungeon"
+					structure: "crownfall:great_forge"
 				}
 				{
 					id: "ACB5E10A8F59CB85"
@@ -53,7 +53,7 @@
 				{
 					id: "956E0A40A171E238"
 					type: "structure"
-					structure: "crownfall:basalt_city"
+					structure: "crownfall:great_forge"
 				}
 				{
 					id: "AB826C17D3B57D9A"
@@ -183,7 +183,7 @@
 				{
 					id: "7CECD18B2A2038C6"
 					type: "structure"
-					structure: "mns_moogs_nether_structures:nether_stronghold"
+					structure: "mns:mega_fortress"
 				}
 			]
 			rewards: [
@@ -239,7 +239,7 @@
 				{
 					id: "E2ED0C6873DAAE3C"
 					type: "structure"
-					structure: "incendium:nether_castle"
+					structure: "incendium:forbidden_castle"
 				}
 			]
 			rewards: [

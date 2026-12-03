@@ -53,7 +53,7 @@
 				{
 					id: "794A53D04A50B00F"
 					type: "structure"
-					structure: "crownfall:goblin_warren"
+					structure: "crownfall:goblin_warrens"
 				}
 				{
 					id: "7E0769F74A530C29"
@@ -87,7 +87,7 @@
 				{
 					id: "41C69177BE496841"
 					type: "structure"
-					structure: "crownfall:watchtower_chain"
+					structure: "crownfall:bandit_fort"
 				}
 				{
 					id: "5CF31D7B05E293D5"
@@ -223,7 +223,7 @@
 				{
 					id: "A7B695D1EE222554"
 					type: "structure"
-					structure: "bettermineshafts:mineshaft"
+					structure: "bettermineshafts:mineshaft_oak"
 				}
 			]
 			rewards: [

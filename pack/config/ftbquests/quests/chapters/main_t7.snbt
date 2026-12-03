@@ -302,7 +302,7 @@
 		}
 		{
 			title: "Reforge the Crown"
-			icon: "crownfall:crown_of_the_realm"
+			icon: "crownfall:crown_of_dawn"
 			x: 9.0d
 			y: 0.75d
 			description: [

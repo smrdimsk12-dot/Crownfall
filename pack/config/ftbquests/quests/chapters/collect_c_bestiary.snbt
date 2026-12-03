@@ -547,60 +547,30 @@
 			]
 		}
 		{
-			title: "Hollow Knight"
-			icon: "crownfall:hollow_knight_spawn_egg"
+			title: "Hollow Soldier"
+			icon: "crownfall:hollow_soldier_spawn_egg"
 			x: 4.5d
 			y: 0.0d
-			description: ["A suit of armor, nothing inside.", "Defeat a Hollow Knight to record it."]
+			description: ["A suit of armor, nothing inside.", "Defeat a Hollow Soldier to record it."]
 			dependencies: ["CB2518DEF32BF4C3"]
-			id: "4A57C03EF50106EE"
+			id: "A3DA1C043B1D0DD5"
 			tasks: [
 				{
-					id: "AC5D699CDF6A5D0A"
+					id: "DCC82A34568FE659"
 					type: "kill"
-					entity: "crownfall:hollow_knight"
+					entity: "crownfall:hollow_soldier"
 					value: 3L
 				}
 			]
 			rewards: [
 				{
-					id: "952207704B15DF78"
+					id: "926B62FC0C6611C5"
 					type: "item"
 					item: {id: "lightmanscurrency:coin_iron", Count: 1}
 					count: 11
 				}
 				{
-					id: "C6786748389B28DC"
-					type: "xp"
-					xp: 160
-				}
-			]
-		}
-		{
-			title: "Hollow Squire"
-			icon: "crownfall:hollow_squire_spawn_egg"
-			x: 4.5d
-			y: 1.5d
-			description: ["Carries a shield for no one.", "Defeat a Hollow Squire to record it."]
-			dependencies: ["CB2518DEF32BF4C3"]
-			id: "9F92E26FF0C85D17"
-			tasks: [
-				{
-					id: "CD70B03876A7D24F"
-					type: "kill"
-					entity: "crownfall:hollow_squire"
-					value: 3L
-				}
-			]
-			rewards: [
-				{
-					id: "C6030C6CFC4244AC"
-					type: "item"
-					item: {id: "lightmanscurrency:coin_iron", Count: 1}
-					count: 11
-				}
-				{
-					id: "E74B0E5F738E240D"
+					id: "101DC38295D963EE"
 					type: "xp"
 					xp: 160
 				}
@@ -610,7 +580,7 @@
 			title: "Sky Harpy"
 			icon: "crownfall:sky_harpy_spawn_egg"
 			x: 4.5d
-			y: 3.0d
+			y: 1.5d
 			description: ["Screech and swoop.", "Defeat a Sky Harpy to record it."]
 			dependencies: ["CB2518DEF32BF4C3"]
 			id: "EA15B498EC5C28B5"
@@ -640,7 +610,7 @@
 			title: "Storm Elemental"
 			icon: "crownfall:storm_elemental_spawn_egg"
 			x: 4.5d
-			y: 4.5d
+			y: 3.0d
 			description: ["Thunder with a temper.", "Defeat a Storm Elemental to record it."]
 			dependencies: ["CB2518DEF32BF4C3"]
 			id: "5504F74114F104D8"
@@ -669,8 +639,8 @@
 		{
 			title: "Forest Deer"
 			icon: "crownfall:forest_deer_spawn_egg"
-			x: 6.0d
-			y: -4.5d
+			x: 4.5d
+			y: 4.5d
 			description: ["Quiet, wide-eyed, rare luck.", "Spot one. Observe, do not harm."]
 			dependencies: ["CB2518DEF32BF4C3"]
 			optional: true
@@ -693,7 +663,7 @@
 			title: "Glowmoth"
 			icon: "crownfall:glowmoth_spawn_egg"
 			x: 6.0d
-			y: -3.0d
+			y: -3.75d
 			description: ["A tiny lamp that follows you.", "Spot one. Observe, do not harm."]
 			dependencies: ["CB2518DEF32BF4C3"]
 			optional: true
@@ -716,7 +686,7 @@
 			title: "River Otter"
 			icon: "crownfall:river_otter_spawn_egg"
 			x: 6.0d
-			y: -1.5d
+			y: -2.25d
 			description: ["A fish thief and a friend.", "Spot one. Observe, do not harm."]
 			dependencies: ["CB2518DEF32BF4C3"]
 			optional: true
@@ -739,7 +709,7 @@
 			title: "Lantern-Fish"
 			icon: "crownfall:lantern_fish_spawn_egg"
 			x: 6.0d
-			y: 0.0d
+			y: -0.75d
 			description: ["A lamp in the deep.", "Spot one. Observe, do not harm."]
 			dependencies: ["CB2518DEF32BF4C3"]
 			optional: true
@@ -762,7 +732,7 @@
 			title: "Grey Stag"
 			icon: "crownfall:grey_stag_spawn_egg"
 			x: 6.0d
-			y: 1.5d
+			y: 0.75d
 			description: ["The forest's spirit; just look.", "Spot one. Observe, do not harm."]
 			dependencies: ["CB2518DEF32BF4C3"]
 			optional: true
@@ -785,7 +755,7 @@
 			title: "Sky Whale"
 			icon: "crownfall:sky_whale_spawn_egg"
 			x: 6.0d
-			y: 3.0d
+			y: 2.25d
 			description: ["Gentle, huge and lonely.", "Spot one. Observe, do not harm."]
 			dependencies: ["CB2518DEF32BF4C3"]
 			optional: true
@@ -808,7 +778,7 @@
 			title: "Cliff Goat"
 			icon: "crownfall:cliff_goat_spawn_egg"
 			x: 6.0d
-			y: 4.5d
+			y: 3.75d
 			description: ["Impossible climbs, little care.", "Spot one. Observe, do not harm."]
 			dependencies: ["CB2518DEF32BF4C3"]
 			optional: true
@@ -854,8 +824,7 @@
 				"938463520C2733FE"
 				"C51F48560882CB00"
 				"FA730EF00A7C7998"
-				"4A57C03EF50106EE"
-				"9F92E26FF0C85D17"
+				"A3DA1C043B1D0DD5"
 				"EA15B498EC5C28B5"
 				"5504F74114F104D8"
 			]

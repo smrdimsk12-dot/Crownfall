@@ -30,7 +30,7 @@ M = [
  ("archmage", "Archmage", ["Magic made visible.", "Complete the Second Circle and defeat the Drowned King."], [gate(5), kill("crownfall:drowned_king", 1)], [crate("boss_t5")]),
  ("elemental", "Ars Elemental", ["The four elements, in one hand.", "Craft an elemental focus."], item("ars_elemental:fire_focus"), [coins("gold", 2)]),
  ("hexerei", "Hexerei", ["A broom, a book, a cauldron.", "Craft a hexerei broom."], item("hexerei:broom"), [coins("silver", 3)]),
- ("occult", "Occultism", ["The deep rites.", "Craft a ritual dowsing rod."], item("occultism:dowsing_rod"), [coins("silver", 3)]),
+ ("occult", "Occultism", ["The deep rites.", "Craft a ritual dowsing rod."], item("occultism:divination_rod"), [coins("silver", 3)]),
  ("forbidden", "Forbidden Arcanus", ["Knowledge has a price.", "Craft a hephaestus forge."], item("forbidden_arcanus:hephaestus_forge"), [coins("gold", 2)]),
  ("grandmage", "Grandmage", ["The archmage's last lesson.", "Defeat the Hollow King and the Storm Paladin."], [kill("crownfall:hollow_king", 1), kill("crownfall:storm_paladin", 1)], [crate("boss_t6"), coins("crown", 1)]),
 ]

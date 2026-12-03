@@ -10,7 +10,7 @@
 	quests: [
 		{
 			title: "Fallen Heavens"
-			icon: "minecraft:cloud"
+			icon: "minecraft:white_wool"
 			x: 0.0d
 			y: 0.0d
 			description: ["An empire of islands, still falling.", "Enter the Shattered Sky."]
@@ -48,7 +48,7 @@
 				{
 					id: "A628B147AE5740EA"
 					type: "structure"
-					structure: "crownfall:sky_ruins"
+					structure: "crownfall:storm_citadel"
 				}
 			]
 			rewards: [

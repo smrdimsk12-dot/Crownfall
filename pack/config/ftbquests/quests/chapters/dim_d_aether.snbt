@@ -174,7 +174,7 @@
 		}
 		{
 			title: "Deep Aether"
-			icon: "deep_aether:aerglow_sapling"
+			icon: "deep_aether:aerglow_blossom"
 			x: 3.0d
 			y: 0.75d
 			description: [
@@ -187,7 +187,7 @@
 				{
 					id: "D65DAEB53AC75329"
 					type: "biome"
-					biome: "deep_aether:skyroot_grove"
+					biome: "aether:skyroot_grove"
 				}
 			]
 			rewards: [

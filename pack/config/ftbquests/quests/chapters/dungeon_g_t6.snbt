@@ -53,7 +53,7 @@
 				{
 					id: "A8755196612B543A"
 					type: "structure"
-					structure: "crownfall:kings_crypt"
+					structure: "crownfall:necropolis"
 				}
 				{
 					id: "32A31A009783EEE0"
@@ -115,7 +115,7 @@
 				{
 					id: "F1BB4308AA24C9C8"
 					type: "structure"
-					structure: "crownfall:sky_ruins"
+					structure: "crownfall:storm_citadel"
 				}
 				{
 					id: "B5E8C3F73C69CEE1"
@@ -211,12 +211,12 @@
 				{
 					id: "98866217BB754906"
 					type: "structure"
-					structure: "crownfall:throne_hall"
+					structure: "crownfall:throne_realm"
 				}
 				{
 					id: "86BFEAF3F6098A1A"
 					type: "kill"
-					entity: "crownfall:hollow_knight"
+					entity: "crownfall:hollow_soldier"
 					value: 10L
 				}
 			]
@@ -245,7 +245,7 @@
 				{
 					id: "DF0B7709A75CD947"
 					type: "structure"
-					structure: "moogs_end_structures:end_ruins"
+					structure: "medievalend:castle"
 				}
 			]
 			rewards: [
