@@ -1762,9 +1762,11 @@ celestisynth:lunar_stone_leggings,T2,crownfall:gate_1,armor stats
 celestisynth:solaris,T2,crownfall:gate_1,melee stats
 celestisynth:supernal_netherite_ingot,T5,crownfall:gate_4,keyword netherite
 constructionwand:diamond_wand,T3,crownfall:gate_2,keyword diamond
+crownfall:admirals_compass,T5,crownfall:gate_4,boss item crownfall
 crownfall:beard_clasp,T4,crownfall:gate_3,boss item crownfall
 crownfall:clan_ring,T4,crownfall:gate_3,boss item crownfall
 crownfall:cogwork_charm,T4,crownfall:gate_3,boss item crownfall
+crownfall:dawnstone_ring,T5,crownfall:gate_4,boss item crownfall
 crownfall:ember_amulet,T4,crownfall:gate_3,boss item crownfall
 crownfall:ember_ore,T4,crownfall:gate_3,boss item crownfall
 crownfall:emberforged_boots,T4,crownfall:gate_3,boss item crownfall
@@ -1781,6 +1783,7 @@ crownfall:emberforged_warhammer,T4,crownfall:gate_3,boss item crownfall
 crownfall:forgefathers_hammer,T4,crownfall:gate_3,boss item crownfall
 crownfall:forgeheart_signet,T4,crownfall:gate_3,boss item crownfall
 crownfall:glowcap_lantern_charm,T3,crownfall:gate_2,boss item crownfall
+crownfall:halcyon_signet,T5,crownfall:gate_4,boss item crownfall
 crownfall:heartwood_seed,T3,crownfall:gate_2,boss item crownfall
 crownfall:knights_pennon,T2,crownfall:gate_1,boss item crownfall
 crownfall:knights_seal,T2,crownfall:gate_1,exact
@@ -1798,16 +1801,36 @@ crownfall:knightsteel_rondel,T2,crownfall:gate_1,boss item crownfall
 crownfall:knightsteel_shield,T2,crownfall:gate_1,boss item crownfall
 crownfall:knightsteel_spear,T2,crownfall:gate_1,boss item crownfall
 crownfall:leafsong_ring,T3,crownfall:gate_2,boss item crownfall
+crownfall:lightbringer,T5,crownfall:gate_4,boss item crownfall
 crownfall:oathkeeper,T2,crownfall:gate_1,boss item crownfall
+crownfall:paladins_vow,T5,crownfall:gate_4,boss item crownfall
+crownfall:pearl_of_breath,T5,crownfall:gate_4,boss item crownfall
 crownfall:prayer_beads,T2,crownfall:gate_1,boss item crownfall
 crownfall:rangers_quiver_belt,T3,crownfall:gate_2,boss item crownfall
 crownfall:raw_ember_ore,T4,crownfall:gate_3,boss item crownfall
+crownfall:rope_knot_belt,T5,crownfall:gate_4,boss item crownfall
+crownfall:skyglass_feather,T5,crownfall:gate_4,boss item crownfall
+crownfall:skyglass_shard,T5,crownfall:gate_4,boss item crownfall
 crownfall:smiths_apron_belt,T4,crownfall:gate_3,boss item crownfall
 crownfall:starbloom_pendant,T3,crownfall:gate_2,boss item crownfall
 crownfall:sun_medallion,T2,crownfall:gate_1,boss item crownfall
+crownfall:sunforged_boots,T5,crownfall:gate_4,boss item crownfall
+crownfall:sunforged_bow,T5,crownfall:gate_4,boss item crownfall
+crownfall:sunforged_chestplate,T5,crownfall:gate_4,boss item crownfall
+crownfall:sunforged_helmet,T5,crownfall:gate_4,boss item crownfall
+crownfall:sunforged_ingot,T5,crownfall:gate_4,boss item crownfall
+crownfall:sunforged_leggings,T5,crownfall:gate_4,boss item crownfall
+crownfall:sunforged_longsword,T5,crownfall:gate_4,boss item crownfall
+crownfall:sunforged_mace,T5,crownfall:gate_4,boss item crownfall
+crownfall:sunforged_sabre,T5,crownfall:gate_4,boss item crownfall
+crownfall:sunforged_shield,T5,crownfall:gate_4,boss item crownfall
+crownfall:sunforged_spear,T5,crownfall:gate_4,boss item crownfall
+crownfall:sunlit_censer,T5,crownfall:gate_4,boss item crownfall
 crownfall:thornmothers_embrace,T3,crownfall:gate_2,boss item crownfall
+crownfall:tidebreaker,T5,crownfall:gate_4,boss item crownfall
 crownfall:twilight_band,T3,crownfall:gate_2,boss item crownfall
 crownfall:vigil_ring,T2,crownfall:gate_1,boss item crownfall
+crownfall:whisper,T5,crownfall:gate_4,boss item crownfall
 crownfall:wildwood_boots,T3,crownfall:gate_2,boss item crownfall
 crownfall:wildwood_chestplate,T3,crownfall:gate_2,boss item crownfall
 crownfall:wildwood_fang,T3,crownfall:gate_2,boss item crownfall
