@@ -45,6 +45,8 @@ public final class NecropolisGameTests {
     public static void priestCallsLanterns(GameTestHelper h) {
         HollowCultistEntity priest = h.spawn(ModEntities.HOLLOW_CULTIST.get(), new BlockPos(8, 2, 8));
         priest.setVariant(HollowCultistEntity.Variant.PRIEST);
+        // Lanterns from neighbouring tests (the batch lays tests side by side) would count against the cap.
+        h.getLevel().getEntitiesOfClass(CryptLanternEntity.class, priest.getBoundingBox().inflate(17)).forEach(CryptLanternEntity::discard);
         h.assertTrue(priest.summonWisps(h.getLevel()) == 2, "a priest calls two lanterns");
         priest.summonWisps(h.getLevel());
         int lanterns = h.getLevel().getEntitiesOfClass(CryptLanternEntity.class, priest.getBoundingBox().inflate(16)).size();

@@ -198,6 +198,26 @@ public class ModSounds extends SoundDefinitionsProvider {
         borrow(STORM_PALADIN_WIND, "item.elytra.flying");
         borrow(STORM_PALADIN_LAUGH, "entity.vindicator.celebrate");
         borrow(STORM_PALADIN_LAST_WORDS, "block.amethyst_block.chime");
+        borrow(HOLLOW_SOLDIER_STEP, "block.netherite_block.step");
+        borrow(HOLLOW_SOLDIER_CLANK, "entity.iron_golem.hurt");
+        borrow(HOLLOW_SOLDIER_HUM, "block.beacon.ambient");
+        borrow(HOLLOW_SOLDIER_FADE, "block.soul_sand.break");
+        borrow(VOID_SOVEREIGN_PROCLAIM, "entity.evoker.prepare_summon");
+        borrow(VOID_SOVEREIGN_BELL, "block.bell.use");
+        borrow(VOID_SOVEREIGN_WHOOSH, "entity.ender_pearl.throw");
+        borrow(VOID_SOVEREIGN_PAGE, "item.book.page_turn");
+        borrow(VOID_SOVEREIGN_LAST_WORDS, "block.bell.resonate");
+        borrow(HOLLOW_EMPEROR_STEP, "entity.iron_golem.step");
+        borrow(HOLLOW_EMPEROR_ARMOR, "item.armor.equip_netherite");
+        borrow(HOLLOW_EMPEROR_SWING, "entity.player.attack.sweep");
+        borrow(HOLLOW_EMPEROR_HOST, "entity.wither.spawn");
+        borrow(HOLLOW_EMPEROR_HUM, "block.beacon.power_select");
+        borrow(HOLLOW_EMPEROR_BREAK, "entity.zombie.break_wooden_door");
+        borrow(HOLLOW_EMPEROR_BEAM, "block.beacon.activate");
+        borrow(HOLLOW_EMPEROR_HEARTBEAT, "entity.warden.heartbeat");
+        borrow(HOLLOW_EMPEROR_LAST_WORDS, "block.amethyst_block.resonate");
+        borrow(ELOWEN_LAUGH, "entity.allay.ambient_with_item");
+        borrow(ELOWEN_CHIME, "block.amethyst_block.chime");
         borrow(TEMPLAR_WHISPER, "ambient.soul_sand_valley.mood");
     }
 

@@ -139,6 +139,27 @@ public final class ModEntities {
             () -> EntityType.Builder.of(com.crownfall.entity.stormpaladin.StormPaladinEntity::new, MobCategory.MONSTER)
                     .sized(1.0f, 2.9f).fireImmune().clientTrackingRange(12).build("crownfall:storm_paladin"));
 
+    // ---- T7 and T8, the endgame ----
+    /** The Hollow Host (hollow-host.md): 0.7 x 2.2 blocks; a Hollow Knight is 1.15x (its own getDimensions). */
+    public static final RegistryObject<EntityType<com.crownfall.entity.hollowhost.HollowSoldierEntity>> HOLLOW_SOLDIER = mob("hollow_soldier",
+            com.crownfall.entity.hollowhost.HollowSoldierEntity::new, MobCategory.MONSTER, 0.7f, 2.2f);
+    /** T7 optional boss: 1.8 x 4.0 blocks, floating (void-sovereign.md §1). */
+    public static final RegistryObject<EntityType<com.crownfall.entity.voidsovereign.VoidSovereignEntity>> VOID_SOVEREIGN = ENTITIES.register("void_sovereign",
+            () -> EntityType.Builder.of(com.crownfall.entity.voidsovereign.VoidSovereignEntity::new, MobCategory.MONSTER)
+                    .sized(1.8f, 4.0f).fireImmune().clientTrackingRange(14).build("crownfall:void_sovereign"));
+    /** T8 final boss: 2.6 x 4.9 blocks (hollow-emperor.md §1). */
+    public static final RegistryObject<EntityType<com.crownfall.entity.emperor.HollowEmperorEntity>> HOLLOW_EMPEROR = ENTITIES.register("hollow_emperor",
+            () -> EntityType.Builder.of(com.crownfall.entity.emperor.HollowEmperorEntity::new, MobCategory.MONSTER)
+                    .sized(2.6f, 4.9f).fireImmune().clientTrackingRange(16).build("crownfall:hollow_emperor"));
+    /** The Emperor's death scene: Caedmon, player-sized, made of light (hollow-emperor.md §5.3). */
+    public static final RegistryObject<EntityType<com.crownfall.entity.emperor.EndingSpiritEntity>> CAEDMON = ENTITIES.register("caedmon",
+            () -> EntityType.Builder.of(com.crownfall.entity.emperor.EndingSpiritEntity::new, MobCategory.MISC)
+                    .sized(0.6f, 1.9f).fireImmune().clientTrackingRange(12).build("crownfall:caedmon"));
+    /** The Emperor's death scene: Elowen, a child of 1.2 blocks (elowen.md §1). */
+    public static final RegistryObject<EntityType<com.crownfall.entity.emperor.EndingSpiritEntity>> ELOWEN = ENTITIES.register("elowen",
+            () -> EntityType.Builder.of(com.crownfall.entity.emperor.EndingSpiritEntity::new, MobCategory.MISC)
+                    .sized(0.5f, 1.2f).fireImmune().clientTrackingRange(12).build("crownfall:elowen"));
+
     private static <T extends net.minecraft.world.entity.Entity> RegistryObject<EntityType<T>> mob(String id, EntityType.EntityFactory<T> factory,
                                                                                                MobCategory category, float w, float h) {
         return ENTITIES.register(id, () -> EntityType.Builder.of(factory, category).sized(w, h).clientTrackingRange(10).build("crownfall:" + id));

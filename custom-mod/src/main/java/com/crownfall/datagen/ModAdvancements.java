@@ -68,5 +68,20 @@ public class ModAdvancements implements ForgeAdvancementProvider.AdvancementGene
                 .addCriterion("killed_storm_paladin", KilledTrigger.TriggerInstance.playerKilledEntity(
                         EntityPredicate.Builder.entity().of(ModEntities.STORM_PALADIN.get())))
                 .save(saver, ResourceLocation.fromNamespaceAndPath(Crownfall.MOD_ID, "storm_paladin"), files);
+        Advancement.Builder.advancement().parent(root)
+                .display(ModItems.HEART_OF_THE_END.get(), Component.translatable("advancements.crownfall.void_sovereign.title"),
+                        Component.translatable("advancements.crownfall.void_sovereign.description"), null, FrameType.CHALLENGE, true, true, false)
+                .addCriterion("killed_void_sovereign", KilledTrigger.TriggerInstance.playerKilledEntity(
+                        EntityPredicate.Builder.entity().of(ModEntities.VOID_SOVEREIGN.get())))
+                .save(saver, ResourceLocation.fromNamespaceAndPath(Crownfall.MOD_ID, "void_sovereign"), files);
+        // The ending: granted by the Emperor's death scene to everyone who fought ("ending"), or a kill.
+        Advancement.Builder.advancement().parent(root)
+                .display(ModItems.CROWN_OF_DAWN.get(), Component.translatable("advancements.crownfall.story.hollow_emperor.title"),
+                        Component.translatable("advancements.crownfall.story.hollow_emperor.description"), null, FrameType.CHALLENGE, true, true, false)
+                .addCriterion("ending", new net.minecraft.advancements.critereon.ImpossibleTrigger.TriggerInstance())
+                .addCriterion("killed_hollow_emperor", KilledTrigger.TriggerInstance.playerKilledEntity(
+                        EntityPredicate.Builder.entity().of(ModEntities.HOLLOW_EMPEROR.get())))
+                .requirements(net.minecraft.advancements.RequirementsStrategy.OR)
+                .save(saver, com.crownfall.entity.emperor.HollowEmperorEntity.STORY_ADVANCEMENT, files);
     }
 }

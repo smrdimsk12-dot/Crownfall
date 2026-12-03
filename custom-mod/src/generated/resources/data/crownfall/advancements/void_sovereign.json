@@ -1,0 +1,40 @@
+{
+  "parent": "crownfall:root",
+  "criteria": {
+    "killed_void_sovereign": {
+      "conditions": {
+        "entity": [
+          {
+            "condition": "minecraft:entity_properties",
+            "entity": "this",
+            "predicate": {
+              "type": "crownfall:void_sovereign"
+            }
+          }
+        ]
+      },
+      "trigger": "minecraft:player_killed_entity"
+    }
+  },
+  "display": {
+    "announce_to_chat": true,
+    "description": {
+      "translate": "advancements.crownfall.void_sovereign.description"
+    },
+    "frame": "challenge",
+    "hidden": false,
+    "icon": {
+      "item": "crownfall:heart_of_the_end"
+    },
+    "show_toast": true,
+    "title": {
+      "translate": "advancements.crownfall.void_sovereign.title"
+    }
+  },
+  "requirements": [
+    [
+      "killed_void_sovereign"
+    ]
+  ],
+  "sends_telemetry_event": true
+}

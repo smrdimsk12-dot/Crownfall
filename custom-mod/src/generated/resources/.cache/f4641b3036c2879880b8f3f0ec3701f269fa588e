@@ -1,4 +1,4 @@
-// 1.20.1	2026-12-03T14:23:00.124876686	Tags for minecraft:worldgen/biome mod id crownfall
+// 1.20.1	2026-12-03T18:16:48.634321494	Tags for minecraft:worldgen/biome mod id crownfall
 20edffeaab70eae19d4f20086206fe1ea0330396 data/crownfall/tags/worldgen/biome/bandit_spawn_biomes.json
 a42de165f543afb58e9f816db5fb58e114e56d67 data/crownfall/tags/worldgen/biome/forest_deer_spawn_biomes.json
 0a5415a830a6aa44d5a64798259d50d33ea403c7 data/crownfall/tags/worldgen/biome/glowmoth_spawn_biomes.json
@@ -7,4 +7,5 @@ a42de165f543afb58e9f816db5fb58e114e56d67 data/crownfall/tags/worldgen/biome/fore
 35133e95f1c8fdd7a1c21afcc231fc0bffefb9a8 data/crownfall/tags/worldgen/biome/shattered_sky_mob_spawn_biomes.json
 156fc0d493af2d02cd0389b76661f46f22220596 data/crownfall/tags/worldgen/biome/shattered_sky_standin_biomes.json
 43b795f3f28b1ae6fe593eb34a4f978b0c0c3cef data/crownfall/tags/worldgen/biome/swamp_spawn_biomes.json
+c871035e749eb145a33b6f0d6de0a8de3f8fceef data/crownfall/tags/worldgen/biome/throne_realm_mob_spawn_biomes.json
 2effd34cc153296106d4d7129085db04a168d1aa data/crownfall/tags/worldgen/biome/verdant_mob_spawn_biomes.json

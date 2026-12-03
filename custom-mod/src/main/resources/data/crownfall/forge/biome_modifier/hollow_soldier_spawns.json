@@ -1,0 +1,10 @@
+{
+  "type": "forge:add_spawns",
+  "biomes": "#crownfall:throne_realm_mob_spawn_biomes",
+  "spawners": {
+    "type": "crownfall:hollow_soldier",
+    "weight": 12,
+    "minCount": 2,
+    "maxCount": 4
+  }
+}
