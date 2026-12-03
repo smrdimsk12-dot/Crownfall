@@ -3621,7 +3621,7 @@ ServerEvents.tags('item', event => {
     'traveloptics:galenic_polarizer_level_three',
     'traveloptics:galenic_polarizer_level_two',
   ])
-  // T6 Warlord: 504 items
+  // T6 Warlord: 519 items
   event.add('crownfall:tier/6', [
     'apotheosis:warden_tendril',
     'born_in_chaos_v1:soulbane',
@@ -3646,6 +3646,21 @@ ServerEvents.tags('item', event => {
     'cataclysm:sandstorm_in_a_bottle',
     'cataclysm:the_annihilator',
     'cataclysm:wither_assault_shoulder_weapon',
+    'crownfall:abyssal_boots',
+    'crownfall:abyssal_chestplate',
+    'crownfall:abyssal_crossbow',
+    'crownfall:abyssal_dagger',
+    'crownfall:abyssal_greatsword',
+    'crownfall:abyssal_helmet',
+    'crownfall:abyssal_ingot',
+    'crownfall:abyssal_leggings',
+    'crownfall:abyssal_poleaxe',
+    'crownfall:abyssal_shield',
+    'crownfall:abyssal_signet',
+    'crownfall:abyssal_waraxe',
+    'crownfall:crypt_lantern_charm',
+    'crownfall:hound_tag',
+    'crownfall:kings_grave_coin',
     'deeperdarker:ancient_vase',
     'deeperdarker:bloom_berries',
     'deeperdarker:bloom_boat',

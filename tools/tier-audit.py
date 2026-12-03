@@ -108,6 +108,8 @@ BOSS_ITEM_TIER = [
     ("crownfall", r"emberforged|forgefathers_hammer|clan_ring|forgeheart_signet|ember_amulet|smiths_apron_belt|cogwork_charm|beard_clasp|ember_ore", 4),
     # Sunken Kingdom / Drowned King gear, trinkets and materials (custom mod 0.3.0-alpha.8+).
     ("crownfall", r"sunforged|tidebreaker|lightbringer|^whisper$|skyglass|dawnstone_ring|paladins_vow|sunlit_censer|halcyon_signet|admirals_compass|pearl_of_breath|rope_knot_belt", 5),
+    # Hollow Necropolis / Hollow King gear, trinkets and materials (custom mod 0.3.0-alpha.10+).
+    ("crownfall", r"abyssal|kings_grave_coin|hound_tag|crypt_lantern_charm", 6),
 ]
 # 5. Removed outright (Item Obliterator): creative/debug items, and dragon
 #    content the team rule forbids (known-issues KI-10) that isn't from the

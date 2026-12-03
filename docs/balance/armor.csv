@@ -802,6 +802,10 @@ cataclysm:cursium_chestplate,cataclysm,T6,CHEST,10,4,0.05,,cataclysm:cursium,28.
 cataclysm:cursium_boots,cataclysm,T6,FEET,5,4,0.05,,cataclysm:cursium,28.0,16.0,24,14,16.7,nerf,boss item cataclysm,"set armor 28.0 -> <= 24, toughness 16.0 -> <= 14"
 cataclysm:cursium_helmet,cataclysm,T6,HEAD,5,4,0.05,,cataclysm:cursium,28.0,16.0,24,14,16.7,nerf,boss item cataclysm,"set armor 28.0 -> <= 24, toughness 16.0 -> <= 14"
 cataclysm:cursium_leggings,cataclysm,T6,LEGS,8,4,0.05,,cataclysm:cursium,28.0,16.0,24,14,16.7,nerf,boss item cataclysm,"set armor 28.0 -> <= 24, toughness 16.0 -> <= 14"
+crownfall:abyssal_chestplate,crownfall,T6,CHEST,9,4,0.15000000596046448,,crownfall:abyssal,25.0,16.0,24,14,14.3,keep,boss item crownfall,
+crownfall:abyssal_boots,crownfall,T6,FEET,4,4,0.15000000596046448,,crownfall:abyssal,25.0,16.0,24,14,14.3,keep,boss item crownfall,
+crownfall:abyssal_helmet,crownfall,T6,HEAD,4,4,0.15000000596046448,,crownfall:abyssal,25.0,16.0,24,14,14.3,keep,boss item crownfall,
+crownfall:abyssal_leggings,crownfall,T6,LEGS,8,4,0.15000000596046448,,crownfall:abyssal,25.0,16.0,24,14,14.3,keep,boss item crownfall,
 deeperdarker:resonarium_chestplate,deeperdarker,T6,CHEST,7,1,0,,deeperdarker:resonarium,18.0,4.0,24,14,-25.0,keep,keyword (^,
 deeperdarker:resonarium_boots,deeperdarker,T6,FEET,2,1,0,,deeperdarker:resonarium,18.0,4.0,24,14,-25.0,keep,keyword (^,
 deeperdarker:resonarium_helmet,deeperdarker,T6,HEAD,3,1,0,,deeperdarker:resonarium,18.0,4.0,24,14,-25.0,keep,keyword (^,

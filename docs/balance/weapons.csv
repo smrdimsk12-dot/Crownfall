@@ -1034,6 +1034,11 @@ born_in_chaos_v1:soulbane,born_in_chaos_v1,T6,12,1.7,20.4,12,20.0,2.0,re-tier,me
 cataclysm:ancient_spear,cataclysm,T6,9.5,1.4,13.3,9.5,20.0,-33.5,keep,boss item cataclysm,
 cataclysm:meat_shredder,cataclysm,T6,8.5,1.4,11.9,8.5,20.0,-40.5,keep,boss item cataclysm,
 cataclysm:the_annihilator,cataclysm,T6,8.5,1.6,13.6,8.5,20.0,-32.0,keep,boss item cataclysm,
+crownfall:abyssal_crossbow,crownfall,T6,arrow 9,,,,,,keep,boss item crownfall,ranged: tiered by material/mod; draw stats not audited
+crownfall:abyssal_dagger,crownfall,T6,9,2.4,21.6,9,20.0,8.0,keep,boss item crownfall,
+crownfall:abyssal_greatsword,crownfall,T6,15,1,15,15,20.0,-25.0,keep,boss item crownfall,
+crownfall:abyssal_poleaxe,crownfall,T6,16,0.8,12.8,16,20.0,-36.0,keep,boss item crownfall,
+crownfall:abyssal_waraxe,crownfall,T6,13,1,13,13,20.0,-35.0,keep,boss item crownfall,
 deeperdarker:resonarium_axe,deeperdarker,T6,9,1,9,9,20.0,-55.0,keep,keyword (^,
 deeperdarker:resonarium_hoe,deeperdarker,T6,0,4,0,0,20.0,-100.0,keep,keyword (^,
 deeperdarker:resonarium_pickaxe,deeperdarker,T6,5,1.2,6.0,5,20.0,-70.0,keep,keyword (^,

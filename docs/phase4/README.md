@@ -20,7 +20,7 @@ tier's dimensions don't let you through.
 | `crownfall:gate_3` | Thornmother (Shard of Wood) | T4 items (netherite scrap…), Nether, Emberforge Highlands |
 | `crownfall:gate_4` | Forgefather (Shard of Fire) or Cataclysm's **Ignis** | T5 items (netherite…), Aether, Everbright, Sunken Kingdom |
 | `crownfall:gate_5` | Drowned King (Shard of Water) | T6 items, Everdawn, Otherside, Undergarden, Hollow Necropolis |
-| `crownfall:gate_6` | Hollow King (Shard of Stone); *stand-in: Warden* | T7 items (elytra…), The End, Shattered Sky |
+| `crownfall:gate_6` | Hollow King (Shard of Stone) | T7 items (elytra…), The End, Shattered Sky |
 | `crownfall:gate_7` | **Ender Dragon** (vanilla) | T8 items, Throne Realm |
 
 - Gates are **in order**: a gate is only granted if you have the one before it,

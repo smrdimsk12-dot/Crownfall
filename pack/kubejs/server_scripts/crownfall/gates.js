@@ -50,7 +50,7 @@ const GATE_BOSSES = {
   'crownfall:forgefather': 4,
   'cataclysm:ignis': 4,          // T4 gate boss next to the Forgefather (progression.md)
   'crownfall:drowned_king': 5,
-  'minecraft:warden': 6,         // stand-in for the Hollow King
+  'crownfall:hollow_king': 6,
   'minecraft:ender_dragon': 7
 }
 

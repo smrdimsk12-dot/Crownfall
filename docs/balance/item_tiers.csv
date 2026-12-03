@@ -1762,10 +1762,23 @@ celestisynth:lunar_stone_leggings,T2,crownfall:gate_1,armor stats
 celestisynth:solaris,T2,crownfall:gate_1,melee stats
 celestisynth:supernal_netherite_ingot,T5,crownfall:gate_4,keyword netherite
 constructionwand:diamond_wand,T3,crownfall:gate_2,keyword diamond
+crownfall:abyssal_boots,T6,crownfall:gate_5,boss item crownfall
+crownfall:abyssal_chestplate,T6,crownfall:gate_5,boss item crownfall
+crownfall:abyssal_crossbow,T6,crownfall:gate_5,boss item crownfall
+crownfall:abyssal_dagger,T6,crownfall:gate_5,boss item crownfall
+crownfall:abyssal_greatsword,T6,crownfall:gate_5,boss item crownfall
+crownfall:abyssal_helmet,T6,crownfall:gate_5,boss item crownfall
+crownfall:abyssal_ingot,T6,crownfall:gate_5,boss item crownfall
+crownfall:abyssal_leggings,T6,crownfall:gate_5,boss item crownfall
+crownfall:abyssal_poleaxe,T6,crownfall:gate_5,boss item crownfall
+crownfall:abyssal_shield,T6,crownfall:gate_5,boss item crownfall
+crownfall:abyssal_signet,T6,crownfall:gate_5,boss item crownfall
+crownfall:abyssal_waraxe,T6,crownfall:gate_5,boss item crownfall
 crownfall:admirals_compass,T5,crownfall:gate_4,boss item crownfall
 crownfall:beard_clasp,T4,crownfall:gate_3,boss item crownfall
 crownfall:clan_ring,T4,crownfall:gate_3,boss item crownfall
 crownfall:cogwork_charm,T4,crownfall:gate_3,boss item crownfall
+crownfall:crypt_lantern_charm,T6,crownfall:gate_5,boss item crownfall
 crownfall:dawnstone_ring,T5,crownfall:gate_4,boss item crownfall
 crownfall:ember_amulet,T4,crownfall:gate_3,boss item crownfall
 crownfall:ember_ore,T4,crownfall:gate_3,boss item crownfall
@@ -1785,6 +1798,8 @@ crownfall:forgeheart_signet,T4,crownfall:gate_3,boss item crownfall
 crownfall:glowcap_lantern_charm,T3,crownfall:gate_2,boss item crownfall
 crownfall:halcyon_signet,T5,crownfall:gate_4,boss item crownfall
 crownfall:heartwood_seed,T3,crownfall:gate_2,boss item crownfall
+crownfall:hound_tag,T6,crownfall:gate_5,boss item crownfall
+crownfall:kings_grave_coin,T6,crownfall:gate_5,boss item crownfall
 crownfall:knights_pennon,T2,crownfall:gate_1,boss item crownfall
 crownfall:knights_seal,T2,crownfall:gate_1,exact
 crownfall:knights_signet,T2,crownfall:gate_1,boss item crownfall
