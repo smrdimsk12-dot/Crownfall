@@ -1,0 +1,21 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "misc",
+  "ingredients": [
+    {
+      "item": "crownfall:crownsteel_ingot"
+    },
+    {
+      "item": "crownfall:eternium_dust"
+    },
+    {
+      "item": "crownfall:eternium_dust"
+    },
+    {
+      "item": "crownfall:eternium_dust"
+    }
+  ],
+  "result": {
+    "item": "crownfall:eternium_ingot"
+  }
+}

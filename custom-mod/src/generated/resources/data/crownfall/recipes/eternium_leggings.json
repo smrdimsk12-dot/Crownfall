@@ -1,0 +1,24 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "equipment",
+  "ingredients": [
+    {
+      "item": "crownfall:crownsteel_leggings"
+    },
+    {
+      "item": "crownfall:eternium_ingot"
+    },
+    {
+      "item": "crownfall:eternium_ingot"
+    },
+    {
+      "item": "crownfall:eternium_ingot"
+    },
+    {
+      "item": "crownfall:eternium_ingot"
+    }
+  ],
+  "result": {
+    "item": "crownfall:eternium_leggings"
+  }
+}

@@ -1,0 +1,19 @@
+{
+  "variants": {
+    "facing=east": {
+      "model": "crownfall:block/bounty_board",
+      "y": 90
+    },
+    "facing=north": {
+      "model": "crownfall:block/bounty_board"
+    },
+    "facing=south": {
+      "model": "crownfall:block/bounty_board",
+      "y": 180
+    },
+    "facing=west": {
+      "model": "crownfall:block/bounty_board",
+      "y": 270
+    }
+  }
+}

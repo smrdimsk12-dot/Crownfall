@@ -1,4 +1,4 @@
-// 1.20.1	2026-12-03T14:23:00.123801893	Loot Tables
+// 1.20.1	2026-12-03T18:08:53.571883675	Loot Tables
 4dc987b4c59bf6c946a335d43ffa464a8e9f494d data/crownfall/loot_tables/blocks/ancientwood_door.json
 d4c07b027001c2713bb39cef966dddf79cba6484 data/crownfall/loot_tables/blocks/ancientwood_fence.json
 c676eed2562f0b32b85789acc042966f6fb5d4ee data/crownfall/loot_tables/blocks/ancientwood_fence_gate.json
@@ -23,6 +23,7 @@ d92e161f4e1b705e18fd8fcd6ab480e904e49674 data/crownfall/loot_tables/blocks/basal
 6146a05f37d0e85ad758dc365c14dedd760b7388 data/crownfall/loot_tables/blocks/bone_brick_slab.json
 3af70496109f112cbf7a80c5a4b3f4d414d15a8d data/crownfall/loot_tables/blocks/bone_brick_stairs.json
 2ccbfc2ccfde03aff9d4b0e8775b45f08d44ac75 data/crownfall/loot_tables/blocks/bone_brick_wall.json
+d2f3eb17158ac894abf3dbcc08201851e41cc358 data/crownfall/loot_tables/blocks/bounty_board.json
 29cc26a35c36a022e90ad6f046b2afa4f7d9405e data/crownfall/loot_tables/blocks/bronze_block.json
 3086c17d79215d58e4b145edb14afd106a4ec8fc data/crownfall/loot_tables/blocks/bronze_door.json
 7e149aa80fe3ab24813178a443d9f8eff8597410 data/crownfall/loot_tables/blocks/bronze_grille.json

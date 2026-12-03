@@ -1,0 +1,27 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "equipment",
+  "ingredients": [
+    {
+      "item": "crownfall:crownsteel_chestplate"
+    },
+    {
+      "item": "crownfall:eternium_ingot"
+    },
+    {
+      "item": "crownfall:eternium_ingot"
+    },
+    {
+      "item": "crownfall:eternium_ingot"
+    },
+    {
+      "item": "crownfall:eternium_ingot"
+    },
+    {
+      "item": "crownfall:eternium_ingot"
+    }
+  ],
+  "result": {
+    "item": "crownfall:eternium_chestplate"
+  }
+}

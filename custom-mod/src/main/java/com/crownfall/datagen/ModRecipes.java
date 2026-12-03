@@ -42,6 +42,7 @@ public class ModRecipes extends RecipeProvider {
                 .define('S', Items.STICK).define('T', Items.STRING).define('I', Items.IRON_INGOT)
                 .unlockedBy("has_iron", has(Items.IRON_INGOT)).save(out);
 
+        EndgameData.recipes(out);
         verdant(out);
         emberforge(out);
         sunken(out);

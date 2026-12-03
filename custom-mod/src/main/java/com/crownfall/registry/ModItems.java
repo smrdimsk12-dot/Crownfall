@@ -524,19 +524,19 @@ public final class ModItems {
         return List.of(KNIGHTS_SIGNET, VIGIL_RING, SUN_MEDALLION, KNIGHTS_SWORD_BELT, PRAYER_BEADS, KNIGHTS_PENNON);
     }
 
-    private static RegistryObject<ArmorItem> armor(String name, ArmorItem.Type type) {
+    static RegistryObject<ArmorItem> armor(String name, ArmorItem.Type type) {
         return armor(name, ModMaterials.SQUIRES_STEEL_ARMOR, type);
     }
 
-    private static RegistryObject<ArmorItem> armor(String name, ArmorMaterial material, ArmorItem.Type type) {
+    static RegistryObject<ArmorItem> armor(String name, ArmorMaterial material, ArmorItem.Type type) {
         return ITEMS.register(name, () -> new ArmorItem(material, type, new Item.Properties()));
     }
 
-    private static RegistryObject<SwordItem> sword(String name, int damage, float speed) {
+    static RegistryObject<SwordItem> sword(String name, int damage, float speed) {
         return sword(name, ModMaterials.SQUIRES_STEEL_TIER, damage, speed);
     }
 
-    private static RegistryObject<SwordItem> sword(String name, Tier tier, int damage, float speed) {
+    static RegistryObject<SwordItem> sword(String name, Tier tier, int damage, float speed) {
         return ITEMS.register(name, () -> new SwordItem(tier, damage, speed, new Item.Properties()));
     }
 

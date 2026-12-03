@@ -23,6 +23,7 @@ public class ModBlockLoot extends BlockLootSubProvider {
     @Override
     protected void generate() {
         dropSelf(ModBlocks.SUN_SHRINE.get());
+        dropSelf(com.crownfall.registry.EndgameItems.BOUNTY_BOARD.get());
         dropSelf(ModBlocks.CANDELABRUM.get());
         dropSelf(ModBlocks.RELIQUARY.get());
         dropSelf(ModBlocks.GREAT_BELL_CRACKED.get());

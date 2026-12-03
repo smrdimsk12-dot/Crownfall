@@ -53,6 +53,12 @@ public class ModBlockStates extends BlockStateProvider {
         simpleBlockItem(ModBlocks.SUNGLASS.get(), glass);
         paneBlockWithRenderType(ModBlocks.SUNGLASS_PANE.get(), modLoc("block/sunglass"), modLoc("block/sunglass_pane_top"), "translucent");
         itemModels().withExistingParent("sunglass_pane", mcLoc("item/generated")).texture("layer0", modLoc("block/sunglass"));
+        {
+            var board = com.crownfall.registry.EndgameItems.BOUNTY_BOARD.get();
+            ModelFile model = models().orientable("bounty_board", modLoc("block/bounty_board_side"), modLoc("block/bounty_board"), modLoc("block/bounty_board_top"));
+            horizontalBlock(board, model);
+            simpleBlockItem(board, model);
+        }
         verdant();
         emberforge();
         sunken();

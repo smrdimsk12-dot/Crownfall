@@ -1,4 +1,4 @@
 {
   "entities": ["player"],
-  "slots": ["ring", "necklace", "belt", "charm", "back"]
+  "slots": ["ring", "necklace", "belt", "charm", "back", "body"]
 }
