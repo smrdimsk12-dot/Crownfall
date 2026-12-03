@@ -99,6 +99,10 @@ Specs for the art team (models, textures, animations). Start with the guide, the
 | [specs/t7-t8-trinkets.md](specs/t7-t8-trinkets.md) | **Asset 90.** Eight trinkets: four T7 royal, four T8 legendary |
 | [specs/throne-realm-blocks.md](specs/throne-realm-blocks.md) | **Asset 91.** Throne Realm blocks: 16 textures, bruised throne stone, hollow obsidian, eclipse light |
 | [specs/endgame-icons.md](specs/endgame-icons.md) | **Asset 92.** Endgame icons: Ascension cores, Throne Gate pieces and portal, ten title badges |
+| [specs/tier-materials.md](specs/tier-materials.md) | **Asset 93.** Tier materials and ores: an ingot or crystal per tier, raw ores, 4 ore blocks, storage blocks |
+| [specs/coins-and-kingdom.md](specs/coins-and-kingdom.md) | **Asset 94.** Coins, reward crates, scrolls, Dungeon Atlas, Banner of the Realm, Bounty Board, 6 faction banner patterns |
+| [specs/dimension-portals.md](specs/dimension-portals.md) | **Asset 95.** Five dimension portal frames and animated portals, the eclipse sun |
+| [specs/races-and-classes.md](specs/races-and-classes.md) | **Asset 96.** Race and class icons, 10 class weapons, 10 class tabards |
 | [templates/](templates/) | UV guide images for the armor layers and the shield (real size + labelled large) |
 
 Source files (`.bbmodel`) go in `art/blockbench/`, concept images in `art/concepts/<name>/`. Exported files go in `custom-mod/src/main/resources/assets/crownfall/` as listed in each spec.
