@@ -17,7 +17,7 @@ DEV="$ROOT/tools/dev-server.sh"
 mkdir -p "$SRV/kubejs/exports"
 "$DEV" cmd "crownfall_gatetest run"
 "$DEV" cmd "crownfall_dump"
-for _ in $(seq 300); do
+for _ in $(seq 900); do  # loot rolls can take 10+ min on a slow box
   grep -q 'GATETEST-END' "$SRV/logs/latest.log" && grep -q 'crownfall-dump\]' "$SRV/logs/latest.log" && break
   sleep 2
 done

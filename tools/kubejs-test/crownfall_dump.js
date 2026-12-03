@@ -33,8 +33,12 @@ function crownfallDump(server) {
           list.push({ a: String(BuiltInRegistries.ATTRIBUTE.getKey(en.getKey())), v: m.getAmount(), op: String(m.getOperation()) })
         }
         if (list.length) rec.attrs[s] = list
-        // Same without Forge's ItemAttributeModifierEvent, i.e. before our caps.
-        let raw = item.getDefaultAttributeModifiers(EquipmentSlot.valueOf(s))
+        // Same before our caps: the stack's real modifiers (Forge event included,
+        // so stack-aware overrides count) with global.CROWNFALL_NERFS switched off.
+        let saved = global.CROWNFALL_NERFS
+        global.CROWNFALL_NERFS = {}
+        let raw = stack.getAttributeModifiers(EquipmentSlot.valueOf(s))
+        global.CROWNFALL_NERFS = saved
         let rit = raw.entries().iterator()
         let rlist = []
         while (rit.hasNext()) {

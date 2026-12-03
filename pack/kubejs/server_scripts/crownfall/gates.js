@@ -46,10 +46,11 @@ const GATE_BOSS_RADIUS = 64
 const GATE_BOSSES = {
   'crownfall:bandit_lord': 1,
   'crownfall:fallen_paladin': 2,
-  'twilightforest:hydra': 3,     // stand-in for the Thornmother
+  'crownfall:thornmother': 3,
+  'crownfall:forgefather': 4,
   'cataclysm:ignis': 4,          // T4 gate boss next to the Forgefather (progression.md)
-  'aether:sun_spirit': 5,        // stand-in for the Drowned King
-  'minecraft:warden': 6,         // stand-in for the Hollow King
+  'crownfall:drowned_king': 5,
+  'crownfall:hollow_king': 6,
   'minecraft:ender_dragon': 7
 }
 

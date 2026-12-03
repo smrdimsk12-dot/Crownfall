@@ -142,11 +142,11 @@ hash = "f7af1be0cf7afcef9c7af0320c7c61383a3fb1f2519835f8bf21a237d537e779"
 
 [[files]]
 file = "kubejs/server_scripts/crownfall/gates.js"
-hash = "932eccb2f43e62acc7044d626d2838cae8d276d7435e41bc5f0021f97a6252da"
+hash = "627d2f6a0e77d1248ea92d9f235475abd2e50ed5cc4685792f80a67f74b71e68"
 
 [[files]]
 file = "kubejs/server_scripts/crownfall/generated_item_tiers.js"
-hash = "f49a659fe2868b833b8984204db28bc6bf04f4a9396ff4d8648d4ec730bb8ddc"
+hash = "9dbaf9e07e53874086597e718be431f6569af46c5c47c9e4a75d0a4e25a5c45e"
 
 [[files]]
 file = "kubejs/server_scripts/crownfall/generated_loot_tiers.js"
@@ -166,7 +166,7 @@ hash = "5233aa45173a39cafbd5241120db4db5e2694a3664f01f515a93514e80de1c79"
 
 [[files]]
 file = "kubejs/startup_scripts/crownfall_generated_nerfs.js"
-hash = "1ab4a3999648ffbc960985bda419cc9cf1439fb95a4403690818f1710a8256f0"
+hash = "eb586f456bf905ff2875df8052dc3ed61df30eb85f21d66c9644a1268399387e"
 
 [[files]]
 file = "mods/additional-structures.pw.toml"
@@ -574,8 +574,8 @@ hash = "6a62d8663df5fe33f18c8a0d3784a3aab183b252c620c45fc98e677a71b06cde"
 metafile = true
 
 [[files]]
-file = "mods/crownfall-0.3.0-alpha.5.jar"
-hash = "dbbb23e941c8a89ee657357117c653ce13b40f7f5c6391e2c20e638ac3201ca4"
+file = "mods/crownfall-0.3.0-alpha.10.jar"
+hash = "b00a05a6a20daebbbb1754ad5accd4ecf90c88e2f9cd2ddd6c82bded5d10ec40"
 
 [[files]]
 file = "mods/cultural-delights.pw.toml"
