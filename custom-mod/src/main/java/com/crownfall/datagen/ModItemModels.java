@@ -54,6 +54,20 @@ public class ModItemModels extends ItemModelProvider {
         basicItem(ModItems.SHARD_OF_WOOD.getId());
         basicItem(ModItems.KEEPSAKE_CARVED_BIRD.getId());
         ModItems.t3Trinkets().forEach(i -> basicItem(i.getId()));
+        basicItem(ModItems.RAW_EMBER_ORE.getId());
+        basicItem(ModItems.EMBERFORGED_INGOT.getId());
+        ModItems.emberforgedArmor().forEach(i -> basicItem(i.getId()));
+        for (RegistryObject<?> w : ModItems.emberforgedWeapons()) {
+            String name = w.getId().getPath();
+            if (w == ModItems.EMBERFORGED_WARHAMMER) heldModel(name);
+            else withExistingParent(name, mcLoc("item/handheld")).texture("layer0", modLoc("item/" + name));
+        }
+        crossbow(ModItems.EMBERFORGED_CROSSBOW.getId().getPath());
+        shield(ModItems.EMBERFORGED_SHIELD.getId().getPath(), "block/blackstone");
+        heldModel(ModItems.FORGEFATHERS_HAMMER.getId().getPath());
+        basicItem(ModItems.SHARD_OF_FIRE.getId());
+        basicItem(ModItems.KEEPSAKE_UNFINISHED_RING.getId());
+        ModItems.t4Trinkets().forEach(i -> basicItem(i.getId()));
         withExistingParent(ModItems.BANDIT_SPAWN_EGG.getId().getPath(), mcLoc("item/template_spawn_egg"));
         withExistingParent(ModItems.BANDIT_LORD_SPAWN_EGG.getId().getPath(), mcLoc("item/template_spawn_egg"));
         withExistingParent(ModItems.FALLEN_PALADIN_SPAWN_EGG.getId().getPath(), mcLoc("item/template_spawn_egg"));

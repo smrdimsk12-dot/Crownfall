@@ -1,0 +1,26 @@
+{
+  "base": {
+    "parent": "crownfall:item/emberforged_warhammer_held"
+  },
+  "loader": "forge:separate_transforms",
+  "perspectives": {
+    "fixed": {
+      "parent": "minecraft:item/generated",
+      "textures": {
+        "layer0": "crownfall:item/emberforged_warhammer"
+      }
+    },
+    "ground": {
+      "parent": "minecraft:item/generated",
+      "textures": {
+        "layer0": "crownfall:item/emberforged_warhammer"
+      }
+    },
+    "gui": {
+      "parent": "minecraft:item/generated",
+      "textures": {
+        "layer0": "crownfall:item/emberforged_warhammer"
+      }
+    }
+  }
+}

@@ -1,5 +1,9 @@
 package com.crownfall.datagen;
 
+import com.crownfall.registry.ModItems;
+
+import com.crownfall.registry.EmberforgeBlocks;
+
 import com.crownfall.block.EffigyBlock;
 import com.crownfall.registry.ModBlocks;
 import com.crownfall.registry.VerdantBlocks;
@@ -26,6 +30,10 @@ public class ModBlockLoot extends BlockLootSubProvider {
         dropWhenSilkTouch(ModBlocks.SUNGLASS.get());
         dropWhenSilkTouch(ModBlocks.SUNGLASS_PANE.get());
         verdant();
+        EmberforgeBlocks.dropSelf().forEach(b -> dropSelf(b.get()));
+        add(EmberforgeBlocks.BASALT_BRICK_SLAB.get(), this::createSlabItemTable);
+        add(EmberforgeBlocks.BRONZE_DOOR.get(), this::createDoorTable);
+        add(EmberforgeBlocks.EMBER_ORE.get(), b -> createOreDrop(b, ModItems.RAW_EMBER_ORE.get()));
     }
 
     private void verdant() {

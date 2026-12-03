@@ -16,6 +16,22 @@
     "crownfall:cracked_elven_marble_bricks",
     "crownfall:mossy_elven_marble_bricks",
     "crownfall:chiseled_elven_marble",
-    "crownfall:elven_marble_pillar"
+    "crownfall:elven_marble_pillar",
+    "crownfall:basalt_bricks",
+    "crownfall:basalt_brick_stairs",
+    "crownfall:basalt_brick_slab",
+    "crownfall:basalt_brick_wall",
+    "crownfall:cracked_basalt_bricks",
+    "crownfall:basalt_tiles",
+    "crownfall:chiseled_basalt",
+    "crownfall:basalt_pillar",
+    "crownfall:polished_basalt_floor",
+    "crownfall:bronze_block",
+    "crownfall:tarnished_bronze_block",
+    "crownfall:bronze_grille",
+    "crownfall:bronze_trim",
+    "crownfall:bronze_door",
+    "crownfall:ember_ore",
+    "crownfall:forge_slag"
   ]
 }

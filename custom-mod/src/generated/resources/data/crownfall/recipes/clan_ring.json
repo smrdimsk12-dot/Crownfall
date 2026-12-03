@@ -1,0 +1,21 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "key": {
+    "C": {
+      "item": "minecraft:copper_ingot"
+    },
+    "E": {
+      "item": "crownfall:raw_ember_ore"
+    }
+  },
+  "pattern": [
+    " C ",
+    "C C",
+    " E "
+  ],
+  "result": {
+    "item": "crownfall:clan_ring"
+  },
+  "show_notification": true
+}

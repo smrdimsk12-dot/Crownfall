@@ -53,6 +53,12 @@ public final class TrinketEffects {
     public static final int LANTERN_LIGHT = 10;
     /** Thornmother's Embrace: health restored per hit. */
     public static final float EMBRACE_HEAL = 1.0f;
+    public static final int HAMMER_FIRE_SECONDS = 4;
+    public static final float EMBER_AMULET_BONUS = 0.10f;
+    public static final int FORGEHEART_TICKS = 100, FORGEHEART_COOLDOWN = 600;
+    public static final float COGWORK_SPEED = 0.10f;
+    public static final float BEARD_CLASP_CHANCE = 0.08f;
+    public static final float SMITHS_APRON_SAVE = 0.15f;
 
     private static final UUID TWILIGHT_MODIFIER = UUID.fromString("0f2d6a8e-3b1c-4e7a-9d5f-7a1b2c3d4e5f");
     private static final String LANTERN_POS = "crownfall_lantern_pos";
@@ -80,6 +86,53 @@ public final class TrinketEffects {
         }
         // Thornmother's Embrace drinks a little life from what it cuts.
         if (hand.is(ModItems.THORNMOTHERS_EMBRACE.get())) p.heal(EMBRACE_HEAL);
+        // The Forgefather's Hammer sets what it hits alight.
+        if (hand.is(ModItems.FORGEFATHERS_HAMMER.get())) event.getEntity().setSecondsOnFire(HAMMER_FIRE_SECONDS);
+        // Ember Amulet: +10 % damage while you burn.
+        if (p.isOnFire() && Trinkets.wears(p, ModItems.EMBER_AMULET.get())) event.setAmount(event.getAmount() * (1 + EMBER_AMULET_BONUS));
+    }
+
+    /** Forgeheart Signet: fire resistance for 5 s after you take fire damage (30 s cooldown). */
+    @SubscribeEvent
+    public void onFireHurt(LivingHurtEvent event) {
+        if (!(event.getEntity() instanceof Player p) || p.level().isClientSide) return;
+        if (!event.getSource().is(net.minecraft.tags.DamageTypeTags.IS_FIRE)) return;
+        if (!Trinkets.wears(p, ModItems.FORGEHEART_SIGNET.get()) || p.getCooldowns().isOnCooldown(ModItems.FORGEHEART_SIGNET.get())) return;
+        p.addEffect(new MobEffectInstance(net.minecraft.world.effect.MobEffects.FIRE_RESISTANCE, FORGEHEART_TICKS, 0, false, true));
+        p.getCooldowns().addCooldown(ModItems.FORGEHEART_SIGNET.get(), FORGEHEART_COOLDOWN);
+    }
+
+    /** Cogwork Charm: +10 % mining speed. */
+    @SubscribeEvent
+    public void onBreakSpeed(net.minecraftforge.event.entity.player.PlayerEvent.BreakSpeed event) {
+        if (Trinkets.wears(event.getEntity(), ModItems.COGWORK_CHARM.get())) event.setNewSpeed(event.getNewSpeed() * (1 + COGWORK_SPEED));
+    }
+
+    /** Beard Clasp: a small chance of double ore. Smith's Apron: tools wear 15 % slower. */
+    @SubscribeEvent
+    public void onBlockBreak(net.minecraftforge.event.level.BlockEvent.BreakEvent event) {
+        Player p = event.getPlayer();
+        if (!(event.getLevel() instanceof net.minecraft.server.level.ServerLevel level) || p.isCreative()) return;
+        var state = event.getState();
+        if (state.is(net.minecraftforge.common.Tags.Blocks.ORES) && Trinkets.wears(p, ModItems.BEARD_CLASP.get())
+                && p.getRandom().nextFloat() < BEARD_CLASP_CHANCE && p.getMainHandItem().isCorrectToolForDrops(state)) {
+            for (ItemStack drop : net.minecraft.world.level.block.Block.getDrops(state, level, event.getPos(), level.getBlockEntity(event.getPos()), p, p.getMainHandItem())) {
+                net.minecraft.world.level.block.Block.popResource(level, event.getPos(), drop);
+            }
+        }
+        sparedWear(p);
+    }
+
+    @SubscribeEvent
+    public void onAttack(net.minecraftforge.event.entity.player.AttackEntityEvent event) {
+        if (!event.getEntity().level().isClientSide) sparedWear(event.getEntity());
+    }
+
+    /** Smith's Apron: 15 % of the time the hit or dig costs the tool nothing (the point of wear is given back). */
+    private static void sparedWear(Player p) {
+        ItemStack tool = p.getMainHandItem();
+        if (!tool.isDamageableItem() || !tool.isDamaged() || !Trinkets.wears(p, ModItems.SMITHS_APRON_BELT.get())) return;
+        if (p.getRandom().nextFloat() < SMITHS_APRON_SAVE) tool.setDamageValue(tool.getDamageValue() - 1);
     }
 
     /** Prayer Beads tick: shorten each harmful effect once, when it first shows up. */

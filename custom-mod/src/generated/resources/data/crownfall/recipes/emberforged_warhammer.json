@@ -1,0 +1,21 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "equipment",
+  "ingredients": [
+    {
+      "item": "crownfall:wildwood_war_axe"
+    },
+    {
+      "item": "crownfall:emberforged_ingot"
+    },
+    {
+      "item": "crownfall:emberforged_ingot"
+    },
+    {
+      "item": "crownfall:emberforged_ingot"
+    }
+  ],
+  "result": {
+    "item": "crownfall:emberforged_warhammer"
+  }
+}

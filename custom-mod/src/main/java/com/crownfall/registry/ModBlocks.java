@@ -71,6 +71,7 @@ public final class ModBlocks {
 
     static {
         VerdantBlocks.init();
+        EmberforgeBlocks.init();
     }
 
     private ModBlocks() {}

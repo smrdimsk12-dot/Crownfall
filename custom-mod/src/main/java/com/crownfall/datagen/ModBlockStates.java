@@ -1,5 +1,7 @@
 package com.crownfall.datagen;
 
+import com.crownfall.registry.EmberforgeBlocks;
+
 import com.crownfall.Crownfall;
 import com.crownfall.block.EffigyBlock;
 import com.crownfall.block.PropBlock;
@@ -50,6 +52,33 @@ public class ModBlockStates extends BlockStateProvider {
         paneBlockWithRenderType(ModBlocks.SUNGLASS_PANE.get(), modLoc("block/sunglass"), modLoc("block/sunglass_pane_top"), "translucent");
         itemModels().withExistingParent("sunglass_pane", mcLoc("item/generated")).texture("layer0", modLoc("block/sunglass"));
         verdant();
+        emberforge();
+    }
+
+    private void emberforge() {
+        cube(EmberforgeBlocks.BASALT_BRICKS.get(), "basalt_bricks");
+        stairsBlock(EmberforgeBlocks.BASALT_BRICK_STAIRS.get(), tex("basalt_bricks"));
+        simpleBlockItem(EmberforgeBlocks.BASALT_BRICK_STAIRS.get(), models().getExistingFile(modLoc("block/basalt_brick_stairs")));
+        slabBlock(EmberforgeBlocks.BASALT_BRICK_SLAB.get(), modLoc("block/basalt_bricks"), tex("basalt_bricks"));
+        simpleBlockItem(EmberforgeBlocks.BASALT_BRICK_SLAB.get(), models().getExistingFile(modLoc("block/basalt_brick_slab")));
+        wallBlock(EmberforgeBlocks.BASALT_BRICK_WALL.get(), tex("basalt_bricks"));
+        itemModels().wallInventory("basalt_brick_wall", tex("basalt_bricks"));
+        cube(EmberforgeBlocks.CRACKED_BASALT_BRICKS.get(), "cracked_basalt_bricks");
+        cube(EmberforgeBlocks.BASALT_TILES.get(), "basalt_tiles");
+        cube(EmberforgeBlocks.CHISELED_BASALT.get(), "chiseled_basalt");
+        axisBlock(EmberforgeBlocks.BASALT_PILLAR.get(), tex("basalt_pillar"), tex("basalt_pillar_top"));
+        simpleBlockItem(EmberforgeBlocks.BASALT_PILLAR.get(), models().getExistingFile(modLoc("block/basalt_pillar")));
+        cube(EmberforgeBlocks.POLISHED_BASALT_FLOOR.get(), "polished_basalt_floor");
+        cube(EmberforgeBlocks.BRONZE_BLOCK.get(), "bronze_block");
+        cube(EmberforgeBlocks.TARNISHED_BRONZE_BLOCK.get(), "tarnished_bronze_block");
+        ModelFile grille = models().cubeAll("bronze_grille", tex("bronze_grille")).renderType("cutout");
+        simpleBlock(EmberforgeBlocks.BRONZE_GRILLE.get(), grille);
+        simpleBlockItem(EmberforgeBlocks.BRONZE_GRILLE.get(), grille);
+        cube(EmberforgeBlocks.BRONZE_TRIM.get(), "bronze_trim");
+        doorBlockWithRenderType(EmberforgeBlocks.BRONZE_DOOR.get(), tex("bronze_door_bottom"), tex("bronze_door_top"), "cutout");
+        itemModels().withExistingParent("bronze_door", mcLoc("item/generated")).texture("layer0", tex("bronze_door_top"));
+        cube(EmberforgeBlocks.EMBER_ORE.get(), "ember_ore");
+        cube(EmberforgeBlocks.FORGE_SLAG.get(), "forge_slag");
     }
 
     private net.minecraft.resources.ResourceLocation tex(String name) { return modLoc("block/" + name); }

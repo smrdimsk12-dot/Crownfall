@@ -1,0 +1,21 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "key": {
+    "I": {
+      "item": "crownfall:emberforged_ingot"
+    },
+    "L": {
+      "item": "minecraft:leather"
+    }
+  },
+  "pattern": [
+    "LLL",
+    "LIL",
+    " L "
+  ],
+  "result": {
+    "item": "crownfall:smiths_apron_belt"
+  },
+  "show_notification": true
+}

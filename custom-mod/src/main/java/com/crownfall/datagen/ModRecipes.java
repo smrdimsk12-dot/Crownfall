@@ -1,5 +1,9 @@
 package com.crownfall.datagen;
 
+import net.minecraft.world.item.Item;
+
+import com.crownfall.registry.EmberforgeBlocks;
+
 import com.crownfall.registry.ModItems;
 import net.minecraft.data.PackOutput;
 import net.minecraft.data.recipes.FinishedRecipe;
@@ -39,6 +43,7 @@ public class ModRecipes extends RecipeProvider {
                 .unlockedBy("has_iron", has(Items.IRON_INGOT)).save(out);
 
         verdant(out);
+        emberforge(out);
         wildwood(out, ModItems.WILDWOOD_HELMET.get(), ModItems.KNIGHTSTEEL_HELMET.get(), 2, 2);
         wildwood(out, ModItems.WILDWOOD_CHESTPLATE.get(), ModItems.KNIGHTSTEEL_CHESTPLATE.get(), 3, 3);
         wildwood(out, ModItems.WILDWOOD_LEGGINGS.get(), ModItems.KNIGHTSTEEL_LEGGINGS.get(), 3, 2);
@@ -154,6 +159,63 @@ public class ModRecipes extends RecipeProvider {
                 com.crownfall.registry.VerdantBlocks.CRACKED_ELVEN_MARBLE_BRICKS.get(), 0.1f, 200).unlockedBy("has_bricks", has(bricks)).save(out);
         carpet(out, com.crownfall.registry.VerdantBlocks.GLOWCAP_MOSS_CARPET.get(), com.crownfall.registry.VerdantBlocks.GLOWCAP_MOSS.get());
         oneToOneConversionRecipe(out, Items.CYAN_DYE, com.crownfall.registry.VerdantBlocks.STARBLOOM.get(), "cyan_dye");
+    }
+
+    /**
+     * The Emberforge: raw ember ore only gives up its metal in a blast furnace; Emberforged gear is the
+     * Wildwood or Knightsteel piece re-forged with Emberforged ingots (Phase 4 gates it behind the Shard of Wood).
+     */
+    private void emberforge(Consumer<FinishedRecipe> out) {
+        Item ingot = ModItems.EMBERFORGED_INGOT.get();
+        net.minecraft.data.recipes.SimpleCookingRecipeBuilder.blasting(net.minecraft.world.item.crafting.Ingredient.of(ModItems.RAW_EMBER_ORE.get()),
+                RecipeCategory.MISC, ingot, 1.0f, 200).unlockedBy("has_raw_ember_ore", has(ModItems.RAW_EMBER_ORE.get())).save(out, "emberforged_ingot_from_blasting_raw_ember_ore");
+        net.minecraft.data.recipes.SimpleCookingRecipeBuilder.blasting(net.minecraft.world.item.crafting.Ingredient.of(EmberforgeBlocks.EMBER_ORE.get()),
+                RecipeCategory.MISC, ingot, 1.0f, 200).unlockedBy("has_ember_ore", has(EmberforgeBlocks.EMBER_ORE.get())).save(out, "emberforged_ingot_from_blasting_ember_ore");
+        emberforged(out, ModItems.EMBERFORGED_HELMET.get(), ModItems.WILDWOOD_HELMET.get(), 3);
+        emberforged(out, ModItems.EMBERFORGED_CHESTPLATE.get(), ModItems.WILDWOOD_CHESTPLATE.get(), 5);
+        emberforged(out, ModItems.EMBERFORGED_LEGGINGS.get(), ModItems.WILDWOOD_LEGGINGS.get(), 4);
+        emberforged(out, ModItems.EMBERFORGED_BOOTS.get(), ModItems.WILDWOOD_BOOTS.get(), 2);
+        emberforged(out, ModItems.EMBERFORGED_LONGSWORD.get(), ModItems.WILDWOOD_LONGSWORD.get(), 2);
+        emberforged(out, ModItems.EMBERFORGED_WARHAMMER.get(), ModItems.WILDWOOD_WAR_AXE.get(), 3);
+        emberforged(out, ModItems.EMBERFORGED_GREATAXE.get(), ModItems.WILDWOOD_GLAIVE.get(), 3);
+        emberforged(out, ModItems.EMBERFORGED_MACE.get(), ModItems.KNIGHTSTEEL_MACE.get(), 2);
+        emberforged(out, ModItems.EMBERFORGED_CROSSBOW.get(), ModItems.KNIGHTSTEEL_CROSSBOW.get(), 2);
+        emberforged(out, ModItems.EMBERFORGED_SHIELD.get(), ModItems.KNIGHTSTEEL_SHIELD.get(), 3);
+
+        Item bronze = EmberforgeBlocks.BRONZE_BLOCK.get().asItem();
+        ShapedRecipeBuilder.shaped(RecipeCategory.BUILDING_BLOCKS, bronze).pattern("CCC").pattern("CGC").pattern("CCC")
+                .define('C', Items.COPPER_INGOT).define('G', Items.GOLD_INGOT).unlockedBy("has_copper", has(Items.COPPER_INGOT)).save(out);
+        ShapelessRecipeBuilder.shapeless(RecipeCategory.BUILDING_BLOCKS, EmberforgeBlocks.TARNISHED_BRONZE_BLOCK.get()).requires(bronze).requires(Items.CLAY_BALL)
+                .unlockedBy("has_bronze", has(bronze)).save(out);
+        ShapelessRecipeBuilder.shapeless(RecipeCategory.BUILDING_BLOCKS, EmberforgeBlocks.BRONZE_GRILLE.get(), 4).requires(bronze).requires(Items.IRON_BARS)
+                .unlockedBy("has_bronze", has(bronze)).save(out);
+        doorBuilder(EmberforgeBlocks.BRONZE_DOOR.get(), net.minecraft.world.item.crafting.Ingredient.of(bronze)).unlockedBy("has_bronze", has(bronze)).save(out);
+
+        Item bricks = EmberforgeBlocks.BASALT_BRICKS.get().asItem();
+        polished(out, RecipeCategory.BUILDING_BLOCKS, bricks, Items.POLISHED_BASALT);
+        stairs(out, EmberforgeBlocks.BASALT_BRICK_STAIRS.get(), bricks);
+        slab(out, RecipeCategory.BUILDING_BLOCKS, EmberforgeBlocks.BASALT_BRICK_SLAB.get(), bricks);
+        wall(out, RecipeCategory.DECORATIONS, EmberforgeBlocks.BASALT_BRICK_WALL.get(), bricks);
+        chiseled(out, RecipeCategory.BUILDING_BLOCKS, EmberforgeBlocks.CHISELED_BASALT.get(), EmberforgeBlocks.BASALT_BRICK_SLAB.get());
+        polished(out, RecipeCategory.BUILDING_BLOCKS, EmberforgeBlocks.BASALT_TILES.get(), bricks);
+        polished(out, RecipeCategory.BUILDING_BLOCKS, EmberforgeBlocks.POLISHED_BASALT_FLOOR.get(), EmberforgeBlocks.BASALT_TILES.get());
+        ShapedRecipeBuilder.shaped(RecipeCategory.BUILDING_BLOCKS, EmberforgeBlocks.BASALT_PILLAR.get(), 2).pattern("B").pattern("B")
+                .define('B', bricks).unlockedBy("has_bricks", has(bricks)).save(out);
+        ShapelessRecipeBuilder.shapeless(RecipeCategory.BUILDING_BLOCKS, EmberforgeBlocks.BRONZE_TRIM.get(), 2).requires(bricks).requires(bronze)
+                .unlockedBy("has_bronze", has(bronze)).save(out);
+        net.minecraft.data.recipes.SimpleCookingRecipeBuilder.smelting(net.minecraft.world.item.crafting.Ingredient.of(bricks), RecipeCategory.BUILDING_BLOCKS,
+                EmberforgeBlocks.CRACKED_BASALT_BRICKS.get(), 0.1f, 200).unlockedBy("has_bricks", has(bricks)).save(out);
+
+        ShapedRecipeBuilder.shaped(RecipeCategory.MISC, ModItems.CLAN_RING.get()).pattern(" C ").pattern("C C").pattern(" E ")
+                .define('C', Items.COPPER_INGOT).define('E', ModItems.RAW_EMBER_ORE.get()).unlockedBy("has_raw_ember_ore", has(ModItems.RAW_EMBER_ORE.get())).save(out);
+        ShapedRecipeBuilder.shaped(RecipeCategory.MISC, ModItems.SMITHS_APRON_BELT.get()).pattern("LLL").pattern("LIL").pattern(" L ")
+                .define('L', Items.LEATHER).define('I', ingot).unlockedBy("has_ingot", has(ingot)).save(out);
+    }
+
+    private static void emberforged(Consumer<FinishedRecipe> out, ItemLike result, ItemLike from, int ingots) {
+        ShapelessRecipeBuilder b = ShapelessRecipeBuilder.shapeless(RecipeCategory.COMBAT, result).requires(from);
+        for (int i = 0; i < ingots; i++) b.requires(ModItems.EMBERFORGED_INGOT.get());
+        b.unlockedBy("has_emberforged_ingot", has(ModItems.EMBERFORGED_INGOT.get())).save(out);
     }
 
     private static void stairs(Consumer<FinishedRecipe> out, ItemLike result, ItemLike from) {

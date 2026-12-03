@@ -1,5 +1,7 @@
 package com.crownfall.datagen;
 
+import com.crownfall.registry.EmberforgeBlocks;
+
 import com.crownfall.Crownfall;
 import com.crownfall.entity.lord.BanditLordEntity;
 import com.crownfall.registry.ModEntities;
@@ -61,6 +63,14 @@ public final class ModTags {
                     com.crownfall.registry.ModBlocks.RELIQUARY.get(), com.crownfall.registry.ModBlocks.KNIGHT_EFFIGY.get(),
                     com.crownfall.registry.ModBlocks.GREAT_BELL_CRACKED.get());
             verdant();
+            EmberforgeBlocks.pickaxe().forEach(b -> tag(BlockTags.MINEABLE_WITH_PICKAXE).add(b.get()));
+            tag(BlockTags.NEEDS_DIAMOND_TOOL).add(EmberforgeBlocks.EMBER_ORE.get());
+            tag(BlockTags.NEEDS_IRON_TOOL).add(EmberforgeBlocks.BRONZE_BLOCK.get(), EmberforgeBlocks.TARNISHED_BRONZE_BLOCK.get());
+            tag(net.minecraftforge.common.Tags.Blocks.ORES).add(EmberforgeBlocks.EMBER_ORE.get());
+            tag(BlockTags.STAIRS).add(EmberforgeBlocks.BASALT_BRICK_STAIRS.get());
+            tag(BlockTags.SLABS).add(EmberforgeBlocks.BASALT_BRICK_SLAB.get());
+            tag(BlockTags.WALLS).add(EmberforgeBlocks.BASALT_BRICK_WALL.get());
+            tag(BlockTags.DOORS).add(EmberforgeBlocks.BRONZE_DOOR.get());
             // What players pillar up with. Arena stone (stone bricks, andesite) is deliberately not here.
             tag(BanditLordEntity.PILLAR_BREAKABLE)
                     .addTag(BlockTags.DIRT).addTag(BlockTags.SAND).addTag(BlockTags.PLANKS).addTag(BlockTags.LOGS)
@@ -153,8 +163,18 @@ public final class ModTags {
             tag(net.minecraft.tags.ItemTags.SWORDS).add(com.crownfall.registry.ModItems.WILDWOOD_LONGSWORD.get(), com.crownfall.registry.ModItems.WILDWOOD_LEAFBLADE.get(),
                     com.crownfall.registry.ModItems.WILDWOOD_GLAIVE.get(), com.crownfall.registry.ModItems.WILDWOOD_FANG.get(),
                     com.crownfall.registry.ModItems.THORNMOTHERS_EMBRACE.get());
-            tag(net.minecraftforge.common.Tags.Items.TOOLS_SHIELDS).add(com.crownfall.registry.ModItems.KNIGHTSTEEL_SHIELD.get());
-            tag(net.minecraftforge.common.Tags.Items.TOOLS_CROSSBOWS).add(com.crownfall.registry.ModItems.KNIGHTSTEEL_CROSSBOW.get());
+            tag(net.minecraftforge.common.Tags.Items.TOOLS_SHIELDS).add(com.crownfall.registry.ModItems.KNIGHTSTEEL_SHIELD.get(), com.crownfall.registry.ModItems.EMBERFORGED_SHIELD.get());
+            tag(net.minecraftforge.common.Tags.Items.TOOLS_CROSSBOWS).add(com.crownfall.registry.ModItems.KNIGHTSTEEL_CROSSBOW.get(), com.crownfall.registry.ModItems.EMBERFORGED_CROSSBOW.get());
+            tag(curios("ring")).add(com.crownfall.registry.ModItems.CLAN_RING.get(), com.crownfall.registry.ModItems.FORGEHEART_SIGNET.get());
+            tag(curios("necklace")).add(com.crownfall.registry.ModItems.EMBER_AMULET.get());
+            tag(curios("belt")).add(com.crownfall.registry.ModItems.SMITHS_APRON_BELT.get());
+            tag(curios("charm")).add(com.crownfall.registry.ModItems.COGWORK_CHARM.get(), com.crownfall.registry.ModItems.BEARD_CLASP.get());
+            tag(net.minecraft.tags.ItemTags.AXES).add(com.crownfall.registry.ModItems.EMBERFORGED_GREATAXE.get());
+            tag(net.minecraft.tags.ItemTags.SWORDS).add(com.crownfall.registry.ModItems.EMBERFORGED_LONGSWORD.get(), com.crownfall.registry.ModItems.EMBERFORGED_WARHAMMER.get(),
+                    com.crownfall.registry.ModItems.EMBERFORGED_MACE.get(), com.crownfall.registry.ModItems.FORGEFATHERS_HAMMER.get());
+            tag(net.minecraftforge.common.Tags.Items.ORES).add(com.crownfall.registry.EmberforgeBlocks.EMBER_ORE.get().asItem());
+            tag(net.minecraftforge.common.Tags.Items.RAW_MATERIALS).add(com.crownfall.registry.ModItems.RAW_EMBER_ORE.get());
+            tag(net.minecraftforge.common.Tags.Items.INGOTS).add(com.crownfall.registry.ModItems.EMBERFORGED_INGOT.get());
         }
     }
 

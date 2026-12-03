@@ -74,6 +74,11 @@ public final class ModMaterials {
             SoundEvents.ARMOR_EQUIP_LEATHER, () -> Ingredient.of(com.crownfall.registry.VerdantBlocks.ANCIENTWOOD_PLANKS.get()));
 
     /** A tool tier from numbers (see docs/balance/weapons.csv). */
+    /** T4 Emberforged steel (emberforged-armor.md): heavier than Wildwood, repaired with Emberforged ingots. */
+    public static final Tier EMBERFORGED_TIER = tier(2000, 9.0f, 4.5f, 4, 14, () -> Ingredient.of(com.crownfall.registry.ModItems.EMBERFORGED_INGOT.get()));
+    public static final ArmorMaterial EMBERFORGED_ARMOR = armor("emberforged", new int[]{4, 8, 7, 4}, 37, 12, 3.0f, 0.1f,
+            SoundEvents.ARMOR_EQUIP_NETHERITE, () -> Ingredient.of(com.crownfall.registry.ModItems.EMBERFORGED_INGOT.get()));
+
     public static Tier tier(int uses, float speed, float damageBonus, int level, int enchantability, java.util.function.Supplier<Ingredient> repair) {
         return new Tier() {
             @Override public int getUses() { return uses; }

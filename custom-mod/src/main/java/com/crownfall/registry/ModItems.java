@@ -182,6 +182,55 @@ public final class ModItems {
     public static final RegistryObject<BehaviourTrinketItem> HEARTWOOD_SEED = ITEMS.register("heartwood_seed", () -> new BehaviourTrinketItem(
             new Item.Properties(), "item.crownfall.heartwood_seed.desc", TrinketEffects::heartwoodTick, TrinketEffects::none));
 
+    // ---- T4: the Emberforge ----
+    /** Placeholder icons until the tier-materials art arrives (KI-M16). */
+    public static final RegistryObject<Item> RAW_EMBER_ORE = ITEMS.register("raw_ember_ore", () -> new Item(new Item.Properties()));
+    public static final RegistryObject<Item> EMBERFORGED_INGOT = ITEMS.register("emberforged_ingot", () -> new Item(new Item.Properties().fireResistant()));
+    public static final RegistryObject<ArmorItem> EMBERFORGED_HELMET = armor("emberforged_helmet", ModMaterials.EMBERFORGED_ARMOR, ArmorItem.Type.HELMET);
+    public static final RegistryObject<ArmorItem> EMBERFORGED_CHESTPLATE = armor("emberforged_chestplate", ModMaterials.EMBERFORGED_ARMOR, ArmorItem.Type.CHESTPLATE);
+    public static final RegistryObject<ArmorItem> EMBERFORGED_LEGGINGS = armor("emberforged_leggings", ModMaterials.EMBERFORGED_ARMOR, ArmorItem.Type.LEGGINGS);
+    public static final RegistryObject<ArmorItem> EMBERFORGED_BOOTS = armor("emberforged_boots", ModMaterials.EMBERFORGED_ARMOR, ArmorItem.Type.BOOTS);
+    /** 10.5 damage, 1.2 speed (claymore). */
+    public static final RegistryObject<SwordItem> EMBERFORGED_LONGSWORD = sword("emberforged_longsword", ModMaterials.EMBERFORGED_TIER, 5, -2.8f);
+    /** 13.5 damage, 0.7 speed (hammer). */
+    public static final RegistryObject<SwordItem> EMBERFORGED_WARHAMMER = sword("emberforged_warhammer", ModMaterials.EMBERFORGED_TIER, 8, -3.3f);
+    /** 12.5 damage, 0.8 speed (double axe). */
+    public static final RegistryObject<net.minecraft.world.item.AxeItem> EMBERFORGED_GREATAXE = ITEMS.register("emberforged_greataxe",
+            () -> new net.minecraft.world.item.AxeItem(ModMaterials.EMBERFORGED_TIER, 7, -3.2f, new Item.Properties()));
+    /** 10.5 damage, 1.1 speed (mace). */
+    public static final RegistryObject<SwordItem> EMBERFORGED_MACE = sword("emberforged_mace", ModMaterials.EMBERFORGED_TIER, 5, -2.9f);
+    public static final RegistryObject<CrossbowItem> EMBERFORGED_CROSSBOW = ITEMS.register("emberforged_crossbow",
+            () -> new CrossbowItem(new Item.Properties().durability(800)));
+    public static final RegistryObject<CrownfallShieldItem> EMBERFORGED_SHIELD = ITEMS.register("emberforged_shield",
+            () -> new CrownfallShieldItem(new Item.Properties().durability(640).fireResistant(), "emberforged_shield",
+                    () -> Ingredient.of(EMBERFORGED_INGOT.get())));
+    /** Named unique (12 % from the Forgefather): 14.5 damage, 0.7 speed, and it sets what it hits alight. */
+    public static final RegistryObject<SwordItem> FORGEFATHERS_HAMMER = ITEMS.register("forgefathers_hammer",
+            () -> new SwordItem(ModMaterials.EMBERFORGED_TIER, 9, -3.3f, new Item.Properties().rarity(Rarity.EPIC).fireResistant()));
+    /** T4 gate item: beating the Forgefather. Phase 4 opens T5 on it. */
+    public static final RegistryObject<StoryItem> SHARD_OF_FIRE = ITEMS.register("shard_of_fire",
+            () -> new StoryItem(new Item.Properties().stacksTo(1).fireResistant().rarity(Rarity.EPIC), "item.crownfall.shard_of_fire", 0));
+    /** The Forgefather's Keepsake: the ring he never finished for his granddaughter. */
+    public static final RegistryObject<StoryItem> KEEPSAKE_UNFINISHED_RING = ITEMS.register("keepsake_unfinished_ring",
+            () -> new StoryItem(new Item.Properties(), "item.crownfall.keepsake_unfinished_ring", 4));
+
+    // ---- T4 trinkets (t3-t4-trinkets.md, dwarven) ----
+    public static final RegistryObject<TrinketItem> CLAN_RING = ITEMS.register("clan_ring", () -> new TrinketItem(
+            new Item.Properties(), "item.crownfall.clan_ring.desc",
+            new TrinketItem.Bonus(() -> Attributes.ARMOR_TOUGHNESS, 2.0, AttributeModifier.Operation.ADDITION)));
+    /** Effects for these live in TrinketEffects (onHurt, onBreakSpeed, onBlockBreak, onAttack). */
+    public static final RegistryObject<TrinketItem> FORGEHEART_SIGNET = ITEMS.register("forgeheart_signet", () -> new TrinketItem(
+            new Item.Properties().fireResistant(), "item.crownfall.forgeheart_signet.desc"));
+    public static final RegistryObject<TrinketItem> EMBER_AMULET = ITEMS.register("ember_amulet", () -> new TrinketItem(
+            new Item.Properties().fireResistant(), "item.crownfall.ember_amulet.desc"));
+    public static final RegistryObject<TrinketItem> SMITHS_APRON_BELT = ITEMS.register("smiths_apron_belt", () -> new TrinketItem(
+            new Item.Properties(), "item.crownfall.smiths_apron_belt.desc"));
+    public static final RegistryObject<TrinketItem> COGWORK_CHARM = ITEMS.register("cogwork_charm", () -> new TrinketItem(
+            new Item.Properties(), "item.crownfall.cogwork_charm.desc"));
+    public static final RegistryObject<TrinketItem> BEARD_CLASP = ITEMS.register("beard_clasp", () -> new TrinketItem(
+            new Item.Properties(), "item.crownfall.beard_clasp.desc",
+            new TrinketItem.Bonus(() -> Attributes.LUCK, 1.0, AttributeModifier.Operation.ADDITION)));
+
     // ---- spawn eggs ----
     public static final RegistryObject<ForgeSpawnEggItem> BANDIT_SPAWN_EGG = ITEMS.register("bandit_spawn_egg",
             () -> new ForgeSpawnEggItem(ModEntities.BANDIT, 0x7A5232, 0xB02A2A, new Item.Properties()));
@@ -250,6 +299,18 @@ public final class ModItems {
 
     public static List<RegistryObject<? extends Item>> wildwoodWeapons() {
         return List.of(WILDWOOD_LONGSWORD, WILDWOOD_LEAFBLADE, WILDWOOD_WAR_AXE, WILDWOOD_GLAIVE, WILDWOOD_FANG);
+    }
+
+    public static List<RegistryObject<? extends Item>> emberforgedArmor() {
+        return List.of(EMBERFORGED_HELMET, EMBERFORGED_CHESTPLATE, EMBERFORGED_LEGGINGS, EMBERFORGED_BOOTS);
+    }
+
+    public static List<RegistryObject<? extends Item>> emberforgedWeapons() {
+        return List.of(EMBERFORGED_LONGSWORD, EMBERFORGED_WARHAMMER, EMBERFORGED_GREATAXE, EMBERFORGED_MACE);
+    }
+
+    public static List<RegistryObject<? extends Item>> t4Trinkets() {
+        return List.of(CLAN_RING, FORGEHEART_SIGNET, EMBER_AMULET, SMITHS_APRON_BELT, COGWORK_CHARM, BEARD_CLASP);
     }
 
     public static List<RegistryObject<? extends Item>> t3Trinkets() {
