@@ -53,3 +53,4 @@
 - 2026-12-02: 0.4.2-alpha.1: performance pass (0.4.1) + HUD cleanup + Ascend RPG Core levelling (PMMO removed) in one build. Boot PASS (357 mods).
 - 2026-12-03: custom mod: six dimensions (Verdant Reach, Emberforge Highlands, Sunken Kingdom, Hollow Necropolis, Shattered Sky, Throne Realm) with biomes, ores, portals and arrival halls; Shattered Sky and Throne Realm blocks, tier ores/storage blocks/raw materials; Shattered Sky gate moved to gate_5.
 - 2026-12-03: Gear batch (custom mod): T7 Crownsteel and T8 Eternium sets and weapons, 8 T7/T8 trinkets, Ascension cores, Throne Gate pieces, remaining story items, coins and kingdom items, faction banner patterns, 10 class weapons, 10 class tabards (Curios body slot).
+- 2026-12-03: custom mod: NPC batch (Ser Aldric, Elowen, Caedmon, travelling pilgrim/merchant) with dialogue, `/crownfall npc` and spawn eggs; cliff goat (shear, milk, leap, mountain spawns).

@@ -109,6 +109,9 @@ public class ModItemModels extends ItemModelProvider {
                 ModItems.FOREST_DEER_SPAWN_EGG, ModItems.GLOWMOTH_SPAWN_EGG)) {
             withExistingParent(egg.getId().getPath(), mcLoc("item/template_spawn_egg"));
         }
+        for (var egg : com.crownfall.registry.NpcItems.spawnEggs()) withExistingParent(egg.getId().getPath(), mcLoc("item/template_spawn_egg"));
+        // Placeholder icon until the fleece is painted: white wool.
+        withExistingParent(com.crownfall.registry.NpcItems.CLIFF_GOAT_FLEECE.getId().getPath(), mcLoc("item/generated")).texture("layer0", mcLoc("block/white_wool"));
         for (var egg : ModItems.t4SpawnEggs()) {
             withExistingParent(egg.getId().getPath(), mcLoc("item/template_spawn_egg"));
         }

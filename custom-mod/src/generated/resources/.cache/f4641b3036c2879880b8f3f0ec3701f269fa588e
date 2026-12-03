@@ -1,5 +1,6 @@
-// 1.20.1	2026-12-03T18:11:50.624402255	Tags for minecraft:worldgen/biome mod id crownfall
+// 1.20.1	2026-12-03T18:21:48.774279654	Tags for minecraft:worldgen/biome mod id crownfall
 20edffeaab70eae19d4f20086206fe1ea0330396 data/crownfall/tags/worldgen/biome/bandit_spawn_biomes.json
+603e53c82ab31bec557f46be355a24528c92b3df data/crownfall/tags/worldgen/biome/cliff_goat_spawn_biomes.json
 23f00cfedcb98c1979633af0c8f3792237818e04 data/crownfall/tags/worldgen/biome/emberforge_mob_spawn_biomes.json
 2c4448e4f15e6e14a06fd8b8c5f9f2e0baf243d8 data/crownfall/tags/worldgen/biome/forest_deer_spawn_biomes.json
 b8a910d8fd543a55cd401785cb5c8930dbe9d30e data/crownfall/tags/worldgen/biome/glowmoth_spawn_biomes.json

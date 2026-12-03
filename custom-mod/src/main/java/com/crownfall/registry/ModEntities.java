@@ -139,6 +139,13 @@ public final class ModEntities {
             () -> EntityType.Builder.of(com.crownfall.entity.stormpaladin.StormPaladinEntity::new, MobCategory.MONSTER)
                     .sized(1.0f, 2.9f).fireImmune().clientTrackingRange(12).build("crownfall:storm_paladin"));
 
+    // ---------------------------------------------------------------- NPCs and the cliff goat
+    public static final RegistryObject<EntityType<com.crownfall.entity.npc.ElowenEntity>> ELOWEN = mob("elowen", com.crownfall.entity.npc.ElowenEntity::new, MobCategory.MISC, 0.5f, 1.2f);
+    public static final RegistryObject<EntityType<com.crownfall.entity.npc.SerAldricEntity>> SER_ALDRIC = mob("ser_aldric", com.crownfall.entity.npc.SerAldricEntity::new, MobCategory.MISC, 0.6f, 2.0f);
+    public static final RegistryObject<EntityType<com.crownfall.entity.npc.CaedmonEntity>> CAEDMON = mob("caedmon", com.crownfall.entity.npc.CaedmonEntity::new, MobCategory.MISC, 0.6f, 2.0f);
+    public static final RegistryObject<EntityType<com.crownfall.entity.npc.PilgrimMerchantEntity>> PILGRIM_MERCHANT = mob("pilgrim_merchant", com.crownfall.entity.npc.PilgrimMerchantEntity::new, MobCategory.CREATURE, 0.6f, 2.0f);
+    public static final RegistryObject<EntityType<com.crownfall.entity.goat.CliffGoatEntity>> CLIFF_GOAT = mob("cliff_goat", com.crownfall.entity.goat.CliffGoatEntity::new, MobCategory.CREATURE, 0.9f, 1.3f);
+
     private static <T extends net.minecraft.world.entity.Entity> RegistryObject<EntityType<T>> mob(String id, EntityType.EntityFactory<T> factory,
                                                                                                MobCategory category, float w, float h) {
         return ENTITIES.register(id, () -> EntityType.Builder.of(factory, category).sized(w, h).clientTrackingRange(10).build("crownfall:" + id));

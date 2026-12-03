@@ -31,6 +31,7 @@ public final class ModTags {
     private ModTags() {}
 
     public static final TagKey<Biome> FOREST_DEER_SPAWN_BIOMES = TagKey.create(Registries.BIOME, ResourceLocation.fromNamespaceAndPath(Crownfall.MOD_ID, "forest_deer_spawn_biomes"));
+    public static final TagKey<Biome> CLIFF_GOAT_SPAWN_BIOMES = TagKey.create(Registries.BIOME, ResourceLocation.fromNamespaceAndPath(Crownfall.MOD_ID, "cliff_goat_spawn_biomes"));
     public static final TagKey<Biome> GLOWMOTH_SPAWN_BIOMES = TagKey.create(Registries.BIOME, ResourceLocation.fromNamespaceAndPath(Crownfall.MOD_ID, "glowmoth_spawn_biomes"));
     public static final TagKey<Biome> VERDANT_MOB_SPAWN_BIOMES = TagKey.create(Registries.BIOME, ResourceLocation.fromNamespaceAndPath(Crownfall.MOD_ID, "verdant_mob_spawn_biomes"));
     public static final TagKey<Biome> OLD_GROWTH_SPAWN_BIOMES = TagKey.create(Registries.BIOME, ResourceLocation.fromNamespaceAndPath(Crownfall.MOD_ID, "old_growth_spawn_biomes"));
@@ -277,6 +278,12 @@ public final class ModTags {
                     net.minecraft.world.level.biome.Biomes.OLD_GROWTH_BIRCH_FOREST, net.minecraft.world.level.biome.Biomes.FLOWER_FOREST,
                     net.minecraft.world.level.biome.Biomes.MEADOW, net.minecraft.world.level.biome.Biomes.DARK_FOREST,
                     net.minecraft.world.level.biome.Biomes.TAIGA);
+            // cliff-goat.md: stony and jagged peaks, meadows near the snow line, the Emberforge's cool upper slopes.
+            tag(CLIFF_GOAT_SPAWN_BIOMES).add(net.minecraft.world.level.biome.Biomes.STONY_PEAKS, net.minecraft.world.level.biome.Biomes.JAGGED_PEAKS,
+                    net.minecraft.world.level.biome.Biomes.FROZEN_PEAKS, net.minecraft.world.level.biome.Biomes.SNOWY_SLOPES,
+                    net.minecraft.world.level.biome.Biomes.GROVE, net.minecraft.world.level.biome.Biomes.MEADOW,
+                    net.minecraft.world.level.biome.Biomes.WINDSWEPT_HILLS, net.minecraft.world.level.biome.Biomes.WINDSWEPT_GRAVELLY_HILLS)
+                    .addOptional(rl("ashen_slopes"));
             // glowmoth.md: warm meadow nights.
             tag(GLOWMOTH_SPAWN_BIOMES).add(net.minecraft.world.level.biome.Biomes.MEADOW, net.minecraft.world.level.biome.Biomes.FLOWER_FOREST,
                     net.minecraft.world.level.biome.Biomes.PLAINS, net.minecraft.world.level.biome.Biomes.SUNFLOWER_PLAINS,

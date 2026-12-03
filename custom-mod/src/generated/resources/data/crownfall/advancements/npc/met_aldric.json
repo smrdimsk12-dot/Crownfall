@@ -1,0 +1,30 @@
+{
+  "parent": "crownfall:root",
+  "criteria": {
+    "met": {
+      "trigger": "minecraft:impossible"
+    }
+  },
+  "display": {
+    "announce_to_chat": false,
+    "description": {
+      "translate": "advancements.crownfall.npc.met_aldric.description"
+    },
+    "frame": "task",
+    "hidden": false,
+    "icon": {
+      "item": "crownfall:squires_steel_longsword",
+      "nbt": "{Damage:0}"
+    },
+    "show_toast": true,
+    "title": {
+      "translate": "advancements.crownfall.npc.met_aldric.title"
+    }
+  },
+  "requirements": [
+    [
+      "met"
+    ]
+  ],
+  "sends_telemetry_event": true
+}

@@ -68,5 +68,11 @@ public class ModAdvancements implements ForgeAdvancementProvider.AdvancementGene
                 .addCriterion("killed_storm_paladin", KilledTrigger.TriggerInstance.playerKilledEntity(
                         EntityPredicate.Builder.entity().of(ModEntities.STORM_PALADIN.get())))
                 .save(saver, ResourceLocation.fromNamespaceAndPath(Crownfall.MOD_ID, "storm_paladin"), files);
+        // Awarded by Ser Aldric's first conversation (code), for FTB Quests to hook onto.
+        Advancement.Builder.advancement().parent(root)
+                .display(ModItems.SQUIRES_STEEL_LONGSWORD.get(), Component.translatable("advancements.crownfall.npc.met_aldric.title"),
+                        Component.translatable("advancements.crownfall.npc.met_aldric.description"), null, FrameType.TASK, true, false, false)
+                .addCriterion("met", new net.minecraft.advancements.critereon.ImpossibleTrigger.TriggerInstance())
+                .save(saver, ResourceLocation.fromNamespaceAndPath(Crownfall.MOD_ID, "npc/met_aldric"), files);
     }
 }
