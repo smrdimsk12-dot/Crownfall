@@ -104,6 +104,8 @@ BOSS_ITEM_TIER = [
     ("crownfall", r"knightsteel|knights_|oathkeeper|vigil_ring|sun_medallion|prayer_beads", 2),
     # Thornmother / Verdant Reach gear (custom mod 0.3.0-alpha.6+).
     ("crownfall", r"wildwood|heartwood_seed|leafsong|starbloom_pendant|twilight_band|rangers_quiver|glowcap_lantern_charm|thornmothers_embrace", 3),
+    # Emberforge / Forgefather gear, trinkets and materials (custom mod 0.3.0-alpha.7+).
+    ("crownfall", r"emberforged|forgefathers_hammer|clan_ring|forgeheart_signet|ember_amulet|smiths_apron_belt|cogwork_charm|beard_clasp|ember_ore", 4),
 ]
 # 5. Removed outright (Item Obliterator): creative/debug items, and dragon
 #    content the team rule forbids (known-issues KI-10) that isn't from the
