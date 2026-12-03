@@ -368,7 +368,7 @@ ServerEvents.tags('item', event => {
     'traveloptics:wand_of_final_light',
     'undead_unleashed:plate_helmet',
   ])
-  // T3 Templar: 790 items
+  // T3 Templar: 806 items
   event.add('crownfall:tier/3', [
     'apotheosis:diamond_mining_arrow',
     'aquaculture:diamond_fillet_knife',
@@ -379,6 +379,22 @@ ServerEvents.tags('item', event => {
     'betterarcheology:diamond_brush',
     'born_in_chaos_v1:diamond_termite_shard',
     'constructionwand:diamond_wand',
+    'crownfall:glowcap_lantern_charm',
+    'crownfall:leafsong_ring',
+    'crownfall:rangers_quiver_belt',
+    'crownfall:starbloom_pendant',
+    'crownfall:thornmothers_embrace',
+    'crownfall:twilight_band',
+    'crownfall:wildwood_boots',
+    'crownfall:wildwood_chestplate',
+    'crownfall:wildwood_fang',
+    'crownfall:wildwood_glaive',
+    'crownfall:wildwood_helmet',
+    'crownfall:wildwood_leafblade',
+    'crownfall:wildwood_leggings',
+    'crownfall:wildwood_longbow',
+    'crownfall:wildwood_longsword',
+    'crownfall:wildwood_war_axe',
     'enigmaticaddons:evil_dagger',
     'farmersdelight:diamond_knife',
     'forbidden_arcanus:diamond_blacksmith_gavel',
@@ -1614,7 +1630,7 @@ ServerEvents.tags('item', event => {
     'traveloptics:infernal_devastator_level_two',
     'traveloptics:witherite_upgrade_smithing_template',
   ])
-  // T5 Paladin: 1943 items
+  // T5 Paladin: 1944 items
   event.add('crownfall:tier/5', [
     'aether:aechor_petal',
     'aether:aerogel',
@@ -3424,6 +3440,7 @@ ServerEvents.tags('item', event => {
     'deep_aether:yagroot_wall',
     'deep_aether:yagroot_wood',
     'deep_aether:zephyr_totem',
+    'enigmaticaddons:annihilating_sword',
     'enigmaticlegacy:etherium_scythe',
     'enigmaticlegacy:the_twist',
     'farmersdelight:netherite_knife',
@@ -3560,7 +3577,7 @@ ServerEvents.tags('item', event => {
     'traveloptics:galenic_polarizer_level_three',
     'traveloptics:galenic_polarizer_level_two',
   ])
-  // T6 Warlord: 503 items
+  // T6 Warlord: 504 items
   event.add('crownfall:tier/6', [
     'apotheosis:warden_tendril',
     'born_in_chaos_v1:soulbane',
@@ -3754,6 +3771,7 @@ ServerEvents.tags('item', event => {
     'forbidden_arcanus:draco_arcanus_sword',
     'minecraft:echo_shard',
     'minecraft:recovery_compass',
+    'rats:pirat_cutlass',
     'soulsweapons:chaos_crown',
     'soulsweapons:chaos_helmet',
     'soulsweapons:chaos_robes',
@@ -4066,7 +4084,7 @@ ServerEvents.tags('item', event => {
     'undergarden:wigglewood_trapdoor',
     'undergarden:wigglewood_wood',
   ])
-  // T7 Crownbearer: 429 items
+  // T7 Crownbearer: 427 items
   event.add('crownfall:tier/7', [
     'cataclysm:altar_of_void',
     'cataclysm:enderite_block',
@@ -4150,9 +4168,7 @@ ServerEvents.tags('item', event => {
     'ends_delight:steamed_dragon_egg_block',
     'ends_delight:stir_fried_shulker_meat',
     'ends_delight:stuffed_rice_cake',
-    'enigmaticaddons:annihilating_sword',
     'enigmaticlegacy:eldritch_pan',
-    'enigmaticlegacy:the_infinitum',
     'knightquest:dragon_boots',
     'knightquest:dragon_chestplate',
     'knightquest:dragon_helmet',
@@ -4504,6 +4520,7 @@ ServerEvents.tags('item', event => {
     'aquamirae:salvager_boots',
     'aquamirae:salvager_helmet',
     'enigmaticaddons:unknown_sword',
+    'enigmaticlegacy:the_infinitum',
     'forbidden_arcanus:draco_arcanus_boots',
     'forbidden_arcanus:draco_arcanus_chestplate',
     'forbidden_arcanus:draco_arcanus_helmet',
@@ -4514,7 +4531,6 @@ ServerEvents.tags('item', event => {
     'forbidden_arcanus:tyr_leggings',
     'rats:feral_bagh_nakhs',
     'rats:ghost_pirat_cutlass',
-    'rats:pirat_cutlass',
     'rats:plague_scythe',
     'sons_of_sins:hand_of_riot',
   ])

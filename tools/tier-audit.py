@@ -102,6 +102,8 @@ BOSS_ITEM_TIER = [
     ("traveloptics", r"harbinger|void|ender", 7),
     # Our own T2 gear (custom mod 0.3.0-alpha.4+); "steel" alone would say T1.
     ("crownfall", r"knightsteel|knights_|oathkeeper|vigil_ring|sun_medallion|prayer_beads", 2),
+    # Thornmother / Verdant Reach gear (custom mod 0.3.0-alpha.6+).
+    ("crownfall", r"wildwood|leafsong|starbloom_pendant|twilight_band|rangers_quiver|glowcap_lantern_charm|thornmothers_embrace", 3),
 ]
 # 5. Removed outright (Item Obliterator): creative/debug items, and dragon
 #    content the team rule forbids (known-issues KI-10) that isn't from the
