@@ -75,6 +75,9 @@ public class ModItemModels extends ItemModelProvider {
                 ModItems.FOREST_DEER_SPAWN_EGG, ModItems.GLOWMOTH_SPAWN_EGG)) {
             withExistingParent(egg.getId().getPath(), mcLoc("item/template_spawn_egg"));
         }
+        for (var egg : ModItems.t4SpawnEggs()) {
+            withExistingParent(egg.getId().getPath(), mcLoc("item/template_spawn_egg"));
+        }
         for (var egg : ModItems.t3SpawnEggs()) {
             withExistingParent(egg.getId().getPath(), mcLoc("item/template_spawn_egg"));
         }

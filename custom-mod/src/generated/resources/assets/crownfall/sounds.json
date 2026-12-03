@@ -287,6 +287,114 @@
     ],
     "subtitle": "subtitles.crownfall.entity.cursed_templar.whisper"
   },
+  "entity.deepforge_dwarf.clang": {
+    "sounds": [
+      {
+        "type": "event",
+        "name": "block.anvil.use"
+      }
+    ],
+    "subtitle": "subtitles.crownfall.entity.deepforge_dwarf.clang"
+  },
+  "entity.deepforge_dwarf.greet": {
+    "sounds": [
+      {
+        "type": "event",
+        "name": "entity.villager.ambient"
+      }
+    ],
+    "subtitle": "subtitles.crownfall.entity.deepforge_dwarf.greet"
+  },
+  "entity.deepforge_dwarf.laugh": {
+    "sounds": [
+      {
+        "type": "event",
+        "name": "entity.villager.yes"
+      }
+    ],
+    "subtitle": "subtitles.crownfall.entity.deepforge_dwarf.laugh"
+  },
+  "entity.deepforge_dwarf.whistle": {
+    "sounds": [
+      {
+        "type": "event",
+        "name": "block.note_block.flute"
+      }
+    ],
+    "subtitle": "subtitles.crownfall.entity.deepforge_dwarf.whistle"
+  },
+  "entity.dwarven_automaton.clunk": {
+    "sounds": [
+      {
+        "type": "event",
+        "name": "block.anvil.land"
+      }
+    ],
+    "subtitle": "subtitles.crownfall.entity.dwarven_automaton.clunk"
+  },
+  "entity.dwarven_automaton.hiss": {
+    "sounds": [
+      {
+        "type": "event",
+        "name": "block.fire.extinguish"
+      }
+    ],
+    "subtitle": "subtitles.crownfall.entity.dwarven_automaton.hiss"
+  },
+  "entity.dwarven_automaton.step": {
+    "sounds": [
+      {
+        "type": "event",
+        "name": "entity.iron_golem.step"
+      }
+    ],
+    "subtitle": "subtitles.crownfall.entity.dwarven_automaton.step"
+  },
+  "entity.dwarven_automaton.tick": {
+    "sounds": [
+      {
+        "type": "event",
+        "name": "block.comparator.click"
+      }
+    ],
+    "subtitle": "subtitles.crownfall.entity.dwarven_automaton.tick"
+  },
+  "entity.dwarven_automaton.whir": {
+    "sounds": [
+      {
+        "type": "event",
+        "name": "block.piston.extend"
+      }
+    ],
+    "subtitle": "subtitles.crownfall.entity.dwarven_automaton.whir"
+  },
+  "entity.ember_salamander.gulp": {
+    "sounds": [
+      {
+        "type": "event",
+        "name": "entity.generic.drink"
+      }
+    ],
+    "subtitle": "subtitles.crownfall.entity.ember_salamander.gulp"
+  },
+  "entity.ember_salamander.hiss": {
+    "sounds": [
+      {
+        "type": "event",
+        "name": "entity.strider.hurt"
+      }
+    ],
+    "subtitle": "subtitles.crownfall.entity.ember_salamander.hiss"
+  },
+  "entity.ember_salamander.spit": {
+    "sounds": [
+      {
+        "type": "event",
+        "name": "entity.blaze.shoot"
+      }
+    ],
+    "subtitle": "subtitles.crownfall.entity.ember_salamander.spit"
+  },
   "entity.fallen_paladin.armor_step": {
     "sounds": [
       {
@@ -403,6 +511,78 @@
       }
     ],
     "subtitle": "subtitles.crownfall.entity.fallen_paladin.windup"
+  },
+  "entity.forgefather.anvil": {
+    "sounds": [
+      {
+        "type": "event",
+        "name": "block.anvil.place"
+      }
+    ],
+    "subtitle": "subtitles.crownfall.entity.forgefather.anvil"
+  },
+  "entity.forgefather.bellows": {
+    "sounds": [
+      {
+        "type": "event",
+        "name": "entity.blaze.burn"
+      }
+    ],
+    "subtitle": "subtitles.crownfall.entity.forgefather.bellows"
+  },
+  "entity.forgefather.clank": {
+    "sounds": [
+      {
+        "type": "event",
+        "name": "entity.iron_golem.step"
+      }
+    ],
+    "subtitle": "subtitles.crownfall.entity.forgefather.clank"
+  },
+  "entity.forgefather.cool": {
+    "sounds": [
+      {
+        "type": "event",
+        "name": "block.lava.extinguish"
+      }
+    ],
+    "subtitle": "subtitles.crownfall.entity.forgefather.cool"
+  },
+  "entity.forgefather.hiss": {
+    "sounds": [
+      {
+        "type": "event",
+        "name": "block.fire.extinguish"
+      }
+    ],
+    "subtitle": "subtitles.crownfall.entity.forgefather.hiss"
+  },
+  "entity.forgefather.last_words": {
+    "sounds": [
+      {
+        "type": "event",
+        "name": "block.respawn_anchor.deplete"
+      }
+    ],
+    "subtitle": "subtitles.crownfall.entity.forgefather.last_words"
+  },
+  "entity.forgefather.roar": {
+    "sounds": [
+      {
+        "type": "event",
+        "name": "entity.ravager.roar"
+      }
+    ],
+    "subtitle": "subtitles.crownfall.entity.forgefather.roar"
+  },
+  "entity.forgefather.slam": {
+    "sounds": [
+      {
+        "type": "event",
+        "name": "entity.generic.explode"
+      }
+    ],
+    "subtitle": "subtitles.crownfall.entity.forgefather.slam"
   },
   "entity.goblin.drum": {
     "sounds": [

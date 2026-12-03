@@ -73,6 +73,9 @@ public final class Crownfall {
         event.put(ModEntities.GREY_STAG.get(), com.crownfall.entity.stag.GreyStagEntity.createAttributes().build());
         event.put(ModEntities.THORNMOTHER.get(), com.crownfall.entity.thornmother.ThornmotherEntity.createAttributes().build());
         event.put(ModEntities.RIVER_OTTER.get(), com.crownfall.entity.otter.RiverOtterEntity.createAttributes().build());
+        event.put(ModEntities.DEEPFORGE_DWARF.get(), com.crownfall.entity.dwarf.DeepforgeDwarfEntity.createAttributes().build());
+        event.put(ModEntities.DWARVEN_AUTOMATON.get(), com.crownfall.entity.automaton.DwarvenAutomatonEntity.createAttributes().build());
+        event.put(ModEntities.EMBER_SALAMANDER.get(), com.crownfall.entity.salamander.EmberSalamanderEntity.createAttributes().build());
     }
 
     private void registerSpawnPlacements(SpawnPlacementRegisterEvent event) {
@@ -95,6 +98,8 @@ public final class Crownfall {
         ground(event, ModEntities.MIRE_HAG.get(), Monster::checkMonsterSpawnRules);
         ground(event, ModEntities.GREY_STAG.get(), com.crownfall.entity.stag.GreyStagEntity::checkStagSpawnRules);
         ground(event, ModEntities.RIVER_OTTER.get(), com.crownfall.entity.otter.RiverOtterEntity::checkOtterSpawnRules);
+        ground(event, ModEntities.DWARVEN_AUTOMATON.get(), Monster::checkAnyLightMonsterSpawnRules); // dormant in lit halls too
+        ground(event, ModEntities.EMBER_SALAMANDER.get(), com.crownfall.entity.salamander.EmberSalamanderEntity::checkSalamanderSpawnRules);
     }
 
     private static <T extends net.minecraft.world.entity.Entity> void ground(SpawnPlacementRegisterEvent event, net.minecraft.world.entity.EntityType<T> type,

@@ -120,6 +120,26 @@ public class ModSounds extends SoundDefinitionsProvider {
         borrow(THORNMOTHER_UPROOT, "block.rooted_dirt.break");
         borrow(THORNMOTHER_ROOT_STEP, "block.root.place");
         borrow(THORNMOTHER_SEED_BURST, "block.azalea.break");
+        borrow(AUTOMATON_CLUNK, "block.anvil.land");
+        borrow(AUTOMATON_HISS, "block.fire.extinguish");
+        borrow(AUTOMATON_STEP, "entity.iron_golem.step");
+        borrow(AUTOMATON_TICK, "block.comparator.click");
+        borrow(AUTOMATON_WHIR, "block.piston.extend");
+        borrow(SALAMANDER_GULP, "entity.generic.drink");
+        borrow(SALAMANDER_HISS, "entity.strider.hurt");
+        borrow(SALAMANDER_SPIT, "entity.blaze.shoot");
+        borrow(DWARF_CLANG, "block.anvil.use");
+        borrow(DWARF_GREET, "entity.villager.ambient");
+        borrow(DWARF_LAUGH, "entity.villager.yes");
+        borrow(DWARF_WHISTLE, "block.note_block.flute");
+        borrow(FORGEFATHER_ANVIL, "block.anvil.place");
+        borrow(FORGEFATHER_BELLOWS, "entity.blaze.burn");
+        borrow(FORGEFATHER_CLANK, "entity.iron_golem.step");
+        borrow(FORGEFATHER_COOL, "block.lava.extinguish");
+        borrow(FORGEFATHER_HISS, "block.fire.extinguish");
+        borrow(FORGEFATHER_LAST_WORDS, "block.respawn_anchor.deplete");
+        borrow(FORGEFATHER_ROAR, "entity.ravager.roar");
+        borrow(FORGEFATHER_SLAM, "entity.generic.explode");
         borrow(TEMPLAR_WHISPER, "ambient.soul_sand_valley.mood");
     }
 

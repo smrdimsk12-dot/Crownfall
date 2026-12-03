@@ -1,4 +1,4 @@
-// 1.20.1	2026-12-03T03:46:59.194986123	Loot Tables
+// 1.20.1	2026-12-03T03:53:05.908771143	Loot Tables
 4dc987b4c59bf6c946a335d43ffa464a8e9f494d data/crownfall/loot_tables/blocks/ancientwood_door.json
 d4c07b027001c2713bb39cef966dddf79cba6484 data/crownfall/loot_tables/blocks/ancientwood_fence.json
 c676eed2562f0b32b85789acc042966f6fb5d4ee data/crownfall/loot_tables/blocks/ancientwood_fence_gate.json
@@ -73,6 +73,8 @@ e37ce65f9a96462d368f3ab57619b5c41a6e1ae5 data/crownfall/loot_tables/entities/ban
 266ab3e3ddd6259dba29e13a49446882018823b1 data/crownfall/loot_tables/entities/bog_troll.json
 086d6f551520a6e4f860bff50f2d2a901a3e2b6a data/crownfall/loot_tables/entities/bog_troll_armored.json
 29b425e0c3d5203e539d7eef8e41e1017d25b316 data/crownfall/loot_tables/entities/cursed_templar.json
+df0c7de1ace31cd9aac7d14f86d1764e93b252f0 data/crownfall/loot_tables/entities/dwarven_automaton.json
+7344ba6dd50c4a6c16dc82e21c658a89e03f2669 data/crownfall/loot_tables/entities/ember_salamander.json
 92f4a46ff9dd015c1154129877d1a29343cc2b37 data/crownfall/loot_tables/entities/fallen_paladin.json
 8d1dac9e09460f77b4013fa89f376caaf7f7ff0a data/crownfall/loot_tables/entities/forest_deer.json
 fdfa34800a9f810c77bc8571c21aefbf53932050 data/crownfall/loot_tables/entities/glowmoth.json

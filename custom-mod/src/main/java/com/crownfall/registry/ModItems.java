@@ -267,6 +267,17 @@ public final class ModItems {
     public static final RegistryObject<ForgeSpawnEggItem> THORNMOTHER_SPAWN_EGG = ITEMS.register("thornmother_spawn_egg",
             () -> new ForgeSpawnEggItem(ModEntities.THORNMOTHER, 0x4A3A28, 0xB0413E, new Item.Properties()));
 
+    public static final RegistryObject<ForgeSpawnEggItem> DEEPFORGE_DWARF_SPAWN_EGG = ITEMS.register("deepforge_dwarf_spawn_egg",
+            () -> new ForgeSpawnEggItem(ModEntities.DEEPFORGE_DWARF, 0x4A3326, 0xC98B3A, new Item.Properties()));
+    public static final RegistryObject<ForgeSpawnEggItem> DWARVEN_AUTOMATON_SPAWN_EGG = ITEMS.register("dwarven_automaton_spawn_egg",
+            () -> new ForgeSpawnEggItem(ModEntities.DWARVEN_AUTOMATON, 0x8C5A2B, 0xFF8A2A, new Item.Properties()));
+    public static final RegistryObject<ForgeSpawnEggItem> EMBER_SALAMANDER_SPAWN_EGG = ITEMS.register("ember_salamander_spawn_egg",
+            () -> new ForgeSpawnEggItem(ModEntities.EMBER_SALAMANDER, 0x2A1E1A, 0xFF6A1A, new Item.Properties()));
+
+    public static List<RegistryObject<ForgeSpawnEggItem>> t4SpawnEggs() {
+        return List.of(DEEPFORGE_DWARF_SPAWN_EGG, DWARVEN_AUTOMATON_SPAWN_EGG, EMBER_SALAMANDER_SPAWN_EGG);
+    }
+
     public static List<RegistryObject<ForgeSpawnEggItem>> t3SpawnEggs() {
         return List.of(THORNLING_SPAWN_EGG, WILD_ELF_SPAWN_EGG, TREANT_SPAWN_EGG, BOG_TROLL_SPAWN_EGG, MIRE_HAG_SPAWN_EGG, GREY_STAG_SPAWN_EGG, RIVER_OTTER_SPAWN_EGG, THORNMOTHER_SPAWN_EGG);
     }

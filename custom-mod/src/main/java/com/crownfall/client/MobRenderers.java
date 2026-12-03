@@ -61,6 +61,7 @@ final class MobRenderers {
                 new SimpleGeoModel<GlowmothEntity>("glowmoth", GlowmothEntity::textureName, null),
                 0.1f, m -> 1.0f, m -> m.textureName() + "_glow"));
         registerBatch2(event);
+        registerBatch3(event);
     }
 
     private static final Set<String> ELF_GEAR = Set.of("longbow", "arrow", "quiver", "leaf_blade_right", "leaf_blade_left");
@@ -114,5 +115,33 @@ final class MobRenderers {
                 new SimpleGeoModel<RiverOtterEntity>("river_otter", RiverOtterEntity::textureName, Set.of("pebble"),
                         (o, bone) -> o.hasPebble(), "head", o -> !o.isInWater()),
                 0.3f, o -> o.isBaby() ? 0.6f : 1.0f, null));
+    }
+
+    private static final Set<String> WARDEN_PARTS = Set.of("hammer_arm", "shield_arm", "chimney");
+    private static final Set<String> BOLTER_PARTS = Set.of("bolt_arm", "hopper", "claw");
+    private static final Set<String> SMITH_PARTS = Set.of("apron", "brannoc_hammer", "smith_tongs");
+    private static final Set<String> TRADER_PARTS = Set.of("ore_pack", "miner_cap", "pickaxe");
+
+    private static void registerBatch3(EntityRenderersEvent.RegisterRenderers event) {
+        java.util.Set<String> automatonBones = new java.util.HashSet<>(WARDEN_PARTS);
+        automatonBones.addAll(BOLTER_PARTS);
+        event.registerEntityRenderer(ModEntities.DWARVEN_AUTOMATON.get(), ctx -> new SimpleGeoRenderer<>(ctx,
+                new SimpleGeoModel<com.crownfall.entity.automaton.DwarvenAutomatonEntity>("dwarven_automaton",
+                        com.crownfall.entity.automaton.DwarvenAutomatonEntity::textureName, automatonBones,
+                        (a, bone) -> (a.getVariant() == com.crownfall.entity.automaton.DwarvenAutomatonEntity.Variant.BOLTER ? BOLTER_PARTS : WARDEN_PARTS).contains(bone),
+                        "head", a -> !a.isDormant() && !a.isWaking() && !a.isAttacking()),
+                0.6f, a -> 1.0f, a -> a.isDormant() ? null : a.textureName() + "_glow"));
+        event.registerEntityRenderer(ModEntities.EMBER_SALAMANDER.get(), ctx -> new SimpleGeoRenderer<>(ctx,
+                new SimpleGeoModel<com.crownfall.entity.salamander.EmberSalamanderEntity>("ember_salamander", s -> "ember_salamander", Set.of(),
+                        (s, bone) -> true, "head", s -> !s.isAttacking()),
+                0.6f, s -> 1.0f, s -> "ember_salamander_glow"));
+        java.util.Set<String> dwarfBones = new java.util.HashSet<>(SMITH_PARTS);
+        dwarfBones.addAll(TRADER_PARTS);
+        event.registerEntityRenderer(ModEntities.DEEPFORGE_DWARF.get(), ctx -> new SimpleGeoRenderer<>(ctx,
+                new SimpleGeoModel<com.crownfall.entity.dwarf.DeepforgeDwarfEntity>("deepforge_dwarf",
+                        com.crownfall.entity.dwarf.DeepforgeDwarfEntity::textureName, dwarfBones,
+                        (d, bone) -> (d.getVariant() == com.crownfall.entity.dwarf.DeepforgeDwarfEntity.Variant.TRADER ? TRADER_PARTS : SMITH_PARTS).contains(bone),
+                        "head", d -> !d.isHiding()),
+                0.4f, d -> 1.0f, d -> d.getVariant() == com.crownfall.entity.dwarf.DeepforgeDwarfEntity.Variant.TRADER ? "deepforge_trader_glow" : null));
     }
 }

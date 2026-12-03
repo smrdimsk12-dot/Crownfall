@@ -1,4 +1,4 @@
-// 1.20.1	2026-12-03T03:46:59.190084176	Item Models: crownfall
+// 1.20.1	2026-12-03T03:53:05.905128944	Item Models: crownfall
 63ec6c618a3a23eab4cab9c52d7d3250de9b516e assets/crownfall/models/item/bandit_captain_spawn_egg.json
 63ec6c618a3a23eab4cab9c52d7d3250de9b516e assets/crownfall/models/item/bandit_lord_spawn_egg.json
 31b56d89e7ca329c3498a640f0630be5225da706 assets/crownfall/models/item/bandit_lords_cleaver.json
@@ -10,7 +10,10 @@ d4c71baced0fe2e0a79a6f9000d832846e9d14ae assets/crownfall/models/item/beard_clas
 7affb54ad7b889a05627afa6b53cb8f2cbb5eac2 assets/crownfall/models/item/cogwork_charm.json
 07d54804f30814d659f9eb7619f4fa21fde261e2 assets/crownfall/models/item/copper_band.json
 63ec6c618a3a23eab4cab9c52d7d3250de9b516e assets/crownfall/models/item/cursed_templar_spawn_egg.json
+63ec6c618a3a23eab4cab9c52d7d3250de9b516e assets/crownfall/models/item/deepforge_dwarf_spawn_egg.json
+63ec6c618a3a23eab4cab9c52d7d3250de9b516e assets/crownfall/models/item/dwarven_automaton_spawn_egg.json
 4e8ab8ad1cdf8981a72a3e81cd4e27cf730aca5f assets/crownfall/models/item/ember_amulet.json
+63ec6c618a3a23eab4cab9c52d7d3250de9b516e assets/crownfall/models/item/ember_salamander_spawn_egg.json
 7da92f3c3f92afc8b03aa2b736a4b993071643c8 assets/crownfall/models/item/emberforged_boots.json
 07536e4507aac094081b9b5e6226e061e1e29da5 assets/crownfall/models/item/emberforged_chestplate.json
 cba645823f1d78a67c31221b70f2a2839220ae8d assets/crownfall/models/item/emberforged_crossbow.json

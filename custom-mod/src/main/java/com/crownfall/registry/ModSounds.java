@@ -119,6 +119,26 @@ public final class ModSounds {
     public static final RegistryObject<SoundEvent> THORNMOTHER_UPROOT = reg("entity.thornmother.uproot");
     public static final RegistryObject<SoundEvent> THORNMOTHER_ROOT_STEP = reg("entity.thornmother.root_step");
     public static final RegistryObject<SoundEvent> THORNMOTHER_SEED_BURST = reg("entity.thornmother.seed_burst");
+    public static final RegistryObject<SoundEvent> AUTOMATON_CLUNK = reg("entity.dwarven_automaton.clunk");
+    public static final RegistryObject<SoundEvent> AUTOMATON_HISS = reg("entity.dwarven_automaton.hiss");
+    public static final RegistryObject<SoundEvent> AUTOMATON_STEP = reg("entity.dwarven_automaton.step");
+    public static final RegistryObject<SoundEvent> AUTOMATON_TICK = reg("entity.dwarven_automaton.tick");
+    public static final RegistryObject<SoundEvent> AUTOMATON_WHIR = reg("entity.dwarven_automaton.whir");
+    public static final RegistryObject<SoundEvent> SALAMANDER_GULP = reg("entity.ember_salamander.gulp");
+    public static final RegistryObject<SoundEvent> SALAMANDER_HISS = reg("entity.ember_salamander.hiss");
+    public static final RegistryObject<SoundEvent> SALAMANDER_SPIT = reg("entity.ember_salamander.spit");
+    public static final RegistryObject<SoundEvent> DWARF_CLANG = reg("entity.deepforge_dwarf.clang");
+    public static final RegistryObject<SoundEvent> DWARF_GREET = reg("entity.deepforge_dwarf.greet");
+    public static final RegistryObject<SoundEvent> DWARF_LAUGH = reg("entity.deepforge_dwarf.laugh");
+    public static final RegistryObject<SoundEvent> DWARF_WHISTLE = reg("entity.deepforge_dwarf.whistle");
+    public static final RegistryObject<SoundEvent> FORGEFATHER_ANVIL = reg("entity.forgefather.anvil");
+    public static final RegistryObject<SoundEvent> FORGEFATHER_BELLOWS = reg("entity.forgefather.bellows");
+    public static final RegistryObject<SoundEvent> FORGEFATHER_CLANK = reg("entity.forgefather.clank");
+    public static final RegistryObject<SoundEvent> FORGEFATHER_COOL = reg("entity.forgefather.cool");
+    public static final RegistryObject<SoundEvent> FORGEFATHER_HISS = reg("entity.forgefather.hiss");
+    public static final RegistryObject<SoundEvent> FORGEFATHER_LAST_WORDS = reg("entity.forgefather.last_words");
+    public static final RegistryObject<SoundEvent> FORGEFATHER_ROAR = reg("entity.forgefather.roar");
+    public static final RegistryObject<SoundEvent> FORGEFATHER_SLAM = reg("entity.forgefather.slam");
 
     private static RegistryObject<SoundEvent> reg(String name) {
         return SOUNDS.register(name, () -> SoundEvent.createVariableRangeEvent(ResourceLocation.fromNamespaceAndPath(Crownfall.MOD_ID, name)));

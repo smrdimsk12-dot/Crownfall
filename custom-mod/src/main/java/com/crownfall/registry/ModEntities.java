@@ -82,6 +82,17 @@ public final class ModEntities {
             () -> EntityType.Builder.of(com.crownfall.entity.thornmother.ThornmotherEntity::new, MobCategory.MONSTER)
                     .sized(2.0f, 4.2f).clientTrackingRange(12).build("crownfall:thornmother"));
 
+    // ---------------------------------------------------------------- batch 3 (T4: the Emberforge)
+
+    /** Peaceful smiths and traders: MISC so they never count against the creature cap. */
+    public static final RegistryObject<EntityType<com.crownfall.entity.dwarf.DeepforgeDwarfEntity>> DEEPFORGE_DWARF = mob("deepforge_dwarf",
+            com.crownfall.entity.dwarf.DeepforgeDwarfEntity::new, MobCategory.MISC, 0.7f, 1.5f);
+    public static final RegistryObject<EntityType<com.crownfall.entity.automaton.DwarvenAutomatonEntity>> DWARVEN_AUTOMATON = mob("dwarven_automaton",
+            com.crownfall.entity.automaton.DwarvenAutomatonEntity::new, MobCategory.MONSTER, 1.0f, 1.6f);
+    public static final RegistryObject<EntityType<com.crownfall.entity.salamander.EmberSalamanderEntity>> EMBER_SALAMANDER = ENTITIES.register("ember_salamander",
+            () -> EntityType.Builder.of(com.crownfall.entity.salamander.EmberSalamanderEntity::new, MobCategory.MONSTER)
+                    .sized(1.2f, 0.8f).fireImmune().clientTrackingRange(10).build("crownfall:ember_salamander"));
+
     private static <T extends net.minecraft.world.entity.Entity> RegistryObject<EntityType<T>> mob(String id, EntityType.EntityFactory<T> factory,
                                                                                                MobCategory category, float w, float h) {
         return ENTITIES.register(id, () -> EntityType.Builder.of(factory, category).sized(w, h).clientTrackingRange(10).build("crownfall:" + id));

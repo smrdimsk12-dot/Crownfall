@@ -49,6 +49,7 @@ public class ModEntityLoot extends EntityLootSubProvider {
         add(ModEntities.FOREST_DEER.get(), tableOf(pool(Items.LEATHER, 0, 2), meat(Items.MUTTON, 1, 2)));
         add(ModEntities.GLOWMOTH.get(), tableOf(pool(Items.GLOWSTONE_DUST, 0, 1)));
         verdant();
+        emberforge();
         variant(BanditVariant.RAIDER, pool(Items.LEATHER, 0, 1), pool(Items.BREAD, 0, 1), pool(Items.IRON_NUGGET, 0, 2), emerald(0.08f), signet());
         variant(BanditVariant.ARCHER, pool(Items.ARROW, 0, 3), pool(Items.LEATHER, 0, 1), emerald(0.08f));
         variant(BanditVariant.ROGUE, pool(Items.IRON_NUGGET, 0, 2), pool(Items.BREAD, 0, 1), emerald(0.12f), signet());
@@ -80,6 +81,15 @@ public class ModEntityLoot extends EntityLootSubProvider {
         add(ModEntities.GREY_STAG.get(), mob("grey_stag"), tableOf(pool(Items.BONE, 2, 4), pool(starbloom, 1, 3), pool(Items.EMERALD, 2, 5),
                 chance(ModItems.TWILIGHT_BAND.get(), 0.10f), chance(ModItems.HEARTWOOD_SEED.get(), 0.05f)));
         add(ModEntities.RIVER_OTTER.get(), mob("river_otter"), tableOf(meat(Items.COD, 0, 1)));
+    }
+
+    /** T4 creatures (docs/balance/loot_tiers.csv, T4): ember ore, copper and iron, and the T4 trinkets at low chances. */
+    private void emberforge() {
+        Item rawEmber = ModItems.RAW_EMBER_ORE.get();
+        add(ModEntities.DWARVEN_AUTOMATON.get(), mob("dwarven_automaton"), tableOf(pool(Items.COPPER_INGOT, 1, 3), pool(Items.IRON_NUGGET, 2, 6),
+                pool(rawEmber, 0, 1), chance(ModItems.COGWORK_CHARM.get(), 0.04f), chance(ModItems.CLAN_RING.get(), 0.02f)));
+        add(ModEntities.EMBER_SALAMANDER.get(), mob("ember_salamander"), tableOf(pool(Items.MAGMA_CREAM, 0, 2), pool(Items.BLAZE_POWDER, 0, 1),
+                chance(ModItems.EMBER_AMULET.get(), 0.04f)));
     }
 
     private static ResourceLocation mob(String path) { return ResourceLocation.fromNamespaceAndPath(Crownfall.MOD_ID, "entities/" + path); }
