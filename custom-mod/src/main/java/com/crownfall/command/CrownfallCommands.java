@@ -30,6 +30,8 @@ import java.util.Optional;
  *       Forgefather at its heart (no structure yet).</li>
  *   <li>/crownfall arena drowned_king — builds a placeholder flagship deck north of you, walled so the
  *       tide stays in, and spawns the Drowned King at its heart (no structure yet).</li>
+ *   <li>/crownfall arena hollow_king — builds a placeholder King's Crypt north of you (tomb slate floor,
+ *       bone-brick pillars, lit campfire braziers, a throne) and seats the Hollow King on it.</li>
  *   <li>/crownfall arena fallen_paladin — builds the placeholder cathedral crossing around you and
  *       spawns the Fallen Paladin before the altar (docs/art/specs/ruined-cathedral.md).</li>
  * </ul>
@@ -101,6 +103,15 @@ public final class CrownfallCommands {
                         return 0;
                     }
                     src.sendSuccess(() -> Component.literal("Placeholder flagship deck built. The Drowned King waits at its heart, to the north. Step over the rail to start."), true);
+                    return 1;
+                })).then(Commands.literal("hollow_king").executes(ctx -> {
+                    CommandSourceStack src = ctx.getSource();
+                    BlockPos center = BlockPos.containing(src.getPosition()).offset(0, 0, -GLADE_PLAYER_DISTANCE);
+                    if (buildKingsCrypt(src.getLevel(), center) == null) {
+                        src.sendFailure(Component.literal("Could not spawn the Hollow King."));
+                        return 0;
+                    }
+                    src.sendSuccess(() -> Component.literal("Placeholder King's Crypt built. The Hollow King sits on his throne to the north. Bring flint and steel."), true);
                     return 1;
                 }))));
     }
@@ -253,6 +264,60 @@ public final class CrownfallCommands {
             for (int y = 0; y < 4; y++) level.setBlock(base.above(y), post, 2);
         }
         com.crownfall.entity.drownedking.DrownedKingEntity boss = ModEntities.DROWNED_KING.get().create(level);
+        if (boss == null) return null;
+        Vec3 at = Vec3.atBottomCenterOf(center);
+        boss.moveTo(at.x, at.y, at.z, 0, 0); // yaw 0 = facing south, toward the way in
+        boss.setHome(center);
+        boss.finalizeSpawn(level, level.getCurrentDifficultyAt(center), MobSpawnType.COMMAND, null, null);
+        level.addFreshEntity(boss);
+        return boss;
+    }
+
+    /**
+     * A code-built stand-in for the King's Crypt (no structure yet): a round tomb-slate floor, a ring of
+     * bone-brick pillars, eight lit campfires on slate plinths (his braziers: he douses them, players relight
+     * them) and a bone-brick throne at the north end where he sits. Public for GameTests.
+     */
+    public static com.crownfall.entity.hollowking.HollowKingEntity buildKingsCrypt(ServerLevel level, BlockPos center) {
+        net.minecraft.world.level.block.state.BlockState floor = com.crownfall.registry.NecropolisBlocks.POLISHED_TOMB_SLATE.get().defaultBlockState();
+        net.minecraft.world.level.block.state.BlockState tiles = com.crownfall.registry.NecropolisBlocks.TOMB_SLATE_TILES.get().defaultBlockState();
+        net.minecraft.world.level.block.state.BlockState pillar = com.crownfall.registry.NecropolisBlocks.BONE_BRICK_PILLAR.get().defaultBlockState();
+        net.minecraft.world.level.block.state.BlockState bone = com.crownfall.registry.NecropolisBlocks.BONE_BRICK.get().defaultBlockState();
+        net.minecraft.world.level.block.state.BlockState plinth = com.crownfall.registry.NecropolisBlocks.CHISELED_TOMB_SLATE.get().defaultBlockState();
+        net.minecraft.world.level.block.state.BlockState fire = net.minecraft.world.level.block.Blocks.CAMPFIRE.defaultBlockState();
+        net.minecraft.world.level.block.state.BlockState air = net.minecraft.world.level.block.Blocks.AIR.defaultBlockState();
+        int r = com.crownfall.config.CrownfallConfig.COMMON.hollowKingArenaRadius.get();
+        int outer = r + 2;
+        for (int dx = -outer; dx <= outer; dx++) {
+            for (int dz = -outer; dz <= outer; dz++) {
+                double d = Math.sqrt(dx * dx + dz * dz);
+                if (d > outer + 0.5) continue;
+                level.setBlock(center.offset(dx, -1, dz), (dx + dz) % 4 == 0 ? tiles : floor, 2);
+                level.setBlock(center.offset(dx, -2, dz), tiles, 2);
+                for (int y = 0; y < 12; y++) level.setBlock(center.offset(dx, y, dz), air, 2);
+            }
+        }
+        for (int i = 0; i < 16; i++) {
+            if (i == 7 || i == 8 || i == 9) continue; // the way in, to the south
+            double ang = i * Math.PI * 2 / 16;
+            BlockPos base = center.offset((int) Math.round(Math.sin(ang) * (r + 1)), 0, (int) Math.round(-Math.cos(ang) * (r + 1)));
+            for (int y = 0; y < 8; y++) level.setBlock(base.above(y), pillar, 2);
+        }
+        for (int i = 0; i < 8; i++) {
+            double ang = (i + 0.5) * Math.PI * 2 / 8;
+            BlockPos base = center.offset((int) Math.round(Math.sin(ang) * (r - 6)), 0, (int) Math.round(-Math.cos(ang) * (r - 6)));
+            level.setBlock(base, plinth, 2);
+            level.setBlock(base.above(), fire, 3);
+        }
+        // The throne behind his seat: a bone-brick back and arms.
+        for (int dx = -2; dx <= 2; dx++) {
+            for (int y = 0; y < 5; y++) level.setBlock(center.offset(dx, y, -3), bone, 2);
+        }
+        for (int dz = -2; dz <= 0; dz++) {
+            level.setBlock(center.offset(-2, 0, dz), bone, 2);
+            level.setBlock(center.offset(2, 0, dz), bone, 2);
+        }
+        com.crownfall.entity.hollowking.HollowKingEntity boss = ModEntities.HOLLOW_KING.get().create(level);
         if (boss == null) return null;
         Vec3 at = Vec3.atBottomCenterOf(center);
         boss.moveTo(at.x, at.y, at.z, 0, 0); // yaw 0 = facing south, toward the way in

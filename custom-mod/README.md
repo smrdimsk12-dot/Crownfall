@@ -2,7 +2,7 @@
 
 Minecraft 1.20.1, Forge 47.4.29, Java 17, ForgeGradle 6 + Parchment mappings, GeckoLib 4.8.6, Curios 5.14.1 (required), Better Combat 1.9.0 (data files only). Mod ID `crownfall`, package `com.crownfall`. Licence: MIT for code, All Rights Reserved for art (owned by marko's team).
 
-## What is in it (Phase 3, 0.3.0-alpha.9)
+## What is in it (Phase 3, 0.3.0-alpha.10)
 
 | Feature | Where | Status |
 |---|---|---|
@@ -44,7 +44,14 @@ Minecraft 1.20.1, Forge 47.4.29, Java 17, ForgeGradle 6 + Parchment mappings, Ge
 | **The Drowned King** (T5 story boss, third Pentarch; deck phase 1, tide phase 2 with a real flood, 9 s death scene) | `entity/drownedking/` | Done, needs a human playtest |
 | **Shard of Water** (T5 gate item) and the **Drowned King's Keepsake** (a child's drawing of a ship) | `item/StoryItem` | Done; the Phase 4 gates key on `crownfall:shard_of_water` |
 | **Sunken flagship** | code-built placeholder + `/crownfall arena drowned_king` | Placeholder until the builders' NBT arrives |
-| GameTests (66) | `gametest/CrownfallGameTests`, `MobGameTests`, `VerdantGameTests`, `EmberforgeGameTests`, `SunkenGameTests` | All pass |
+| **Necropolis blocks** (T6): bone-brick (stairs, slab, wall, cracked, chiseled, pillar, polished), tomb slate (tiles, tile stairs and slab, polished, chiseled, gilded), crypt-light (light 15), crypt lantern, grave moss, grave bloom | `registry/NecropolisBlocks` | Done, designer's textures; crypt-light glow layer unused |
+| **Abyssal iron** (T6): armor, greatsword, poleaxe, war axe, dagger, crossbow, heater shield | `registry/ModItems` | Done, designer's art; the ingot icon is a placeholder (vanilla netherite ingot) |
+| **T6 trinkets** (Necropolis half): Abyssal Signet, King's Grave Coin (the undead ignore you until you strike one), Hound Tag (night vision in the dark), Crypt Lantern Charm (a light follows you) | `item/TrinketEffects` | Done; the four Shattered Sky trinkets come with that batch |
+| **T6 creatures**: **hollow cultists** (acolyte throws bolts and flees, priest curses and calls lanterns), **grave hounds** (packs, bay, pounce, phase to mist; they say goodbye once you've freed the Hollow King), **crypt lanterns** (fly, bolts, flare together to blind) | `entity/cultist`, `hound`, `cryptlantern` | Done, need a playtest; Deep Dark and cave stand-in spawns |
+| **The Hollow King** (T6 story boss, fourth Pentarch; lit crypt phase 1, dark phase 2 with real braziers, 10 s death scene) | `entity/hollowking/` | Done, needs a human playtest |
+| **Shard of Stone** (T6 gate item) and the **Hollow King's Keepsake** (Aldric's old spur) | `item/StoryItem` | Done; the Phase 4 gates key on `crownfall:shard_of_stone` |
+| **King's Crypt** | code-built placeholder + `/crownfall arena hollow_king` | Placeholder until the builders' NBT arrives |
+| GameTests (74) | `gametest/CrownfallGameTests`, `MobGameTests`, `VerdantGameTests`, `EmberforgeGameTests`, `SunkenGameTests`, `NecropolisGameTests` | All pass |
 
 ## How the Thornmother works (for testers and balancers)
 
@@ -77,6 +84,17 @@ Minecraft 1.20.1, Forge 47.4.29, Java 17, ForgeGradle 6 + Parchment mappings, Ge
 - **Phase 2, the tide:** he swims fast through the water; adds the **wave slam** (a band 16 long and 8 wide in front of him is marked, hit 1.3 s, 14, a big knockback and 3 s of breath gone) and **ring the bell** (drowned sailors rise next to each player; up to 2 + players alive, max 6).
 - **He can't drown,** and his sailors can't hurt him. Same arena rules as the Forgefather: no damage from outside the arena or from 24+ blocks; party scaling 2600 × (1 + 0.35 × (players − 1)); 30 s wipe reset (the water drains, sailors removed).
 - **Death** (9 s): the tide goes out (the water drains at 1 s), he takes the drawing out of the bottle at 4.4 s and his last line plays at 6.6 s; then **every player who fought gets the Shard of Water and his Keepsake**, plus their own roll (`loot_tables/bosses/drowned_king.json`, with a 25 % Heart of the Sea). Advancement `crownfall:drowned_king`.
+
+## How the Hollow King works (for testers and balancers)
+
+- **Arena:** his home point is his throne; radius 20 (config). `/crownfall arena hollow_king` lays a tomb-slate floor 14 blocks north of you, rings it with bone-brick pillars (gap to the south), puts **eight lit campfires** on plinths (his braziers) and seats him on a bone-brick throne.
+- **The braziers** are any lit campfires or soul campfires inside the arena when the fight starts, so the builders' crypt just needs campfires.
+- **Rise** (3 s, can't be hurt): he stands when the first player comes in; title card, then a hint: "The dark is his. Keep a flint and steel: the light hurts what's inside him."
+- **Phase 1 (100–50 %), the lit crypt:** cleave (a strip 6 long in front, hit 1.0 s, 20), shield bash (circle in front, hit 0.8 s, 14 and a big knockback; **it breaks a raised shield**), stone stomp (ring 4.5 round him, hit 1.3 s, 16 and thrown up; he uses it when you crowd him), guard (when you draw a bow at range he raises the tower shield for 1.6 s: **hits from his front are blocked**, go round him).
+- **Douse the lights** at 50 % (4 s, can't be hurt): at 2.4 s every brazier goes out and players get 5 s of Darkness.
+- **Phase 2, the dark:** he stalks; adds **call lanterns** (crypt lanterns appear round the players; up to 2 + players alive, max 6). **Relight a brazier** (flint and steel or a fire charge) and he **staggers** for 2 s, taking **x1.5 damage**. Each brazier works once.
+- **Fire doesn't hurt him;** his lanterns can't hurt him. Same arena rules as the other Pentarchs: no damage from outside the arena or from 24+ blocks; party scaling 3200 × (1 + 0.35 × (players − 1)); 30 s wipe reset (braziers relit, lanterns removed).
+- **Death** (10 s): every brazier lights again, he kneels, holds out the spur, his visor shows a tired man's face at 5.0 s and his last line plays at 7.4 s; then **every player who fought gets the Shard of Stone and his Keepsake**, plus their own roll (`loot_tables/bosses/hollow_king.json`). Advancement `crownfall:hollow_king`; after it, grave hounds stop hunting you.
 
 ## Build, test, data
 

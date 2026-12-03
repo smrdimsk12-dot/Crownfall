@@ -116,6 +116,18 @@ public final class CrownfallConfig {
         public final ForgeConfigSpec.IntValue drownedKingWipeResetSeconds;
         public final ForgeConfigSpec.IntValue drownedKingLevel;
 
+        public final ForgeConfigSpec.DoubleValue hollowKingBaseHealth;
+        public final ForgeConfigSpec.DoubleValue hollowKingArmor;
+        public final ForgeConfigSpec.DoubleValue hollowKingCleaveDamage;
+        public final ForgeConfigSpec.DoubleValue hollowKingBashDamage;
+        public final ForgeConfigSpec.DoubleValue hollowKingStompDamage;
+        public final ForgeConfigSpec.DoubleValue hollowKingStaggerMultiplier;
+        public final ForgeConfigSpec.DoubleValue hollowKingPartyPerPlayer;
+        public final ForgeConfigSpec.IntValue hollowKingMaxLanterns;
+        public final ForgeConfigSpec.IntValue hollowKingArenaRadius;
+        public final ForgeConfigSpec.IntValue hollowKingWipeResetSeconds;
+        public final ForgeConfigSpec.IntValue hollowKingLevel;
+
         Common(ForgeConfigSpec.Builder b) {
             b.comment("Crownfall mob scaling engine v1 (spec §8.2). Values per preset are in docs/balance/scaling.csv.").push("scaling");
             scalingEnabled = b.comment("Master switch for the level engine. When off, mobs keep their normal stats and show no level.")
@@ -272,6 +284,26 @@ public final class CrownfallConfig {
                     .defineInRange("wipeResetSeconds", 30, 1, 600);
             drownedKingLevel = b.comment("Level shown for the Drowned King.")
                     .defineInRange("level", 55, 1, 100);
+            b.pop();
+
+            b.comment("The Hollow King, T6 story boss. At half health he douses the lights; relighting a campfire makes him stagger (docs/balance/bosses.csv).").push("hollowKing");
+            hollowKingBaseHealth = b.comment("Max health for one player. Party scaling multiplies this.")
+                    .defineInRange("baseHealth", 3200.0, 1, 100000);
+            hollowKingArmor = b.defineInRange("armor", 14.0, 0, 30);
+            hollowKingCleaveDamage = b.comment("Cleave: a strip straight in front of him.").defineInRange("cleaveDamage", 20.0, 0, 1000);
+            hollowKingBashDamage = b.comment("Shield bash: a short circle in front; it also breaks a raised shield.").defineInRange("shieldBashDamage", 14.0, 0, 1000);
+            hollowKingStompDamage = b.comment("Stone stomp: slate spikes in a ring round him.").defineInRange("stoneStompDamage", 16.0, 0, 1000);
+            hollowKingStaggerMultiplier = b.comment("Damage multiplier while he staggers from a relit brazier.").defineInRange("staggerMultiplier", 1.5, 1, 10);
+            hollowKingPartyPerPlayer = b.comment("Max health multiplier per extra player in the arena: 1 + x * (players - 1).")
+                    .defineInRange("partyHealthPerPlayer", 0.35, 0, 5);
+            hollowKingMaxLanterns = b.comment("Most crypt lanterns he can have out at once (also capped at 2 + players).")
+                    .defineInRange("maxLanterns", 6, 0, 20);
+            hollowKingArenaRadius = b.comment("Arena radius in blocks around his home point (his throne).")
+                    .defineInRange("arenaRadius", 20, 8, 64);
+            hollowKingWipeResetSeconds = b.comment("Seconds with no living player in the arena before the fight resets to full health.")
+                    .defineInRange("wipeResetSeconds", 30, 1, 600);
+            hollowKingLevel = b.comment("Level shown for the Hollow King.")
+                    .defineInRange("level", 65, 1, 100);
             b.pop();
         }
     }

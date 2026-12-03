@@ -312,6 +312,13 @@ public final class ModItems {
             () -> new CrownfallShieldItem(new Item.Properties().durability(800), "abyssal_shield",
                     () -> Ingredient.of(ABYSSAL_INGOT.get())));
 
+    /** T6 gate item: beating the Hollow King. Phase 4 opens T7 on it. */
+    public static final RegistryObject<StoryItem> SHARD_OF_STONE = ITEMS.register("shard_of_stone",
+            () -> new StoryItem(new Item.Properties().stacksTo(1).fireResistant().rarity(Rarity.EPIC), "item.crownfall.shard_of_stone", 0));
+    /** The Hollow King's Keepsake: Aldric's old spur, kept for twenty years. */
+    public static final RegistryObject<StoryItem> KEEPSAKE_OLD_SPUR = ITEMS.register("keepsake_old_spur",
+            () -> new StoryItem(new Item.Properties(), "item.crownfall.keepsake_old_spur", 4));
+
     // ---- T6 trinkets, Necropolis half (t6-trinkets.md); the Shattered Sky four come with that batch ----
     public static final RegistryObject<TrinketItem> ABYSSAL_SIGNET = ITEMS.register("abyssal_signet", () -> new TrinketItem(
             new Item.Properties(), "item.crownfall.abyssal_signet.desc",
@@ -383,6 +390,19 @@ public final class ModItems {
             () -> new ForgeSpawnEggItem(ModEntities.LANTERN_FISH, 0x3E98B4, 0xCAF4EE, new Item.Properties()));
     public static final RegistryObject<ForgeSpawnEggItem> DROWNED_KING_SPAWN_EGG = ITEMS.register("drowned_king_spawn_egg",
             () -> new ForgeSpawnEggItem(ModEntities.DROWNED_KING, 0x2C3E68, 0xD06660, new Item.Properties()));
+
+    public static final RegistryObject<ForgeSpawnEggItem> HOLLOW_CULTIST_SPAWN_EGG = ITEMS.register("hollow_cultist_spawn_egg",
+            () -> new ForgeSpawnEggItem(ModEntities.HOLLOW_CULTIST, 0x3E2450, 0xC8A04A, new Item.Properties()));
+    public static final RegistryObject<ForgeSpawnEggItem> GRAVE_HOUND_SPAWN_EGG = ITEMS.register("grave_hound_spawn_egg",
+            () -> new ForgeSpawnEggItem(ModEntities.GRAVE_HOUND, 0x3A3F48, 0x5ED8C8, new Item.Properties()));
+    public static final RegistryObject<ForgeSpawnEggItem> CRYPT_LANTERN_SPAWN_EGG = ITEMS.register("crypt_lantern_spawn_egg",
+            () -> new ForgeSpawnEggItem(ModEntities.CRYPT_LANTERN, 0x262A30, 0x5ED8C8, new Item.Properties()));
+    public static final RegistryObject<ForgeSpawnEggItem> HOLLOW_KING_SPAWN_EGG = ITEMS.register("hollow_king_spawn_egg",
+            () -> new ForgeSpawnEggItem(ModEntities.HOLLOW_KING, 0x4E5660, 0x5ED8C8, new Item.Properties()));
+
+    public static List<RegistryObject<ForgeSpawnEggItem>> t6SpawnEggs() {
+        return List.of(HOLLOW_CULTIST_SPAWN_EGG, GRAVE_HOUND_SPAWN_EGG, CRYPT_LANTERN_SPAWN_EGG, HOLLOW_KING_SPAWN_EGG);
+    }
 
     public static List<RegistryObject<ForgeSpawnEggItem>> t5SpawnEggs() {
         return List.of(CORAL_KNIGHT_SPAWN_EGG, TIDE_WRAITH_SPAWN_EGG, LANTERN_FISH_SPAWN_EGG, DROWNED_KING_SPAWN_EGG);

@@ -111,6 +111,18 @@ public final class ModEntities {
             () -> EntityType.Builder.of(com.crownfall.entity.drownedking.DrownedKingEntity::new, MobCategory.MONSTER)
                     .sized(2.2f, 4.4f).clientTrackingRange(12).build("crownfall:drowned_king"));
 
+    // ---- T6, the Hollow Necropolis ----
+    public static final RegistryObject<EntityType<com.crownfall.entity.cultist.HollowCultistEntity>> HOLLOW_CULTIST = mob("hollow_cultist",
+            com.crownfall.entity.cultist.HollowCultistEntity::new, MobCategory.MONSTER, 0.6f, 1.95f);
+    public static final RegistryObject<EntityType<com.crownfall.entity.hound.GraveHoundEntity>> GRAVE_HOUND = mob("grave_hound",
+            com.crownfall.entity.hound.GraveHoundEntity::new, MobCategory.MONSTER, 1.0f, 1.3f);
+    public static final RegistryObject<EntityType<com.crownfall.entity.cryptlantern.CryptLanternEntity>> CRYPT_LANTERN = mob("crypt_lantern",
+            com.crownfall.entity.cryptlantern.CryptLanternEntity::new, MobCategory.MONSTER, 0.6f, 0.8f);
+    /** T6 story boss: 2.4 x 4.4 blocks (hollow-king.md §1). */
+    public static final RegistryObject<EntityType<com.crownfall.entity.hollowking.HollowKingEntity>> HOLLOW_KING = ENTITIES.register("hollow_king",
+            () -> EntityType.Builder.of(com.crownfall.entity.hollowking.HollowKingEntity::new, MobCategory.MONSTER)
+                    .sized(2.4f, 4.4f).fireImmune().clientTrackingRange(12).build("crownfall:hollow_king"));
+
     private static <T extends net.minecraft.world.entity.Entity> RegistryObject<EntityType<T>> mob(String id, EntityType.EntityFactory<T> factory,
                                                                                                MobCategory category, float w, float h) {
         return ENTITIES.register(id, () -> EntityType.Builder.of(factory, category).sized(w, h).clientTrackingRange(10).build("crownfall:" + id));

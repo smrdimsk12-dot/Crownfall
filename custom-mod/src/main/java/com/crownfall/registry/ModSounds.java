@@ -156,6 +156,27 @@ public final class ModSounds {
     public static final RegistryObject<SoundEvent> DROWNED_KING_STEP = reg("entity.drowned_king.step");
     public static final RegistryObject<SoundEvent> DROWNED_KING_SWING = reg("entity.drowned_king.swing");
     public static final RegistryObject<SoundEvent> DROWNED_KING_WAVE = reg("entity.drowned_king.wave");
+    public static final RegistryObject<SoundEvent> HOLLOW_CULTIST_CAST = reg("entity.hollow_cultist.cast");
+    public static final RegistryObject<SoundEvent> HOLLOW_CULTIST_CHANT = reg("entity.hollow_cultist.chant");
+    public static final RegistryObject<SoundEvent> HOLLOW_CULTIST_FADE = reg("entity.hollow_cultist.fade");
+    public static final RegistryObject<SoundEvent> HOLLOW_CULTIST_WHISPER = reg("entity.hollow_cultist.whisper");
+    public static final RegistryObject<SoundEvent> GRAVE_HOUND_BAY = reg("entity.grave_hound.bay");
+    public static final RegistryObject<SoundEvent> GRAVE_HOUND_BITE = reg("entity.grave_hound.bite");
+    public static final RegistryObject<SoundEvent> GRAVE_HOUND_GROWL = reg("entity.grave_hound.growl");
+    public static final RegistryObject<SoundEvent> GRAVE_HOUND_WHINE = reg("entity.grave_hound.whine");
+    public static final RegistryObject<SoundEvent> GRAVE_HOUND_WHOOSH = reg("entity.grave_hound.whoosh");
+    public static final RegistryObject<SoundEvent> CRYPT_LANTERN_CREAK = reg("entity.crypt_lantern.creak");
+    public static final RegistryObject<SoundEvent> CRYPT_LANTERN_FIZZLE = reg("entity.crypt_lantern.fizzle");
+    public static final RegistryObject<SoundEvent> CRYPT_LANTERN_FLARE = reg("entity.crypt_lantern.flare");
+    public static final RegistryObject<SoundEvent> CRYPT_LANTERN_ZAP = reg("entity.crypt_lantern.zap");
+    public static final RegistryObject<SoundEvent> HOLLOW_KING_ARMOR = reg("entity.hollow_king.armor");
+    public static final RegistryObject<SoundEvent> HOLLOW_KING_BASH = reg("entity.hollow_king.bash");
+    public static final RegistryObject<SoundEvent> HOLLOW_KING_DOUSE = reg("entity.hollow_king.douse");
+    public static final RegistryObject<SoundEvent> HOLLOW_KING_HUM = reg("entity.hollow_king.hum");
+    public static final RegistryObject<SoundEvent> HOLLOW_KING_LAST_WORDS = reg("entity.hollow_king.last_words");
+    public static final RegistryObject<SoundEvent> HOLLOW_KING_STEP = reg("entity.hollow_king.step");
+    public static final RegistryObject<SoundEvent> HOLLOW_KING_STOMP = reg("entity.hollow_king.stomp");
+    public static final RegistryObject<SoundEvent> HOLLOW_KING_SWING = reg("entity.hollow_king.swing");
 
     private static RegistryObject<SoundEvent> reg(String name) {
         return SOUNDS.register(name, () -> SoundEvent.createVariableRangeEvent(ResourceLocation.fromNamespaceAndPath(Crownfall.MOD_ID, name)));

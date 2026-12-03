@@ -63,6 +63,7 @@ final class MobRenderers {
         registerBatch2(event);
         registerBatch3(event);
         registerBatch4(event);
+        registerBatch5(event);
     }
 
     private static final Set<String> ELF_GEAR = Set.of("longbow", "arrow", "quiver", "leaf_blade_right", "leaf_blade_left");
@@ -150,6 +151,32 @@ final class MobRenderers {
                         (d, bone) -> (d.getVariant() == com.crownfall.entity.dwarf.DeepforgeDwarfEntity.Variant.TRADER ? TRADER_PARTS : SMITH_PARTS).contains(bone),
                         "head", d -> !d.isHiding()),
                 0.4f, d -> 1.0f, d -> d.getVariant() == com.crownfall.entity.dwarf.DeepforgeDwarfEntity.Variant.TRADER ? "deepforge_trader_glow" : null));
+    }
+
+    private static final Set<String> ACOLYTE_PARTS = Set.of("censer_chain", "censer", "plain_mask");
+    private static final Set<String> PRIEST_PARTS = Set.of("crown_mask", "staff", "mantle");
+
+    private static void registerBatch5(EntityRenderersEvent.RegisterRenderers event) {
+        java.util.Set<String> cultistBones = new java.util.HashSet<>(ACOLYTE_PARTS);
+        cultistBones.addAll(PRIEST_PARTS);
+        event.registerEntityRenderer(ModEntities.HOLLOW_CULTIST.get(), ctx -> new SimpleGeoRenderer<>(ctx,
+                new SimpleGeoModel<com.crownfall.entity.cultist.HollowCultistEntity>("hollow_cultist",
+                        com.crownfall.entity.cultist.HollowCultistEntity::textureName, cultistBones,
+                        (c, bone) -> (c.isPriest() ? PRIEST_PARTS : ACOLYTE_PARTS).contains(bone),
+                        "head", c -> !c.isAttacking()),
+                0.5f, c -> 1.0f, c -> c.isDeadOrDying() ? null : c.textureName() + "_glow"));
+        event.registerEntityRenderer(ModEntities.GRAVE_HOUND.get(), ctx -> new SimpleGeoRenderer<>(ctx,
+                new SimpleGeoModel<com.crownfall.entity.hound.GraveHoundEntity>("grave_hound", h -> "grave_hound", Set.of(),
+                        (h, bone) -> true, "head", h -> !h.isAttacking()),
+                0.7f, h -> 1.0f, h -> h.isDeadOrDying() ? null : "grave_hound_glow"));
+        event.registerEntityRenderer(ModEntities.CRYPT_LANTERN.get(), ctx -> new SimpleGeoRenderer<>(ctx,
+                new SimpleGeoModel<com.crownfall.entity.cryptlantern.CryptLanternEntity>("crypt_lantern", l -> "crypt_lantern", null),
+                0.3f, l -> 1.0f, l -> l.isDeadOrDying() ? null : "crypt_lantern_glow"));
+        event.registerEntityRenderer(ModEntities.HOLLOW_KING.get(), ctx -> new SimpleGeoRenderer<>(ctx,
+                new SimpleGeoModel<com.crownfall.entity.hollowking.HollowKingEntity>("hollow_king",
+                        com.crownfall.entity.hollowking.HollowKingEntity::textureName, Set.of(), (k, bone) -> true, "head",
+                        k -> k.isEngaged() && k.getAction() == com.crownfall.entity.hollowking.HollowKingAction.NONE),
+                1.6f, k -> 1.0f, com.crownfall.entity.hollowking.HollowKingEntity::glowTexture));
     }
 
     private static final Set<String> SHELLGUARD_PARTS = Set.of("shell_shield", "cutlass");

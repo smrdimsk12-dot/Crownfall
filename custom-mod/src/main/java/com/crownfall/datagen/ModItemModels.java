@@ -81,6 +81,9 @@ public class ModItemModels extends ItemModelProvider {
         heldModel(ModItems.LIGHTBRINGER.getId().getPath());
         withExistingParent("whisper", mcLoc("item/handheld")).texture("layer0", modLoc("item/whisper"));
         basicItem(ModItems.SHARD_OF_WATER.getId());
+        basicItem(ModItems.SHARD_OF_STONE.getId());
+        basicItem(ModItems.KEEPSAKE_OLD_SPUR.getId());
+        for (var egg : ModItems.t6SpawnEggs()) withExistingParent(egg.getId().getPath(), mcLoc("item/template_spawn_egg"));
         basicItem(ModItems.KEEPSAKE_SHIP_DRAWING.getId());
         ModItems.t5Trinkets().forEach(i -> basicItem(i.getId()));
         // Placeholder icon (copied from the vanilla netherite ingot) until the designer's spec-93 icon arrives.

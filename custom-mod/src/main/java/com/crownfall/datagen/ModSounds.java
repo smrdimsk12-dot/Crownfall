@@ -157,6 +157,27 @@ public class ModSounds extends SoundDefinitionsProvider {
         borrow(DROWNED_KING_STEP, "entity.drowned.step");
         borrow(DROWNED_KING_SWING, "entity.player.attack.sweep");
         borrow(DROWNED_KING_WAVE, "entity.elder_guardian.curse");
+        borrow(HOLLOW_CULTIST_CAST, "entity.evoker.cast_spell");
+        borrow(HOLLOW_CULTIST_CHANT, "entity.evoker.prepare_summon");
+        borrow(HOLLOW_CULTIST_FADE, "entity.vex.death");
+        borrow(HOLLOW_CULTIST_WHISPER, "entity.vex.ambient");
+        borrow(GRAVE_HOUND_BAY, "entity.wolf.howl");
+        borrow(GRAVE_HOUND_BITE, "entity.wolf.growl");
+        borrow(GRAVE_HOUND_GROWL, "entity.wolf.growl");
+        borrow(GRAVE_HOUND_WHINE, "entity.wolf.whine");
+        borrow(GRAVE_HOUND_WHOOSH, "entity.phantom.flap");
+        borrow(CRYPT_LANTERN_CREAK, "block.chain.step");
+        borrow(CRYPT_LANTERN_FIZZLE, "block.fire.extinguish");
+        borrow(CRYPT_LANTERN_FLARE, "entity.blaze.shoot");
+        borrow(CRYPT_LANTERN_ZAP, "entity.shulker.shoot");
+        borrow(HOLLOW_KING_ARMOR, "item.armor.equip_netherite");
+        borrow(HOLLOW_KING_BASH, "item.shield.block");
+        borrow(HOLLOW_KING_DOUSE, "block.candle.extinguish");
+        borrow(HOLLOW_KING_HUM, "block.beacon.ambient");
+        borrow(HOLLOW_KING_LAST_WORDS, "block.respawn_anchor.deplete");
+        borrow(HOLLOW_KING_STEP, "entity.iron_golem.step");
+        borrow(HOLLOW_KING_STOMP, "entity.ravager.stunned");
+        borrow(HOLLOW_KING_SWING, "entity.player.attack.sweep");
         borrow(TEMPLAR_WHISPER, "ambient.soul_sand_valley.mood");
     }
 

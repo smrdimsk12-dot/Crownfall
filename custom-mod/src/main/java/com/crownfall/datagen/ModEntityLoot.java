@@ -52,6 +52,7 @@ public class ModEntityLoot extends EntityLootSubProvider {
         verdant();
         emberforge();
         sunken();
+        necropolis();
         variant(BanditVariant.RAIDER, pool(Items.LEATHER, 0, 1), pool(Items.BREAD, 0, 1), pool(Items.IRON_NUGGET, 0, 2), emerald(0.08f), signet());
         variant(BanditVariant.ARCHER, pool(Items.ARROW, 0, 3), pool(Items.LEATHER, 0, 1), emerald(0.08f));
         variant(BanditVariant.ROGUE, pool(Items.IRON_NUGGET, 0, 2), pool(Items.BREAD, 0, 1), emerald(0.12f), signet());
@@ -103,6 +104,20 @@ public class ModEntityLoot extends EntityLootSubProvider {
                 chance(ModItems.PEARL_OF_BREATH.get(), 0.03f)));
         add(ModEntities.LANTERN_FISH.get(), mob("lantern_fish"), tableOf(pool(Items.PRISMARINE_CRYSTALS, 0, 1), pool(Items.COD, 1, 1),
                 chance(ModItems.PEARL_OF_BREATH.get(), 0.02f)));
+    }
+
+    /** T6 creatures (docs/balance/loot_tiers.csv, T6): echo shards, deep materials, the Necropolis trinkets at low chances. */
+    private void necropolis() {
+        add(ModEntities.HOLLOW_KING.get(), LootTable.lootTable()); // unused: loot is rolled per player (bosses/hollow_king)
+        add(ModEntities.HOLLOW_CULTIST.get(), LootTable.lootTable()); // unused: each variant has its own table below
+        add(ModEntities.HOLLOW_CULTIST.get(), mob("hollow_cultist/acolyte"), tableOf(pool(Items.GOLD_NUGGET, 1, 4), pool(Items.PAPER, 0, 2),
+                pool(Items.GLOW_INK_SAC, 0, 1), chance(ModItems.KINGS_GRAVE_COIN.get(), 0.02f)));
+        add(ModEntities.HOLLOW_CULTIST.get(), mob("hollow_cultist/priest"), tableOf(pool(Items.GOLD_INGOT, 1, 2), pool(Items.ECHO_SHARD, 0, 1),
+                pool(Items.EMERALD, 1, 3), chance(ModItems.KINGS_GRAVE_COIN.get(), 0.06f)));
+        add(ModEntities.GRAVE_HOUND.get(), mob("grave_hound"), tableOf(pool(Items.IRON_NUGGET, 2, 6), pool(Items.BONE, 0, 2),
+                pool(Items.ECHO_SHARD, 0, 1)));
+        add(ModEntities.CRYPT_LANTERN.get(), mob("crypt_lantern"), tableOf(pool(Items.GLOWSTONE_DUST, 1, 3), pool(Items.SOUL_SAND, 0, 1),
+                chance(ModItems.CRYPT_LANTERN_CHARM.get(), 0.03f)));
     }
 
     private static ResourceLocation mob(String path) { return ResourceLocation.fromNamespaceAndPath(Crownfall.MOD_ID, "entities/" + path); }
