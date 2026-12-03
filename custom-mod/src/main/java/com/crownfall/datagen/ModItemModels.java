@@ -96,6 +96,10 @@ public class ModItemModels extends ItemModelProvider {
         crossbow(ModItems.ABYSSAL_CROSSBOW.getId().getPath());
         shield(ModItems.ABYSSAL_SHIELD.getId().getPath(), "block/deepslate_tiles");
         ModItems.t6Trinkets().forEach(i -> basicItem(i.getId()));
+        ModItems.skyTrinkets().forEach(i -> basicItem(i.getId()));
+        basicItem(ModItems.SHARD_OF_SKY.getId());
+        basicItem(ModItems.KEEPSAKE_SQUIRES_RIBBON.getId());
+        for (var egg : ModItems.skySpawnEggs()) withExistingParent(egg.getId().getPath(), mcLoc("item/template_spawn_egg"));
         withExistingParent(ModItems.BANDIT_SPAWN_EGG.getId().getPath(), mcLoc("item/template_spawn_egg"));
         withExistingParent(ModItems.BANDIT_LORD_SPAWN_EGG.getId().getPath(), mcLoc("item/template_spawn_egg"));
         withExistingParent(ModItems.FALLEN_PALADIN_SPAWN_EGG.getId().getPath(), mcLoc("item/template_spawn_egg"));

@@ -1,10 +1,10 @@
-// 1.20.1	2026-12-03T05:30:51.056973191	Tags for minecraft:item mod id crownfall
+// 1.20.1	2026-12-03T14:23:00.122519534	Tags for minecraft:item mod id crownfall
 25dca5b04bac01b1659959d53b80fc9212211d0b data/crownfall/tags/items/ancientwood_logs.json
 7623d8391b462e9ad81e99614477c68373bccd89 data/curios/tags/items/back.json
-4ac13957137d1534860bfeaa7bf3d5d76568f1bb data/curios/tags/items/belt.json
-676ceba6f319d534990a370ac8b15142e21f5be5 data/curios/tags/items/charm.json
-e1a0dbae2272d3c1e1741ebc7a099c0a8e19a7e7 data/curios/tags/items/necklace.json
-9eca94e0aad9e955350a2216543829c1bdeaee0d data/curios/tags/items/ring.json
+0eade1e76d3493c39561acc4ca327cbad250647a data/curios/tags/items/belt.json
+241dc0ecce0bf31481330228344b14e7cecec921 data/curios/tags/items/charm.json
+8d4ee14752ddb9d016cf120cf956784c6d27e4d5 data/curios/tags/items/necklace.json
+9626e8486b886f1cd85b2baa3789cebb55371898 data/curios/tags/items/ring.json
 5da9a3baeccc2b974f86286c173996f53d8445ad data/forge/tags/items/gems.json
 79da922838f062c9eb7c85a3f18414db0fe2f1cf data/forge/tags/items/ingots.json
 52e033e05dcc6ffbdec17becd8736cb16788aaf1 data/forge/tags/items/ores.json

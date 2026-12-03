@@ -36,6 +36,14 @@ public final class ModTags {
     public static final TagKey<Biome> OLD_GROWTH_SPAWN_BIOMES = TagKey.create(Registries.BIOME, ResourceLocation.fromNamespaceAndPath(Crownfall.MOD_ID, "old_growth_spawn_biomes"));
     public static final TagKey<Biome> SWAMP_SPAWN_BIOMES = TagKey.create(Registries.BIOME, ResourceLocation.fromNamespaceAndPath(Crownfall.MOD_ID, "swamp_spawn_biomes"));
     public static final TagKey<Biome> RIVER_SPAWN_BIOMES = TagKey.create(Registries.BIOME, ResourceLocation.fromNamespaceAndPath(Crownfall.MOD_ID, "river_spawn_biomes"));
+    /**
+     * Where the Shattered Sky's creatures spawn. Empty here on purpose: the Shattered Sky dimension fills it with
+     * its biomes. Until then harpies and elementals use SHATTERED_SKY_STANDIN_BIOMES (mountain peaks) through
+     * their own biome modifiers; whales have no stand-in.
+     */
+    public static final TagKey<Biome> SHATTERED_SKY_MOB_SPAWN_BIOMES = TagKey.create(Registries.BIOME, ResourceLocation.fromNamespaceAndPath(Crownfall.MOD_ID, "shattered_sky_mob_spawn_biomes"));
+    /** T6 stand-ins until the Shattered Sky exists: the Overworld's mountain peaks. Delete with the *_standin_spawns modifiers. */
+    public static final TagKey<Biome> SHATTERED_SKY_STANDIN_BIOMES = TagKey.create(Registries.BIOME, ResourceLocation.fromNamespaceAndPath(Crownfall.MOD_ID, "shattered_sky_standin_biomes"));
     public static final TagKey<Biome> BANDIT_SPAWN_BIOMES = TagKey.create(Registries.BIOME, ResourceLocation.fromNamespaceAndPath(Crownfall.MOD_ID, "bandit_spawn_biomes"));
 
     public static class Entities extends EntityTypeTagsProvider {
@@ -46,7 +54,7 @@ public final class ModTags {
         @Override
         protected void addTags(HolderLookup.Provider provider) {
             // Bosses keep fixed tier stats (scaling-mods-decision.md): never levelled by the engine.
-            tag(MobLevels.SCALING_EXEMPT).add(ModEntities.BANDIT_LORD.get(), ModEntities.FALLEN_PALADIN.get(), ModEntities.THORNMOTHER.get(), ModEntities.FORGEFATHER.get(), ModEntities.DROWNED_KING.get(), ModEntities.HOLLOW_KING.get(), EntityType.ENDER_DRAGON, EntityType.WITHER,
+            tag(MobLevels.SCALING_EXEMPT).add(ModEntities.BANDIT_LORD.get(), ModEntities.FALLEN_PALADIN.get(), ModEntities.THORNMOTHER.get(), ModEntities.FORGEFATHER.get(), ModEntities.DROWNED_KING.get(), ModEntities.HOLLOW_KING.get(), ModEntities.STORM_PALADIN.get(), EntityType.ENDER_DRAGON, EntityType.WITHER,
                     EntityType.WARDEN, EntityType.ELDER_GUARDIAN);
             tag(MobLevels.ELITES).add(ModEntities.BANDIT_CAPTAIN.get(), ModEntities.GREY_STAG.get());
         }
@@ -184,6 +192,10 @@ public final class ModTags {
             tag(curios("ring")).add(com.crownfall.registry.ModItems.ABYSSAL_SIGNET.get());
             tag(curios("necklace")).add(com.crownfall.registry.ModItems.KINGS_GRAVE_COIN.get());
             tag(curios("charm")).add(com.crownfall.registry.ModItems.HOUND_TAG.get(), com.crownfall.registry.ModItems.CRYPT_LANTERN_CHARM.get());
+            tag(curios("charm")).add(com.crownfall.registry.ModItems.HARPY_BELL.get());
+            tag(curios("ring")).add(com.crownfall.registry.ModItems.STORM_GLASS_RING.get());
+            tag(curios("necklace")).add(com.crownfall.registry.ModItems.WHALE_SONG_SHELL.get());
+            tag(curios("belt")).add(com.crownfall.registry.ModItems.WINDRUNNER_SASH.get());
             tag(net.minecraftforge.common.Tags.Items.TOOLS_SHIELDS).add(com.crownfall.registry.ModItems.ABYSSAL_SHIELD.get());
             tag(net.minecraftforge.common.Tags.Items.TOOLS_CROSSBOWS).add(com.crownfall.registry.ModItems.ABYSSAL_CROSSBOW.get());
             tag(net.minecraft.tags.ItemTags.AXES).add(com.crownfall.registry.ModItems.ABYSSAL_WARAXE.get());
@@ -237,6 +249,9 @@ public final class ModTags {
             tag(OLD_GROWTH_SPAWN_BIOMES).add(net.minecraft.world.level.biome.Biomes.OLD_GROWTH_BIRCH_FOREST, net.minecraft.world.level.biome.Biomes.OLD_GROWTH_PINE_TAIGA, net.minecraft.world.level.biome.Biomes.OLD_GROWTH_SPRUCE_TAIGA,
                     net.minecraft.world.level.biome.Biomes.DARK_FOREST, net.minecraft.world.level.biome.Biomes.FOREST, net.minecraft.world.level.biome.Biomes.FLOWER_FOREST);
             tag(SWAMP_SPAWN_BIOMES).add(net.minecraft.world.level.biome.Biomes.SWAMP, net.minecraft.world.level.biome.Biomes.MANGROVE_SWAMP).addOptionalTag(ResourceLocation.fromNamespaceAndPath("forge", "is_swamp"));
+            tag(SHATTERED_SKY_MOB_SPAWN_BIOMES); // filled by the Shattered Sky dimension (see the field's comment)
+            tag(SHATTERED_SKY_STANDIN_BIOMES).add(net.minecraft.world.level.biome.Biomes.JAGGED_PEAKS, net.minecraft.world.level.biome.Biomes.FROZEN_PEAKS,
+                    net.minecraft.world.level.biome.Biomes.STONY_PEAKS);
             tag(RIVER_SPAWN_BIOMES).add(net.minecraft.world.level.biome.Biomes.RIVER).addOptionalTag(ResourceLocation.fromNamespaceAndPath("minecraft", "is_river"));
         }
     }

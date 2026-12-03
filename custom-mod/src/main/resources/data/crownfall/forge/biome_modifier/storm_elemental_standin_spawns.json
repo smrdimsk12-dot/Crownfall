@@ -1,0 +1,10 @@
+{
+  "type": "forge:add_spawns",
+  "biomes": "#crownfall:shattered_sky_standin_biomes",
+  "spawners": {
+    "type": "crownfall:storm_elemental",
+    "weight": 5,
+    "minCount": 1,
+    "maxCount": 2
+  }
+}

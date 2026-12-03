@@ -123,6 +123,22 @@ public final class ModEntities {
             () -> EntityType.Builder.of(com.crownfall.entity.hollowking.HollowKingEntity::new, MobCategory.MONSTER)
                     .sized(2.4f, 4.4f).fireImmune().clientTrackingRange(12).build("crownfall:hollow_king"));
 
+    // ---- T6, the Shattered Sky ----
+    /** 1.0 x 1.4 blocks (sky-harpy.md §1). */
+    public static final RegistryObject<EntityType<com.crownfall.entity.harpy.SkyHarpyEntity>> SKY_HARPY = mob("sky_harpy",
+            com.crownfall.entity.harpy.SkyHarpyEntity::new, MobCategory.MONSTER, 1.0f, 1.4f);
+    /** 1.6 x 1.6 blocks (storm-elemental.md §1). */
+    public static final RegistryObject<EntityType<com.crownfall.entity.stormelemental.StormElementalEntity>> STORM_ELEMENTAL = mob("storm_elemental",
+            com.crownfall.entity.stormelemental.StormElementalEntity::new, MobCategory.MONSTER, 1.6f, 1.6f);
+    /** About 8 blocks long and 3 tall: the box is the walkable middle of the back (sky-whale.md §1). A calf is half size. */
+    public static final RegistryObject<EntityType<com.crownfall.entity.skywhale.SkyWhaleEntity>> SKY_WHALE = ENTITIES.register("sky_whale",
+            () -> EntityType.Builder.of(com.crownfall.entity.skywhale.SkyWhaleEntity::new, MobCategory.CREATURE)
+                    .sized(5.0f, 2.75f).clientTrackingRange(16).build("crownfall:sky_whale"));
+    /** T6 story boss: 1.0 x 2.9 blocks, light and quick (storm-paladin.md §1). */
+    public static final RegistryObject<EntityType<com.crownfall.entity.stormpaladin.StormPaladinEntity>> STORM_PALADIN = ENTITIES.register("storm_paladin",
+            () -> EntityType.Builder.of(com.crownfall.entity.stormpaladin.StormPaladinEntity::new, MobCategory.MONSTER)
+                    .sized(1.0f, 2.9f).fireImmune().clientTrackingRange(12).build("crownfall:storm_paladin"));
+
     private static <T extends net.minecraft.world.entity.Entity> RegistryObject<EntityType<T>> mob(String id, EntityType.EntityFactory<T> factory,
                                                                                                MobCategory category, float w, float h) {
         return ENTITIES.register(id, () -> EntityType.Builder.of(factory, category).sized(w, h).clientTrackingRange(10).build("crownfall:" + id));

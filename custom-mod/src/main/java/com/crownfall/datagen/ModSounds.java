@@ -178,6 +178,26 @@ public class ModSounds extends SoundDefinitionsProvider {
         borrow(HOLLOW_KING_STEP, "entity.iron_golem.step");
         borrow(HOLLOW_KING_STOMP, "entity.ravager.stunned");
         borrow(HOLLOW_KING_SWING, "entity.player.attack.sweep");
+        borrow(SKY_HARPY_SCREECH, "entity.phantom.ambient");
+        borrow(SKY_HARPY_CACKLE, "entity.witch.celebrate");
+        borrow(SKY_HARPY_FLAP, "entity.parrot.fly");
+        borrow(SKY_HARPY_WHOOSH, "entity.phantom.swoop");
+        borrow(SKY_HARPY_JINGLE, "block.note_block.bell");
+        borrow(SKY_WHALE_SONG, "block.conduit.ambient");
+        borrow(SKY_WHALE_BREATH, "entity.horse.breathe");
+        borrow(SKY_WHALE_SWOOSH, "entity.phantom.flap");
+        borrow(STORM_ELEMENTAL_RUMBLE, "entity.lightning_bolt.thunder");
+        borrow(STORM_ELEMENTAL_GUST, "item.elytra.flying");
+        borrow(STORM_ELEMENTAL_ZAP, "entity.lightning_bolt.impact");
+        borrow(STORM_ELEMENTAL_THUD, "block.anvil.land");
+        borrow(STORM_ELEMENTAL_RAIN, "weather.rain");
+        borrow(STORM_PALADIN_STEP, "block.chain.step");
+        borrow(STORM_PALADIN_SWING, "entity.player.attack.sweep");
+        borrow(STORM_PALADIN_THUNDER, "entity.lightning_bolt.thunder");
+        borrow(STORM_PALADIN_CRACK, "entity.lightning_bolt.impact");
+        borrow(STORM_PALADIN_WIND, "item.elytra.flying");
+        borrow(STORM_PALADIN_LAUGH, "entity.vindicator.celebrate");
+        borrow(STORM_PALADIN_LAST_WORDS, "block.amethyst_block.chime");
         borrow(TEMPLAR_WHISPER, "ambient.soul_sand_valley.mood");
     }
 

@@ -1,0 +1,40 @@
+{
+  "parent": "crownfall:root",
+  "criteria": {
+    "killed_storm_paladin": {
+      "conditions": {
+        "entity": [
+          {
+            "condition": "minecraft:entity_properties",
+            "entity": "this",
+            "predicate": {
+              "type": "crownfall:storm_paladin"
+            }
+          }
+        ]
+      },
+      "trigger": "minecraft:player_killed_entity"
+    }
+  },
+  "display": {
+    "announce_to_chat": true,
+    "description": {
+      "translate": "advancements.crownfall.storm_paladin.description"
+    },
+    "frame": "challenge",
+    "hidden": false,
+    "icon": {
+      "item": "crownfall:shard_of_sky"
+    },
+    "show_toast": true,
+    "title": {
+      "translate": "advancements.crownfall.storm_paladin.title"
+    }
+  },
+  "requirements": [
+    [
+      "killed_storm_paladin"
+    ]
+  ],
+  "sends_telemetry_event": true
+}

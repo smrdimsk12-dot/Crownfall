@@ -399,4 +399,89 @@ public final class TrinketEffects {
             e.addEffect(new MobEffectInstance(net.minecraft.world.effect.MobEffects.NIGHT_VISION, 260, 0, true, false));
         }
     }
+
+    // ---------------------------------------------------------------- T6, the Shattered Sky
+
+    /** Harpy Bell: a little more jump. */
+    public static final double HARPY_BELL_JUMP = 0.08;
+    /** Storm-Glass Ring: chance a hit calls lightning on the target, its extra damage and the cooldown. */
+    public static final float STORM_RING_CHANCE = 0.08f;
+    public static final float STORM_RING_DAMAGE = 5.0f;
+    public static final int STORM_RING_COOLDOWN = 40;
+    /** Whale-Song Shell: slow falling for this long once a fall gets longer than WHALE_SHELL_FALL blocks. */
+    public static final int WHALE_SHELL_TICKS = 60;
+    public static final float WHALE_SHELL_FALL = 4.0f;
+    private static final String WHALE_SHELL_USED = "crownfall_whale_shell_used";
+    /** Windrunner Sash: speed while sprinting. */
+    public static final double SASH_SPEED = 0.10;
+    private static final UUID SASH_MODIFIER = UUID.fromString("2b7d3e61-5a0c-4f2e-8c1d-9e4f6a7b8c90");
+
+    /** Harpy Bell: jump a little higher (runs on both sides, so the client's own jump is lifted too). */
+    @SubscribeEvent
+    public void onJump(net.minecraftforge.event.entity.living.LivingEvent.LivingJumpEvent event) {
+        LivingEntity e = event.getEntity();
+        if (e instanceof Player && Trinkets.wears(e, ModItems.HARPY_BELL.get())) {
+            e.setDeltaMovement(e.getDeltaMovement().add(0, HARPY_BELL_JUMP, 0));
+        }
+    }
+
+    /** Harpy Bell: the bell rings when you land from a jump or a fall. */
+    @SubscribeEvent
+    public void onLand(net.minecraftforge.event.entity.living.LivingFallEvent event) {
+        LivingEntity e = event.getEntity();
+        if (e.level().isClientSide || !(e instanceof Player) || event.getDistance() < 1.0f) return;
+        if (Trinkets.wears(e, ModItems.HARPY_BELL.get())) {
+            e.level().playSound(null, e.getX(), e.getY(), e.getZ(), com.crownfall.registry.ModSounds.SKY_HARPY_JINGLE.get(),
+                    net.minecraft.sounds.SoundSource.PLAYERS, 0.6f, 1.2f + e.getRandom().nextFloat() * 0.2f);
+        }
+    }
+
+    /** Storm-Glass Ring: a small chance that a hit you land calls a bolt of lightning down on the target. */
+    @SubscribeEvent
+    public void onStormRingHit(LivingHurtEvent event) {
+        if (!(event.getSource().getDirectEntity() instanceof Player p) || !(p.level() instanceof net.minecraft.server.level.ServerLevel level)) return;
+        if (!Trinkets.wears(p, ModItems.STORM_GLASS_RING.get()) || p.getCooldowns().isOnCooldown(ModItems.STORM_GLASS_RING.get())) return;
+        if (p.getRandom().nextFloat() >= STORM_RING_CHANCE) return;
+        LivingEntity target = event.getEntity();
+        p.getCooldowns().addCooldown(ModItems.STORM_GLASS_RING.get(), STORM_RING_COOLDOWN);
+        net.minecraft.world.entity.LightningBolt bolt = net.minecraft.world.entity.EntityType.LIGHTNING_BOLT.create(level);
+        if (bolt != null) {
+            bolt.moveTo(target.getX(), target.getY(), target.getZ());
+            bolt.setVisualOnly(true); // the light and the sound; the damage is ours, so it never hurts the wearer
+            level.addFreshEntity(bolt);
+        }
+        event.setAmount(event.getAmount() + STORM_RING_DAMAGE);
+    }
+
+    /** Whale-Song Shell tick: once a fall gets long, slow falling for 3 s (once per fall). */
+    public static void whaleShellTick(SlotContext slot, ItemStack stack) {
+        LivingEntity e = slot.entity();
+        var data = e.getPersistentData();
+        if (e.onGround() || e.isInWater() || e.isPassenger()) {
+            data.remove(WHALE_SHELL_USED);
+            return;
+        }
+        if (e.fallDistance > WHALE_SHELL_FALL && !data.getBoolean(WHALE_SHELL_USED)) {
+            data.putBoolean(WHALE_SHELL_USED, true);
+            e.addEffect(new MobEffectInstance(net.minecraft.world.effect.MobEffects.SLOW_FALLING, WHALE_SHELL_TICKS, 0, false, true));
+        }
+    }
+
+    /** Windrunner Sash tick: +10 % speed while sprinting. */
+    public static void sashTick(SlotContext slot, ItemStack stack) {
+        LivingEntity e = slot.entity();
+        AttributeInstance speed = e.getAttribute(Attributes.MOVEMENT_SPEED);
+        if (speed == null) return;
+        boolean has = speed.getModifier(SASH_MODIFIER) != null;
+        if (e.isSprinting() && !has) {
+            speed.addTransientModifier(new AttributeModifier(SASH_MODIFIER, "crownfall windrunner sash", SASH_SPEED, AttributeModifier.Operation.MULTIPLY_BASE));
+        } else if (!e.isSprinting() && has) {
+            speed.removeModifier(SASH_MODIFIER);
+        }
+    }
+
+    public static void sashUnequip(SlotContext slot, ItemStack stack) {
+        AttributeInstance speed = slot.entity().getAttribute(Attributes.MOVEMENT_SPEED);
+        if (speed != null) speed.removeModifier(SASH_MODIFIER);
+    }
 }

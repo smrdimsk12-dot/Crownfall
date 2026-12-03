@@ -64,6 +64,26 @@ final class MobRenderers {
         registerBatch3(event);
         registerBatch4(event);
         registerBatch5(event);
+        registerBatch6(event);
+    }
+
+    private static void registerBatch6(EntityRenderersEvent.RegisterRenderers event) {
+        event.registerEntityRenderer(ModEntities.SKY_HARPY.get(), ctx -> new SimpleGeoRenderer<>(ctx,
+                new SimpleGeoModel<com.crownfall.entity.harpy.SkyHarpyEntity>("sky_harpy", h -> "sky_harpy", Set.of(), (h, bone) -> true,
+                        "head", h -> !h.isAttacking()),
+                0.5f, h -> 1.0f, null));
+        event.registerEntityRenderer(ModEntities.STORM_ELEMENTAL.get(), ctx -> new SimpleGeoRenderer<>(ctx,
+                new SimpleGeoModel<com.crownfall.entity.stormelemental.StormElementalEntity>("storm_elemental", e -> "storm_elemental", null),
+                0.0f, e -> 1.0f, e -> e.isDeadOrDying() ? null : "storm_elemental_glow"));
+        event.registerEntityRenderer(ModEntities.SKY_WHALE.get(), ctx -> new SimpleGeoRenderer<>(ctx,
+                new SimpleGeoModel<com.crownfall.entity.skywhale.SkyWhaleEntity>("sky_whale", w -> "sky_whale", null),
+                0.0f, w -> w.isCalf() ? 0.5f : 1.0f, w -> "sky_whale_glow"));
+        event.registerEntityRenderer(ModEntities.STORM_PALADIN.get(), ctx -> new SimpleGeoRenderer<>(ctx,
+                new SimpleGeoModel<com.crownfall.entity.stormpaladin.StormPaladinEntity>("storm_paladin",
+                        com.crownfall.entity.stormpaladin.StormPaladinEntity::textureName, Set.of("ribbon"),
+                        (p, bone) -> p.showsRibbon(), "head",
+                        p -> p.isEngaged() && p.getAction() == com.crownfall.entity.stormpaladin.StormPaladinAction.NONE),
+                0.6f, p -> 1.0f, com.crownfall.entity.stormpaladin.StormPaladinEntity::glowTexture));
     }
 
     private static final Set<String> ELF_GEAR = Set.of("longbow", "arrow", "quiver", "leaf_blade_right", "leaf_blade_left");
