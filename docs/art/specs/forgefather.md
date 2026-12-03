@@ -216,7 +216,7 @@ Sounds: `crownfall:entity.forgefather.clank` (steps), `.bellows`, `.slam`, `.his
 | 4.50 | Still. Only the chimney's last smoke. |
 | 5.20 | **The grille opens:** `grille` swings 100° open on its hinge (to his right). |
 | 6.00 | **Brannoc's hand reaches out** through the opening: the code shows `brannoc_hand` and `ring`; animate `brannoc_hand` moving 4 px forward (out of the chest) and turning palm up, the ring on it. |
-| 7.20 | Brannoc's **eyes open**: there's no bone for this. Paint a second version of his face's front (6×6) with the **eyes open** in a free area of the texture and say where in your hand-off note; the code swaps it in. The last line plays. |
+| 7.20 | Brannoc's **eyes open**: there's no bone for this. Paint a second version of his face's front (6×6) with the **eyes open** at **x 16–21, y 0–5** of `forgefather.png` (a copy of the face front at x 106–111, y 44–49 with only the eyes and brows changed); the code swaps it in. The last line plays. |
 | 9.0 | Hold. The code drops the Shard of Fire and the ring (his Keepsake). |
 
 ## 8. Done when
