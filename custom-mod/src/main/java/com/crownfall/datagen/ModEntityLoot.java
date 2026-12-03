@@ -86,6 +86,9 @@ public class ModEntityLoot extends EntityLootSubProvider {
         add(ModEntities.GREY_STAG.get(), mob("grey_stag"), tableOf(pool(Items.BONE, 2, 4), pool(starbloom, 1, 3), pool(Items.EMERALD, 2, 5),
                 chance(ModItems.TWILIGHT_BAND.get(), 0.10f), chance(ModItems.HEARTWOOD_SEED.get(), 0.05f)));
         add(ModEntities.RIVER_OTTER.get(), mob("river_otter"), tableOf(meat(Items.COD, 0, 1)));
+        add(ModEntities.CLIFF_GOAT.get(), tableOf(meat(Items.MUTTON, 1, 2), pool(Items.LEATHER, 0, 1),
+                chance(com.crownfall.registry.NpcItems.CLIFF_GOAT_FLEECE.get(), 0.25f)));
+        add(ModEntities.PILGRIM_MERCHANT.get(), LootTable.lootTable()); // travellers carry nothing worth taking: their wares are for trade
     }
 
     /** T4 creatures (docs/balance/loot_tiers.csv, T4): ember ore, copper and iron, and the T4 trinkets at low chances. */

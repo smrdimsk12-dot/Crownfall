@@ -83,5 +83,11 @@ public class ModAdvancements implements ForgeAdvancementProvider.AdvancementGene
                         EntityPredicate.Builder.entity().of(ModEntities.HOLLOW_EMPEROR.get())))
                 .requirements(net.minecraft.advancements.RequirementsStrategy.OR)
                 .save(saver, com.crownfall.entity.emperor.HollowEmperorEntity.STORY_ADVANCEMENT, files);
+        // Awarded by Ser Aldric's first conversation (code), for FTB Quests to hook onto.
+        Advancement.Builder.advancement().parent(root)
+                .display(ModItems.SQUIRES_STEEL_LONGSWORD.get(), Component.translatable("advancements.crownfall.npc.met_aldric.title"),
+                        Component.translatable("advancements.crownfall.npc.met_aldric.description"), null, FrameType.TASK, true, false, false)
+                .addCriterion("met", new net.minecraft.advancements.critereon.ImpossibleTrigger.TriggerInstance())
+                .save(saver, ResourceLocation.fromNamespaceAndPath(Crownfall.MOD_ID, "npc/met_aldric"), files);
     }
 }

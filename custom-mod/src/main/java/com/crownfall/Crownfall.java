@@ -37,6 +37,7 @@ public final class Crownfall {
         context.registerConfig(ModConfig.Type.CLIENT, CrownfallConfig.CLIENT_SPEC);
 
         ModBlocks.BLOCKS.register(modBus); // before the items: ModBlocks adds its block items to ModItems.ITEMS
+        com.crownfall.registry.NpcItems.init(); // adds the NPC spawn eggs and the goat fleece to ModItems.ITEMS
         ModItems.ITEMS.register(modBus);
         com.crownfall.registry.EndgameItems.BANNER_PATTERNS.register(modBus);
         ModEntities.ENTITIES.register(modBus);
@@ -97,6 +98,9 @@ public final class Crownfall {
         event.put(ModEntities.HOLLOW_EMPEROR.get(), com.crownfall.entity.emperor.HollowEmperorEntity.createAttributes().build());
         event.put(ModEntities.CAEDMON.get(), com.crownfall.entity.emperor.EndingSpiritEntity.createAttributes().build());
         event.put(ModEntities.ELOWEN.get(), com.crownfall.entity.emperor.EndingSpiritEntity.createAttributes().build());
+        event.put(ModEntities.SER_ALDRIC.get(), com.crownfall.entity.npc.NpcEntity.createAttributes().build());
+        event.put(ModEntities.PILGRIM_MERCHANT.get(), com.crownfall.entity.npc.PilgrimMerchantEntity.createAttributes().build());
+        event.put(ModEntities.CLIFF_GOAT.get(), com.crownfall.entity.goat.CliffGoatEntity.createAttributes().build());
     }
 
     private void registerSpawnPlacements(SpawnPlacementRegisterEvent event) {
@@ -138,6 +142,8 @@ public final class Crownfall {
         ground(event, ModEntities.HOLLOW_SOLDIER.get(), Monster::checkAnyLightMonsterSpawnRules);
         event.register(ModEntities.LANTERN_FISH.get(), SpawnPlacements.Type.IN_WATER, Heightmap.Types.MOTION_BLOCKING_NO_LEAVES,
                 net.minecraft.world.entity.animal.WaterAnimal::checkSurfaceWaterAnimalSpawnRules, SpawnPlacementRegisterEvent.Operation.REPLACE);
+        ground(event, ModEntities.CLIFF_GOAT.get(), com.crownfall.entity.goat.CliffGoatEntity::checkGoatSpawnRules);
+        ground(event, ModEntities.PILGRIM_MERCHANT.get(), net.minecraft.world.entity.Mob::checkMobSpawnRules); // by day or night, like the wandering trader
     }
 
     private static <T extends net.minecraft.world.entity.Entity> void ground(SpawnPlacementRegisterEvent event, net.minecraft.world.entity.EntityType<T> type,

@@ -219,6 +219,21 @@ public final class ModSounds {
     public static final RegistryObject<SoundEvent> ELOWEN_LAUGH = reg("entity.elowen.laugh");
     public static final RegistryObject<SoundEvent> ELOWEN_CHIME = reg("entity.elowen.chime");
 
+    // NPCs, the pilgrim merchant and the cliff goat (animation keyframes name these)
+    public static final RegistryObject<SoundEvent> ALDRIC_HM = reg("entity.ser_aldric.hm");
+    public static final RegistryObject<SoundEvent> ALDRIC_LAUGH = reg("entity.ser_aldric.laugh");
+    public static final RegistryObject<SoundEvent> ALDRIC_SIGH = reg("entity.ser_aldric.sigh");
+    public static final RegistryObject<SoundEvent> ALDRIC_SWING = reg("entity.ser_aldric.swing");
+    public static final RegistryObject<SoundEvent> ALDRIC_GRUNT = reg("entity.ser_aldric.grunt");
+    public static final RegistryObject<SoundEvent> TRAVELLER_GREET = reg("entity.traveller.greet");
+    public static final RegistryObject<SoundEvent> TRAVELLER_HUM = reg("entity.traveller.hum");
+    public static final RegistryObject<SoundEvent> TRAVELLER_JINGLE = reg("entity.traveller.jingle");
+    public static final RegistryObject<SoundEvent> TRAVELLER_GASP = reg("entity.traveller.gasp");
+    public static final RegistryObject<SoundEvent> CLIFF_GOAT_BLEAT = reg("entity.cliff_goat.bleat");
+    public static final RegistryObject<SoundEvent> CLIFF_GOAT_LEAP = reg("entity.cliff_goat.leap");
+    public static final RegistryObject<SoundEvent> CLIFF_GOAT_RAM = reg("entity.cliff_goat.ram");
+    public static final RegistryObject<SoundEvent> CLIFF_GOAT_HOOF = reg("entity.cliff_goat.hoof");
+
     private static RegistryObject<SoundEvent> reg(String name) {
         return SOUNDS.register(name, () -> SoundEvent.createVariableRangeEvent(ResourceLocation.fromNamespaceAndPath(Crownfall.MOD_ID, name)));
     }

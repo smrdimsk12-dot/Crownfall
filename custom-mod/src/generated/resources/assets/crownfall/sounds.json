@@ -233,6 +233,42 @@
     ],
     "subtitle": "subtitles.crownfall.entity.bog_troll.throw"
   },
+  "entity.cliff_goat.bleat": {
+    "sounds": [
+      {
+        "type": "event",
+        "name": "entity.goat.ambient"
+      }
+    ],
+    "subtitle": "subtitles.crownfall.entity.cliff_goat.bleat"
+  },
+  "entity.cliff_goat.hoof": {
+    "sounds": [
+      {
+        "type": "event",
+        "name": "block.stone.step"
+      }
+    ],
+    "subtitle": "subtitles.crownfall.entity.cliff_goat.hoof"
+  },
+  "entity.cliff_goat.leap": {
+    "sounds": [
+      {
+        "type": "event",
+        "name": "entity.goat.long_jump"
+      }
+    ],
+    "subtitle": "subtitles.crownfall.entity.cliff_goat.leap"
+  },
+  "entity.cliff_goat.ram": {
+    "sounds": [
+      {
+        "type": "event",
+        "name": "entity.goat.ram_impact"
+      }
+    ],
+    "subtitle": "subtitles.crownfall.entity.cliff_goat.ram"
+  },
   "entity.coral_knight.bubbles": {
     "sounds": [
       {
@@ -1223,6 +1259,51 @@
     ],
     "subtitle": "subtitles.crownfall.entity.river_otter.squeak"
   },
+  "entity.ser_aldric.grunt": {
+    "sounds": [
+      {
+        "type": "event",
+        "name": "entity.villager.hurt"
+      }
+    ],
+    "subtitle": "subtitles.crownfall.entity.ser_aldric.grunt"
+  },
+  "entity.ser_aldric.hm": {
+    "sounds": [
+      {
+        "type": "event",
+        "name": "entity.villager.ambient"
+      }
+    ],
+    "subtitle": "subtitles.crownfall.entity.ser_aldric.hm"
+  },
+  "entity.ser_aldric.laugh": {
+    "sounds": [
+      {
+        "type": "event",
+        "name": "entity.villager.yes"
+      }
+    ],
+    "subtitle": "subtitles.crownfall.entity.ser_aldric.laugh"
+  },
+  "entity.ser_aldric.sigh": {
+    "sounds": [
+      {
+        "type": "event",
+        "name": "entity.villager.no"
+      }
+    ],
+    "subtitle": "subtitles.crownfall.entity.ser_aldric.sigh"
+  },
+  "entity.ser_aldric.swing": {
+    "sounds": [
+      {
+        "type": "event",
+        "name": "entity.player.attack.sweep"
+      }
+    ],
+    "subtitle": "subtitles.crownfall.entity.ser_aldric.swing"
+  },
   "entity.sky_harpy.cackle": {
     "sounds": [
       {
@@ -1609,6 +1690,42 @@
       }
     ],
     "subtitle": "subtitles.crownfall.entity.tide_wraith.splash"
+  },
+  "entity.traveller.gasp": {
+    "sounds": [
+      {
+        "type": "event",
+        "name": "entity.wandering_trader.hurt"
+      }
+    ],
+    "subtitle": "subtitles.crownfall.entity.traveller.gasp"
+  },
+  "entity.traveller.greet": {
+    "sounds": [
+      {
+        "type": "event",
+        "name": "entity.wandering_trader.yes"
+      }
+    ],
+    "subtitle": "subtitles.crownfall.entity.traveller.greet"
+  },
+  "entity.traveller.hum": {
+    "sounds": [
+      {
+        "type": "event",
+        "name": "entity.wandering_trader.ambient"
+      }
+    ],
+    "subtitle": "subtitles.crownfall.entity.traveller.hum"
+  },
+  "entity.traveller.jingle": {
+    "sounds": [
+      {
+        "type": "event",
+        "name": "block.chain.step"
+      }
+    ],
+    "subtitle": "subtitles.crownfall.entity.traveller.jingle"
   },
   "entity.treant.crack": {
     "sounds": [

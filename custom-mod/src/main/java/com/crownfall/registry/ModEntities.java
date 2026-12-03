@@ -159,6 +159,10 @@ public final class ModEntities {
     public static final RegistryObject<EntityType<com.crownfall.entity.emperor.EndingSpiritEntity>> ELOWEN = ENTITIES.register("elowen",
             () -> EntityType.Builder.of(com.crownfall.entity.emperor.EndingSpiritEntity::new, MobCategory.MISC)
                     .sized(0.5f, 1.2f).fireImmune().clientTrackingRange(12).build("crownfall:elowen"));
+    // ---------------------------------------------------------------- NPCs and the cliff goat
+    public static final RegistryObject<EntityType<com.crownfall.entity.npc.SerAldricEntity>> SER_ALDRIC = mob("ser_aldric", com.crownfall.entity.npc.SerAldricEntity::new, MobCategory.MISC, 0.6f, 2.0f);
+    public static final RegistryObject<EntityType<com.crownfall.entity.npc.PilgrimMerchantEntity>> PILGRIM_MERCHANT = mob("pilgrim_merchant", com.crownfall.entity.npc.PilgrimMerchantEntity::new, MobCategory.CREATURE, 0.6f, 2.0f);
+    public static final RegistryObject<EntityType<com.crownfall.entity.goat.CliffGoatEntity>> CLIFF_GOAT = mob("cliff_goat", com.crownfall.entity.goat.CliffGoatEntity::new, MobCategory.CREATURE, 0.9f, 1.3f);
 
     private static <T extends net.minecraft.world.entity.Entity> RegistryObject<EntityType<T>> mob(String id, EntityType.EntityFactory<T> factory,
                                                                                                MobCategory category, float w, float h) {

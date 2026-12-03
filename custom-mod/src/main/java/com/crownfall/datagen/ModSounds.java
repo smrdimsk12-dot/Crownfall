@@ -219,6 +219,23 @@ public class ModSounds extends SoundDefinitionsProvider {
         borrow(ELOWEN_LAUGH, "entity.allay.ambient_with_item");
         borrow(ELOWEN_CHIME, "block.amethyst_block.chime");
         borrow(TEMPLAR_WHISPER, "ambient.soul_sand_valley.mood");
+        npcSounds();
+    }
+
+    private void npcSounds() {
+        borrow(ALDRIC_HM, "entity.villager.ambient");
+        borrow(ALDRIC_LAUGH, "entity.villager.yes");
+        borrow(ALDRIC_SIGH, "entity.villager.no");
+        borrow(ALDRIC_SWING, "entity.player.attack.sweep");
+        borrow(ALDRIC_GRUNT, "entity.villager.hurt");
+        borrow(TRAVELLER_GREET, "entity.wandering_trader.yes");
+        borrow(TRAVELLER_HUM, "entity.wandering_trader.ambient");
+        borrow(TRAVELLER_JINGLE, "block.chain.step");
+        borrow(TRAVELLER_GASP, "entity.wandering_trader.hurt");
+        borrow(CLIFF_GOAT_BLEAT, "entity.goat.ambient");
+        borrow(CLIFF_GOAT_LEAP, "entity.goat.long_jump");
+        borrow(CLIFF_GOAT_RAM, "entity.goat.ram_impact");
+        borrow(CLIFF_GOAT_HOOF, "block.stone.step");
     }
 
     private void borrow(RegistryObject<SoundEvent> event, String vanillaEvent) {

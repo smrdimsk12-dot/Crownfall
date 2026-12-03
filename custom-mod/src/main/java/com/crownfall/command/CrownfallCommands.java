@@ -39,6 +39,8 @@ import java.util.Optional;
  *       of you if the mod has it, else a placeholder end-stone floor with 8 platforms, and the Void Sovereign.</li>
  *   <li>/crownfall arena hollow_emperor — places the builders' Eclipse Throne (throne_realm/eclipse_throne.nbt)
  *       north of you if the mod has it, else a placeholder throne hall with six host gates, and seats the Emperor.</li>
+ *   <li>/crownfall npc &lt;elowen|ser_aldric|caedmon|pilgrim|merchant|cliff_goat&gt; [scene] — spawns the story
+ *       character (or pilgrim, merchant, cliff goat) two blocks in front of you; scenes force an animation.</li>
  *   <li>/crownfall arena fallen_paladin — builds the placeholder cathedral crossing around you and
  *       spawns the Fallen Paladin before the altar (docs/art/specs/ruined-cathedral.md).</li>
  * </ul>
@@ -155,7 +157,42 @@ public final class CrownfallCommands {
                     }
                     src.sendSuccess(() -> Component.literal("The Eclipse Throne built to the north. The Hollow Emperor sits on his throne at the far end."), true);
                     return 1;
-                }))));
+                })))
+                .then(Commands.literal("npc").then(Commands.argument("name", com.mojang.brigadier.arguments.StringArgumentType.word())
+                        .suggests((c, b) -> net.minecraft.commands.SharedSuggestionProvider.suggest(NPC_NAMES, b))
+                        .executes(ctx -> spawnNpc(ctx.getSource(), com.mojang.brigadier.arguments.StringArgumentType.getString(ctx, "name"), ""))
+                        .then(Commands.argument("scene", com.mojang.brigadier.arguments.StringArgumentType.word())
+                                .suggests((c, b) -> net.minecraft.commands.SharedSuggestionProvider.suggest(
+                                        java.util.List.of("appear", "idle", "run_to", "hug", "wave", "fade", "embrace"), b))
+                                .executes(ctx -> spawnNpc(ctx.getSource(), com.mojang.brigadier.arguments.StringArgumentType.getString(ctx, "name"),
+                                        com.mojang.brigadier.arguments.StringArgumentType.getString(ctx, "scene")))))));
+    }
+
+    public static final java.util.List<String> NPC_NAMES = java.util.List.of("elowen", "ser_aldric", "caedmon", "pilgrim", "merchant", "cliff_goat");
+
+    /** /crownfall npc &lt;name&gt; [scene]: spawns a story character in front of you (for testing). Scenes run on Elowen and Caedmon. */
+    private static int spawnNpc(CommandSourceStack src, String name, String scene) {
+        ServerLevel level = src.getLevel();
+        net.minecraft.world.entity.Mob mob = switch (name) {
+            case "elowen" -> ModEntities.ELOWEN.get().create(level);
+            case "ser_aldric" -> ModEntities.SER_ALDRIC.get().create(level);
+            case "caedmon" -> ModEntities.CAEDMON.get().create(level);
+            case "pilgrim", "merchant", "pilgrim_merchant" -> ModEntities.PILGRIM_MERCHANT.get().create(level);
+            case "cliff_goat" -> ModEntities.CLIFF_GOAT.get().create(level);
+            default -> null;
+        };
+        if (mob == null) {
+            src.sendFailure(Component.literal("Unknown name " + name + ". Try: " + String.join(", ", NPC_NAMES)));
+            return 0;
+        }
+        Vec3 at = src.getPosition().add(Vec3.directionFromRotation(0, src.getRotation().y).scale(2));
+        mob.moveTo(at.x, at.y, at.z, src.getRotation().y + 180, 0);
+        mob.finalizeSpawn(level, level.getCurrentDifficultyAt(BlockPos.containing(at)), MobSpawnType.COMMAND, null, null);
+        if (mob instanceof com.crownfall.entity.npc.PilgrimMerchantEntity t) t.setPilgrim(name.equals("pilgrim"));
+        if (mob instanceof com.crownfall.entity.npc.NpcEntity npc && !scene.isEmpty()) npc.setScene(scene, 0);
+        level.addFreshEntity(mob);
+        src.sendSuccess(() -> Component.literal("Spawned " + name + (scene.isEmpty() ? "" : " (scene " + scene + ")") + "."), true);
+        return 1;
     }
 
     /** Places the placeholder hall with its minimum corner at origin and spawns the Lord. Public for GameTests. */

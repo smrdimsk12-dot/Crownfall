@@ -92,6 +92,24 @@ final class MobRenderers {
         event.registerEntityRenderer(ModEntities.ELOWEN.get(), ctx -> new SimpleGeoRenderer<>(ctx,
                 new SimpleGeoModel<com.crownfall.entity.emperor.EndingSpiritEntity>("elowen", e -> "elowen", null),
                 0.0f, e -> 1.0f, e -> "elowen_glow"));
+        registerNpcs(event);
+    }
+
+    /** Story characters, the pilgrim merchant and the cliff goat. */
+    private static void registerNpcs(EntityRenderersEvent.RegisterRenderers event) {
+        event.registerEntityRenderer(ModEntities.SER_ALDRIC.get(), ctx -> new SimpleGeoRenderer<>(ctx,
+                new SimpleGeoModel<com.crownfall.entity.npc.SerAldricEntity>("ser_aldric", a -> "ser_aldric",
+                        Set.of("drawn_sword", "spur_right"), (a, bone) -> false, "head", a -> a.getScene().isEmpty()),
+                0.5f, a -> 1.0f, null));
+        event.registerEntityRenderer(ModEntities.PILGRIM_MERCHANT.get(), ctx -> new SimpleGeoRenderer<>(ctx,
+                new SimpleGeoModel<com.crownfall.entity.npc.PilgrimMerchantEntity>("traveller", com.crownfall.entity.npc.PilgrimMerchantEntity::textureName,
+                        Set.of("pilgrim_hat", "pilgrim_staff", "sun_pendant", "backpack", "birdcage", "merchant_cap", "coin_purse"),
+                        (t, bone) -> t.isPilgrim() == (bone.startsWith("pilgrim") || bone.equals("sun_pendant")), "head", t -> true),
+                0.5f, t -> t.isBaby() ? 0.5f : 1.0f, null));
+        event.registerEntityRenderer(ModEntities.CLIFF_GOAT.get(), ctx -> new SimpleGeoRenderer<>(ctx,
+                new SimpleGeoModel<com.crownfall.entity.goat.CliffGoatEntity>("cliff_goat", com.crownfall.entity.goat.CliffGoatEntity::textureName,
+                        Set.of("fleece"), (g, bone) -> !g.isSheared(), "head", g -> !g.isAggressive()),
+                0.6f, g -> g.isBaby() ? 0.55f : 1.0f, null));
     }
 
     private static void registerBatch6(EntityRenderersEvent.RegisterRenderers event) {
