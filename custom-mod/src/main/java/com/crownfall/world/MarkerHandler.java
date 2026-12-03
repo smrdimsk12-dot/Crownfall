@@ -109,6 +109,7 @@ public final class MarkerHandler {
 
     /** Resolves a marker mob name to an entity type id plus an optional "Variant" tag value; null id if unknown. */
     public static ResourceLocation[] resolveMob(String name) {
+        if (name.equals("pilgrim") || name.equals("merchant")) name = "pilgrim_merchant";
         ResourceLocation direct = VANILLA.contains(name) ? new ResourceLocation("minecraft:" + name)
                 : ResourceLocation.fromNamespaceAndPath(Crownfall.MOD_ID, name);
         if (ForgeRegistries.ENTITY_TYPES.containsKey(direct)) return new ResourceLocation[]{direct, null};

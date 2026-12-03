@@ -165,7 +165,7 @@ public final class CrownfallCommands {
                                 .suggests((c, b) -> net.minecraft.commands.SharedSuggestionProvider.suggest(
                                         java.util.List.of("appear", "idle", "run_to", "hug", "wave", "fade", "embrace"), b))
                                 .executes(ctx -> spawnNpc(ctx.getSource(), com.mojang.brigadier.arguments.StringArgumentType.getString(ctx, "name"),
-                                        com.mojang.brigadier.arguments.StringArgumentType.getString(ctx, "scene")))))))
+                                        com.mojang.brigadier.arguments.StringArgumentType.getString(ctx, "scene"))))))
                 .then(Commands.literal("place").then(Commands.argument("build", com.mojang.brigadier.arguments.StringArgumentType.word())
                         .suggests((ctx, b) -> net.minecraft.commands.SharedSuggestionProvider.suggest(
                                 ctx.getSource().registryAccess().registryOrThrow(net.minecraft.core.registries.Registries.STRUCTURE).keySet().stream()
