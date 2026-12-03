@@ -1,0 +1,32 @@
+{
+	id: "EDC83AEAFEDBD1EC"
+	order_index: 2
+	title: "Boss Cache: Squire"
+	loot_size: 2
+	rewards: [
+		{
+			item: {id: "lightmanscurrency:coin_copper", Count: 12}
+			weight: 2.0f
+		}
+		{
+			item: {id: "lightmanscurrency:coin_iron", Count: 1}
+			weight: 2.0f
+		}
+		{
+			item: {id: "minecraft:iron_ingot", Count: 4}
+			weight: 1.0f
+		}
+		{
+			item: {id: "minecraft:cooked_porkchop", Count: 6}
+			weight: 1.0f
+		}
+		{
+			item: {id: "minecraft:experience_bottle", Count: 4}
+			weight: 1.0f
+		}
+		{
+			item: {id: "minecraft:arrow", Count: 32}
+			weight: 1.0f
+		}
+	]
+}

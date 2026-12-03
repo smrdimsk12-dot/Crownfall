@@ -1,0 +1,219 @@
+{
+	id: "5B4844F96265D84F"
+	group: "CBD4F5A1379DA4D1"
+	order_index: 42
+	filename: "skill_s_building"
+	title: "Building and Construction"
+	icon: "minecraft:bricks"
+	default_quest_shape: ""
+	default_hide_dependency_lines: false
+	quests: [
+		{
+			title: "A Place to Sleep"
+			icon: "minecraft:bricks"
+			x: 0.0d
+			y: 0.0d
+			description: ["Four walls and a door.", "Sleep in a bed."]
+			id: "91585237383D0492"
+			tasks: [
+				{
+					id: "A2099ED923FC67B9"
+					type: "advancement"
+					advancement: "minecraft:adventure/sleep_in_bed"
+					criterion: ""
+				}
+			]
+			rewards: [
+				{
+					id: "36255C0E537DF11F"
+					type: "item"
+					item: {id: "lightmanscurrency:coin_copper", Count: 1}
+					count: 4
+				}
+				{
+					id: "10329D7148FCDFF4"
+					type: "xp"
+					xp: 30
+				}
+			]
+		}
+		{
+			title: "Beaconator"
+			icon: "minecraft:bricks"
+			x: 1.5d
+			y: 0.0d
+			description: ["A pillar of light.", "Create a beacon."]
+			dependencies: ["91585237383D0492"]
+			id: "A656523C2EBA6B13"
+			tasks: [
+				{
+					id: "A58A9B0BEFBCCCBE"
+					type: "advancement"
+					advancement: "minecraft:nether/create_beacon"
+					criterion: ""
+				}
+			]
+			rewards: [
+				{
+					id: "6F6D3C0E7ED23D05"
+					type: "item"
+					item: {id: "lightmanscurrency:coin_iron", Count: 1}
+					count: 12
+				}
+				{
+					id: "BAD719DCFDA27700"
+					type: "xp"
+					xp: 110
+				}
+			]
+		}
+		{
+			title: "Macaw's Craft"
+			icon: "minecraft:bricks"
+			x: 3.0d
+			y: 0.0d
+			description: ["Fancy doors and fencing.", "Craft a Macaw's door."]
+			dependencies: ["A656523C2EBA6B13"]
+			id: "556FD9B398B9EABE"
+			tasks: [
+				{
+					id: "E05656444D68A481"
+					type: "item"
+					item: {id: "mcwdoors:oak_cottage_door", Count: 1}
+					count: 1L
+				}
+			]
+			rewards: [
+				{
+					id: "1A3DEC0415145BEE"
+					type: "random"
+					table_id: -1695656693669658701L
+				}
+				{
+					id: "2DD23633170F4E44"
+					type: "xp"
+					xp: 50
+				}
+			]
+		}
+		{
+			title: "Waystone Roads"
+			icon: "minecraft:bricks"
+			x: 4.5d
+			y: 0.0d
+			description: ["Light the way.", "Craft a waystone."]
+			dependencies: ["556FD9B398B9EABE"]
+			id: "C160DDC1549FAB30"
+			tasks: [
+				{
+					id: "C84795EF93E63EA8"
+					type: "item"
+					item: {id: "waystones:waystone", Count: 1}
+					count: 1L
+				}
+			]
+			rewards: [
+				{
+					id: "8C7932CE0CCB1D6A"
+					type: "item"
+					item: {id: "lightmanscurrency:coin_copper", Count: 1}
+					count: 6
+				}
+				{
+					id: "AC3F24A7F8881143"
+					type: "xp"
+					xp: 50
+				}
+			]
+		}
+		{
+			title: "Architect's Hand"
+			icon: "minecraft:bricks"
+			x: 6.0d
+			y: 0.0d
+			description: ["Domum Ornamentum carves your dreams.", "Craft an architect's cutter."]
+			dependencies: ["C160DDC1549FAB30"]
+			id: "1A318CADF4DE95B9"
+			tasks: [
+				{
+					id: "513C497ACCE7A42D"
+					type: "item"
+					item: {id: "domum_ornamentum:architects_cutter", Count: 1}
+					count: 1L
+				}
+			]
+			rewards: [
+				{
+					id: "EB8D6209A1674168"
+					type: "item"
+					item: {id: "lightmanscurrency:coin_iron", Count: 1}
+					count: 8
+				}
+				{
+					id: "378EDA89F1A0BB30"
+					type: "xp"
+					xp: 70
+				}
+			]
+		}
+		{
+			title: "Blueprint"
+			icon: "minecraft:bricks"
+			x: 7.5d
+			y: 0.0d
+			description: ["A build tool, a promise.", "Craft a build tool."]
+			dependencies: ["1A318CADF4DE95B9"]
+			id: "AE4110D32C257DAF"
+			tasks: [
+				{
+					id: "23FEA657E8F7FB43"
+					type: "item"
+					item: {id: "structurize:sceptergold", Count: 1}
+					count: 1L
+				}
+			]
+			rewards: [
+				{
+					id: "C79C792A64395D47"
+					type: "random"
+					table_id: -6736341646643989311L
+				}
+				{
+					id: "CA446FD910453897"
+					type: "xp"
+					xp: 70
+				}
+			]
+		}
+		{
+			title: "Handcrafted Home"
+			icon: "minecraft:bricks"
+			x: 9.0d
+			y: 0.0d
+			description: ["Cosy tables, warm lamps.", "Craft a handcrafted bench."]
+			dependencies: ["AE4110D32C257DAF"]
+			id: "416F32741615D410"
+			tasks: [
+				{
+					id: "5C60235805A9F45F"
+					type: "item"
+					item: {id: "handcrafted:oak_bench", Count: 1}
+					count: 1L
+				}
+			]
+			rewards: [
+				{
+					id: "2EFDB6FB50F1964D"
+					type: "item"
+					item: {id: "lightmanscurrency:coin_copper", Count: 1}
+					count: 6
+				}
+				{
+					id: "8CFBF8710AA2188B"
+					type: "xp"
+					xp: 50
+				}
+			]
+		}
+	]
+}

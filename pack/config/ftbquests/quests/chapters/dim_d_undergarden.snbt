@@ -1,0 +1,169 @@
+{
+	id: "A21FEC093D358028"
+	group: "420247115BC5180C"
+	order_index: 18
+	filename: "dim_d_undergarden"
+	title: "The Undergarden"
+	icon: "undergarden:depthrock"
+	default_quest_shape: ""
+	default_hide_dependency_lines: false
+	quests: [
+		{
+			title: "Fungus Skies"
+			icon: "undergarden:catalyst"
+			x: 0.0d
+			y: 0.0d
+			description: ["No sun, only bright mushrooms.", "Enter the Undergarden."]
+			id: "AA2FEA47667D110D"
+			tasks: [
+				{
+					id: "4D7F507EEB0851EB"
+					type: "dimension"
+					dimension: "undergarden:undergarden"
+				}
+			]
+			rewards: [
+				{
+					id: "501D14D002A0898C"
+					type: "xp"
+					xp: 200
+				}
+				{
+					id: "CE2DF076CECBC711"
+					type: "item"
+					item: {id: "lightmanscurrency:coin_gold", Count: 1}
+					count: 3
+				}
+			]
+		}
+		{
+			title: "Rotwalkers"
+			icon: "undergarden:rotwalker_spawn_egg"
+			x: 1.5d
+			y: -0.75d
+			description: ["Slow, soft and very patient.", "Slay rotwalkers."]
+			dependencies: ["AA2FEA47667D110D"]
+			id: "54DE27CCED082F5A"
+			tasks: [
+				{
+					id: "D4D6235069CEF4C8"
+					type: "kill"
+					entity: "undergarden:rotwalker"
+					value: 10L
+				}
+			]
+			rewards: [
+				{
+					id: "24B7FA3CC69D0ECC"
+					type: "xp"
+					xp: 150
+				}
+			]
+		}
+		{
+			title: "Scintlings"
+			icon: "undergarden:scintling_spawn_egg"
+			x: 3.0d
+			y: -0.75d
+			description: ["They glow, then they bite.", "Slay scintlings."]
+			dependencies: ["54DE27CCED082F5A"]
+			id: "A86B979C8C1E6CA2"
+			tasks: [
+				{
+					id: "DCCF4B59FF3E472C"
+					type: "kill"
+					entity: "undergarden:scintling"
+					value: 6L
+				}
+			]
+			rewards: [
+				{
+					id: "6019025606D89444"
+					type: "xp"
+					xp: 150
+				}
+			]
+		}
+		{
+			title: "The Masticator"
+			icon: "undergarden:masticator_spawn_egg"
+			x: 3.0d
+			y: 0.75d
+			description: ["A mouth with legs. Run.", "Defeat the Masticator."]
+			dependencies: ["54DE27CCED082F5A"]
+			id: "F8265F944B07A3AE"
+			tasks: [
+				{
+					id: "65AB02392C092642"
+					type: "kill"
+					entity: "undergarden:masticator"
+					value: 1L
+				}
+			]
+			rewards: [
+				{
+					id: "D069BE30FD4308FE"
+					type: "random"
+					table_id: 1998301533090082370L
+				}
+				{
+					id: "21F5E7114531AFE3"
+					type: "xp"
+					xp: 250
+				}
+			]
+		}
+		{
+			title: "Forgotten Guardian"
+			icon: "undergarden:forgotten_guardian_spawn_egg"
+			x: 4.5d
+			y: 0.0d
+			description: ["It guards the oldest door.", "Defeat the Forgotten Guardian."]
+			dependencies: ["F8265F944B07A3AE", "A86B979C8C1E6CA2"]
+			id: "78EC9B47798B9757"
+			tasks: [
+				{
+					id: "CAB3D8972A3047FB"
+					type: "kill"
+					entity: "undergarden:forgotten_guardian"
+					value: 1L
+				}
+			]
+			rewards: [
+				{
+					id: "A61B33BFD75C99A9"
+					type: "random"
+					table_id: 3846517538521064725L
+				}
+				{
+					id: "8CAEFB3A09F5DF7A"
+					type: "xp"
+					xp: 400
+				}
+			]
+		}
+		{
+			title: "The Catacombs"
+			icon: "undergarden:forgotten_block"
+			x: 1.5d
+			y: 0.75d
+			description: ["Long dead, still keeping house.", "Find a catacomb."]
+			dependencies: ["AA2FEA47667D110D"]
+			id: "AA75494ADAE762EF"
+			tasks: [
+				{
+					id: "81616D8B913A89AC"
+					type: "structure"
+					structure: "undergarden:catacombs"
+				}
+			]
+			rewards: [
+				{
+					id: "B4EDABE1C5FEDFE3"
+					type: "random"
+					table_id: 1998301533090082370L
+				}
+			]
+		}
+	]
+}

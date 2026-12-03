@@ -1,0 +1,211 @@
+{
+	id: "787D6A8ABF2921DD"
+	group: "420247115BC5180C"
+	order_index: 15
+	filename: "dim_d_everbright"
+	title: "Blue Skies: Everbright and Everdawn"
+	icon: "blue_skies:diaspore"
+	default_quest_shape: ""
+	default_hide_dependency_lines: false
+	quests: [
+		{
+			title: "Everbright"
+			icon: "blue_skies:everbright_portal"
+			x: 0.0d
+			y: 0.0d
+			description: ["A sky of blue and bright. No night, only more light.", "Enter Everbright."]
+			id: "898DC9A131A7D8D7"
+			tasks: [
+				{
+					id: "38E72CFC85D8F842"
+					type: "dimension"
+					dimension: "blue_skies:everbright"
+				}
+			]
+			rewards: [
+				{
+					id: "9819AED38AE6FDF1"
+					type: "xp"
+					xp: 150
+				}
+				{
+					id: "9D3ECD8CE4F7C248"
+					type: "item"
+					item: {id: "lightmanscurrency:coin_gold", Count: 1}
+					count: 2
+				}
+			]
+		}
+		{
+			title: "The Summoner"
+			icon: "blue_skies:summoner_spawn_egg"
+			x: 1.5d
+			y: -1.5d
+			description: ["He calls a thousand shadows to every fight.", "Defeat the Summoner."]
+			dependencies: ["898DC9A131A7D8D7"]
+			id: "B0464D37071E2C5E"
+			tasks: [
+				{
+					id: "A98F98807FA44922"
+					type: "kill"
+					entity: "blue_skies:summoner"
+					value: 1L
+				}
+			]
+			rewards: [
+				{
+					id: "ED09661A4C4E34E0"
+					type: "random"
+					table_id: -694988975355533974L
+				}
+				{
+					id: "2538F1330CDB5D92"
+					type: "xp"
+					xp: 300
+				}
+			]
+		}
+		{
+			title: "The Alchemist"
+			icon: "blue_skies:alchemist_spawn_egg"
+			x: 1.5d
+			y: 0.0d
+			description: ["A brewer who experiments on visitors.", "Defeat the Alchemist."]
+			dependencies: ["898DC9A131A7D8D7"]
+			id: "911260DEB13F8CC3"
+			tasks: [
+				{
+					id: "E2BA35B1D63FFF00"
+					type: "kill"
+					entity: "blue_skies:alchemist"
+					value: 1L
+				}
+			]
+			rewards: [
+				{
+					id: "2FD5F8E04DF801AD"
+					type: "random"
+					table_id: -694988975355533974L
+				}
+				{
+					id: "7751D9C1C41CA2F4"
+					type: "xp"
+					xp: 300
+				}
+			]
+		}
+		{
+			title: "Beyond the Water"
+			icon: "crownfall:shard_of_water"
+			x: 1.5d
+			y: 1.5d
+			description: [
+				"Everdawn lies past the Drowned King's shadow."
+				"Complete the Drowned King's gate to proceed."
+			]
+			dependencies: ["898DC9A131A7D8D7"]
+			id: "8C71ED73A85F4F35"
+			tasks: [
+				{
+					id: "4A162639BC46F032"
+					type: "gamestage"
+					stage: "crownfall:gate_5"
+				}
+			]
+			rewards: [
+				{
+					id: "3666483350135A95"
+					type: "xp"
+					xp: 100
+				}
+			]
+		}
+		{
+			title: "Everdawn"
+			icon: "blue_skies:everdawn_portal"
+			x: 3.0d
+			y: 0.0d
+			description: ["A twin realm, forever at the edge of dusk.", "Enter Everdawn."]
+			dependencies: ["8C71ED73A85F4F35"]
+			id: "E03456FDE76FA7B7"
+			tasks: [
+				{
+					id: "A76EDD7DCA359C30"
+					type: "dimension"
+					dimension: "blue_skies:everdawn"
+				}
+			]
+			rewards: [
+				{
+					id: "56E77941215A1547"
+					type: "xp"
+					xp: 180
+				}
+				{
+					id: "89B4FB015C019EE9"
+					type: "item"
+					item: {id: "lightmanscurrency:coin_gold", Count: 1}
+					count: 2
+				}
+			]
+		}
+		{
+			title: "Starlit Crusher"
+			icon: "blue_skies:starlit_crusher_spawn_egg"
+			x: 4.5d
+			y: -0.75d
+			description: ["It looks like a boulder with ideas.", "Defeat the Starlit Crusher."]
+			dependencies: ["E03456FDE76FA7B7"]
+			id: "12DB0747125FD31B"
+			tasks: [
+				{
+					id: "4F9A427234E4AE0E"
+					type: "kill"
+					entity: "blue_skies:starlit_crusher"
+					value: 1L
+				}
+			]
+			rewards: [
+				{
+					id: "CD24589E039536B7"
+					type: "random"
+					table_id: -694988975355533974L
+				}
+				{
+					id: "A9FFF0E1E0C808D1"
+					type: "xp"
+					xp: 350
+				}
+			]
+		}
+		{
+			title: "Arachnarch"
+			icon: "blue_skies:arachnarch_spawn_egg"
+			x: 4.5d
+			y: 0.75d
+			description: ["Eight eyes, eight legs and one very long night.", "Defeat the Arachnarch."]
+			dependencies: ["E03456FDE76FA7B7"]
+			id: "9C61BFA8E38EE5F0"
+			tasks: [
+				{
+					id: "9FB7B7F005793989"
+					type: "kill"
+					entity: "blue_skies:arachnarch"
+					value: 1L
+				}
+			]
+			rewards: [
+				{
+					id: "F3FA92B32656F795"
+					type: "random"
+					table_id: -694988975355533974L
+				}
+				{
+					id: "7E7489CF56ACCFB7"
+					type: "xp"
+					xp: 350
+				}
+			]
+		}
+	]
+}

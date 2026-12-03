@@ -1,0 +1,314 @@
+{
+	id: "C40A0666681B1874"
+	group: "E2258AA71B17E0A3"
+	order_index: 5
+	filename: "main_t5"
+	title: "Chapter V: Paladin"
+	icon: "crownfall:shard_of_water"
+	default_quest_shape: ""
+	default_hide_dependency_lines: false
+	quests: [
+		{
+			title: "Above the Clouds"
+			icon: "aether:blue_aercloud"
+			x: 0.0d
+			y: -1.5d
+			description: ["Gold clouds, blue silence. Even Aldric is quiet.", "Rise to the Aether."]
+			dependencies: ["6D1C8104FEC46E1B"]
+			id: "3A19422D599CF93D"
+			tasks: [
+				{
+					id: "A03F1599D5FBBEC5"
+					type: "dimension"
+					dimension: "aether:the_aether"
+				}
+			]
+			rewards: [
+				{
+					id: "8947FA80170ECB7D"
+					type: "xp"
+					xp: 200
+				}
+				{
+					id: "9D4FDF5DAE1127F1"
+					type: "item"
+					item: {id: "lightmanscurrency:coin_gold", Count: 1}
+					count: 2
+				}
+			]
+		}
+		{
+			title: "Everbright"
+			icon: "blue_skies:diaspore_ore"
+			x: 0.0d
+			y: 0.0d
+			description: ["A sky realm of glass and endless noon.", "Enter Blue Skies' Everbright."]
+			dependencies: ["6D1C8104FEC46E1B"]
+			id: "7835B5CEC8B09640"
+			tasks: [
+				{
+					id: "83C5B1862ED5512B"
+					type: "dimension"
+					dimension: "blue_skies:everbright"
+				}
+			]
+			rewards: [
+				{
+					id: "BCF121B7145B3A07"
+					type: "xp"
+					xp: 200
+				}
+			]
+		}
+		{
+			title: "The Sunken Kingdom"
+			icon: "crownfall:coral_knight_spawn_egg"
+			x: 0.0d
+			y: 1.5d
+			description: [
+				"A capital under the waves, its bells still ringing."
+				"Dive into the Sunken Kingdom."
+			]
+			dependencies: ["6D1C8104FEC46E1B"]
+			id: "D735F4A36DF859CC"
+			tasks: [
+				{
+					id: "2239033D9A1DACCA"
+					type: "dimension"
+					dimension: "crownfall:sunken_kingdom"
+				}
+			]
+			rewards: [
+				{
+					id: "2374FA7D10AAE798"
+					type: "xp"
+					xp: 200
+				}
+				{
+					id: "D85B7E999C625183"
+					type: "item"
+					item: {id: "lightmanscurrency:coin_gold", Count: 1}
+					count: 2
+				}
+			]
+		}
+		{
+			title: "Tide-Wraiths"
+			icon: "crownfall:tide_wraith_spawn_egg"
+			x: 1.5d
+			y: -1.5d
+			description: ["Drowned sailors with long memories.", "Dispel the tide-wraiths."]
+			dependencies: ["D735F4A36DF859CC"]
+			id: "9E315D59DD90E8CD"
+			tasks: [
+				{
+					id: "C61FEC7ADF02E5CB"
+					type: "kill"
+					entity: "crownfall:tide_wraith"
+					value: 12L
+				}
+			]
+			rewards: [
+				{
+					id: "54324EF919F6EC87"
+					type: "item"
+					item: {id: "lightmanscurrency:coin_gold", Count: 1}
+					count: 2
+				}
+				{
+					id: "CAA2536895E18C5C"
+					type: "xp"
+					xp: 220
+				}
+			]
+		}
+		{
+			title: "Coral Knights"
+			icon: "crownfall:coral_knight_spawn_egg"
+			x: 1.5d
+			y: 0.0d
+			description: ["The Admiral's honour guard, grown over with reef.", "Break their line."]
+			dependencies: ["D735F4A36DF859CC"]
+			id: "840E6EC7BA8DE03B"
+			tasks: [
+				{
+					id: "B6132EA95057BFB7"
+					type: "kill"
+					entity: "crownfall:coral_knight"
+					value: 8L
+				}
+			]
+			rewards: [
+				{
+					id: "924A94B856956F3A"
+					type: "item"
+					item: {id: "lightmanscurrency:coin_gold", Count: 1}
+					count: 2
+				}
+				{
+					id: "AAE4F2752B6DFA13"
+					type: "xp"
+					xp: 230
+				}
+			]
+		}
+		{
+			title: "The Slider"
+			icon: "aether:slider_spawn_egg"
+			x: 1.5d
+			y: 1.5d
+			description: [
+				"The Aether's gatekeeper is a block that hates being looked at."
+				"Smash it."
+			]
+			dependencies: ["3A19422D599CF93D"]
+			optional: true
+			id: "AA7F02C8D41F47D3"
+			tasks: [
+				{
+					id: "D2D7A62F350DE337"
+					type: "kill"
+					entity: "aether:slider"
+					value: 1L
+				}
+			]
+			rewards: [
+				{
+					id: "AAE93DD6B933E404"
+					type: "item"
+					item: {id: "lightmanscurrency:coin_gold", Count: 1}
+					count: 3
+				}
+				{
+					id: "F84E450029648CA9"
+					type: "xp"
+					xp: 300
+				}
+			]
+		}
+		{
+			title: "Breathless"
+			icon: "crownfall:pearl_of_breath"
+			x: 3.0d
+			y: 0.0d
+			description: [
+				"The Sunken capital has air pockets, if you know where to swim."
+				"Find the Pearl of Breath."
+			]
+			dependencies: ["9E315D59DD90E8CD", "840E6EC7BA8DE03B"]
+			id: "9F2E18A08A6E7223"
+			tasks: [
+				{
+					id: "7E0C58232C86121C"
+					type: "item"
+					item: {id: "crownfall:pearl_of_breath", Count: 1}
+					count: 1L
+				}
+			]
+			rewards: [
+				{
+					id: "90E8D94045E29ADA"
+					type: "xp"
+					xp: 150
+				}
+			]
+		}
+		{
+			title: "The Tide Turns"
+			icon: "minecraft:heart_of_the_sea"
+			x: 4.5d
+			y: 0.0d
+			description: [
+				"The Drowned King promised a girl he would show her the sea."
+				"Aldric: \"Make sure he knows someone remembers.\""
+			]
+			dependencies: ["9F2E18A08A6E7223"]
+			id: "A8C4B4B133CA4B24"
+			tasks: [
+				{
+					id: "6A0C67017F5EA285"
+					type: "checkmark"
+				}
+			]
+			rewards: [
+				{
+					id: "A7393AA5ECDD524D"
+					type: "random"
+					table_id: 8513281877547144792L
+				}
+			]
+		}
+		{
+			title: "The Drowned King"
+			icon: "crownfall:drowned_king_spawn_egg"
+			x: 6.0d
+			y: 0.0d
+			description: [
+				"\"The tide's turning. She'd have loved the tide.\""
+				"Lay Admiral Corwen Tidesworn to rest."
+			]
+			dependencies: ["A8C4B4B133CA4B24"]
+			size: 1.5d
+			id: "E55CB608AA84AB60"
+			tasks: [
+				{
+					id: "FD0E4C751106EDCC"
+					type: "kill"
+					entity: "crownfall:drowned_king"
+					value: 1L
+				}
+			]
+			rewards: [
+				{
+					id: "F0B892EA82CDE78C"
+					type: "random"
+					table_id: -694988975355533974L
+				}
+				{
+					id: "6434D09A555EB495"
+					type: "xp"
+					xp: 700
+				}
+			]
+		}
+		{
+			title: "The Shard of Water"
+			icon: "crownfall:shard_of_water"
+			x: 7.5d
+			y: 0.0d
+			description: [
+				"A child's drawing of a ship, folded very small, comes with it."
+				"The deep realms open below."
+			]
+			dependencies: ["E55CB608AA84AB60"]
+			size: 1.25d
+			id: "9ABC790A1186991D"
+			tasks: [
+				{
+					id: "F8DD4F9318775BCC"
+					type: "item"
+					item: {id: "crownfall:shard_of_water", Count: 1}
+					count: 1L
+				}
+				{
+					id: "D2860B4EEC7C4DB3"
+					type: "gamestage"
+					stage: "crownfall:gate_5"
+				}
+			]
+			rewards: [
+				{
+					id: "AED82B4A2D7E548D"
+					type: "item"
+					item: {id: "lightmanscurrency:coin_gold", Count: 1}
+					count: 4
+				}
+				{
+					id: "568407EF49A6A6F4"
+					type: "xp"
+					xp: 600
+				}
+			]
+		}
+	]
+}

@@ -1,0 +1,44 @@
+{
+	chapter_groups: [
+		{
+			id: "E2258AA71B17E0A3"
+			title: "Main Story: The Shattered Crown"
+		}
+		{
+			id: "420247115BC5180C"
+			title: "Dimensions"
+		}
+		{
+			id: "21C699FCF4C25E69"
+			title: "Boss Bounties"
+		}
+		{
+			id: "DDE5DA8DB94DE964"
+			title: "Dungeon Delving"
+		}
+		{
+			id: "EF0AD561F621F0B6"
+			title: "Race and Class"
+		}
+		{
+			id: "CBD4F5A1379DA4D1"
+			title: "Skills and Professions"
+		}
+		{
+			id: "57A160EEDE43C0F9"
+			title: "Kingdom"
+		}
+		{
+			id: "51D798F6C5D149F3"
+			title: "Magic"
+		}
+		{
+			id: "83F21731E8370B9A"
+			title: "Collections and Tomes"
+		}
+		{
+			id: "69278B2B69518538"
+			title: "Repeatable Bounties"
+		}
+	]
+}

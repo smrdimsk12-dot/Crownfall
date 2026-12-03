@@ -1,0 +1,328 @@
+{
+	id: "FB45D6352BE28DB8"
+	group: "E2258AA71B17E0A3"
+	order_index: 3
+	filename: "main_t3"
+	title: "Chapter III: Templar"
+	icon: "crownfall:shard_of_wood"
+	default_quest_shape: ""
+	default_hide_dependency_lines: false
+	quests: [
+		{
+			title: "Into the Twilight"
+			icon: "minecraft:oak_leaves"
+			x: 0.0d
+			y: -0.75d
+			description: [
+				"The sun forgets itself here, and the trees remember too much."
+				"Step through into the Twilight Forest."
+			]
+			dependencies: ["B08918B7B459CCB9"]
+			id: "C07F3EAD520C5759"
+			tasks: [
+				{
+					id: "34E88895E04A7118"
+					type: "dimension"
+					dimension: "twilightforest:twilight_forest"
+				}
+			]
+			rewards: [
+				{
+					id: "A7E1DFAA150B94F6"
+					type: "xp"
+					xp: 120
+				}
+				{
+					id: "DC5BC502DD5889B5"
+					type: "item"
+					item: {id: "lightmanscurrency:coin_iron", Count: 1}
+					count: 3
+				}
+			]
+		}
+		{
+			title: "The Verdant Reach"
+			icon: "crownfall:thornling_spawn_egg"
+			x: 0.0d
+			y: 0.75d
+			description: [
+				"The elven kingdom, grown wild. Every leaf is a watcher."
+				"Cross into the Verdant Reach."
+			]
+			dependencies: ["B08918B7B459CCB9"]
+			id: "80E4FA12B8AA056C"
+			tasks: [
+				{
+					id: "550FBC053B2E4A59"
+					type: "dimension"
+					dimension: "crownfall:verdant_reach"
+				}
+			]
+			rewards: [
+				{
+					id: "60C07EF7AA8031EA"
+					type: "xp"
+					xp: 120
+				}
+				{
+					id: "19DAA8BB1BDA3F65"
+					type: "item"
+					item: {id: "lightmanscurrency:coin_iron", Count: 1}
+					count: 3
+				}
+			]
+		}
+		{
+			title: "Thornlings"
+			icon: "crownfall:thornling_spawn_egg"
+			x: 1.5d
+			y: -1.5d
+			description: [
+				"Small, angry, and made of the forest's grief."
+				"Cull the thornlings at the roots."
+			]
+			dependencies: ["80E4FA12B8AA056C"]
+			id: "4A34111E17C42F67"
+			tasks: [
+				{
+					id: "CC0BCB33E511AAFD"
+					type: "kill"
+					entity: "crownfall:thornling"
+					value: 12L
+				}
+			]
+			rewards: [
+				{
+					id: "77D71D8D3E516C3B"
+					type: "item"
+					item: {id: "lightmanscurrency:coin_iron", Count: 1}
+					count: 3
+				}
+				{
+					id: "64F817B7967C3617"
+					type: "xp"
+					xp: 120
+				}
+			]
+		}
+		{
+			title: "Wild Elves"
+			icon: "crownfall:wild_elf_spawn_egg"
+			x: 1.5d
+			y: 0.0d
+			description: ["They were rangers once. Now they shoot first.", "Beat back their patrols."]
+			dependencies: ["80E4FA12B8AA056C"]
+			id: "B441568F375BC096"
+			tasks: [
+				{
+					id: "DF415BB15E302BD4"
+					type: "kill"
+					entity: "crownfall:wild_elf"
+					value: 8L
+				}
+			]
+			rewards: [
+				{
+					id: "5C4173F66F0BE225"
+					type: "item"
+					item: {id: "lightmanscurrency:coin_iron", Count: 1}
+					count: 3
+				}
+				{
+					id: "13B1C817F8F5A8C0"
+					type: "xp"
+					xp: 130
+				}
+			]
+		}
+		{
+			title: "Twilight Naga"
+			icon: "twilightforest:naga_scale"
+			x: 1.5d
+			y: 1.5d
+			description: [
+				"Aldric: \"If it hisses, it's fast. If it's big and it hisses, it's very fast.\""
+				"Defeat the Naga."
+			]
+			dependencies: ["C07F3EAD520C5759"]
+			id: "61FEC3E2F2E8C71F"
+			tasks: [
+				{
+					id: "893653303D19B959"
+					type: "kill"
+					entity: "twilightforest:naga"
+					value: 1L
+				}
+			]
+			rewards: [
+				{
+					id: "B22202FEC609FF30"
+					type: "item"
+					item: {id: "lightmanscurrency:coin_iron", Count: 1}
+					count: 4
+				}
+				{
+					id: "AA863150734CA7AA"
+					type: "xp"
+					xp: 180
+				}
+			]
+		}
+		{
+			title: "The Lich Tower"
+			icon: "twilightforest:lich_spawn_egg"
+			x: 3.0d
+			y: -0.75d
+			description: ["Four crowns and a dead king. It's the Lich's tower now.", "End the Lich."]
+			dependencies: ["61FEC3E2F2E8C71F"]
+			id: "F43388397A48323D"
+			tasks: [
+				{
+					id: "E8C523D7BA6E060C"
+					type: "kill"
+					entity: "twilightforest:lich"
+					value: 1L
+				}
+			]
+			rewards: [
+				{
+					id: "AD6EBEC3F5E2FA8F"
+					type: "item"
+					item: {id: "lightmanscurrency:coin_gold", Count: 1}
+				}
+				{
+					id: "21897355279AC964"
+					type: "xp"
+					xp: 220
+				}
+			]
+		}
+		{
+			title: "Treants of the Court"
+			icon: "crownfall:treant_spawn_egg"
+			x: 3.0d
+			y: 0.75d
+			description: ["Old guardians, rooted to their grief.", "Fell the treants."]
+			dependencies: ["4A34111E17C42F67", "B441568F375BC096"]
+			id: "A2DBAA14AC1A0AD0"
+			tasks: [
+				{
+					id: "3B5A6C64BF8AAE8F"
+					type: "kill"
+					entity: "crownfall:treant"
+					value: 4L
+				}
+			]
+			rewards: [
+				{
+					id: "8499C5FD7D56F5B0"
+					type: "item"
+					item: {id: "lightmanscurrency:coin_iron", Count: 1}
+					count: 4
+				}
+				{
+					id: "615316210528D69E"
+					type: "xp"
+					xp: 150
+				}
+			]
+		}
+		{
+			title: "Roots and Reckoning"
+			icon: "minecraft:bone_meal"
+			x: 4.5d
+			y: 0.0d
+			description: [
+				"The Thornmother used to teach a girl to name every bird."
+				"Go prepared. Aldric says to bring fire. You say that sounds cruel."
+			]
+			dependencies: ["A2DBAA14AC1A0AD0"]
+			id: "16F254C67EC3039E"
+			tasks: [
+				{
+					id: "146661F09E3A9107"
+					type: "checkmark"
+				}
+			]
+			rewards: [
+				{
+					id: "CCF98CF6301221A3"
+					type: "random"
+					table_id: 3665097527018081091L
+				}
+			]
+		}
+		{
+			title: "The Thornmother"
+			icon: "crownfall:thornmother_spawn_egg"
+			x: 6.0d
+			y: 0.0d
+			description: [
+				"\"Tell her... the starlings came back this year.\""
+				"Free Lady Maelis of the Sylvan Court."
+			]
+			dependencies: ["16F254C67EC3039E"]
+			size: 1.5d
+			id: "7D0A8C8F3F67BC10"
+			tasks: [
+				{
+					id: "C9D4FAC77C0A101E"
+					type: "kill"
+					entity: "crownfall:thornmother"
+					value: 1L
+				}
+			]
+			rewards: [
+				{
+					id: "C8B6FC672CA310E9"
+					type: "random"
+					table_id: 1742597412718887102L
+				}
+				{
+					id: "46A93D245ACB6B83"
+					type: "xp"
+					xp: 400
+				}
+			]
+		}
+		{
+			title: "The Shard of Wood"
+			icon: "crownfall:shard_of_wood"
+			x: 7.5d
+			y: 0.0d
+			description: [
+				"The first shard of the shattered Crown is warm and humming. It sounds like a girl laughing, very far away."
+				"The road to the Nether opens."
+			]
+			dependencies: ["7D0A8C8F3F67BC10"]
+			size: 1.25d
+			id: "1F56D54E8D915A62"
+			tasks: [
+				{
+					id: "67EFF8EB80CF5432"
+					type: "item"
+					item: {id: "crownfall:shard_of_wood", Count: 1}
+					count: 1L
+				}
+				{
+					id: "FADB38DF0E9C85F2"
+					type: "gamestage"
+					stage: "crownfall:gate_3"
+				}
+			]
+			rewards: [
+				{
+					id: "58CD2E50F29923E9"
+					type: "item"
+					item: {id: "lightmanscurrency:coin_gold", Count: 1}
+					count: 2
+				}
+				{
+					id: "872B3AE4857A65D9"
+					type: "xp"
+					xp: 350
+				}
+			]
+		}
+	]
+}

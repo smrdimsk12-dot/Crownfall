@@ -1,0 +1,188 @@
+{
+	id: "D6BED6ABF01D623D"
+	group: "CBD4F5A1379DA4D1"
+	order_index: 40
+	filename: "skill_s_fishing"
+	title: "Fishing and Foraging"
+	icon: "minecraft:fishing_rod"
+	default_quest_shape: ""
+	default_hide_dependency_lines: false
+	quests: [
+		{
+			title: "A Line in the Water"
+			icon: "minecraft:fishing_rod"
+			x: 0.0d
+			y: 0.0d
+			description: ["Patience is a weapon.", "Catch a fish."]
+			id: "F1A42299BB9E71D8"
+			tasks: [
+				{
+					id: "5BB6820D9ABB3AD8"
+					type: "advancement"
+					advancement: "minecraft:husbandry/fishy_business"
+					criterion: ""
+				}
+			]
+			rewards: [
+				{
+					id: "1E7D0B9D055DFB49"
+					type: "item"
+					item: {id: "lightmanscurrency:coin_copper", Count: 1}
+					count: 4
+				}
+				{
+					id: "17C454B689CD95B7"
+					type: "xp"
+					xp: 30
+				}
+			]
+		}
+		{
+			title: "Tactical Fishing"
+			icon: "minecraft:fishing_rod"
+			x: 1.5d
+			y: 0.0d
+			description: ["A bucket of fish, a plan.", "Catch a fish in a bucket."]
+			dependencies: ["F1A42299BB9E71D8"]
+			id: "637485613C6E4664"
+			tasks: [
+				{
+					id: "A8877639486D66FA"
+					type: "advancement"
+					advancement: "minecraft:husbandry/tactical_fishing"
+					criterion: ""
+				}
+			]
+			rewards: [
+				{
+					id: "DF4DC43C2DB2C276"
+					type: "item"
+					item: {id: "lightmanscurrency:coin_copper", Count: 1}
+					count: 6
+				}
+				{
+					id: "C8F35791F681E342"
+					type: "xp"
+					xp: 50
+				}
+			]
+		}
+		{
+			title: "Axolotl in a Bucket"
+			icon: "minecraft:fishing_rod"
+			x: 3.0d
+			y: 0.0d
+			description: ["Pink, grinning, a good friend.", "Catch an axolotl."]
+			dependencies: ["637485613C6E4664"]
+			id: "91A8880A1079A3C5"
+			tasks: [
+				{
+					id: "9CDC74785B454C6B"
+					type: "advancement"
+					advancement: "minecraft:husbandry/axolotl_in_a_bucket"
+					criterion: ""
+				}
+			]
+			rewards: [
+				{
+					id: "51F40473BC536096"
+					type: "random"
+					table_id: -6736341646643989311L
+				}
+				{
+					id: "44354A376AA3FA47"
+					type: "xp"
+					xp: 70
+				}
+			]
+		}
+		{
+			title: "Lantern Lights"
+			icon: "minecraft:fishing_rod"
+			x: 4.5d
+			y: 0.0d
+			description: ["The deep gives back, if you ask nicely.", "Catch a lantern-fish."]
+			dependencies: ["91A8880A1079A3C5"]
+			id: "F865F61E9733A510"
+			tasks: [
+				{
+					id: "A9A5361AA77416BE"
+					type: "kill"
+					entity: "crownfall:lantern_fish"
+					value: 3L
+				}
+			]
+			rewards: [
+				{
+					id: "CE39935BEB20593F"
+					type: "item"
+					item: {id: "lightmanscurrency:coin_iron", Count: 1}
+					count: 12
+				}
+				{
+					id: "51E82ABFE1770695"
+					type: "xp"
+					xp: 110
+				}
+			]
+		}
+		{
+			title: "River Otters"
+			icon: "minecraft:fishing_rod"
+			x: 6.0d
+			y: 0.0d
+			description: ["They steal your fish. You forgive them.", "Befriend river otters."]
+			dependencies: ["F865F61E9733A510"]
+			id: "F4603A3066884588"
+			tasks: [
+				{
+					id: "144B35A86F503924"
+					type: "kill"
+					entity: "crownfall:river_otter"
+					value: 1L
+				}
+			]
+			rewards: [
+				{
+					id: "7FDE5051B6502EE4"
+					type: "item"
+					item: {id: "lightmanscurrency:coin_copper", Count: 1}
+					count: 6
+				}
+				{
+					id: "29F25CE6252A7ED1"
+					type: "xp"
+					xp: 50
+				}
+			]
+		}
+		{
+			title: "Treasure Trawlers"
+			icon: "minecraft:fishing_rod"
+			x: 7.5d
+			y: 0.0d
+			description: ["A boot and a bad mood, usually.", "Find buried treasure."]
+			dependencies: ["F4603A3066884588"]
+			id: "7157B52707FB3474"
+			tasks: [
+				{
+					id: "72F17060DD4B52A9"
+					type: "structure"
+					structure: "minecraft:buried_treasure"
+				}
+			]
+			rewards: [
+				{
+					id: "7FDFAC56DCAA9FC4"
+					type: "random"
+					table_id: -6736341646643989311L
+				}
+				{
+					id: "55E442381889EE29"
+					type: "xp"
+					xp: 70
+				}
+			]
+		}
+	]
+}

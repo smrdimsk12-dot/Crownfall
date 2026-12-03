@@ -1,0 +1,988 @@
+{
+	id: "A494BDAFE08F5C24"
+	group: "EF0AD561F621F0B6"
+	order_index: 36
+	filename: "race_r_classes"
+	title: "Callings of the Realm"
+	icon: "minecraft:iron_sword"
+	default_quest_shape: ""
+	default_hide_dependency_lines: false
+	quests: [
+		{
+			title: "Answer the Call: Knight"
+			icon: "minecraft:iron_sword"
+			x: 0.0d
+			y: -3.0d
+			description: ["Steel, shield and sworn word.", "Take up the calling in the quest book."]
+			id: "13395C39C90725EE"
+			tasks: [
+				{
+					id: "CE6B3A8007B41351"
+					type: "checkmark"
+				}
+			]
+			rewards: [
+				{
+					id: "541F2A16FBF08EBB"
+					type: "item"
+					item: {id: "lightmanscurrency:coin_copper", Count: 1}
+					count: 8
+				}
+				{
+					id: "A353FB5725DBDE2F"
+					type: "xp"
+					xp: 50
+				}
+			]
+		}
+		{
+			title: "Knight: Prove the Perk"
+			icon: "minecraft:iron_sword"
+			x: 3.0d
+			y: -3.0d
+			description: [
+				"Every class has two or three perks and one drawback. Learn all of them."
+				"Beat a pack of foes using your class's strengths."
+			]
+			dependencies: ["13395C39C90725EE"]
+			id: "9FFB7C97376F6BBB"
+			tasks: [
+				{
+					id: "3AC2F92D7589ADAD"
+					type: "kill"
+					entity: "minecraft:zombie"
+					value: 10L
+				}
+			]
+			rewards: [
+				{
+					id: "75D3E4D53BAD47A4"
+					type: "item"
+					item: {id: "lightmanscurrency:coin_iron", Count: 1}
+					count: 2
+				}
+				{
+					id: "79D07FE7D118D741"
+					type: "xp"
+					xp: 120
+				}
+			]
+		}
+		{
+			title: "Knight: Arms and Armor"
+			icon: "minecraft:iron_sword"
+			x: 6.0d
+			y: -3.0d
+			description: [
+				"Your class armor set and weapon come from this line. Not from a chest, from the work."
+				"Earn them by defeating a champion."
+			]
+			dependencies: ["9FFB7C97376F6BBB"]
+			id: "49384026037DB50D"
+			tasks: [
+				{
+					id: "C9D41B272B37AA5B"
+					type: "kill"
+					entity: "crownfall:bandit_captain"
+					value: 1L
+				}
+				{
+					id: "27B7664335669A1C"
+					type: "gamestage"
+					stage: "crownfall:gate_1"
+				}
+			]
+			rewards: [
+				{
+					id: "78AA73E47D1603B5"
+					type: "random"
+					table_id: -6736341646643989311L
+				}
+				{
+					id: "518FC44DD353F2B3"
+					type: "xp"
+					xp: 200
+				}
+			]
+		}
+		{
+			title: "Answer the Call: Paladin"
+			icon: "minecraft:golden_sword"
+			x: 0.0d
+			y: -1.5d
+			description: ["Holy light on a heavy blade.", "Take up the calling in the quest book."]
+			id: "C8A7ECB7A72467E0"
+			tasks: [
+				{
+					id: "2D1AC3C5C0182CDC"
+					type: "checkmark"
+				}
+			]
+			rewards: [
+				{
+					id: "8EA52997DDC4C516"
+					type: "item"
+					item: {id: "lightmanscurrency:coin_copper", Count: 1}
+					count: 8
+				}
+				{
+					id: "4EACE614C8545378"
+					type: "xp"
+					xp: 50
+				}
+			]
+		}
+		{
+			title: "Paladin: Prove the Perk"
+			icon: "minecraft:golden_sword"
+			x: 3.0d
+			y: -1.5d
+			description: [
+				"Every class has two or three perks and one drawback. Learn all of them."
+				"Beat a pack of foes using your class's strengths."
+			]
+			dependencies: ["C8A7ECB7A72467E0"]
+			id: "A088015E42261D29"
+			tasks: [
+				{
+					id: "DFC64C74F2B29F84"
+					type: "kill"
+					entity: "minecraft:husk"
+					value: 10L
+				}
+			]
+			rewards: [
+				{
+					id: "A2C2C78293E45108"
+					type: "item"
+					item: {id: "lightmanscurrency:coin_iron", Count: 1}
+					count: 2
+				}
+				{
+					id: "66E76D372AB223AB"
+					type: "xp"
+					xp: 120
+				}
+			]
+		}
+		{
+			title: "Paladin: Arms and Armor"
+			icon: "minecraft:golden_sword"
+			x: 6.0d
+			y: -1.5d
+			description: [
+				"Your class armor set and weapon come from this line. Not from a chest, from the work."
+				"Earn them by defeating a champion."
+			]
+			dependencies: ["A088015E42261D29"]
+			id: "2070C6A7DFB07E8C"
+			tasks: [
+				{
+					id: "4A6CE1E5EF5DAD2B"
+					type: "kill"
+					entity: "crownfall:bandit_captain"
+					value: 1L
+				}
+				{
+					id: "692C34EF2CAD90F2"
+					type: "gamestage"
+					stage: "crownfall:gate_1"
+				}
+			]
+			rewards: [
+				{
+					id: "ECA9B4D7F33D1B67"
+					type: "random"
+					table_id: 3665097527018081091L
+				}
+				{
+					id: "7C387145C907EE24"
+					type: "xp"
+					xp: 200
+				}
+			]
+		}
+		{
+			title: "Answer the Call: Ranger"
+			icon: "minecraft:bow"
+			x: 0.0d
+			y: 0.0d
+			description: ["Arrows from the shadows.", "Take up the calling in the quest book."]
+			id: "8BC281B9F573DC5F"
+			tasks: [
+				{
+					id: "122934ECA7764AA8"
+					type: "checkmark"
+				}
+			]
+			rewards: [
+				{
+					id: "AA64AD4E5C5C703B"
+					type: "item"
+					item: {id: "lightmanscurrency:coin_copper", Count: 1}
+					count: 8
+				}
+				{
+					id: "8F038887CCC3D77B"
+					type: "xp"
+					xp: 50
+				}
+			]
+		}
+		{
+			title: "Ranger: Prove the Perk"
+			icon: "minecraft:bow"
+			x: 3.0d
+			y: 0.0d
+			description: [
+				"Every class has two or three perks and one drawback. Learn all of them."
+				"Beat a pack of foes using your class's strengths."
+			]
+			dependencies: ["8BC281B9F573DC5F"]
+			id: "AE61858E4912BF86"
+			tasks: [
+				{
+					id: "6BBFC88694ED31E8"
+					type: "kill"
+					entity: "crownfall:wild_elf"
+					value: 10L
+				}
+			]
+			rewards: [
+				{
+					id: "9BEB16351CD34338"
+					type: "item"
+					item: {id: "lightmanscurrency:coin_iron", Count: 1}
+					count: 2
+				}
+				{
+					id: "30ECC5CCC9455D18"
+					type: "xp"
+					xp: 120
+				}
+			]
+		}
+		{
+			title: "Ranger: Arms and Armor"
+			icon: "minecraft:bow"
+			x: 6.0d
+			y: 0.0d
+			description: [
+				"Your class armor set and weapon come from this line. Not from a chest, from the work."
+				"Earn them by defeating a champion."
+			]
+			dependencies: ["AE61858E4912BF86"]
+			id: "F565D76C8D020F9C"
+			tasks: [
+				{
+					id: "4771CDDB922B0E49"
+					type: "kill"
+					entity: "crownfall:bandit_captain"
+					value: 1L
+				}
+				{
+					id: "E5EF5D8525717D21"
+					type: "gamestage"
+					stage: "crownfall:gate_1"
+				}
+			]
+			rewards: [
+				{
+					id: "FDD7C5D96918D712"
+					type: "random"
+					table_id: -6736341646643989311L
+				}
+				{
+					id: "1CBE8D03B673585E"
+					type: "xp"
+					xp: 200
+				}
+			]
+		}
+		{
+			title: "Answer the Call: Berserker"
+			icon: "minecraft:iron_axe"
+			x: 0.0d
+			y: 1.5d
+			description: ["Fury is a fine armor.", "Take up the calling in the quest book."]
+			id: "942B9ED39ECB2A6D"
+			tasks: [
+				{
+					id: "4B64C96C8E89670A"
+					type: "checkmark"
+				}
+			]
+			rewards: [
+				{
+					id: "B0BB9F6F42443453"
+					type: "item"
+					item: {id: "lightmanscurrency:coin_copper", Count: 1}
+					count: 8
+				}
+				{
+					id: "AFB7BA2597FC40A3"
+					type: "xp"
+					xp: 50
+				}
+			]
+		}
+		{
+			title: "Berserker: Prove the Perk"
+			icon: "minecraft:iron_axe"
+			x: 3.0d
+			y: 1.5d
+			description: [
+				"Every class has two or three perks and one drawback. Learn all of them."
+				"Beat a pack of foes using your class's strengths."
+			]
+			dependencies: ["942B9ED39ECB2A6D"]
+			id: "8F6058D3668E40D8"
+			tasks: [
+				{
+					id: "4BA1AAA0C6E44DBC"
+					type: "kill"
+					entity: "minecraft:vindicator"
+					value: 10L
+				}
+			]
+			rewards: [
+				{
+					id: "31E94D843B4BDA9D"
+					type: "item"
+					item: {id: "lightmanscurrency:coin_iron", Count: 1}
+					count: 2
+				}
+				{
+					id: "CF5B5AF11C6BFD88"
+					type: "xp"
+					xp: 120
+				}
+			]
+		}
+		{
+			title: "Berserker: Arms and Armor"
+			icon: "minecraft:iron_axe"
+			x: 6.0d
+			y: 1.5d
+			description: [
+				"Your class armor set and weapon come from this line. Not from a chest, from the work."
+				"Earn them by defeating a champion."
+			]
+			dependencies: ["8F6058D3668E40D8"]
+			id: "3F4B8B2C334C00D2"
+			tasks: [
+				{
+					id: "324CA3568260A974"
+					type: "kill"
+					entity: "crownfall:bandit_captain"
+					value: 1L
+				}
+				{
+					id: "2BB94F92099FA984"
+					type: "gamestage"
+					stage: "crownfall:gate_1"
+				}
+			]
+			rewards: [
+				{
+					id: "C52881A961EE0880"
+					type: "random"
+					table_id: -6736341646643989311L
+				}
+				{
+					id: "7967894F417E1095"
+					type: "xp"
+					xp: 200
+				}
+			]
+		}
+		{
+			title: "Answer the Call: Rogue"
+			icon: "minecraft:iron_sword"
+			x: 0.0d
+			y: 3.0d
+			description: ["A dagger and good timing.", "Take up the calling in the quest book."]
+			id: "2414C20CFFA20372"
+			tasks: [
+				{
+					id: "A2051B8AF8B19E4A"
+					type: "checkmark"
+				}
+			]
+			rewards: [
+				{
+					id: "3DBC5DDE0F64BB52"
+					type: "item"
+					item: {id: "lightmanscurrency:coin_copper", Count: 1}
+					count: 8
+				}
+				{
+					id: "909CFEA9C0630F9C"
+					type: "xp"
+					xp: 50
+				}
+			]
+		}
+		{
+			title: "Rogue: Prove the Perk"
+			icon: "minecraft:iron_sword"
+			x: 3.0d
+			y: 3.0d
+			description: [
+				"Every class has two or three perks and one drawback. Learn all of them."
+				"Beat a pack of foes using your class's strengths."
+			]
+			dependencies: ["2414C20CFFA20372"]
+			id: "21A09F16547F23DD"
+			tasks: [
+				{
+					id: "445EE0E2D2F3CFAB"
+					type: "kill"
+					entity: "crownfall:bandit"
+					value: 10L
+				}
+			]
+			rewards: [
+				{
+					id: "87462C41D26A8747"
+					type: "item"
+					item: {id: "lightmanscurrency:coin_iron", Count: 1}
+					count: 2
+				}
+				{
+					id: "81267EEA9F566FE5"
+					type: "xp"
+					xp: 120
+				}
+			]
+		}
+		{
+			title: "Rogue: Arms and Armor"
+			icon: "minecraft:iron_sword"
+			x: 6.0d
+			y: 3.0d
+			description: [
+				"Your class armor set and weapon come from this line. Not from a chest, from the work."
+				"Earn them by defeating a champion."
+			]
+			dependencies: ["21A09F16547F23DD"]
+			id: "4F4AF5AF0AC92906"
+			tasks: [
+				{
+					id: "11884488D571FF33"
+					type: "kill"
+					entity: "crownfall:bandit_captain"
+					value: 1L
+				}
+				{
+					id: "377770C66B273747"
+					type: "gamestage"
+					stage: "crownfall:gate_1"
+				}
+			]
+			rewards: [
+				{
+					id: "962E9F106DED4884"
+					type: "random"
+					table_id: -1695656693669658701L
+				}
+				{
+					id: "B8D749C1F8948D2C"
+					type: "xp"
+					xp: 200
+				}
+			]
+		}
+		{
+			title: "Answer the Call: Battlemage"
+			icon: "minecraft:blaze_rod"
+			x: 1.5d
+			y: -3.0d
+			description: [
+				"Blade in one hand, bolt in the other."
+				"Take up the calling in the quest book."
+			]
+			id: "F30130AD48518BC3"
+			tasks: [
+				{
+					id: "71430C2E0E6D0CB3"
+					type: "checkmark"
+				}
+			]
+			rewards: [
+				{
+					id: "49E75B204B275D64"
+					type: "item"
+					item: {id: "lightmanscurrency:coin_copper", Count: 1}
+					count: 8
+				}
+				{
+					id: "AD0B6EA44B7B14A7"
+					type: "xp"
+					xp: 50
+				}
+			]
+		}
+		{
+			title: "Battlemage: Prove the Perk"
+			icon: "minecraft:blaze_rod"
+			x: 4.5d
+			y: -3.0d
+			description: [
+				"Every class has two or three perks and one drawback. Learn all of them."
+				"Beat a pack of foes using your class's strengths."
+			]
+			dependencies: ["F30130AD48518BC3"]
+			id: "CD9DC9D45E677161"
+			tasks: [
+				{
+					id: "905C15ED64FC1AB9"
+					type: "kill"
+					entity: "minecraft:evoker"
+					value: 10L
+				}
+			]
+			rewards: [
+				{
+					id: "62EBEED72BD3DA71"
+					type: "item"
+					item: {id: "lightmanscurrency:coin_iron", Count: 1}
+					count: 2
+				}
+				{
+					id: "8F55E9053C76CF7B"
+					type: "xp"
+					xp: 120
+				}
+			]
+		}
+		{
+			title: "Battlemage: Arms and Armor"
+			icon: "minecraft:blaze_rod"
+			x: 7.5d
+			y: -3.0d
+			description: [
+				"Your class armor set and weapon come from this line. Not from a chest, from the work."
+				"Earn them by defeating a champion."
+			]
+			dependencies: ["CD9DC9D45E677161"]
+			id: "E0B2F11F8E821145"
+			tasks: [
+				{
+					id: "ABDCDCC77B4FED69"
+					type: "kill"
+					entity: "crownfall:bandit_captain"
+					value: 1L
+				}
+				{
+					id: "7B8DE176E457A895"
+					type: "gamestage"
+					stage: "crownfall:gate_1"
+				}
+			]
+			rewards: [
+				{
+					id: "270F62EB90555EF3"
+					type: "random"
+					table_id: 3665097527018081091L
+				}
+				{
+					id: "A81DDE35254EF0F5"
+					type: "xp"
+					xp: 200
+				}
+			]
+		}
+		{
+			title: "Answer the Call: Cleric"
+			icon: "minecraft:golden_apple"
+			x: 1.5d
+			y: -1.5d
+			description: ["Healing hands, hard prayers.", "Take up the calling in the quest book."]
+			id: "6E8603C50B065D44"
+			tasks: [
+				{
+					id: "E379FF6DFAF31E97"
+					type: "checkmark"
+				}
+			]
+			rewards: [
+				{
+					id: "D6EF29C942ADBF2B"
+					type: "item"
+					item: {id: "lightmanscurrency:coin_copper", Count: 1}
+					count: 8
+				}
+				{
+					id: "1B47D465970D013D"
+					type: "xp"
+					xp: 50
+				}
+			]
+		}
+		{
+			title: "Cleric: Prove the Perk"
+			icon: "minecraft:golden_apple"
+			x: 4.5d
+			y: -1.5d
+			description: [
+				"Every class has two or three perks and one drawback. Learn all of them."
+				"Beat a pack of foes using your class's strengths."
+			]
+			dependencies: ["6E8603C50B065D44"]
+			id: "A0482E5BC383A9F1"
+			tasks: [
+				{
+					id: "8B2DF402DDEA993F"
+					type: "kill"
+					entity: "minecraft:zombie_villager"
+					value: 10L
+				}
+			]
+			rewards: [
+				{
+					id: "403B3955E5AB245D"
+					type: "item"
+					item: {id: "lightmanscurrency:coin_iron", Count: 1}
+					count: 2
+				}
+				{
+					id: "3892A6FDCAA4A947"
+					type: "xp"
+					xp: 120
+				}
+			]
+		}
+		{
+			title: "Cleric: Arms and Armor"
+			icon: "minecraft:golden_apple"
+			x: 7.5d
+			y: -1.5d
+			description: [
+				"Your class armor set and weapon come from this line. Not from a chest, from the work."
+				"Earn them by defeating a champion."
+			]
+			dependencies: ["A0482E5BC383A9F1"]
+			id: "D0A118A3E4D8CC69"
+			tasks: [
+				{
+					id: "738F5AF0CFE4F12B"
+					type: "kill"
+					entity: "crownfall:bandit_captain"
+					value: 1L
+				}
+				{
+					id: "47BA1E029FFF2F15"
+					type: "gamestage"
+					stage: "crownfall:gate_1"
+				}
+			]
+			rewards: [
+				{
+					id: "81D03796EC1EEBEA"
+					type: "random"
+					table_id: -6736341646643989311L
+				}
+				{
+					id: "3F3BF9DA3B5008F0"
+					type: "xp"
+					xp: 200
+				}
+			]
+		}
+		{
+			title: "Answer the Call: Warden"
+			icon: "minecraft:shield"
+			x: 1.5d
+			y: 0.0d
+			description: ["The wall that doesn't move.", "Take up the calling in the quest book."]
+			id: "EB7DC4D54B9436A9"
+			tasks: [
+				{
+					id: "ECEF8E8BDC91F9CA"
+					type: "checkmark"
+				}
+			]
+			rewards: [
+				{
+					id: "893A31FB54ABCE92"
+					type: "item"
+					item: {id: "lightmanscurrency:coin_copper", Count: 1}
+					count: 8
+				}
+				{
+					id: "C7E792802C495DB0"
+					type: "xp"
+					xp: 50
+				}
+			]
+		}
+		{
+			title: "Warden: Prove the Perk"
+			icon: "minecraft:shield"
+			x: 4.5d
+			y: 0.0d
+			description: [
+				"Every class has two or three perks and one drawback. Learn all of them."
+				"Beat a pack of foes using your class's strengths."
+			]
+			dependencies: ["EB7DC4D54B9436A9"]
+			id: "BE001E1041929352"
+			tasks: [
+				{
+					id: "E878936648AE8606"
+					type: "kill"
+					entity: "minecraft:iron_golem"
+					value: 10L
+				}
+			]
+			rewards: [
+				{
+					id: "ACE85643A4712C7B"
+					type: "item"
+					item: {id: "lightmanscurrency:coin_iron", Count: 1}
+					count: 2
+				}
+				{
+					id: "45B5ED351FAF6ECB"
+					type: "xp"
+					xp: 120
+				}
+			]
+		}
+		{
+			title: "Warden: Arms and Armor"
+			icon: "minecraft:shield"
+			x: 7.5d
+			y: 0.0d
+			description: [
+				"Your class armor set and weapon come from this line. Not from a chest, from the work."
+				"Earn them by defeating a champion."
+			]
+			dependencies: ["BE001E1041929352"]
+			id: "E01C4396C1028A3B"
+			tasks: [
+				{
+					id: "6282A9AB5D97E6A3"
+					type: "kill"
+					entity: "crownfall:bandit_captain"
+					value: 1L
+				}
+				{
+					id: "276C5EB3AD323ED1"
+					type: "gamestage"
+					stage: "crownfall:gate_1"
+				}
+			]
+			rewards: [
+				{
+					id: "C670680EBB2AFD58"
+					type: "random"
+					table_id: 3665097527018081091L
+				}
+				{
+					id: "469E9F33A6BA543B"
+					type: "xp"
+					xp: 200
+				}
+			]
+		}
+		{
+			title: "Answer the Call: Lancer"
+			icon: "minecraft:saddle"
+			x: 1.5d
+			y: 1.5d
+			description: [
+				"Mounted charges, bright pennons."
+				"Take up the calling in the quest book."
+			]
+			id: "9E62DDB7E200087A"
+			tasks: [
+				{
+					id: "A55BA3349C207534"
+					type: "checkmark"
+				}
+			]
+			rewards: [
+				{
+					id: "62B34BB1091847C3"
+					type: "item"
+					item: {id: "lightmanscurrency:coin_copper", Count: 1}
+					count: 8
+				}
+				{
+					id: "7388C40733DEC539"
+					type: "xp"
+					xp: 50
+				}
+			]
+		}
+		{
+			title: "Lancer: Prove the Perk"
+			icon: "minecraft:saddle"
+			x: 4.5d
+			y: 1.5d
+			description: [
+				"Every class has two or three perks and one drawback. Learn all of them."
+				"Beat a pack of foes using your class's strengths."
+			]
+			dependencies: ["9E62DDB7E200087A"]
+			id: "A78BAE69753E6CB7"
+			tasks: [
+				{
+					id: "E0F4F49AA21E1B60"
+					type: "kill"
+					entity: "minecraft:pillager"
+					value: 10L
+				}
+			]
+			rewards: [
+				{
+					id: "D0B6F8E849C1702F"
+					type: "item"
+					item: {id: "lightmanscurrency:coin_iron", Count: 1}
+					count: 2
+				}
+				{
+					id: "9D4A4CE2D1917652"
+					type: "xp"
+					xp: 120
+				}
+			]
+		}
+		{
+			title: "Lancer: Arms and Armor"
+			icon: "minecraft:saddle"
+			x: 7.5d
+			y: 1.5d
+			description: [
+				"Your class armor set and weapon come from this line. Not from a chest, from the work."
+				"Earn them by defeating a champion."
+			]
+			dependencies: ["A78BAE69753E6CB7"]
+			id: "4BC39882D3C7D161"
+			tasks: [
+				{
+					id: "4F2C45B1A1DACE24"
+					type: "kill"
+					entity: "crownfall:bandit_captain"
+					value: 1L
+				}
+				{
+					id: "4B6778756B8BD9EE"
+					type: "gamestage"
+					stage: "crownfall:gate_1"
+				}
+			]
+			rewards: [
+				{
+					id: "56804AD54AC7AEE1"
+					type: "random"
+					table_id: -6736341646643989311L
+				}
+				{
+					id: "78321F814CBB1772"
+					type: "xp"
+					xp: 200
+				}
+			]
+		}
+		{
+			title: "Answer the Call: Spellblade"
+			icon: "minecraft:enchanted_book"
+			x: 1.5d
+			y: 3.0d
+			description: ["A sword that remembers spells.", "Take up the calling in the quest book."]
+			id: "E04BA05F7E82C09F"
+			tasks: [
+				{
+					id: "FC1C8D281E43ECD2"
+					type: "checkmark"
+				}
+			]
+			rewards: [
+				{
+					id: "CF420F3282088DBB"
+					type: "item"
+					item: {id: "lightmanscurrency:coin_copper", Count: 1}
+					count: 8
+				}
+				{
+					id: "A8A5ABEE8FCF2CBA"
+					type: "xp"
+					xp: 50
+				}
+			]
+		}
+		{
+			title: "Spellblade: Prove the Perk"
+			icon: "minecraft:enchanted_book"
+			x: 4.5d
+			y: 3.0d
+			description: [
+				"Every class has two or three perks and one drawback. Learn all of them."
+				"Beat a pack of foes using your class's strengths."
+			]
+			dependencies: ["E04BA05F7E82C09F"]
+			id: "9E803B249ED30D20"
+			tasks: [
+				{
+					id: "F3D7F0DE0E3A347F"
+					type: "kill"
+					entity: "minecraft:witch"
+					value: 10L
+				}
+			]
+			rewards: [
+				{
+					id: "54A1E9250543CE2D"
+					type: "item"
+					item: {id: "lightmanscurrency:coin_iron", Count: 1}
+					count: 2
+				}
+				{
+					id: "98EAD4CD2B0E06F3"
+					type: "xp"
+					xp: 120
+				}
+			]
+		}
+		{
+			title: "Spellblade: Arms and Armor"
+			icon: "minecraft:enchanted_book"
+			x: 7.5d
+			y: 3.0d
+			description: [
+				"Your class armor set and weapon come from this line. Not from a chest, from the work."
+				"Earn them by defeating a champion."
+			]
+			dependencies: ["9E803B249ED30D20"]
+			id: "11D290FE457F3842"
+			tasks: [
+				{
+					id: "A71D48B61D5D4356"
+					type: "kill"
+					entity: "crownfall:bandit_captain"
+					value: 1L
+				}
+				{
+					id: "5BA880EDD69883FA"
+					type: "gamestage"
+					stage: "crownfall:gate_1"
+				}
+			]
+			rewards: [
+				{
+					id: "7D3F9E568FA2C7C1"
+					type: "random"
+					table_id: 3665097527018081091L
+				}
+				{
+					id: "2672A6BCBB441BB7"
+					type: "xp"
+					xp: 200
+				}
+			]
+		}
+	]
+}

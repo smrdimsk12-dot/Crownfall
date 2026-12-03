@@ -1,0 +1,112 @@
+{
+	id: "97F17272D9AFAECA"
+	group: "420247115BC5180C"
+	order_index: 23
+	filename: "dim_d_bumblezone"
+	title: "The Bumblezone"
+	icon: "minecraft:honeycomb_block"
+	default_quest_shape: ""
+	default_hide_dependency_lines: false
+	quests: [
+		{
+			title: "A Hive Beyond"
+			icon: "minecraft:honey_bottle"
+			x: 0.0d
+			y: 0.0d
+			description: ["Humming, sticky, safe-ish.", "Enter the Bumblezone."]
+			id: "466AA70FD4FF4B6D"
+			tasks: [
+				{
+					id: "F1B9D8A88F3F0885"
+					type: "dimension"
+					dimension: "the_bumblezone:the_bumblezone"
+				}
+			]
+			rewards: [
+				{
+					id: "A54691D42A280EDE"
+					type: "xp"
+					xp: 100
+				}
+				{
+					id: "5F2915C2EF488975"
+					type: "item"
+					item: {id: "lightmanscurrency:coin_iron", Count: 1}
+					count: 2
+				}
+			]
+		}
+		{
+			title: "Sweet Business"
+			icon: "minecraft:honeycomb"
+			x: 1.5d
+			y: -0.75d
+			description: ["The bees will tolerate you. Barely.", "Slay hostile bees (if any)."]
+			dependencies: ["466AA70FD4FF4B6D"]
+			id: "C94572BA0C349074"
+			tasks: [
+				{
+					id: "7C0A78B04FD5B174"
+					type: "kill"
+					entity: "minecraft:bee"
+					value: 3L
+				}
+			]
+			rewards: [
+				{
+					id: "3C320982B2221E02"
+					type: "item"
+					item: {id: "lightmanscurrency:coin_iron", Count: 1}
+				}
+			]
+		}
+		{
+			title: "Royal Jelly"
+			icon: "the_bumblezone:royal_jelly_bottle"
+			x: 3.0d
+			y: 0.0d
+			description: ["The queen shares only with the worthy.", "Find the hive's royal jelly."]
+			dependencies: ["C94572BA0C349074"]
+			id: "F4FB662C0982C125"
+			tasks: [
+				{
+					id: "42FE70767D6034CD"
+					type: "item"
+					item: {id: "the_bumblezone:royal_jelly_bottle", Count: 1}
+					count: 1L
+				}
+			]
+			rewards: [
+				{
+					id: "6B160745BDB6E902"
+					type: "xp"
+					xp: 120
+				}
+			]
+		}
+		{
+			title: "Spider Infested Cave"
+			icon: "minecraft:cobweb"
+			x: 1.5d
+			y: 0.75d
+			description: ["Webs and honey. Messy.", "Find a cave of spiders."]
+			dependencies: ["466AA70FD4FF4B6D"]
+			id: "FF95547AD756DBBE"
+			tasks: [
+				{
+					id: "12124A13A0741EB2"
+					type: "kill"
+					entity: "minecraft:cave_spider"
+					value: 10L
+				}
+			]
+			rewards: [
+				{
+					id: "80B0A0DC93E21DC5"
+					type: "xp"
+					xp: 100
+				}
+			]
+		}
+	]
+}

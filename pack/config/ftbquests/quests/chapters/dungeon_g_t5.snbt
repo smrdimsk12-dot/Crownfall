@@ -1,0 +1,253 @@
+{
+	id: "8583C89B2231E78B"
+	group: "DDE5DA8DB94DE964"
+	order_index: 33
+	filename: "dungeon_g_t5"
+	title: "Delving V: Sky and Sea"
+	icon: "minecraft:prismarine_bricks"
+	default_quest_shape: ""
+	default_hide_dependency_lines: false
+	quests: [
+		{
+			title: "Bronze Dungeons"
+			icon: "minecraft:prismarine_bricks"
+			x: 0.0d
+			y: 0.0d
+			description: ["The Aether's lowest vault.", "Find it, clear it, loot it."]
+			id: "36D13B940BA612D5"
+			tasks: [
+				{
+					id: "443F5C2874C714B2"
+					type: "structure"
+					structure: "aether:bronze_dungeon"
+				}
+				{
+					id: "AE68376E32FBAC89"
+					type: "kill"
+					entity: "aether:mimic"
+					value: 3L
+				}
+			]
+			rewards: [
+				{
+					id: "9F0AC16D809B9E35"
+					type: "random"
+					table_id: 8513281877547144792L
+				}
+				{
+					id: "BF374CED4A315DB3"
+					type: "xp"
+					xp: 165
+				}
+			]
+		}
+		{
+			title: "Silver Dungeons"
+			icon: "minecraft:prismarine_bricks"
+			x: 1.5d
+			y: -4.5d
+			description: ["Valkyrie halls.", "Find it, clear it, loot it."]
+			dependencies: ["36D13B940BA612D5"]
+			id: "6FA9506FB03F2683"
+			tasks: [
+				{
+					id: "A6467E5D330498FA"
+					type: "structure"
+					structure: "aether:silver_dungeon"
+				}
+			]
+			rewards: [
+				{
+					id: "9834491A829D925B"
+					type: "random"
+					table_id: 8513281877547144792L
+				}
+				{
+					id: "2050D7367CDCCDCD"
+					type: "xp"
+					xp: 165
+				}
+			]
+		}
+		{
+			title: "Gold Dungeons"
+			icon: "minecraft:prismarine_bricks"
+			x: 1.5d
+			y: -3.0d
+			description: ["The Sun Spirit's shrine.", "Find it, clear it, loot it."]
+			dependencies: ["36D13B940BA612D5"]
+			id: "A25B5B7EF992579B"
+			tasks: [
+				{
+					id: "1B9FFF147437C854"
+					type: "structure"
+					structure: "aether:gold_dungeon"
+				}
+			]
+			rewards: [
+				{
+					id: "8DF66F569C7867D5"
+					type: "random"
+					table_id: 8513281877547144792L
+				}
+				{
+					id: "B3A904BF2C50D2DE"
+					type: "xp"
+					xp: 165
+				}
+			]
+		}
+		{
+			title: "Everbright Dungeons"
+			icon: "minecraft:prismarine_bricks"
+			x: 1.5d
+			y: -1.5d
+			description: ["Blue Skies' sky ruins.", "Find it, clear it, loot it."]
+			dependencies: ["36D13B940BA612D5"]
+			id: "7FB311E31DC5925B"
+			tasks: [
+				{
+					id: "1F14813088772F2F"
+					type: "structure"
+					structure: "blue_skies:summoner_house"
+				}
+			]
+			rewards: [
+				{
+					id: "B3FD1F1D0E510F23"
+					type: "random"
+					table_id: 8513281877547144792L
+				}
+				{
+					id: "ED0E76C9A69F93D2"
+					type: "xp"
+					xp: 165
+				}
+			]
+		}
+		{
+			title: "Coral Cathedrals"
+			icon: "minecraft:prismarine_bricks"
+			x: 1.5d
+			y: 0.0d
+			description: ["A cathedral grown by the tide.", "Find it, clear it, loot it."]
+			dependencies: ["36D13B940BA612D5"]
+			id: "C8D784ABB390068D"
+			tasks: [
+				{
+					id: "F3E57D993132EDAE"
+					type: "structure"
+					structure: "crownfall:coral_cathedral"
+				}
+				{
+					id: "597A099AC64C1785"
+					type: "kill"
+					entity: "crownfall:coral_knight"
+					value: 6L
+				}
+			]
+			rewards: [
+				{
+					id: "D162B8A76D90411B"
+					type: "random"
+					table_id: 8513281877547144792L
+				}
+				{
+					id: "DD3AE4CD5F260AFA"
+					type: "xp"
+					xp: 165
+				}
+			]
+		}
+		{
+			title: "Air-Pocket Halls"
+			icon: "minecraft:prismarine_bricks"
+			x: 1.5d
+			y: 1.5d
+			description: ["Dry rooms under the sea.", "Find it, clear it, loot it."]
+			dependencies: ["36D13B940BA612D5"]
+			id: "DF47FEFE32C552DF"
+			tasks: [
+				{
+					id: "12E0AD9D24C8E3B8"
+					type: "structure"
+					structure: "crownfall:air_pocket_hall"
+				}
+				{
+					id: "D0B543F4A97C6AF6"
+					type: "kill"
+					entity: "crownfall:tide_wraith"
+					value: 6L
+				}
+			]
+			rewards: [
+				{
+					id: "8D0ED03C4E0991E3"
+					type: "random"
+					table_id: 8513281877547144792L
+				}
+				{
+					id: "CFFA0FC3D1FA2D38"
+					type: "xp"
+					xp: 165
+				}
+			]
+		}
+		{
+			title: "Leviathan's Abyss"
+			icon: "minecraft:prismarine_bricks"
+			x: 1.5d
+			y: 3.0d
+			description: ["The deep sea's throne.", "Find it, clear it, loot it."]
+			dependencies: ["36D13B940BA612D5"]
+			id: "C5BA05612993026D"
+			tasks: [
+				{
+					id: "A178D4CDE32E23A0"
+					type: "structure"
+					structure: "cataclysm:sunken_city"
+				}
+			]
+			rewards: [
+				{
+					id: "D7FD65437A79F72F"
+					type: "random"
+					table_id: 8513281877547144792L
+				}
+				{
+					id: "464FC2854EF8CCFF"
+					type: "xp"
+					xp: 165
+				}
+			]
+		}
+		{
+			title: "Frozen Ships"
+			icon: "minecraft:prismarine_bricks"
+			x: 1.5d
+			y: 4.5d
+			description: ["Aquamirae's ghost pirates.", "Find it, clear it, loot it."]
+			dependencies: ["36D13B940BA612D5"]
+			id: "A7B1C6A66F4592F3"
+			tasks: [
+				{
+					id: "F75B58ECCA3A4556"
+					type: "structure"
+					structure: "aquamirae:ship"
+				}
+			]
+			rewards: [
+				{
+					id: "202E853899FF411D"
+					type: "random"
+					table_id: 8513281877547144792L
+				}
+				{
+					id: "6D4A778541D26AF8"
+					type: "xp"
+					xp: 165
+				}
+			]
+		}
+	]
+}

@@ -1,0 +1,189 @@
+{
+	id: "3C15227A752E5383"
+	group: "CBD4F5A1379DA4D1"
+	order_index: 41
+	filename: "skill_s_alchemy"
+	title: "Alchemy and Brewing"
+	icon: "minecraft:brewing_stand"
+	default_quest_shape: ""
+	default_hide_dependency_lines: false
+	quests: [
+		{
+			title: "The Brewing Stand"
+			icon: "minecraft:brewing_stand"
+			x: 0.0d
+			y: 0.0d
+			description: ["Bubbles and smoke.", "Brew a potion."]
+			id: "AC692F08FD31A0B6"
+			tasks: [
+				{
+					id: "5F88BB027293AC6F"
+					type: "advancement"
+					advancement: "minecraft:nether/brew_potion"
+					criterion: ""
+				}
+			]
+			rewards: [
+				{
+					id: "543B572C69C87514"
+					type: "item"
+					item: {id: "lightmanscurrency:coin_copper", Count: 1}
+					count: 6
+				}
+				{
+					id: "A1FE8098EDC2E185"
+					type: "xp"
+					xp: 50
+				}
+			]
+		}
+		{
+			title: "Local Brewery"
+			icon: "minecraft:brewing_stand"
+			x: 1.5d
+			y: 0.0d
+			description: ["Taste each, regret none.", "Brew every potion."]
+			dependencies: ["AC692F08FD31A0B6"]
+			id: "4735A0928C5C2FEC"
+			tasks: [
+				{
+					id: "C2A45F23CF78609B"
+					type: "advancement"
+					advancement: "minecraft:nether/all_potions"
+					criterion: ""
+				}
+			]
+			rewards: [
+				{
+					id: "336C9C819D57DE85"
+					type: "item"
+					item: {id: "lightmanscurrency:coin_iron", Count: 1}
+					count: 12
+				}
+				{
+					id: "D5E95C4F8B3BDC1F"
+					type: "xp"
+					xp: 110
+				}
+			]
+		}
+		{
+			title: "How Did We Get Here?"
+			icon: "minecraft:brewing_stand"
+			x: 3.0d
+			y: 0.0d
+			description: ["A cocktail of every effect.", "Have every effect at once."]
+			dependencies: ["4735A0928C5C2FEC"]
+			id: "2404858B56B92F4A"
+			tasks: [
+				{
+					id: "7E35992EC04A2C07"
+					type: "advancement"
+					advancement: "minecraft:nether/all_effects"
+					criterion: ""
+				}
+			]
+			rewards: [
+				{
+					id: "DA4307E6DF12CD55"
+					type: "random"
+					table_id: 1998301533090082370L
+				}
+				{
+					id: "ECCA1B54F8B4FE9B"
+					type: "xp"
+					xp: 150
+				}
+			]
+		}
+		{
+			title: "Hexerei"
+			icon: "minecraft:brewing_stand"
+			x: 4.5d
+			y: 0.0d
+			description: ["Witchcraft by moonlight.", "Brew with a hexerei cauldron."]
+			dependencies: ["2404858B56B92F4A"]
+			id: "F6E2C4AADD22CBF8"
+			tasks: [
+				{
+					id: "64BAD302B3DC6E0C"
+					type: "item"
+					item: {id: "hexerei:mixing_cauldron", Count: 1}
+					count: 1L
+				}
+			]
+			rewards: [
+				{
+					id: "8F67BAFC17D4D305"
+					type: "item"
+					item: {id: "lightmanscurrency:coin_iron", Count: 1}
+					count: 10
+				}
+				{
+					id: "F1B6E1E042099B1A"
+					type: "xp"
+					xp: 90
+				}
+			]
+		}
+		{
+			title: "Occultism"
+			icon: "minecraft:brewing_stand"
+			x: 6.0d
+			y: 0.0d
+			description: ["Rituals have rules.", "Craft an occultism dimension tool."]
+			dependencies: ["F6E2C4AADD22CBF8"]
+			id: "AEC9C1634DAA8F4D"
+			tasks: [
+				{
+					id: "A8C5746C5D9E0D9C"
+					type: "item"
+					item: {id: "occultism:dimensional_matrix", Count: 1}
+					count: 1L
+				}
+			]
+			rewards: [
+				{
+					id: "6B75AB84DB9FD0A1"
+					type: "item"
+					item: {id: "lightmanscurrency:coin_iron", Count: 1}
+					count: 12
+				}
+				{
+					id: "8192FC413943CD1F"
+					type: "xp"
+					xp: 110
+				}
+			]
+		}
+		{
+			title: "Cleanse the Mire"
+			icon: "minecraft:brewing_stand"
+			x: 7.5d
+			y: 0.0d
+			description: ["The Witch-Queen's mire is a test of cleansing.", "Defeat a Mire Hag."]
+			dependencies: ["AEC9C1634DAA8F4D"]
+			id: "825E3D6C10C7EA7E"
+			tasks: [
+				{
+					id: "7D3F03D423875B63"
+					type: "kill"
+					entity: "crownfall:mire_hag"
+					value: 3L
+				}
+			]
+			rewards: [
+				{
+					id: "D0540ABB1D9218FB"
+					type: "random"
+					table_id: -6736341646643989311L
+				}
+				{
+					id: "B731EC47D3070311"
+					type: "xp"
+					xp: 70
+				}
+			]
+		}
+	]
+}

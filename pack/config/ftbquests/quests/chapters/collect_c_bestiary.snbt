@@ -1,0 +1,929 @@
+{
+	id: "D02B6D83F49BB60D"
+	group: "83F21731E8370B9A"
+	order_index: 45
+	filename: "collect_c_bestiary"
+	title: "The Bestiary"
+	icon: "minecraft:writable_book"
+	default_quest_shape: ""
+	default_hide_dependency_lines: false
+	quests: [
+		{
+			title: "The Bestiary"
+			icon: "minecraft:writable_book"
+			x: 0.0d
+			y: 0.0d
+			description: [
+				"Aldric's old notebook, half burned. \"Know what kills you,\" he wrote. \"Then it can't.\""
+				"Begin recording."
+			]
+			id: "CB2518DEF32BF4C3"
+			tasks: [
+				{
+					id: "EEEA03B1D4F6CE42"
+					type: "checkmark"
+				}
+			]
+			rewards: [
+				{
+					id: "5532F4C9AC9F18F0"
+					type: "item"
+					item: {id: "lightmanscurrency:coin_copper", Count: 1}
+					count: 5
+				}
+			]
+		}
+		{
+			title: "Goblin"
+			icon: "crownfall:goblin_spawn_egg"
+			x: 1.5d
+			y: -4.5d
+			description: ["Small, sneaky, sling-happy.", "Defeat a Goblin to record it."]
+			dependencies: ["CB2518DEF32BF4C3"]
+			id: "C5C0D4C2A9BCE00B"
+			tasks: [
+				{
+					id: "593E029E3A7CD9B6"
+					type: "kill"
+					entity: "crownfall:goblin"
+					value: 3L
+				}
+			]
+			rewards: [
+				{
+					id: "589AF321AF1FA10F"
+					type: "item"
+					item: {id: "lightmanscurrency:coin_copper", Count: 1}
+					count: 4
+				}
+				{
+					id: "8F1A1CE1A6B532A5"
+					type: "xp"
+					xp: 20
+				}
+			]
+		}
+		{
+			title: "Bandit"
+			icon: "crownfall:bandit_spawn_egg"
+			x: 1.5d
+			y: -3.0d
+			description: ["A knight's old trade, gone wrong.", "Defeat a Bandit to record it."]
+			dependencies: ["CB2518DEF32BF4C3"]
+			id: "A61925EA03A3BBD3"
+			tasks: [
+				{
+					id: "A64F756C8D393004"
+					type: "kill"
+					entity: "crownfall:bandit"
+					value: 3L
+				}
+			]
+			rewards: [
+				{
+					id: "5956BDC97052DCBB"
+					type: "item"
+					item: {id: "lightmanscurrency:coin_copper", Count: 1}
+					count: 4
+				}
+				{
+					id: "DBBA7DE7427F8997"
+					type: "xp"
+					xp: 20
+				}
+			]
+		}
+		{
+			title: "Bandit Captain"
+			icon: "crownfall:bandit_captain_spawn_egg"
+			x: 1.5d
+			y: -1.5d
+			description: ["Clever, which is worse.", "Defeat a Bandit Captain to record it."]
+			dependencies: ["CB2518DEF32BF4C3"]
+			id: "E51B1957157FFAD7"
+			tasks: [
+				{
+					id: "60F671AEE738B7A1"
+					type: "kill"
+					entity: "crownfall:bandit_captain"
+					value: 3L
+				}
+			]
+			rewards: [
+				{
+					id: "E8196E394E3568C9"
+					type: "item"
+					item: {id: "lightmanscurrency:coin_copper", Count: 1}
+					count: 4
+				}
+				{
+					id: "BF8186273DCD9E98"
+					type: "xp"
+					xp: 20
+				}
+			]
+		}
+		{
+			title: "Cursed Templar"
+			icon: "crownfall:cursed_templar_spawn_egg"
+			x: 1.5d
+			y: 0.0d
+			description: [
+				"An order that forgot why it fought."
+				"Defeat a Cursed Templar to record it."
+			]
+			dependencies: ["CB2518DEF32BF4C3"]
+			id: "A2EF1DA9DB9CF4C3"
+			tasks: [
+				{
+					id: "C18B199A5ADD822F"
+					type: "kill"
+					entity: "crownfall:cursed_templar"
+					value: 3L
+				}
+			]
+			rewards: [
+				{
+					id: "3157DBC50E4C33B1"
+					type: "item"
+					item: {id: "lightmanscurrency:coin_copper", Count: 1}
+					count: 5
+				}
+				{
+					id: "4C03EDAD46BA5847"
+					type: "xp"
+					xp: 40
+				}
+			]
+		}
+		{
+			title: "Bog Troll"
+			icon: "crownfall:bog_troll_spawn_egg"
+			x: 1.5d
+			y: 1.5d
+			description: ["A smell with legs.", "Defeat a Bog Troll to record it."]
+			dependencies: ["CB2518DEF32BF4C3"]
+			id: "91AAF6730246786A"
+			tasks: [
+				{
+					id: "F521D2453E840E10"
+					type: "kill"
+					entity: "crownfall:bog_troll"
+					value: 3L
+				}
+			]
+			rewards: [
+				{
+					id: "2C7D5E1C7338FC95"
+					type: "item"
+					item: {id: "lightmanscurrency:coin_copper", Count: 1}
+					count: 5
+				}
+				{
+					id: "C4B822F48CDF3AF4"
+					type: "xp"
+					xp: 40
+				}
+			]
+		}
+		{
+			title: "Mire Hag"
+			icon: "crownfall:mire_hag_spawn_egg"
+			x: 1.5d
+			y: 3.0d
+			description: ["She has a recipe for you.", "Defeat a Mire Hag to record it."]
+			dependencies: ["CB2518DEF32BF4C3"]
+			id: "B1A4BA94609E685E"
+			tasks: [
+				{
+					id: "C7EF05AF8DCB37AE"
+					type: "kill"
+					entity: "crownfall:mire_hag"
+					value: 3L
+				}
+			]
+			rewards: [
+				{
+					id: "17668B2A6B92306E"
+					type: "item"
+					item: {id: "lightmanscurrency:coin_copper", Count: 1}
+					count: 5
+				}
+				{
+					id: "8F6A5B58D3D5F694"
+					type: "xp"
+					xp: 40
+				}
+			]
+		}
+		{
+			title: "Thornling"
+			icon: "crownfall:thornling_spawn_egg"
+			x: 1.5d
+			y: 4.5d
+			description: ["A grief with thorns.", "Defeat a Thornling to record it."]
+			dependencies: ["CB2518DEF32BF4C3"]
+			id: "5A98AD103C121A2D"
+			tasks: [
+				{
+					id: "B67C1CC725AC2426"
+					type: "kill"
+					entity: "crownfall:thornling"
+					value: 3L
+				}
+			]
+			rewards: [
+				{
+					id: "E3932898D105D610"
+					type: "item"
+					item: {id: "lightmanscurrency:coin_iron", Count: 1}
+					count: 6
+				}
+				{
+					id: "3A501A9ABA5040FA"
+					type: "xp"
+					xp: 60
+				}
+			]
+		}
+		{
+			title: "Wild Elf"
+			icon: "crownfall:wild_elf_spawn_egg"
+			x: 3.0d
+			y: -4.5d
+			description: ["A ranger gone feral.", "Defeat a Wild Elf to record it."]
+			dependencies: ["CB2518DEF32BF4C3"]
+			id: "D5EE4F524E9B5B66"
+			tasks: [
+				{
+					id: "63F0E5055F795A9E"
+					type: "kill"
+					entity: "crownfall:wild_elf"
+					value: 3L
+				}
+			]
+			rewards: [
+				{
+					id: "835840B16A59E1E0"
+					type: "item"
+					item: {id: "lightmanscurrency:coin_iron", Count: 1}
+					count: 6
+				}
+				{
+					id: "CF3886DFFE470AF1"
+					type: "xp"
+					xp: 60
+				}
+			]
+		}
+		{
+			title: "Treant"
+			icon: "crownfall:treant_spawn_egg"
+			x: 3.0d
+			y: -3.0d
+			description: ["Old, rooted, very sorry.", "Defeat a Treant to record it."]
+			dependencies: ["CB2518DEF32BF4C3"]
+			id: "DF73B6B99237983E"
+			tasks: [
+				{
+					id: "C891427BCC41A801"
+					type: "kill"
+					entity: "crownfall:treant"
+					value: 3L
+				}
+			]
+			rewards: [
+				{
+					id: "D1594887547E6022"
+					type: "item"
+					item: {id: "lightmanscurrency:coin_iron", Count: 1}
+					count: 6
+				}
+				{
+					id: "D7ABB540D03462AA"
+					type: "xp"
+					xp: 60
+				}
+			]
+		}
+		{
+			title: "Deepforge Dwarf"
+			icon: "crownfall:deepforge_dwarf_spawn_egg"
+			x: 3.0d
+			y: -1.5d
+			description: ["Proud smiths, gone mad.", "Defeat a Deepforge Dwarf to record it."]
+			dependencies: ["CB2518DEF32BF4C3"]
+			id: "834BA2FF883DA585"
+			tasks: [
+				{
+					id: "87A771BEC343D0CB"
+					type: "kill"
+					entity: "crownfall:deepforge_dwarf"
+					value: 3L
+				}
+			]
+			rewards: [
+				{
+					id: "29BD60565E3DDBE7"
+					type: "item"
+					item: {id: "lightmanscurrency:coin_iron", Count: 1}
+					count: 7
+				}
+				{
+					id: "80F19D6B71BCA97F"
+					type: "xp"
+					xp: 80
+				}
+			]
+		}
+		{
+			title: "Dwarven Automaton"
+			icon: "crownfall:dwarven_automaton_spawn_egg"
+			x: 3.0d
+			y: 0.0d
+			description: ["Running its route forever.", "Defeat a Dwarven Automaton to record it."]
+			dependencies: ["CB2518DEF32BF4C3"]
+			id: "C136ED62B791DB56"
+			tasks: [
+				{
+					id: "5E155F38BE1C7480"
+					type: "kill"
+					entity: "crownfall:dwarven_automaton"
+					value: 3L
+				}
+			]
+			rewards: [
+				{
+					id: "A74812E273CF8E29"
+					type: "item"
+					item: {id: "lightmanscurrency:coin_iron", Count: 1}
+					count: 7
+				}
+				{
+					id: "A9E74A7CE35C37A2"
+					type: "xp"
+					xp: 80
+				}
+			]
+		}
+		{
+			title: "Ember Salamander"
+			icon: "crownfall:ember_salamander_spawn_egg"
+			x: 3.0d
+			y: 1.5d
+			description: ["Lava's favourite pet.", "Defeat a Ember Salamander to record it."]
+			dependencies: ["CB2518DEF32BF4C3"]
+			id: "7ABE3005A801EF1F"
+			tasks: [
+				{
+					id: "65863772BE0BBF7F"
+					type: "kill"
+					entity: "crownfall:ember_salamander"
+					value: 3L
+				}
+			]
+			rewards: [
+				{
+					id: "B1BC8D9C173D3F68"
+					type: "item"
+					item: {id: "lightmanscurrency:coin_iron", Count: 1}
+					count: 7
+				}
+				{
+					id: "9A9A5C01C867B723"
+					type: "xp"
+					xp: 80
+				}
+			]
+		}
+		{
+			title: "Coral Knight"
+			icon: "crownfall:coral_knight_spawn_egg"
+			x: 3.0d
+			y: 3.0d
+			description: ["An honour guard, overgrown.", "Defeat a Coral Knight to record it."]
+			dependencies: ["CB2518DEF32BF4C3"]
+			id: "9AE7205FB4007BCD"
+			tasks: [
+				{
+					id: "D81940359DAF0986"
+					type: "kill"
+					entity: "crownfall:coral_knight"
+					value: 3L
+				}
+			]
+			rewards: [
+				{
+					id: "D0DB8E641B3F90D1"
+					type: "item"
+					item: {id: "lightmanscurrency:coin_iron", Count: 1}
+					count: 8
+				}
+				{
+					id: "CCFE0A2B43543C53"
+					type: "xp"
+					xp: 100
+				}
+			]
+		}
+		{
+			title: "Tide Wraith"
+			icon: "crownfall:tide_wraith_spawn_egg"
+			x: 3.0d
+			y: 4.5d
+			description: ["Drowned sailors.", "Defeat a Tide Wraith to record it."]
+			dependencies: ["CB2518DEF32BF4C3"]
+			id: "BACD67198EA52E6E"
+			tasks: [
+				{
+					id: "7592C9D05AE98C8C"
+					type: "kill"
+					entity: "crownfall:tide_wraith"
+					value: 3L
+				}
+			]
+			rewards: [
+				{
+					id: "16AF17E0C6865F90"
+					type: "item"
+					item: {id: "lightmanscurrency:coin_iron", Count: 1}
+					count: 8
+				}
+				{
+					id: "3AF62D5ED92AADE2"
+					type: "xp"
+					xp: 100
+				}
+			]
+		}
+		{
+			title: "Hollow Cultist"
+			icon: "crownfall:hollow_cultist_spawn_egg"
+			x: 4.5d
+			y: -4.5d
+			description: ["A name nobody remembers.", "Defeat a Hollow Cultist to record it."]
+			dependencies: ["CB2518DEF32BF4C3"]
+			id: "938463520C2733FE"
+			tasks: [
+				{
+					id: "7440A428EA1DC713"
+					type: "kill"
+					entity: "crownfall:hollow_cultist"
+					value: 3L
+				}
+			]
+			rewards: [
+				{
+					id: "22C60302ADA1D678"
+					type: "item"
+					item: {id: "lightmanscurrency:coin_iron", Count: 1}
+					count: 9
+				}
+				{
+					id: "CC7AEAADB9ECE148"
+					type: "xp"
+					xp: 120
+				}
+			]
+		}
+		{
+			title: "Grave Hound"
+			icon: "crownfall:grave_hound_spawn_egg"
+			x: 4.5d
+			y: -3.0d
+			description: ["Loyal past death.", "Defeat a Grave Hound to record it."]
+			dependencies: ["CB2518DEF32BF4C3"]
+			id: "C51F48560882CB00"
+			tasks: [
+				{
+					id: "1B536FBF984876EC"
+					type: "kill"
+					entity: "crownfall:grave_hound"
+					value: 3L
+				}
+			]
+			rewards: [
+				{
+					id: "A82E9502A4557E85"
+					type: "item"
+					item: {id: "lightmanscurrency:coin_iron", Count: 1}
+					count: 9
+				}
+				{
+					id: "143EF2FBDB212DCF"
+					type: "xp"
+					xp: 120
+				}
+			]
+		}
+		{
+			title: "Crypt Lantern"
+			icon: "crownfall:crypt_lantern_spawn_egg"
+			x: 4.5d
+			y: -1.5d
+			description: ["A light that leads you down.", "Defeat a Crypt Lantern to record it."]
+			dependencies: ["CB2518DEF32BF4C3"]
+			id: "FA730EF00A7C7998"
+			tasks: [
+				{
+					id: "74F2C6B384400C8A"
+					type: "kill"
+					entity: "crownfall:crypt_lantern"
+					value: 3L
+				}
+			]
+			rewards: [
+				{
+					id: "6DA7D2729B9FC481"
+					type: "item"
+					item: {id: "lightmanscurrency:coin_iron", Count: 1}
+					count: 9
+				}
+				{
+					id: "6ADA9271ECECB49A"
+					type: "xp"
+					xp: 120
+				}
+			]
+		}
+		{
+			title: "Hollow Knight"
+			icon: "crownfall:hollow_knight_spawn_egg"
+			x: 4.5d
+			y: 0.0d
+			description: ["A suit of armor, nothing inside.", "Defeat a Hollow Knight to record it."]
+			dependencies: ["CB2518DEF32BF4C3"]
+			id: "4A57C03EF50106EE"
+			tasks: [
+				{
+					id: "AC5D699CDF6A5D0A"
+					type: "kill"
+					entity: "crownfall:hollow_knight"
+					value: 3L
+				}
+			]
+			rewards: [
+				{
+					id: "952207704B15DF78"
+					type: "item"
+					item: {id: "lightmanscurrency:coin_iron", Count: 1}
+					count: 11
+				}
+				{
+					id: "C6786748389B28DC"
+					type: "xp"
+					xp: 160
+				}
+			]
+		}
+		{
+			title: "Hollow Squire"
+			icon: "crownfall:hollow_squire_spawn_egg"
+			x: 4.5d
+			y: 1.5d
+			description: ["Carries a shield for no one.", "Defeat a Hollow Squire to record it."]
+			dependencies: ["CB2518DEF32BF4C3"]
+			id: "9F92E26FF0C85D17"
+			tasks: [
+				{
+					id: "CD70B03876A7D24F"
+					type: "kill"
+					entity: "crownfall:hollow_squire"
+					value: 3L
+				}
+			]
+			rewards: [
+				{
+					id: "C6030C6CFC4244AC"
+					type: "item"
+					item: {id: "lightmanscurrency:coin_iron", Count: 1}
+					count: 11
+				}
+				{
+					id: "E74B0E5F738E240D"
+					type: "xp"
+					xp: 160
+				}
+			]
+		}
+		{
+			title: "Sky Harpy"
+			icon: "crownfall:sky_harpy_spawn_egg"
+			x: 4.5d
+			y: 3.0d
+			description: ["Screech and swoop.", "Defeat a Sky Harpy to record it."]
+			dependencies: ["CB2518DEF32BF4C3"]
+			id: "EA15B498EC5C28B5"
+			tasks: [
+				{
+					id: "719614220A9F69CC"
+					type: "kill"
+					entity: "crownfall:sky_harpy"
+					value: 3L
+				}
+			]
+			rewards: [
+				{
+					id: "596622B9ECB62F51"
+					type: "item"
+					item: {id: "lightmanscurrency:coin_iron", Count: 1}
+					count: 9
+				}
+				{
+					id: "E877D5CB696A4213"
+					type: "xp"
+					xp: 120
+				}
+			]
+		}
+		{
+			title: "Storm Elemental"
+			icon: "crownfall:storm_elemental_spawn_egg"
+			x: 4.5d
+			y: 4.5d
+			description: ["Thunder with a temper.", "Defeat a Storm Elemental to record it."]
+			dependencies: ["CB2518DEF32BF4C3"]
+			id: "5504F74114F104D8"
+			tasks: [
+				{
+					id: "74CD134236F2439A"
+					type: "kill"
+					entity: "crownfall:storm_elemental"
+					value: 3L
+				}
+			]
+			rewards: [
+				{
+					id: "92E0726AE76818CA"
+					type: "item"
+					item: {id: "lightmanscurrency:coin_iron", Count: 1}
+					count: 9
+				}
+				{
+					id: "FE460587C6121C96"
+					type: "xp"
+					xp: 120
+				}
+			]
+		}
+		{
+			title: "Forest Deer"
+			icon: "crownfall:forest_deer_spawn_egg"
+			x: 6.0d
+			y: -4.5d
+			description: ["Quiet, wide-eyed, rare luck.", "Spot one. Observe, do not harm."]
+			dependencies: ["CB2518DEF32BF4C3"]
+			optional: true
+			id: "7B038134107F0B03"
+			tasks: [
+				{
+					id: "D1EB675BAFD2FC40"
+					type: "checkmark"
+				}
+			]
+			rewards: [
+				{
+					id: "A123F40EA7BCF7E3"
+					type: "xp"
+					xp: 40
+				}
+			]
+		}
+		{
+			title: "Glowmoth"
+			icon: "crownfall:glowmoth_spawn_egg"
+			x: 6.0d
+			y: -3.0d
+			description: ["A tiny lamp that follows you.", "Spot one. Observe, do not harm."]
+			dependencies: ["CB2518DEF32BF4C3"]
+			optional: true
+			id: "32FADCE464273E59"
+			tasks: [
+				{
+					id: "71224F7E8EE2D854"
+					type: "checkmark"
+				}
+			]
+			rewards: [
+				{
+					id: "92871D85DE9AF97F"
+					type: "xp"
+					xp: 40
+				}
+			]
+		}
+		{
+			title: "River Otter"
+			icon: "crownfall:river_otter_spawn_egg"
+			x: 6.0d
+			y: -1.5d
+			description: ["A fish thief and a friend.", "Spot one. Observe, do not harm."]
+			dependencies: ["CB2518DEF32BF4C3"]
+			optional: true
+			id: "F696082F58637ADA"
+			tasks: [
+				{
+					id: "AC75BA1BD185F6D2"
+					type: "checkmark"
+				}
+			]
+			rewards: [
+				{
+					id: "76805B72450027E3"
+					type: "xp"
+					xp: 40
+				}
+			]
+		}
+		{
+			title: "Lantern-Fish"
+			icon: "crownfall:lantern_fish_spawn_egg"
+			x: 6.0d
+			y: 0.0d
+			description: ["A lamp in the deep.", "Spot one. Observe, do not harm."]
+			dependencies: ["CB2518DEF32BF4C3"]
+			optional: true
+			id: "577E4D446627FE48"
+			tasks: [
+				{
+					id: "C55DD7796C3A2887"
+					type: "checkmark"
+				}
+			]
+			rewards: [
+				{
+					id: "C25E9C947CFC4DCD"
+					type: "xp"
+					xp: 40
+				}
+			]
+		}
+		{
+			title: "Grey Stag"
+			icon: "crownfall:grey_stag_spawn_egg"
+			x: 6.0d
+			y: 1.5d
+			description: ["The forest's spirit; just look.", "Spot one. Observe, do not harm."]
+			dependencies: ["CB2518DEF32BF4C3"]
+			optional: true
+			id: "D3A5FC5F72066731"
+			tasks: [
+				{
+					id: "571A2B12B924FB26"
+					type: "checkmark"
+				}
+			]
+			rewards: [
+				{
+					id: "985DD731401A76CC"
+					type: "xp"
+					xp: 40
+				}
+			]
+		}
+		{
+			title: "Sky Whale"
+			icon: "crownfall:sky_whale_spawn_egg"
+			x: 6.0d
+			y: 3.0d
+			description: ["Gentle, huge and lonely.", "Spot one. Observe, do not harm."]
+			dependencies: ["CB2518DEF32BF4C3"]
+			optional: true
+			id: "A8B0F369F3801BC5"
+			tasks: [
+				{
+					id: "C7542A68FAD7A3D8"
+					type: "checkmark"
+				}
+			]
+			rewards: [
+				{
+					id: "7FE4D83772938343"
+					type: "xp"
+					xp: 40
+				}
+			]
+		}
+		{
+			title: "Cliff Goat"
+			icon: "crownfall:cliff_goat_spawn_egg"
+			x: 6.0d
+			y: 4.5d
+			description: ["Impossible climbs, little care.", "Spot one. Observe, do not harm."]
+			dependencies: ["CB2518DEF32BF4C3"]
+			optional: true
+			id: "C0C3A3AECA67A3E4"
+			tasks: [
+				{
+					id: "AEBF2C3EB36196B0"
+					type: "checkmark"
+				}
+			]
+			rewards: [
+				{
+					id: "6086221B25485A25"
+					type: "xp"
+					xp: 40
+				}
+			]
+		}
+		{
+			title: "Bestiary Complete"
+			icon: "minecraft:book"
+			x: 7.5d
+			y: 0.0d
+			description: [
+				"Every page filled, every name known."
+				"Record all of Crownfall's creatures."
+			]
+			dependencies: [
+				"C5C0D4C2A9BCE00B"
+				"A61925EA03A3BBD3"
+				"E51B1957157FFAD7"
+				"A2EF1DA9DB9CF4C3"
+				"91AAF6730246786A"
+				"B1A4BA94609E685E"
+				"5A98AD103C121A2D"
+				"D5EE4F524E9B5B66"
+				"DF73B6B99237983E"
+				"834BA2FF883DA585"
+				"C136ED62B791DB56"
+				"7ABE3005A801EF1F"
+				"9AE7205FB4007BCD"
+				"BACD67198EA52E6E"
+				"938463520C2733FE"
+				"C51F48560882CB00"
+				"FA730EF00A7C7998"
+				"4A57C03EF50106EE"
+				"9F92E26FF0C85D17"
+				"EA15B498EC5C28B5"
+				"5504F74114F104D8"
+			]
+			size: 1.5d
+			id: "A948C857CB7049B5"
+			tasks: [
+				{
+					id: "3688E2FA1BE01DB0"
+					type: "kill"
+					entity: "crownfall:goblin"
+					value: 1L
+				}
+				{
+					id: "531664496645398F"
+					type: "kill"
+					entity: "crownfall:bandit"
+					value: 1L
+				}
+				{
+					id: "E8E27FB2CEA87F72"
+					type: "kill"
+					entity: "crownfall:bandit_captain"
+					value: 1L
+				}
+				{
+					id: "5F52A65CF3235284"
+					type: "kill"
+					entity: "crownfall:cursed_templar"
+					value: 1L
+				}
+				{
+					id: "AAA6E1A18A1387E0"
+					type: "kill"
+					entity: "crownfall:bog_troll"
+					value: 1L
+				}
+				{
+					id: "87F96D745E6ED1FA"
+					type: "kill"
+					entity: "crownfall:mire_hag"
+					value: 1L
+				}
+				{
+					id: "919C56AF20A77EFD"
+					type: "kill"
+					entity: "crownfall:thornling"
+					value: 1L
+				}
+				{
+					id: "11BE39EF52A08FF5"
+					type: "kill"
+					entity: "crownfall:wild_elf"
+					value: 1L
+				}
+			]
+			rewards: [
+				{
+					id: "D5A8AA5A66B8C07F"
+					type: "random"
+					table_id: 3229382233231291281L
+				}
+				{
+					id: "C1C83418299C2947"
+					type: "item"
+					item: {id: "lightmanscurrency:coin_gold", Count: 1}
+					count: 2
+				}
+			]
+		}
+	]
+}
