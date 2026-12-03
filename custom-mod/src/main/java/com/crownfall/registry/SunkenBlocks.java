@@ -40,7 +40,8 @@ public final class SunkenBlocks {
     public static final RegistryObject<RotatedPillarBlock> DROWNED_MARBLE_PILLAR = block("drowned_marble_pillar", () -> new RotatedPillarBlock(marble()));
     public static final RegistryObject<Block> DROWNED_MARBLE_TILES = block("drowned_marble_tiles", () -> new Block(marble()));
 
-    // ---- Coral stone (the raw coral_stone texture hasn't arrived: KI-M20) ----
+    // ---- Coral stone ----
+    public static final RegistryObject<Block> CORAL_STONE = block("coral_stone", () -> new Block(coral()));
     public static final RegistryObject<Block> CORAL_STONE_BRICKS = block("coral_stone_bricks", () -> new Block(coral()));
     public static final RegistryObject<StairBlock> CORAL_STONE_BRICK_STAIRS = block("coral_stone_brick_stairs",
             () -> new StairBlock(() -> CORAL_STONE_BRICKS.get().defaultBlockState(), coral()));
@@ -77,13 +78,13 @@ public final class SunkenBlocks {
     public static List<RegistryObject<? extends Block>> dropSelf() {
         return List.of(DROWNED_MARBLE, DROWNED_MARBLE_BRICKS, DROWNED_MARBLE_BRICK_STAIRS, DROWNED_MARBLE_BRICK_WALL,
                 BARNACLED_DROWNED_MARBLE_BRICKS, CHISELED_DROWNED_MARBLE, DROWNED_MARBLE_PILLAR, DROWNED_MARBLE_TILES,
-                CORAL_STONE_BRICKS, CORAL_STONE_BRICK_STAIRS, POLISHED_CORAL_STONE, SEA_ANEMONE);
+                CORAL_STONE, CORAL_STONE_BRICKS, CORAL_STONE_BRICK_STAIRS, POLISHED_CORAL_STONE, SEA_ANEMONE);
     }
 
     /** Every Sunken block a pickaxe mines. */
     public static List<RegistryObject<? extends Block>> pickaxe() {
         return List.of(DROWNED_MARBLE, DROWNED_MARBLE_BRICKS, DROWNED_MARBLE_BRICK_STAIRS, DROWNED_MARBLE_BRICK_SLAB, DROWNED_MARBLE_BRICK_WALL,
                 BARNACLED_DROWNED_MARBLE_BRICKS, CHISELED_DROWNED_MARBLE, DROWNED_MARBLE_PILLAR, DROWNED_MARBLE_TILES,
-                CORAL_STONE_BRICKS, CORAL_STONE_BRICK_STAIRS, CORAL_STONE_BRICK_SLAB, POLISHED_CORAL_STONE);
+                CORAL_STONE, CORAL_STONE_BRICKS, CORAL_STONE_BRICK_STAIRS, CORAL_STONE_BRICK_SLAB, POLISHED_CORAL_STONE);
     }
 }

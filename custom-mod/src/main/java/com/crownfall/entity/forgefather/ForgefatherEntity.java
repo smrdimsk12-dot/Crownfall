@@ -197,6 +197,9 @@ public class ForgefatherEntity extends Monster implements GeoEntity {
 
     /** Which glow texture to draw: phase 1, overheated, or none once he has cooled. */
     @Nullable
+    /** At 7.2 s into the death scene Brannoc opens his eyes (art/handoff-notes/forgefather_notes.md). */
+    public String textureName() { return isDeadOrDying() && deathTime >= LAST_WORDS_TICK ? "forgefather_eyes_open" : "forgefather"; }
+
     public String glowTexture() {
         if (isDeadOrDying()) {
             if (deathTime < OVERHEAT_FADE_TICK) return "forgefather_overheat_glow";

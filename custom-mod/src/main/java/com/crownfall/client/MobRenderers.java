@@ -126,7 +126,7 @@ final class MobRenderers {
 
     private static void registerBatch3(EntityRenderersEvent.RegisterRenderers event) {
         event.registerEntityRenderer(ModEntities.FORGEFATHER.get(), ctx -> new SimpleGeoRenderer<>(ctx,
-                new SimpleGeoModel<com.crownfall.entity.forgefather.ForgefatherEntity>("forgefather", f -> "forgefather", FORGEFATHER_SCENE,
+                new SimpleGeoModel<com.crownfall.entity.forgefather.ForgefatherEntity>("forgefather", com.crownfall.entity.forgefather.ForgefatherEntity::textureName, FORGEFATHER_SCENE,
                         (f, bone) -> f.showsBrannocHand(), "head",
                         f -> f.isEngaged() && f.getAction() == com.crownfall.entity.forgefather.ForgefatherAction.NONE),
                 1.6f, f -> 1.0f, com.crownfall.entity.forgefather.ForgefatherEntity::glowTexture));
@@ -174,7 +174,7 @@ final class MobRenderers {
                         com.crownfall.entity.lanternfish.LanternFishEntity::textureName, null),
                 0.15f, f -> 1.0f, f -> f.textureName() + "_glow"));
         event.registerEntityRenderer(ModEntities.DROWNED_KING.get(), ctx -> new SimpleGeoRenderer<>(ctx,
-                new SimpleGeoModel<com.crownfall.entity.drownedking.DrownedKingEntity>("drowned_king", k -> "drowned_king", DROWNED_KING_SCENE,
+                new SimpleGeoModel<com.crownfall.entity.drownedking.DrownedKingEntity>("drowned_king", com.crownfall.entity.drownedking.DrownedKingEntity::textureName, DROWNED_KING_SCENE,
                         (k, bone) -> "drawing".equals(bone) == k.holdsDrawing(), "head",
                         k -> k.isEngaged() && k.getAction() == com.crownfall.entity.drownedking.DrownedKingAction.NONE),
                 1.4f, k -> 1.0f, k -> "drowned_king_glow"));

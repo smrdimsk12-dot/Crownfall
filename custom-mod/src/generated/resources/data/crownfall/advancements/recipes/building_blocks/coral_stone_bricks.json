@@ -1,12 +1,12 @@
 {
   "parent": "minecraft:recipes/root",
   "criteria": {
-    "has_dead_coral": {
+    "has_coral_stone": {
       "conditions": {
         "items": [
           {
             "items": [
-              "minecraft:dead_brain_coral_block"
+              "crownfall:coral_stone"
             ]
           }
         ]
@@ -22,7 +22,7 @@
   },
   "requirements": [
     [
-      "has_dead_coral",
+      "has_coral_stone",
       "has_the_recipe"
     ]
   ],

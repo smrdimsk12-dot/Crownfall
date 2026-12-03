@@ -71,6 +71,7 @@ public class ModBlockStates extends BlockStateProvider {
         axisBlock(SunkenBlocks.DROWNED_MARBLE_PILLAR.get(), tex("drowned_marble_pillar"), tex("drowned_marble_pillar_top"));
         simpleBlockItem(SunkenBlocks.DROWNED_MARBLE_PILLAR.get(), models().getExistingFile(modLoc("block/drowned_marble_pillar")));
         cube(SunkenBlocks.DROWNED_MARBLE_TILES.get(), "drowned_marble_tiles");
+        cube(SunkenBlocks.CORAL_STONE.get(), "coral_stone");
         cube(SunkenBlocks.CORAL_STONE_BRICKS.get(), "coral_stone_bricks");
         stairsBlock(SunkenBlocks.CORAL_STONE_BRICK_STAIRS.get(), tex("coral_stone_bricks"));
         simpleBlockItem(SunkenBlocks.CORAL_STONE_BRICK_STAIRS.get(), models().getExistingFile(modLoc("block/coral_stone_brick_stairs")));

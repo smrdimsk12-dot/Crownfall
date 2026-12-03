@@ -1,4 +1,4 @@
-// 1.20.1	2026-12-03T04:37:36.209648466	Block States: crownfall
+// 1.20.1	2026-12-03T04:59:49.144805096	Block States: crownfall
 f42691a5824fd763c60db43513e185d142ca43fd assets/crownfall/blockstates/ancientwood_door.json
 d47a9febce772f7d30434fdac1bed003314fa861 assets/crownfall/blockstates/ancientwood_fence.json
 4016c828ba6c01d450bc86ea2e9f8b11802dbbf7 assets/crownfall/blockstates/ancientwood_fence_gate.json
@@ -26,6 +26,7 @@ a0f7260d24db4cd86d01a3f33f743de99bf5331a assets/crownfall/blockstates/bronze_tri
 3a71db51962c4c6ba9985f11328fcbfaf5ae4812 assets/crownfall/blockstates/chiseled_basalt.json
 eb27f926bfa7597becf0603efe922e8bef3e1fce assets/crownfall/blockstates/chiseled_drowned_marble.json
 e985866e492a84950aea7ed531500c0c0c7b7c43 assets/crownfall/blockstates/chiseled_elven_marble.json
+a44929e7b584e3c98a6ecf90f832f01ea5baa408 assets/crownfall/blockstates/coral_stone.json
 7e7f5b0b012f80182774b6e6edce8c5250b62b8a assets/crownfall/blockstates/coral_stone_brick_slab.json
 51aec7629812ea4f81d8fb46a1cff49875fb141c assets/crownfall/blockstates/coral_stone_brick_stairs.json
 d801992673c3a3fb0ffa8a40d724c42d28cc5c80 assets/crownfall/blockstates/coral_stone_bricks.json
@@ -135,6 +136,7 @@ dcfc6c55b2a86ff24c92a343e2c7b296c11a1c85 assets/crownfall/models/block/bronze_do
 1a84214fa6fab90aaa8f1899f15e17bee0be1c1e assets/crownfall/models/block/chiseled_basalt.json
 8a9e16fa329df7be43a0e92201fff7bfd7cf3cdc assets/crownfall/models/block/chiseled_drowned_marble.json
 297618492e607541a28403305d9db6a34d4b28eb assets/crownfall/models/block/chiseled_elven_marble.json
+a3de1ac8ab4453ca0ee9f8f2832181ac90241c07 assets/crownfall/models/block/coral_stone.json
 193ac0b2695506d91edb0e2297806b6342388f2c assets/crownfall/models/block/coral_stone_brick_slab.json
 a07f51c9aa7f7e77bd9b3672ad8eeb5f40f5ad2d assets/crownfall/models/block/coral_stone_brick_slab_top.json
 8acea29d5fe93bb86ca9ba6de34eac9bd3cbcfc4 assets/crownfall/models/block/coral_stone_brick_stairs.json
@@ -240,6 +242,7 @@ eb6555155447dc4f8b6c8331e6da0baa0d59a67e assets/crownfall/models/item/candelabru
 f3be2658443cff551b13217c739b2a63875594d1 assets/crownfall/models/item/chiseled_basalt.json
 4327d8fea40de8b0944b043dd59bab0c6945de48 assets/crownfall/models/item/chiseled_drowned_marble.json
 c692665d84ba63c9cbd1715d5cb8b4037bda8475 assets/crownfall/models/item/chiseled_elven_marble.json
+966b8b6980d13ad3e9c3c27e21183439415ab298 assets/crownfall/models/item/coral_stone.json
 251e64a5b3fb21e50c0e5bafcab3fbc00fc938c1 assets/crownfall/models/item/coral_stone_brick_slab.json
 b77d80810ea3b1af54b3863ff07044da4b1e6df6 assets/crownfall/models/item/coral_stone_brick_stairs.json
 c489094a3e9713e5e96703c66f483d9e4da7a088 assets/crownfall/models/item/coral_stone_bricks.json

@@ -2,7 +2,7 @@
 
 Minecraft 1.20.1, Forge 47.4.29, Java 17, ForgeGradle 6 + Parchment mappings, GeckoLib 4.8.6, Curios 5.14.1 (required), Better Combat 1.9.0 (data files only). Mod ID `crownfall`, package `com.crownfall`. Licence: MIT for code, All Rights Reserved for art (owned by marko's team).
 
-## What is in it (Phase 3, 0.3.0-alpha.8)
+## What is in it (Phase 3, 0.3.0-alpha.9)
 
 | Feature | Where | Status |
 |---|---|---|
@@ -37,7 +37,7 @@ Minecraft 1.20.1, Forge 47.4.29, Java 17, ForgeGradle 6 + Parchment mappings, Ge
 | **The Forgefather** (T4 story boss, second Pentarch; forging phase 1, overheated phase 2, 9 s death scene) | `entity/forgefather/` | Done, needs a human playtest |
 | **Shard of Fire** (T4 gate item) and the **Forgefather's Keepsake** (the unfinished ring) | `item/StoryItem` | Done; the Phase 4 gates key on `crownfall:shard_of_fire` |
 | **Great Forge** | code-built placeholder + `/crownfall arena forgefather` | Placeholder until the builders' NBT arrives |
-| **Sunken Kingdom blocks** (T5): drowned marble (bricks, stairs, slab, wall, barnacled, chiseled, pillar, tiles), coral stone bricks (stairs, slab, polished), sea glass + pane, glowing kelp, sea anemone, barnacle crust | `registry/SunkenBlocks`, `block/sunken/` | Done, designer's textures; no raw coral stone texture |
+| **Sunken Kingdom blocks** (T5): drowned marble (bricks, stairs, slab, wall, barnacled, chiseled, pillar, tiles), coral stone (+ bricks, stairs, slab, polished), sea glass + pane, glowing kelp, sea anemone, barnacle crust | `registry/SunkenBlocks`, `block/sunken/` | Done, designer's textures |
 | **Sunforged** (T5): armor, longsword, spear, mace, sabre, bow, Paladin's Shield; **Tidebreaker** (12 % from the Drowned King), **Lightbringer** (x1.5 to undead, sets them alight), **Whisper** (x1.5 from behind) | `registry/ModItems` | Done, designer's art; ingot and skyglass icons are coder placeholders |
 | **T5 trinkets**: Dawnstone Ring, Paladin's Vow (undead kills heal you and allies), Sunlit Censer (slows undead near you), Skyglass Feather (slow fall while sneaking), Halcyon Signet (swim speed), Admiral's Compass (points to the nearest sunken site), Pearl of Breath, Rope-Knot Belt (half knockback in water) | `item/TrinketEffects`, `item/AdmiralsCompassItem` | Done |
 | **T5 creatures**: **coral knights** (shellguard with a frontal shell, pikeman with a hook pull; salute whoever carries the Shard of Water), **tide wraiths** (fly, water bolt, drag you under, call the others with their lantern), **lantern fish** (3 colours, schools, bucketable) | `entity/coralknight`, `wraith`, `lanternfish` | Done, need a playtest; ocean and beach stand-in spawns |

@@ -259,7 +259,9 @@ public class ModRecipes extends RecipeProvider {
                 .define('B', S.marble).unlockedBy("has_drowned_marble", has(S.marble)).save(out);
         ShapelessRecipeBuilder.shapeless(RecipeCategory.BUILDING_BLOCKS, com.crownfall.registry.SunkenBlocks.BARNACLED_DROWNED_MARBLE_BRICKS.get())
                 .requires(S.bricks).requires(Items.BONE_MEAL).unlockedBy("has_bricks", has(S.bricks)).save(out);
-        ShapedRecipeBuilder.shaped(RecipeCategory.BUILDING_BLOCKS, S.coral, 4).pattern("CC").pattern("CC")
+        Item coralStone = com.crownfall.registry.SunkenBlocks.CORAL_STONE.get().asItem();
+        polished(out, RecipeCategory.BUILDING_BLOCKS, S.coral, coralStone);
+        ShapedRecipeBuilder.shaped(RecipeCategory.BUILDING_BLOCKS, coralStone, 4).pattern("CC").pattern("CC")
                 .define('C', net.minecraft.world.item.crafting.Ingredient.of(Items.DEAD_BRAIN_CORAL_BLOCK, Items.DEAD_BUBBLE_CORAL_BLOCK,
                         Items.DEAD_FIRE_CORAL_BLOCK, Items.DEAD_HORN_CORAL_BLOCK, Items.DEAD_TUBE_CORAL_BLOCK))
                 .unlockedBy("has_dead_coral", has(Items.DEAD_BRAIN_CORAL_BLOCK)).save(out);

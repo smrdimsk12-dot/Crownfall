@@ -182,6 +182,8 @@ public class DrownedKingEntity extends Monster implements GeoEntity {
     public int livingSailors() { return (int) sailors.stream().filter(this::sailorAlive).count(); }
 
     /** Death scene bone toggles (drowned-king.md §7, death): the bottle gives up the drawing at 4.4 s. */
+    /** At 6.6 s into the death scene the designer's smile patch replaces his mouth (art/handoff-notes/drowned_king_notes.md). */
+    public String textureName() { return isDeadOrDying() && deathTime >= LAST_WORDS_TICK ? "drowned_king_smile" : "drowned_king"; }
     public boolean holdsDrawing() { return isDeadOrDying() && deathTime >= DRAWING_TICK; }
 
     /** Starts the fight without the intro (GameTests, or a server admin). */

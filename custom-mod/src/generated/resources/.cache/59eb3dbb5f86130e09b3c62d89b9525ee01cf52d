@@ -1,4 +1,4 @@
-// 1.20.1	2026-12-03T04:47:30.854677341	Loot Tables
+// 1.20.1	2026-12-03T04:59:49.13943906	Loot Tables
 4dc987b4c59bf6c946a335d43ffa464a8e9f494d data/crownfall/loot_tables/blocks/ancientwood_door.json
 d4c07b027001c2713bb39cef966dddf79cba6484 data/crownfall/loot_tables/blocks/ancientwood_fence.json
 c676eed2562f0b32b85789acc042966f6fb5d4ee data/crownfall/loot_tables/blocks/ancientwood_fence_gate.json
@@ -26,6 +26,7 @@ d92e161f4e1b705e18fd8fcd6ab480e904e49674 data/crownfall/loot_tables/blocks/basal
 290d9d5d231b1486740ab909b7757e11b44b1f4a data/crownfall/loot_tables/blocks/chiseled_basalt.json
 07326c9531c4215955a80c6496f833bc74c0e495 data/crownfall/loot_tables/blocks/chiseled_drowned_marble.json
 454377a023c08e564b5017353c89f72598df57ef data/crownfall/loot_tables/blocks/chiseled_elven_marble.json
+25d917978d43896769524ff4b9a8b9c11711e13f data/crownfall/loot_tables/blocks/coral_stone.json
 3061bf5616a5ec5659868d99ca8e0ad85950a34f data/crownfall/loot_tables/blocks/coral_stone_brick_slab.json
 5c6f34007c9f034cdc4b28ae71171577ff5e32a8 data/crownfall/loot_tables/blocks/coral_stone_brick_stairs.json
 1ce7fa2534c6a621fd27a07972900dfb04a005fe data/crownfall/loot_tables/blocks/coral_stone_bricks.json

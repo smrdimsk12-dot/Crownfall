@@ -125,6 +125,7 @@ public class ModLang extends LanguageProvider {
         add(com.crownfall.registry.SunkenBlocks.CHISELED_DROWNED_MARBLE.get(), "Chiseled Drowned Marble");
         add(com.crownfall.registry.SunkenBlocks.DROWNED_MARBLE_PILLAR.get(), "Drowned Marble Pillar");
         add(com.crownfall.registry.SunkenBlocks.DROWNED_MARBLE_TILES.get(), "Drowned Marble Tiles");
+        add(com.crownfall.registry.SunkenBlocks.CORAL_STONE.get(), "Coral Stone");
         add(com.crownfall.registry.SunkenBlocks.CORAL_STONE_BRICKS.get(), "Coral Stone Bricks");
         add(com.crownfall.registry.SunkenBlocks.CORAL_STONE_BRICK_STAIRS.get(), "Coral Stone Brick Stairs");
         add(com.crownfall.registry.SunkenBlocks.CORAL_STONE_BRICK_SLAB.get(), "Coral Stone Brick Slab");
