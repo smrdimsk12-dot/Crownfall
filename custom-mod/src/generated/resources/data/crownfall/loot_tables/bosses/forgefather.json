@@ -1,0 +1,194 @@
+{
+  "type": "minecraft:entity",
+  "pools": [
+    {
+      "bonus_rolls": 0.0,
+      "entries": [
+        {
+          "type": "minecraft:item",
+          "name": "crownfall:shard_of_fire"
+        }
+      ],
+      "rolls": 1.0
+    },
+    {
+      "bonus_rolls": 0.0,
+      "entries": [
+        {
+          "type": "minecraft:item",
+          "name": "crownfall:keepsake_unfinished_ring"
+        }
+      ],
+      "rolls": 1.0
+    },
+    {
+      "bonus_rolls": 0.0,
+      "entries": [
+        {
+          "type": "minecraft:empty",
+          "weight": 55
+        },
+        {
+          "type": "minecraft:item",
+          "name": "crownfall:clan_ring",
+          "weight": 7
+        },
+        {
+          "type": "minecraft:item",
+          "name": "crownfall:forgeheart_signet",
+          "weight": 7
+        },
+        {
+          "type": "minecraft:item",
+          "name": "crownfall:ember_amulet",
+          "weight": 7
+        },
+        {
+          "type": "minecraft:item",
+          "name": "crownfall:smiths_apron_belt",
+          "weight": 7
+        },
+        {
+          "type": "minecraft:item",
+          "name": "crownfall:cogwork_charm",
+          "weight": 7
+        },
+        {
+          "type": "minecraft:item",
+          "name": "crownfall:beard_clasp",
+          "weight": 7
+        }
+      ],
+      "rolls": 1.0
+    },
+    {
+      "bonus_rolls": 0.0,
+      "entries": [
+        {
+          "type": "minecraft:empty",
+          "weight": 60
+        },
+        {
+          "type": "minecraft:item",
+          "name": "crownfall:emberforged_longsword",
+          "weight": 5
+        },
+        {
+          "type": "minecraft:item",
+          "name": "crownfall:emberforged_warhammer",
+          "weight": 5
+        },
+        {
+          "type": "minecraft:item",
+          "name": "crownfall:emberforged_greataxe",
+          "weight": 5
+        },
+        {
+          "type": "minecraft:item",
+          "name": "crownfall:emberforged_mace",
+          "weight": 5
+        },
+        {
+          "type": "minecraft:item",
+          "name": "crownfall:emberforged_helmet",
+          "weight": 3
+        },
+        {
+          "type": "minecraft:item",
+          "name": "crownfall:emberforged_chestplate",
+          "weight": 3
+        },
+        {
+          "type": "minecraft:item",
+          "name": "crownfall:emberforged_leggings",
+          "weight": 3
+        },
+        {
+          "type": "minecraft:item",
+          "name": "crownfall:emberforged_boots",
+          "weight": 3
+        }
+      ],
+      "rolls": 1.0
+    },
+    {
+      "bonus_rolls": 0.0,
+      "entries": [
+        {
+          "type": "minecraft:item",
+          "functions": [
+            {
+              "add": false,
+              "count": {
+                "type": "minecraft:uniform",
+                "max": 4.0,
+                "min": 2.0
+              },
+              "function": "minecraft:set_count"
+            }
+          ],
+          "name": "crownfall:emberforged_ingot"
+        }
+      ],
+      "rolls": 1.0
+    },
+    {
+      "bonus_rolls": 0.0,
+      "entries": [
+        {
+          "type": "minecraft:item",
+          "functions": [
+            {
+              "add": false,
+              "count": {
+                "type": "minecraft:uniform",
+                "max": 4.0,
+                "min": 2.0
+              },
+              "function": "minecraft:set_count"
+            }
+          ],
+          "name": "minecraft:diamond"
+        }
+      ],
+      "rolls": 1.0
+    },
+    {
+      "bonus_rolls": 0.0,
+      "entries": [
+        {
+          "type": "minecraft:item",
+          "functions": [
+            {
+              "add": false,
+              "count": {
+                "type": "minecraft:uniform",
+                "max": 14.0,
+                "min": 8.0
+              },
+              "function": "minecraft:set_count"
+            }
+          ],
+          "name": "minecraft:emerald"
+        }
+      ],
+      "rolls": 1.0
+    },
+    {
+      "bonus_rolls": 0.0,
+      "entries": [
+        {
+          "type": "minecraft:empty",
+          "weight": 88
+        },
+        {
+          "type": "minecraft:item",
+          "name": "crownfall:forgefathers_hammer",
+          "weight": 12
+        }
+      ],
+      "rolls": 1.0
+    }
+  ],
+  "random_sequence": "crownfall:bosses/forgefather"
+}

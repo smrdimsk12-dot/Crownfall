@@ -1,4 +1,4 @@
-// 1.20.1	2026-12-03T03:53:05.908771143	Loot Tables
+// 1.20.1	2026-12-03T03:58:01.778000778	Loot Tables
 4dc987b4c59bf6c946a335d43ffa464a8e9f494d data/crownfall/loot_tables/blocks/ancientwood_door.json
 d4c07b027001c2713bb39cef966dddf79cba6484 data/crownfall/loot_tables/blocks/ancientwood_fence.json
 c676eed2562f0b32b85789acc042966f6fb5d4ee data/crownfall/loot_tables/blocks/ancientwood_fence_gate.json
@@ -61,6 +61,7 @@ c777afc3937c99adfbfca70ea534cd2fb7795287 data/crownfall/loot_tables/blocks/willo
 35cb12576d0199bc95d84bd7e426f8bf463b8d94 data/crownfall/loot_tables/blocks/willow_vines_plant.json
 0941ea24bb2fd336c113535a4a2241dec336ff39 data/crownfall/loot_tables/bosses/bandit_lord.json
 7ffd7aeeb0d2cfe21df28767508413c0729fe89c data/crownfall/loot_tables/bosses/fallen_paladin.json
+4a544496876521900c6ae1d515364500fe836540 data/crownfall/loot_tables/bosses/forgefather.json
 5d7479b9d5042e0f1f04c6b5b38de06bb8191eaa data/crownfall/loot_tables/bosses/thornmother.json
 bc43ff0b7496f454d293d7ad35733326a3b0c17c data/crownfall/loot_tables/entities/bandit.json
 deaf4ce31b78c3549dc31fe3668069867f386fa4 data/crownfall/loot_tables/entities/bandit/archer.json
@@ -77,6 +78,7 @@ df0c7de1ace31cd9aac7d14f86d1764e93b252f0 data/crownfall/loot_tables/entities/dwa
 7344ba6dd50c4a6c16dc82e21c658a89e03f2669 data/crownfall/loot_tables/entities/ember_salamander.json
 92f4a46ff9dd015c1154129877d1a29343cc2b37 data/crownfall/loot_tables/entities/fallen_paladin.json
 8d1dac9e09460f77b4013fa89f376caaf7f7ff0a data/crownfall/loot_tables/entities/forest_deer.json
+0dfe74dc38329f12c3912874738a8fe648802cc3 data/crownfall/loot_tables/entities/forgefather.json
 fdfa34800a9f810c77bc8571c21aefbf53932050 data/crownfall/loot_tables/entities/glowmoth.json
 6bfc4ad801860959866fc0c876e6ef871b1e6a4e data/crownfall/loot_tables/entities/goblin.json
 9f5049f76d0573366358d0a6a63e2bfadd44d8ff data/crownfall/loot_tables/entities/goblin/cutter.json

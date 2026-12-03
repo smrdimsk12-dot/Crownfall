@@ -117,12 +117,18 @@ final class MobRenderers {
                 0.3f, o -> o.isBaby() ? 0.6f : 1.0f, null));
     }
 
+    private static final Set<String> FORGEFATHER_SCENE = Set.of("brannoc_hand", "ring");
     private static final Set<String> WARDEN_PARTS = Set.of("hammer_arm", "shield_arm", "chimney");
     private static final Set<String> BOLTER_PARTS = Set.of("bolt_arm", "hopper", "claw");
     private static final Set<String> SMITH_PARTS = Set.of("apron", "brannoc_hammer", "smith_tongs");
     private static final Set<String> TRADER_PARTS = Set.of("ore_pack", "miner_cap", "pickaxe");
 
     private static void registerBatch3(EntityRenderersEvent.RegisterRenderers event) {
+        event.registerEntityRenderer(ModEntities.FORGEFATHER.get(), ctx -> new SimpleGeoRenderer<>(ctx,
+                new SimpleGeoModel<com.crownfall.entity.forgefather.ForgefatherEntity>("forgefather", f -> "forgefather", FORGEFATHER_SCENE,
+                        (f, bone) -> f.showsBrannocHand(), "head",
+                        f -> f.isEngaged() && f.getAction() == com.crownfall.entity.forgefather.ForgefatherAction.NONE),
+                1.6f, f -> 1.0f, com.crownfall.entity.forgefather.ForgefatherEntity::glowTexture));
         java.util.Set<String> automatonBones = new java.util.HashSet<>(WARDEN_PARTS);
         automatonBones.addAll(BOLTER_PARTS);
         event.registerEntityRenderer(ModEntities.DWARVEN_AUTOMATON.get(), ctx -> new SimpleGeoRenderer<>(ctx,

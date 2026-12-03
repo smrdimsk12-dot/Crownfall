@@ -75,6 +75,7 @@ public final class Crownfall {
         event.put(ModEntities.RIVER_OTTER.get(), com.crownfall.entity.otter.RiverOtterEntity.createAttributes().build());
         event.put(ModEntities.DEEPFORGE_DWARF.get(), com.crownfall.entity.dwarf.DeepforgeDwarfEntity.createAttributes().build());
         event.put(ModEntities.DWARVEN_AUTOMATON.get(), com.crownfall.entity.automaton.DwarvenAutomatonEntity.createAttributes().build());
+        event.put(ModEntities.FORGEFATHER.get(), com.crownfall.entity.forgefather.ForgefatherEntity.createAttributes().build());
         event.put(ModEntities.EMBER_SALAMANDER.get(), com.crownfall.entity.salamander.EmberSalamanderEntity.createAttributes().build());
     }
 

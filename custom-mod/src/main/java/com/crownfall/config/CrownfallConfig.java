@@ -88,6 +88,20 @@ public final class CrownfallConfig {
         public final ForgeConfigSpec.IntValue thornmotherArenaRadius;
         public final ForgeConfigSpec.IntValue thornmotherWipeResetSeconds;
         public final ForgeConfigSpec.IntValue thornmotherLevel;
+        public final ForgeConfigSpec.DoubleValue forgefatherBaseHealth;
+        public final ForgeConfigSpec.DoubleValue forgefatherArmor;
+        public final ForgeConfigSpec.DoubleValue forgefatherSlamDamage;
+        public final ForgeConfigSpec.DoubleValue forgefatherPunchDamage;
+        public final ForgeConfigSpec.DoubleValue forgefatherSweepDamage;
+        public final ForgeConfigSpec.DoubleValue forgefatherQuakeDamage;
+        public final ForgeConfigSpec.DoubleValue forgefatherVentDamage;
+        public final ForgeConfigSpec.DoubleValue forgefatherEmberLineDamage;
+        public final ForgeConfigSpec.DoubleValue forgefatherHeatAuraDamage;
+        public final ForgeConfigSpec.DoubleValue forgefatherBackMultiplier;
+        public final ForgeConfigSpec.DoubleValue forgefatherPartyPerPlayer;
+        public final ForgeConfigSpec.IntValue forgefatherArenaRadius;
+        public final ForgeConfigSpec.IntValue forgefatherWipeResetSeconds;
+        public final ForgeConfigSpec.IntValue forgefatherLevel;
 
         Common(ForgeConfigSpec.Builder b) {
             b.comment("Crownfall mob scaling engine v1 (spec §8.2). Values per preset are in docs/balance/scaling.csv.").push("scaling");
@@ -199,6 +213,30 @@ public final class CrownfallConfig {
                     .defineInRange("wipeResetSeconds", 30, 1, 600);
             thornmotherLevel = b.comment("Level shown for the Thornmother.")
                     .defineInRange("level", 35, 1, 100);
+            b.pop();
+
+            b.comment("The Forgefather, T4 story boss. His fight teaches reading the arena: lava runs where the hammer lands (docs/balance/bosses.csv).").push("forgefather");
+            forgefatherBaseHealth = b.comment("Max health for one player. Party scaling multiplies this.")
+                    .defineInRange("baseHealth", 2000.0, 1, 100000);
+            forgefatherArmor = b.defineInRange("armor", 12.0, 0, 30);
+            forgefatherSlamDamage = b.comment("Hammer slam: the circle where the hammer lands.").defineInRange("hammerSlamDamage", 18.0, 0, 1000);
+            forgefatherPunchDamage = b.comment("Anvil punch: a strip straight in front of him.").defineInRange("anvilPunchDamage", 16.0, 0, 1000);
+            forgefatherSweepDamage = b.comment("Hammer sweep: a wide arc in front of him.").defineInRange("hammerSweepDamage", 14.0, 0, 1000);
+            forgefatherQuakeDamage = b.comment("Forge quake: each of the three slams (phase 2).").defineInRange("forgeQuakeDamage", 12.0, 0, 1000);
+            forgefatherVentDamage = b.comment("Bellows vent: the fire cone from his back (phase 2); also 5 s of fire.").defineInRange("bellowsVentDamage", 14.0, 0, 1000);
+            forgefatherEmberLineDamage = b.comment("Lava lines from the slams: damage every 0.5 s while you stand in one, plus 3 s of fire.")
+                    .defineInRange("lavaLineDamage", 4.0, 0, 1000);
+            forgefatherHeatAuraDamage = b.comment("Overheated (phase 2): damage per second to anyone within 3.5 blocks of him. 0 turns it off.")
+                    .defineInRange("heatAuraDamage", 1.0, 0, 100);
+            forgefatherBackMultiplier = b.comment("Damage multiplier for hits on his open back during the bellows vent.").defineInRange("openBackMultiplier", 1.5, 1, 10);
+            forgefatherPartyPerPlayer = b.comment("Max health multiplier per extra player in the arena: 1 + x * (players - 1).")
+                    .defineInRange("partyHealthPerPlayer", 0.35, 0, 5);
+            forgefatherArenaRadius = b.comment("Arena radius in blocks around his home point (his spawn).")
+                    .defineInRange("arenaRadius", 20, 8, 64);
+            forgefatherWipeResetSeconds = b.comment("Seconds with no living player in the arena before the fight resets to full health.")
+                    .defineInRange("wipeResetSeconds", 30, 1, 600);
+            forgefatherLevel = b.comment("Level shown for the Forgefather.")
+                    .defineInRange("level", 45, 1, 100);
             b.pop();
         }
     }

@@ -92,6 +92,28 @@ public class ModBossLoot implements LootTableSubProvider {
                                 com.crownfall.registry.VerdantBlocks.ANCIENTWOOD_SAPLING.get())
                         .apply(SetItemCountFunction.setCount(UniformGenerator.between(1, 2)))))
                 .withPool(unique(ModItems.THORNMOTHERS_EMBRACE.get())));
+        forgefather(out);
+    }
+
+    /** The Forgefather: the Shard of Fire (T4 gate) and the unfinished ring for everyone who fought, Emberforge valuables, the T4 trinkets and his Hammer. */
+    private static void forgefather(java.util.function.BiConsumer<ResourceLocation, LootTable.Builder> out) {
+        LootPool.Builder t4Trinket = LootPool.lootPool().setRolls(ConstantValue.exactly(1)).add(EmptyLootItem.emptyItem().setWeight(55));
+        ModItems.t4Trinkets().forEach(t -> t4Trinket.add(LootItem.lootTableItem(t.get()).setWeight(7)));
+        LootPool.Builder emberforged = LootPool.lootPool().setRolls(ConstantValue.exactly(1)).add(EmptyLootItem.emptyItem().setWeight(60));
+        ModItems.emberforgedWeapons().forEach(w -> emberforged.add(LootItem.lootTableItem(w.get()).setWeight(5)));
+        ModItems.emberforgedArmor().forEach(a -> emberforged.add(LootItem.lootTableItem(a.get()).setWeight(3)));
+        out.accept(com.crownfall.entity.forgefather.ForgefatherEntity.PERSONAL_LOOT, LootTable.lootTable()
+                .withPool(LootPool.lootPool().setRolls(ConstantValue.exactly(1)).add(LootItem.lootTableItem(ModItems.SHARD_OF_FIRE.get())))
+                .withPool(LootPool.lootPool().setRolls(ConstantValue.exactly(1)).add(LootItem.lootTableItem(ModItems.KEEPSAKE_UNFINISHED_RING.get())))
+                .withPool(t4Trinket)
+                .withPool(emberforged)
+                .withPool(LootPool.lootPool().setRolls(ConstantValue.exactly(1)).add(LootItem.lootTableItem(ModItems.EMBERFORGED_INGOT.get())
+                        .apply(SetItemCountFunction.setCount(UniformGenerator.between(2, 4)))))
+                .withPool(LootPool.lootPool().setRolls(ConstantValue.exactly(1)).add(LootItem.lootTableItem(Items.DIAMOND)
+                        .apply(SetItemCountFunction.setCount(UniformGenerator.between(2, 4)))))
+                .withPool(LootPool.lootPool().setRolls(ConstantValue.exactly(1)).add(LootItem.lootTableItem(Items.EMERALD)
+                        .apply(SetItemCountFunction.setCount(UniformGenerator.between(8, 14)))))
+                .withPool(unique(ModItems.FORGEFATHERS_HAMMER.get())));
     }
 
     /** A named unique: 12 % per player per kill. */

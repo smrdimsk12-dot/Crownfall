@@ -1,4 +1,4 @@
-// 1.20.1	2026-12-03T03:53:05.905128944	Item Models: crownfall
+// 1.20.1	2026-12-03T03:58:01.771218215	Item Models: crownfall
 63ec6c618a3a23eab4cab9c52d7d3250de9b516e assets/crownfall/models/item/bandit_captain_spawn_egg.json
 63ec6c618a3a23eab4cab9c52d7d3250de9b516e assets/crownfall/models/item/bandit_lord_spawn_egg.json
 31b56d89e7ca329c3498a640f0630be5225da706 assets/crownfall/models/item/bandit_lords_cleaver.json
@@ -33,6 +33,7 @@ fa1b447b653b7396996311d09203b02c82640c26 assets/crownfall/models/item/emberforge
 eb799b8534f6632719568f65fdf1a6d42d18d744 assets/crownfall/models/item/emberforged_warhammer.json
 63ec6c618a3a23eab4cab9c52d7d3250de9b516e assets/crownfall/models/item/fallen_paladin_spawn_egg.json
 63ec6c618a3a23eab4cab9c52d7d3250de9b516e assets/crownfall/models/item/forest_deer_spawn_egg.json
+63ec6c618a3a23eab4cab9c52d7d3250de9b516e assets/crownfall/models/item/forgefather_spawn_egg.json
 3abf8314789e890394519d1ca18552023e940a78 assets/crownfall/models/item/forgefathers_hammer.json
 5bfa2489a429dc23f6846a30fe057949bfd25117 assets/crownfall/models/item/forgeheart_signet.json
 c29855ae5684d92051f20ce59877b604b3ab773b assets/crownfall/models/item/glowcap_lantern_charm.json

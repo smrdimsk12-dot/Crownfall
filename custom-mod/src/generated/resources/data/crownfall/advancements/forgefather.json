@@ -1,0 +1,40 @@
+{
+  "parent": "crownfall:root",
+  "criteria": {
+    "killed_forgefather": {
+      "conditions": {
+        "entity": [
+          {
+            "condition": "minecraft:entity_properties",
+            "entity": "this",
+            "predicate": {
+              "type": "crownfall:forgefather"
+            }
+          }
+        ]
+      },
+      "trigger": "minecraft:player_killed_entity"
+    }
+  },
+  "display": {
+    "announce_to_chat": true,
+    "description": {
+      "translate": "advancements.crownfall.forgefather.description"
+    },
+    "frame": "challenge",
+    "hidden": false,
+    "icon": {
+      "item": "crownfall:shard_of_fire"
+    },
+    "show_toast": true,
+    "title": {
+      "translate": "advancements.crownfall.forgefather.title"
+    }
+  },
+  "requirements": [
+    [
+      "killed_forgefather"
+    ]
+  ],
+  "sends_telemetry_event": true
+}

@@ -2,7 +2,7 @@
 
 Minecraft 1.20.1, Forge 47.4.29, Java 17, ForgeGradle 6 + Parchment mappings, GeckoLib 4.8.6, Curios 5.14.1 (required), Better Combat 1.9.0 (data files only). Mod ID `crownfall`, package `com.crownfall`. Licence: MIT for code, All Rights Reserved for art (owned by marko's team).
 
-## What is in it (Phase 3, 0.3.0-alpha.6)
+## What is in it (Phase 3, 0.3.0-alpha.7)
 
 | Feature | Where | Status |
 |---|---|---|
@@ -30,7 +30,14 @@ Minecraft 1.20.1, Forge 47.4.29, Java 17, ForgeGradle 6 + Parchment mappings, Ge
 | **The Thornmother** (T3 story boss, first Pentarch; rooted phase 1, uprooted phase 2, 8 s death scene) | `entity/thornmother/` | Done, needs a human playtest |
 | **Shard of Wood** (T3 gate item) and the **Thornmother's Keepsake** (carved wooden bird) | `item/StoryItem` | Done; the Phase 4 gates key on `crownfall:shard_of_wood` |
 | **Heartwood Glade** | code-built placeholder + `/crownfall arena thornmother` | Placeholder until the builders' NBT arrives |
-| GameTests (48) | `gametest/CrownfallGameTests`, `gametest/MobGameTests`, `gametest/VerdantGameTests` | All pass |
+| **Emberforge blocks** (T4): basalt bricks (stairs, slab, wall, cracked), basalt tiles, chiseled basalt, basalt pillar, polished basalt floor, bronze block (+ tarnished), bronze grille, bronze trim, bronze door, ember ore (diamond pick), forge slag | `registry/EmberforgeBlocks` | Done, designer's textures; ember ore and ingot icons are coder placeholders |
+| **Emberforged** (T4): armor, longsword, warhammer, greataxe, mace, crossbow, shield; **Forgefather's Hammer** (12 % from him; sets targets on fire) | `registry/ModItems` | Done, designer's art |
+| **T4 trinkets**: Clan Ring, Forgeheart Signet (fire resistance after fire damage), Ember Amulet, Smith's Apron-Belt (spares wear), Cogwork Charm (mining speed), Beard Clasp (luck, double ore) | `item/TrinketEffects` | Done |
+| **T4 creatures**: **deepforge dwarves** (smith and trader: trade, hide from monsters), **dwarven automatons** (warden with a frontal shield, bolter that keeps away; dormant until you come near), **ember salamanders** (swim in lava, bite and spit fire) | `entity/dwarf`, `automaton`, `salamander` | Done, need a playtest; Nether stand-in spawns, no dwarf camps |
+| **The Forgefather** (T4 story boss, second Pentarch; forging phase 1, overheated phase 2, 9 s death scene) | `entity/forgefather/` | Done, needs a human playtest |
+| **Shard of Fire** (T4 gate item) and the **Forgefather's Keepsake** (the unfinished ring) | `item/StoryItem` | Done; the Phase 4 gates key on `crownfall:shard_of_fire` |
+| **Great Forge** | code-built placeholder + `/crownfall arena forgefather` | Placeholder until the builders' NBT arrives |
+| GameTests (58) | `gametest/CrownfallGameTests`, `MobGameTests`, `VerdantGameTests`, `EmberforgeGameTests` | All pass |
 
 ## How the Thornmother works (for testers and balancers)
 
@@ -42,6 +49,17 @@ Minecraft 1.20.1, Forge 47.4.29, Java 17, ForgeGradle 6 + Parchment mappings, Ge
 - **Fire** does 1.5x (dry old wood). Thornlings can't hurt her, and her attacks pass over them.
 - **Same arena rules as the Paladin:** no damage from outside the arena or from 24+ blocks; party scaling 1400 × (1 + 0.35 × (players − 1)); 30 s wipe reset (thornlings removed); she can't be leashed, ridden, pushed or knocked back.
 - **Death** (8 s): her crown blossoms at 3.0 s, she takes the carved bird from her heart at 4.4 s and holds it out; her last line at 5.2 s; then she fades into leaves and **every player who fought gets the Shard of Wood and her Keepsake**, plus their own roll (`loot_tables/bosses/thornmother.json`). Advancement `crownfall:thornmother`.
+
+## How the Forgefather works (for testers and balancers)
+
+- **Arena:** his home point is where he spawned; radius 20 (config). `/crownfall arena forgefather` lays a basalt floor 14 blocks north of you with bronze channel lines, rings it with basalt pillars (gap to the south) and stands him at its heart.
+- **Intro** (2 s): he roars when the first player enters; title card, then a hint: "Where the hammer falls, the forge floods. Keep to cool stone."
+- **Phase 1 (100–50 %), forging, walks slowly:** hammer slam (orange circle 3.6 blocks ahead, lands at 1.2 s, 18; then **three lava lines** run 9 blocks out from it and burn for 3 s: 4 every 0.5 s and 3 s of fire), anvil punch (strip straight ahead, hit 0.9 s, 16 and a big knockback), hammer sweep (6-block arc, hit 1.1 s, 14; preferred when two players are close).
+- **Phase transition** at 50 % (4 s, invulnerable): he overheats; at 2.0 s the plates burst open, a wave of heat throws everyone within 6 back and sets them on fire, and the overheat glow comes on.
+- **Phase 2, overheated, walks faster:** slams send **five** longer lava lines that last 4 s; standing within 3.5 blocks of him burns (1 per second); adds the **forge quake** (three slams at 1.4, 1.9 and 2.4 s, each a step further forward, 12 each, each leaving a lava line) and the **bellows vent** (he turns his back, the cone toward you is marked, fire blast at 1.2 s, 14 and 5 s of fire; then **his back is open for 1.4–2.3 s: hits from that side do 1.5x**).
+- **Fire and lava don't hurt him.** Fire resistance (or the Forgeheart Signet) makes the lava lines and his aura harmless, which is the point of that trinket.
+- **Same arena rules as the Thornmother:** no damage from outside the arena or from 24+ blocks; party scaling 2000 × (1 + 0.35 × (players − 1)); 30 s wipe reset; he can't be leashed, ridden, pushed or knocked back.
+- **Death** (9 s): he cools and sinks to one knee, the glow fades over 4 s, the chest grille opens at 5.2 s, Brannoc's hand reaches out with the ring at 6.0 s, his last line at 7.2 s; then **every player who fought gets the Shard of Fire and his Keepsake**, plus their own roll (`loot_tables/bosses/forgefather.json`). Advancement `crownfall:forgefather`.
 
 ## Build, test, data
 

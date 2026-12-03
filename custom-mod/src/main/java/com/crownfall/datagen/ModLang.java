@@ -280,6 +280,13 @@ public class ModLang extends LanguageProvider {
         add(com.crownfall.registry.ModEntities.DWARVEN_AUTOMATON.get(), "Dwarven Automaton");
         add(ModItems.EMBER_SALAMANDER_SPAWN_EGG.get(), "Ember Salamander Spawn Egg");
         add(com.crownfall.registry.ModEntities.EMBER_SALAMANDER.get(), "Ember Salamander");
+        add(ModItems.FORGEFATHER_SPAWN_EGG.get(), "Forgefather Spawn Egg");
+        add(com.crownfall.registry.ModEntities.FORGEFATHER.get(), "The Forgefather");
+        add("boss.crownfall.forgefather.subtitle", "Brannoc Deepforge, Pentarch of Fire");
+        add("boss.crownfall.forgefather.hint", "Where the hammer falls, the forge floods. Keep to cool stone.");
+        add("boss.crownfall.forgefather.last_words", "\"I made it too well. That was always my problem.\"");
+        add("advancements.crownfall.forgefather.title", "Made Too Well");
+        add("advancements.crownfall.forgefather.description", "Free the Forgefather in the Great Forge and recover the Shard of Fire");
         add("subtitles.crownfall.entity.goblin.drum", "Goblin drums");
         add("subtitles.crownfall.entity.goblin.giggle", "Goblin giggles");
         add("subtitles.crownfall.entity.goblin.screech", "Goblin screeches");

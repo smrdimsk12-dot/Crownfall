@@ -274,8 +274,11 @@ public final class ModItems {
     public static final RegistryObject<ForgeSpawnEggItem> EMBER_SALAMANDER_SPAWN_EGG = ITEMS.register("ember_salamander_spawn_egg",
             () -> new ForgeSpawnEggItem(ModEntities.EMBER_SALAMANDER, 0x2A1E1A, 0xFF6A1A, new Item.Properties()));
 
+    public static final RegistryObject<ForgeSpawnEggItem> FORGEFATHER_SPAWN_EGG = ITEMS.register("forgefather_spawn_egg",
+            () -> new ForgeSpawnEggItem(ModEntities.FORGEFATHER, 0x96642E, 0xFF7A1A, new Item.Properties()));
+
     public static List<RegistryObject<ForgeSpawnEggItem>> t4SpawnEggs() {
-        return List.of(DEEPFORGE_DWARF_SPAWN_EGG, DWARVEN_AUTOMATON_SPAWN_EGG, EMBER_SALAMANDER_SPAWN_EGG);
+        return List.of(DEEPFORGE_DWARF_SPAWN_EGG, DWARVEN_AUTOMATON_SPAWN_EGG, EMBER_SALAMANDER_SPAWN_EGG, FORGEFATHER_SPAWN_EGG);
     }
 
     public static List<RegistryObject<ForgeSpawnEggItem>> t3SpawnEggs() {

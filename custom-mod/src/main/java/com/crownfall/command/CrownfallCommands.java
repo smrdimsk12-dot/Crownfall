@@ -26,6 +26,8 @@ import java.util.Optional;
  *       Bandit Lord at the north end (docs/art/specs/bandit-fort.md).</li>
  *   <li>/crownfall arena thornmother — builds a placeholder Heartwood Glade north of you and spawns
  *       the Thornmother at its heart (no structure yet).</li>
+ *   <li>/crownfall arena forgefather — builds a placeholder Great Forge north of you and spawns the
+ *       Forgefather at its heart (no structure yet).</li>
  *   <li>/crownfall arena fallen_paladin — builds the placeholder cathedral crossing around you and
  *       spawns the Fallen Paladin before the altar (docs/art/specs/ruined-cathedral.md).</li>
  * </ul>
@@ -79,6 +81,15 @@ public final class CrownfallCommands {
                         return 0;
                     }
                     src.sendSuccess(() -> Component.literal("Placeholder Heartwood Glade built. The Thornmother sleeps at its heart, to the north."), true);
+                    return 1;
+                })).then(Commands.literal("forgefather").executes(ctx -> {
+                    CommandSourceStack src = ctx.getSource();
+                    BlockPos center = BlockPos.containing(src.getPosition()).offset(0, 0, -GLADE_PLAYER_DISTANCE);
+                    if (buildGreatForge(src.getLevel(), center) == null) {
+                        src.sendFailure(Component.literal("Could not spawn the Forgefather."));
+                        return 0;
+                    }
+                    src.sendSuccess(() -> Component.literal("Placeholder Great Forge built. The Forgefather stands at its heart, to the north."), true);
                     return 1;
                 }))));
     }
@@ -162,5 +173,42 @@ public final class CrownfallCommands {
         mother.finalizeSpawn(level, level.getCurrentDifficultyAt(center), MobSpawnType.COMMAND, null, null);
         level.addFreshEntity(mother);
         return mother;
+    }
+
+    /**
+     * A code-built stand-in for the Great Forge (no structure yet): a basalt floor of radius 20 with
+     * bronze-trimmed channel lines, ringed by basalt pillars, with the Forgefather at its heart. The lava
+     * lines from his slams are drawn by the boss itself, so the floor holds no real lava. Public for GameTests.
+     */
+    public static com.crownfall.entity.forgefather.ForgefatherEntity buildGreatForge(ServerLevel level, BlockPos center) {
+        net.minecraft.world.level.block.state.BlockState floor = com.crownfall.registry.EmberforgeBlocks.POLISHED_BASALT_FLOOR.get().defaultBlockState();
+        net.minecraft.world.level.block.state.BlockState channel = com.crownfall.registry.EmberforgeBlocks.BRONZE_TRIM.get().defaultBlockState();
+        net.minecraft.world.level.block.state.BlockState pillar = com.crownfall.registry.EmberforgeBlocks.BASALT_PILLAR.get().defaultBlockState();
+        net.minecraft.world.level.block.state.BlockState air = net.minecraft.world.level.block.Blocks.AIR.defaultBlockState();
+        int r = GLADE_RADIUS + 2;
+        for (int dx = -r; dx <= r; dx++) {
+            for (int dz = -r; dz <= r; dz++) {
+                double d = Math.sqrt(dx * dx + dz * dz);
+                if (d > r + 0.5) continue;
+                boolean line = d > 3 && (dx == 0 || dz == 0 || Math.abs(dx) == Math.abs(dz));
+                level.setBlock(center.offset(dx, -1, dz), line ? channel : floor, 2);
+                level.setBlock(center.offset(dx, -2, dz), net.minecraft.world.level.block.Blocks.BASALT.defaultBlockState(), 2);
+                for (int y = 0; y < 14; y++) level.setBlock(center.offset(dx, y, dz), air, 2);
+            }
+        }
+        for (int i = 0; i < 16; i++) {
+            if (i == 7 || i == 8 || i == 9) continue; // a gap to the south, where the player walks in
+            double ang = i * Math.PI * 2 / 16;
+            BlockPos base = center.offset((int) Math.round(Math.sin(ang) * (GLADE_RADIUS + 1)), 0, (int) Math.round(-Math.cos(ang) * (GLADE_RADIUS + 1)));
+            for (int y = 0; y < 10; y++) level.setBlock(base.above(y), pillar, 2);
+        }
+        com.crownfall.entity.forgefather.ForgefatherEntity boss = ModEntities.FORGEFATHER.get().create(level);
+        if (boss == null) return null;
+        Vec3 at = Vec3.atBottomCenterOf(center);
+        boss.moveTo(at.x, at.y, at.z, 0, 0); // yaw 0 = facing south, toward the way in
+        boss.setHome(center);
+        boss.finalizeSpawn(level, level.getCurrentDifficultyAt(center), MobSpawnType.COMMAND, null, null);
+        level.addFreshEntity(boss);
+        return boss;
     }
 }

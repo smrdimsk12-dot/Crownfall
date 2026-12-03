@@ -93,6 +93,11 @@ public final class ModEntities {
             () -> EntityType.Builder.of(com.crownfall.entity.salamander.EmberSalamanderEntity::new, MobCategory.MONSTER)
                     .sized(1.2f, 0.8f).fireImmune().clientTrackingRange(10).build("crownfall:ember_salamander"));
 
+    /** T4 story boss: 3.0 x 4.8 blocks (forgefather.md §1). */
+    public static final RegistryObject<EntityType<com.crownfall.entity.forgefather.ForgefatherEntity>> FORGEFATHER = ENTITIES.register("forgefather",
+            () -> EntityType.Builder.of(com.crownfall.entity.forgefather.ForgefatherEntity::new, MobCategory.MONSTER)
+                    .sized(3.0f, 4.8f).fireImmune().clientTrackingRange(12).build("crownfall:forgefather"));
+
     private static <T extends net.minecraft.world.entity.Entity> RegistryObject<EntityType<T>> mob(String id, EntityType.EntityFactory<T> factory,
                                                                                                MobCategory category, float w, float h) {
         return ENTITIES.register(id, () -> EntityType.Builder.of(factory, category).sized(w, h).clientTrackingRange(10).build("crownfall:" + id));
