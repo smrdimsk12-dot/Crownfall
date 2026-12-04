@@ -357,6 +357,10 @@ file = "defaultconfigs/champions-server.toml"
 hash = "5d064d34c7b1261af91665a0d6904fb87fbfc57efb6c1c46186b1cc7801cc513"
 
 [[files]]
+file = "defaultconfigs/gravestone-server.toml"
+hash = "b3c1ae6d33762165d3e7e5826cca48652ad9230777f9fc86524d178619cdc74a"
+
+[[files]]
 file = "kubejs/assets/kubejs/lang/en_us.json"
 hash = "395d3095683eb3294ccfde4fd1e1c269fdb2898315fd54d7804afc082e5258bf"
 
@@ -850,11 +854,6 @@ hash = "aee69b2371df6a915ddf731db3a84065f05c754b66a18416f55522067103244d"
 metafile = true
 
 [[files]]
-file = "mods/corpse.pw.toml"
-hash = "d62480bc696affd0a714d4cd74b5dc64a072b9d67d505b52df87ebcdf9650a79"
-metafile = true
-
-[[files]]
 file = "mods/crash-assistant.pw.toml"
 hash = "90b733ddb2f0818d07884400d2e342cbbbb5f111c53e9ab99dd6c02bfdb64595"
 metafile = true
@@ -1196,6 +1195,11 @@ metafile = true
 [[files]]
 file = "mods/goblin-traders.pw.toml"
 hash = "603b8fe672b8f62539763ee788341ede0c6441abe0cc3cf5f1b58c1094714b27"
+metafile = true
+
+[[files]]
+file = "mods/gravestone-mod.pw.toml"
+hash = "b55f3276124e13e8b3899d4d0400e990dea41d228644be34b341e62fe8abed6e"
 metafile = true
 
 [[files]]
