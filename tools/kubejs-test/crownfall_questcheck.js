@@ -57,7 +57,8 @@ ServerEvents.commandRegistry(event => {
     let reg = level.registryAccess().registryOrThrow($QCRegs.STRUCTURE)
     let gen = level.getChunkSource().getGenerator()
     let near = [], total = 0
-    reg.holders().forEach(h => {
+    let keys = reg.registryKeySet().toArray()
+    for (let i = 0; i < keys.length; i++) { let h = reg.getHolderOrThrow(keys[i]);
       total++
       try {
         let found = gen.findNearestMapStructure(level, $QCHolderSet.direct([h]), spawn, 4, false)
@@ -67,7 +68,7 @@ ServerEvents.commandRegistry(event => {
           if (d <= 1500) near.push(h.key().location() + '@' + d)
         }
       } catch (e) {}
-    })
+    }
     console.info('QCHECK structures within 1500 of spawn ' + spawn.toShortString() + ': ' + near.length + ' of ' + total + ' types: ' + near.join(', '))
     return 1 }))
 })
