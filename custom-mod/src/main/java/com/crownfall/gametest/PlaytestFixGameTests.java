@@ -1,0 +1,89 @@
+package com.crownfall.gametest;
+
+import com.crownfall.Crownfall;
+import com.crownfall.entity.common.BossHealth;
+import com.crownfall.entity.npc.SerAldricEntity;
+import com.crownfall.entity.paladin.FallenPaladinEntity;
+import com.crownfall.registry.ModEntities;
+import com.crownfall.world.ThreatAggro;
+import net.minecraft.core.BlockPos;
+import net.minecraft.gametest.framework.GameTest;
+import net.minecraft.gametest.framework.GameTestHelper;
+import net.minecraft.resources.ResourceLocation;
+import com.mojang.authlib.GameProfile;
+import net.minecraft.world.entity.player.Player;
+import net.minecraft.world.entity.EntityType;
+import net.minecraft.world.entity.ai.attributes.AttributeModifier;
+import net.minecraft.world.entity.ai.attributes.Attributes;
+import net.minecraft.world.entity.monster.Zombie;
+import net.minecraft.world.level.storage.loot.LootTable;
+import net.minecraftforge.gametest.GameTestHolder;
+import net.minecraftforge.gametest.PrefixGameTestTemplate;
+
+import java.io.InputStream;
+import java.nio.charset.StandardCharsets;
+import java.util.UUID;
+
+/** GameTests for the 0.5.0-alpha.2 playtest fixes: boss health, threat aggro, Aldric's next step, maps. */
+@GameTestHolder(Crownfall.MOD_ID)
+@PrefixGameTestTemplate(false)
+public final class PlaytestFixGameTests {
+    private static final String PLATFORM = "gametest_platform";
+
+    private PlaytestFixGameTests() {}
+
+    @GameTest(template = PLATFORM)
+    public static void bossStartsFightAtFullHealthDespiteOutsideModifiers(GameTestHelper h) {
+        FallenPaladinEntity boss = h.spawn(ModEntities.FALLEN_PALADIN.get(), new BlockPos(2, 1, 2));
+        double base = boss.getAttribute(Attributes.MAX_HEALTH).getBaseValue();
+        // What Auto Leveling did in the playtest: a big max-health bonus added after spawn, no heal.
+        boss.getAttribute(Attributes.MAX_HEALTH).addPermanentModifier(new AttributeModifier(UUID.randomUUID(), "test level bonus", 1.1, AttributeModifier.Operation.MULTIPLY_BASE));
+        boss.setHealth(boss.getMaxHealth() * 0.15f); // what the playtest saw
+        BossHealth.freshStart(boss);
+        h.assertTrue(Math.abs(boss.getMaxHealth() - base) < 0.01, "outside max-health modifiers are removed");
+        h.assertTrue(boss.getHealth() == boss.getMaxHealth(), "the boss starts the fight at full health");
+        h.succeed();
+    }
+
+    private static Player survivalPlayer(GameTestHelper h) {
+        return new Player(h.getLevel(), h.absolutePos(new BlockPos(1, 1, 1)), 0, new GameProfile(UUID.randomUUID(), "threat-test")) {
+            @Override public boolean isSpectator() { return false; }
+            @Override public boolean isCreative() { return false; }
+        };
+    }
+
+    @GameTest(template = PLATFORM)
+    public static void mobsTurnToThePlayerWithMoreThreat(GameTestHelper h) {
+        Zombie zombie = h.spawn(EntityType.ZOMBIE, new BlockPos(2, 1, 2));
+        Player tank = survivalPlayer(h);
+        Player striker = survivalPlayer(h);
+        tank.moveTo(h.absoluteVec(new net.minecraft.world.phys.Vec3(1, 1, 1)));
+        striker.moveTo(h.absoluteVec(new net.minecraft.world.phys.Vec3(3, 1, 3)));
+        zombie.setTarget(tank);
+        ThreatAggro.addThreat(zombie, tank, 4);
+        ThreatAggro.addThreat(zombie, striker, 4.5);
+        h.assertTrue(zombie.getTarget() == tank, "a small lead doesn't steal aggro");
+        ThreatAggro.addThreat(zombie, striker, 6);
+        h.assertTrue(zombie.getTarget() == striker, "a clear threat lead turns the mob");
+        ThreatAggro.addThreat(zombie, tank, 30);
+        h.assertTrue(zombie.getTarget() == striker, "no switching back within the cooldown");
+        h.succeed();
+    }
+
+    @GameTest(template = PLATFORM)
+    public static void aldricHasANextStepForEveryGateAndMapsExist(GameTestHelper h) throws Exception {
+        String lang;
+        try (InputStream in = PlaytestFixGameTests.class.getResourceAsStream("/assets/crownfall/lang/en_us.json")) {
+            lang = new String(in.readAllBytes(), StandardCharsets.UTF_8);
+        }
+        h.assertTrue(lang.contains("\"dialogue.crownfall.ser_aldric.next\""), "next-step frame line");
+        for (int i = 0; i <= SerAldricEntity.NEXT_STEPS; i++) {
+            h.assertTrue(lang.contains("\"dialogue.crownfall.ser_aldric.next." + i + "\""), "missing next-step line " + i);
+        }
+        for (String s : new String[]{"bandit_fort", "goblin_warrens", "ruined_cathedral", "knight_keep", "mire_witch_hut", "witch_lair"}) {
+            LootTable t = h.getLevel().getServer().getLootData().getLootTable(ResourceLocation.fromNamespaceAndPath(Crownfall.MOD_ID, "maps/" + s));
+            h.assertTrue(t != LootTable.EMPTY, "map loot table maps/" + s);
+        }
+        h.succeed();
+    }
+}

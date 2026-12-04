@@ -65,7 +65,14 @@ public class SerAldricEntity extends NpcEntity {
     protected void onTalk(ServerPlayer player, int line) {
         Advancement met = player.server.getAdvancements().getAdvancement(MET);
         if (met != null) player.getAdvancements().award(met, "met");
+        // After his line, Aldric always says where to go next (playtest 2026-12-04: players felt lost).
+        int gate = Math.max(0, Math.min(NEXT_STEPS, com.crownfall.world.KingdomSiege.gateStage(player)));
+        player.sendSystemMessage(Component.translatable("dialogue.crownfall.ser_aldric.next",
+                Component.translatable("dialogue.crownfall.ser_aldric.next." + gate)));
     }
+
+    /** Next-step lines dialogue.crownfall.ser_aldric.next.0..8, by the highest gate the player has passed. */
+    public static final int NEXT_STEPS = 8;
 
     @Override protected SoundEvent getAmbientSound() { return null; }
     @Override protected SoundEvent getHurtSound(net.minecraft.world.damagesource.DamageSource source) { return SoundEvents.VILLAGER_HURT; }

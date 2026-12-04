@@ -552,6 +552,16 @@ public class ModLang extends LanguageProvider {
         // NPCs, the pilgrim merchant and the cliff goat. Every dialogue line is a DRAFT (docs/decisions.md) except where the spec gives one.
         add("dialogue.crownfall.speaker", "<%1$s> %2$s");
         add("dialogue.crownfall.ser_aldric.follow", "Lead on. I'll keep up.");
+        add("dialogue.crownfall.ser_aldric.next", "§6Next step:§r %s");
+        add("dialogue.crownfall.ser_aldric.next.0", "Find the §eBandit Fort§r in the plains and forests, a few hundred blocks out. Wear iron, carry a shield and food. Check your quest book for a map.");
+        add("dialogue.crownfall.ser_aldric.next.1", "The §eFallen Paladin§r haunts the §eRuined Cathedral§r in the hills, meadows and taiga. Bring Squire's Steel and a shield, and block his swings. Your quest book has a map.");
+        add("dialogue.crownfall.ser_aldric.next.2", "Your Knight's Seal opens the §eTwilight Forest§r and the §eVerdant Reach§r. The §eThornmother§r waits in the Heartwood Glade. Kill her thornlings first.");
+        add("dialogue.crownfall.ser_aldric.next.3", "The §eNether§r and the §eEmberforge Highlands§r are open. The §eForgefather§r guards the Great Forge.");
+        add("dialogue.crownfall.ser_aldric.next.4", "The Aether, Everbright and the §eSunken Kingdom§r are open. The §eDrowned King§r sits on his throne under the waves.");
+        add("dialogue.crownfall.ser_aldric.next.5", "Two roads: the §eHollow King§r in the Hollow Necropolis, and the §eStorm Paladin§r in the Shattered Sky. Beat one to open the End.");
+        add("dialogue.crownfall.ser_aldric.next.6", "The §eEnd§r is open. Slay the Ender Dragon, then find the §eVoid Sovereign§r at the Herald's Landing.");
+        add("dialogue.crownfall.ser_aldric.next.7", "The §eThrone Realm§r. The §eHollow Emperor§r is waiting. Finish it, for all of us.");
+        add("dialogue.crownfall.ser_aldric.next.8", "You've walked the whole road. Rest a while. Then go and build something worth keeping.");
         add("dialogue.crownfall.ser_aldric.wait", "I'll wait here. Shout if you need me.");
         add("dialogue.crownfall.ser_aldric.1", "Easy, lad. You hold that rusty blade like a fishing rod. Here. Thumb along the grip, like so.");
         add("dialogue.crownfall.ser_aldric.2", "Earn your spurs and I'll show you where the shards went. That's a promise, and I'm too old to break one.");

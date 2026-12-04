@@ -52,6 +52,9 @@ public final class Crownfall {
         MinecraftForge.EVENT_BUS.register(new MobLevelEngine());
         MinecraftForge.EVENT_BUS.register(new com.crownfall.item.TrinketEffects());
         MinecraftForge.EVENT_BUS.register(new com.crownfall.world.AltarEvents());
+        MinecraftForge.EVENT_BUS.register(new com.crownfall.world.ThreatAggro());
+        MinecraftForge.EVENT_BUS.register(new com.crownfall.compat.QuestRetroCheck());
+        MinecraftForge.EVENT_BUS.register(new com.crownfall.world.StartVillage());
         MinecraftForge.EVENT_BUS.register(new com.crownfall.item.EndgameEffects());
         MinecraftForge.EVENT_BUS.addListener(CrownfallCommands::register);
         MinecraftForge.EVENT_BUS.addListener(com.crownfall.world.EndgameState::onLogin);

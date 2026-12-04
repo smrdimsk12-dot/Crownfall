@@ -373,6 +373,7 @@ public abstract class ArenaBoss extends Monster implements GeoEntity {
         noPlayerTicks = 0;
         setPartySize(Math.max(1, playersInArena().size()));
         boolean first = !introDone;
+        if (first) BossHealth.freshStart(this);
         introDone = true;
         onEngage(level, first);
     }
