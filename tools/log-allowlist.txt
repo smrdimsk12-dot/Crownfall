@@ -65,3 +65,5 @@ Couldn't parse element loot_tables:starbunclemania:blocks/crucible_wixie_cauldro
 compatibility is not enabled for Better Village and
 # KI-55: Improved Mobs can't weigh Enigmatic Addons' Unknown sword (NPE inside Enigmatic Legacy during setup; seen in some runs only)
 Error calculating default weights for item unknown_sword
+# 0.5.0-alpha.2: an allay saved in a structure template with the pre-1.20 vibration format (harmless; seen after the spawn moved to a village)
+No key selector in MapLike
