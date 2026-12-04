@@ -318,7 +318,7 @@ hash = "3b02d5df996a089cfe3a76bb4e7cb17a40dbcda6c0a7ddf263bb4389d9137ae2"
 
 [[files]]
 file = "config/improvedmobs/common.toml"
-hash = "d2480aac3d09abcb1e4e9cd14c3c8fb3ed5fe00296e454824731e4eb38a3c347"
+hash = "cf827a2328d2de4f0d13bf8888b1b35e0b0b395c89f026e24b46bbd27cba079e"
 
 [[files]]
 file = "config/incontrol/areas.json"
