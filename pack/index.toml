@@ -362,7 +362,7 @@ hash = "b3c1ae6d33762165d3e7e5826cca48652ad9230777f9fc86524d178619cdc74a"
 
 [[files]]
 file = "kubejs/assets/kubejs/lang/en_us.json"
-hash = "395d3095683eb3294ccfde4fd1e1c269fdb2898315fd54d7804afc082e5258bf"
+hash = "ee485b3bb8f3fe32f49ccd40bfb5c735e071d14df21be035dcd677a6172030be"
 
 [[files]]
 file = "kubejs/client_scripts/crownfall_generated_tooltips.js"
@@ -442,7 +442,7 @@ hash = "f7af1be0cf7afcef9c7af0320c7c61383a3fb1f2519835f8bf21a237d537e779"
 
 [[files]]
 file = "kubejs/server_scripts/crownfall/gates.js"
-hash = "5d8dbb0521d0312257ffc1b5477af25b8a6d0e9acb061bae1b41ad01c32320ec"
+hash = "7ca11beaea3c5f788e383f9c0486b3ddeeb16eb0c3bc7d0d51ab4ae17e984645"
 
 [[files]]
 file = "kubejs/server_scripts/crownfall/generated_item_tiers.js"
@@ -462,7 +462,7 @@ hash = "b43adc2c6ba19baec8e0332e11890a73f62c8ec5405f6e633925c18eb54a0eba"
 
 [[files]]
 file = "kubejs/startup_scripts/crownfall_gates_startup.js"
-hash = "f620bf990026793266af735b8df121bb64e5d7b5cc031592de3f942f254e2328"
+hash = "e61dd0e2d84a29b680af6e38d2652bebc9e9e48c396c59e062e75883eb1192a3"
 
 [[files]]
 file = "kubejs/startup_scripts/crownfall_generated_nerfs.js"

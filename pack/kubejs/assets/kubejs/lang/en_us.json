@@ -1,5 +1,5 @@
 {
-  "crownfall.tooltip.locked": "Locked: defeat %s (Tier %s)",
+  "crownfall.tooltip.locked": "Locked: can't use until you defeat %s (Tier %s)",
   "crownfall.tooltip.hint_shift": "Hold Shift for where to find them",
   "crownfall.tooltip.where": "Find them: %s",
   "crownfall.boss.gate_1": "the Bandit Lord",
