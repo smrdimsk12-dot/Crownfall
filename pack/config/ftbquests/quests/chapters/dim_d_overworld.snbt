@@ -86,17 +86,12 @@
 					type: "structure"
 					structure: "minecraft:mansion"
 				}
-				{
-					id: "5E375E64AA99BDF2"
-					type: "gamestage"
-					stage: "crownfall:gate_1"
-				}
 			]
 			rewards: [
 				{
 					id: "62CC9A2501D27BD2"
 					type: "random"
-					table_id: 1334108885603939521L
+					table_id: 7527715343185117107L
 				}
 				{
 					id: "2A86F61FE8C749A8"
@@ -125,7 +120,7 @@
 				{
 					id: "6E6B67532AF016D7"
 					type: "random"
-					table_id: 1334108885603939521L
+					table_id: 7527715343185117107L
 				}
 				{
 					id: "1AB19BBAE88D8949"
@@ -149,17 +144,12 @@
 					type: "structure"
 					structure: "minecraft:ancient_city"
 				}
-				{
-					id: "7C7CC5C1D5633FBC"
-					type: "gamestage"
-					stage: "crownfall:gate_3"
-				}
 			]
 			rewards: [
 				{
 					id: "1E0CFA5ED64E9C23"
 					type: "random"
-					table_id: 3229382233231291281L
+					table_id: 7527715343185117107L
 				}
 			]
 		}

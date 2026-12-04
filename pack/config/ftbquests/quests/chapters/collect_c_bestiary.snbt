@@ -909,17 +909,12 @@
 					entity: "crownfall:wild_elf"
 					value: 1L
 				}
-				{
-					id: "36ACA0CE5CAEA0C0"
-					type: "gamestage"
-					stage: "crownfall:gate_3"
-				}
 			]
 			rewards: [
 				{
 					id: "2F3E2DE4D2D4181D"
 					type: "random"
-					table_id: 3229382233231291281L
+					table_id: 7527715343185117107L
 				}
 				{
 					id: "4DD20A7F02C9D063"

@@ -2,8 +2,7 @@
 
 Items of tier N need stage crownfall:gate_(N-1) (pack/kubejs/server_scripts/crownfall/gates.js); T0/T1 are never
 gated. A bounty crate crate_tN holds items of tier <= N, a boss cache boss_tN (given for beating boss N) tier <= N+1.
-Quests whose own tier is too low for their reward get a gate stage task (auto-completes once the player has the
-stage), so the reward is locked until the player can pick it up.
+Crates/caches above a quest's own tier are lowered to the quest's tier (apply_locks, run by build_quests).
 """
 import re, pathlib
 from qdsl import gate
@@ -62,13 +61,17 @@ def quest_tier(quests, ck, qk, memo=None):
     return r
 
 def apply_locks(groups):
-    """Append a gate stage task to quests whose rewards are above the quest tier. Returns the quests changed."""
+    """Lower crate/cache rewards above the quest's tier to the quest's own tier. Returns the rewards changed.
+    A boss cache stays on a quest that kills a boss (the kill itself grants the gate)."""
     quests = index(groups); changed = []
     for (ck, qk), (ch, q) in quests.items():
-        need = max((reward_need(r) for r in q.rewards), default=1)
-        if need >= 2 and max(quest_tier(quests, ck, qk), 1) < need:
-            q.tasks = q.tasks + [gate(need - 1)]
-            changed.append((ck, qk, need))
+        qt = max(quest_tier(quests, ck, qk), 1)
+        for r in q.rewards:
+            if r["type"] != "random" or reward_need(r) <= qt: continue
+            if r["table"].startswith("boss_t") and any(t["type"] == "kill" for t in q.tasks): continue
+            old = r["table"]
+            r["table"] = "crate_t%d" % qt
+            changed.append((ck, qk, old, r["table"]))
     return changed
 
 def violations(groups):
@@ -81,6 +84,6 @@ def violations(groups):
     for (ck, qk), (ch, q) in quests.items():
         qt = max(quest_tier(quests, ck, qk, memo), 1)
         for r in q.rewards:
-            if reward_need(r) > qt:
+            if reward_need(r) > qt and not (r["type"] == "random" and r["table"].startswith("boss_t") and any(t["type"] == "kill" for t in q.tasks)):
                 errs.append("%s:%s reward %s needs tier %d but quest tier is %d" % (ck, qk, r.get("item") or r.get("table"), reward_need(r), qt))
     return errs

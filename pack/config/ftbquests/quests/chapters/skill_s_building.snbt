@@ -183,17 +183,12 @@
 					item: {id: "structurize:sceptergold", Count: 1}
 					count: 1L
 				}
-				{
-					id: "1D1604E9CD6FC1F1"
-					type: "gamestage"
-					stage: "crownfall:gate_1"
-				}
 			]
 			rewards: [
 				{
 					id: "172CF6D64E259ED4"
 					type: "random"
-					table_id: 1334108885603939521L
+					table_id: 7527715343185117107L
 				}
 				{
 					id: "3BEFF1C28F64A5C5"

@@ -180,17 +180,12 @@
 					advancement: "minecraft:story/shiny_gear"
 					criterion: ""
 				}
-				{
-					id: "62DA38CE9948430C"
-					type: "gamestage"
-					stage: "crownfall:gate_2"
-				}
 			]
 			rewards: [
 				{
 					id: "66F501CA72EFF9C2"
 					type: "random"
-					table_id: 3665097527018081091L
+					table_id: 7527715343185117107L
 				}
 				{
 					id: "529870910FD5BD76"

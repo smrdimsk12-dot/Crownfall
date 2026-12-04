@@ -187,17 +187,12 @@
 					item: {id: "crownfall:knights_pennon", Count: 1}
 					count: 1L
 				}
-				{
-					id: "1090B8FA89C7AA89"
-					type: "gamestage"
-					stage: "crownfall:gate_1"
-				}
 			]
 			rewards: [
 				{
 					id: "7C956CDA17533F8F"
 					type: "random"
-					table_id: 1334108885603939521L
+					table_id: 7527715343185117107L
 				}
 				{
 					id: "5885D956B3EF4C4A"
@@ -275,17 +270,12 @@
 					item: {id: "crownfall:heartwood_seed", Count: 1}
 					count: 1L
 				}
-				{
-					id: "227F7E05E7555DFB"
-					type: "gamestage"
-					stage: "crownfall:gate_2"
-				}
 			]
 			rewards: [
 				{
 					id: "197FF923B7ABFE02"
 					type: "random"
-					table_id: 3665097527018081091L
+					table_id: 7527715343185117107L
 				}
 				{
 					id: "4FF43AFE5D7B82C6"
@@ -363,17 +353,12 @@
 					item: {id: "crownfall:beard_clasp", Count: 1}
 					count: 1L
 				}
-				{
-					id: "54ED0EB89E670303"
-					type: "gamestage"
-					stage: "crownfall:gate_3"
-				}
 			]
 			rewards: [
 				{
 					id: "608F28824938884C"
 					type: "random"
-					table_id: 3229382233231291281L
+					table_id: 7527715343185117107L
 				}
 				{
 					id: "7F3E6B296CCD4F21"
@@ -457,17 +442,12 @@
 					item: {id: "crownfall:rope_knot_belt", Count: 1}
 					count: 1L
 				}
-				{
-					id: "4931E21990D5F452"
-					type: "gamestage"
-					stage: "crownfall:gate_4"
-				}
 			]
 			rewards: [
 				{
 					id: "15FA0D93DAFA8CE7"
 					type: "random"
-					table_id: 8513281877547144792L
+					table_id: 7527715343185117107L
 				}
 				{
 					id: "1D525FF1EC4CF9B9"
@@ -533,17 +513,12 @@
 					item: {id: "crownfall:crypt_lantern_charm", Count: 1}
 					count: 1L
 				}
-				{
-					id: "37FDE4A35353F7E7"
-					type: "gamestage"
-					stage: "crownfall:gate_5"
-				}
 			]
 			rewards: [
 				{
 					id: "7E2A096A30ACEBD3"
 					type: "random"
-					table_id: 1998301533090082370L
+					table_id: 7527715343185117107L
 				}
 				{
 					id: "278B59B67B2AE461"
@@ -571,7 +546,7 @@
 				{
 					id: "47B9C90E6F75598F"
 					type: "random"
-					table_id: 1998301533090082370L
+					table_id: 7527715343185117107L
 				}
 				{
 					id: "1FB95C378C050296"

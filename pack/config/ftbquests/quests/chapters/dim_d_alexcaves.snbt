@@ -232,17 +232,12 @@
 					type: "biome"
 					biome: "alexscaves:primordial_caves"
 				}
-				{
-					id: "288F36D0D502C297"
-					type: "gamestage"
-					stage: "crownfall:gate_3"
-				}
 			]
 			rewards: [
 				{
 					id: "3C28CAE54C221F7E"
 					type: "random"
-					table_id: 3229382233231291281L
+					table_id: 7527715343185117107L
 				}
 			]
 		}

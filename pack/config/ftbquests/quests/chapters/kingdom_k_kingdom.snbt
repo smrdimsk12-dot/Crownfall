@@ -206,17 +206,12 @@
 					item: {id: "minecolonies:blockhutbarracks", Count: 1}
 					count: 1L
 				}
-				{
-					id: "68D6AD891E6928FF"
-					type: "gamestage"
-					stage: "crownfall:gate_1"
-				}
 			]
 			rewards: [
 				{
 					id: "330A0DF92A1B963C"
 					type: "random"
-					table_id: 1334108885603939521L
+					table_id: 7527715343185117107L
 				}
 			]
 		}
@@ -235,17 +230,12 @@
 					entity: "minecolonies:barbarian"
 					value: 10L
 				}
-				{
-					id: "1FB322415BE3CD5A"
-					type: "gamestage"
-					stage: "crownfall:gate_1"
-				}
 			]
 			rewards: [
 				{
 					id: "2017B55042B5CE37"
 					type: "random"
-					table_id: 1334108885603939521L
+					table_id: 7527715343185117107L
 				}
 				{
 					id: "173F561A9CA68CFA"
@@ -299,17 +289,12 @@
 					entity: "minecolonies:chiefbarbarian"
 					value: 2L
 				}
-				{
-					id: "566719601345D2E8"
-					type: "gamestage"
-					stage: "crownfall:gate_2"
-				}
 			]
 			rewards: [
 				{
 					id: "62EFFB7629E1204F"
 					type: "random"
-					table_id: 3665097527018081091L
+					table_id: 7527715343185117107L
 				}
 				{
 					id: "5BF88E5A846F266D"
@@ -479,17 +464,12 @@
 					id: "319D8A4A0E3E9C86"
 					type: "checkmark"
 				}
-				{
-					id: "6B91B6A9F7CDB992"
-					type: "gamestage"
-					stage: "crownfall:gate_3"
-				}
 			]
 			rewards: [
 				{
 					id: "770BBFDDDDEE98F0"
 					type: "random"
-					table_id: 3229382233231291281L
+					table_id: 7527715343185117107L
 				}
 				{
 					id: "6FC6FEB408C03384"
@@ -514,17 +494,12 @@
 					id: "6859A22C2E0EBE38"
 					type: "checkmark"
 				}
-				{
-					id: "1DC63E309043A204"
-					type: "gamestage"
-					stage: "crownfall:gate_2"
-				}
 			]
 			rewards: [
 				{
 					id: "347D2CF3C6820143"
 					type: "random"
-					table_id: 3665097527018081091L
+					table_id: 7527715343185117107L
 				}
 			]
 		}
@@ -545,11 +520,6 @@
 					type: "kill"
 					entity: "crownfall:siege_warlord"
 					value: 1L
-				}
-				{
-					id: "4DF6ABF3B5F50152"
-					type: "gamestage"
-					stage: "crownfall:gate_4"
 				}
 			]
 			rewards: [
@@ -579,11 +549,6 @@
 					type: "kill"
 					entity: "crownfall:siege_warlord"
 					value: 1L
-				}
-				{
-					id: "3FC518160776EB26"
-					type: "gamestage"
-					stage: "crownfall:gate_5"
 				}
 			]
 			rewards: [
@@ -767,17 +732,12 @@
 					stat: "minecraft:play_time"
 					value: 216000
 				}
-				{
-					id: "3589E7659F18E64E"
-					type: "gamestage"
-					stage: "crownfall:gate_3"
-				}
 			]
 			rewards: [
 				{
 					id: "5168E7C642BBBAFA"
 					type: "random"
-					table_id: 3229382233231291281L
+					table_id: 7527715343185117107L
 				}
 				{
 					id: "39E998F5E5BEF60E"
@@ -802,17 +762,12 @@
 					id: "1B9BDD00014A5FDF"
 					type: "checkmark"
 				}
-				{
-					id: "7ADAA857567748B4"
-					type: "gamestage"
-					stage: "crownfall:gate_7"
-				}
 			]
 			rewards: [
 				{
 					id: "3A8EFEF146AF2348"
 					type: "random"
-					table_id: 1461074556564571204L
+					table_id: 7527715343185117107L
 				}
 			]
 		}

@@ -88,17 +88,12 @@
 					advancement: "minecraft:nether/all_effects"
 					criterion: ""
 				}
-				{
-					id: "63ABACCB1BB3C283"
-					type: "gamestage"
-					stage: "crownfall:gate_5"
-				}
 			]
 			rewards: [
 				{
 					id: "5A4307E6DF12CD55"
 					type: "random"
-					table_id: 1998301533090082370L
+					table_id: 7527715343185117107L
 				}
 				{
 					id: "6CCA1B54F8B4FE9B"
@@ -190,7 +185,7 @@
 				{
 					id: "21C11055E85052EE"
 					type: "random"
-					table_id: 1334108885603939521L
+					table_id: 7527715343185117107L
 				}
 				{
 					id: "3F70AEF22CA68946"

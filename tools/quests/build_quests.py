@@ -113,7 +113,7 @@ def load_groups():
             m = importlib.util.module_from_spec(spec); spec.loader.exec_module(m)
             chapters += m.CHAPTERS
         out.append((gkey, gtitle, gicon, chapters))
-    tiers.apply_locks(out)   # lock rewards above the quest's tier behind a gate stage task
+    tiers.apply_locks(out)   # lower crate rewards above the quest tier
     return out
 
 # ---------- layout ----------

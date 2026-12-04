@@ -180,17 +180,12 @@
 					advancement: "minecraft:husbandry/wax_on"
 					criterion: ""
 				}
-				{
-					id: "1D9BA7CE33B58A69"
-					type: "gamestage"
-					stage: "crownfall:gate_1"
-				}
 			]
 			rewards: [
 				{
 					id: "206C3623F669968F"
 					type: "random"
-					table_id: 1334108885603939521L
+					table_id: 7527715343185117107L
 				}
 				{
 					id: "1F7B1D8AC19CF4D0"

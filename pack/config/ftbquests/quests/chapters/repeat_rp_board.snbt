@@ -56,17 +56,12 @@
 					entity: "crownfall:cursed_templar"
 					value: 15L
 				}
-				{
-					id: "43D4674EAFA4329E"
-					type: "gamestage"
-					stage: "crownfall:gate_1"
-				}
 			]
 			rewards: [
 				{
 					id: "7AF075641F4C6604"
 					type: "random"
-					table_id: 1334108885603939521L
+					table_id: 7527715343185117107L
 				}
 				{
 					id: "3626F67E1149D156"
@@ -92,17 +87,12 @@
 					entity: "crownfall:thornling"
 					value: 20L
 				}
-				{
-					id: "1123951143B69876"
-					type: "gamestage"
-					stage: "crownfall:gate_2"
-				}
 			]
 			rewards: [
 				{
 					id: "4CC0DE9237884208"
 					type: "random"
-					table_id: 3665097527018081091L
+					table_id: 7527715343185117107L
 				}
 				{
 					id: "4746F58598EDB989"
@@ -128,17 +118,12 @@
 					entity: "crownfall:dwarven_automaton"
 					value: 20L
 				}
-				{
-					id: "637C5251D15DD2EB"
-					type: "gamestage"
-					stage: "crownfall:gate_3"
-				}
 			]
 			rewards: [
 				{
 					id: "2EFDE6FA90010782"
 					type: "random"
-					table_id: 3229382233231291281L
+					table_id: 7527715343185117107L
 				}
 				{
 					id: "7026305C2E0B3D78"
@@ -164,17 +149,12 @@
 					entity: "crownfall:tide_wraith"
 					value: 20L
 				}
-				{
-					id: "4972765D737B951D"
-					type: "gamestage"
-					stage: "crownfall:gate_4"
-				}
 			]
 			rewards: [
 				{
 					id: "75DE63DA20A07F5B"
 					type: "random"
-					table_id: 8513281877547144792L
+					table_id: 7527715343185117107L
 				}
 				{
 					id: "1D255180E43266A2"
@@ -200,17 +180,12 @@
 					entity: "crownfall:hollow_cultist"
 					value: 25L
 				}
-				{
-					id: "5DB00F96A2D7AAA0"
-					type: "gamestage"
-					stage: "crownfall:gate_5"
-				}
 			]
 			rewards: [
 				{
 					id: "304C24B531FED942"
 					type: "random"
-					table_id: 1998301533090082370L
+					table_id: 7527715343185117107L
 				}
 				{
 					id: "3D1587970A516D3D"
@@ -236,17 +211,12 @@
 					entity: "minecraft:shulker"
 					value: 20L
 				}
-				{
-					id: "12AB6C10E475E776"
-					type: "gamestage"
-					stage: "crownfall:gate_6"
-				}
 			]
 			rewards: [
 				{
 					id: "7F85A79972177D61"
 					type: "random"
-					table_id: 1204249701821045261L
+					table_id: 7527715343185117107L
 				}
 				{
 					id: "275A1536ADDD63E2"
@@ -272,17 +242,12 @@
 					entity: "crownfall:hollow_soldier"
 					value: 30L
 				}
-				{
-					id: "2F035EEE540C9ADF"
-					type: "gamestage"
-					stage: "crownfall:gate_7"
-				}
 			]
 			rewards: [
 				{
 					id: "1C987A8F2D0BFAE1"
 					type: "random"
-					table_id: 1461074556564571204L
+					table_id: 7527715343185117107L
 				}
 				{
 					id: "383694210BC3421F"
@@ -308,17 +273,12 @@
 					entity: "crownfall:mire_hag"
 					value: 8L
 				}
-				{
-					id: "7390257CBDFDB221"
-					type: "gamestage"
-					stage: "crownfall:gate_2"
-				}
 			]
 			rewards: [
 				{
 					id: "64428FD1F3D5FB79"
 					type: "random"
-					table_id: 3665097527018081091L
+					table_id: 7527715343185117107L
 				}
 				{
 					id: "670A91E13D88DC97"
@@ -344,17 +304,12 @@
 					entity: "crownfall:ember_salamander"
 					value: 20L
 				}
-				{
-					id: "5E59AD969DB94242"
-					type: "gamestage"
-					stage: "crownfall:gate_3"
-				}
 			]
 			rewards: [
 				{
 					id: "118C4426A37E57C1"
 					type: "random"
-					table_id: 3229382233231291281L
+					table_id: 7527715343185117107L
 				}
 				{
 					id: "3CF4959A23F82F88"
@@ -380,17 +335,12 @@
 					entity: "crownfall:coral_knight"
 					value: 15L
 				}
-				{
-					id: "5DC0B4D7A72D398E"
-					type: "gamestage"
-					stage: "crownfall:gate_4"
-				}
 			]
 			rewards: [
 				{
 					id: "3396E721BEBDCD54"
 					type: "random"
-					table_id: 8513281877547144792L
+					table_id: 7527715343185117107L
 				}
 				{
 					id: "1F46263143D1C212"
@@ -416,17 +366,12 @@
 					entity: "crownfall:grave_hound"
 					value: 25L
 				}
-				{
-					id: "5ABBC41EAAA1508B"
-					type: "gamestage"
-					stage: "crownfall:gate_5"
-				}
 			]
 			rewards: [
 				{
 					id: "2050B787ED3CDC9E"
 					type: "random"
-					table_id: 1998301533090082370L
+					table_id: 7527715343185117107L
 				}
 				{
 					id: "4E0F1B30852CA400"
@@ -483,17 +428,12 @@
 					entity: "crownfall:fallen_paladin"
 					value: 1L
 				}
-				{
-					id: "4A1FBBDDBE42371C"
-					type: "gamestage"
-					stage: "crownfall:gate_1"
-				}
 			]
 			rewards: [
 				{
 					id: "71FCD1042EBC2C5E"
 					type: "random"
-					table_id: 1334108885603939521L
+					table_id: 7527715343185117107L
 				}
 				{
 					id: "1BB1FDFB6DBDA274"
@@ -519,17 +459,12 @@
 					entity: "crownfall:witch_queen"
 					value: 1L
 				}
-				{
-					id: "79358AAC863A70EE"
-					type: "gamestage"
-					stage: "crownfall:gate_2"
-				}
 			]
 			rewards: [
 				{
 					id: "133BE08FDBA5B10E"
 					type: "random"
-					table_id: 3665097527018081091L
+					table_id: 7527715343185117107L
 				}
 				{
 					id: "226A8C40B8877DAE"
@@ -555,17 +490,12 @@
 					entity: "crownfall:forgefather"
 					value: 1L
 				}
-				{
-					id: "1D7755F478DE5367"
-					type: "gamestage"
-					stage: "crownfall:gate_3"
-				}
 			]
 			rewards: [
 				{
 					id: "611F1F8659B23DFB"
 					type: "random"
-					table_id: 3229382233231291281L
+					table_id: 7527715343185117107L
 				}
 				{
 					id: "6E826815185EEA7D"
@@ -591,17 +521,12 @@
 					entity: "crownfall:gilded_colossus"
 					value: 1L
 				}
-				{
-					id: "5EA439027142F2FA"
-					type: "gamestage"
-					stage: "crownfall:gate_4"
-				}
 			]
 			rewards: [
 				{
 					id: "241D6ECEB2DB1882"
 					type: "random"
-					table_id: 8513281877547144792L
+					table_id: 7527715343185117107L
 				}
 				{
 					id: "14A1D1B43EC1A5D8"
@@ -627,17 +552,12 @@
 					entity: "crownfall:hollow_king"
 					value: 1L
 				}
-				{
-					id: "5168A4165A57648C"
-					type: "gamestage"
-					stage: "crownfall:gate_5"
-				}
 			]
 			rewards: [
 				{
 					id: "1F234E028FB1316C"
 					type: "random"
-					table_id: 1998301533090082370L
+					table_id: 7527715343185117107L
 				}
 				{
 					id: "2AA4BA81A4A05D2A"
@@ -663,17 +583,12 @@
 					entity: "crownfall:siege_warlord"
 					value: 1L
 				}
-				{
-					id: "1CB3471F7FBC99B8"
-					type: "gamestage"
-					stage: "crownfall:gate_4"
-				}
 			]
 			rewards: [
 				{
 					id: "400F3FBF3054B7CB"
 					type: "random"
-					table_id: 8513281877547144792L
+					table_id: 7527715343185117107L
 				}
 				{
 					id: "18C772F4BD0BAC33"

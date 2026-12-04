@@ -55,11 +55,6 @@
 					entity: "mowziesmobs:frostmaw"
 					value: 1L
 				}
-				{
-					id: "4FD2A5C14F67DF6B"
-					type: "gamestage"
-					stage: "crownfall:gate_1"
-				}
 			]
 			rewards: [
 				{
@@ -93,11 +88,6 @@
 					entity: "mowziesmobs:umvuthi"
 					value: 1L
 				}
-				{
-					id: "5DD9C1711C4648D1"
-					type: "gamestage"
-					stage: "crownfall:gate_2"
-				}
 			]
 			rewards: [
 				{
@@ -127,11 +117,6 @@
 					type: "kill"
 					entity: "aquamirae:captain_cornelia"
 					value: 1L
-				}
-				{
-					id: "2ECDD55063F0040C"
-					type: "gamestage"
-					stage: "crownfall:gate_1"
 				}
 			]
 			rewards: [
@@ -163,11 +148,6 @@
 					entity: "cataclysm:ignis"
 					value: 1L
 				}
-				{
-					id: "5CCF2AA750C873F0"
-					type: "gamestage"
-					stage: "crownfall:gate_3"
-				}
 			]
 			rewards: [
 				{
@@ -198,11 +178,6 @@
 					entity: "cataclysm:netherite_monstrosity"
 					value: 1L
 				}
-				{
-					id: "48A47638CD79E923"
-					type: "gamestage"
-					stage: "crownfall:gate_3"
-				}
 			]
 			rewards: [
 				{
@@ -232,11 +207,6 @@
 					type: "kill"
 					entity: "cataclysm:the_harbinger"
 					value: 1L
-				}
-				{
-					id: "57D84FD04B10259B"
-					type: "gamestage"
-					stage: "crownfall:gate_5"
 				}
 			]
 			rewards: [
@@ -271,11 +241,6 @@
 					entity: "cataclysm:ancient_remnant"
 					value: 1L
 				}
-				{
-					id: "62DD8FE0DB6C6127"
-					type: "gamestage"
-					stage: "crownfall:gate_5"
-				}
 			]
 			rewards: [
 				{
@@ -305,11 +270,6 @@
 					type: "kill"
 					entity: "cataclysm:the_leviathan"
 					value: 1L
-				}
-				{
-					id: "14FA2AB0473CE921"
-					type: "gamestage"
-					stage: "crownfall:gate_4"
 				}
 			]
 			rewards: [
@@ -341,11 +301,6 @@
 					entity: "cataclysm:maledictus"
 					value: 1L
 				}
-				{
-					id: "1CE109410F7FD826"
-					type: "gamestage"
-					stage: "crownfall:gate_5"
-				}
 			]
 			rewards: [
 				{
@@ -375,11 +330,6 @@
 					type: "kill"
 					entity: "cataclysm:ender_guardian"
 					value: 1L
-				}
-				{
-					id: "22616A45AE5B26CC"
-					type: "gamestage"
-					stage: "crownfall:gate_6"
 				}
 			]
 			rewards: [
@@ -411,11 +361,6 @@
 					entity: "bosses_of_mass_destruction:lich"
 					value: 1L
 				}
-				{
-					id: "2E532141D7CC359B"
-					type: "gamestage"
-					stage: "crownfall:gate_2"
-				}
 			]
 			rewards: [
 				{
@@ -445,11 +390,6 @@
 					type: "kill"
 					entity: "bosses_of_mass_destruction:obsidilith"
 					value: 1L
-				}
-				{
-					id: "25FD801F2157576E"
-					type: "gamestage"
-					stage: "crownfall:gate_3"
 				}
 			]
 			rewards: [
@@ -481,11 +421,6 @@
 					entity: "bosses_of_mass_destruction:void_blossom"
 					value: 1L
 				}
-				{
-					id: "699086904F69BE2E"
-					type: "gamestage"
-					stage: "crownfall:gate_6"
-				}
 			]
 			rewards: [
 				{
@@ -516,11 +451,6 @@
 					entity: "bosses_of_mass_destruction:gauntlet"
 					value: 1L
 				}
-				{
-					id: "12E26E1A15F0E1DB"
-					type: "gamestage"
-					stage: "crownfall:gate_5"
-				}
 			]
 			rewards: [
 				{
@@ -549,11 +479,6 @@
 					type: "kill"
 					entity: "minecraft:wither"
 					value: 1L
-				}
-				{
-					id: "4D587577BD94781A"
-					type: "gamestage"
-					stage: "crownfall:gate_3"
 				}
 			]
 			rewards: [
@@ -585,11 +510,6 @@
 					entity: "minecraft:elder_guardian"
 					value: 1L
 				}
-				{
-					id: "3E35A8D8CAE18C2C"
-					type: "gamestage"
-					stage: "crownfall:gate_1"
-				}
 			]
 			rewards: [
 				{
@@ -620,11 +540,6 @@
 					entity: "minecraft:warden"
 					value: 1L
 				}
-				{
-					id: "1BEE94FECB5DD074"
-					type: "gamestage"
-					stage: "crownfall:gate_5"
-				}
 			]
 			rewards: [
 				{
@@ -653,11 +568,6 @@
 					type: "kill"
 					entity: "minecraft:ender_dragon"
 					value: 1L
-				}
-				{
-					id: "7A6D2A02D07BB961"
-					type: "gamestage"
-					stage: "crownfall:gate_6"
 				}
 			]
 			rewards: [
@@ -689,11 +599,6 @@
 					entity: "aether:slider"
 					value: 1L
 				}
-				{
-					id: "42CDAF348A98F6CD"
-					type: "gamestage"
-					stage: "crownfall:gate_4"
-				}
 			]
 			rewards: [
 				{
@@ -723,11 +628,6 @@
 					type: "kill"
 					entity: "aether:valkyrie_queen"
 					value: 1L
-				}
-				{
-					id: "568A44D07A6071F1"
-					type: "gamestage"
-					stage: "crownfall:gate_4"
 				}
 			]
 			rewards: [
@@ -759,11 +659,6 @@
 					entity: "aether:sun_spirit"
 					value: 1L
 				}
-				{
-					id: "593C141EEFE80765"
-					type: "gamestage"
-					stage: "crownfall:gate_4"
-				}
 			]
 			rewards: [
 				{
@@ -793,11 +688,6 @@
 					type: "kill"
 					entity: "twilightforest:naga"
 					value: 1L
-				}
-				{
-					id: "12EF049509A13DAF"
-					type: "gamestage"
-					stage: "crownfall:gate_2"
 				}
 			]
 			rewards: [
@@ -829,11 +719,6 @@
 					entity: "twilightforest:hydra"
 					value: 1L
 				}
-				{
-					id: "72B73062C8D820ED"
-					type: "gamestage"
-					stage: "crownfall:gate_2"
-				}
 			]
 			rewards: [
 				{
@@ -863,11 +748,6 @@
 					type: "kill"
 					entity: "twilightforest:snow_queen"
 					value: 1L
-				}
-				{
-					id: "46B466149DA347F1"
-					type: "gamestage"
-					stage: "crownfall:gate_2"
 				}
 			]
 			rewards: [
@@ -899,11 +779,6 @@
 					entity: "twilightforest:alpha_yeti"
 					value: 1L
 				}
-				{
-					id: "3F8E5C027DE8A89D"
-					type: "gamestage"
-					stage: "crownfall:gate_2"
-				}
 			]
 			rewards: [
 				{
@@ -933,11 +808,6 @@
 					type: "kill"
 					entity: "deeperdarker:stalker"
 					value: 1L
-				}
-				{
-					id: "5B822CB4E944984A"
-					type: "gamestage"
-					stage: "crownfall:gate_5"
 				}
 			]
 			rewards: [
@@ -969,11 +839,6 @@
 					entity: "undergarden:forgotten_guardian"
 					value: 1L
 				}
-				{
-					id: "43846C494AA30770"
-					type: "gamestage"
-					stage: "crownfall:gate_5"
-				}
 			]
 			rewards: [
 				{
@@ -1003,11 +868,6 @@
 					type: "kill"
 					entity: "blue_skies:summoner"
 					value: 1L
-				}
-				{
-					id: "1709913ED542DD36"
-					type: "gamestage"
-					stage: "crownfall:gate_4"
 				}
 			]
 			rewards: [
@@ -1039,11 +899,6 @@
 					entity: "blue_skies:alchemist"
 					value: 1L
 				}
-				{
-					id: "6A2F6679B8EA2447"
-					type: "gamestage"
-					stage: "crownfall:gate_4"
-				}
 			]
 			rewards: [
 				{
@@ -1074,11 +929,6 @@
 					entity: "blue_skies:starlit_crusher"
 					value: 1L
 				}
-				{
-					id: "2C1090D97B4A0C64"
-					type: "gamestage"
-					stage: "crownfall:gate_4"
-				}
 			]
 			rewards: [
 				{
@@ -1108,11 +958,6 @@
 					type: "kill"
 					entity: "blue_skies:arachnarch"
 					value: 1L
-				}
-				{
-					id: "16F28DF9EE522E09"
-					type: "gamestage"
-					stage: "crownfall:gate_4"
 				}
 			]
 			rewards: [
@@ -1165,7 +1010,7 @@
 				{
 					id: "4ECED9C3116AF74D"
 					type: "random"
-					table_id: 1204249701821045261L
+					table_id: 7527715343185117107L
 				}
 				{
 					id: "5B819415F748A6B7"

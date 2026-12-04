@@ -51,17 +51,12 @@
 					entity: "minecraft:zombie"
 					value: 12L
 				}
-				{
-					id: "5F6B17979FCD992D"
-					type: "gamestage"
-					stage: "crownfall:gate_2"
-				}
 			]
 			rewards: [
 				{
 					id: "50E4E0639B6B0087"
 					type: "random"
-					table_id: 3665097527018081091L
+					table_id: 7527715343185117107L
 				}
 				{
 					id: "5472F916B291962F"
@@ -86,17 +81,12 @@
 					entity: "minecraft:drowned"
 					value: 12L
 				}
-				{
-					id: "63FBE4C7C35122A1"
-					type: "gamestage"
-					stage: "crownfall:gate_2"
-				}
 			]
 			rewards: [
 				{
 					id: "2792B9FE1F56A615"
 					type: "random"
-					table_id: 3665097527018081091L
+					table_id: 7527715343185117107L
 				}
 				{
 					id: "719698F61CA16F84"
@@ -121,17 +111,12 @@
 					entity: "minecraft:iron_golem"
 					value: 12L
 				}
-				{
-					id: "1DA999A59EDE0BAC"
-					type: "gamestage"
-					stage: "crownfall:gate_2"
-				}
 			]
 			rewards: [
 				{
 					id: "16382AB6A0546D6C"
 					type: "random"
-					table_id: 3665097527018081091L
+					table_id: 7527715343185117107L
 				}
 				{
 					id: "2ED83E5558552CCD"
@@ -156,17 +141,12 @@
 					entity: "crownfall:thornling"
 					value: 12L
 				}
-				{
-					id: "12B52E7BE96E2BDA"
-					type: "gamestage"
-					stage: "crownfall:gate_2"
-				}
 			]
 			rewards: [
 				{
 					id: "6E0322A5F3FEF111"
 					type: "random"
-					table_id: 3665097527018081091L
+					table_id: 7527715343185117107L
 				}
 				{
 					id: "1E40CD7772F75F01"
@@ -191,17 +171,12 @@
 					entity: "minecraft:blaze"
 					value: 12L
 				}
-				{
-					id: "1EC8065A1D0AB1E6"
-					type: "gamestage"
-					stage: "crownfall:gate_2"
-				}
 			]
 			rewards: [
 				{
 					id: "1302732D0BEB98F7"
 					type: "random"
-					table_id: 3665097527018081091L
+					table_id: 7527715343185117107L
 				}
 				{
 					id: "6762C7CE507D5AB2"
@@ -226,17 +201,12 @@
 					entity: "crownfall:grave_hound"
 					value: 12L
 				}
-				{
-					id: "49E310897A6297BB"
-					type: "gamestage"
-					stage: "crownfall:gate_2"
-				}
 			]
 			rewards: [
 				{
 					id: "1AE1F7DFDE609E12"
 					type: "random"
-					table_id: 3665097527018081091L
+					table_id: 7527715343185117107L
 				}
 				{
 					id: "73F30CBB107F4EC2"

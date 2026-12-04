@@ -88,17 +88,12 @@
 					advancement: "minecraft:husbandry/axolotl_in_a_bucket"
 					criterion: ""
 				}
-				{
-					id: "10C19F013D139416"
-					type: "gamestage"
-					stage: "crownfall:gate_1"
-				}
 			]
 			rewards: [
 				{
 					id: "54BBC3E386ED7968"
 					type: "random"
-					table_id: 1334108885603939521L
+					table_id: 7527715343185117107L
 				}
 				{
 					id: "74E38B825CEF898C"
@@ -189,7 +184,7 @@
 				{
 					id: "7FDFAC56DCAA9FC4"
 					type: "random"
-					table_id: 1334108885603939521L
+					table_id: 7527715343185117107L
 				}
 				{
 					id: "55E442381889EE29"

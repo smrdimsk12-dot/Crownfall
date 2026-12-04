@@ -195,17 +195,12 @@
 					type: "gamestage"
 					stage: "crownfall:gate_1"
 				}
-				{
-					id: "3433201C6047CCD5"
-					type: "gamestage"
-					stage: "crownfall:gate_2"
-				}
 			]
 			rewards: [
 				{
 					id: "6CA9B4D7F33D1B67"
 					type: "random"
-					table_id: 3665097527018081091L
+					table_id: 1334108885603939521L
 				}
 				{
 					id: "7C387145C907EE24"
@@ -603,17 +598,12 @@
 					type: "gamestage"
 					stage: "crownfall:gate_1"
 				}
-				{
-					id: "1EAD4375F15E205E"
-					type: "gamestage"
-					stage: "crownfall:gate_2"
-				}
 			]
 			rewards: [
 				{
 					id: "10A05FB24342CFC4"
 					type: "random"
-					table_id: 3665097527018081091L
+					table_id: 1334108885603939521L
 				}
 				{
 					id: "4E17C1278395A1A7"
@@ -808,17 +798,12 @@
 					type: "gamestage"
 					stage: "crownfall:gate_1"
 				}
-				{
-					id: "230CB718315C7A64"
-					type: "gamestage"
-					stage: "crownfall:gate_2"
-				}
 			]
 			rewards: [
 				{
 					id: "5C9F5D6468E5C22E"
 					type: "random"
-					table_id: 3665097527018081091L
+					table_id: 1334108885603939521L
 				}
 				{
 					id: "5D8D804097A534A9"
@@ -1016,17 +1001,12 @@
 					type: "gamestage"
 					stage: "crownfall:gate_1"
 				}
-				{
-					id: "1009C6CE7EA21147"
-					type: "gamestage"
-					stage: "crownfall:gate_2"
-				}
 			]
 			rewards: [
 				{
 					id: "7D3F9E568FA2C7C1"
 					type: "random"
-					table_id: 3665097527018081091L
+					table_id: 1334108885603939521L
 				}
 				{
 					id: "2672A6BCBB441BB7"

@@ -177,17 +177,12 @@
 					entity: "minecraft:evoker"
 					value: 3L
 				}
-				{
-					id: "255D8730AF85AEE0"
-					type: "gamestage"
-					stage: "crownfall:gate_1"
-				}
 			]
 			rewards: [
 				{
 					id: "629A8E5F3BFAF4F1"
 					type: "random"
-					table_id: 1334108885603939521L
+					table_id: 7527715343185117107L
 				}
 			]
 		}
@@ -279,17 +274,12 @@
 					entity: "crownfall:storm_elemental"
 					value: 6L
 				}
-				{
-					id: "5B70528531F87286"
-					type: "gamestage"
-					stage: "crownfall:gate_5"
-				}
 			]
 			rewards: [
 				{
 					id: "4456C55E6C74CFBE"
 					type: "random"
-					table_id: 1998301533090082370L
+					table_id: 3665097527018081091L
 				}
 			]
 		}
@@ -454,17 +444,12 @@
 					id: "65445F26EA16E246"
 					type: "checkmark"
 				}
-				{
-					id: "4B8B2CA0CE87BE08"
-					type: "gamestage"
-					stage: "crownfall:gate_3"
-				}
 			]
 			rewards: [
 				{
 					id: "10FEB3B64EEFD9F2"
 					type: "random"
-					table_id: 3229382233231291281L
+					table_id: 7527715343185117107L
 				}
 			]
 		}
@@ -482,11 +467,6 @@
 					type: "kill"
 					entity: "crownfall:forgefather"
 					value: 1L
-				}
-				{
-					id: "518AF1AB1E0ABC51"
-					type: "gamestage"
-					stage: "crownfall:gate_3"
 				}
 			]
 			rewards: [
