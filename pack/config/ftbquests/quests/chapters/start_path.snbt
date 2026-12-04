@@ -18,7 +18,7 @@
 			description: [
 				"&6You are here: &fPeasant (Tier 0)"
 				"&6Next: &fdefeat the Bandit Lord at &ethe Bandit Fort&f."
-				"&6How to find it: &fUse the explorer map from Ser Aldric (right-click it). The fort is a smoking palisade on the old road; follow it east from spawn."
+				"&6How to find it: &fFinish the 'Ser Aldric' quest: its reward is a map to the nearest Bandit Fort (a wooden palisade in plains and forests, usually a few hundred blocks out)."
 				"&aRecommended: level 8-12, full iron, shield, food. See 'Prepare for the Bandit Lord'."
 				"&7Unsure? Right-click Ser Aldric: he prints the next step. Done when the gate opens."
 			]
