@@ -56,6 +56,11 @@
 					entity: "crownfall:cursed_templar"
 					value: 15L
 				}
+				{
+					id: "43D4674EAFA4329E"
+					type: "gamestage"
+					stage: "crownfall:gate_1"
+				}
 			]
 			rewards: [
 				{
@@ -86,6 +91,11 @@
 					type: "kill"
 					entity: "crownfall:thornling"
 					value: 20L
+				}
+				{
+					id: "1123951143B69876"
+					type: "gamestage"
+					stage: "crownfall:gate_2"
 				}
 			]
 			rewards: [
@@ -118,6 +128,11 @@
 					entity: "crownfall:dwarven_automaton"
 					value: 20L
 				}
+				{
+					id: "637C5251D15DD2EB"
+					type: "gamestage"
+					stage: "crownfall:gate_3"
+				}
 			]
 			rewards: [
 				{
@@ -148,6 +163,11 @@
 					type: "kill"
 					entity: "crownfall:tide_wraith"
 					value: 20L
+				}
+				{
+					id: "4972765D737B951D"
+					type: "gamestage"
+					stage: "crownfall:gate_4"
 				}
 			]
 			rewards: [
@@ -180,6 +200,11 @@
 					entity: "crownfall:hollow_cultist"
 					value: 25L
 				}
+				{
+					id: "5DB00F96A2D7AAA0"
+					type: "gamestage"
+					stage: "crownfall:gate_5"
+				}
 			]
 			rewards: [
 				{
@@ -210,6 +235,11 @@
 					type: "kill"
 					entity: "minecraft:shulker"
 					value: 20L
+				}
+				{
+					id: "12AB6C10E475E776"
+					type: "gamestage"
+					stage: "crownfall:gate_6"
 				}
 			]
 			rewards: [
@@ -242,6 +272,11 @@
 					entity: "crownfall:hollow_soldier"
 					value: 30L
 				}
+				{
+					id: "2F035EEE540C9ADF"
+					type: "gamestage"
+					stage: "crownfall:gate_7"
+				}
 			]
 			rewards: [
 				{
@@ -272,6 +307,11 @@
 					type: "kill"
 					entity: "crownfall:mire_hag"
 					value: 8L
+				}
+				{
+					id: "7390257CBDFDB221"
+					type: "gamestage"
+					stage: "crownfall:gate_2"
 				}
 			]
 			rewards: [
@@ -304,6 +344,11 @@
 					entity: "crownfall:ember_salamander"
 					value: 20L
 				}
+				{
+					id: "5E59AD969DB94242"
+					type: "gamestage"
+					stage: "crownfall:gate_3"
+				}
 			]
 			rewards: [
 				{
@@ -335,6 +380,11 @@
 					entity: "crownfall:coral_knight"
 					value: 15L
 				}
+				{
+					id: "5DC0B4D7A72D398E"
+					type: "gamestage"
+					stage: "crownfall:gate_4"
+				}
 			]
 			rewards: [
 				{
@@ -365,6 +415,11 @@
 					type: "kill"
 					entity: "crownfall:grave_hound"
 					value: 25L
+				}
+				{
+					id: "5ABBC41EAAA1508B"
+					type: "gamestage"
+					stage: "crownfall:gate_5"
 				}
 			]
 			rewards: [
@@ -428,6 +483,11 @@
 					entity: "crownfall:fallen_paladin"
 					value: 1L
 				}
+				{
+					id: "4A1FBBDDBE42371C"
+					type: "gamestage"
+					stage: "crownfall:gate_1"
+				}
 			]
 			rewards: [
 				{
@@ -458,6 +518,11 @@
 					type: "kill"
 					entity: "crownfall:witch_queen"
 					value: 1L
+				}
+				{
+					id: "79358AAC863A70EE"
+					type: "gamestage"
+					stage: "crownfall:gate_2"
 				}
 			]
 			rewards: [
@@ -490,6 +555,11 @@
 					entity: "crownfall:forgefather"
 					value: 1L
 				}
+				{
+					id: "1D7755F478DE5367"
+					type: "gamestage"
+					stage: "crownfall:gate_3"
+				}
 			]
 			rewards: [
 				{
@@ -520,6 +590,11 @@
 					type: "kill"
 					entity: "crownfall:gilded_colossus"
 					value: 1L
+				}
+				{
+					id: "5EA439027142F2FA"
+					type: "gamestage"
+					stage: "crownfall:gate_4"
 				}
 			]
 			rewards: [
@@ -552,6 +627,11 @@
 					entity: "crownfall:hollow_king"
 					value: 1L
 				}
+				{
+					id: "5168A4165A57648C"
+					type: "gamestage"
+					stage: "crownfall:gate_5"
+				}
 			]
 			rewards: [
 				{
@@ -582,6 +662,11 @@
 					type: "kill"
 					entity: "crownfall:siege_warlord"
 					value: 1L
+				}
+				{
+					id: "1CB3471F7FBC99B8"
+					type: "gamestage"
+					stage: "crownfall:gate_4"
 				}
 			]
 			rewards: [

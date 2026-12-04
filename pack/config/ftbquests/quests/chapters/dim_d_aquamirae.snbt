@@ -81,6 +81,11 @@
 					type: "structure"
 					structure: "aquamirae:pirate_ship"
 				}
+				{
+					id: "14546B4494A0FECC"
+					type: "gamestage"
+					stage: "crownfall:gate_1"
+				}
 			]
 			rewards: [
 				{

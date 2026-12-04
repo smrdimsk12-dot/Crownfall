@@ -57,6 +57,11 @@
 					type: "structure"
 					structure: "minecraft:ancient_city"
 				}
+				{
+					id: "363A476DC825FF9D"
+					type: "gamestage"
+					stage: "crownfall:gate_5"
+				}
 			]
 			rewards: [
 				{

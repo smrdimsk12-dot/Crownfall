@@ -51,6 +51,11 @@
 					entity: "minecraft:zombie"
 					value: 12L
 				}
+				{
+					id: "5F6B17979FCD992D"
+					type: "gamestage"
+					stage: "crownfall:gate_2"
+				}
 			]
 			rewards: [
 				{
@@ -80,6 +85,11 @@
 					type: "kill"
 					entity: "minecraft:drowned"
 					value: 12L
+				}
+				{
+					id: "63FBE4C7C35122A1"
+					type: "gamestage"
+					stage: "crownfall:gate_2"
 				}
 			]
 			rewards: [
@@ -111,6 +121,11 @@
 					entity: "minecraft:iron_golem"
 					value: 12L
 				}
+				{
+					id: "1DA999A59EDE0BAC"
+					type: "gamestage"
+					stage: "crownfall:gate_2"
+				}
 			]
 			rewards: [
 				{
@@ -140,6 +155,11 @@
 					type: "kill"
 					entity: "crownfall:thornling"
 					value: 12L
+				}
+				{
+					id: "12B52E7BE96E2BDA"
+					type: "gamestage"
+					stage: "crownfall:gate_2"
 				}
 			]
 			rewards: [
@@ -171,6 +191,11 @@
 					entity: "minecraft:blaze"
 					value: 12L
 				}
+				{
+					id: "1EC8065A1D0AB1E6"
+					type: "gamestage"
+					stage: "crownfall:gate_2"
+				}
 			]
 			rewards: [
 				{
@@ -200,6 +225,11 @@
 					type: "kill"
 					entity: "crownfall:grave_hound"
 					value: 12L
+				}
+				{
+					id: "49E310897A6297BB"
+					type: "gamestage"
+					stage: "crownfall:gate_2"
 				}
 			]
 			rewards: [

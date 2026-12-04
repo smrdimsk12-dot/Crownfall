@@ -296,6 +296,11 @@
 					id: "2539E2A35909C19F"
 					type: "checkmark"
 				}
+				{
+					id: "4B4DCF50F058473D"
+					type: "gamestage"
+					stage: "crownfall:gate_6"
+				}
 			]
 			rewards: [
 				{

@@ -88,6 +88,11 @@
 					advancement: "minecraft:husbandry/axolotl_in_a_bucket"
 					criterion: ""
 				}
+				{
+					id: "10C19F013D139416"
+					type: "gamestage"
+					stage: "crownfall:gate_1"
+				}
 			]
 			rewards: [
 				{

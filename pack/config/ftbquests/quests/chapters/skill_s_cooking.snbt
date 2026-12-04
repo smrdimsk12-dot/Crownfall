@@ -88,6 +88,11 @@
 					advancement: "minecraft:husbandry/balanced_diet"
 					criterion: ""
 				}
+				{
+					id: "353AA50B7AF910B9"
+					type: "gamestage"
+					stage: "crownfall:gate_2"
+				}
 			]
 			rewards: [
 				{

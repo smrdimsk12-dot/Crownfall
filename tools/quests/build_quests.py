@@ -10,6 +10,7 @@ from collections import defaultdict
 HERE = pathlib.Path(__file__).resolve().parent
 sys.path.insert(0, str(HERE)); sys.path.insert(0, str(HERE / "chapters"))
 from qdsl import hid  # noqa: E402
+import tiers  # noqa: E402
 
 ROOT = HERE.parent.parent
 OUT = ROOT / "pack/config/ftbquests/quests"
@@ -112,6 +113,7 @@ def load_groups():
             m = importlib.util.module_from_spec(spec); spec.loader.exec_module(m)
             chapters += m.CHAPTERS
         out.append((gkey, gtitle, gicon, chapters))
+    tiers.apply_locks(out)   # lock rewards above the quest's tier behind a gate stage task
     return out
 
 # ---------- layout ----------

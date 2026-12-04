@@ -26,6 +26,11 @@
 					advancement: "minecraft:adventure/adventuring_time"
 					criterion: ""
 				}
+				{
+					id: "50E5DB4F175F244C"
+					type: "gamestage"
+					stage: "crownfall:gate_1"
+				}
 			]
 			rewards: [
 				{

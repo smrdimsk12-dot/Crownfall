@@ -72,6 +72,12 @@ def parse(path):
     if p.i != len(p.t): raise ValueError("trailing data")
     return v
 
+
+def check_reward_tiers(errs):
+    sys.path.insert(0, str(ROOT / "tools/quests")); sys.path.insert(0, str(ROOT / "tools/quests/chapters"))
+    import build_quests as bq, tiers
+    errs += tiers.violations(bq.load_groups())
+
 def main():
     errs, warns = [], []
     ids = Counter(); where = {}
@@ -156,6 +162,7 @@ def main():
     for c in unlisted: errs.append("crownfall id not in mod and not in pending_ids.txt: " + c)
     if unknown_ns:
         for ns, v in sorted(unknown_ns.items()): errs.append("unknown namespace %s: %s" % (ns, sorted(v)[:3]))
+    check_reward_tiers(errs)
     total = sum(counts.values())
     print("quests per group:"); [print("  %-36s %d" % kv) for kv in counts.items()]
     print("total quests:", total, "| chapters:", len(per_chapter), "| unique ids:", len(ids), "| pending crownfall ids used:", len([c for c in crown if c in pend]))

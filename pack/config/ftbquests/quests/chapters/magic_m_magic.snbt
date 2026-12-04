@@ -177,6 +177,11 @@
 					entity: "minecraft:evoker"
 					value: 3L
 				}
+				{
+					id: "255D8730AF85AEE0"
+					type: "gamestage"
+					stage: "crownfall:gate_1"
+				}
 			]
 			rewards: [
 				{
@@ -273,6 +278,11 @@
 					type: "kill"
 					entity: "crownfall:storm_elemental"
 					value: 6L
+				}
+				{
+					id: "5B70528531F87286"
+					type: "gamestage"
+					stage: "crownfall:gate_5"
 				}
 			]
 			rewards: [
@@ -444,6 +454,11 @@
 					id: "65445F26EA16E246"
 					type: "checkmark"
 				}
+				{
+					id: "4B8B2CA0CE87BE08"
+					type: "gamestage"
+					stage: "crownfall:gate_3"
+				}
 			]
 			rewards: [
 				{
@@ -467,6 +482,11 @@
 					type: "kill"
 					entity: "crownfall:forgefather"
 					value: 1L
+				}
+				{
+					id: "518AF1AB1E0ABC51"
+					type: "gamestage"
+					stage: "crownfall:gate_3"
 				}
 			]
 			rewards: [

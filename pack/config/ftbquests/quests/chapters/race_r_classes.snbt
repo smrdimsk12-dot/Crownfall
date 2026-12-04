@@ -195,6 +195,11 @@
 					type: "gamestage"
 					stage: "crownfall:gate_1"
 				}
+				{
+					id: "3433201C6047CCD5"
+					type: "gamestage"
+					stage: "crownfall:gate_2"
+				}
 			]
 			rewards: [
 				{
@@ -598,6 +603,11 @@
 					type: "gamestage"
 					stage: "crownfall:gate_1"
 				}
+				{
+					id: "1EAD4375F15E205E"
+					type: "gamestage"
+					stage: "crownfall:gate_2"
+				}
 			]
 			rewards: [
 				{
@@ -797,6 +807,11 @@
 					id: "1A9D7D94BA1233DC"
 					type: "gamestage"
 					stage: "crownfall:gate_1"
+				}
+				{
+					id: "230CB718315C7A64"
+					type: "gamestage"
+					stage: "crownfall:gate_2"
 				}
 			]
 			rewards: [
@@ -1000,6 +1015,11 @@
 					id: "5BA880EDD69883FA"
 					type: "gamestage"
 					stage: "crownfall:gate_1"
+				}
+				{
+					id: "1009C6CE7EA21147"
+					type: "gamestage"
+					stage: "crownfall:gate_2"
 				}
 			]
 			rewards: [

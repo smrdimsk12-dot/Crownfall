@@ -187,6 +187,11 @@
 					item: {id: "crownfall:knights_pennon", Count: 1}
 					count: 1L
 				}
+				{
+					id: "1090B8FA89C7AA89"
+					type: "gamestage"
+					stage: "crownfall:gate_1"
+				}
 			]
 			rewards: [
 				{
@@ -270,6 +275,11 @@
 					item: {id: "crownfall:heartwood_seed", Count: 1}
 					count: 1L
 				}
+				{
+					id: "227F7E05E7555DFB"
+					type: "gamestage"
+					stage: "crownfall:gate_2"
+				}
 			]
 			rewards: [
 				{
@@ -352,6 +362,11 @@
 					type: "item"
 					item: {id: "crownfall:beard_clasp", Count: 1}
 					count: 1L
+				}
+				{
+					id: "54ED0EB89E670303"
+					type: "gamestage"
+					stage: "crownfall:gate_3"
 				}
 			]
 			rewards: [
@@ -442,6 +457,11 @@
 					item: {id: "crownfall:rope_knot_belt", Count: 1}
 					count: 1L
 				}
+				{
+					id: "4931E21990D5F452"
+					type: "gamestage"
+					stage: "crownfall:gate_4"
+				}
 			]
 			rewards: [
 				{
@@ -512,6 +532,11 @@
 					type: "item"
 					item: {id: "crownfall:crypt_lantern_charm", Count: 1}
 					count: 1L
+				}
+				{
+					id: "37FDE4A35353F7E7"
+					type: "gamestage"
+					stage: "crownfall:gate_5"
 				}
 			]
 			rewards: [
