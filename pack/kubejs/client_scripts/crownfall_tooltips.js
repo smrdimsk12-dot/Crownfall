@@ -8,7 +8,7 @@ const $GameStageHelper = Java.loadClass('net.darkhax.gamestages.GameStageHelper'
 const $Screen = Java.loadClass('net.minecraft.client.gui.screens.Screen')
 
 function crownfallHasGate(player, stage) {
-  try { return $GameStageHelper.clientHasStage(player, stage) } catch (e) {}
+  try { return $GameStageHelper.hasStage(player, stage) } catch (e) {}
   try { return player.stages.has(stage) } catch (e) {}
   return true // unknown: show nothing rather than a wrong lock
 }
