@@ -25,7 +25,7 @@
 			id: "651F9568F829CECF"
 			tasks: [
 				{
-					id: "D8480C303A894C28"
+					id: "58480C303A894C28"
 					type: "checkmark"
 				}
 			]
@@ -93,7 +93,7 @@
 			]
 			rewards: [
 				{
-					id: "AB16ACBE5441E322"
+					id: "2B16ACBE5441E322"
 					type: "item"
 					item: {id: "lightmanscurrency:coin_copper", Count: 1}
 					count: 2
@@ -122,7 +122,7 @@
 			]
 			rewards: [
 				{
-					id: "EE1173D5CF6E31FE"
+					id: "6E1173D5CF6E31FE"
 					type: "item"
 					item: {id: "lightmanscurrency:coin_copper", Count: 1}
 					count: 2
@@ -152,7 +152,7 @@
 			]
 			rewards: [
 				{
-					id: "EB855D5D0DA6DB66"
+					id: "6B855D5D0DA6DB66"
 					type: "item"
 					item: {id: "lightmanscurrency:coin_copper", Count: 1}
 					count: 2
@@ -173,16 +173,16 @@
 				"&fThe ladder: &eBandit Lord &f> &eFallen Paladin &f> &eThornmother &f> &eForgefather &f> &eDrowned King &f> &eHollow King &f> &eStorm Paladin &f> &eEnder Dragon &f> &eHollow Emperor&f."
 			]
 			dependencies: ["29964320729D34EE"]
-			id: "82A450DAD51A6544"
+			id: "12A450DAD51A6544"
 			tasks: [
 				{
-					id: "AC080FAB43685F63"
+					id: "31EE91F51C705859"
 					type: "checkmark"
 				}
 			]
 			rewards: [
 				{
-					id: "E0DA11E0C4187157"
+					id: "1DDCB45F56570B15"
 					type: "item"
 					item: {id: "lightmanscurrency:coin_copper", Count: 1}
 					count: 2
@@ -201,7 +201,7 @@
 				"&fRight-click it to read it. Each one unlocks a page of the Chronicle with the memory behind it."
 				"&aKeep them safe. They are worth reading, and the whole story is told through them."
 			]
-			dependencies: ["82A450DAD51A6544"]
+			dependencies: ["12A450DAD51A6544"]
 			id: "432339601E66FB74"
 			tasks: [
 				{
@@ -230,17 +230,17 @@
 				"&fTravel costs XP or items, so keep a spare stack in your pack."
 				"&aAttune a waystone near every base and every boss arena. A fast way home after a wipe is worth gold."
 			]
-			dependencies: ["82A450DAD51A6544"]
-			id: "E71F322B963BAB73"
+			dependencies: ["12A450DAD51A6544"]
+			id: "671F322B963BAB73"
 			tasks: [
 				{
-					id: "1F072C92FDCD4420"
+					id: "32AF1F7C51E09F10"
 					type: "checkmark"
 				}
 			]
 			rewards: [
 				{
-					id: "71D3D045683FBA5F"
+					id: "1CC173B40672C985"
 					type: "item"
 					item: {id: "lightmanscurrency:coin_copper", Count: 1}
 					count: 2
@@ -260,17 +260,17 @@
 				"&aYour Kingdom chapter walks you through it step by step."
 				"&cRaiders and the Siege Warlord attack bigger colonies. Build guard towers and a barracks."
 			]
-			dependencies: ["82A450DAD51A6544"]
+			dependencies: ["12A450DAD51A6544"]
 			id: "6C90643AE3F7EBCF"
 			tasks: [
 				{
-					id: "9B5447023C586AB0"
+					id: "1B5447023C586AB0"
 					type: "checkmark"
 				}
 			]
 			rewards: [
 				{
-					id: "AF70B2B2313B328D"
+					id: "2F70B2B2313B328D"
 					type: "item"
 					item: {id: "lightmanscurrency:coin_copper", Count: 1}
 					count: 2
@@ -300,7 +300,7 @@
 			]
 			rewards: [
 				{
-					id: "9F0B8EF99F605FA9"
+					id: "1F0B8EF99F605FA9"
 					type: "item"
 					item: {id: "lightmanscurrency:coin_copper", Count: 1}
 					count: 2
@@ -324,13 +324,13 @@
 			id: "109276D624EE8478"
 			tasks: [
 				{
-					id: "E7D4842872C15BF6"
+					id: "67D4842872C15BF6"
 					type: "checkmark"
 				}
 			]
 			rewards: [
 				{
-					id: "9F3DD96A375D9948"
+					id: "1F3DD96A375D9948"
 					type: "item"
 					item: {id: "lightmanscurrency:coin_copper", Count: 1}
 					count: 2
@@ -351,22 +351,22 @@
 				"&aExplorer maps rewarded by quests point you to the next place. Right-click a map to see the marker."
 			]
 			dependencies: ["109276D624EE8478"]
-			id: "E6C0B99975497E92"
+			id: "66C0B99975497E92"
 			tasks: [
 				{
-					id: "EC06BCFFCEB1A44D"
+					id: "57475CF524F232CB"
 					type: "checkmark"
 				}
 			]
 			rewards: [
 				{
-					id: "7D4F675F6C2179B8"
+					id: "12031161D531980E"
 					type: "item"
 					item: {id: "lightmanscurrency:coin_copper", Count: 1}
 					count: 5
 				}
 				{
-					id: "70C694392499AA5C"
+					id: "20029FF1012D1894"
 					type: "xp"
 					xp: 30
 				}

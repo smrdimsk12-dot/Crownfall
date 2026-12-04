@@ -1,5 +1,5 @@
 {
-	id: "886CBD336C83D321"
+	id: "186CBD336C83D321"
 	group: "51D798F6C5D149F3"
 	order_index: 46
 	filename: "magic_m_magic"
@@ -19,10 +19,10 @@
 				"Magic is a door that only opens inward."
 				"Learn your first spell in a spellbook."
 			]
-			id: "9EEBB77CA9B2D236"
+			id: "1EEBB77CA9B2D236"
 			tasks: [
 				{
-					id: "3BB2564DE171208A"
+					id: "4193B1ACABEB93FD"
 					type: "advancement"
 					advancement: "minecraft:story/enchant_item"
 					criterion: ""
@@ -30,12 +30,12 @@
 			]
 			rewards: [
 				{
-					id: "BA3B75E9E431EB15"
+					id: "2AC5AAEB500F66EF"
 					type: "xp"
 					xp: 60
 				}
 				{
-					id: "3F6BD9940CAE08D5"
+					id: "7B9D98B3B742B2B1"
 					type: "item"
 					item: {id: "lightmanscurrency:coin_copper", Count: 1}
 					count: 8
@@ -48,11 +48,11 @@
 			y: -1.5d
 			subtitle: "Craft a spell book."
 			description: ["Pages that hum.", "Craft a spell book."]
-			dependencies: ["9EEBB77CA9B2D236"]
-			id: "9537C2C902054BBC"
+			dependencies: ["1EEBB77CA9B2D236"]
+			id: "1537C2C902054BBC"
 			tasks: [
 				{
-					id: "781AECD4E15BE0BC"
+					id: "1489D5C898A2E0E5"
 					type: "item"
 					item: {id: "irons_spellbooks:copper_spell_book", Count: 1}
 					count: 1L
@@ -60,7 +60,7 @@
 			]
 			rewards: [
 				{
-					id: "7A01B93DA9C03067"
+					id: "1B481386A4A32DD7"
 					type: "xp"
 					xp: 80
 				}
@@ -72,7 +72,7 @@
 			y: -2.25d
 			subtitle: "Craft an inscription table."
 			description: ["Ink is mana in a bottle.", "Craft an inscription table."]
-			dependencies: ["9537C2C902054BBC"]
+			dependencies: ["1537C2C902054BBC"]
 			id: "2F92F0EBB56F7DF4"
 			tasks: [
 				{
@@ -96,11 +96,11 @@
 			y: 0.0d
 			subtitle: "Craft a worn notebook."
 			description: ["Ars Nouveau begins with a book and a promise.", "Craft a worn notebook."]
-			dependencies: ["9EEBB77CA9B2D236"]
-			id: "8F59AD5608FFCA08"
+			dependencies: ["1EEBB77CA9B2D236"]
+			id: "1F59AD5608FFCA08"
 			tasks: [
 				{
-					id: "AE50B2FBD92E7977"
+					id: "7B7CF341CB1EE9E1"
 					type: "item"
 					item: {id: "ars_nouveau:worn_notebook", Count: 1}
 					count: 1L
@@ -108,7 +108,7 @@
 			]
 			rewards: [
 				{
-					id: "177862134FF3FB64"
+					id: "1F6E92CBF6BF84B0"
 					type: "xp"
 					xp: 60
 				}
@@ -120,11 +120,11 @@
 			y: -0.75d
 			subtitle: "Craft a source jar."
 			description: ["The world is full of magic if you look.", "Craft a source jar."]
-			dependencies: ["8F59AD5608FFCA08"]
-			id: "B7DE3EB89204CFFF"
+			dependencies: ["1F59AD5608FFCA08"]
+			id: "37DE3EB89204CFFF"
 			tasks: [
 				{
-					id: "65C27FA5FA808640"
+					id: "69BC4AE6BEC6155A"
 					type: "item"
 					item: {id: "ars_nouveau:source_jar", Count: 1}
 					count: 1L
@@ -132,7 +132,7 @@
 			]
 			rewards: [
 				{
-					id: "C61A094512312B34"
+					id: "75F610A39919C7A7"
 					type: "item"
 					item: {id: "lightmanscurrency:coin_iron", Count: 1}
 				}
@@ -144,11 +144,11 @@
 			y: -0.75d
 			subtitle: "Craft a novice spell book."
 			description: ["Ars Nouveau spell, first cast.", "Craft a novice spell book."]
-			dependencies: ["B7DE3EB89204CFFF"]
-			id: "DDDDF92F2A066E59"
+			dependencies: ["37DE3EB89204CFFF"]
+			id: "5DDDF92F2A066E59"
 			tasks: [
 				{
-					id: "D013F3D4D56C586F"
+					id: "7FACE8364FD0F9A1"
 					type: "item"
 					item: {id: "ars_nouveau:novice_spell_book", Count: 1}
 					count: 1L
@@ -156,7 +156,7 @@
 			]
 			rewards: [
 				{
-					id: "6B406EBEF7E4C580"
+					id: "1A84ECF6C74DEDC0"
 					type: "xp"
 					xp: 100
 				}
@@ -168,11 +168,11 @@
 			y: 0.75d
 			subtitle: "Defeat evokers."
 			description: ["Illagers do it badly. You can do it well.", "Defeat evokers."]
-			dependencies: ["9537C2C902054BBC"]
+			dependencies: ["1537C2C902054BBC"]
 			id: "450AABC21B29E952"
 			tasks: [
 				{
-					id: "8080B9E76185F322"
+					id: "1080B9E76185F322"
 					type: "kill"
 					entity: "minecraft:evoker"
 					value: 3L
@@ -182,7 +182,7 @@
 				{
 					id: "629A8E5F3BFAF4F1"
 					type: "random"
-					table_id: -6736341646643989311L
+					table_id: 1334108885603939521L
 				}
 			]
 		}
@@ -192,18 +192,18 @@
 			y: -1.5d
 			subtitle: "Reach the Knight's Seal."
 			description: ["Tier 2 spells require a tier of stage.", "Reach the Knight's Seal."]
-			dependencies: ["450AABC21B29E952", "DDDDF92F2A066E59"]
-			id: "97472C6C7D6ADB30"
+			dependencies: ["450AABC21B29E952", "5DDDF92F2A066E59"]
+			id: "17472C6C7D6ADB30"
 			tasks: [
 				{
-					id: "F11E9F36EA27D1A0"
+					id: "17F10AC210D2C5B0"
 					type: "gamestage"
 					stage: "crownfall:gate_2"
 				}
 			]
 			rewards: [
 				{
-					id: "B4CBED77FC60EF9A"
+					id: "74B32B8930F969D9"
 					type: "xp"
 					xp: 150
 				}
@@ -215,11 +215,11 @@
 			y: -2.25d
 			subtitle: "Defeat blazes with fire spells."
 			description: ["Fire is honest.", "Defeat blazes with fire spells."]
-			dependencies: ["97472C6C7D6ADB30"]
+			dependencies: ["17472C6C7D6ADB30"]
 			id: "5951197619A14C5E"
 			tasks: [
 				{
-					id: "D62CB35195881DEA"
+					id: "562CB35195881DEA"
 					type: "kill"
 					entity: "minecraft:blaze"
 					value: 6L
@@ -227,7 +227,7 @@
 			]
 			rewards: [
 				{
-					id: "A543641FB3EE5F56"
+					id: "2543641FB3EE5F56"
 					type: "item"
 					item: {id: "lightmanscurrency:coin_iron", Count: 1}
 					count: 3
@@ -240,11 +240,11 @@
 			y: -0.75d
 			subtitle: "Defeat strays."
 			description: ["Cold is patient.", "Defeat strays."]
-			dependencies: ["97472C6C7D6ADB30"]
-			id: "B9FEF0EE43299975"
+			dependencies: ["17472C6C7D6ADB30"]
+			id: "39FEF0EE43299975"
 			tasks: [
 				{
-					id: "AD0583E4F4F5D598"
+					id: "170A45BFF9683944"
 					type: "kill"
 					entity: "minecraft:stray"
 					value: 8L
@@ -252,7 +252,7 @@
 			]
 			rewards: [
 				{
-					id: "7C662021B122A65B"
+					id: "6C794E59CF1A2B0E"
 					type: "item"
 					item: {id: "lightmanscurrency:coin_iron", Count: 1}
 					count: 3
@@ -265,7 +265,7 @@
 			y: 0.75d
 			subtitle: "Defeat storm elementals."
 			description: ["The sky's own sword.", "Defeat storm elementals."]
-			dependencies: ["97472C6C7D6ADB30"]
+			dependencies: ["17472C6C7D6ADB30"]
 			id: "51A846D459C3C426"
 			tasks: [
 				{
@@ -289,11 +289,11 @@
 			y: 2.25d
 			subtitle: "Defeat hollow cultists."
 			description: ["Light against the hollow.", "Defeat hollow cultists."]
-			dependencies: ["97472C6C7D6ADB30"]
+			dependencies: ["17472C6C7D6ADB30"]
 			id: "7704F5A2725B83A6"
 			tasks: [
 				{
-					id: "B448ADCCF89BA527"
+					id: "3448ADCCF89BA527"
 					type: "kill"
 					entity: "crownfall:hollow_cultist"
 					value: 8L
@@ -301,7 +301,7 @@
 			]
 			rewards: [
 				{
-					id: "E60B9E93E9B2F28E"
+					id: "660B9E93E9B2F28E"
 					type: "item"
 					item: {id: "lightmanscurrency:coin_gold", Count: 1}
 					count: 2
@@ -314,11 +314,11 @@
 			y: -2.25d
 			subtitle: "Defeat vampires or hags."
 			description: ["A price, always.", "Defeat vampires or hags."]
-			dependencies: ["97472C6C7D6ADB30"]
-			id: "B21A494321C2CDA4"
+			dependencies: ["17472C6C7D6ADB30"]
+			id: "321A494321C2CDA4"
 			tasks: [
 				{
-					id: "CEC758D16E5B53DA"
+					id: "256D8C3788FC3219"
 					type: "kill"
 					entity: "crownfall:mire_hag"
 					value: 2L
@@ -326,7 +326,7 @@
 			]
 			rewards: [
 				{
-					id: "FA18D7B392B9FCB9"
+					id: "50F6A598429515D3"
 					type: "item"
 					item: {id: "lightmanscurrency:coin_iron", Count: 1}
 					count: 3
@@ -339,11 +339,11 @@
 			y: -0.75d
 			subtitle: "Defeat endermen."
 			description: ["Space bends for the patient.", "Defeat endermen."]
-			dependencies: ["97472C6C7D6ADB30"]
-			id: "AFF23F898A4DC2FF"
+			dependencies: ["17472C6C7D6ADB30"]
+			id: "1FF23F898A4DC2FF"
 			tasks: [
 				{
-					id: "A0906D570C8EEDBA"
+					id: "3C7B4FD1A4AFC4ED"
 					type: "kill"
 					entity: "minecraft:enderman"
 					value: 10L
@@ -351,7 +351,7 @@
 			]
 			rewards: [
 				{
-					id: "231CEDDE812400F7"
+					id: "142E836920226CB9"
 					type: "item"
 					item: {id: "lightmanscurrency:coin_gold", Count: 1}
 					count: 3
@@ -364,7 +364,7 @@
 			y: 0.75d
 			subtitle: "Defeat thornlings."
 			description: ["Roots and rain.", "Defeat thornlings."]
-			dependencies: ["97472C6C7D6ADB30"]
+			dependencies: ["17472C6C7D6ADB30"]
 			id: "2C881247BB3B3A62"
 			tasks: [
 				{
@@ -389,11 +389,11 @@
 			y: 0.0d
 			subtitle: "Defeat the Night Lich."
 			description: ["Big, loud and dangerous.", "Defeat the Night Lich."]
-			dependencies: ["5951197619A14C5E", "B9FEF0EE43299975"]
-			id: "A211AF6C80FC5014"
+			dependencies: ["5951197619A14C5E", "39FEF0EE43299975"]
+			id: "1211AF6C80FC5014"
 			tasks: [
 				{
-					id: "B533DC21C945B219"
+					id: "4A6665FBADC1BBA1"
 					type: "kill"
 					entity: "bosses_of_mass_destruction:lich"
 					value: 1L
@@ -401,7 +401,7 @@
 			]
 			rewards: [
 				{
-					id: "53DB2A949863F5AD"
+					id: "23AEB6EFB609A180"
 					type: "random"
 					table_id: 1742597412718887102L
 				}
@@ -413,7 +413,7 @@
 			y: 0.0d
 			subtitle: "Summon a familiar."
 			description: ["A creature of your own making.", "Summon a familiar."]
-			dependencies: ["DDDDF92F2A066E59"]
+			dependencies: ["5DDDF92F2A066E59"]
 			id: "1ADCA7F6F2ACB453"
 			tasks: [
 				{
@@ -425,7 +425,7 @@
 			]
 			rewards: [
 				{
-					id: "F1757CAAC3C2FED0"
+					id: "71757CAAC3C2FED0"
 					type: "xp"
 					xp: 150
 				}
@@ -438,16 +438,16 @@
 			subtitle: "Learn any five glyphs."
 			description: ["More glyphs, more mind.", "Learn any five glyphs."]
 			dependencies: ["1ADCA7F6F2ACB453"]
-			id: "A0D6C0733B948A72"
+			id: "20D6C0733B948A72"
 			tasks: [
 				{
-					id: "AE7A3CCF7A7F4A97"
+					id: "65445F26EA16E246"
 					type: "checkmark"
 				}
 			]
 			rewards: [
 				{
-					id: "38A0B10FA8F7B8CE"
+					id: "10FEB3B64EEFD9F2"
 					type: "random"
 					table_id: 3229382233231291281L
 				}
@@ -459,7 +459,7 @@
 			y: 0.0d
 			subtitle: "Defeat the Forgefather with a spell."
 			description: ["The sword and the book agree.", "Defeat the Forgefather with a spell."]
-			dependencies: ["A211AF6C80FC5014"]
+			dependencies: ["1211AF6C80FC5014"]
 			id: "4386F34E19B97A9B"
 			tasks: [
 				{
@@ -471,7 +471,7 @@
 			]
 			rewards: [
 				{
-					id: "A191DBDB5FC483C1"
+					id: "1191DBDB5FC483C1"
 					type: "random"
 					table_id: 1511911973849219147L
 				}
@@ -486,16 +486,16 @@
 				"Magic made visible."
 				"Complete the Second Circle and defeat the Drowned King."
 			]
-			dependencies: ["4386F34E19B97A9B", "A0D6C0733B948A72"]
-			id: "ED0449A9AA6D4716"
+			dependencies: ["4386F34E19B97A9B", "20D6C0733B948A72"]
+			id: "6D0449A9AA6D4716"
 			tasks: [
 				{
-					id: "A27BEA9C0BD81521"
+					id: "226324DE30121FDA"
 					type: "gamestage"
 					stage: "crownfall:gate_5"
 				}
 				{
-					id: "6391628002E30663"
+					id: "77873BFBD6547E81"
 					type: "kill"
 					entity: "crownfall:drowned_king"
 					value: 1L
@@ -503,9 +503,9 @@
 			]
 			rewards: [
 				{
-					id: "5A898AAD4FDB969D"
+					id: "7DD8D7C6640BCB22"
 					type: "random"
-					table_id: -694988975355533974L
+					table_id: 8528383061499241834L
 				}
 			]
 		}
@@ -515,7 +515,7 @@
 			y: 1.5d
 			subtitle: "Craft an elemental focus."
 			description: ["The four elements, in one hand.", "Craft an elemental focus."]
-			dependencies: ["DDDDF92F2A066E59"]
+			dependencies: ["5DDDF92F2A066E59"]
 			id: "11668EF0A59987C4"
 			tasks: [
 				{
@@ -540,11 +540,11 @@
 			y: 1.5d
 			subtitle: "Craft a hexerei broom."
 			description: ["A broom, a book, a cauldron.", "Craft a hexerei broom."]
-			dependencies: ["9EEBB77CA9B2D236"]
+			dependencies: ["1EEBB77CA9B2D236"]
 			id: "69411C220E657678"
 			tasks: [
 				{
-					id: "CC51895A2BB1BD54"
+					id: "4C51895A2BB1BD54"
 					type: "item"
 					item: {id: "hexerei:broom", Count: 1}
 					count: 1L
@@ -552,7 +552,7 @@
 			]
 			rewards: [
 				{
-					id: "ADFA078272DB2213"
+					id: "1DFA078272DB2213"
 					type: "item"
 					item: {id: "lightmanscurrency:coin_iron", Count: 1}
 					count: 3
@@ -566,10 +566,10 @@
 			subtitle: "Craft a ritual dowsing rod."
 			description: ["The deep rites.", "Craft a ritual dowsing rod."]
 			dependencies: ["69411C220E657678"]
-			id: "AFE949C37CA91115"
+			id: "1FE949C37CA91115"
 			tasks: [
 				{
-					id: "346B76A3B374B250"
+					id: "14EB77E01799D806"
 					type: "item"
 					item: {id: "occultism:divination_rod", Count: 1}
 					count: 1L
@@ -577,7 +577,7 @@
 			]
 			rewards: [
 				{
-					id: "A485EA3E7EBF225F"
+					id: "54582EE0B9379D44"
 					type: "item"
 					item: {id: "lightmanscurrency:coin_iron", Count: 1}
 					count: 3
@@ -590,11 +590,11 @@
 			y: 0.75d
 			subtitle: "Craft a hephaestus forge."
 			description: ["Knowledge has a price.", "Craft a hephaestus forge."]
-			dependencies: ["AFE949C37CA91115"]
-			id: "ADCBE02A74DC84D7"
+			dependencies: ["1FE949C37CA91115"]
+			id: "1DCBE02A74DC84D7"
 			tasks: [
 				{
-					id: "F325775391A40D10"
+					id: "216096CB4E277D99"
 					type: "item"
 					item: {id: "forbidden_arcanus:hephaestus_forge", Count: 1}
 					count: 1L
@@ -602,7 +602,7 @@
 			]
 			rewards: [
 				{
-					id: "AACBE493BBB6DA1D"
+					id: "1AB3FD62D8484B51"
 					type: "item"
 					item: {id: "lightmanscurrency:coin_gold", Count: 1}
 					count: 2
@@ -618,17 +618,17 @@
 				"The archmage's last lesson."
 				"Defeat the Hollow King and the Storm Paladin."
 			]
-			dependencies: ["ED0449A9AA6D4716", "51A846D459C3C426", "7704F5A2725B83A6"]
-			id: "E9572C28644EF700"
+			dependencies: ["6D0449A9AA6D4716", "51A846D459C3C426", "7704F5A2725B83A6"]
+			id: "69572C28644EF700"
 			tasks: [
 				{
-					id: "E035AF73E7148B17"
+					id: "7E6D4BACD704A703"
 					type: "kill"
 					entity: "crownfall:hollow_king"
 					value: 1L
 				}
 				{
-					id: "9EED60FB7AF7E8D1"
+					id: "1DAEC3DEC3770491"
 					type: "kill"
 					entity: "crownfall:storm_paladin"
 					value: 1L
@@ -636,12 +636,12 @@
 			]
 			rewards: [
 				{
-					id: "AE95906A78FD631D"
+					id: "7F371652DEDB20DF"
 					type: "random"
 					table_id: 3846517538521064725L
 				}
 				{
-					id: "23F49B0FC22BEE4D"
+					id: "67674D67D29FD7B2"
 					type: "item"
 					item: {id: "lightmanscurrency:coin_emerald", Count: 1}
 				}

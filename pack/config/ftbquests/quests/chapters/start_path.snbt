@@ -32,7 +32,7 @@
 			]
 			rewards: [
 				{
-					id: "F07F4889BAA469B5"
+					id: "707F4889BAA469B5"
 					type: "item"
 					item: {id: "lightmanscurrency:coin_copper", Count: 1}
 					count: 8
@@ -53,17 +53,17 @@
 				"&7Unsure? Right-click Ser Aldric: he prints the next step. Done when the gate opens."
 			]
 			dependencies: ["7250A209D165B6C6"]
-			id: "E4EF41F36CF4B30B"
+			id: "64EF41F36CF4B30B"
 			tasks: [
 				{
-					id: "F224CC15196FDFBA"
+					id: "5AF3967C92A9A52C"
 					type: "gamestage"
 					stage: "crownfall:gate_2"
 				}
 			]
 			rewards: [
 				{
-					id: "A870D904ACDE52D0"
+					id: "11CF57CA96329572"
 					type: "item"
 					item: {id: "lightmanscurrency:coin_iron", Count: 1}
 					count: 2
@@ -83,18 +83,18 @@
 				"&aRecommended: level 25-30, full Knightsteel or Twilight gear."
 				"&7Unsure? Right-click Ser Aldric: he prints the next step. Done when the gate opens."
 			]
-			dependencies: ["E4EF41F36CF4B30B"]
-			id: "A88708FFBB682E51"
+			dependencies: ["64EF41F36CF4B30B"]
+			id: "288708FFBB682E51"
 			tasks: [
 				{
-					id: "625A7CD4AF64FB42"
+					id: "1F20E6268C4683F7"
 					type: "gamestage"
 					stage: "crownfall:gate_3"
 				}
 			]
 			rewards: [
 				{
-					id: "10B716DEEE3FC9B7"
+					id: "77CAA17689BB15BF"
 					type: "item"
 					item: {id: "lightmanscurrency:coin_iron", Count: 1}
 					count: 3
@@ -114,18 +114,18 @@
 				"&aRecommended: level 40-46, full Emberforged Steel, fire resistance potions."
 				"&7Unsure? Right-click Ser Aldric: he prints the next step. Done when the gate opens."
 			]
-			dependencies: ["A88708FFBB682E51"]
-			id: "FCD164E5AAF0386F"
+			dependencies: ["288708FFBB682E51"]
+			id: "7CD164E5AAF0386F"
 			tasks: [
 				{
-					id: "7BF06A5E5DAA09C2"
+					id: "15698227A7BCF1A0"
 					type: "gamestage"
 					stage: "crownfall:gate_4"
 				}
 			]
 			rewards: [
 				{
-					id: "3EFAEF037FD9FBC3"
+					id: "187A748BA0882D9C"
 					type: "item"
 					item: {id: "lightmanscurrency:coin_gold", Count: 1}
 				}
@@ -144,18 +144,18 @@
 				"&aRecommended: level 52-58, full Sunforged, water breathing."
 				"&7Unsure? Right-click Ser Aldric: he prints the next step. Done when the gate opens."
 			]
-			dependencies: ["FCD164E5AAF0386F"]
-			id: "B923FCA39BD00D13"
+			dependencies: ["7CD164E5AAF0386F"]
+			id: "3923FCA39BD00D13"
 			tasks: [
 				{
-					id: "37C7BF52B8A3F3B5"
+					id: "643E08270F39BAF3"
 					type: "gamestage"
 					stage: "crownfall:gate_5"
 				}
 			]
 			rewards: [
 				{
-					id: "8AFC396C3B53BCA2"
+					id: "331A13C65A32A688"
 					type: "item"
 					item: {id: "lightmanscurrency:coin_gold", Count: 1}
 					count: 2
@@ -175,7 +175,7 @@
 				"&aRecommended: level 64-70, full Abyssal Iron, torches and night vision."
 				"&7Unsure? Right-click Ser Aldric: he prints the next step. Done when the gate opens."
 			]
-			dependencies: ["B923FCA39BD00D13"]
+			dependencies: ["3923FCA39BD00D13"]
 			id: "66FE0330BEF7A90A"
 			tasks: [
 				{
@@ -186,7 +186,7 @@
 			]
 			rewards: [
 				{
-					id: "878AA68ECC2C8D28"
+					id: "178AA68ECC2C8D28"
 					type: "item"
 					item: {id: "lightmanscurrency:coin_gold", Count: 1}
 					count: 3
@@ -207,17 +207,17 @@
 				"&7Unsure? Right-click Ser Aldric: he prints the next step. Done when the gate opens."
 			]
 			dependencies: ["66FE0330BEF7A90A"]
-			id: "F9ED66F26C6E6FEB"
+			id: "79ED66F26C6E6FEB"
 			tasks: [
 				{
-					id: "7BBA84068A7E2373"
+					id: "49D28D173DD61CBF"
 					type: "gamestage"
 					stage: "crownfall:gate_7"
 				}
 			]
 			rewards: [
 				{
-					id: "2FEF6E2A21DA07CB"
+					id: "6B9F91BD0F0149A0"
 					type: "item"
 					item: {id: "lightmanscurrency:coin_gold", Count: 1}
 					count: 4
@@ -237,7 +237,7 @@
 				"&aRecommended: level 92-100, full Eternium and as many friends as you can bring."
 				"&7Unsure? Right-click Ser Aldric: he prints the next step. Done when the gate opens."
 			]
-			dependencies: ["F9ED66F26C6E6FEB"]
+			dependencies: ["79ED66F26C6E6FEB"]
 			id: "53F9719757A4B4DF"
 			tasks: [
 				{
@@ -248,7 +248,7 @@
 			]
 			rewards: [
 				{
-					id: "A560C15C52DE21F4"
+					id: "2560C15C52DE21F4"
 					type: "item"
 					item: {id: "lightmanscurrency:coin_emerald", Count: 1}
 					count: 2
@@ -272,19 +272,19 @@
 			id: "18B5E85F203B0EB3"
 			tasks: [
 				{
-					id: "A62A00ABED7176DA"
+					id: "162A00ABED7176DA"
 					type: "checkmark"
 				}
 			]
 			rewards: [
 				{
-					id: "B46B3A8603839BE5"
+					id: "346B3A8603839BE5"
 					type: "item"
 					item: {id: "lightmanscurrency:coin_emerald", Count: 1}
 					count: 3
 				}
 				{
-					id: "83F76FF1229058DF"
+					id: "13F76FF1229058DF"
 					type: "xp"
 					xp: 1000
 				}

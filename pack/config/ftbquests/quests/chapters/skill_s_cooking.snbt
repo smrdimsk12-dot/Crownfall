@@ -1,6 +1,6 @@
 {
 	id: "7968A699BA8758E0"
-	group: "CBD4F5A1379DA4D1"
+	group: "4BD4F5A1379DA4D1"
 	order_index: 39
 	filename: "skill_s_cooking"
 	title: "Cooking and the Hearth"
@@ -21,7 +21,7 @@
 			id: "3B47DAB87F5E6649"
 			tasks: [
 				{
-					id: "A551E3B35ADB4CDF"
+					id: "2551E3B35ADB4CDF"
 					type: "item"
 					item: {id: "farmersdelight:cooking_pot", Count: 1}
 					count: 1L
@@ -52,7 +52,7 @@
 			id: "797A154EE05A497C"
 			tasks: [
 				{
-					id: "B2AA5744D74533B0"
+					id: "32AA5744D74533B0"
 					type: "item"
 					item: {id: "minecraft:mushroom_stew", Count: 1}
 					count: 1L
@@ -60,13 +60,13 @@
 			]
 			rewards: [
 				{
-					id: "F548B3DDEA11F5A3"
+					id: "7548B3DDEA11F5A3"
 					type: "item"
 					item: {id: "lightmanscurrency:coin_copper", Count: 1}
 					count: 4
 				}
 				{
-					id: "C21B7F4624361F38"
+					id: "421B7F4624361F38"
 					type: "xp"
 					xp: 30
 				}
@@ -80,10 +80,10 @@
 			subtitle: "Eat everything edible."
 			description: ["Variety is the spice of survival.", "Eat everything edible."]
 			dependencies: ["797A154EE05A497C"]
-			id: "EB1C06EF470F6888"
+			id: "6B1C06EF470F6888"
 			tasks: [
 				{
-					id: "9B866EB6851B92B1"
+					id: "3573A35CE04615D4"
 					type: "advancement"
 					advancement: "minecraft:husbandry/balanced_diet"
 					criterion: ""
@@ -91,12 +91,12 @@
 			]
 			rewards: [
 				{
-					id: "5DF246796B72B32E"
+					id: "321C7FC0C1AA6710"
 					type: "random"
 					table_id: 3665097527018081091L
 				}
 				{
-					id: "BA1557F28A2DF8DA"
+					id: "52D00622E436F2C2"
 					type: "xp"
 					xp: 90
 				}
@@ -109,11 +109,11 @@
 			y: 0.0d
 			subtitle: "Bake a cake."
 			description: ["Loaves, pastries, a little pride.", "Bake a cake."]
-			dependencies: ["EB1C06EF470F6888"]
-			id: "AA38E997559790F5"
+			dependencies: ["6B1C06EF470F6888"]
+			id: "1A38E997559790F5"
 			tasks: [
 				{
-					id: "A365710D37A41EF4"
+					id: "22BE5F3AAC909766"
 					type: "item"
 					item: {id: "minecraft:cake", Count: 1}
 					count: 1L
@@ -121,13 +121,13 @@
 			]
 			rewards: [
 				{
-					id: "8E318081F1F75842"
+					id: "3A51E6B7CE8BD8A1"
 					type: "item"
 					item: {id: "lightmanscurrency:coin_copper", Count: 1}
 					count: 6
 				}
 				{
-					id: "DC0E1195EEDCA9E2"
+					id: "60A08EAD9F0C413C"
 					type: "xp"
 					xp: 50
 				}
@@ -140,11 +140,11 @@
 			y: 0.0d
 			subtitle: "Cook a feast."
 			description: ["A table set, a story told.", "Cook a feast."]
-			dependencies: ["AA38E997559790F5"]
+			dependencies: ["1A38E997559790F5"]
 			id: "53492A3D620928DB"
 			tasks: [
 				{
-					id: "A75C7A72D65EA5DD"
+					id: "175C7A72D65EA5DD"
 					type: "item"
 					item: {id: "farmersdelight:roast_chicken", Count: 1}
 					count: 1L
@@ -152,7 +152,7 @@
 			]
 			rewards: [
 				{
-					id: "AF3A14ACD9FB56F2"
+					id: "1F3A14ACD9FB56F2"
 					type: "item"
 					item: {id: "lightmanscurrency:coin_iron", Count: 1}
 					count: 8
@@ -172,10 +172,10 @@
 			subtitle: "Brew your first potion of anything."
 			description: ["Ale and mead for the weary.", "Brew your first potion of anything."]
 			dependencies: ["53492A3D620928DB"]
-			id: "83769C323ABE9177"
+			id: "13769C323ABE9177"
 			tasks: [
 				{
-					id: "FD37D203C332E0C9"
+					id: "6B314D1E30D32F43"
 					type: "advancement"
 					advancement: "minecraft:nether/brew_potion"
 					criterion: ""
@@ -183,12 +183,12 @@
 			]
 			rewards: [
 				{
-					id: "B4A162938A04FBE5"
+					id: "1E8795BBCDA82212"
 					type: "random"
-					table_id: -6736341646643989311L
+					table_id: 1334108885603939521L
 				}
 				{
-					id: "FE67C92F833ABC42"
+					id: "4B875210E4DD367D"
 					type: "xp"
 					xp: 70
 				}
@@ -201,7 +201,7 @@
 			y: 0.0d
 			subtitle: "Craft a bowl of rabbit stew."
 			description: ["Every dish a memory.", "Craft a bowl of rabbit stew."]
-			dependencies: ["83769C323ABE9177"]
+			dependencies: ["13769C323ABE9177"]
 			id: "1D7F29CEB3E8AD35"
 			tasks: [
 				{
@@ -213,7 +213,7 @@
 			]
 			rewards: [
 				{
-					id: "85DD259E875A79B3"
+					id: "15DD259E875A79B3"
 					type: "item"
 					item: {id: "lightmanscurrency:coin_iron", Count: 1}
 					count: 8

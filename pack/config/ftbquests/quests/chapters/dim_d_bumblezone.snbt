@@ -1,5 +1,5 @@
 {
-	id: "97F17272D9AFAECA"
+	id: "17F17272D9AFAECA"
 	group: "420247115BC5180C"
 	order_index: 25
 	filename: "dim_d_bumblezone"
@@ -21,14 +21,14 @@
 			id: "466AA70FD4FF4B6D"
 			tasks: [
 				{
-					id: "F1B9D8A88F3F0885"
+					id: "71B9D8A88F3F0885"
 					type: "dimension"
 					dimension: "the_bumblezone:the_bumblezone"
 				}
 			]
 			rewards: [
 				{
-					id: "A54691D42A280EDE"
+					id: "154691D42A280EDE"
 					type: "xp"
 					xp: 100
 				}
@@ -48,10 +48,10 @@
 			subtitle: "Slay hostile bees (if any)."
 			description: ["The bees will tolerate you. Barely.", "Slay hostile bees (if any)."]
 			dependencies: ["466AA70FD4FF4B6D"]
-			id: "C94572BA0C349074"
+			id: "494572BA0C349074"
 			tasks: [
 				{
-					id: "7C0A78B04FD5B174"
+					id: "694751C360F7B4BA"
 					type: "kill"
 					entity: "minecraft:bee"
 					value: 3L
@@ -59,7 +59,7 @@
 			]
 			rewards: [
 				{
-					id: "3C320982B2221E02"
+					id: "511944816A7098BB"
 					type: "item"
 					item: {id: "lightmanscurrency:coin_iron", Count: 1}
 				}
@@ -72,11 +72,11 @@
 			y: 0.0d
 			subtitle: "Find the hive's royal jelly."
 			description: ["The queen shares only with the worthy.", "Find the hive's royal jelly."]
-			dependencies: ["C94572BA0C349074"]
-			id: "F4FB662C0982C125"
+			dependencies: ["494572BA0C349074"]
+			id: "74FB662C0982C125"
 			tasks: [
 				{
-					id: "42FE70767D6034CD"
+					id: "786E1D9AA257546F"
 					type: "item"
 					item: {id: "the_bumblezone:royal_jelly_bottle", Count: 1}
 					count: 1L
@@ -84,7 +84,7 @@
 			]
 			rewards: [
 				{
-					id: "6B160745BDB6E902"
+					id: "51FB222E8837258E"
 					type: "xp"
 					xp: 120
 				}
@@ -98,10 +98,10 @@
 			subtitle: "Find a cave of spiders."
 			description: ["Webs and honey. Messy.", "Find a cave of spiders."]
 			dependencies: ["466AA70FD4FF4B6D"]
-			id: "FF95547AD756DBBE"
+			id: "7F95547AD756DBBE"
 			tasks: [
 				{
-					id: "12124A13A0741EB2"
+					id: "2B2EBC654D0BB01E"
 					type: "kill"
 					entity: "minecraft:cave_spider"
 					value: 10L
@@ -109,7 +109,7 @@
 			]
 			rewards: [
 				{
-					id: "80B0A0DC93E21DC5"
+					id: "4D73803C2E687F30"
 					type: "xp"
 					xp: 100
 				}

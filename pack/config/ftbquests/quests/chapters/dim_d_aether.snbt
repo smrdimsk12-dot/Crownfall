@@ -31,7 +31,7 @@
 			]
 			rewards: [
 				{
-					id: "B593E2A0478990C7"
+					id: "3593E2A0478990C7"
 					type: "xp"
 					xp: 150
 				}
@@ -51,17 +51,17 @@
 			subtitle: "Find a bronze dungeon."
 			description: ["Brass bolts, mimic chests and bad lighting.", "Find a bronze dungeon."]
 			dependencies: ["30E388EE62B88144"]
-			id: "D5EB00DF9B55395C"
+			id: "55EB00DF9B55395C"
 			tasks: [
 				{
-					id: "5A9AC9C680520EC1"
+					id: "5FE9A949B8626EF1"
 					type: "structure"
 					structure: "aether:bronze_dungeon"
 				}
 			]
 			rewards: [
 				{
-					id: "A929213B61388F5F"
+					id: "4092828630B88A52"
 					type: "random"
 					table_id: 8513281877547144792L
 				}
@@ -74,11 +74,11 @@
 			y: -0.75d
 			subtitle: "Defeat the Slider."
 			description: ["Do not stand still.", "Defeat the Slider."]
-			dependencies: ["D5EB00DF9B55395C"]
+			dependencies: ["55EB00DF9B55395C"]
 			id: "33B7B23982120F1A"
 			tasks: [
 				{
-					id: "AAF872A56FB8FD0E"
+					id: "1AF872A56FB8FD0E"
 					type: "kill"
 					entity: "aether:slider"
 					value: 1L
@@ -86,12 +86,12 @@
 			]
 			rewards: [
 				{
-					id: "AA6432428709B487"
+					id: "2A6432428709B487"
 					type: "random"
 					table_id: 8513281877547144792L
 				}
 				{
-					id: "BE08B4A7362EA293"
+					id: "3E08B4A7362EA293"
 					type: "xp"
 					xp: 250
 				}
@@ -105,17 +105,17 @@
 			subtitle: "Find a silver dungeon."
 			description: ["Valkyrie halls, quiet and gold.", "Find a silver dungeon."]
 			dependencies: ["33B7B23982120F1A"]
-			id: "A7C86C1ED5F4AA26"
+			id: "17C86C1ED5F4AA26"
 			tasks: [
 				{
-					id: "99BD841683D45A2C"
+					id: "4825000539B85CB1"
 					type: "structure"
 					structure: "aether:silver_dungeon"
 				}
 			]
 			rewards: [
 				{
-					id: "7570CDDA7252A53C"
+					id: "4DA672CACB0D8EDA"
 					type: "random"
 					table_id: 8513281877547144792L
 				}
@@ -128,11 +128,11 @@
 			y: 0.0d
 			subtitle: "Defeat her."
 			description: ["She is the best swordswoman in the sky. She's also lonely.", "Defeat her."]
-			dependencies: ["A7C86C1ED5F4AA26"]
-			id: "895AF4788FC31E4C"
+			dependencies: ["17C86C1ED5F4AA26"]
+			id: "195AF4788FC31E4C"
 			tasks: [
 				{
-					id: "45BDEFEEC253684A"
+					id: "6720BE58D63E5239"
 					type: "kill"
 					entity: "aether:valkyrie_queen"
 					value: 1L
@@ -140,12 +140,12 @@
 			]
 			rewards: [
 				{
-					id: "23735B6458820211"
+					id: "3DCA03118FE66146"
 					type: "random"
-					table_id: -694988975355533974L
+					table_id: 8528383061499241834L
 				}
 				{
-					id: "AA2221C075733EA2"
+					id: "7EAE115B43B1505A"
 					type: "xp"
 					xp: 300
 				}
@@ -158,11 +158,11 @@
 			y: 0.0d
 			subtitle: "Defeat the Sun Spirit."
 			description: ["Tonight, you stop the sun from falling.", "Defeat the Sun Spirit."]
-			dependencies: ["895AF4788FC31E4C"]
+			dependencies: ["195AF4788FC31E4C"]
 			id: "7FCA22BF4EF2D962"
 			tasks: [
 				{
-					id: "EE82832258278B8B"
+					id: "6E82832258278B8B"
 					type: "kill"
 					entity: "aether:sun_spirit"
 					value: 1L
@@ -172,7 +172,7 @@
 				{
 					id: "74706904CC29C034"
 					type: "random"
-					table_id: -694988975355533974L
+					table_id: 8528383061499241834L
 				}
 				{
 					id: "6755E896D71AD771"
@@ -191,18 +191,18 @@
 				"Past the golden skies lies a wilder green."
 				"Visit the Deep Aether's wild biomes."
 			]
-			dependencies: ["D5EB00DF9B55395C"]
+			dependencies: ["55EB00DF9B55395C"]
 			id: "307C41A398BCF433"
 			tasks: [
 				{
-					id: "D65DAEB53AC75329"
+					id: "565DAEB53AC75329"
 					type: "biome"
 					biome: "aether:skyroot_grove"
 				}
 			]
 			rewards: [
 				{
-					id: "D5083DC6E1FDADC1"
+					id: "55083DC6E1FDADC1"
 					type: "xp"
 					xp: 200
 				}
@@ -220,14 +220,14 @@
 			id: "59F17424294E05B7"
 			tasks: [
 				{
-					id: "C882DEF1CB71E305"
+					id: "4882DEF1CB71E305"
 					type: "structure"
 					structure: "aether:gold_dungeon"
 				}
 			]
 			rewards: [
 				{
-					id: "AF7823DAC6DC5A9E"
+					id: "1F7823DAC6DC5A9E"
 					type: "random"
 					table_id: 8513281877547144792L
 				}

@@ -1,5 +1,5 @@
 {
-	id: "E5885049FD27D5B1"
+	id: "65885049FD27D5B1"
 	group: "420247115BC5180C"
 	order_index: 18
 	filename: "dim_d_sunken"
@@ -33,7 +33,7 @@
 					xp: 150
 				}
 				{
-					id: "940DAE37E9AB4334"
+					id: "140DAE37E9AB4334"
 					type: "item"
 					item: {id: "lightmanscurrency:coin_gold", Count: 1}
 					count: 2
@@ -48,17 +48,17 @@
 			subtitle: "Find a coral cathedral."
 			description: ["Pews of coral, hymns in bubbles.", "Find a coral cathedral."]
 			dependencies: ["51A8800B604BC1F7"]
-			id: "812F2080E5A5DB75"
+			id: "112F2080E5A5DB75"
 			tasks: [
 				{
-					id: "F9466C1B52B50E11"
+					id: "27492AC94EDB6CD5"
 					type: "structure"
 					structure: "crownfall:ruined_cathedral"
 				}
 			]
 			rewards: [
 				{
-					id: "CB7EDC2F39A2568F"
+					id: "6CE34042404F8D4D"
 					type: "random"
 					table_id: 8513281877547144792L
 				}
@@ -74,11 +74,11 @@
 				"A pocket of breath, a table still laid for supper."
 				"Find an air-pocket hall."
 			]
-			dependencies: ["812F2080E5A5DB75"]
+			dependencies: ["112F2080E5A5DB75"]
 			id: "2604ECE743D811F7"
 			tasks: [
 				{
-					id: "DD954C9F7A88BF33"
+					id: "5D954C9F7A88BF33"
 					type: "structure"
 					structure: "crownfall:drowned_throne"
 				}
@@ -103,7 +103,7 @@
 			id: "3C0B336F2D391425"
 			tasks: [
 				{
-					id: "C43F31C79883649A"
+					id: "443F31C79883649A"
 					type: "kill"
 					entity: "crownfall:lantern_fish"
 					value: 5L
@@ -111,7 +111,7 @@
 			]
 			rewards: [
 				{
-					id: "905ADDCDA3BF493F"
+					id: "105ADDCDA3BF493F"
 					type: "xp"
 					xp: 120
 				}
@@ -124,11 +124,11 @@
 			y: 0.75d
 			subtitle: "Slay tide-wraiths."
 			description: ["They rise with the tide, and drop with it.", "Slay tide-wraiths."]
-			dependencies: ["812F2080E5A5DB75"]
-			id: "E78FABC607E1BC9B"
+			dependencies: ["112F2080E5A5DB75"]
+			id: "678FABC607E1BC9B"
 			tasks: [
 				{
-					id: "B899F6D02963C248"
+					id: "6D7344AD3A478212"
 					type: "kill"
 					entity: "crownfall:tide_wraith"
 					value: 15L
@@ -136,7 +136,7 @@
 			]
 			rewards: [
 				{
-					id: "37D6609C85DC1708"
+					id: "39A63D9DFA2ED902"
 					type: "xp"
 					xp: 160
 				}
@@ -153,7 +153,7 @@
 			id: "1B8E7D2C892F2E09"
 			tasks: [
 				{
-					id: "84800CC3A9CA910C"
+					id: "14800CC3A9CA910C"
 					type: "item"
 					item: {id: "crownfall:admirals_compass", Count: 1}
 					count: 1L
@@ -161,7 +161,7 @@
 			]
 			rewards: [
 				{
-					id: "CF83966AF5E543E2"
+					id: "4F83966AF5E543E2"
 					type: "xp"
 					xp: 200
 				}
@@ -177,12 +177,12 @@
 				"A giant of gold and rust. Hit where it glows."
 				"Defeat the Gilded Colossus (optional)."
 			]
-			dependencies: ["E78FABC607E1BC9B"]
+			dependencies: ["678FABC607E1BC9B"]
 			optional: true
-			id: "D4503FDB1AADA81A"
+			id: "54503FDB1AADA81A"
 			tasks: [
 				{
-					id: "3125E383C4439133"
+					id: "3CE2A322E0744946"
 					type: "kill"
 					entity: "crownfall:gilded_colossus"
 					value: 1L
@@ -190,12 +190,12 @@
 			]
 			rewards: [
 				{
-					id: "9FA4FB8B00ACE8DA"
+					id: "54414D502A849363"
 					type: "random"
-					table_id: -694988975355533974L
+					table_id: 8528383061499241834L
 				}
 				{
-					id: "4D2A4EA7A5EBEE63"
+					id: "6217AA331B47B495"
 					type: "xp"
 					xp: 350
 				}

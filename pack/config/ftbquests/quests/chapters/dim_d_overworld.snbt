@@ -21,17 +21,17 @@
 				"Smoke from a chimney. Bread. A dog that barks at you and then loves you."
 				"Find a village."
 			]
-			id: "A9773B9B80B3145C"
+			id: "19773B9B80B3145C"
 			tasks: [
 				{
-					id: "61DC94815ACCE0B8"
+					id: "1053B2BECDB0C6E7"
 					type: "structure"
 					structure: "minecraft:village_plains"
 				}
 			]
 			rewards: [
 				{
-					id: "21A8FE41A2D1C52A"
+					id: "2869E64A8FDC4F02"
 					type: "item"
 					item: {id: "lightmanscurrency:coin_copper", Count: 1}
 					count: 5
@@ -48,7 +48,7 @@
 				"Pillagers don't build for beauty. They build for watching."
 				"Find an outpost."
 			]
-			dependencies: ["A9773B9B80B3145C"]
+			dependencies: ["19773B9B80B3145C"]
 			id: "658A300A7A8D42C9"
 			tasks: [
 				{
@@ -59,7 +59,7 @@
 			]
 			rewards: [
 				{
-					id: "D82E36B13122CA3B"
+					id: "582E36B13122CA3B"
 					type: "xp"
 					xp: 50
 				}
@@ -79,22 +79,22 @@
 			subtitle: "Find a woodland mansion."
 			description: ["Somebody lives there. Nobody should.", "Find a woodland mansion."]
 			dependencies: ["658A300A7A8D42C9"]
-			id: "DF9D715E6139946A"
+			id: "5F9D715E6139946A"
 			tasks: [
 				{
-					id: "F52D616CC0F04E65"
+					id: "339FCB4B3AB59276"
 					type: "structure"
 					structure: "minecraft:mansion"
 				}
 			]
 			rewards: [
 				{
-					id: "C1621CD00613D1C8"
+					id: "62CC9A2501D27BD2"
 					type: "random"
-					table_id: -6736341646643989311L
+					table_id: 1334108885603939521L
 				}
 				{
-					id: "57DA94693FEA0DF5"
+					id: "2A86F61FE8C749A8"
 					type: "xp"
 					xp: 150
 				}
@@ -107,23 +107,23 @@
 			y: 0.0d
 			subtitle: "Find an ocean monument."
 			description: ["Deep, wet, and watched by elders.", "Find an ocean monument."]
-			dependencies: ["DF9D715E6139946A"]
-			id: "F2CDC6BD8A252BEB"
+			dependencies: ["5F9D715E6139946A"]
+			id: "72CDC6BD8A252BEB"
 			tasks: [
 				{
-					id: "326B6BF406E4D2C1"
+					id: "56294A44502ED46E"
 					type: "structure"
 					structure: "minecraft:monument"
 				}
 			]
 			rewards: [
 				{
-					id: "35F123EDD9A7768F"
+					id: "6E6B67532AF016D7"
 					type: "random"
-					table_id: -6736341646643989311L
+					table_id: 1334108885603939521L
 				}
 				{
-					id: "A5B19C94DEC4774A"
+					id: "1AB19BBAE88D8949"
 					type: "xp"
 					xp: 150
 				}
@@ -136,18 +136,18 @@
 			y: 0.0d
 			subtitle: "Find an ancient city."
 			description: ["Don't breathe loudly.", "Find an ancient city."]
-			dependencies: ["F2CDC6BD8A252BEB"]
-			id: "C90DC73B984A2830"
+			dependencies: ["72CDC6BD8A252BEB"]
+			id: "490DC73B984A2830"
 			tasks: [
 				{
-					id: "8C9BFFCC78A55377"
+					id: "71BF7ABC0607606C"
 					type: "structure"
 					structure: "minecraft:ancient_city"
 				}
 			]
 			rewards: [
 				{
-					id: "37E0FDA3FC580299"
+					id: "1E0CFA5ED64E9C23"
 					type: "random"
 					table_id: 3229382233231291281L
 				}
@@ -163,11 +163,11 @@
 				"Someone dug here a thousand years ago, and left their dreams buried."
 				"Find trail ruins."
 			]
-			dependencies: ["C90DC73B984A2830"]
+			dependencies: ["490DC73B984A2830"]
 			id: "71D3CBBC4149E130"
 			tasks: [
 				{
-					id: "F8C42846B9D05A17"
+					id: "78C42846B9D05A17"
 					type: "structure"
 					structure: "minecraft:trail_ruins"
 				}
@@ -176,7 +176,7 @@
 				{
 					id: "72112F85863904BD"
 					type: "random"
-					table_id: -1695656693669658701L
+					table_id: 7527715343185117107L
 				}
 			]
 		}
@@ -188,17 +188,17 @@
 			subtitle: "Find a jungle temple."
 			description: ["Vines, arrows, a lever with a mind of its own.", "Find a jungle temple."]
 			dependencies: ["71D3CBBC4149E130"]
-			id: "860A13F4D28993EE"
+			id: "160A13F4D28993EE"
 			tasks: [
 				{
-					id: "1BC6E0DCB078C736"
+					id: "6CA69E98BAC2E232"
 					type: "structure"
 					structure: "minecraft:jungle_pyramid"
 				}
 			]
 			rewards: [
 				{
-					id: "817BEF36CA8D9E1B"
+					id: "1F0BFB755F1157EB"
 					type: "item"
 					item: {id: "lightmanscurrency:coin_copper", Count: 1}
 					count: 12
@@ -212,18 +212,18 @@
 			y: 0.0d
 			subtitle: "Find a desert pyramid."
 			description: ["Sand covers the bones of a fine idea.", "Find a desert pyramid."]
-			dependencies: ["860A13F4D28993EE"]
-			id: "FFA0CD4F3747F731"
+			dependencies: ["160A13F4D28993EE"]
+			id: "7FA0CD4F3747F731"
 			tasks: [
 				{
-					id: "4C5F18AA3E267D2E"
+					id: "15C74E2A0B2A8851"
 					type: "structure"
 					structure: "minecraft:desert_pyramid"
 				}
 			]
 			rewards: [
 				{
-					id: "198F90098F9F12D1"
+					id: "7B97E5A31E353D9F"
 					type: "item"
 					item: {id: "lightmanscurrency:coin_copper", Count: 1}
 					count: 12

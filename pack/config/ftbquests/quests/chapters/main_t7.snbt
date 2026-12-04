@@ -1,6 +1,6 @@
 {
-	id: "8B7454384C644750"
-	group: "E2258AA71B17E0A3"
+	id: "1B7454384C644750"
+	group: "62258AA71B17E0A3"
 	order_index: 9
 	filename: "main_t7"
 	title: "Chapter VII: Crownbearer"
@@ -27,17 +27,17 @@
 				"&aTip: At half health she breaks the sky into floating platforms and dashes between them. Stay on the platforms."
 				"&aTip: Falling is the real danger: slow falling potions and pearls save runs."
 			]
-			dependencies: ["F39CB21DD7F3F693"]
-			id: "A9FA3B3AC7B122AF"
+			dependencies: ["739CB21DD7F3F693"]
+			id: "29FA3B3AC7B122AF"
 			tasks: [
 				{
-					id: "70018C6C3FF26136"
+					id: "36864D2C124E6DF1"
 					type: "item"
 					item: {id: "crownfall:abyssal_chestplate", Count: 1}
 					count: 1L
 				}
 				{
-					id: "AB6E4EAB506A4258"
+					id: "15AB39FE93C74A52"
 					type: "item"
 					item: {id: "crownfall:abyssal_signet", Count: 1}
 					count: 1L
@@ -45,7 +45,7 @@
 			]
 			rewards: [
 				{
-					id: "E789FC3CF7A7F945"
+					id: "3F4A81196E43BE08"
 					type: "random"
 					table_id: 1998301533090082370L
 				}
@@ -61,12 +61,12 @@
 				"\"I wanted you to be proud of me. That's all it ever was.\""
 				"Dame Seraphine Vale waits in the citadel above the clouds."
 			]
-			dependencies: ["A9FA3B3AC7B122AF"]
+			dependencies: ["29FA3B3AC7B122AF"]
 			size: 1.5d
-			id: "A422C7DDBDA786EC"
+			id: "1422C7DDBDA786EC"
 			tasks: [
 				{
-					id: "420B7CC4BD4C594B"
+					id: "4958492A6417DC18"
 					type: "kill"
 					entity: "crownfall:storm_paladin"
 					value: 1L
@@ -74,12 +74,12 @@
 			]
 			rewards: [
 				{
-					id: "77A66B618C094991"
+					id: "3B6BFEACAC2E2B22"
 					type: "random"
 					table_id: 3846517538521064725L
 				}
 				{
-					id: "1A4D676F02970583"
+					id: "28DB2C04A2C10F60"
 					type: "xp"
 					xp: 1000
 				}
@@ -95,7 +95,7 @@
 				"Her squire's ribbon, wound once around the shard. Aldric turns away."
 				"Four shards held. One to go."
 			]
-			dependencies: ["A422C7DDBDA786EC"]
+			dependencies: ["1422C7DDBDA786EC"]
 			id: "211A906647AE17DE"
 			tasks: [
 				{
@@ -107,7 +107,7 @@
 			]
 			rewards: [
 				{
-					id: "C8F70A13991CF200"
+					id: "48F70A13991CF200"
 					type: "item"
 					item: {id: "lightmanscurrency:coin_gold", Count: 1}
 					count: 6
@@ -140,12 +140,12 @@
 			]
 			rewards: [
 				{
-					id: "B3E1C715D1688044"
+					id: "33E1C715D1688044"
 					type: "xp"
 					xp: 400
 				}
 				{
-					id: "DB990BE1C1FA3FA9"
+					id: "5B990BE1C1FA3FA9"
 					type: "item"
 					item: {id: "lightmanscurrency:coin_emerald", Count: 1}
 				}
@@ -162,17 +162,17 @@
 				"Find an End City."
 			]
 			dependencies: ["55CE92B411C9E6EE"]
-			id: "AE362C2716A1A65B"
+			id: "2E362C2716A1A65B"
 			tasks: [
 				{
-					id: "A346B1BD63B3BCBE"
+					id: "5F9684AD142BBF07"
 					type: "structure"
 					structure: "minecraft:end_city"
 				}
 			]
 			rewards: [
 				{
-					id: "F040306E474D7052"
+					id: "2EFB2578E6AD8B39"
 					type: "item"
 					item: {id: "lightmanscurrency:coin_gold", Count: 1}
 					count: 6
@@ -189,12 +189,12 @@
 				"Cataclysm's void-warden doesn't care how many shards you hold."
 				"Optional, but memorable."
 			]
-			dependencies: ["AE362C2716A1A65B"]
+			dependencies: ["2E362C2716A1A65B"]
 			optional: true
 			id: "35BBF0445891666C"
 			tasks: [
 				{
-					id: "8E7883FB76A68D4F"
+					id: "1E7883FB76A68D4F"
 					type: "kill"
 					entity: "cataclysm:ender_guardian"
 					value: 1L
@@ -204,7 +204,7 @@
 				{
 					id: "20A9BB3C20828FD9"
 					type: "random"
-					table_id: -6680517496088181263L
+					table_id: 1389933036159747569L
 				}
 				{
 					id: "16D3DB520F8FCC09"
@@ -229,18 +229,18 @@
 				"&aTip: Mind the island edges. Falling into the void ends the run, so keep ender pearls on a hotkey."
 				"&aTip: Bring friends. He scales with the number of players in the arena."
 			]
-			dependencies: ["AE362C2716A1A65B"]
+			dependencies: ["2E362C2716A1A65B"]
 			optional: true
-			id: "EBA02FCFFCFAEEB6"
+			id: "6BA02FCFFCFAEEB6"
 			tasks: [
 				{
-					id: "31CD380E5AA3F2E2"
+					id: "4788F4079C1AA4DE"
 					type: "item"
 					item: {id: "crownfall:crownsteel_chestplate", Count: 1}
 					count: 1L
 				}
 				{
-					id: "581AFFB1F6E7F158"
+					id: "10A30411D838A764"
 					type: "item"
 					item: {id: "crownfall:crownsteel_shield", Count: 1}
 					count: 1L
@@ -248,9 +248,9 @@
 			]
 			rewards: [
 				{
-					id: "85D9C3134E6E8691"
+					id: "10C221743656A254"
 					type: "random"
-					table_id: -6866200830426883571L
+					table_id: 1204249701821045261L
 				}
 			]
 		}
@@ -264,12 +264,12 @@
 				"The Emperor's herald waits in the outer islands, holding a door that doesn't lead anywhere."
 				"Put him down."
 			]
-			dependencies: ["EBA02FCFFCFAEEB6"]
+			dependencies: ["6BA02FCFFCFAEEB6"]
 			optional: true
 			id: "477C886F23CCA4AB"
 			tasks: [
 				{
-					id: "E6F7DDA6880797FC"
+					id: "66F7DDA6880797FC"
 					type: "kill"
 					entity: "crownfall:void_sovereign"
 					value: 1L
@@ -277,9 +277,9 @@
 			]
 			rewards: [
 				{
-					id: "A1C7F5EC57691AD5"
+					id: "11C7F5EC57691AD5"
 					type: "random"
-					table_id: -6680517496088181263L
+					table_id: 1389933036159747569L
 				}
 				{
 					id: "3E286D46DE3408C5"
@@ -304,7 +304,7 @@
 				"&aTip: Hit the dragon when it perches on the fountain. Ender dragon breath is deadly, so stay out of it."
 				"&aTip: Keep a water bucket for endermen and a pearl for emergencies."
 			]
-			dependencies: ["AE362C2716A1A65B"]
+			dependencies: ["2E362C2716A1A65B"]
 			id: "7B8845ADDFC2BA78"
 			tasks: [
 				{
@@ -314,19 +314,19 @@
 					count: 1L
 				}
 				{
-					id: "B793815B8B1B0382"
+					id: "3793815B8B1B0382"
 					type: "item"
 					item: {id: "crownfall:crownsteel_chestplate", Count: 1}
 					count: 1L
 				}
 				{
-					id: "E2A615A7915BD310"
+					id: "62A615A7915BD310"
 					type: "item"
 					item: {id: "crownfall:crownsteel_leggings", Count: 1}
 					count: 1L
 				}
 				{
-					id: "B35AFB368DD1579D"
+					id: "335AFB368DD1579D"
 					type: "item"
 					item: {id: "crownfall:crownsteel_boots", Count: 1}
 					count: 1L
@@ -340,9 +340,9 @@
 			]
 			rewards: [
 				{
-					id: "BA88DA063ACDA6B5"
+					id: "3A88DA063ACDA6B5"
 					type: "random"
-					table_id: -6866200830426883571L
+					table_id: 1204249701821045261L
 				}
 			]
 		}
@@ -361,7 +361,7 @@
 			id: "4127B72B50DD2E58"
 			tasks: [
 				{
-					id: "A1DA574B5D0AEAA7"
+					id: "11DA574B5D0AEAA7"
 					type: "kill"
 					entity: "minecraft:ender_dragon"
 					value: 1L
@@ -369,12 +369,12 @@
 			]
 			rewards: [
 				{
-					id: "FDE8E332822CCAE0"
+					id: "7DE8E332822CCAE0"
 					type: "random"
-					table_id: -6680517496088181263L
+					table_id: 1389933036159747569L
 				}
 				{
-					id: "E203B914411FF1C6"
+					id: "6203B914411FF1C6"
 					type: "xp"
 					xp: 1500
 				}
@@ -395,13 +395,13 @@
 			id: "30AA821274EED2D5"
 			tasks: [
 				{
-					id: "E4624B340277A1FF"
+					id: "64624B340277A1FF"
 					type: "item"
 					item: {id: "crownfall:heart_of_the_end", Count: 1}
 					count: 1L
 				}
 				{
-					id: "FE7E55DB6B022A1B"
+					id: "7E7E55DB6B022A1B"
 					type: "gamestage"
 					stage: "crownfall:gate_7"
 				}
@@ -414,7 +414,7 @@
 					count: 2
 				}
 				{
-					id: "C3BC4270C93D72E4"
+					id: "43BC4270C93D72E4"
 					type: "xp"
 					xp: 1200
 				}
@@ -428,10 +428,10 @@
 			subtitle: "The sky is yours."
 			description: ["You stand on the edge of an End ship and step off.", "The sky is yours."]
 			dependencies: ["30AA821274EED2D5"]
-			id: "93061E9BEF8B9D4F"
+			id: "13061E9BEF8B9D4F"
 			tasks: [
 				{
-					id: "B376A0D304AD7CBB"
+					id: "34602105F2072916"
 					type: "advancement"
 					advancement: "minecraft:end/elytra"
 					criterion: ""
@@ -439,13 +439,13 @@
 			]
 			rewards: [
 				{
-					id: "EF53A772D88D651E"
+					id: "3424B0A0C9CC6D95"
 					type: "item"
 					item: {id: "lightmanscurrency:coin_gold", Count: 1}
 					count: 6
 				}
 				{
-					id: "25A9AD4100AE3A45"
+					id: "4EE374A5A53B5FA1"
 					type: "xp"
 					xp: 500
 				}
@@ -463,34 +463,34 @@
 			]
 			dependencies: ["30AA821274EED2D5"]
 			size: 1.25d
-			id: "8171C5F3A8D55AE0"
+			id: "1171C5F3A8D55AE0"
 			tasks: [
 				{
-					id: "B0FD16D9B78204C0"
+					id: "7D77A7BBF836AAAC"
 					type: "item"
 					item: {id: "crownfall:shard_of_wood", Count: 1}
 					count: 1L
 				}
 				{
-					id: "A76E076C0BB9941F"
+					id: "6F4E526176E7BE2C"
 					type: "item"
 					item: {id: "crownfall:shard_of_fire", Count: 1}
 					count: 1L
 				}
 				{
-					id: "E99F3336FC25D92B"
+					id: "147680469F4B01EF"
 					type: "item"
 					item: {id: "crownfall:shard_of_water", Count: 1}
 					count: 1L
 				}
 				{
-					id: "814E151B6704EAC9"
+					id: "6A798FE09F20254E"
 					type: "item"
 					item: {id: "crownfall:shard_of_stone", Count: 1}
 					count: 1L
 				}
 				{
-					id: "387641D5E1499838"
+					id: "73D6E97BC4226C62"
 					type: "item"
 					item: {id: "crownfall:shard_of_sky", Count: 1}
 					count: 1L
@@ -498,12 +498,12 @@
 			]
 			rewards: [
 				{
-					id: "8CA2D622E97CEBC8"
+					id: "5AF61AD95497B41F"
 					type: "random"
-					table_id: -6866200830426883571L
+					table_id: 1204249701821045261L
 				}
 				{
-					id: "3A9D4628F991C84F"
+					id: "1CECD4C60B3CE5A4"
 					type: "xp"
 					xp: 1000
 				}

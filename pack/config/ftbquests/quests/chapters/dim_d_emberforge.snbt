@@ -1,5 +1,5 @@
 {
-	id: "CA2E1900EC6AFF9B"
+	id: "4A2E1900EC6AFF9B"
 	group: "420247115BC5180C"
 	order_index: 15
 	filename: "dim_d_emberforge"
@@ -21,22 +21,22 @@
 				"A realm of black stone and orange rivers. Anvils ring in the dark."
 				"Enter the Emberforge Highlands."
 			]
-			id: "B0F0BFE54564AB3F"
+			id: "30F0BFE54564AB3F"
 			tasks: [
 				{
-					id: "36F55CB0FB62A40D"
+					id: "14594A8E7C484029"
 					type: "dimension"
 					dimension: "crownfall:emberforge_highlands"
 				}
 			]
 			rewards: [
 				{
-					id: "2172BA60BB35A0FD"
+					id: "1E3DD235E3307C96"
 					type: "xp"
 					xp: 120
 				}
 				{
-					id: "FA871DF10C3FB88A"
+					id: "79DD54F48C89E312"
 					type: "item"
 					item: {id: "lightmanscurrency:coin_gold", Count: 1}
 				}
@@ -52,7 +52,7 @@
 				"The dwarves ran their mines on rails. Some carts still run."
 				"Find a rail-cart dungeon."
 			]
-			dependencies: ["B0F0BFE54564AB3F"]
+			dependencies: ["30F0BFE54564AB3F"]
 			id: "2D676037B86932E7"
 			tasks: [
 				{
@@ -80,17 +80,17 @@
 				"Find a basalt city."
 			]
 			dependencies: ["2D676037B86932E7"]
-			id: "EBC978749FF5C99D"
+			id: "6BC978749FF5C99D"
 			tasks: [
 				{
-					id: "A9C65EB4E6961CC7"
+					id: "1B48B0F25334DE16"
 					type: "structure"
 					structure: "crownfall:great_forge"
 				}
 			]
 			rewards: [
 				{
-					id: "A9E52DCABC73C0BC"
+					id: "2E8ED978BC91A475"
 					type: "item"
 					item: {id: "lightmanscurrency:coin_gold", Count: 1}
 				}
@@ -131,11 +131,11 @@
 			y: 0.75d
 			subtitle: "Mine some."
 			description: ["Raw ember ore glows like a coal remembering being a star.", "Mine some."]
-			dependencies: ["B0F0BFE54564AB3F"]
-			id: "D85913E1C042BD68"
+			dependencies: ["30F0BFE54564AB3F"]
+			id: "585913E1C042BD68"
 			tasks: [
 				{
-					id: "4B293D618FB38D26"
+					id: "39E85B660ACA70E8"
 					type: "item"
 					item: {id: "crownfall:raw_ember_ore", Count: 1}
 					count: 8L
@@ -143,7 +143,7 @@
 			]
 			rewards: [
 				{
-					id: "50127D62DA4479D3"
+					id: "6DFB7A5FE695A35D"
 					type: "xp"
 					xp: 80
 				}
@@ -159,11 +159,11 @@
 				"The dwarves' steel, still warm. Smelt your own."
 				"Craft an emberforged ingot."
 			]
-			dependencies: ["D85913E1C042BD68"]
-			id: "9832AED41C1B9A06"
+			dependencies: ["585913E1C042BD68"]
+			id: "1832AED41C1B9A06"
 			tasks: [
 				{
-					id: "8170E053A9412A9C"
+					id: "6C6FB75BE0562DD2"
 					type: "item"
 					item: {id: "crownfall:emberforged_ingot", Count: 1}
 					count: 4L
@@ -171,7 +171,7 @@
 			]
 			rewards: [
 				{
-					id: "8F7760185E31F133"
+					id: "5BCFC27C4AC11645"
 					type: "item"
 					item: {id: "lightmanscurrency:coin_gold", Count: 1}
 				}
@@ -187,11 +187,11 @@
 				"It was meant for a child. The dwarf who made it never got to finish."
 				"Find the Keepsake."
 			]
-			dependencies: ["9832AED41C1B9A06"]
-			id: "C6C5457CE8781B44"
+			dependencies: ["1832AED41C1B9A06"]
+			id: "46C5457CE8781B44"
 			tasks: [
 				{
-					id: "3B627C471FDB5A48"
+					id: "1BF765FAE1E55541"
 					type: "item"
 					item: {id: "crownfall:keepsake_unfinished_ring", Count: 1}
 					count: 1L
@@ -199,7 +199,7 @@
 			]
 			rewards: [
 				{
-					id: "B5B5C4DB97BBD45A"
+					id: "566FAE944EE9AB75"
 					type: "xp"
 					xp: 200
 				}

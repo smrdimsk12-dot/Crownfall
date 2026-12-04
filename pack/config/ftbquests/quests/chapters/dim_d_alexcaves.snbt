@@ -1,5 +1,5 @@
 {
-	id: "C328E48074C7FD35"
+	id: "4328E48074C7FD35"
 	group: "420247115BC5180C"
 	order_index: 26
 	filename: "dim_d_alexcaves"
@@ -21,14 +21,14 @@
 			id: "4E089B4457DA26D4"
 			tasks: [
 				{
-					id: "9AEA033DD82D9BF1"
+					id: "1AEA033DD82D9BF1"
 					type: "biome"
 					biome: "alexscaves:magnetic_caves"
 				}
 			]
 			rewards: [
 				{
-					id: "8C139FCA173E6812"
+					id: "1C139FCA173E6812"
 					type: "xp"
 					xp: 100
 				}
@@ -50,19 +50,19 @@
 			id: "369A460E08EDA3C7"
 			tasks: [
 				{
-					id: "CC587D0F59DF58A4"
+					id: "4C587D0F59DF58A4"
 					type: "biome"
 					biome: "alexscaves:candy_cavity"
 				}
 			]
 			rewards: [
 				{
-					id: "92484F43A1F00663"
+					id: "12484F43A1F00663"
 					type: "xp"
 					xp: 100
 				}
 				{
-					id: "BE09A10F5D29DFF5"
+					id: "3E09A10F5D29DFF5"
 					type: "item"
 					item: {id: "lightmanscurrency:coin_iron", Count: 1}
 					count: 3
@@ -79,7 +79,7 @@
 			id: "649F5D32E76ECE02"
 			tasks: [
 				{
-					id: "AD886BB01CB7294B"
+					id: "1D886BB01CB7294B"
 					type: "biome"
 					biome: "alexscaves:toxic_caves"
 				}
@@ -91,7 +91,7 @@
 					xp: 120
 				}
 				{
-					id: "877C0744C8EF8AC1"
+					id: "177C0744C8EF8AC1"
 					type: "item"
 					item: {id: "lightmanscurrency:coin_gold", Count: 1}
 				}
@@ -104,22 +104,22 @@
 			y: 0.75d
 			subtitle: "Find the Abyssal Chasm."
 			description: ["The deep sea has a deeper floor.", "Find the Abyssal Chasm."]
-			id: "D297D1DB377F66B2"
+			id: "5297D1DB377F66B2"
 			tasks: [
 				{
-					id: "87B8E222A5835D11"
+					id: "1711449692B117E2"
 					type: "biome"
 					biome: "alexscaves:abyssal_chasm"
 				}
 			]
 			rewards: [
 				{
-					id: "A2AD3E97BF250E61"
+					id: "4F5790D2310617BB"
 					type: "xp"
 					xp: 150
 				}
 				{
-					id: "221D5B3D074B6735"
+					id: "381EA0642DB8A76E"
 					type: "item"
 					item: {id: "lightmanscurrency:coin_gold", Count: 1}
 					count: 2
@@ -133,22 +133,22 @@
 			y: 2.25d
 			subtitle: "Find the Forlorn Hollows."
 			description: ["Dark, dry, and watching.", "Find the Forlorn Hollows."]
-			id: "9A6E56DB65EA9621"
+			id: "1A6E56DB65EA9621"
 			tasks: [
 				{
-					id: "8F2424D4817A925C"
+					id: "121F474BE66F9C12"
 					type: "biome"
 					biome: "alexscaves:forlorn_hollows"
 				}
 			]
 			rewards: [
 				{
-					id: "D6EB244AE2E89DAD"
+					id: "28D118822075D054"
 					type: "xp"
 					xp: 150
 				}
 				{
-					id: "904CF438C724712C"
+					id: "162E24E213B3A963"
 					type: "item"
 					item: {id: "lightmanscurrency:coin_gold", Count: 1}
 					count: 2
@@ -162,22 +162,22 @@
 			y: 3.75d
 			subtitle: "Find the Primordial Caves."
 			description: ["Dinosaurs? In a cave? Of course.", "Find the Primordial Caves."]
-			id: "936246AF3F2D9315"
+			id: "136246AF3F2D9315"
 			tasks: [
 				{
-					id: "7407B5135B0D00B9"
+					id: "327C31DDE079F99F"
 					type: "biome"
 					biome: "alexscaves:primordial_caves"
 				}
 			]
 			rewards: [
 				{
-					id: "98FA5EAB888C37D4"
+					id: "1E70B95C5E541DE9"
 					type: "xp"
 					xp: 150
 				}
 				{
-					id: "6EDE0482E0E13C0C"
+					id: "2287C41D16FF395C"
 					type: "item"
 					item: {id: "lightmanscurrency:coin_gold", Count: 1}
 					count: 2
@@ -195,47 +195,47 @@
 				"4E089B4457DA26D4"
 				"369A460E08EDA3C7"
 				"649F5D32E76ECE02"
-				"D297D1DB377F66B2"
-				"9A6E56DB65EA9621"
-				"936246AF3F2D9315"
+				"5297D1DB377F66B2"
+				"1A6E56DB65EA9621"
+				"136246AF3F2D9315"
 			]
 			size: 1.5d
-			id: "9EB42BC6AB8C231C"
+			id: "1EB42BC6AB8C231C"
 			tasks: [
 				{
-					id: "6DAF9854F55F592E"
+					id: "51644E822978F753"
 					type: "biome"
 					biome: "alexscaves:magnetic_caves"
 				}
 				{
-					id: "62E5484C51653F49"
+					id: "16EE57B683DF0958"
 					type: "biome"
 					biome: "alexscaves:candy_cavity"
 				}
 				{
-					id: "85952AECEF3B3E38"
+					id: "4103022078AA6B2C"
 					type: "biome"
 					biome: "alexscaves:toxic_caves"
 				}
 				{
-					id: "DB355C45AEAB6E58"
+					id: "1E11232A49D6B4C1"
 					type: "biome"
 					biome: "alexscaves:abyssal_chasm"
 				}
 				{
-					id: "E7D539A444602469"
+					id: "35648D845FA75814"
 					type: "biome"
 					biome: "alexscaves:forlorn_hollows"
 				}
 				{
-					id: "A841131609FB82A3"
+					id: "4003959E88C22724"
 					type: "biome"
 					biome: "alexscaves:primordial_caves"
 				}
 			]
 			rewards: [
 				{
-					id: "F1121678A4BDCB5F"
+					id: "3C28CAE54C221F7E"
 					type: "random"
 					table_id: 3229382233231291281L
 				}

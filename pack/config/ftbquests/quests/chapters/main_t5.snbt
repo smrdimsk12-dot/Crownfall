@@ -1,6 +1,6 @@
 {
-	id: "C40A0666681B1874"
-	group: "E2258AA71B17E0A3"
+	id: "440A0666681B1874"
+	group: "62258AA71B17E0A3"
 	order_index: 7
 	filename: "main_t5"
 	title: "Chapter V: Paladin"
@@ -22,19 +22,19 @@
 			id: "3A19422D599CF93D"
 			tasks: [
 				{
-					id: "A03F1599D5FBBEC5"
+					id: "203F1599D5FBBEC5"
 					type: "dimension"
 					dimension: "aether:the_aether"
 				}
 			]
 			rewards: [
 				{
-					id: "8947FA80170ECB7D"
+					id: "1947FA80170ECB7D"
 					type: "xp"
 					xp: 200
 				}
 				{
-					id: "9D4FDF5DAE1127F1"
+					id: "1D4FDF5DAE1127F1"
 					type: "item"
 					item: {id: "lightmanscurrency:coin_gold", Count: 1}
 					count: 2
@@ -52,14 +52,14 @@
 			id: "7835B5CEC8B09640"
 			tasks: [
 				{
-					id: "83C5B1862ED5512B"
+					id: "13C5B1862ED5512B"
 					type: "dimension"
 					dimension: "blue_skies:everbright"
 				}
 			]
 			rewards: [
 				{
-					id: "BCF121B7145B3A07"
+					id: "3CF121B7145B3A07"
 					type: "xp"
 					xp: 200
 				}
@@ -76,22 +76,22 @@
 				"Dive into the Sunken Kingdom."
 			]
 			dependencies: ["6D1C8104FEC46E1B"]
-			id: "D735F4A36DF859CC"
+			id: "5735F4A36DF859CC"
 			tasks: [
 				{
-					id: "2239033D9A1DACCA"
+					id: "75CF99CB59612674"
 					type: "dimension"
 					dimension: "crownfall:sunken_kingdom"
 				}
 			]
 			rewards: [
 				{
-					id: "2374FA7D10AAE798"
+					id: "26ADD42D404A29F5"
 					type: "xp"
 					xp: 200
 				}
 				{
-					id: "D85B7E999C625183"
+					id: "23E3996570421CB8"
 					type: "item"
 					item: {id: "lightmanscurrency:coin_gold", Count: 1}
 					count: 2
@@ -105,11 +105,11 @@
 			y: -1.5d
 			subtitle: "Dispel the tide-wraiths."
 			description: ["Drowned sailors with long memories.", "Dispel the tide-wraiths."]
-			dependencies: ["D735F4A36DF859CC"]
-			id: "9E315D59DD90E8CD"
+			dependencies: ["5735F4A36DF859CC"]
+			id: "1E315D59DD90E8CD"
 			tasks: [
 				{
-					id: "C61FEC7ADF02E5CB"
+					id: "1E2A4361AD756644"
 					type: "kill"
 					entity: "crownfall:tide_wraith"
 					value: 12L
@@ -117,13 +117,13 @@
 			]
 			rewards: [
 				{
-					id: "54324EF919F6EC87"
+					id: "10D9C2543D00A58C"
 					type: "item"
 					item: {id: "lightmanscurrency:coin_gold", Count: 1}
 					count: 2
 				}
 				{
-					id: "CAA2536895E18C5C"
+					id: "1A789F8099EBB29B"
 					type: "xp"
 					xp: 220
 				}
@@ -136,11 +136,11 @@
 			y: 0.0d
 			subtitle: "Break their line."
 			description: ["The Admiral's honour guard, grown over with reef.", "Break their line."]
-			dependencies: ["D735F4A36DF859CC"]
-			id: "840E6EC7BA8DE03B"
+			dependencies: ["5735F4A36DF859CC"]
+			id: "140E6EC7BA8DE03B"
 			tasks: [
 				{
-					id: "B6132EA95057BFB7"
+					id: "13ED8DB806E2EBCD"
 					type: "kill"
 					entity: "crownfall:coral_knight"
 					value: 8L
@@ -148,13 +148,13 @@
 			]
 			rewards: [
 				{
-					id: "924A94B856956F3A"
+					id: "7A9D344F0DF9D28B"
 					type: "item"
 					item: {id: "lightmanscurrency:coin_gold", Count: 1}
 					count: 2
 				}
 				{
-					id: "AAE4F2752B6DFA13"
+					id: "2AD4B338EE3E47A7"
 					type: "xp"
 					xp: 230
 				}
@@ -172,10 +172,10 @@
 			]
 			dependencies: ["3A19422D599CF93D"]
 			optional: true
-			id: "AA7F02C8D41F47D3"
+			id: "2A7F02C8D41F47D3"
 			tasks: [
 				{
-					id: "D2D7A62F350DE337"
+					id: "4DDEB412F4A9056F"
 					type: "kill"
 					entity: "aether:slider"
 					value: 1L
@@ -183,13 +183,13 @@
 			]
 			rewards: [
 				{
-					id: "AAE93DD6B933E404"
+					id: "3F3AC0A5BF4B02CB"
 					type: "item"
 					item: {id: "lightmanscurrency:coin_gold", Count: 1}
 					count: 3
 				}
 				{
-					id: "F84E450029648CA9"
+					id: "2452A46A17E04847"
 					type: "xp"
 					xp: 300
 				}
@@ -205,11 +205,11 @@
 				"The Sunken capital has air pockets, if you know where to swim."
 				"Find the Pearl of Breath."
 			]
-			dependencies: ["9E315D59DD90E8CD", "840E6EC7BA8DE03B"]
-			id: "9F2E18A08A6E7223"
+			dependencies: ["1E315D59DD90E8CD", "140E6EC7BA8DE03B"]
+			id: "1F2E18A08A6E7223"
 			tasks: [
 				{
-					id: "7E0C58232C86121C"
+					id: "3576C75BBFE6EB26"
 					type: "item"
 					item: {id: "crownfall:pearl_of_breath", Count: 1}
 					count: 1L
@@ -217,7 +217,7 @@
 			]
 			rewards: [
 				{
-					id: "90E8D94045E29ADA"
+					id: "56C5CFDF9F904D07"
 					type: "xp"
 					xp: 150
 				}
@@ -239,35 +239,35 @@
 				"&aTip: At half health he calls the tide and the arena floods. Water breathing and swim speed matter now."
 				"&aTip: Dodge his wave slam when he lifts out of the water, then strike during the recovery."
 			]
-			dependencies: ["9F2E18A08A6E7223"]
-			id: "A8C4B4B133CA4B24"
+			dependencies: ["1F2E18A08A6E7223"]
+			id: "28C4B4B133CA4B24"
 			tasks: [
 				{
-					id: "6A0C67017F5EA285"
+					id: "42421AA48620D7F1"
 					type: "item"
 					item: {id: "crownfall:sunforged_helmet", Count: 1}
 					count: 1L
 				}
 				{
-					id: "5BF3CC13D8C40E21"
+					id: "15CD73A356F6D093"
 					type: "item"
 					item: {id: "crownfall:sunforged_chestplate", Count: 1}
 					count: 1L
 				}
 				{
-					id: "BCB05DCAF1A255E9"
+					id: "7696C8EF322605C4"
 					type: "item"
 					item: {id: "crownfall:sunforged_leggings", Count: 1}
 					count: 1L
 				}
 				{
-					id: "796992308AE922CA"
+					id: "6FC47AE3C40709EA"
 					type: "item"
 					item: {id: "crownfall:sunforged_boots", Count: 1}
 					count: 1L
 				}
 				{
-					id: "A4A1B62259B43AA2"
+					id: "19889C16BCE8A69C"
 					type: "item"
 					item: {id: "crownfall:sunforged_shield", Count: 1}
 					count: 1L
@@ -275,7 +275,7 @@
 			]
 			rewards: [
 				{
-					id: "A7393AA5ECDD524D"
+					id: "7AB6DB2AEB375B29"
 					type: "random"
 					table_id: 8513281877547144792L
 				}
@@ -291,12 +291,12 @@
 				"\"The tide's turning. She'd have loved the tide.\""
 				"Lay Admiral Corwen Tidesworn to rest."
 			]
-			dependencies: ["A8C4B4B133CA4B24"]
+			dependencies: ["28C4B4B133CA4B24"]
 			size: 1.5d
-			id: "E55CB608AA84AB60"
+			id: "655CB608AA84AB60"
 			tasks: [
 				{
-					id: "FD0E4C751106EDCC"
+					id: "289C2E4113DAC39D"
 					type: "kill"
 					entity: "crownfall:drowned_king"
 					value: 1L
@@ -304,12 +304,12 @@
 			]
 			rewards: [
 				{
-					id: "F0B892EA82CDE78C"
+					id: "4C43B85E753185EA"
 					type: "random"
-					table_id: -694988975355533974L
+					table_id: 8528383061499241834L
 				}
 				{
-					id: "6434D09A555EB495"
+					id: "2D0F280A4C0724F0"
 					type: "xp"
 					xp: 700
 				}
@@ -325,31 +325,31 @@
 				"A child's drawing of a ship, folded very small, comes with it."
 				"The deep realms open below."
 			]
-			dependencies: ["E55CB608AA84AB60"]
+			dependencies: ["655CB608AA84AB60"]
 			size: 1.25d
-			id: "9ABC790A1186991D"
+			id: "1ABC790A1186991D"
 			tasks: [
 				{
-					id: "F8DD4F9318775BCC"
+					id: "3FF7DA0470F3E7AA"
 					type: "item"
 					item: {id: "crownfall:shard_of_water", Count: 1}
 					count: 1L
 				}
 				{
-					id: "D2860B4EEC7C4DB3"
+					id: "6371380050D9CECA"
 					type: "gamestage"
 					stage: "crownfall:gate_5"
 				}
 			]
 			rewards: [
 				{
-					id: "AED82B4A2D7E548D"
+					id: "70E1B8726F842514"
 					type: "item"
 					item: {id: "lightmanscurrency:coin_gold", Count: 1}
 					count: 4
 				}
 				{
-					id: "568407EF49A6A6F4"
+					id: "65D8A08D76B6BF90"
 					type: "xp"
 					xp: 600
 				}

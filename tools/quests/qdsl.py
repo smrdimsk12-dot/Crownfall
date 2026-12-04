@@ -62,6 +62,8 @@ def chapter(key, title, icon, quests, subtitle=None):
 
 def hid(*parts):
     h = hashlib.sha1("|".join(parts).encode()).hexdigest()[:16].upper()
-    if h[0] == "0":              # keep ids non-zero-leading so they never look like a short id
-        h = "A" + h[1:]
-    return h
+    # FTB Quests parses ids with Long.parseLong(hex, 16): an id with the top bit set (first digit 8-F) fails to
+    # parse and gets a new random id on every load (broken dependencies, lost progress, empty random rewards).
+    # So the first digit is kept in 1-7 (non-zero so ids never look short). Ids already in 1-7 are unchanged.
+    first = int(h[0], 16) & 0x7
+    return "%X" % (first or 1) + h[1:]

@@ -18,10 +18,10 @@
 			y: -3.75d
 			subtitle: "Travel across a new biome."
 			description: ["The world has a name for every corner.", "Travel across a new biome."]
-			id: "BE9930028D9E8B9B"
+			id: "3E9930028D9E8B9B"
 			tasks: [
 				{
-					id: "1E4F220CFCF33078"
+					id: "736C172E682ADA91"
 					type: "advancement"
 					advancement: "minecraft:adventure/adventuring_time"
 					criterion: ""
@@ -29,9 +29,9 @@
 			]
 			rewards: [
 				{
-					id: "5D69E6CA26D43292"
+					id: "5581E360851742E4"
 					type: "random"
-					table_id: -6736341646643989311L
+					table_id: 1334108885603939521L
 				}
 			]
 		}
@@ -45,17 +45,17 @@
 				"The weirdest place on the map is also the safest."
 				"Find mushroom fields."
 			]
-			id: "F64BDEED69B957A7"
+			id: "764BDEED69B957A7"
 			tasks: [
 				{
-					id: "33876D764E4745C6"
+					id: "4A6E2939AEF7A88C"
 					type: "biome"
 					biome: "minecraft:mushroom_fields"
 				}
 			]
 			rewards: [
 				{
-					id: "F274598900922BBC"
+					id: "496066A37407B369"
 					type: "item"
 					item: {id: "lightmanscurrency:coin_iron", Count: 1}
 					count: 2
@@ -72,14 +72,14 @@
 			id: "28C12DE45908DED5"
 			tasks: [
 				{
-					id: "A2D029BA34F84ED5"
+					id: "12D029BA34F84ED5"
 					type: "biome"
 					biome: "minecraft:cherry_grove"
 				}
 			]
 			rewards: [
 				{
-					id: "E2C6D1075AE78603"
+					id: "62C6D1075AE78603"
 					type: "item"
 					item: {id: "lightmanscurrency:coin_iron", Count: 1}
 				}
@@ -92,17 +92,17 @@
 			y: 0.75d
 			subtitle: "Visit the deep dark."
 			description: ["Don't make a sound.", "Visit the deep dark."]
-			id: "AE8B7D4AFD5A150E"
+			id: "2E8B7D4AFD5A150E"
 			tasks: [
 				{
-					id: "83B2BBB31140DF66"
+					id: "785D12036E06B999"
 					type: "biome"
 					biome: "minecraft:deep_dark"
 				}
 			]
 			rewards: [
 				{
-					id: "D1C3B6F26A1BAFD4"
+					id: "13B6D4641D679E16"
 					type: "item"
 					item: {id: "lightmanscurrency:coin_iron", Count: 1}
 					count: 3
@@ -119,7 +119,7 @@
 			id: "504B8A62FD38CB41"
 			tasks: [
 				{
-					id: "92F85AE1B4E0C90D"
+					id: "12F85AE1B4E0C90D"
 					type: "biome"
 					biome: "minecraft:lush_caves"
 				}
@@ -142,7 +142,7 @@
 			id: "1F342057BD9583E1"
 			tasks: [
 				{
-					id: "FB6B028330E551A1"
+					id: "7B6B028330E551A1"
 					type: "biome"
 					biome: "minecraft:frozen_peaks"
 				}

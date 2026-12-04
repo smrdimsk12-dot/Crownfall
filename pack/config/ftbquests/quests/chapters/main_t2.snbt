@@ -1,6 +1,6 @@
 {
-	id: "FD29EAB964B63114"
-	group: "E2258AA71B17E0A3"
+	id: "7D29EAB964B63114"
+	group: "62258AA71B17E0A3"
 	order_index: 4
 	filename: "main_t2"
 	title: "Chapter II: Knight"
@@ -21,7 +21,7 @@
 				"Aldric: \"There was an order here once. Seven hundred knights, and a bell that rang for all of them.\""
 				"Find the cathedral."
 			]
-			dependencies: ["CFE14320FDDABF10"]
+			dependencies: ["4FE14320FDDABF10"]
 			id: "63106C8ECDBD7662"
 			tasks: [
 				{
@@ -32,7 +32,7 @@
 			]
 			rewards: [
 				{
-					id: "8DAAA3B9B247F564"
+					id: "1DAAA3B9B247F564"
 					type: "xp"
 					xp: 100
 				}
@@ -49,10 +49,10 @@
 				"&aReward: a map to a Knight Order Keep."
 			]
 			dependencies: ["63106C8ECDBD7662"]
-			id: "E0F516888E5FEFD3"
+			id: "60F516888E5FEFD3"
 			tasks: [
 				{
-					id: "ADE70FE6AFB90B44"
+					id: "4C19CBB11E230B7C"
 					type: "kill"
 					entity: "crownfall:cursed_templar"
 					value: 10L
@@ -60,18 +60,18 @@
 			]
 			rewards: [
 				{
-					id: "E88ABF0BCD0502EB"
+					id: "25927CDE5EC3AA64"
 					type: "item"
 					item: {id: "lightmanscurrency:coin_iron", Count: 1}
 					count: 2
 				}
 				{
-					id: "20273B36FCDA3353"
+					id: "1510E4AFEC7FB872"
 					type: "xp"
 					xp: 120
 				}
 				{
-					id: "AAA8CEE74F29FC9F"
+					id: "6D208836155A8DCD"
 					type: "command"
 					command: "/execute as {p} at @s run loot give @s loot crownfall:maps/knight_keep"
 					elevate_perms: true
@@ -89,17 +89,17 @@
 				"Aldric won't come down. \"Bad memories,\" he says."
 			]
 			dependencies: ["63106C8ECDBD7662"]
-			id: "BDD9CB1F815FCDAC"
+			id: "3DD9CB1F815FCDAC"
 			tasks: [
 				{
-					id: "75B01E243FD853E6"
+					id: "6EA8CDC428D4A2FE"
 					type: "structure"
 					structure: "minecraft:stronghold"
 				}
 			]
 			rewards: [
 				{
-					id: "D2F30E65F85AC8D7"
+					id: "18BE160A6F7D9C00"
 					type: "item"
 					item: {id: "lightmanscurrency:coin_iron", Count: 1}
 					count: 2
@@ -116,11 +116,11 @@
 				"The Paladin's lesson is simple: a good shield is a second sword."
 				"Block, parry, and strike back."
 			]
-			dependencies: ["E0F516888E5FEFD3"]
-			id: "820A1C29233D4AE7"
+			dependencies: ["60F516888E5FEFD3"]
+			id: "120A1C29233D4AE7"
 			tasks: [
 				{
-					id: "2E76DEB1A0993014"
+					id: "1CB30C8E831CA72D"
 					type: "advancement"
 					advancement: "minecraft:adventure/shoot_arrow"
 					criterion: ""
@@ -128,7 +128,7 @@
 			]
 			rewards: [
 				{
-					id: "6AA6F4102D82C3F6"
+					id: "17C08281CB581BD1"
 					type: "xp"
 					xp: 80
 				}
@@ -144,7 +144,7 @@
 				"Heavier, truer, and somehow warm to the touch."
 				"Craft a knightsteel crossbow or shield."
 			]
-			dependencies: ["820A1C29233D4AE7"]
+			dependencies: ["120A1C29233D4AE7"]
 			id: "1AFD5DFC7FD633F4"
 			tasks: [
 				{
@@ -156,13 +156,13 @@
 			]
 			rewards: [
 				{
-					id: "D28D3359BEFA5114"
+					id: "528D3359BEFA5114"
 					type: "item"
 					item: {id: "lightmanscurrency:coin_iron", Count: 1}
 					count: 2
 				}
 				{
-					id: "CD837AB2AE80DD3E"
+					id: "4D837AB2AE80DD3E"
 					type: "xp"
 					xp: 90
 				}
@@ -178,7 +178,7 @@
 				"Clear a hag out of the bog."
 				"&aReward: a map to a Mire Witch Hut."
 			]
-			dependencies: ["E0F516888E5FEFD3"]
+			dependencies: ["60F516888E5FEFD3"]
 			id: "5E61162E134B6F88"
 			tasks: [
 				{
@@ -196,7 +196,7 @@
 					count: 2
 				}
 				{
-					id: "A8F66003258DCA06"
+					id: "18F66003258DCA06"
 					type: "xp"
 					xp: 100
 				}
@@ -224,35 +224,35 @@
 				"&aTip: Holy beams and the judgment leap cannot be blocked. Dodge them when the red marker shows on the floor."
 				"&aTip: He targets the last player who hit him, so swap aggro with a friend and he never settles."
 			]
-			dependencies: ["1AFD5DFC7FD633F4", "BDD9CB1F815FCDAC"]
-			id: "A4994CFA878D8186"
+			dependencies: ["1AFD5DFC7FD633F4", "3DD9CB1F815FCDAC"]
+			id: "14994CFA878D8186"
 			tasks: [
 				{
-					id: "A02C997508466F37"
+					id: "2E8A120C35C1CBD9"
 					type: "item"
 					item: {id: "crownfall:squires_steel_helmet", Count: 1}
 					count: 1L
 				}
 				{
-					id: "9E58E481807AB6A0"
+					id: "426CB93C2409F5F1"
 					type: "item"
 					item: {id: "crownfall:squires_steel_chestplate", Count: 1}
 					count: 1L
 				}
 				{
-					id: "96103878A7B52CFC"
+					id: "275FA67661B0FA28"
 					type: "item"
 					item: {id: "crownfall:squires_steel_leggings", Count: 1}
 					count: 1L
 				}
 				{
-					id: "16DE752645D3DF26"
+					id: "2325A624BC538322"
 					type: "item"
 					item: {id: "crownfall:squires_steel_boots", Count: 1}
 					count: 1L
 				}
 				{
-					id: "7E31B41EF71B8BCF"
+					id: "6806E4C27EA42E83"
 					type: "item"
 					item: {id: "minecraft:shield", Count: 1}
 					count: 1L
@@ -260,9 +260,9 @@
 			]
 			rewards: [
 				{
-					id: "9441F3A3A37580C0"
+					id: "652F784993373367"
 					type: "random"
-					table_id: -6736341646643989311L
+					table_id: 1334108885603939521L
 				}
 			]
 		}
@@ -276,12 +276,12 @@
 				"He dies thanking you. Aldric bows his head and says nothing at all."
 				"Break the curse."
 			]
-			dependencies: ["A4994CFA878D8186"]
+			dependencies: ["14994CFA878D8186"]
 			size: 1.5d
-			id: "F0EEF591B8FE806B"
+			id: "70EEF591B8FE806B"
 			tasks: [
 				{
-					id: "32D6C69866B442E6"
+					id: "5D9D8DD056CC6559"
 					type: "kill"
 					entity: "crownfall:fallen_paladin"
 					value: 1L
@@ -289,12 +289,12 @@
 			]
 			rewards: [
 				{
-					id: "A2D4A0817C74CD17"
+					id: "111769E3F02C0912"
 					type: "random"
-					table_id: -8616538735237555846L
+					table_id: 1759754806224066938L
 				}
 				{
-					id: "AFE8E463BDDD0AA5"
+					id: "5599CE3176A08368"
 					type: "xp"
 					xp: 300
 				}
@@ -310,25 +310,25 @@
 				"The Knight's Seal is warm. \"Seek the Twilight,\" the Paladin whispered, \"and the green kingdom of roots.\""
 				"You are a Knight now."
 			]
-			dependencies: ["F0EEF591B8FE806B"]
+			dependencies: ["70EEF591B8FE806B"]
 			size: 1.25d
 			id: "1EB1B254A75E5258"
 			tasks: [
 				{
-					id: "F0EEA898C6795B1D"
+					id: "70EEA898C6795B1D"
 					type: "item"
 					item: {id: "crownfall:knights_seal", Count: 1}
 					count: 1L
 				}
 				{
-					id: "884C19338FC52EA5"
+					id: "184C19338FC52EA5"
 					type: "gamestage"
 					stage: "crownfall:gate_2"
 				}
 			]
 			rewards: [
 				{
-					id: "994A64EB28008E41"
+					id: "194A64EB28008E41"
 					type: "item"
 					item: {id: "lightmanscurrency:coin_iron", Count: 1}
 					count: 4
@@ -351,18 +351,18 @@
 				"Aldric tightens his belt. \"Don't touch anything glowing.\""
 			]
 			dependencies: ["1EB1B254A75E5258"]
-			id: "B08918B7B459CCB9"
+			id: "308918B7B459CCB9"
 			tasks: [
 				{
-					id: "5CF9084C65344B32"
+					id: "5D7EF8A98F44627D"
 					type: "checkmark"
 				}
 			]
 			rewards: [
 				{
-					id: "65C14CFB328EDA87"
+					id: "1CD5CD0F56F57B12"
 					type: "random"
-					table_id: -6736341646643989311L
+					table_id: 1334108885603939521L
 				}
 			]
 		}

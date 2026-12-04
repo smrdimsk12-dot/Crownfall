@@ -21,7 +21,7 @@
 			id: "68BD38AEC6E6969A"
 			tasks: [
 				{
-					id: "A85E540F071B177B"
+					id: "285E540F071B177B"
 					type: "dimension"
 					dimension: "minecraft:the_nether"
 				}
@@ -48,17 +48,17 @@
 			subtitle: "Find a bastion."
 			description: ["Piglins guard their gold as hard as kings do.", "Find a bastion."]
 			dependencies: ["68BD38AEC6E6969A"]
-			id: "AB3B8136E95395EF"
+			id: "1B3B8136E95395EF"
 			tasks: [
 				{
-					id: "DBB02D1BFFE79502"
+					id: "1D7B51111D7CFF49"
 					type: "structure"
 					structure: "minecraft:bastion_remnant"
 				}
 			]
 			rewards: [
 				{
-					id: "48058E668088A4B8"
+					id: "164DF7C2BCB31ACE"
 					type: "random"
 					table_id: 3229382233231291281L
 				}
@@ -71,7 +71,7 @@
 			y: -0.75d
 			subtitle: "Find a fortress."
 			description: ["Bricks, bridges, and blazes with a sense of occasion.", "Find a fortress."]
-			dependencies: ["AB3B8136E95395EF"]
+			dependencies: ["1B3B8136E95395EF"]
 			id: "1BADD1DECAAD1AE9"
 			tasks: [
 				{
@@ -82,7 +82,7 @@
 			]
 			rewards: [
 				{
-					id: "BB2B253061F02C5D"
+					id: "3B2B253061F02C5D"
 					type: "xp"
 					xp: 100
 				}
@@ -96,10 +96,10 @@
 			subtitle: "Slay blazes."
 			description: ["Rods are worth the burns.", "Slay blazes."]
 			dependencies: ["1BADD1DECAAD1AE9"]
-			id: "931B80B6505313C9"
+			id: "131B80B6505313C9"
 			tasks: [
 				{
-					id: "5ED011CBBE945EC3"
+					id: "355AC8CADA2A99FE"
 					type: "kill"
 					entity: "minecraft:blaze"
 					value: 10L
@@ -107,7 +107,7 @@
 			]
 			rewards: [
 				{
-					id: "F6162269E9481375"
+					id: "713C46B1FE82BB06"
 					type: "xp"
 					xp: 120
 				}
@@ -159,7 +159,7 @@
 			]
 			rewards: [
 				{
-					id: "880ECEF90EC69990"
+					id: "180ECEF90EC69990"
 					type: "item"
 					item: {id: "lightmanscurrency:coin_iron", Count: 1}
 					count: 3
@@ -173,11 +173,11 @@
 			y: 0.75d
 			subtitle: "Slay hoglins."
 			description: ["Tusks and fury. They're good eating, if you survive.", "Slay hoglins."]
-			dependencies: ["AB3B8136E95395EF"]
-			id: "CA6AD2F024110FB0"
+			dependencies: ["1B3B8136E95395EF"]
+			id: "4A6AD2F024110FB0"
 			tasks: [
 				{
-					id: "618318F1D081D96E"
+					id: "1A24384BC13B61F5"
 					type: "kill"
 					entity: "minecraft:hoglin"
 					value: 8L
@@ -185,7 +185,7 @@
 			]
 			rewards: [
 				{
-					id: "9979A5DB4BCF9B4A"
+					id: "3DDF6A2413878E4A"
 					type: "item"
 					item: {id: "lightmanscurrency:coin_iron", Count: 1}
 					count: 4
@@ -202,7 +202,7 @@
 				"Netherite scrap: the rarest metal in a place full of rare things."
 				"Find debris. (Netherite ingots wait for Tier V.)"
 			]
-			dependencies: ["931B80B6505313C9"]
+			dependencies: ["131B80B6505313C9"]
 			id: "3DB9A14F790F8A31"
 			tasks: [
 				{

@@ -1,6 +1,6 @@
 {
-	id: "BF77A89BBA5136FE"
-	group: "83F21731E8370B9A"
+	id: "3F77A89BBA5136FE"
+	group: "13F21731E8370B9A"
 	order_index: 48
 	filename: "collect_c_trinkets"
 	title: "Trinket Shelf"
@@ -19,16 +19,16 @@
 				"Rings, pendants, belts and charms. Each carries a story, and a small power."
 				"Aldric: \"A pocketful of luck beats a pocketful of steel.\""
 			]
-			id: "D2F3280E8457BCE2"
+			id: "52F3280E8457BCE2"
 			tasks: [
 				{
-					id: "21E1D3D07283D685"
+					id: "6800383AC2B59AB1"
 					type: "checkmark"
 				}
 			]
 			rewards: [
 				{
-					id: "AE3B0DEF040FC163"
+					id: "31687DB4805EBB4D"
 					type: "item"
 					item: {id: "lightmanscurrency:coin_copper", Count: 1}
 					count: 5
@@ -41,23 +41,23 @@
 			x: 1.5d
 			y: 0.0d
 			description: ["Gather the first half of the tier's trinkets."]
-			dependencies: ["D2F3280E8457BCE2"]
+			dependencies: ["52F3280E8457BCE2"]
 			id: "125A47D9C435669A"
 			tasks: [
 				{
-					id: "AF510B39AD4BAE75"
+					id: "2F510B39AD4BAE75"
 					type: "item"
 					item: {id: "crownfall:copper_band", Count: 1}
 					count: 1L
 				}
 				{
-					id: "8652CC5C9417E772"
+					id: "1652CC5C9417E772"
 					type: "item"
 					item: {id: "crownfall:bandit_signet", Count: 1}
 					count: 1L
 				}
 				{
-					id: "E65D3EAF817FB56A"
+					id: "665D3EAF817FB56A"
 					type: "item"
 					item: {id: "crownfall:pilgrims_pendant", Count: 1}
 					count: 1L
@@ -71,7 +71,7 @@
 					count: 3
 				}
 				{
-					id: "A17175289933E5FD"
+					id: "117175289933E5FD"
 					type: "xp"
 					xp: 60
 				}
@@ -84,22 +84,22 @@
 			y: 0.0d
 			description: ["Gather the rest. Curios slots are limited; the shelf isn't."]
 			dependencies: ["125A47D9C435669A"]
-			id: "FE09510241E90F1F"
+			id: "7E09510241E90F1F"
 			tasks: [
 				{
-					id: "BAA2B239C24C4C2E"
+					id: "61CD604206E164E9"
 					type: "item"
 					item: {id: "crownfall:squires_belt", Count: 1}
 					count: 1L
 				}
 				{
-					id: "AE7394A97E2DE8CC"
+					id: "399D8438E30301F6"
 					type: "item"
 					item: {id: "crownfall:lucky_horseshoe", Count: 1}
 					count: 1L
 				}
 				{
-					id: "AADDE054A8FB06FF"
+					id: "35F6F6A5D4C7B217"
 					type: "item"
 					item: {id: "crownfall:waywatcher_lantern", Count: 1}
 					count: 1L
@@ -107,12 +107,12 @@
 			]
 			rewards: [
 				{
-					id: "84A02C2D8942F9D1"
+					id: "5CA9D3EEFAD1421E"
 					type: "random"
-					table_id: -1695656693669658701L
+					table_id: 7527715343185117107L
 				}
 				{
-					id: "FFCEF1659CDFA371"
+					id: "5A9F1B849E8E3E08"
 					type: "xp"
 					xp: 60
 				}
@@ -124,23 +124,23 @@
 			x: 4.5d
 			y: 0.0d
 			description: ["Gather the first half of the tier's trinkets."]
-			dependencies: ["FE09510241E90F1F"]
-			id: "80E2A82812ECC679"
+			dependencies: ["7E09510241E90F1F"]
+			id: "10E2A82812ECC679"
 			tasks: [
 				{
-					id: "B89A1FD579259403"
+					id: "1F479721DDF70A6F"
 					type: "item"
 					item: {id: "crownfall:knights_signet", Count: 1}
 					count: 1L
 				}
 				{
-					id: "CB46BBA00B447F18"
+					id: "1329CD196AB02A5D"
 					type: "item"
 					item: {id: "crownfall:vigil_ring", Count: 1}
 					count: 1L
 				}
 				{
-					id: "A8B43EC78574043B"
+					id: "70957F3D364B56BD"
 					type: "item"
 					item: {id: "crownfall:sun_medallion", Count: 1}
 					count: 1L
@@ -148,13 +148,13 @@
 			]
 			rewards: [
 				{
-					id: "BF5A3400BF9CD803"
+					id: "5DC3E6851F3AB1E2"
 					type: "item"
 					item: {id: "lightmanscurrency:coin_iron", Count: 1}
 					count: 4
 				}
 				{
-					id: "759631ED6D70149A"
+					id: "3588544125877282"
 					type: "xp"
 					xp: 120
 				}
@@ -166,23 +166,23 @@
 			x: 6.0d
 			y: 0.0d
 			description: ["Gather the rest. Curios slots are limited; the shelf isn't."]
-			dependencies: ["80E2A82812ECC679"]
-			id: "9759AB686A7F0070"
+			dependencies: ["10E2A82812ECC679"]
+			id: "1759AB686A7F0070"
 			tasks: [
 				{
-					id: "FD4D52256D1663C6"
+					id: "4403D65C7BFA4BE7"
 					type: "item"
 					item: {id: "crownfall:knights_sword_belt", Count: 1}
 					count: 1L
 				}
 				{
-					id: "ECFC7BF7557D1006"
+					id: "3B4F92AECAA8E33D"
 					type: "item"
 					item: {id: "crownfall:prayer_beads", Count: 1}
 					count: 1L
 				}
 				{
-					id: "D3594B31AF2E592C"
+					id: "2B8DF27DAB44727E"
 					type: "item"
 					item: {id: "crownfall:knights_pennon", Count: 1}
 					count: 1L
@@ -190,12 +190,12 @@
 			]
 			rewards: [
 				{
-					id: "D31A3131E90619DC"
+					id: "7C956CDA17533F8F"
 					type: "random"
-					table_id: -6736341646643989311L
+					table_id: 1334108885603939521L
 				}
 				{
-					id: "2D9829BF1D9E5760"
+					id: "5885D956B3EF4C4A"
 					type: "xp"
 					xp: 120
 				}
@@ -207,23 +207,23 @@
 			x: 7.5d
 			y: 0.0d
 			description: ["Gather the first half of the tier's trinkets."]
-			dependencies: ["9759AB686A7F0070"]
-			id: "A08A58543FEE12DC"
+			dependencies: ["1759AB686A7F0070"]
+			id: "108A58543FEE12DC"
 			tasks: [
 				{
-					id: "B955E59143773AF9"
+					id: "1D3C4C26451B8060"
 					type: "item"
 					item: {id: "crownfall:leafsong_ring", Count: 1}
 					count: 1L
 				}
 				{
-					id: "59250D9CA822B784"
+					id: "24AA56D7692B043C"
 					type: "item"
 					item: {id: "crownfall:twilight_band", Count: 1}
 					count: 1L
 				}
 				{
-					id: "BD3CACC076B1453E"
+					id: "3A24DEE327B44CBD"
 					type: "item"
 					item: {id: "crownfall:starbloom_pendant", Count: 1}
 					count: 1L
@@ -231,13 +231,13 @@
 			]
 			rewards: [
 				{
-					id: "F0C3A34ADD2CB820"
+					id: "63A92E08324298AA"
 					type: "item"
 					item: {id: "lightmanscurrency:coin_iron", Count: 1}
 					count: 5
 				}
 				{
-					id: "141B7FD73805D1F1"
+					id: "23F81820D4DBBDAD"
 					type: "xp"
 					xp: 180
 				}
@@ -249,23 +249,23 @@
 			x: 9.0d
 			y: 0.0d
 			description: ["Gather the rest. Curios slots are limited; the shelf isn't."]
-			dependencies: ["A08A58543FEE12DC"]
-			id: "C8AAA627DA02BA88"
+			dependencies: ["108A58543FEE12DC"]
+			id: "48AAA627DA02BA88"
 			tasks: [
 				{
-					id: "E898D9FFF6D64995"
+					id: "6BBF9B65282A1DB7"
 					type: "item"
 					item: {id: "crownfall:rangers_quiver_belt", Count: 1}
 					count: 1L
 				}
 				{
-					id: "12051209ED8E4802"
+					id: "7489B272B8564FF5"
 					type: "item"
 					item: {id: "crownfall:glowcap_lantern_charm", Count: 1}
 					count: 1L
 				}
 				{
-					id: "DF09FBB9DE4E98A5"
+					id: "7485C5C03B88549B"
 					type: "item"
 					item: {id: "crownfall:heartwood_seed", Count: 1}
 					count: 1L
@@ -273,12 +273,12 @@
 			]
 			rewards: [
 				{
-					id: "E7B9E87B057D44CD"
+					id: "197FF923B7ABFE02"
 					type: "random"
 					table_id: 3665097527018081091L
 				}
 				{
-					id: "49BED61174DBF1CC"
+					id: "4FF43AFE5D7B82C6"
 					type: "xp"
 					xp: 180
 				}
@@ -290,23 +290,23 @@
 			x: 10.5d
 			y: 0.0d
 			description: ["Gather the first half of the tier's trinkets."]
-			dependencies: ["C8AAA627DA02BA88"]
-			id: "ACE3312610BDC4AC"
+			dependencies: ["48AAA627DA02BA88"]
+			id: "2CE3312610BDC4AC"
 			tasks: [
 				{
-					id: "BF9C855368DEE527"
+					id: "63A5560C349F892B"
 					type: "item"
 					item: {id: "crownfall:clan_ring", Count: 1}
 					count: 1L
 				}
 				{
-					id: "2E048F656827EAB1"
+					id: "5C3B2C9BE992BAEF"
 					type: "item"
 					item: {id: "crownfall:forgeheart_signet", Count: 1}
 					count: 1L
 				}
 				{
-					id: "17AB17650F8EB838"
+					id: "66FF64391BB9CF77"
 					type: "item"
 					item: {id: "crownfall:ember_amulet", Count: 1}
 					count: 1L
@@ -314,13 +314,13 @@
 			]
 			rewards: [
 				{
-					id: "EF1B222286629DED"
+					id: "21747A825FC31FC6"
 					type: "item"
 					item: {id: "lightmanscurrency:coin_gold", Count: 1}
 					count: 6
 				}
 				{
-					id: "8D687961457EC231"
+					id: "654C414B19D85217"
 					type: "xp"
 					xp: 240
 				}
@@ -332,17 +332,17 @@
 			x: 12.0d
 			y: 0.0d
 			description: ["Gather the rest. Curios slots are limited; the shelf isn't."]
-			dependencies: ["ACE3312610BDC4AC"]
+			dependencies: ["2CE3312610BDC4AC"]
 			id: "1DE988972EED8828"
 			tasks: [
 				{
-					id: "983B9AE8150642FD"
+					id: "183B9AE8150642FD"
 					type: "item"
 					item: {id: "crownfall:smiths_apron_belt", Count: 1}
 					count: 1L
 				}
 				{
-					id: "A92EFA1A670F3396"
+					id: "292EFA1A670F3396"
 					type: "item"
 					item: {id: "crownfall:cogwork_charm", Count: 1}
 					count: 1L
@@ -356,7 +356,7 @@
 			]
 			rewards: [
 				{
-					id: "E08F28824938884C"
+					id: "608F28824938884C"
 					type: "random"
 					table_id: 3229382233231291281L
 				}
@@ -383,13 +383,13 @@
 					count: 1L
 				}
 				{
-					id: "BC3934820A074FCF"
+					id: "3C3934820A074FCF"
 					type: "item"
 					item: {id: "crownfall:paladins_vow", Count: 1}
 					count: 1L
 				}
 				{
-					id: "F8771D6E306B0D81"
+					id: "78771D6E306B0D81"
 					type: "item"
 					item: {id: "crownfall:sunlit_censer", Count: 1}
 					count: 1L
@@ -397,7 +397,7 @@
 			]
 			rewards: [
 				{
-					id: "B79F19DE6F8A96EE"
+					id: "379F19DE6F8A96EE"
 					type: "item"
 					item: {id: "lightmanscurrency:coin_gold", Count: 1}
 					count: 7
@@ -431,13 +431,13 @@
 					count: 1L
 				}
 				{
-					id: "8982B39DF9901611"
+					id: "1982B39DF9901611"
 					type: "item"
 					item: {id: "crownfall:admirals_compass", Count: 1}
 					count: 1L
 				}
 				{
-					id: "AA54A661E68414F8"
+					id: "2A54A661E68414F8"
 					type: "item"
 					item: {id: "crownfall:rope_knot_belt", Count: 1}
 					count: 1L
@@ -450,7 +450,7 @@
 					table_id: 8513281877547144792L
 				}
 				{
-					id: "9D525FF1EC4CF9B9"
+					id: "1D525FF1EC4CF9B9"
 					type: "xp"
 					xp: 300
 				}
@@ -466,7 +466,7 @@
 			id: "336D7CDE2EE8973C"
 			tasks: [
 				{
-					id: "A0238EEEE97A048E"
+					id: "10238EEEE97A048E"
 					type: "item"
 					item: {id: "crownfall:abyssal_signet", Count: 1}
 					count: 1L
@@ -480,7 +480,7 @@
 			]
 			rewards: [
 				{
-					id: "9F7E7CE1C8D58CA7"
+					id: "1F7E7CE1C8D58CA7"
 					type: "item"
 					item: {id: "lightmanscurrency:coin_gold", Count: 1}
 					count: 8
@@ -508,7 +508,7 @@
 					count: 1L
 				}
 				{
-					id: "F7FCB4743354A353"
+					id: "77FCB4743354A353"
 					type: "item"
 					item: {id: "crownfall:crypt_lantern_charm", Count: 1}
 					count: 1L
@@ -516,7 +516,7 @@
 			]
 			rewards: [
 				{
-					id: "FE2A096A30ACEBD3"
+					id: "7E2A096A30ACEBD3"
 					type: "random"
 					table_id: 1998301533090082370L
 				}
@@ -538,7 +538,7 @@
 			id: "26BE52763C575DA8"
 			tasks: [
 				{
-					id: "94E6F9538F38BB52"
+					id: "14E6F9538F38BB52"
 					type: "checkmark"
 				}
 			]
@@ -549,7 +549,7 @@
 					table_id: 1998301533090082370L
 				}
 				{
-					id: "9FB95C378C050296"
+					id: "1FB95C378C050296"
 					type: "item"
 					item: {id: "lightmanscurrency:coin_emerald", Count: 1}
 				}

@@ -48,10 +48,10 @@
 			subtitle: "Slay hollow knights."
 			description: ["A legion that doesn't know it's dead.", "Slay hollow knights."]
 			dependencies: ["720613BAA27976D2"]
-			id: "EDB509B0687273E0"
+			id: "6DB509B0687273E0"
 			tasks: [
 				{
-					id: "4D5E20F3898C42B0"
+					id: "1BE2B9F3572B66A3"
 					type: "kill"
 					entity: "crownfall:hollow_soldier"
 					value: 30L
@@ -59,13 +59,13 @@
 			]
 			rewards: [
 				{
-					id: "9946AF0AEB79B782"
+					id: "4C954E43649198CE"
 					type: "item"
 					item: {id: "lightmanscurrency:coin_emerald", Count: 1}
 					count: 2
 				}
 				{
-					id: "245490613DADFB88"
+					id: "14EF7105D5E166E6"
 					type: "xp"
 					xp: 500
 				}
@@ -81,11 +81,11 @@
 				"They carried a king's shield and never put it down."
 				"Slay hollow squires."
 			]
-			dependencies: ["EDB509B0687273E0"]
+			dependencies: ["6DB509B0687273E0"]
 			id: "44192AFDB0B202F7"
 			tasks: [
 				{
-					id: "D2717A538B4F80E9"
+					id: "52717A538B4F80E9"
 					type: "kill"
 					entity: "crownfall:hollow_soldier"
 					value: 20L
@@ -107,7 +107,7 @@
 			y: 0.75d
 			subtitle: "Find the hall."
 			description: ["Empty thrones in a row.", "Find the hall."]
-			dependencies: ["EDB509B0687273E0"]
+			dependencies: ["6DB509B0687273E0"]
 			id: "1934F1F55D7003C8"
 			tasks: [
 				{
@@ -120,7 +120,7 @@
 				{
 					id: "6D301D834A63F6B4"
 					type: "random"
-					table_id: -7762297480290204604L
+					table_id: 1461074556564571204L
 				}
 			]
 		}
@@ -132,10 +132,10 @@
 			subtitle: "Defeat the Hollow Emperor."
 			description: ["He was a father first.", "Defeat the Hollow Emperor."]
 			dependencies: ["1934F1F55D7003C8", "44192AFDB0B202F7"]
-			id: "9C6C0169D6F5C8FC"
+			id: "1C6C0169D6F5C8FC"
 			tasks: [
 				{
-					id: "D36EC6E01550702E"
+					id: "15EF6FEBFE035E7E"
 					type: "kill"
 					entity: "crownfall:hollow_emperor"
 					value: 1L
@@ -143,12 +143,12 @@
 			]
 			rewards: [
 				{
-					id: "B6B7B460CAA07772"
+					id: "1A773E4C1CE26CC1"
 					type: "random"
-					table_id: -6459635603432756656L
+					table_id: 1610814928815172176L
 				}
 				{
-					id: "191A5C4A3826C925"
+					id: "541ADDEB889D4772"
 					type: "xp"
 					xp: 2500
 				}
@@ -161,11 +161,11 @@
 			y: 0.0d
 			subtitle: "Begin the Ascension."
 			description: ["The Throne Realm rises again. Climb.", "Begin the Ascension."]
-			dependencies: ["9C6C0169D6F5C8FC"]
+			dependencies: ["1C6C0169D6F5C8FC"]
 			id: "2F9E9515D42E10ED"
 			tasks: [
 				{
-					id: "BFD6B0394867A765"
+					id: "3FD6B0394867A765"
 					type: "checkmark"
 				}
 			]
@@ -173,7 +173,7 @@
 				{
 					id: "6E46D3C3A9DA8489"
 					type: "random"
-					table_id: -7762297480290204604L
+					table_id: 1461074556564571204L
 				}
 			]
 		}

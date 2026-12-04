@@ -1,5 +1,5 @@
 {
-	id: "A21FEC093D358028"
+	id: "121FEC093D358028"
 	group: "420247115BC5180C"
 	order_index: 20
 	filename: "dim_d_undergarden"
@@ -18,22 +18,22 @@
 			y: 0.0d
 			subtitle: "Enter the Undergarden."
 			description: ["No sun, only bright mushrooms.", "Enter the Undergarden."]
-			id: "AA2FEA47667D110D"
+			id: "2A2FEA47667D110D"
 			tasks: [
 				{
-					id: "4D7F507EEB0851EB"
+					id: "2078D794CF4D2ED5"
 					type: "dimension"
 					dimension: "undergarden:undergarden"
 				}
 			]
 			rewards: [
 				{
-					id: "501D14D002A0898C"
+					id: "1D793E3A021F2264"
 					type: "xp"
 					xp: 200
 				}
 				{
-					id: "CE2DF076CECBC711"
+					id: "10594B3123260AF5"
 					type: "item"
 					item: {id: "lightmanscurrency:coin_gold", Count: 1}
 					count: 3
@@ -47,11 +47,11 @@
 			y: -0.75d
 			subtitle: "Slay rotwalkers."
 			description: ["Slow, soft and very patient.", "Slay rotwalkers."]
-			dependencies: ["AA2FEA47667D110D"]
+			dependencies: ["2A2FEA47667D110D"]
 			id: "54DE27CCED082F5A"
 			tasks: [
 				{
-					id: "D4D6235069CEF4C8"
+					id: "54D6235069CEF4C8"
 					type: "kill"
 					entity: "undergarden:rotwalker"
 					value: 10L
@@ -73,10 +73,10 @@
 			subtitle: "Slay scintlings."
 			description: ["They glow, then they bite.", "Slay scintlings."]
 			dependencies: ["54DE27CCED082F5A"]
-			id: "A86B979C8C1E6CA2"
+			id: "286B979C8C1E6CA2"
 			tasks: [
 				{
-					id: "DCCF4B59FF3E472C"
+					id: "3D4656C927F5C494"
 					type: "kill"
 					entity: "undergarden:scintling"
 					value: 6L
@@ -84,7 +84,7 @@
 			]
 			rewards: [
 				{
-					id: "6019025606D89444"
+					id: "2479DCADC7F33D9D"
 					type: "xp"
 					xp: 150
 				}
@@ -98,10 +98,10 @@
 			subtitle: "Defeat a Muncher."
 			description: ["A mouth with legs. Run.", "Defeat a Muncher."]
 			dependencies: ["54DE27CCED082F5A"]
-			id: "F8265F944B07A3AE"
+			id: "78265F944B07A3AE"
 			tasks: [
 				{
-					id: "65AB02392C092642"
+					id: "1BE8E35A878A290E"
 					type: "kill"
 					entity: "undergarden:muncher"
 					value: 1L
@@ -109,12 +109,12 @@
 			]
 			rewards: [
 				{
-					id: "D069BE30FD4308FE"
+					id: "5493A80782CF5D34"
 					type: "random"
 					table_id: 1998301533090082370L
 				}
 				{
-					id: "21F5E7114531AFE3"
+					id: "62191EF61624F429"
 					type: "xp"
 					xp: 250
 				}
@@ -127,11 +127,11 @@
 			y: 0.0d
 			subtitle: "Defeat the Forgotten Guardian."
 			description: ["It guards the oldest door.", "Defeat the Forgotten Guardian."]
-			dependencies: ["F8265F944B07A3AE", "A86B979C8C1E6CA2"]
+			dependencies: ["78265F944B07A3AE", "286B979C8C1E6CA2"]
 			id: "78EC9B47798B9757"
 			tasks: [
 				{
-					id: "CAB3D8972A3047FB"
+					id: "4AB3D8972A3047FB"
 					type: "kill"
 					entity: "undergarden:forgotten_guardian"
 					value: 1L
@@ -139,12 +139,12 @@
 			]
 			rewards: [
 				{
-					id: "A61B33BFD75C99A9"
+					id: "261B33BFD75C99A9"
 					type: "random"
 					table_id: 3846517538521064725L
 				}
 				{
-					id: "8CAEFB3A09F5DF7A"
+					id: "1CAEFB3A09F5DF7A"
 					type: "xp"
 					xp: 400
 				}
@@ -157,18 +157,18 @@
 			y: 0.75d
 			subtitle: "Find a catacomb."
 			description: ["Long dead, still keeping house.", "Find a catacomb."]
-			dependencies: ["AA2FEA47667D110D"]
-			id: "AA75494ADAE762EF"
+			dependencies: ["2A2FEA47667D110D"]
+			id: "1A75494ADAE762EF"
 			tasks: [
 				{
-					id: "81616D8B913A89AC"
+					id: "1A1BE45BA4D5B672"
 					type: "structure"
 					structure: "undergarden:catacombs"
 				}
 			]
 			rewards: [
 				{
-					id: "B4EDABE1C5FEDFE3"
+					id: "739BC35E71143857"
 					type: "random"
 					table_id: 1998301533090082370L
 				}

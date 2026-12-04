@@ -1,6 +1,6 @@
 {
-	id: "D6BED6ABF01D623D"
-	group: "CBD4F5A1379DA4D1"
+	id: "56BED6ABF01D623D"
+	group: "4BD4F5A1379DA4D1"
 	order_index: 42
 	filename: "skill_s_fishing"
 	title: "Fishing and Foraging"
@@ -18,10 +18,10 @@
 			y: 0.0d
 			subtitle: "Catch a fish."
 			description: ["Patience is a weapon.", "Catch a fish."]
-			id: "F1A42299BB9E71D8"
+			id: "71A42299BB9E71D8"
 			tasks: [
 				{
-					id: "5BB6820D9ABB3AD8"
+					id: "3E89A4720FF5CAB7"
 					type: "advancement"
 					advancement: "minecraft:husbandry/fishy_business"
 					criterion: ""
@@ -29,13 +29,13 @@
 			]
 			rewards: [
 				{
-					id: "1E7D0B9D055DFB49"
+					id: "4D3ABBBB576C0DA2"
 					type: "item"
 					item: {id: "lightmanscurrency:coin_copper", Count: 1}
 					count: 4
 				}
 				{
-					id: "17C454B689CD95B7"
+					id: "18A1E12F88492028"
 					type: "xp"
 					xp: 30
 				}
@@ -48,11 +48,11 @@
 			y: 0.0d
 			subtitle: "Catch a fish in a bucket."
 			description: ["A bucket of fish, a plan.", "Catch a fish in a bucket."]
-			dependencies: ["F1A42299BB9E71D8"]
+			dependencies: ["71A42299BB9E71D8"]
 			id: "637485613C6E4664"
 			tasks: [
 				{
-					id: "A8877639486D66FA"
+					id: "28877639486D66FA"
 					type: "advancement"
 					advancement: "minecraft:husbandry/tactical_fishing"
 					criterion: ""
@@ -60,13 +60,13 @@
 			]
 			rewards: [
 				{
-					id: "DF4DC43C2DB2C276"
+					id: "5F4DC43C2DB2C276"
 					type: "item"
 					item: {id: "lightmanscurrency:coin_copper", Count: 1}
 					count: 6
 				}
 				{
-					id: "C8F35791F681E342"
+					id: "48F35791F681E342"
 					type: "xp"
 					xp: 50
 				}
@@ -80,10 +80,10 @@
 			subtitle: "Catch an axolotl."
 			description: ["Pink, grinning, a good friend.", "Catch an axolotl."]
 			dependencies: ["637485613C6E4664"]
-			id: "91A8880A1079A3C5"
+			id: "11A8880A1079A3C5"
 			tasks: [
 				{
-					id: "9CDC74785B454C6B"
+					id: "7B9AA0B1AA72A5A4"
 					type: "advancement"
 					advancement: "minecraft:husbandry/axolotl_in_a_bucket"
 					criterion: ""
@@ -91,12 +91,12 @@
 			]
 			rewards: [
 				{
-					id: "51F40473BC536096"
+					id: "54BBC3E386ED7968"
 					type: "random"
-					table_id: -6736341646643989311L
+					table_id: 1334108885603939521L
 				}
 				{
-					id: "44354A376AA3FA47"
+					id: "74E38B825CEF898C"
 					type: "xp"
 					xp: 70
 				}
@@ -109,11 +109,11 @@
 			y: 0.0d
 			subtitle: "Catch a lantern-fish."
 			description: ["The deep gives back, if you ask nicely.", "Catch a lantern-fish."]
-			dependencies: ["91A8880A1079A3C5"]
-			id: "F865F61E9733A510"
+			dependencies: ["11A8880A1079A3C5"]
+			id: "7865F61E9733A510"
 			tasks: [
 				{
-					id: "A9A5361AA77416BE"
+					id: "3853B1F54881EF16"
 					type: "kill"
 					entity: "crownfall:lantern_fish"
 					value: 3L
@@ -121,13 +121,13 @@
 			]
 			rewards: [
 				{
-					id: "CE39935BEB20593F"
+					id: "63CB66550016922B"
 					type: "item"
 					item: {id: "lightmanscurrency:coin_iron", Count: 1}
 					count: 12
 				}
 				{
-					id: "51E82ABFE1770695"
+					id: "15587EB2DE39F05A"
 					type: "xp"
 					xp: 110
 				}
@@ -140,11 +140,11 @@
 			y: 0.0d
 			subtitle: "Befriend river otters."
 			description: ["They steal your fish. You forgive them.", "Befriend river otters."]
-			dependencies: ["F865F61E9733A510"]
-			id: "F4603A3066884588"
+			dependencies: ["7865F61E9733A510"]
+			id: "74603A3066884588"
 			tasks: [
 				{
-					id: "144B35A86F503924"
+					id: "35EEA4328D4F3B40"
 					type: "kill"
 					entity: "crownfall:river_otter"
 					value: 1L
@@ -152,13 +152,13 @@
 			]
 			rewards: [
 				{
-					id: "7FDE5051B6502EE4"
+					id: "5F8B34F5BF37556D"
 					type: "item"
 					item: {id: "lightmanscurrency:coin_copper", Count: 1}
 					count: 6
 				}
 				{
-					id: "29F25CE6252A7ED1"
+					id: "1581322DB6D8BD74"
 					type: "xp"
 					xp: 50
 				}
@@ -171,7 +171,7 @@
 			y: 0.0d
 			subtitle: "Find buried treasure."
 			description: ["A boot and a bad mood, usually.", "Find buried treasure."]
-			dependencies: ["F4603A3066884588"]
+			dependencies: ["74603A3066884588"]
 			id: "7157B52707FB3474"
 			tasks: [
 				{
@@ -184,7 +184,7 @@
 				{
 					id: "7FDFAC56DCAA9FC4"
 					type: "random"
-					table_id: -6736341646643989311L
+					table_id: 1334108885603939521L
 				}
 				{
 					id: "55E442381889EE29"

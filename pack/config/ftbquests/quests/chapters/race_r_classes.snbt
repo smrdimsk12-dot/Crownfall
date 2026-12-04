@@ -1,6 +1,6 @@
 {
-	id: "A494BDAFE08F5C24"
-	group: "EF0AD561F621F0B6"
+	id: "1494BDAFE08F5C24"
+	group: "6F0AD561F621F0B6"
 	order_index: 38
 	filename: "race_r_classes"
 	title: "Callings of the Realm"
@@ -19,7 +19,7 @@
 			id: "13395C39C90725EE"
 			tasks: [
 				{
-					id: "CE6B3A8007B41351"
+					id: "4E6B3A8007B41351"
 					type: "checkmark"
 				}
 			]
@@ -31,7 +31,7 @@
 					count: 8
 				}
 				{
-					id: "A353FB5725DBDE2F"
+					id: "1353FB5725DBDE2F"
 					type: "xp"
 					xp: 50
 				}
@@ -48,10 +48,10 @@
 				"Beat a pack of foes using your class's strengths."
 			]
 			dependencies: ["13395C39C90725EE"]
-			id: "9FFB7C97376F6BBB"
+			id: "1FFB7C97376F6BBB"
 			tasks: [
 				{
-					id: "3AC2F92D7589ADAD"
+					id: "1283970A6D3269A8"
 					type: "kill"
 					entity: "minecraft:zombie"
 					value: 10L
@@ -59,13 +59,13 @@
 			]
 			rewards: [
 				{
-					id: "75D3E4D53BAD47A4"
+					id: "1EA7C5A3C3E2A78C"
 					type: "item"
 					item: {id: "lightmanscurrency:coin_iron", Count: 1}
 					count: 2
 				}
 				{
-					id: "79D07FE7D118D741"
+					id: "62D2E01FC401C5D6"
 					type: "xp"
 					xp: 120
 				}
@@ -81,11 +81,11 @@
 				"Your class armor set and weapon come from this line. Not from a chest, from the work."
 				"Earn them by defeating a champion."
 			]
-			dependencies: ["9FFB7C97376F6BBB"]
+			dependencies: ["1FFB7C97376F6BBB"]
 			id: "49384026037DB50D"
 			tasks: [
 				{
-					id: "C9D41B272B37AA5B"
+					id: "49D41B272B37AA5B"
 					type: "kill"
 					entity: "crownfall:bandit_captain"
 					value: 1L
@@ -100,7 +100,7 @@
 				{
 					id: "78AA73E47D1603B5"
 					type: "random"
-					table_id: -6736341646643989311L
+					table_id: 1334108885603939521L
 				}
 				{
 					id: "518FC44DD353F2B3"
@@ -116,22 +116,22 @@
 			y: -1.5d
 			subtitle: "Take up the calling in the quest book."
 			description: ["Holy light on a heavy blade.", "Take up the calling in the quest book."]
-			id: "C8A7ECB7A72467E0"
+			id: "48A7ECB7A72467E0"
 			tasks: [
 				{
-					id: "2D1AC3C5C0182CDC"
+					id: "4CD64B850E7682B1"
 					type: "checkmark"
 				}
 			]
 			rewards: [
 				{
-					id: "8EA52997DDC4C516"
+					id: "15BF138A03DFA972"
 					type: "item"
 					item: {id: "lightmanscurrency:coin_copper", Count: 1}
 					count: 8
 				}
 				{
-					id: "4EACE614C8545378"
+					id: "2A0051C9198EBB4B"
 					type: "xp"
 					xp: 50
 				}
@@ -147,11 +147,11 @@
 				"Every class has two or three perks and one drawback. Learn all of them."
 				"Beat a pack of foes using your class's strengths."
 			]
-			dependencies: ["C8A7ECB7A72467E0"]
-			id: "A088015E42261D29"
+			dependencies: ["48A7ECB7A72467E0"]
+			id: "1088015E42261D29"
 			tasks: [
 				{
-					id: "DFC64C74F2B29F84"
+					id: "66D713AA8B792722"
 					type: "kill"
 					entity: "minecraft:husk"
 					value: 10L
@@ -159,13 +159,13 @@
 			]
 			rewards: [
 				{
-					id: "A2C2C78293E45108"
+					id: "4F18D895D789AC48"
 					type: "item"
 					item: {id: "lightmanscurrency:coin_iron", Count: 1}
 					count: 2
 				}
 				{
-					id: "66E76D372AB223AB"
+					id: "7261D53DFB9DFE33"
 					type: "xp"
 					xp: 120
 				}
@@ -181,7 +181,7 @@
 				"Your class armor set and weapon come from this line. Not from a chest, from the work."
 				"Earn them by defeating a champion."
 			]
-			dependencies: ["A088015E42261D29"]
+			dependencies: ["1088015E42261D29"]
 			id: "2070C6A7DFB07E8C"
 			tasks: [
 				{
@@ -198,7 +198,7 @@
 			]
 			rewards: [
 				{
-					id: "ECA9B4D7F33D1B67"
+					id: "6CA9B4D7F33D1B67"
 					type: "random"
 					table_id: 3665097527018081091L
 				}
@@ -216,22 +216,22 @@
 			y: 0.0d
 			subtitle: "Take up the calling in the quest book."
 			description: ["Arrows from the shadows.", "Take up the calling in the quest book."]
-			id: "8BC281B9F573DC5F"
+			id: "1BC281B9F573DC5F"
 			tasks: [
 				{
-					id: "122934ECA7764AA8"
+					id: "40BB84C2425DC4BA"
 					type: "checkmark"
 				}
 			]
 			rewards: [
 				{
-					id: "AA64AD4E5C5C703B"
+					id: "1102684C3DBB3B9D"
 					type: "item"
 					item: {id: "lightmanscurrency:coin_copper", Count: 1}
 					count: 8
 				}
 				{
-					id: "8F038887CCC3D77B"
+					id: "5F35B48E9ED9B5FE"
 					type: "xp"
 					xp: 50
 				}
@@ -247,11 +247,11 @@
 				"Every class has two or three perks and one drawback. Learn all of them."
 				"Beat a pack of foes using your class's strengths."
 			]
-			dependencies: ["8BC281B9F573DC5F"]
-			id: "AE61858E4912BF86"
+			dependencies: ["1BC281B9F573DC5F"]
+			id: "2E61858E4912BF86"
 			tasks: [
 				{
-					id: "6BBFC88694ED31E8"
+					id: "4C3AF3BC85437D7B"
 					type: "kill"
 					entity: "crownfall:wild_elf"
 					value: 10L
@@ -259,13 +259,13 @@
 			]
 			rewards: [
 				{
-					id: "9BEB16351CD34338"
+					id: "49BEB87334F0DD84"
 					type: "item"
 					item: {id: "lightmanscurrency:coin_iron", Count: 1}
 					count: 2
 				}
 				{
-					id: "30ECC5CCC9455D18"
+					id: "304B469EC435276A"
 					type: "xp"
 					xp: 120
 				}
@@ -281,29 +281,29 @@
 				"Your class armor set and weapon come from this line. Not from a chest, from the work."
 				"Earn them by defeating a champion."
 			]
-			dependencies: ["AE61858E4912BF86"]
-			id: "F565D76C8D020F9C"
+			dependencies: ["2E61858E4912BF86"]
+			id: "7565D76C8D020F9C"
 			tasks: [
 				{
-					id: "4771CDDB922B0E49"
+					id: "36A74264B608C404"
 					type: "kill"
 					entity: "crownfall:bandit_captain"
 					value: 1L
 				}
 				{
-					id: "E5EF5D8525717D21"
+					id: "305B07E4710D7823"
 					type: "gamestage"
 					stage: "crownfall:gate_1"
 				}
 			]
 			rewards: [
 				{
-					id: "FDD7C5D96918D712"
+					id: "1ECEB94AEB28E0A2"
 					type: "random"
-					table_id: -6736341646643989311L
+					table_id: 1334108885603939521L
 				}
 				{
-					id: "1CBE8D03B673585E"
+					id: "340742C23D1F4A73"
 					type: "xp"
 					xp: 200
 				}
@@ -316,22 +316,22 @@
 			y: 1.5d
 			subtitle: "Take up the calling in the quest book."
 			description: ["Fury is a fine armor.", "Take up the calling in the quest book."]
-			id: "942B9ED39ECB2A6D"
+			id: "142B9ED39ECB2A6D"
 			tasks: [
 				{
-					id: "4B64C96C8E89670A"
+					id: "15FC447E0E0CC736"
 					type: "checkmark"
 				}
 			]
 			rewards: [
 				{
-					id: "B0BB9F6F42443453"
+					id: "10038E665196BBFE"
 					type: "item"
 					item: {id: "lightmanscurrency:coin_copper", Count: 1}
 					count: 8
 				}
 				{
-					id: "AFB7BA2597FC40A3"
+					id: "3FB275B6B75E157C"
 					type: "xp"
 					xp: 50
 				}
@@ -347,11 +347,11 @@
 				"Every class has two or three perks and one drawback. Learn all of them."
 				"Beat a pack of foes using your class's strengths."
 			]
-			dependencies: ["942B9ED39ECB2A6D"]
-			id: "8F6058D3668E40D8"
+			dependencies: ["142B9ED39ECB2A6D"]
+			id: "1F6058D3668E40D8"
 			tasks: [
 				{
-					id: "4BA1AAA0C6E44DBC"
+					id: "6D47CB234F4CECE3"
 					type: "kill"
 					entity: "minecraft:vindicator"
 					value: 10L
@@ -359,13 +359,13 @@
 			]
 			rewards: [
 				{
-					id: "31E94D843B4BDA9D"
+					id: "5EAA6EB37D1B6BEA"
 					type: "item"
 					item: {id: "lightmanscurrency:coin_iron", Count: 1}
 					count: 2
 				}
 				{
-					id: "CF5B5AF11C6BFD88"
+					id: "490700BB59D7A708"
 					type: "xp"
 					xp: 120
 				}
@@ -381,7 +381,7 @@
 				"Your class armor set and weapon come from this line. Not from a chest, from the work."
 				"Earn them by defeating a champion."
 			]
-			dependencies: ["8F6058D3668E40D8"]
+			dependencies: ["1F6058D3668E40D8"]
 			id: "3F4B8B2C334C00D2"
 			tasks: [
 				{
@@ -398,9 +398,9 @@
 			]
 			rewards: [
 				{
-					id: "C52881A961EE0880"
+					id: "452881A961EE0880"
 					type: "random"
-					table_id: -6736341646643989311L
+					table_id: 1334108885603939521L
 				}
 				{
 					id: "7967894F417E1095"
@@ -419,7 +419,7 @@
 			id: "2414C20CFFA20372"
 			tasks: [
 				{
-					id: "A2051B8AF8B19E4A"
+					id: "12051B8AF8B19E4A"
 					type: "checkmark"
 				}
 			]
@@ -431,7 +431,7 @@
 					count: 8
 				}
 				{
-					id: "909CFEA9C0630F9C"
+					id: "109CFEA9C0630F9C"
 					type: "xp"
 					xp: 50
 				}
@@ -459,13 +459,13 @@
 			]
 			rewards: [
 				{
-					id: "87462C41D26A8747"
+					id: "17462C41D26A8747"
 					type: "item"
 					item: {id: "lightmanscurrency:coin_iron", Count: 1}
 					count: 2
 				}
 				{
-					id: "81267EEA9F566FE5"
+					id: "11267EEA9F566FE5"
 					type: "xp"
 					xp: 120
 				}
@@ -498,12 +498,12 @@
 			]
 			rewards: [
 				{
-					id: "962E9F106DED4884"
+					id: "162E9F106DED4884"
 					type: "random"
-					table_id: -1695656693669658701L
+					table_id: 7527715343185117107L
 				}
 				{
-					id: "B8D749C1F8948D2C"
+					id: "38D749C1F8948D2C"
 					type: "xp"
 					xp: 200
 				}
@@ -519,22 +519,22 @@
 				"Blade in one hand, bolt in the other."
 				"Take up the calling in the quest book."
 			]
-			id: "F30130AD48518BC3"
+			id: "730130AD48518BC3"
 			tasks: [
 				{
-					id: "71430C2E0E6D0CB3"
+					id: "5632E8FC25F7165C"
 					type: "checkmark"
 				}
 			]
 			rewards: [
 				{
-					id: "49E75B204B275D64"
+					id: "1DF0B5997CBE0D27"
 					type: "item"
 					item: {id: "lightmanscurrency:coin_copper", Count: 1}
 					count: 8
 				}
 				{
-					id: "AD0B6EA44B7B14A7"
+					id: "40F568B08796DA4F"
 					type: "xp"
 					xp: 50
 				}
@@ -550,11 +550,11 @@
 				"Every class has two or three perks and one drawback. Learn all of them."
 				"Beat a pack of foes using your class's strengths."
 			]
-			dependencies: ["F30130AD48518BC3"]
-			id: "CD9DC9D45E677161"
+			dependencies: ["730130AD48518BC3"]
+			id: "4D9DC9D45E677161"
 			tasks: [
 				{
-					id: "905C15ED64FC1AB9"
+					id: "1A2D778FA5365E83"
 					type: "kill"
 					entity: "minecraft:evoker"
 					value: 10L
@@ -562,13 +562,13 @@
 			]
 			rewards: [
 				{
-					id: "62EBEED72BD3DA71"
+					id: "1743F6D13A31B143"
 					type: "item"
 					item: {id: "lightmanscurrency:coin_iron", Count: 1}
 					count: 2
 				}
 				{
-					id: "8F55E9053C76CF7B"
+					id: "54CDC64158FDF638"
 					type: "xp"
 					xp: 120
 				}
@@ -584,29 +584,29 @@
 				"Your class armor set and weapon come from this line. Not from a chest, from the work."
 				"Earn them by defeating a champion."
 			]
-			dependencies: ["CD9DC9D45E677161"]
-			id: "E0B2F11F8E821145"
+			dependencies: ["4D9DC9D45E677161"]
+			id: "60B2F11F8E821145"
 			tasks: [
 				{
-					id: "ABDCDCC77B4FED69"
+					id: "1F343425F593C555"
 					type: "kill"
 					entity: "crownfall:bandit_captain"
 					value: 1L
 				}
 				{
-					id: "7B8DE176E457A895"
+					id: "4A4E6D94C670BDDB"
 					type: "gamestage"
 					stage: "crownfall:gate_1"
 				}
 			]
 			rewards: [
 				{
-					id: "270F62EB90555EF3"
+					id: "10A05FB24342CFC4"
 					type: "random"
 					table_id: 3665097527018081091L
 				}
 				{
-					id: "A81DDE35254EF0F5"
+					id: "4E17C1278395A1A7"
 					type: "xp"
 					xp: 200
 				}
@@ -622,13 +622,13 @@
 			id: "6E8603C50B065D44"
 			tasks: [
 				{
-					id: "E379FF6DFAF31E97"
+					id: "6379FF6DFAF31E97"
 					type: "checkmark"
 				}
 			]
 			rewards: [
 				{
-					id: "D6EF29C942ADBF2B"
+					id: "56EF29C942ADBF2B"
 					type: "item"
 					item: {id: "lightmanscurrency:coin_copper", Count: 1}
 					count: 8
@@ -651,10 +651,10 @@
 				"Beat a pack of foes using your class's strengths."
 			]
 			dependencies: ["6E8603C50B065D44"]
-			id: "A0482E5BC383A9F1"
+			id: "10482E5BC383A9F1"
 			tasks: [
 				{
-					id: "8B2DF402DDEA993F"
+					id: "5EFEE2812651A181"
 					type: "kill"
 					entity: "minecraft:zombie_villager"
 					value: 10L
@@ -662,13 +662,13 @@
 			]
 			rewards: [
 				{
-					id: "403B3955E5AB245D"
+					id: "2A8393BED26D18AC"
 					type: "item"
 					item: {id: "lightmanscurrency:coin_iron", Count: 1}
 					count: 2
 				}
 				{
-					id: "3892A6FDCAA4A947"
+					id: "450DF266A9702D2C"
 					type: "xp"
 					xp: 120
 				}
@@ -684,29 +684,29 @@
 				"Your class armor set and weapon come from this line. Not from a chest, from the work."
 				"Earn them by defeating a champion."
 			]
-			dependencies: ["A0482E5BC383A9F1"]
-			id: "D0A118A3E4D8CC69"
+			dependencies: ["10482E5BC383A9F1"]
+			id: "50A118A3E4D8CC69"
 			tasks: [
 				{
-					id: "738F5AF0CFE4F12B"
+					id: "1123474003D9231D"
 					type: "kill"
 					entity: "crownfall:bandit_captain"
 					value: 1L
 				}
 				{
-					id: "47BA1E029FFF2F15"
+					id: "1C5573C89AC9A006"
 					type: "gamestage"
 					stage: "crownfall:gate_1"
 				}
 			]
 			rewards: [
 				{
-					id: "81D03796EC1EEBEA"
+					id: "15C238FD8131A126"
 					type: "random"
-					table_id: -6736341646643989311L
+					table_id: 1334108885603939521L
 				}
 				{
-					id: "3F3BF9DA3B5008F0"
+					id: "25345475834485C5"
 					type: "xp"
 					xp: 200
 				}
@@ -719,22 +719,22 @@
 			y: 0.0d
 			subtitle: "Take up the calling in the quest book."
 			description: ["The wall that doesn't move.", "Take up the calling in the quest book."]
-			id: "EB7DC4D54B9436A9"
+			id: "6B7DC4D54B9436A9"
 			tasks: [
 				{
-					id: "ECEF8E8BDC91F9CA"
+					id: "1C8D54DCFF534093"
 					type: "checkmark"
 				}
 			]
 			rewards: [
 				{
-					id: "893A31FB54ABCE92"
+					id: "1B37516A85E2851D"
 					type: "item"
 					item: {id: "lightmanscurrency:coin_copper", Count: 1}
 					count: 8
 				}
 				{
-					id: "C7E792802C495DB0"
+					id: "6A4151E741ADFBA2"
 					type: "xp"
 					xp: 50
 				}
@@ -750,11 +750,11 @@
 				"Every class has two or three perks and one drawback. Learn all of them."
 				"Beat a pack of foes using your class's strengths."
 			]
-			dependencies: ["EB7DC4D54B9436A9"]
-			id: "BE001E1041929352"
+			dependencies: ["6B7DC4D54B9436A9"]
+			id: "3E001E1041929352"
 			tasks: [
 				{
-					id: "E878936648AE8606"
+					id: "3630027B0228816A"
 					type: "kill"
 					entity: "minecraft:iron_golem"
 					value: 10L
@@ -762,13 +762,13 @@
 			]
 			rewards: [
 				{
-					id: "ACE85643A4712C7B"
+					id: "3CCEBC4341AEDF9D"
 					type: "item"
 					item: {id: "lightmanscurrency:coin_iron", Count: 1}
 					count: 2
 				}
 				{
-					id: "45B5ED351FAF6ECB"
+					id: "3438A943A9B01872"
 					type: "xp"
 					xp: 120
 				}
@@ -784,29 +784,29 @@
 				"Your class armor set and weapon come from this line. Not from a chest, from the work."
 				"Earn them by defeating a champion."
 			]
-			dependencies: ["BE001E1041929352"]
-			id: "E01C4396C1028A3B"
+			dependencies: ["3E001E1041929352"]
+			id: "601C4396C1028A3B"
 			tasks: [
 				{
-					id: "6282A9AB5D97E6A3"
+					id: "609613071E0C811E"
 					type: "kill"
 					entity: "crownfall:bandit_captain"
 					value: 1L
 				}
 				{
-					id: "276C5EB3AD323ED1"
+					id: "1A9D7D94BA1233DC"
 					type: "gamestage"
 					stage: "crownfall:gate_1"
 				}
 			]
 			rewards: [
 				{
-					id: "C670680EBB2AFD58"
+					id: "5C9F5D6468E5C22E"
 					type: "random"
 					table_id: 3665097527018081091L
 				}
 				{
-					id: "469E9F33A6BA543B"
+					id: "5D8D804097A534A9"
 					type: "xp"
 					xp: 200
 				}
@@ -822,22 +822,22 @@
 				"Mounted charges, bright pennons."
 				"Take up the calling in the quest book."
 			]
-			id: "9E62DDB7E200087A"
+			id: "1E62DDB7E200087A"
 			tasks: [
 				{
-					id: "A55BA3349C207534"
+					id: "1B81DEF098A484B2"
 					type: "checkmark"
 				}
 			]
 			rewards: [
 				{
-					id: "62B34BB1091847C3"
+					id: "12EA76903C27220C"
 					type: "item"
 					item: {id: "lightmanscurrency:coin_copper", Count: 1}
 					count: 8
 				}
 				{
-					id: "7388C40733DEC539"
+					id: "16E0FCF816278274"
 					type: "xp"
 					xp: 50
 				}
@@ -853,11 +853,11 @@
 				"Every class has two or three perks and one drawback. Learn all of them."
 				"Beat a pack of foes using your class's strengths."
 			]
-			dependencies: ["9E62DDB7E200087A"]
-			id: "A78BAE69753E6CB7"
+			dependencies: ["1E62DDB7E200087A"]
+			id: "278BAE69753E6CB7"
 			tasks: [
 				{
-					id: "E0F4F49AA21E1B60"
+					id: "533D19002F673047"
 					type: "kill"
 					entity: "minecraft:pillager"
 					value: 10L
@@ -865,13 +865,13 @@
 			]
 			rewards: [
 				{
-					id: "D0B6F8E849C1702F"
+					id: "1271568808F19D15"
 					type: "item"
 					item: {id: "lightmanscurrency:coin_iron", Count: 1}
 					count: 2
 				}
 				{
-					id: "9D4A4CE2D1917652"
+					id: "1195A2403B77F328"
 					type: "xp"
 					xp: 120
 				}
@@ -887,7 +887,7 @@
 				"Your class armor set and weapon come from this line. Not from a chest, from the work."
 				"Earn them by defeating a champion."
 			]
-			dependencies: ["A78BAE69753E6CB7"]
+			dependencies: ["278BAE69753E6CB7"]
 			id: "4BC39882D3C7D161"
 			tasks: [
 				{
@@ -906,7 +906,7 @@
 				{
 					id: "56804AD54AC7AEE1"
 					type: "random"
-					table_id: -6736341646643989311L
+					table_id: 1334108885603939521L
 				}
 				{
 					id: "78321F814CBB1772"
@@ -922,22 +922,22 @@
 			y: 3.0d
 			subtitle: "Take up the calling in the quest book."
 			description: ["A sword that remembers spells.", "Take up the calling in the quest book."]
-			id: "E04BA05F7E82C09F"
+			id: "604BA05F7E82C09F"
 			tasks: [
 				{
-					id: "FC1C8D281E43ECD2"
+					id: "382CF0403E03D22C"
 					type: "checkmark"
 				}
 			]
 			rewards: [
 				{
-					id: "CF420F3282088DBB"
+					id: "670CE0498A0ED062"
 					type: "item"
 					item: {id: "lightmanscurrency:coin_copper", Count: 1}
 					count: 8
 				}
 				{
-					id: "A8A5ABEE8FCF2CBA"
+					id: "4688F2F0A98D6D87"
 					type: "xp"
 					xp: 50
 				}
@@ -953,11 +953,11 @@
 				"Every class has two or three perks and one drawback. Learn all of them."
 				"Beat a pack of foes using your class's strengths."
 			]
-			dependencies: ["E04BA05F7E82C09F"]
-			id: "9E803B249ED30D20"
+			dependencies: ["604BA05F7E82C09F"]
+			id: "1E803B249ED30D20"
 			tasks: [
 				{
-					id: "F3D7F0DE0E3A347F"
+					id: "6752C7FEE9936E70"
 					type: "kill"
 					entity: "minecraft:witch"
 					value: 10L
@@ -965,13 +965,13 @@
 			]
 			rewards: [
 				{
-					id: "54A1E9250543CE2D"
+					id: "217DDDBD8B0FD76B"
 					type: "item"
 					item: {id: "lightmanscurrency:coin_iron", Count: 1}
 					count: 2
 				}
 				{
-					id: "98EAD4CD2B0E06F3"
+					id: "6B146AF2D7569B3C"
 					type: "xp"
 					xp: 120
 				}
@@ -987,11 +987,11 @@
 				"Your class armor set and weapon come from this line. Not from a chest, from the work."
 				"Earn them by defeating a champion."
 			]
-			dependencies: ["9E803B249ED30D20"]
+			dependencies: ["1E803B249ED30D20"]
 			id: "11D290FE457F3842"
 			tasks: [
 				{
-					id: "A71D48B61D5D4356"
+					id: "271D48B61D5D4356"
 					type: "kill"
 					entity: "crownfall:bandit_captain"
 					value: 1L
