@@ -1,18 +1,20 @@
 {
 	id: "BF77A89BBA5136FE"
 	group: "83F21731E8370B9A"
-	order_index: 46
+	order_index: 48
 	filename: "collect_c_trinkets"
 	title: "Trinket Shelf"
 	icon: "crownfall:copper_band"
 	default_quest_shape: ""
 	default_hide_dependency_lines: false
+	subtitle: ["Collect tomes, relics and curiosities."]
 	quests: [
 		{
 			title: "The Trinket Shelf"
 			icon: "minecraft:amethyst_shard"
 			x: 0.0d
 			y: 0.0d
+			subtitle: "Aldric: \"A pocketful of luck beats a pocketful of steel.\""
 			description: [
 				"Rings, pendants, belts and charms. Each carries a story, and a small power."
 				"Aldric: \"A pocketful of luck beats a pocketful of steel.\""

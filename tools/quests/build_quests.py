@@ -16,6 +16,7 @@ OUT = ROOT / "pack/config/ftbquests/quests"
 
 # (file prefix order matters: it is the chapter-group order in the book)
 GROUPS = [
+    ("start", "Start Here", "minecraft:writable_book"),
     ("main", "Main Story: The Shattered Crown", "minecraft:golden_helmet"),
     ("dim", "Dimensions", "minecraft:ender_eye"),
     ("boss", "Boss Bounties", "minecraft:wither_skeleton_skull"),
@@ -43,6 +44,30 @@ TABLES = {
  8: [C("crown", 5), ("minecraft:enchanted_golden_apple", 1), ("minecraft:netherite_ingot", 2), ("minecraft:experience_bottle", 32)],
 }
 TIER_NAMES = ["Peasant", "Squire", "Knight", "Templar", "Champion", "Paladin", "Warlord", "Crownbearer", "Legend"]
+
+# chapter subtitles (shown under the chapter name)
+CH_SUB = {
+ "t0": "Tier 0, Peasant (level 1-5). Goal: the Bandit Lord at the Bandit Fort.",
+ "t1": "Tier 1, Squire (level 5-15). Goal: the Fallen Paladin at the Ruined Cathedral.",
+ "t2": "Tier 2, Knight (level 15-25). Goal: the Thornmother in the Verdant Reach.",
+ "t3": "Tier 3, Templar (level 25-38). Goal: the Forgefather in the Emberforge Highlands.",
+ "t4": "Tier 4, Champion (level 38-50). Goal: the Drowned King in the Sunken Kingdom.",
+ "t5": "Tier 5, Paladin (level 50-62). Goal: the Hollow King in the Hollow Necropolis.",
+ "t6": "Tier 6, Warlord (level 62-75). Goal: the Storm Paladin, then the Ender Dragon.",
+ "t7": "Tier 7, Crownbearer (level 75-90). Goal: the Hollow Emperor in the Throne Realm.",
+ "t8": "Tier 8, Legend (level 90-100). Goal: end the Hollow Emperor, then climb the Ascension.",
+}
+GROUP_SUB = {
+ "dim": "Realms beyond the overworld. Each opens when you beat the previous tier's boss.",
+ "boss": "Optional bounties for every boss. Prepare first, then hunt.",
+ "dungeon": "Ruins, keeps and lairs worth the trip.",
+ "race": "Your race and class perks, and how to earn their gear.",
+ "skill": "Side skills: cooking, smithing, farming, fishing, brewing and building.",
+ "kingdom": "Found a colony and raise an army.",
+ "magic": "Spells, enchanting and the arcane arts.",
+ "collect": "Collect tomes, relics and curiosities.",
+ "repeat": "Repeatable work for steady coin.",
+}
 
 # ---------- SNBT writer ----------
 class Raw(str): pass
@@ -185,6 +210,10 @@ def build(out=OUT):
                 if qq.icon: d["icon"] = qq.icon
                 d["x"] = round(qq.x, 2); d["y"] = round(qq.y, 2)
                 if qq.shape: d["shape"] = qq.shape
+                sub = qq.sub
+                if sub is None and len(qq.text) >= 2 and len(qq.text[-1]) <= 60 and "&" not in qq.text[-1]:
+                    sub = qq.text[-1]       # the objective line doubles as the subtitle
+                if sub: d["subtitle"] = sub
                 d["description"] = qq.text
                 if deps: d["dependencies"] = deps
                 if qq.optional: d["optional"] = True
@@ -219,7 +248,8 @@ def build(out=OUT):
             cd = {"id": hid("chapter", ch["key"]), "group": hid("group", gkey), "order_index": order,
                   "filename": fn, "title": ch["title"], "icon": ch["icon"], "default_quest_shape": "",
                   "default_hide_dependency_lines": False}
-            if ch["subtitle"]: cd["subtitle"] = ch["subtitle"]
+            sub = ch["subtitle"] or CH_SUB.get(ch["key"]) or GROUP_SUB.get(gkey)
+            if sub: cd["subtitle"] = sub if isinstance(sub, list) else [sub]
             cd["quests"] = quests
             (out / "chapters" / f"{fn}.snbt").write_text(emit(cd) + "\n")
             order += 1

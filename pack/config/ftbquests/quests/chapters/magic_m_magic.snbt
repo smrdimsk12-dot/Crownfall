@@ -1,18 +1,20 @@
 {
 	id: "886CBD336C83D321"
 	group: "51D798F6C5D149F3"
-	order_index: 44
+	order_index: 46
 	filename: "magic_m_magic"
 	title: "The Arcane Paths"
 	icon: "minecraft:enchanted_book"
 	default_quest_shape: ""
 	default_hide_dependency_lines: false
+	subtitle: ["Spells, enchanting and the arcane arts."]
 	quests: [
 		{
 			title: "A Spark of Magic"
 			icon: "minecraft:enchanted_book"
 			x: 0.0d
 			y: 0.0d
+			subtitle: "Learn your first spell in a spellbook."
 			description: [
 				"Magic is a door that only opens inward."
 				"Learn your first spell in a spellbook."
@@ -44,6 +46,7 @@
 			title: "Novice Spellbook"
 			x: 1.5d
 			y: -1.5d
+			subtitle: "Craft a spell book."
 			description: ["Pages that hum.", "Craft a spell book."]
 			dependencies: ["9EEBB77CA9B2D236"]
 			id: "9537C2C902054BBC"
@@ -67,6 +70,7 @@
 			title: "Scrolls and Inks"
 			x: 3.0d
 			y: -2.25d
+			subtitle: "Craft an inscription table."
 			description: ["Ink is mana in a bottle.", "Craft an inscription table."]
 			dependencies: ["9537C2C902054BBC"]
 			id: "2F92F0EBB56F7DF4"
@@ -90,6 +94,7 @@
 			title: "Worn Notebook"
 			x: 1.5d
 			y: 0.0d
+			subtitle: "Craft a worn notebook."
 			description: ["Ars Nouveau begins with a book and a promise.", "Craft a worn notebook."]
 			dependencies: ["9EEBB77CA9B2D236"]
 			id: "8F59AD5608FFCA08"
@@ -113,6 +118,7 @@
 			title: "Source Jar"
 			x: 3.0d
 			y: -0.75d
+			subtitle: "Craft a source jar."
 			description: ["The world is full of magic if you look.", "Craft a source jar."]
 			dependencies: ["8F59AD5608FFCA08"]
 			id: "B7DE3EB89204CFFF"
@@ -136,6 +142,7 @@
 			title: "Novice Caster"
 			x: 4.5d
 			y: -0.75d
+			subtitle: "Craft a novice spell book."
 			description: ["Ars Nouveau spell, first cast.", "Craft a novice spell book."]
 			dependencies: ["B7DE3EB89204CFFF"]
 			id: "DDDDF92F2A066E59"
@@ -159,6 +166,7 @@
 			title: "Evoker's Test"
 			x: 3.0d
 			y: 0.75d
+			subtitle: "Defeat evokers."
 			description: ["Illagers do it badly. You can do it well.", "Defeat evokers."]
 			dependencies: ["9537C2C902054BBC"]
 			id: "450AABC21B29E952"
@@ -182,6 +190,7 @@
 			title: "Second Circle"
 			x: 6.0d
 			y: -1.5d
+			subtitle: "Reach the Knight's Seal."
 			description: ["Tier 2 spells require a tier of stage.", "Reach the Knight's Seal."]
 			dependencies: ["450AABC21B29E952", "DDDDF92F2A066E59"]
 			id: "97472C6C7D6ADB30"
@@ -204,6 +213,7 @@
 			title: "Fire School"
 			x: 7.5d
 			y: -2.25d
+			subtitle: "Defeat blazes with fire spells."
 			description: ["Fire is honest.", "Defeat blazes with fire spells."]
 			dependencies: ["97472C6C7D6ADB30"]
 			id: "5951197619A14C5E"
@@ -228,6 +238,7 @@
 			title: "Ice School"
 			x: 7.5d
 			y: -0.75d
+			subtitle: "Defeat strays."
 			description: ["Cold is patient.", "Defeat strays."]
 			dependencies: ["97472C6C7D6ADB30"]
 			id: "B9FEF0EE43299975"
@@ -252,6 +263,7 @@
 			title: "Lightning School"
 			x: 7.5d
 			y: 0.75d
+			subtitle: "Defeat storm elementals."
 			description: ["The sky's own sword.", "Defeat storm elementals."]
 			dependencies: ["97472C6C7D6ADB30"]
 			id: "51A846D459C3C426"
@@ -275,6 +287,7 @@
 			title: "Holy School"
 			x: 7.5d
 			y: 2.25d
+			subtitle: "Defeat hollow cultists."
 			description: ["Light against the hollow.", "Defeat hollow cultists."]
 			dependencies: ["97472C6C7D6ADB30"]
 			id: "7704F5A2725B83A6"
@@ -299,6 +312,7 @@
 			title: "Blood School"
 			x: 9.0d
 			y: -2.25d
+			subtitle: "Defeat vampires or hags."
 			description: ["A price, always.", "Defeat vampires or hags."]
 			dependencies: ["97472C6C7D6ADB30"]
 			id: "B21A494321C2CDA4"
@@ -323,6 +337,7 @@
 			title: "Ender School"
 			x: 9.0d
 			y: -0.75d
+			subtitle: "Defeat endermen."
 			description: ["Space bends for the patient.", "Defeat endermen."]
 			dependencies: ["97472C6C7D6ADB30"]
 			id: "AFF23F898A4DC2FF"
@@ -347,6 +362,7 @@
 			title: "Nature School"
 			x: 9.0d
 			y: 0.75d
+			subtitle: "Defeat thornlings."
 			description: ["Roots and rain.", "Defeat thornlings."]
 			dependencies: ["97472C6C7D6ADB30"]
 			id: "2C881247BB3B3A62"
@@ -371,6 +387,7 @@
 			title: "Evocation"
 			x: 10.5d
 			y: 0.0d
+			subtitle: "Defeat the Night Lich."
 			description: ["Big, loud and dangerous.", "Defeat the Night Lich."]
 			dependencies: ["5951197619A14C5E", "B9FEF0EE43299975"]
 			id: "A211AF6C80FC5014"
@@ -394,6 +411,7 @@
 			title: "A Familiar"
 			x: 6.0d
 			y: 0.0d
+			subtitle: "Summon a familiar."
 			description: ["A creature of your own making.", "Summon a familiar."]
 			dependencies: ["DDDDF92F2A066E59"]
 			id: "1ADCA7F6F2ACB453"
@@ -417,6 +435,7 @@
 			title: "Glyph Mastery"
 			x: 9.0d
 			y: 2.25d
+			subtitle: "Learn any five glyphs."
 			description: ["More glyphs, more mind.", "Learn any five glyphs."]
 			dependencies: ["1ADCA7F6F2ACB453"]
 			id: "A0D6C0733B948A72"
@@ -438,6 +457,7 @@
 			title: "Spellblade"
 			x: 12.0d
 			y: 0.0d
+			subtitle: "Defeat the Forgefather with a spell."
 			description: ["The sword and the book agree.", "Defeat the Forgefather with a spell."]
 			dependencies: ["A211AF6C80FC5014"]
 			id: "4386F34E19B97A9B"
@@ -461,6 +481,7 @@
 			title: "Archmage"
 			x: 13.5d
 			y: 0.0d
+			subtitle: "Complete the Second Circle and defeat the Drowned King."
 			description: [
 				"Magic made visible."
 				"Complete the Second Circle and defeat the Drowned King."
@@ -492,6 +513,7 @@
 			title: "Ars Elemental"
 			x: 6.0d
 			y: 1.5d
+			subtitle: "Craft an elemental focus."
 			description: ["The four elements, in one hand.", "Craft an elemental focus."]
 			dependencies: ["DDDDF92F2A066E59"]
 			id: "11668EF0A59987C4"
@@ -516,6 +538,7 @@
 			title: "Hexerei"
 			x: 1.5d
 			y: 1.5d
+			subtitle: "Craft a hexerei broom."
 			description: ["A broom, a book, a cauldron.", "Craft a hexerei broom."]
 			dependencies: ["9EEBB77CA9B2D236"]
 			id: "69411C220E657678"
@@ -540,6 +563,7 @@
 			title: "Occultism"
 			x: 3.0d
 			y: 2.25d
+			subtitle: "Craft a ritual dowsing rod."
 			description: ["The deep rites.", "Craft a ritual dowsing rod."]
 			dependencies: ["69411C220E657678"]
 			id: "AFE949C37CA91115"
@@ -564,6 +588,7 @@
 			title: "Forbidden Arcanus"
 			x: 4.5d
 			y: 0.75d
+			subtitle: "Craft a hephaestus forge."
 			description: ["Knowledge has a price.", "Craft a hephaestus forge."]
 			dependencies: ["AFE949C37CA91115"]
 			id: "ADCBE02A74DC84D7"
@@ -588,6 +613,7 @@
 			title: "Grandmage"
 			x: 15.0d
 			y: 0.0d
+			subtitle: "Defeat the Hollow King and the Storm Paladin."
 			description: [
 				"The archmage's last lesson."
 				"Defeat the Hollow King and the Storm Paladin."

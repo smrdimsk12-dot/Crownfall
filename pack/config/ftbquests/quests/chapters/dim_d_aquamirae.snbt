@@ -1,18 +1,22 @@
 {
 	id: "2767F81B2695F82D"
 	group: "420247115BC5180C"
-	order_index: 26
+	order_index: 28
 	filename: "dim_d_aquamirae"
 	title: "The Frozen Sea"
 	icon: "aquamirae:shell_horn"
 	default_quest_shape: ""
 	default_hide_dependency_lines: false
+	subtitle: [
+		"Realms beyond the overworld. Each opens when you beat the previous tier's boss."
+	]
 	quests: [
 		{
 			title: "The Frozen Sea"
 			icon: "minecraft:blue_ice"
 			x: 0.0d
 			y: 0.0d
+			subtitle: "Find the frozen sea."
 			description: ["Ghost ships in an ice-sealed harbour.", "Find the frozen sea."]
 			id: "A07DD4FED3AF6E96"
 			tasks: [
@@ -41,6 +45,7 @@
 			icon: "aquamirae:maw_spawn_egg"
 			x: 1.5d
 			y: -0.75d
+			subtitle: "Defeat an eel."
 			description: ["Something big lives down there.", "Defeat an eel."]
 			dependencies: ["A07DD4FED3AF6E96"]
 			id: "A5B1312C6A4D6C50"
@@ -66,6 +71,7 @@
 			icon: "minecraft:oak_boat"
 			x: 1.5d
 			y: 0.75d
+			subtitle: "Find a ghost ship."
 			description: ["It has been sailing since before the Crown.", "Find a ghost ship."]
 			dependencies: ["A07DD4FED3AF6E96"]
 			id: "4E87ECFCF3090CB6"
@@ -89,6 +95,7 @@
 			icon: "aquamirae:captain_cornelia_spawn_egg"
 			x: 3.0d
 			y: -0.75d
+			subtitle: "Defeat Captain Cornelia."
 			description: ["She's very, very proud of the ship.", "Defeat Captain Cornelia."]
 			dependencies: ["4E87ECFCF3090CB6"]
 			id: "50A403D34F4CF501"
@@ -118,6 +125,7 @@
 			icon: "minecraft:soul_lantern"
 			x: 3.0d
 			y: 0.75d
+			subtitle: "Slay the souls."
 			description: ["Drowned sailors, still on duty.", "Slay the souls."]
 			dependencies: ["4E87ECFCF3090CB6"]
 			id: "5A3E8658A3561709"

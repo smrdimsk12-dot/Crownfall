@@ -1,18 +1,22 @@
 {
 	id: "C40A0666681B1874"
 	group: "E2258AA71B17E0A3"
-	order_index: 5
+	order_index: 7
 	filename: "main_t5"
 	title: "Chapter V: Paladin"
 	icon: "crownfall:shard_of_water"
 	default_quest_shape: ""
 	default_hide_dependency_lines: false
+	subtitle: [
+		"Tier 5, Paladin (level 50-62). Goal: the Hollow King in the Hollow Necropolis."
+	]
 	quests: [
 		{
 			title: "Above the Clouds"
 			icon: "aether:blue_aercloud"
 			x: 0.0d
 			y: -1.5d
+			subtitle: "Rise to the Aether."
 			description: ["Gold clouds, blue silence. Even Aldric is quiet.", "Rise to the Aether."]
 			dependencies: ["6D1C8104FEC46E1B"]
 			id: "3A19422D599CF93D"
@@ -42,6 +46,7 @@
 			icon: "blue_skies:everbright_diopside_ore"
 			x: 0.0d
 			y: 0.0d
+			subtitle: "Enter Blue Skies' Everbright."
 			description: ["A sky realm of glass and endless noon.", "Enter Blue Skies' Everbright."]
 			dependencies: ["6D1C8104FEC46E1B"]
 			id: "7835B5CEC8B09640"
@@ -65,6 +70,7 @@
 			icon: "crownfall:coral_knight_spawn_egg"
 			x: 0.0d
 			y: 1.5d
+			subtitle: "Dive into the Sunken Kingdom."
 			description: [
 				"A capital under the waves, its bells still ringing."
 				"Dive into the Sunken Kingdom."
@@ -97,6 +103,7 @@
 			icon: "crownfall:tide_wraith_spawn_egg"
 			x: 1.5d
 			y: -1.5d
+			subtitle: "Dispel the tide-wraiths."
 			description: ["Drowned sailors with long memories.", "Dispel the tide-wraiths."]
 			dependencies: ["D735F4A36DF859CC"]
 			id: "9E315D59DD90E8CD"
@@ -127,6 +134,7 @@
 			icon: "crownfall:coral_knight_spawn_egg"
 			x: 1.5d
 			y: 0.0d
+			subtitle: "Break their line."
 			description: ["The Admiral's honour guard, grown over with reef.", "Break their line."]
 			dependencies: ["D735F4A36DF859CC"]
 			id: "840E6EC7BA8DE03B"
@@ -157,6 +165,7 @@
 			icon: "aether:slider_spawn_egg"
 			x: 1.5d
 			y: 1.5d
+			subtitle: "Smash it."
 			description: [
 				"The Aether's gatekeeper is a block that hates being looked at."
 				"Smash it."
@@ -191,6 +200,7 @@
 			icon: "crownfall:pearl_of_breath"
 			x: 3.0d
 			y: 0.0d
+			subtitle: "Find the Pearl of Breath."
 			description: [
 				"The Sunken capital has air pockets, if you know where to swim."
 				"Find the Pearl of Breath."
@@ -214,20 +224,53 @@
 			]
 		}
 		{
-			title: "The Tide Turns"
-			icon: "minecraft:heart_of_the_sea"
+			title: "Prepare for the Drowned King"
+			icon: "crownfall:sunforged_chestplate"
 			x: 4.5d
 			y: 0.0d
+			subtitle: "Gear check before the Drowned King"
 			description: [
-				"The Drowned King promised a girl he would show her the sea."
-				"Aldric: \"Make sure he knows someone remembers.\""
+				"&6Recommended level: &f52-58"
+				"&6Armor: &fFull Sunforged armor (Skyglass trim)."
+				"&6Weapon: &fSunforged longsword or spear, plus a shield. Tidebreaker if you found it."
+				"&6Bring: &fPotions of water breathing and healing, golden apples, food, spare weapon."
+				"&6Trinkets: &fHalcyon Signet (swim speed), Pearl of Breath, Dawnstone Ring."
+				"&aTip: Phase 1 is a dry deck duel with his halberd. Learn his timing, dodge sideways."
+				"&aTip: At half health he calls the tide and the arena floods. Water breathing and swim speed matter now."
+				"&aTip: Dodge his wave slam when he lifts out of the water, then strike during the recovery."
 			]
 			dependencies: ["9F2E18A08A6E7223"]
 			id: "A8C4B4B133CA4B24"
 			tasks: [
 				{
 					id: "6A0C67017F5EA285"
-					type: "checkmark"
+					type: "item"
+					item: {id: "crownfall:sunforged_helmet", Count: 1}
+					count: 1L
+				}
+				{
+					id: "5BF3CC13D8C40E21"
+					type: "item"
+					item: {id: "crownfall:sunforged_chestplate", Count: 1}
+					count: 1L
+				}
+				{
+					id: "BCB05DCAF1A255E9"
+					type: "item"
+					item: {id: "crownfall:sunforged_leggings", Count: 1}
+					count: 1L
+				}
+				{
+					id: "796992308AE922CA"
+					type: "item"
+					item: {id: "crownfall:sunforged_boots", Count: 1}
+					count: 1L
+				}
+				{
+					id: "A4A1B62259B43AA2"
+					type: "item"
+					item: {id: "crownfall:sunforged_shield", Count: 1}
+					count: 1L
 				}
 			]
 			rewards: [
@@ -243,6 +286,7 @@
 			icon: "crownfall:drowned_king_spawn_egg"
 			x: 6.0d
 			y: 0.0d
+			subtitle: "Lay Admiral Corwen Tidesworn to rest."
 			description: [
 				"\"The tide's turning. She'd have loved the tide.\""
 				"Lay Admiral Corwen Tidesworn to rest."
@@ -276,6 +320,7 @@
 			icon: "crownfall:shard_of_water"
 			x: 7.5d
 			y: 0.0d
+			subtitle: "The deep realms open below."
 			description: [
 				"A child's drawing of a ship, folded very small, comes with it."
 				"The deep realms open below."

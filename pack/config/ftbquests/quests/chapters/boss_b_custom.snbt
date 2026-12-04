@@ -1,18 +1,20 @@
 {
 	id: "FD03CC5D4AF77D87"
 	group: "21C699FCF4C25E69"
-	order_index: 27
+	order_index: 29
 	filename: "boss_b_custom"
 	title: "Boss Bounties: Crownfall's Twelve"
 	icon: "crownfall:hollow_emperor_spawn_egg"
 	default_quest_shape: ""
 	default_hide_dependency_lines: false
+	subtitle: ["Optional bounties for every boss. Prepare first, then hunt."]
 	quests: [
 		{
 			title: "The Bandit Lord"
 			icon: "crownfall:bandit_lord_spawn_egg"
 			x: 0.0d
 			y: -4.5d
+			subtitle: "Defeat The Bandit Lord."
 			description: ["A knight turned bandit to feed his village.", "Defeat The Bandit Lord."]
 			id: "9FC67E60796E941B"
 			tasks: [
@@ -41,6 +43,7 @@
 			icon: "crownfall:fallen_paladin_spawn_egg"
 			x: 0.0d
 			y: -3.0d
+			subtitle: "Defeat The Fallen Paladin."
 			description: ["He dies thanking you.", "Defeat The Fallen Paladin."]
 			id: "6D4048E3B9D73774"
 			tasks: [
@@ -69,6 +72,7 @@
 			icon: "crownfall:thornmother_spawn_egg"
 			x: 0.0d
 			y: -1.5d
+			subtitle: "Defeat The Thornmother."
 			description: [
 				"Lady Maelis, who taught a girl the names of birds."
 				"Defeat The Thornmother."
@@ -102,7 +106,7 @@
 			y: 0.0d
 			description: [
 				"The swamp's own queen, with a cure for every curse and a curse for every cure."
-				"Defeat The Witch-Queen of the Mire."
+				"Defeat The Witch-Queen of the Mire. Reward: a map to the Witch Lair."
 			]
 			id: "ADC57A3FA17C1034"
 			tasks: [
@@ -124,6 +128,12 @@
 					type: "xp"
 					xp: 460
 				}
+				{
+					id: "ED3763B2052437E3"
+					type: "command"
+					command: "/execute as {p} at @s run loot give @s loot crownfall:maps/witch_lair"
+					elevate_perms: true
+				}
 			]
 		}
 		{
@@ -131,6 +141,7 @@
 			icon: "crownfall:forgefather_spawn_egg"
 			x: 0.0d
 			y: 1.5d
+			subtitle: "Defeat Forgefather."
 			description: [
 				"Brannoc, who forged the Crown and blamed himself ever since."
 				"Defeat Forgefather."
@@ -162,6 +173,7 @@
 			icon: "crownfall:drowned_king_spawn_egg"
 			x: 0.0d
 			y: 3.0d
+			subtitle: "Defeat The Drowned King."
 			description: [
 				"Admiral Corwen, who drowned a city to keep a promise."
 				"Defeat The Drowned King."
@@ -193,6 +205,7 @@
 			icon: "crownfall:gilded_colossus_spawn_egg"
 			x: 0.0d
 			y: 4.5d
+			subtitle: "Defeat The Gilded Colossus."
 			description: [
 				"A giant of gold, with a very specific weak point."
 				"Defeat The Gilded Colossus."
@@ -224,6 +237,7 @@
 			icon: "crownfall:storm_paladin_spawn_egg"
 			x: 1.5d
 			y: -3.75d
+			subtitle: "Defeat The Storm Paladin."
 			description: ["Aldric's squire, who became the storm.", "Defeat The Storm Paladin."]
 			id: "50647A3AAD5D5E8E"
 			tasks: [
@@ -252,6 +266,7 @@
 			icon: "crownfall:hollow_king_spawn_egg"
 			x: 1.5d
 			y: -2.25d
+			subtitle: "Defeat The Hollow King."
 			description: [
 				"Hollin the Steadfast, who waited for his friend."
 				"Defeat The Hollow King."
@@ -283,6 +298,7 @@
 			icon: "crownfall:void_sovereign_spawn_egg"
 			x: 1.5d
 			y: -0.75d
+			subtitle: "Defeat The Void Sovereign."
 			description: [
 				"Herald of the Emperor, holding open a door to nowhere."
 				"Defeat The Void Sovereign."
@@ -314,6 +330,7 @@
 			icon: "crownfall:siege_warlord_spawn_egg"
 			x: 1.5d
 			y: 0.75d
+			subtitle: "Defeat The Siege Warlord."
 			description: [
 				"He comes for every kingdom that grows too proud."
 				"Defeat The Siege Warlord."
@@ -345,6 +362,7 @@
 			icon: "crownfall:hollow_emperor_spawn_egg"
 			x: 1.5d
 			y: 2.25d
+			subtitle: "Defeat The Hollow Emperor."
 			description: ["A father in an empty suit of armor.", "Defeat The Hollow Emperor."]
 			id: "A1377F4A58D007E5"
 			tasks: [
@@ -829,6 +847,7 @@
 			icon: "minecraft:iron_sword"
 			x: 1.5d
 			y: 3.75d
+			subtitle: "Defeat any story boss."
 			description: ["Every legend starts with a first kill.", "Defeat any story boss."]
 			id: "FE9E46548FF18531"
 			tasks: [
@@ -852,6 +871,7 @@
 			icon: "minecraft:wither_skeleton_skull"
 			x: 4.5d
 			y: 3.75d
+			subtitle: "Defeat every custom boss."
 			description: ["The board is clear. The realm sleeps easier.", "Defeat every custom boss."]
 			dependencies: [
 				"9FC67E60796E941B"

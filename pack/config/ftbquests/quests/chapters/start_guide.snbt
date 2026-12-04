@@ -1,0 +1,376 @@
+{
+	id: "2044AD82DBFC7A36"
+	group: "41F6301AE58978D6"
+	order_index: 0
+	filename: "start_guide"
+	title: "Start Here"
+	icon: "minecraft:writable_book"
+	default_quest_shape: ""
+	default_hide_dependency_lines: false
+	subtitle: ["New to Crownfall? Read these, then open &6Your Path&r."]
+	quests: [
+		{
+			title: "How to Play Crownfall"
+			icon: "minecraft:writable_book"
+			x: 0.0d
+			y: 0.0d
+			subtitle: "Read these quests first. They are short."
+			description: [
+				"&6&lWelcome, traveller"
+				"&fCrownfall is a medieval RPG. The kingdom fell, the Crown shattered, and you climb back up one tier at a time."
+				"&fThe story is told in the &6Main Story &fchapters. The &6Your Path &fchapter always tells you where you are and what to do next."
+				"&aTip: right-click Ser Aldric any time and he prints a \"Next step\" line every time."
+				"&cLost? Open &6Your Path &cand read the first quest you have not finished."
+			]
+			id: "651F9568F829CECF"
+			tasks: [
+				{
+					id: "D8480C303A894C28"
+					type: "checkmark"
+				}
+			]
+			rewards: [
+				{
+					id: "68017DE5557B0800"
+					type: "item"
+					item: {id: "minecraft:bread", Count: 1}
+					count: 4
+				}
+			]
+		}
+		{
+			title: "The Tier Ladder"
+			icon: "minecraft:golden_helmet"
+			x: 1.5d
+			y: -2.25d
+			subtitle: "Nine tiers, Peasant to Legend"
+			description: [
+				"&6&lNine tiers, one story boss each"
+				"&fT0 &6Peasant &f(lvl 1-5): wood, stone, copper. T1 &6Squire &f(5-15): iron to Squire's Steel."
+				"&fT2 &6Knight &f(15-25): Knightsteel. T3 &6Templar &f(25-38): Twilight and Wildwood gear."
+				"&fT4 &6Champion &f(38-50): Emberforged Steel. T5 &6Paladin &f(50-62): Sunforged Gold."
+				"&fT6 &6Warlord &f(62-75): Abyssal Iron. T7 &6Crownbearer &f(75-90): Crownsteel."
+				"&fT8 &6Legend &f(90-100): Eternium and the Ascension."
+				"&cA player two tiers below an area usually dies fast there. Climb in order."
+			]
+			dependencies: ["651F9568F829CECF"]
+			id: "29964320729D34EE"
+			tasks: [
+				{
+					id: "778296AFE0EEB046"
+					type: "checkmark"
+				}
+			]
+			rewards: [
+				{
+					id: "7D1228F2DAC3ED43"
+					type: "item"
+					item: {id: "lightmanscurrency:coin_copper", Count: 1}
+					count: 2
+				}
+			]
+		}
+		{
+			title: "Levels and Stat Points"
+			icon: "minecraft:experience_bottle"
+			x: 1.5d
+			y: -0.75d
+			subtitle: "Press K"
+			description: [
+				"&6&lLevel up, spend points"
+				"&fEvery kill and quest gives experience. Each level gives you stat points in &6Ascend RPG Core&f."
+				"&aPress K to open your character sheet and spend your stat points."
+				"&fGood early picks: &6Vitality &ffor health and &6Strength &for &6Dexterity &fdepending on your weapon."
+				"&fYou can respec later, so do not be afraid to experiment."
+			]
+			dependencies: ["651F9568F829CECF"]
+			id: "4272B52AC9F2ACAA"
+			tasks: [
+				{
+					id: "390E0271E659A041"
+					type: "checkmark"
+				}
+			]
+			rewards: [
+				{
+					id: "AB16ACBE5441E322"
+					type: "item"
+					item: {id: "lightmanscurrency:coin_copper", Count: 1}
+					count: 2
+				}
+			]
+		}
+		{
+			title: "The Passive Skill Tree"
+			icon: "minecraft:oak_sapling"
+			x: 1.5d
+			y: 0.75d
+			subtitle: "Unlocked with the Squire's Spurs"
+			description: [
+				"&6&lA tree of perks"
+				"&fBeat the &eBandit Lord &fand the Squire's Spurs wake the &6Passive Skill Tree&f."
+				"&fEach level gives you skill points. Spend them on health, damage, speed, magic and more."
+				"&aPick a path that fits your class, then spend a few points in defence. Dodging only saves you so often."
+			]
+			dependencies: ["651F9568F829CECF"]
+			id: "1212442C16F48A75"
+			tasks: [
+				{
+					id: "112B6EB968D56840"
+					type: "checkmark"
+				}
+			]
+			rewards: [
+				{
+					id: "EE1173D5CF6E31FE"
+					type: "item"
+					item: {id: "lightmanscurrency:coin_copper", Count: 1}
+					count: 2
+				}
+			]
+		}
+		{
+			title: "Races and Classes"
+			icon: "minecraft:player_head"
+			x: 1.5d
+			y: 2.25d
+			subtitle: "Your Origin is your style"
+			description: [
+				"&6&lWho are you?"
+				"&fYour &6race &fand &6class &f(from Origins) give you perks and one drawback. Pick them from the Origins screen."
+				"&fSome races cannot do everything. For example a Revenant does not sleep, so quests never ask anyone to sleep."
+				"&aThe Race and Class chapters list each calling's trial and gear. They are optional but they pay."
+				"&cOrigins are chosen once, so read the perk text before you click."
+			]
+			dependencies: ["651F9568F829CECF"]
+			id: "5F2D4B78876BC261"
+			tasks: [
+				{
+					id: "6CFC9361F7CE4CF9"
+					type: "checkmark"
+				}
+			]
+			rewards: [
+				{
+					id: "EB855D5D0DA6DB66"
+					type: "item"
+					item: {id: "lightmanscurrency:coin_copper", Count: 1}
+					count: 2
+				}
+			]
+		}
+		{
+			title: "The Gates of Power"
+			icon: "minecraft:iron_bars"
+			x: 3.0d
+			y: -0.75d
+			subtitle: "Each story boss unlocks the next tier"
+			description: [
+				"&6&lWhy you cannot use that sword yet"
+				"&fEach tier's story boss is a &6gate&f. Beating it unlocks the next tier's materials, recipes and places."
+				"&fUntil then, items of the next tier &ccannot be picked up, equipped or used&f, and dimension portals refuse you."
+				"&aTip: do not panic if a chest item is locked. It means you have not beaten the gate boss yet."
+				"&fThe ladder: &eBandit Lord &f> &eFallen Paladin &f> &eThornmother &f> &eForgefather &f> &eDrowned King &f> &eHollow King &f> &eStorm Paladin &f> &eEnder Dragon &f> &eHollow Emperor&f."
+			]
+			dependencies: ["29964320729D34EE"]
+			id: "82A450DAD51A6544"
+			tasks: [
+				{
+					id: "AC080FAB43685F63"
+					type: "checkmark"
+				}
+			]
+			rewards: [
+				{
+					id: "E0DA11E0C4187157"
+					type: "item"
+					item: {id: "lightmanscurrency:coin_copper", Count: 1}
+					count: 2
+				}
+			]
+		}
+		{
+			title: "Keepsakes"
+			icon: "minecraft:paper"
+			x: 4.5d
+			y: -2.25d
+			subtitle: "A last memory from every boss"
+			description: [
+				"&6&lThey were people once"
+				"&fEvery story boss drops a &6Keepsake&f: a ring, a drawing, a letter from the person they used to be."
+				"&fRight-click it to read it. Each one unlocks a page of the Chronicle with the memory behind it."
+				"&aKeep them safe. They are worth reading, and the whole story is told through them."
+			]
+			dependencies: ["82A450DAD51A6544"]
+			id: "432339601E66FB74"
+			tasks: [
+				{
+					id: "5548B1CAB8C2AF2F"
+					type: "checkmark"
+				}
+			]
+			rewards: [
+				{
+					id: "56BB32E340A608E8"
+					type: "item"
+					item: {id: "lightmanscurrency:coin_copper", Count: 1}
+					count: 2
+				}
+			]
+		}
+		{
+			title: "Waystones and Travel"
+			icon: "waystones:waystone"
+			x: 4.5d
+			y: -0.75d
+			subtitle: "Fast travel, unlocked at Squire"
+			description: [
+				"&6&lRemember the old roads"
+				"&fAfter the Bandit Lord, &6Waystones &fcome alive. Right-click one to attune it, then travel between your attuned stones."
+				"&fTravel costs XP or items, so keep a spare stack in your pack."
+				"&aAttune a waystone near every base and every boss arena. A fast way home after a wipe is worth gold."
+			]
+			dependencies: ["82A450DAD51A6544"]
+			id: "E71F322B963BAB73"
+			tasks: [
+				{
+					id: "1F072C92FDCD4420"
+					type: "checkmark"
+				}
+			]
+			rewards: [
+				{
+					id: "71D3D045683FBA5F"
+					type: "item"
+					item: {id: "lightmanscurrency:coin_copper", Count: 1}
+					count: 2
+				}
+			]
+		}
+		{
+			title: "Your Kingdom"
+			icon: "minecraft:white_banner"
+			x: 4.5d
+			y: 0.75d
+			subtitle: "MineColonies and Villager Recruits"
+			description: [
+				"&6&lFound a kingdom"
+				"&fCraft a &6Banner of the Realm &fto start a colony with &6MineColonies&f: place a Town Hall, a Builder, a Farmer and more."
+				"&fHire soldiers with &6Villager Recruits &f(archers, shield guards, lancers) and make them your army."
+				"&aYour Kingdom chapter walks you through it step by step."
+				"&cRaiders and the Siege Warlord attack bigger colonies. Build guard towers and a barracks."
+			]
+			dependencies: ["82A450DAD51A6544"]
+			id: "6C90643AE3F7EBCF"
+			tasks: [
+				{
+					id: "9B5447023C586AB0"
+					type: "checkmark"
+				}
+			]
+			rewards: [
+				{
+					id: "AF70B2B2313B328D"
+					type: "item"
+					item: {id: "lightmanscurrency:coin_copper", Count: 1}
+					count: 2
+				}
+			]
+		}
+		{
+			title: "Fighting Well"
+			icon: "minecraft:shield"
+			x: 3.0d
+			y: 0.75d
+			subtitle: "Dodge, block, parry"
+			description: [
+				"&6&lThis game rewards skill"
+				"&6Better Combat: &fswing in an arc, hold attack for a heavy swing. Weapons hit everything in their arc."
+				"&6Combat Roll: &fdodge to the side. The roll gives you a brief moment where you cannot be hit. Time it right before a hit lands."
+				"&6Shield: &fhold to block. Raise it right before a hit to &6parry &fand stagger your foe."
+				"&aTip: bosses telegraph their big attacks with a wind-up. Learn the wind-up, then punish after the attack."
+			]
+			dependencies: ["5F2D4B78876BC261", "4272B52AC9F2ACAA"]
+			id: "2B5C796876A92698"
+			tasks: [
+				{
+					id: "58E67F2BEC6CC6A0"
+					type: "checkmark"
+				}
+			]
+			rewards: [
+				{
+					id: "9F0B8EF99F605FA9"
+					type: "item"
+					item: {id: "lightmanscurrency:coin_copper", Count: 1}
+					count: 2
+				}
+			]
+		}
+		{
+			title: "What to Bring"
+			icon: "minecraft:chest"
+			x: 4.5d
+			y: 2.25d
+			subtitle: "Always carry these"
+			description: [
+				"&6&lA good pack"
+				"&fFood &f(a stack of cooked meat), &6healing potions&f, a spare weapon, torches, a bed or respawn waystone."
+				"&fA &6shield &fand a &6bow &fcover almost every fight. Wear a full armor set of your tier."
+				"&aBefore a boss, open its &6Prepare for... &aquest. It lists level, armor, weapon, trinkets and fight tips."
+				"&aTrinkets (rings, belts, charms) go in the Curios slots on your inventory screen."
+			]
+			dependencies: ["2B5C796876A92698"]
+			id: "109276D624EE8478"
+			tasks: [
+				{
+					id: "E7D4842872C15BF6"
+					type: "checkmark"
+				}
+			]
+			rewards: [
+				{
+					id: "9F3DD96A375D9948"
+					type: "item"
+					item: {id: "lightmanscurrency:coin_copper", Count: 1}
+					count: 2
+				}
+			]
+		}
+		{
+			title: "Using the Quest Book"
+			icon: "minecraft:compass"
+			x: 6.0d
+			y: 0.0d
+			subtitle: "Where you are, where to go"
+			description: [
+				"&6&lThe map on your wall"
+				"&6Your Path &fshows your current goal. &6Main Story &fholds the tier chapters, each with a Prepare quest before every boss."
+				"&fLocked quests show a padlock. Finish the quests that point to them. If you already did the task, the quest finishes the moment it unlocks."
+				"&aHover a quest for a subtitle that sums up its goal. Click it for details and rewards."
+				"&aExplorer maps rewarded by quests point you to the next place. Right-click a map to see the marker."
+			]
+			dependencies: ["109276D624EE8478"]
+			id: "E6C0B99975497E92"
+			tasks: [
+				{
+					id: "EC06BCFFCEB1A44D"
+					type: "checkmark"
+				}
+			]
+			rewards: [
+				{
+					id: "7D4F675F6C2179B8"
+					type: "item"
+					item: {id: "lightmanscurrency:coin_copper", Count: 1}
+					count: 5
+				}
+				{
+					id: "70C694392499AA5C"
+					type: "xp"
+					xp: 30
+				}
+			]
+		}
+	]
+}

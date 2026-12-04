@@ -1,27 +1,31 @@
 {
 	id: "8D35C3BFB60359C2"
 	group: "E2258AA71B17E0A3"
-	order_index: 1
+	order_index: 3
 	filename: "main_t1"
 	title: "Chapter I: Squire"
 	icon: "crownfall:squires_spurs"
 	default_quest_shape: ""
 	default_hide_dependency_lines: false
+	subtitle: [
+		"Tier 1, Squire (level 5-15). Goal: the Fallen Paladin at the Ruined Cathedral."
+	]
 	quests: [
 		{
 			title: "Squire's Steel"
 			icon: "minecraft:iron_chestplate"
 			x: 0.0d
 			y: 0.0d
+			subtitle: "Bring a good blade to a bad fort."
 			description: ["Iron is a start. Steel is a promise.", "Bring a good blade to a bad fort."]
 			dependencies: ["65A3AC9BFA237476"]
 			id: "560C4D5B2B889C9C"
 			tasks: [
 				{
 					id: "75B06001E0C17271"
-					type: "advancement"
-					advancement: "minecraft:story/obtain_armor"
-					criterion: ""
+					type: "item"
+					item: {id: "minecraft:iron_chestplate", Count: 1}
+					count: 1L
 				}
 			]
 			rewards: [
@@ -37,9 +41,10 @@
 			icon: "crownfall:goblin_spawn_egg"
 			x: 1.5d
 			y: -0.75d
+			subtitle: "Clear the pests. A map to the Goblin Warrens is your reward."
 			description: [
 				"Goblins have been stealing from the roads again. They carry slings. They have opinions."
-				"Clear the pests."
+				"Clear the pests. A map to the Goblin Warrens is your reward."
 			]
 			dependencies: ["560C4D5B2B889C9C"]
 			id: "D1A6DEA6F8A4EA44"
@@ -63,6 +68,12 @@
 					type: "xp"
 					xp: 60
 				}
+				{
+					id: "B970D6C99A88A8EE"
+					type: "command"
+					command: "/execute as {p} at @s run loot give @s loot crownfall:maps/goblin_warrens"
+					elevate_perms: true
+				}
 			]
 		}
 		{
@@ -70,6 +81,7 @@
 			icon: "crownfall:bandit_spawn_egg"
 			x: 1.5d
 			y: 0.75d
+			subtitle: "Thin out their lookouts before the fort."
 			description: [
 				"The bandits watch the road. So do you, now."
 				"Thin out their lookouts before the fort."
@@ -103,6 +115,7 @@
 			icon: "crownfall:bandit_captain_spawn_egg"
 			x: 3.0d
 			y: -0.75d
+			subtitle: "Their captains lead the patrols."
 			description: [
 				"Aldric: \"A captain is a clever bandit. Kill the clever ones first.\""
 				"Their captains lead the patrols."
@@ -135,6 +148,7 @@
 			icon: "minecraft:crossbow"
 			x: 3.0d
 			y: 0.75d
+			subtitle: "Find their fort and stand in its shadow."
 			description: [
 				"Smoke on the horizon, and a banner that used to be a good one."
 				"Find their fort and stand in its shadow."
@@ -163,22 +177,53 @@
 			]
 		}
 		{
-			title: "Squire's Preparations"
-			icon: "minecraft:enchanting_table"
+			title: "Prepare for the Bandit Lord"
+			icon: "minecraft:iron_chestplate"
 			x: 4.5d
 			y: 0.0d
+			subtitle: "Gear check before the Bandit Lord"
 			description: [
-				"The Bandit Lord used to be a knight. He still fights like one."
-				"Craft your first Squire's Steel set and bring a few friends if you have them."
+				"&6Recommended level: &f8-12"
+				"&6Armor: &fFull iron armor (helmet, chestplate, leggings, boots) and a shield."
+				"&6Weapon: &fIron sword or iron axe. Squire's Steel if you have it."
+				"&6Bring: &fCooked food, 3+ healing potions, a bed or waystone nearby to respawn, a friend if you have one."
+				"&6Trinkets: &fCopper Band, Squire's Belt (leather + Squire's Steel)."
+				"&aTip: He is a dodge lesson: tap your Combat Roll the moment his weapon rises. His swings are slow and obvious."
+				"&aTip: After a big overhead swing his blade sticks for a second. That is your window to hit him hard."
+				"&aTip: At half health he drops his buckler and fights two-handed, faster. Stay calm and keep rolling."
 			]
 			dependencies: ["ABF271E188AC887D", "92505D1AA4D70CED"]
 			id: "90859CBD96176DBD"
 			tasks: [
 				{
 					id: "41BF88383FF85386"
-					type: "advancement"
-					advancement: "minecraft:story/enchant_item"
-					criterion: ""
+					type: "item"
+					item: {id: "minecraft:iron_helmet", Count: 1}
+					count: 1L
+				}
+				{
+					id: "D1C5EB2CD5BBEEC8"
+					type: "item"
+					item: {id: "minecraft:iron_chestplate", Count: 1}
+					count: 1L
+				}
+				{
+					id: "5836F87EC63A3FF5"
+					type: "item"
+					item: {id: "minecraft:iron_leggings", Count: 1}
+					count: 1L
+				}
+				{
+					id: "6A65290E8B765009"
+					type: "item"
+					item: {id: "minecraft:iron_boots", Count: 1}
+					count: 1L
+				}
+				{
+					id: "22A813BAE3760B53"
+					type: "item"
+					item: {id: "minecraft:shield", Count: 1}
+					count: 1L
 				}
 			]
 			rewards: [
@@ -194,6 +239,7 @@
 			icon: "crownfall:bandit_lord_spawn_egg"
 			x: 6.0d
 			y: 0.0d
+			subtitle: "Teach him how to lose with dignity."
 			description: [
 				"He turned to banditry to feed his village. It is not an excuse, but it is a reason."
 				"Teach him how to lose with dignity."
@@ -220,6 +266,12 @@
 					type: "xp"
 					xp: 200
 				}
+				{
+					id: "FF6AC9BBF49B7424"
+					type: "command"
+					command: "/execute as {p} at @s run loot give @s loot crownfall:maps/ruined_cathedral"
+					elevate_perms: true
+				}
 			]
 		}
 		{
@@ -227,6 +279,7 @@
 			icon: "crownfall:squires_spurs"
 			x: 7.5d
 			y: 0.0d
+			subtitle: "\"Well. Look at that. A squire.\""
 			description: [
 				"The gold spurs clink as you stand. Aldric stares at them a long moment."
 				"\"Well. Look at that. A squire.\""
@@ -291,6 +344,7 @@
 			icon: "waystones:waystone"
 			x: 9.0d
 			y: 0.75d
+			subtitle: "Find your first waystone and wake it."
 			description: [
 				"Waystones hum as you pass. They know a squire when they feel one."
 				"Find your first waystone and wake it."

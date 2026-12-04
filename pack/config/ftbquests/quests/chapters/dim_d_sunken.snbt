@@ -1,18 +1,22 @@
 {
 	id: "E5885049FD27D5B1"
 	group: "420247115BC5180C"
-	order_index: 16
+	order_index: 18
 	filename: "dim_d_sunken"
 	title: "The Sunken Kingdom"
 	icon: "crownfall:sunforged_ingot"
 	default_quest_shape: ""
 	default_hide_dependency_lines: false
+	subtitle: [
+		"Realms beyond the overworld. Each opens when you beat the previous tier's boss."
+	]
 	quests: [
 		{
 			title: "Bells Under the Waves"
 			icon: "minecraft:prismarine_bricks"
 			x: 0.0d
 			y: 0.0d
+			subtitle: "Enter the Sunken Kingdom."
 			description: ["A whole capital, drowned and still ringing.", "Enter the Sunken Kingdom."]
 			id: "51A8800B604BC1F7"
 			tasks: [
@@ -41,6 +45,7 @@
 			icon: "minecraft:brain_coral_block"
 			x: 1.5d
 			y: -0.75d
+			subtitle: "Find a coral cathedral."
 			description: ["Pews of coral, hymns in bubbles.", "Find a coral cathedral."]
 			dependencies: ["51A8800B604BC1F7"]
 			id: "812F2080E5A5DB75"
@@ -64,6 +69,7 @@
 			icon: "minecraft:glass"
 			x: 3.0d
 			y: -0.75d
+			subtitle: "Find an air-pocket hall."
 			description: [
 				"A pocket of breath, a table still laid for supper."
 				"Find an air-pocket hall."
@@ -91,6 +97,7 @@
 			icon: "crownfall:lantern_fish_bucket"
 			x: 1.5d
 			y: 0.75d
+			subtitle: "Catch a lantern-fish."
 			description: ["Little lamps in the deep. Tame ones glow warm.", "Catch a lantern-fish."]
 			dependencies: ["51A8800B604BC1F7"]
 			id: "3C0B336F2D391425"
@@ -115,6 +122,7 @@
 			icon: "crownfall:tide_wraith_spawn_egg"
 			x: 3.0d
 			y: 0.75d
+			subtitle: "Slay tide-wraiths."
 			description: ["They rise with the tide, and drop with it.", "Slay tide-wraiths."]
 			dependencies: ["812F2080E5A5DB75"]
 			id: "E78FABC607E1BC9B"
@@ -139,6 +147,7 @@
 			icon: "crownfall:admirals_compass"
 			x: 4.5d
 			y: -0.75d
+			subtitle: "Find the compass."
 			description: ["It points to a harbour that isn't there any more.", "Find the compass."]
 			dependencies: ["2604ECE743D811F7"]
 			id: "1B8E7D2C892F2E09"
@@ -163,6 +172,7 @@
 			icon: "crownfall:gilded_colossus_spawn_egg"
 			x: 4.5d
 			y: 0.75d
+			subtitle: "Defeat the Gilded Colossus (optional)."
 			description: [
 				"A giant of gold and rust. Hit where it glows."
 				"Defeat the Gilded Colossus (optional)."

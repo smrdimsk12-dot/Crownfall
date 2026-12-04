@@ -1,18 +1,20 @@
 {
 	id: "8DA94FB30CF71A2C"
 	group: "57A160EEDE43C0F9"
-	order_index: 43
+	order_index: 45
 	filename: "kingdom_k_kingdom"
 	title: "Your Kingdom"
 	icon: "minecraft:white_banner"
 	default_quest_shape: ""
 	default_hide_dependency_lines: false
+	subtitle: ["Found a colony and raise an army."]
 	quests: [
 		{
 			title: "The Banner of the Realm"
 			icon: "minecraft:white_banner"
 			x: 0.0d
 			y: 0.0d
+			subtitle: "Aldric: \"Every kingdom starts with a flag and a lie.\""
 			description: [
 				"Plant the banner on bare ground, and call it home."
 				"Aldric: \"Every kingdom starts with a flag and a lie.\""
@@ -43,6 +45,7 @@
 			title: "Raise a Town Hall"
 			x: 1.5d
 			y: 0.0d
+			subtitle: "Place a Town Hall."
 			description: ["A hall with a roof is a promise.", "Place a Town Hall."]
 			dependencies: ["A9F4B32AD3AB51AB"]
 			id: "8DEE3284C274D7FF"
@@ -72,6 +75,7 @@
 			title: "A Builder's Hut"
 			x: 3.0d
 			y: -3.75d
+			subtitle: "Place a Builder's Hut."
 			description: ["Every town needs hammers.", "Place a Builder's Hut."]
 			dependencies: ["8DEE3284C274D7FF"]
 			id: "5FCB0BC55B643C27"
@@ -95,6 +99,7 @@
 			title: "First Citizens"
 			x: 3.0d
 			y: -2.25d
+			subtitle: "Hire your first citizens."
 			description: ["They arrive hungry and hopeful.", "Hire your first citizens."]
 			dependencies: ["8DEE3284C274D7FF"]
 			id: "B70822629736C2DA"
@@ -117,6 +122,7 @@
 			title: "A Fed Town"
 			x: 3.0d
 			y: -0.75d
+			subtitle: "Place a Farmer's Hut."
 			description: ["A kingdom marches on its stomach.", "Place a Farmer's Hut."]
 			dependencies: ["8DEE3284C274D7FF"]
 			id: "C3593764F0C930C1"
@@ -140,6 +146,7 @@
 			title: "The Warehouse"
 			x: 3.0d
 			y: 0.75d
+			subtitle: "Place a Warehouse."
 			description: ["Shelves for everything.", "Place a Warehouse."]
 			dependencies: ["8DEE3284C274D7FF"]
 			id: "C4753F103E8D6279"
@@ -164,6 +171,7 @@
 			title: "Hire a Guard"
 			x: 3.0d
 			y: 2.25d
+			subtitle: "Place a Guard Tower."
 			description: ["The night is long, the walls short.", "Place a Guard Tower."]
 			dependencies: ["8DEE3284C274D7FF"]
 			id: "36CA3A60D59C34A6"
@@ -187,6 +195,7 @@
 			title: "A Barracks"
 			x: 4.5d
 			y: -3.75d
+			subtitle: "Place a Barracks."
 			description: ["A roof for those who hold the line.", "Place a Barracks."]
 			dependencies: ["36CA3A60D59C34A6"]
 			id: "2D5A95E452D7E1CE"
@@ -210,6 +219,7 @@
 			title: "The First Raid"
 			x: 4.5d
 			y: -2.25d
+			subtitle: "Defeat raiders attacking your colony."
 			description: ["They come at dusk, with torches.", "Defeat raiders attacking your colony."]
 			dependencies: ["36CA3A60D59C34A6"]
 			id: "9DA589B0050496DA"
@@ -238,6 +248,7 @@
 			title: "Archers on the Wall"
 			x: 4.5d
 			y: -0.75d
+			subtitle: "Defeat archer raiders."
 			description: ["Drive off the archers on the ridge.", "Defeat archer raiders."]
 			dependencies: ["36CA3A60D59C34A6"]
 			id: "78A58BAEF41CBE9C"
@@ -267,6 +278,7 @@
 			title: "The Chieftain"
 			x: 4.5d
 			y: 0.75d
+			subtitle: "Defeat the raider chief."
 			description: ["He bellows. You bellow louder.", "Defeat the raider chief."]
 			dependencies: ["36CA3A60D59C34A6"]
 			id: "C714FC277A698B4F"
@@ -295,6 +307,7 @@
 			title: "Pirate Season"
 			x: 4.5d
 			y: 2.25d
+			subtitle: "Defeat pirates."
 			description: ["The sea sends trouble to those who build near it.", "Defeat pirates."]
 			dependencies: ["36CA3A60D59C34A6"]
 			id: "99286664792F8590"
@@ -318,6 +331,7 @@
 			title: "Sworn Swords"
 			x: 7.5d
 			y: -4.5d
+			subtitle: "Recruit a soldier."
 			description: ["Recruits don't ask why; they ask where.", "Recruit a soldier."]
 			dependencies: ["2D5A95E452D7E1CE"]
 			id: "24F38AD2CB61A4F4"
@@ -340,6 +354,7 @@
 			title: "Bowmen of the Banner"
 			x: 7.5d
 			y: -3.0d
+			subtitle: "Recruit a bowman."
 			description: ["Rows of arrows are a language.", "Recruit a bowman."]
 			dependencies: ["2D5A95E452D7E1CE"]
 			id: "97E983C0822446D1"
@@ -362,6 +377,7 @@
 			title: "Shield Wall"
 			x: 7.5d
 			y: -1.5d
+			subtitle: "Recruit a shieldman."
 			description: ["A wall of oak and iron.", "Recruit a shieldman."]
 			dependencies: ["2D5A95E452D7E1CE"]
 			id: "1C66355AD011BEEE"
@@ -384,6 +400,7 @@
 			title: "Cavalry Charge"
 			x: 7.5d
 			y: 0.0d
+			subtitle: "Recruit a horseman."
 			description: ["Pennons, hoofbeats, thunder.", "Recruit a horseman."]
 			dependencies: ["2D5A95E452D7E1CE"]
 			id: "F70F145E2B3CBCFA"
@@ -406,6 +423,7 @@
 			title: "The Lance Line"
 			x: 7.5d
 			y: 1.5d
+			subtitle: "Recruit a nomad."
 			description: ["Spears set, courage high.", "Recruit a nomad."]
 			dependencies: ["2D5A95E452D7E1CE"]
 			id: "4AE343BF2189C194"
@@ -428,6 +446,7 @@
 			title: "A Hundred Swords"
 			x: 9.0d
 			y: -1.5d
+			subtitle: "Reach a hundred citizens or recruits."
 			description: [
 				"A hundred people believe in your banner."
 				"Reach a hundred citizens or recruits."
@@ -463,6 +482,7 @@
 			title: "A Fort"
 			x: 3.0d
 			y: 3.75d
+			subtitle: "Place twenty hut buildings."
 			description: [
 				"Walls, a gate, and a flag that actually means something."
 				"Place twenty hut buildings."
@@ -487,6 +507,7 @@
 			title: "Siege Warlord"
 			x: 7.5d
 			y: 3.0d
+			subtitle: "Repel the Siege Warlord."
 			description: [
 				"He comes for every kingdom that grows too proud."
 				"Repel the Siege Warlord."
@@ -518,6 +539,7 @@
 			title: "Siege Ascended"
 			x: 9.0d
 			y: 0.0d
+			subtitle: "Repel the ascended Siege Warlord."
 			description: ["He is back, and he brought friends.", "Repel the ascended Siege Warlord."]
 			dependencies: ["E9AD73DB5DF9D7AF"]
 			id: "C277CFE8473487A7"
@@ -546,6 +568,7 @@
 			title: "The Tavern"
 			x: 4.5d
 			y: 3.75d
+			subtitle: "Place a tavern."
 			description: ["Songs make a town.", "Place a tavern."]
 			dependencies: ["C4753F103E8D6279"]
 			id: "4C7AB60C0110F1A2"
@@ -570,6 +593,7 @@
 			title: "The Hospital"
 			x: 6.0d
 			y: -3.0d
+			subtitle: "Place a hospital."
 			description: ["Cleric's blessings, nurse's patience.", "Place a hospital."]
 			dependencies: ["C4753F103E8D6279"]
 			id: "C99094D880C68986"
@@ -594,6 +618,7 @@
 			title: "The Library"
 			x: 6.0d
 			y: -1.5d
+			subtitle: "Place a library."
 			description: ["A town that reads is a town that grows.", "Place a library."]
 			dependencies: ["C4753F103E8D6279"]
 			id: "A52E6850BA347814"
@@ -618,6 +643,7 @@
 			title: "The School"
 			x: 6.0d
 			y: 0.0d
+			subtitle: "Place a school."
 			description: ["Teach the children the old songs.", "Place a school."]
 			dependencies: ["C4753F103E8D6279"]
 			id: "64ACD918B7FDF242"
@@ -642,6 +668,7 @@
 			title: "A Miner's Hut"
 			x: 6.0d
 			y: 1.5d
+			subtitle: "Place a Miner's Hut."
 			description: ["Deep seams, deep pride.", "Place a Miner's Hut."]
 			dependencies: ["C4753F103E8D6279"]
 			id: "46B8EDC802BDCE64"
@@ -666,6 +693,7 @@
 			title: "The Blacksmith"
 			x: 6.0d
 			y: 3.0d
+			subtitle: "Place a blacksmith."
 			description: ["Anvils for the town.", "Place a blacksmith."]
 			dependencies: ["C4753F103E8D6279"]
 			id: "83CEB1297BEB082F"
@@ -690,18 +718,19 @@
 			title: "Home at Last"
 			x: 7.5d
 			y: 4.5d
+			subtitle: "Live in your kingdom for a while (play three hours)."
 			description: [
 				"You sit on the town hall steps. Somewhere, a kettle is singing."
-				"Spend a night in your kingdom."
+				"Live in your kingdom for a while (play three hours)."
 			]
 			dependencies: ["4C7AB60C0110F1A2", "C99094D880C68986"]
 			id: "94F3731125548BBA"
 			tasks: [
 				{
 					id: "A76992CCFE732A3F"
-					type: "advancement"
-					advancement: "minecraft:adventure/sleep_in_bed"
-					criterion: ""
+					type: "stat"
+					stat: "minecraft:play_time"
+					value: 216000
 				}
 			]
 			rewards: [
@@ -721,6 +750,7 @@
 			title: "A Crown for the Realm"
 			x: 9.0d
 			y: 1.5d
+			subtitle: "Place the Crown in your throne room."
 			description: [
 				"The Crown can sit on your head, or on your kingdom's."
 				"Place the Crown in your throne room."

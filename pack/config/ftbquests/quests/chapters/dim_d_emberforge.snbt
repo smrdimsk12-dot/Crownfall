@@ -1,18 +1,22 @@
 {
 	id: "CA2E1900EC6AFF9B"
 	group: "420247115BC5180C"
-	order_index: 13
+	order_index: 15
 	filename: "dim_d_emberforge"
 	title: "Emberforge Highlands"
 	icon: "crownfall:emberforged_ingot"
 	default_quest_shape: ""
 	default_hide_dependency_lines: false
+	subtitle: [
+		"Realms beyond the overworld. Each opens when you beat the previous tier's boss."
+	]
 	quests: [
 		{
 			title: "The Dwarven Mountain"
 			icon: "minecraft:lava_bucket"
 			x: 0.0d
 			y: 0.0d
+			subtitle: "Enter the Emberforge Highlands."
 			description: [
 				"A realm of black stone and orange rivers. Anvils ring in the dark."
 				"Enter the Emberforge Highlands."
@@ -43,6 +47,7 @@
 			icon: "minecraft:rail"
 			x: 1.5d
 			y: -0.75d
+			subtitle: "Find a rail-cart dungeon."
 			description: [
 				"The dwarves ran their mines on rails. Some carts still run."
 				"Find a rail-cart dungeon."
@@ -69,6 +74,7 @@
 			icon: "minecraft:polished_basalt"
 			x: 3.0d
 			y: -1.5d
+			subtitle: "Find a basalt city."
 			description: [
 				"Streets with no one on them. The windows are lit anyway."
 				"Find a basalt city."
@@ -95,6 +101,7 @@
 			icon: "crownfall:ember_salamander_spawn_egg"
 			x: 3.0d
 			y: 0.0d
+			subtitle: "Slay salamanders."
 			description: [
 				"They bask where it's hottest. They bite where you are."
 				"Slay salamanders."
@@ -122,6 +129,7 @@
 			icon: "crownfall:raw_ember_ore"
 			x: 1.5d
 			y: 0.75d
+			subtitle: "Mine some."
 			description: ["Raw ember ore glows like a coal remembering being a star.", "Mine some."]
 			dependencies: ["B0F0BFE54564AB3F"]
 			id: "D85913E1C042BD68"
@@ -146,6 +154,7 @@
 			icon: "crownfall:emberforged_ingot"
 			x: 3.0d
 			y: 1.5d
+			subtitle: "Craft an emberforged ingot."
 			description: [
 				"The dwarves' steel, still warm. Smelt your own."
 				"Craft an emberforged ingot."
@@ -173,6 +182,7 @@
 			icon: "crownfall:keepsake_unfinished_ring"
 			x: 4.5d
 			y: 0.0d
+			subtitle: "Find the Keepsake."
 			description: [
 				"It was meant for a child. The dwarf who made it never got to finish."
 				"Find the Keepsake."

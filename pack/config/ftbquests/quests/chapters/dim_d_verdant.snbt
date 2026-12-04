@@ -1,18 +1,22 @@
 {
 	id: "8B5BC0A188275D72"
 	group: "420247115BC5180C"
-	order_index: 11
+	order_index: 13
 	filename: "dim_d_verdant"
 	title: "The Verdant Reach"
 	icon: "crownfall:heartwood_seed"
 	default_quest_shape: ""
 	default_hide_dependency_lines: false
+	subtitle: [
+		"Realms beyond the overworld. Each opens when you beat the previous tier's boss."
+	]
 	quests: [
 		{
 			title: "The Elven Kingdom"
 			icon: "minecraft:vine"
 			x: 0.0d
 			y: 0.0d
+			subtitle: "Enter the Verdant Reach."
 			description: [
 				"Roots the size of cathedrals, bridges of living wood."
 				"Enter the Verdant Reach."
@@ -44,6 +48,7 @@
 			icon: "minecraft:oak_log"
 			x: 1.5d
 			y: 0.0d
+			subtitle: "Find the canopy ruins."
 			description: [
 				"A city in the leaves. It has been a long time since anyone lit its lamps."
 				"Find the canopy ruins."
@@ -71,6 +76,7 @@
 			icon: "minecraft:mangrove_roots"
 			x: 3.0d
 			y: -1.5d
+			subtitle: "Find a root tunnel."
 			description: [
 				"The roots have eaten the old road. You walk in their gut."
 				"Find a root tunnel."
@@ -98,6 +104,7 @@
 			icon: "crownfall:thornling_spawn_egg"
 			x: 3.0d
 			y: 0.0d
+			subtitle: "Slay thornlings."
 			description: ["They grow where she cries.", "Slay thornlings."]
 			dependencies: ["E225C9F9B5738ED5"]
 			id: "DC8504D030723123"
@@ -122,6 +129,7 @@
 			icon: "crownfall:grey_stag_spawn_egg"
 			x: 4.5d
 			y: 0.0d
+			subtitle: "Find and defeat the Grey Stag."
 			description: [
 				"A forest spirit that appears only to those who walk quietly."
 				"Find and defeat the Grey Stag."
@@ -155,6 +163,7 @@
 			icon: "crownfall:glowmoth_spawn_egg"
 			x: 3.0d
 			y: 1.5d
+			subtitle: "Find glowmoths."
 			description: ["Little lights that follow you home.", "Find glowmoths."]
 			dependencies: ["E225C9F9B5738ED5"]
 			id: "2BC47A8B8151C704"
@@ -180,6 +189,7 @@
 			icon: "crownfall:heartwood_seed"
 			x: 6.0d
 			y: 0.0d
+			subtitle: "Gather a heartwood seed."
 			description: [
 				"It's the same wood the Thornmother grew from, grown gentle."
 				"Gather a heartwood seed."

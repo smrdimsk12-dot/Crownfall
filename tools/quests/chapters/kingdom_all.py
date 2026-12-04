@@ -35,7 +35,7 @@ K = [
  ("school", "The School", ["Teach the children the old songs.", "Place a school."], item("minecolonies:blockhutschool"), [coins("silver", 3)]),
  ("mine", "A Miner's Hut", ["Deep seams, deep pride.", "Place a Miner's Hut."], item("minecolonies:blockhutminer"), [coins("silver", 3)]),
  ("smithy", "The Blacksmith", ["Anvils for the town.", "Place a blacksmith."], item("minecolonies:blockhutblacksmith"), [coins("silver", 3)]),
- ("home", "Home at Last", ["You sit on the town hall steps. Somewhere, a kettle is singing.", "Spend a night in your kingdom."], adv("minecraft:adventure/sleep_in_bed"), [crate("crate_t4"), xpr(200)]),
+ ("home", "Home at Last", ["You sit on the town hall steps. Somewhere, a kettle is singing.", "Live in your kingdom for a while (play three hours)."], stat("minecraft:play_time", 216000), [crate("crate_t4"), xpr(200)]),
  ("crown", "A Crown for the Realm", ["The Crown can sit on your head, or on your kingdom's.", "Place the Crown in your throne room."], check(), [crate("crate_t8")]),
 ]
 kingdom = seq("kingdom", "Your Kingdom", "minecraft:white_banner", K, "k_")

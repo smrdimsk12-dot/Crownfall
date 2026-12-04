@@ -1,18 +1,22 @@
 {
 	id: "12B06A18F6CFA7FB"
 	group: "420247115BC5180C"
-	order_index: 10
+	order_index: 12
 	filename: "dim_d_twilight"
 	title: "The Twilight Forest"
 	icon: "twilightforest:twilight_portal_miniature_structure"
 	default_quest_shape: ""
 	default_hide_dependency_lines: false
+	subtitle: [
+		"Realms beyond the overworld. Each opens when you beat the previous tier's boss."
+	]
 	quests: [
 		{
 			title: "Enter the Twilight"
 			icon: "minecraft:diamond"
 			x: 0.0d
 			y: 0.0d
+			subtitle: "Step through, carefully."
 			description: [
 				"A portal of vines and diamonds, a lightning bolt to light it."
 				"Step through, carefully."
@@ -44,6 +48,7 @@
 			icon: "minecraft:moss_block"
 			x: 1.5d
 			y: 0.0d
+			subtitle: "Find a hollow hill."
 			description: ["Little mounds that hum.", "Find a hollow hill."]
 			dependencies: ["A5B6369C1A679140"]
 			id: "B6422FEC90FD7CE3"
@@ -68,6 +73,7 @@
 			icon: "twilightforest:naga_scale"
 			x: 3.0d
 			y: 0.0d
+			subtitle: "Defeat the Naga."
 			description: ["A serpent as long as a feast table.", "Defeat the Naga."]
 			dependencies: ["B6422FEC90FD7CE3"]
 			id: "83806FA5C12C84F5"
@@ -97,6 +103,7 @@
 			icon: "twilightforest:lich_spawn_egg"
 			x: 4.5d
 			y: 0.0d
+			subtitle: "Defeat the Lich."
 			description: ["He still wants his tower back.", "Defeat the Lich."]
 			dependencies: ["83806FA5C12C84F5"]
 			id: "7A0BB10D54BF58B0"
@@ -126,6 +133,7 @@
 			icon: "twilightforest:minoshroom_spawn_egg"
 			x: 6.0d
 			y: -0.75d
+			subtitle: "Defeat the Minoshroom."
 			description: ["A mushroom, a bull, and a very bad mood.", "Defeat the Minoshroom."]
 			dependencies: ["7A0BB10D54BF58B0"]
 			id: "880BE1341865B617"
@@ -155,6 +163,7 @@
 			icon: "twilightforest:hydra_spawn_egg"
 			x: 7.5d
 			y: -0.75d
+			subtitle: "Defeat the Hydra."
 			description: ["Cut one head and three look back at you.", "Defeat the Hydra."]
 			dependencies: ["880BE1341865B617"]
 			id: "D8B21E3F8C717E84"
@@ -184,6 +193,7 @@
 			icon: "twilightforest:knight_phantom_spawn_egg"
 			x: 6.0d
 			y: 0.75d
+			subtitle: "Defeat the Knight Phantoms."
 			description: [
 				"Eleven ghosts in tin armor and a rude sense of humour."
 				"Defeat the Knight Phantoms."
@@ -216,6 +226,7 @@
 			icon: "twilightforest:ur_ghast_spawn_egg"
 			x: 7.5d
 			y: 0.75d
+			subtitle: "Defeat the Ur-Ghast."
 			description: ["A tower of tears. Don't lose heart.", "Defeat the Ur-Ghast."]
 			dependencies: ["557833866D779C88"]
 			optional: true

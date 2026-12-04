@@ -51,7 +51,7 @@ alch = S("alchemy", "Alchemy and Brewing", "minecraft:brewing_stand", [
  ("cleanse", "Cleanse the Mire", ["The Witch-Queen's mire is a test of cleansing.", "Defeat a Mire Hag."], kill("crownfall:mire_hag", 3), 2),
 ])
 build = S("building", "Building and Construction", "minecraft:bricks", [
- ("shack", "A Place to Sleep", ["Four walls and a door.", "Sleep in a bed."], adv("minecraft:adventure/sleep_in_bed"), 0),
+ ("shack", "A Place to Sleep", ["Four walls and a door.", "Put a door in your doorway. Any race can hold a hearth."], item("minecraft:oak_door"), 0),
  ("beacon", "Beaconator", ["A pillar of light.", "Create a beacon."], adv("minecraft:nether/create_beacon"), 4),
  ("macaws", "Macaw's Craft", ["Fancy doors and fencing.", "Craft a Macaw's door."], item("mcwdoors:oak_cottage_door"), 1),
  ("waystone", "Waystone Roads", ["Light the way.", "Craft a waystone."], item("waystones:waystone"), 1),

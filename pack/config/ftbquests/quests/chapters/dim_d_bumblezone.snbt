@@ -1,18 +1,22 @@
 {
 	id: "97F17272D9AFAECA"
 	group: "420247115BC5180C"
-	order_index: 23
+	order_index: 25
 	filename: "dim_d_bumblezone"
 	title: "The Bumblezone"
 	icon: "minecraft:honeycomb_block"
 	default_quest_shape: ""
 	default_hide_dependency_lines: false
+	subtitle: [
+		"Realms beyond the overworld. Each opens when you beat the previous tier's boss."
+	]
 	quests: [
 		{
 			title: "A Hive Beyond"
 			icon: "minecraft:honey_bottle"
 			x: 0.0d
 			y: 0.0d
+			subtitle: "Enter the Bumblezone."
 			description: ["Humming, sticky, safe-ish.", "Enter the Bumblezone."]
 			id: "466AA70FD4FF4B6D"
 			tasks: [
@@ -41,6 +45,7 @@
 			icon: "minecraft:honeycomb"
 			x: 1.5d
 			y: -0.75d
+			subtitle: "Slay hostile bees (if any)."
 			description: ["The bees will tolerate you. Barely.", "Slay hostile bees (if any)."]
 			dependencies: ["466AA70FD4FF4B6D"]
 			id: "C94572BA0C349074"
@@ -65,6 +70,7 @@
 			icon: "the_bumblezone:royal_jelly_bottle"
 			x: 3.0d
 			y: 0.0d
+			subtitle: "Find the hive's royal jelly."
 			description: ["The queen shares only with the worthy.", "Find the hive's royal jelly."]
 			dependencies: ["C94572BA0C349074"]
 			id: "F4FB662C0982C125"
@@ -89,6 +95,7 @@
 			icon: "minecraft:cobweb"
 			x: 1.5d
 			y: 0.75d
+			subtitle: "Find a cave of spiders."
 			description: ["Webs and honey. Messy.", "Find a cave of spiders."]
 			dependencies: ["466AA70FD4FF4B6D"]
 			id: "FF95547AD756DBBE"

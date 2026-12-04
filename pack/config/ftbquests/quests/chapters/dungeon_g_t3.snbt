@@ -1,18 +1,20 @@
 {
 	id: "EB50D56CA114D6FB"
 	group: "DDE5DA8DB94DE964"
-	order_index: 31
+	order_index: 33
 	filename: "dungeon_g_t3"
 	title: "Delving III: Mega-Dungeons"
 	icon: "minecraft:chiseled_stone_bricks"
 	default_quest_shape: ""
 	default_hide_dependency_lines: false
+	subtitle: ["Ruins, keeps and lairs worth the trip."]
 	quests: [
 		{
 			title: "Woodland Mansions"
 			icon: "minecraft:chiseled_stone_bricks"
 			x: 0.0d
 			y: 0.0d
+			subtitle: "Find it, clear it, loot it."
 			description: ["Illagers at tea.", "Find it, clear it, loot it."]
 			id: "59C4686735B7DED2"
 			tasks: [
@@ -46,6 +48,7 @@
 			icon: "minecraft:chiseled_stone_bricks"
 			x: 1.5d
 			y: -3.0d
+			subtitle: "Find it, clear it, loot it."
 			description: ["Elders, sponges, and wet feet.", "Find it, clear it, loot it."]
 			dependencies: ["59C4686735B7DED2"]
 			id: "1C1880609BD59BFF"
@@ -80,6 +83,7 @@
 			icon: "minecraft:chiseled_stone_bricks"
 			x: 1.5d
 			y: -1.5d
+			subtitle: "Find it, clear it, loot it."
 			description: ["Mounds in the Twilight.", "Find it, clear it, loot it."]
 			dependencies: ["59C4686735B7DED2"]
 			id: "21F244CD048E4704"
@@ -108,6 +112,7 @@
 			icon: "minecraft:chiseled_stone_bricks"
 			x: 1.5d
 			y: 0.0d
+			subtitle: "Find it, clear it, loot it."
 			description: ["A serpent's yard.", "Find it, clear it, loot it."]
 			dependencies: ["59C4686735B7DED2"]
 			id: "AC133BBFDCE30E11"
@@ -136,6 +141,7 @@
 			icon: "minecraft:chiseled_stone_bricks"
 			x: 1.5d
 			y: 1.5d
+			subtitle: "Find it, clear it, loot it."
 			description: ["A tower of four crowns.", "Find it, clear it, loot it."]
 			dependencies: ["59C4686735B7DED2"]
 			id: "2C3EE5C9BA3428EA"
@@ -164,6 +170,7 @@
 			icon: "minecraft:chiseled_stone_bricks"
 			x: 1.5d
 			y: 3.0d
+			subtitle: "Find it, clear it, loot it."
 			description: ["Elven halls in the leaves.", "Find it, clear it, loot it."]
 			dependencies: ["59C4686735B7DED2"]
 			id: "FFDB195A9B02FF24"
@@ -192,6 +199,7 @@
 			icon: "minecraft:chiseled_stone_bricks"
 			x: 3.0d
 			y: -2.25d
+			subtitle: "Find it, clear it, loot it."
 			description: ["Eaten by the forest.", "Find it, clear it, loot it."]
 			dependencies: ["59C4686735B7DED2"]
 			id: "A24CBF5237C53BDA"
@@ -220,6 +228,7 @@
 			icon: "minecraft:chiseled_stone_bricks"
 			x: 3.0d
 			y: -0.75d
+			subtitle: "Find it, clear it, loot it."
 			description: ["A fort the size of a village.", "Find it, clear it, loot it."]
 			dependencies: ["59C4686735B7DED2"]
 			id: "74F99D44B2743CE8"
@@ -254,6 +263,7 @@
 			icon: "minecraft:chiseled_stone_bricks"
 			x: 3.0d
 			y: 0.75d
+			subtitle: "Find it, clear it, loot it."
 			description: ["Cold and old.", "Find it, clear it, loot it."]
 			dependencies: ["59C4686735B7DED2"]
 			id: "23B77DF9E58B9F42"
@@ -282,6 +292,7 @@
 			icon: "minecraft:chiseled_stone_bricks"
 			x: 3.0d
 			y: 2.25d
+			subtitle: "Find it, clear it, loot it."
 			description: ["A tower in the clouds.", "Find it, clear it, loot it."]
 			dependencies: ["59C4686735B7DED2"]
 			id: "82A5051F63AADDFF"

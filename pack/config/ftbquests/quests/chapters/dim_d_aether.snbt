@@ -1,18 +1,22 @@
 {
 	id: "36AA458EC5934B76"
 	group: "420247115BC5180C"
-	order_index: 14
+	order_index: 16
 	filename: "dim_d_aether"
 	title: "Aether and Deep Aether"
 	icon: "aether:golden_amber"
 	default_quest_shape: ""
 	default_hide_dependency_lines: false
+	subtitle: [
+		"Realms beyond the overworld. Each opens when you beat the previous tier's boss."
+	]
 	quests: [
 		{
 			title: "Glowstone and Light"
 			icon: "aether:aether_portal_frame"
 			x: 0.0d
 			y: 0.0d
+			subtitle: "Enter the Aether."
 			description: [
 				"A portal of glowstone leads upward. Do not look down."
 				"Enter the Aether."
@@ -44,6 +48,7 @@
 			icon: "aether:carved_stone"
 			x: 1.5d
 			y: 0.0d
+			subtitle: "Find a bronze dungeon."
 			description: ["Brass bolts, mimic chests and bad lighting.", "Find a bronze dungeon."]
 			dependencies: ["30E388EE62B88144"]
 			id: "D5EB00DF9B55395C"
@@ -67,6 +72,7 @@
 			icon: "aether:slider_spawn_egg"
 			x: 3.0d
 			y: -0.75d
+			subtitle: "Defeat the Slider."
 			description: ["Do not stand still.", "Defeat the Slider."]
 			dependencies: ["D5EB00DF9B55395C"]
 			id: "33B7B23982120F1A"
@@ -96,6 +102,7 @@
 			icon: "aether:valkyrie_spawn_egg"
 			x: 4.5d
 			y: 0.0d
+			subtitle: "Find a silver dungeon."
 			description: ["Valkyrie halls, quiet and gold.", "Find a silver dungeon."]
 			dependencies: ["33B7B23982120F1A"]
 			id: "A7C86C1ED5F4AA26"
@@ -119,6 +126,7 @@
 			icon: "aether:valkyrie_queen_spawn_egg"
 			x: 6.0d
 			y: 0.0d
+			subtitle: "Defeat her."
 			description: ["She is the best swordswoman in the sky. She's also lonely.", "Defeat her."]
 			dependencies: ["A7C86C1ED5F4AA26"]
 			id: "895AF4788FC31E4C"
@@ -148,6 +156,7 @@
 			icon: "aether:sun_spirit_spawn_egg"
 			x: 7.5d
 			y: 0.0d
+			subtitle: "Defeat the Sun Spirit."
 			description: ["Tonight, you stop the sun from falling.", "Defeat the Sun Spirit."]
 			dependencies: ["895AF4788FC31E4C"]
 			id: "7FCA22BF4EF2D962"
@@ -177,6 +186,7 @@
 			icon: "deep_aether:aerglow_blossom"
 			x: 3.0d
 			y: 0.75d
+			subtitle: "Visit the Deep Aether's wild biomes."
 			description: [
 				"Past the golden skies lies a wilder green."
 				"Visit the Deep Aether's wild biomes."
@@ -203,6 +213,7 @@
 			icon: "aether:sun_altar"
 			x: 9.0d
 			y: 0.0d
+			subtitle: "Find the gold dungeon."
 			description: ["The crown of the Aether is a shrine to light.", "Find the gold dungeon."]
 			dependencies: ["7FCA22BF4EF2D962"]
 			optional: true

@@ -1,18 +1,22 @@
 {
 	id: "8CE0A859E5DDA22F"
 	group: "E2258AA71B17E0A3"
-	order_index: 4
+	order_index: 6
 	filename: "main_t4"
 	title: "Chapter IV: Champion"
 	icon: "crownfall:shard_of_fire"
 	default_quest_shape: ""
 	default_hide_dependency_lines: false
+	subtitle: [
+		"Tier 4, Champion (level 38-50). Goal: the Drowned King in the Sunken Kingdom."
+	]
 	quests: [
 		{
 			title: "Down Through the Fire"
 			icon: "minecraft:netherrack"
 			x: 0.0d
 			y: 0.0d
+			subtitle: "Step through."
 			description: ["The Nether is the kind of place that hates your boots.", "Step through."]
 			dependencies: ["1F56D54E8D915A62"]
 			id: "78B24E2A4E5C344E"
@@ -42,6 +46,7 @@
 			icon: "minecraft:nether_bricks"
 			x: 1.5d
 			y: -0.75d
+			subtitle: "Find a fortress."
 			description: [
 				"Blackstone and old oaths. Somebody built this to keep something in."
 				"Find a fortress."
@@ -69,6 +74,7 @@
 			icon: "minecraft:blaze_rod"
 			x: 3.0d
 			y: -1.5d
+			subtitle: "Slay blazes."
 			description: ["You need rods. They need you gone.", "Slay blazes."]
 			dependencies: ["9BE52D31FD9CDA1B"]
 			id: "EFFEF77B6951C873"
@@ -93,6 +99,7 @@
 			icon: "crownfall:ember_salamander_spawn_egg"
 			x: 1.5d
 			y: 0.75d
+			subtitle: "Find the Highlands."
 			description: [
 				"A mountain kingdom of dwarves, lost and still ringing with hammers."
 				"Find the Highlands."
@@ -124,6 +131,7 @@
 			icon: "crownfall:dwarven_automaton_spawn_egg"
 			x: 3.0d
 			y: 0.0d
+			subtitle: "Break them for good."
 			description: [
 				"Their automatons still run their old routes, hammering at nothing."
 				"Break them for good."
@@ -156,6 +164,7 @@
 			icon: "crownfall:deepforge_dwarf_spawn_egg"
 			x: 3.0d
 			y: 1.5d
+			subtitle: "Hold off the mad deepforge dwarves."
 			description: [
 				"Aldric: \"They were proud of their craft. They'd have been proud of you, too.\""
 				"Hold off the mad deepforge dwarves."
@@ -188,6 +197,7 @@
 			icon: "cataclysm:ignis_spawn_egg"
 			x: 4.5d
 			y: -1.5d
+			subtitle: "Either he or the Forgefather will open the way."
 			description: [
 				"A stand-in for the road: Cataclysm's fire-knight also guards the next door."
 				"Either he or the Forgefather will open the way."
@@ -221,6 +231,7 @@
 			icon: "minecraft:nether_star"
 			x: 4.5d
 			y: 0.0d
+			subtitle: "Defeat it."
 			description: ["The Wither is a lesson. Many learn it only once.", "Defeat it."]
 			dependencies: ["EFFEF77B6951C873"]
 			optional: true
@@ -248,15 +259,74 @@
 			]
 		}
 		{
-			title: "Forgefather"
-			icon: "crownfall:forgefather_spawn_egg"
+			title: "Prepare for the Forgefather"
+			icon: "crownfall:emberforged_chestplate"
 			x: 4.5d
 			y: 1.5d
+			subtitle: "Gear check before the Forgefather"
+			description: [
+				"&6Recommended level: &f40-46"
+				"&6Armor: &fFull Emberforged Steel (netherite scrap allowed)."
+				"&6Weapon: &fEmberforged longsword, mace or warhammer, plus a shield."
+				"&6Bring: &fFire resistance potions, healing potions, golden apples, plenty of food."
+				"&6Trinkets: &fClan Ring, Forgeheart Signet (fire resist), Smith's Apron Belt."
+				"&aTip: Watch the floor: his hammer slams send lava along channels. Step onto safe stone, never stand in a channel."
+				"&aTip: Keep moving between slams. He is slow to wind up; hit him in the recovery."
+				"&aTip: At half health he overheats: vents open and he gets faster. Use fire resistance and keep calm."
+			]
+			dependencies: ["DD0AA3B150A12C25", "476B73A1D2BF8641"]
+			id: "A49DEF39D367DCB5"
+			tasks: [
+				{
+					id: "5CE5CCF181A1ABF9"
+					type: "item"
+					item: {id: "crownfall:emberforged_helmet", Count: 1}
+					count: 1L
+				}
+				{
+					id: "B8677B2D12EA7D51"
+					type: "item"
+					item: {id: "crownfall:emberforged_chestplate", Count: 1}
+					count: 1L
+				}
+				{
+					id: "D2734577B9F0FA0B"
+					type: "item"
+					item: {id: "crownfall:emberforged_leggings", Count: 1}
+					count: 1L
+				}
+				{
+					id: "B1AAA8304F695B67"
+					type: "item"
+					item: {id: "crownfall:emberforged_boots", Count: 1}
+					count: 1L
+				}
+				{
+					id: "ABB0FE284244BFCF"
+					type: "item"
+					item: {id: "crownfall:emberforged_shield", Count: 1}
+					count: 1L
+				}
+			]
+			rewards: [
+				{
+					id: "1B9D380AAD48E987"
+					type: "random"
+					table_id: 3229382233231291281L
+				}
+			]
+		}
+		{
+			title: "Forgefather"
+			icon: "crownfall:forgefather_spawn_egg"
+			x: 6.0d
+			y: 0.0d
+			subtitle: "Put Brannoc Deepforge to rest."
 			description: [
 				"\"I made it too well. That was always my problem.\""
 				"Put Brannoc Deepforge to rest."
 			]
-			dependencies: ["DD0AA3B150A12C25", "476B73A1D2BF8641"]
+			dependencies: ["A49DEF39D367DCB5"]
 			size: 1.5d
 			id: "CBAEDF879E7581A2"
 			tasks: [
@@ -283,8 +353,9 @@
 		{
 			title: "The Shard of Fire"
 			icon: "crownfall:shard_of_fire"
-			x: 6.0d
+			x: 7.5d
 			y: 0.0d
+			subtitle: "The sky realms open."
 			description: [
 				"A tiny unfinished ring, sized for a child, comes with it. You keep it close."
 				"The sky realms open."

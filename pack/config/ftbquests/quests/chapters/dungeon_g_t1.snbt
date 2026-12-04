@@ -1,18 +1,20 @@
 {
 	id: "20E04B29D21F5B82"
 	group: "DDE5DA8DB94DE964"
-	order_index: 29
+	order_index: 31
 	filename: "dungeon_g_t1"
 	title: "Delving I: Ruins and Camps"
 	icon: "minecraft:iron_pickaxe"
 	default_quest_shape: ""
 	default_hide_dependency_lines: false
+	subtitle: ["Ruins, keeps and lairs worth the trip."]
 	quests: [
 		{
 			title: "Bandit Forts"
 			icon: "minecraft:iron_pickaxe"
 			x: 0.0d
 			y: 0.0d
+			subtitle: "Find it, clear it, loot it."
 			description: ["Smoke, stakes, a banner nobody wants.", "Find it, clear it, loot it."]
 			id: "A54B37F55EABF789"
 			tasks: [
@@ -46,6 +48,7 @@
 			icon: "minecraft:iron_pickaxe"
 			x: 1.5d
 			y: -3.0d
+			subtitle: "Find it, clear it, loot it."
 			description: ["Little tunnels, little knives.", "Find it, clear it, loot it."]
 			dependencies: ["A54B37F55EABF789"]
 			id: "8BB422D9058B42D8"
@@ -80,6 +83,7 @@
 			icon: "minecraft:iron_pickaxe"
 			x: 1.5d
 			y: -1.5d
+			subtitle: "Find it, clear it, loot it."
 			description: ["A chain of towers that warns nobody.", "Find it, clear it, loot it."]
 			dependencies: ["A54B37F55EABF789"]
 			id: "C54982AE65637F42"
@@ -114,6 +118,7 @@
 			icon: "minecraft:iron_pickaxe"
 			x: 1.5d
 			y: 0.0d
+			subtitle: "Find it, clear it, loot it."
 			description: ["Rattling in the dark.", "Find it, clear it, loot it."]
 			dependencies: ["A54B37F55EABF789"]
 			id: "9AEC312B57698578"
@@ -148,6 +153,7 @@
 			icon: "minecraft:iron_pickaxe"
 			x: 1.5d
 			y: 1.5d
+			subtitle: "Find it, clear it, loot it."
 			description: ["Slow, soft and persistent.", "Find it, clear it, loot it."]
 			dependencies: ["A54B37F55EABF789"]
 			id: "7CC2B49D1DF3FF3F"
@@ -182,6 +188,7 @@
 			icon: "minecraft:iron_pickaxe"
 			x: 1.5d
 			y: 3.0d
+			subtitle: "Find it, clear it, loot it."
 			description: ["Webs in every corner.", "Find it, clear it, loot it."]
 			dependencies: ["A54B37F55EABF789"]
 			id: "D0A0F1D5D9951C9B"
@@ -216,6 +223,7 @@
 			icon: "minecraft:iron_pickaxe"
 			x: 3.0d
 			y: -2.25d
+			subtitle: "Find it, clear it, loot it."
 			description: ["A shaft, a torch, a bad idea.", "Find it, clear it, loot it."]
 			dependencies: ["A54B37F55EABF789"]
 			id: "A5927DEE4CF9301C"
@@ -244,6 +252,7 @@
 			icon: "minecraft:iron_pickaxe"
 			x: 3.0d
 			y: -0.75d
+			subtitle: "Find it, clear it, loot it."
 			description: ["They watch, and they wait.", "Find it, clear it, loot it."]
 			dependencies: ["A54B37F55EABF789"]
 			id: "F22DDE1353E6E0C7"
@@ -278,6 +287,7 @@
 			icon: "minecraft:iron_pickaxe"
 			x: 3.0d
 			y: 0.75d
+			subtitle: "Find it, clear it, loot it."
 			description: ["A ship that gave up on the sea.", "Find it, clear it, loot it."]
 			dependencies: ["A54B37F55EABF789"]
 			id: "3A3F50DAF48B73EB"
@@ -306,6 +316,7 @@
 			icon: "minecraft:iron_pickaxe"
 			x: 3.0d
 			y: 2.25d
+			subtitle: "Find it, clear it, loot it."
 			description: ["X marks nothing on your map, so dig.", "Find it, clear it, loot it."]
 			dependencies: ["A54B37F55EABF789"]
 			id: "25E290A320BD874A"

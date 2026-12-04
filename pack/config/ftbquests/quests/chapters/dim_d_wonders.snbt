@@ -1,18 +1,22 @@
 {
 	id: "3E8C69D29DB23874"
 	group: "420247115BC5180C"
-	order_index: 25
+	order_index: 27
 	filename: "dim_d_wonders"
 	title: "Wonders of the Realm"
 	icon: "minecraft:spyglass"
 	default_quest_shape: ""
 	default_hide_dependency_lines: false
+	subtitle: [
+		"Realms beyond the overworld. Each opens when you beat the previous tier's boss."
+	]
 	quests: [
 		{
 			title: "A Traveler's Eye"
 			icon: "minecraft:compass"
 			x: 0.0d
 			y: -3.75d
+			subtitle: "Travel across a new biome."
 			description: ["The world has a name for every corner.", "Travel across a new biome."]
 			id: "BE9930028D9E8B9B"
 			tasks: [
@@ -36,6 +40,7 @@
 			icon: "minecraft:red_mushroom_block"
 			x: 0.0d
 			y: -2.25d
+			subtitle: "Find mushroom fields."
 			description: [
 				"The weirdest place on the map is also the safest."
 				"Find mushroom fields."
@@ -62,6 +67,7 @@
 			icon: "minecraft:cherry_log"
 			x: 0.0d
 			y: -0.75d
+			subtitle: "Find a cherry grove."
 			description: ["Petals, nothing but petals.", "Find a cherry grove."]
 			id: "28C12DE45908DED5"
 			tasks: [
@@ -84,6 +90,7 @@
 			icon: "minecraft:sculk"
 			x: 0.0d
 			y: 0.75d
+			subtitle: "Visit the deep dark."
 			description: ["Don't make a sound.", "Visit the deep dark."]
 			id: "AE8B7D4AFD5A150E"
 			tasks: [
@@ -107,6 +114,7 @@
 			icon: "minecraft:glow_berries"
 			x: 0.0d
 			y: 2.25d
+			subtitle: "Visit lush caves."
 			description: ["Glow berries and soft moss.", "Visit lush caves."]
 			id: "504B8A62FD38CB41"
 			tasks: [
@@ -129,6 +137,7 @@
 			icon: "minecraft:packed_ice"
 			x: 0.0d
 			y: 3.75d
+			subtitle: "Visit frozen peaks."
 			description: ["Cold enough to hurt.", "Visit frozen peaks."]
 			id: "1F342057BD9583E1"
 			tasks: [

@@ -1,18 +1,20 @@
 {
 	id: "5AEA7DFABFA38EE9"
 	group: "DDE5DA8DB94DE964"
-	order_index: 32
+	order_index: 34
 	filename: "dungeon_g_t4"
 	title: "Delving IV: Fire and Forge"
 	icon: "minecraft:blackstone"
 	default_quest_shape: ""
 	default_hide_dependency_lines: false
+	subtitle: ["Ruins, keeps and lairs worth the trip."]
 	quests: [
 		{
 			title: "Rail-Cart Dungeons"
 			icon: "minecraft:blackstone"
 			x: 0.0d
 			y: 0.0d
+			subtitle: "Find it, clear it, loot it."
 			description: ["Mine carts with grudges.", "Find it, clear it, loot it."]
 			id: "834986AFA6372DDE"
 			tasks: [
@@ -46,6 +48,7 @@
 			icon: "minecraft:blackstone"
 			x: 1.5d
 			y: -4.5d
+			subtitle: "Find it, clear it, loot it."
 			description: ["Empty streets, lit windows.", "Find it, clear it, loot it."]
 			dependencies: ["834986AFA6372DDE"]
 			id: "ACBC9B8826F4917A"
@@ -80,6 +83,7 @@
 			icon: "minecraft:blackstone"
 			x: 1.5d
 			y: -3.0d
+			subtitle: "Find it, clear it, loot it."
 			description: ["Bricks and blazes.", "Find it, clear it, loot it."]
 			dependencies: ["834986AFA6372DDE"]
 			id: "DE88E649E4912F2F"
@@ -114,6 +118,7 @@
 			icon: "minecraft:blackstone"
 			x: 1.5d
 			y: -1.5d
+			subtitle: "Find it, clear it, loot it."
 			description: ["Gold and piglins.", "Find it, clear it, loot it."]
 			dependencies: ["834986AFA6372DDE"]
 			id: "52089768D4110DC6"
@@ -148,6 +153,7 @@
 			icon: "minecraft:blackstone"
 			x: 1.5d
 			y: 0.0d
+			subtitle: "Find it, clear it, loot it."
 			description: ["Someone left in a hurry.", "Find it, clear it, loot it."]
 			dependencies: ["834986AFA6372DDE"]
 			id: "4FDBA1DEB78D54EF"
@@ -176,6 +182,7 @@
 			icon: "minecraft:blackstone"
 			x: 1.5d
 			y: 1.5d
+			subtitle: "Find it, clear it, loot it."
 			description: ["Moog's nether fortress.", "Find it, clear it, loot it."]
 			dependencies: ["834986AFA6372DDE"]
 			id: "340BC9E0014804E7"
@@ -204,6 +211,7 @@
 			icon: "minecraft:blackstone"
 			x: 1.5d
 			y: 3.0d
+			subtitle: "Find it, clear it, loot it."
 			description: ["Netherite Monstrosity's lair.", "Find it, clear it, loot it."]
 			dependencies: ["834986AFA6372DDE"]
 			id: "EFC80C5B9B08DA84"
@@ -232,6 +240,7 @@
 			icon: "minecraft:blackstone"
 			x: 1.5d
 			y: 4.5d
+			subtitle: "Find it, clear it, loot it."
 			description: ["A castle of fire.", "Find it, clear it, loot it."]
 			dependencies: ["834986AFA6372DDE"]
 			id: "B5B5FF38BC7995DE"

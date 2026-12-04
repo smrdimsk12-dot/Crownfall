@@ -1,18 +1,22 @@
 {
 	id: "7968A699BA8758E0"
 	group: "CBD4F5A1379DA4D1"
-	order_index: 37
+	order_index: 39
 	filename: "skill_s_cooking"
 	title: "Cooking and the Hearth"
 	icon: "farmersdelight:cooking_pot"
 	default_quest_shape: ""
 	default_hide_dependency_lines: false
+	subtitle: [
+		"Side skills: cooking, smithing, farming, fishing, brewing and building."
+	]
 	quests: [
 		{
 			title: "The Cooking Pot"
 			icon: "farmersdelight:cooking_pot"
 			x: 0.0d
 			y: 0.0d
+			subtitle: "Place a cooking pot."
 			description: ["A warm meal is half a victory.", "Place a cooking pot."]
 			id: "3B47DAB87F5E6649"
 			tasks: [
@@ -42,6 +46,7 @@
 			icon: "farmersdelight:cooking_pot"
 			x: 1.5d
 			y: 0.0d
+			subtitle: "Make a stew or soup."
 			description: ["Aldric: \"Soup first, heroics second.\"", "Make a stew or soup."]
 			dependencies: ["3B47DAB87F5E6649"]
 			id: "797A154EE05A497C"
@@ -72,6 +77,7 @@
 			icon: "farmersdelight:cooking_pot"
 			x: 3.0d
 			y: 0.0d
+			subtitle: "Eat everything edible."
 			description: ["Variety is the spice of survival.", "Eat everything edible."]
 			dependencies: ["797A154EE05A497C"]
 			id: "EB1C06EF470F6888"
@@ -101,6 +107,7 @@
 			icon: "farmersdelight:cooking_pot"
 			x: 4.5d
 			y: 0.0d
+			subtitle: "Bake a cake."
 			description: ["Loaves, pastries, a little pride.", "Bake a cake."]
 			dependencies: ["EB1C06EF470F6888"]
 			id: "AA38E997559790F5"
@@ -131,6 +138,7 @@
 			icon: "farmersdelight:cooking_pot"
 			x: 6.0d
 			y: 0.0d
+			subtitle: "Cook a feast."
 			description: ["A table set, a story told.", "Cook a feast."]
 			dependencies: ["AA38E997559790F5"]
 			id: "53492A3D620928DB"
@@ -161,6 +169,7 @@
 			icon: "farmersdelight:cooking_pot"
 			x: 7.5d
 			y: 0.0d
+			subtitle: "Brew your first potion of anything."
 			description: ["Ale and mead for the weary.", "Brew your first potion of anything."]
 			dependencies: ["53492A3D620928DB"]
 			id: "83769C323ABE9177"
@@ -190,6 +199,7 @@
 			icon: "farmersdelight:cooking_pot"
 			x: 9.0d
 			y: 0.0d
+			subtitle: "Craft a bowl of rabbit stew."
 			description: ["Every dish a memory.", "Craft a bowl of rabbit stew."]
 			dependencies: ["83769C323ABE9177"]
 			id: "1D7F29CEB3E8AD35"

@@ -1,18 +1,22 @@
 {
 	id: "5E30D9F48E4DD9D6"
 	group: "420247115BC5180C"
-	order_index: 22
+	order_index: 24
 	filename: "dim_d_throne"
 	title: "The Throne Realm"
 	icon: "crownfall:crown_of_dawn"
 	default_quest_shape: ""
 	default_hide_dependency_lines: false
+	subtitle: [
+		"Realms beyond the overworld. Each opens when you beat the previous tier's boss."
+	]
 	quests: [
 		{
 			title: "The Final Door"
 			icon: "crownfall:throne_gate_keystone"
 			x: 0.0d
 			y: 0.0d
+			subtitle: "Enter the Throne Realm."
 			description: ["The Throne Gate, open at last.", "Enter the Throne Realm."]
 			id: "720613BAA27976D2"
 			tasks: [
@@ -41,6 +45,7 @@
 			icon: "crownfall:hollow_soldier_spawn_egg"
 			x: 1.5d
 			y: 0.0d
+			subtitle: "Slay hollow knights."
 			description: ["A legion that doesn't know it's dead.", "Slay hollow knights."]
 			dependencies: ["720613BAA27976D2"]
 			id: "EDB509B0687273E0"
@@ -71,6 +76,7 @@
 			icon: "crownfall:hollow_soldier_spawn_egg"
 			x: 3.0d
 			y: -0.75d
+			subtitle: "Slay hollow squires."
 			description: [
 				"They carried a king's shield and never put it down."
 				"Slay hollow squires."
@@ -99,6 +105,7 @@
 			icon: "minecraft:gold_block"
 			x: 3.0d
 			y: 0.75d
+			subtitle: "Find the hall."
 			description: ["Empty thrones in a row.", "Find the hall."]
 			dependencies: ["EDB509B0687273E0"]
 			id: "1934F1F55D7003C8"
@@ -122,6 +129,7 @@
 			icon: "crownfall:hollow_emperor_spawn_egg"
 			x: 4.5d
 			y: 0.0d
+			subtitle: "Defeat the Hollow Emperor."
 			description: ["He was a father first.", "Defeat the Hollow Emperor."]
 			dependencies: ["1934F1F55D7003C8", "44192AFDB0B202F7"]
 			id: "9C6C0169D6F5C8FC"
@@ -151,6 +159,7 @@
 			icon: "minecraft:nether_star"
 			x: 6.0d
 			y: 0.0d
+			subtitle: "Begin the Ascension."
 			description: ["The Throne Realm rises again. Climb.", "Begin the Ascension."]
 			dependencies: ["9C6C0169D6F5C8FC"]
 			id: "2F9E9515D42E10ED"

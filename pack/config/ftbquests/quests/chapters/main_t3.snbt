@@ -1,18 +1,22 @@
 {
 	id: "FB45D6352BE28DB8"
 	group: "E2258AA71B17E0A3"
-	order_index: 3
+	order_index: 5
 	filename: "main_t3"
 	title: "Chapter III: Templar"
 	icon: "crownfall:shard_of_wood"
 	default_quest_shape: ""
 	default_hide_dependency_lines: false
+	subtitle: [
+		"Tier 3, Templar (level 25-38). Goal: the Forgefather in the Emberforge Highlands."
+	]
 	quests: [
 		{
 			title: "Into the Twilight"
 			icon: "minecraft:oak_leaves"
 			x: 0.0d
 			y: -0.75d
+			subtitle: "Step through into the Twilight Forest."
 			description: [
 				"The sun forgets itself here, and the trees remember too much."
 				"Step through into the Twilight Forest."
@@ -45,6 +49,7 @@
 			icon: "crownfall:thornling_spawn_egg"
 			x: 0.0d
 			y: 0.75d
+			subtitle: "Cross into the Verdant Reach."
 			description: [
 				"The elven kingdom, grown wild. Every leaf is a watcher."
 				"Cross into the Verdant Reach."
@@ -77,6 +82,7 @@
 			icon: "crownfall:thornling_spawn_egg"
 			x: 1.5d
 			y: -1.5d
+			subtitle: "Cull the thornlings at the roots."
 			description: [
 				"Small, angry, and made of the forest's grief."
 				"Cull the thornlings at the roots."
@@ -110,6 +116,7 @@
 			icon: "crownfall:wild_elf_spawn_egg"
 			x: 1.5d
 			y: 0.0d
+			subtitle: "Beat back their patrols."
 			description: ["They were rangers once. Now they shoot first.", "Beat back their patrols."]
 			dependencies: ["80E4FA12B8AA056C"]
 			id: "B441568F375BC096"
@@ -140,6 +147,7 @@
 			icon: "twilightforest:naga_scale"
 			x: 1.5d
 			y: 1.5d
+			subtitle: "Defeat the Naga."
 			description: [
 				"Aldric: \"If it hisses, it's fast. If it's big and it hisses, it's very fast.\""
 				"Defeat the Naga."
@@ -173,6 +181,7 @@
 			icon: "twilightforest:lich_spawn_egg"
 			x: 3.0d
 			y: -0.75d
+			subtitle: "End the Lich."
 			description: ["Four crowns and a dead king. It's the Lich's tower now.", "End the Lich."]
 			dependencies: ["61FEC3E2F2E8C71F"]
 			id: "F43388397A48323D"
@@ -202,6 +211,7 @@
 			icon: "crownfall:treant_spawn_egg"
 			x: 3.0d
 			y: 0.75d
+			subtitle: "Fell the treants."
 			description: ["Old guardians, rooted to their grief.", "Fell the treants."]
 			dependencies: ["4A34111E17C42F67", "B441568F375BC096"]
 			id: "A2DBAA14AC1A0AD0"
@@ -228,20 +238,53 @@
 			]
 		}
 		{
-			title: "Roots and Reckoning"
-			icon: "minecraft:bone_meal"
+			title: "Prepare for the Thornmother"
+			icon: "crownfall:knightsteel_chestplate"
 			x: 4.5d
 			y: 0.0d
+			subtitle: "Gear check before the Thornmother"
 			description: [
-				"The Thornmother used to teach a girl to name every bird."
-				"Go prepared. Aldric says to bring fire. You say that sounds cruel."
+				"&6Recommended level: &f25-30"
+				"&6Armor: &fFull Knightsteel, or Twilight Forest / diamond armor."
+				"&6Weapon: &fKnightsteel longsword or spear, plus a shield. A bow helps against adds."
+				"&6Bring: &fFood, healing potions, a fire-aspect or flame weapon (Aldric swears by it), a bed to respawn."
+				"&6Trinkets: &fTwilight Band, Starbloom Pendant, Ranger's Quiver Belt."
+				"&aTip: Kill the thornlings first, then hit her. Left alone the adds bury you."
+				"&aTip: Roots erupt where you stand. Never stop moving, and leave the ground marker before it pops."
+				"&aTip: At half health she tears loose from the earth and walks. Fight her in the open, not in a corner."
 			]
 			dependencies: ["A2DBAA14AC1A0AD0"]
 			id: "16F254C67EC3039E"
 			tasks: [
 				{
 					id: "146661F09E3A9107"
-					type: "checkmark"
+					type: "item"
+					item: {id: "crownfall:knightsteel_helmet", Count: 1}
+					count: 1L
+				}
+				{
+					id: "C056825499A582E9"
+					type: "item"
+					item: {id: "crownfall:knightsteel_chestplate", Count: 1}
+					count: 1L
+				}
+				{
+					id: "CD16ADABE07C212D"
+					type: "item"
+					item: {id: "crownfall:knightsteel_leggings", Count: 1}
+					count: 1L
+				}
+				{
+					id: "2C9A75D05794CF37"
+					type: "item"
+					item: {id: "crownfall:knightsteel_boots", Count: 1}
+					count: 1L
+				}
+				{
+					id: "9FFF2BB44142C511"
+					type: "item"
+					item: {id: "crownfall:knightsteel_shield", Count: 1}
+					count: 1L
 				}
 			]
 			rewards: [
@@ -257,6 +300,7 @@
 			icon: "crownfall:thornmother_spawn_egg"
 			x: 6.0d
 			y: 0.0d
+			subtitle: "Free Lady Maelis of the Sylvan Court."
 			description: [
 				"\"Tell her... the starlings came back this year.\""
 				"Free Lady Maelis of the Sylvan Court."
@@ -290,6 +334,7 @@
 			icon: "crownfall:shard_of_wood"
 			x: 7.5d
 			y: 0.0d
+			subtitle: "The road to the Nether opens."
 			description: [
 				"The first shard of the shattered Crown is warm and humming. It sounds like a girl laughing, very far away."
 				"The road to the Nether opens."
