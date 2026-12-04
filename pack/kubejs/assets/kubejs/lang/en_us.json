@@ -1,0 +1,19 @@
+{
+  "crownfall.tooltip.locked": "Locked: defeat %s (Tier %s)",
+  "crownfall.tooltip.hint_shift": "Hold Shift for where to find them",
+  "crownfall.tooltip.where": "Find them: %s",
+  "crownfall.boss.gate_1": "the Bandit Lord",
+  "crownfall.boss.gate_2": "the Fallen Paladin",
+  "crownfall.boss.gate_3": "the Thornmother",
+  "crownfall.boss.gate_4": "the Forgefather",
+  "crownfall.boss.gate_5": "the Drowned King",
+  "crownfall.boss.gate_6": "the Hollow King or the Storm Paladin",
+  "crownfall.boss.gate_7": "the Ender Dragon or the Void Sovereign",
+  "crownfall.boss.where.gate_1": "the Bandit Fort in the Overworld",
+  "crownfall.boss.where.gate_2": "the Ruined Cathedral in the Overworld",
+  "crownfall.boss.where.gate_3": "the Verdant Reach (needs the Knight's Seal)",
+  "crownfall.boss.where.gate_4": "the Emberforge Highlands (through the Nether)",
+  "crownfall.boss.where.gate_5": "the Sunken Kingdom, reached through the Aether or Everbright portal",
+  "crownfall.boss.where.gate_6": "the Hollow Necropolis (Hollow King) or the Shattered Sky citadel (Storm Paladin)",
+  "crownfall.boss.where.gate_7": "the End (Ender Dragon, or the Void Sovereign on the outer islands)"
+}
