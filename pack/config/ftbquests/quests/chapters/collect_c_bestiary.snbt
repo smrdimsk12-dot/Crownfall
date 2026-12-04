@@ -1,18 +1,20 @@
 {
 	id: "D02B6D83F49BB60D"
 	group: "83F21731E8370B9A"
-	order_index: 45
+	order_index: 47
 	filename: "collect_c_bestiary"
 	title: "The Bestiary"
 	icon: "minecraft:writable_book"
 	default_quest_shape: ""
 	default_hide_dependency_lines: false
+	subtitle: ["Collect tomes, relics and curiosities."]
 	quests: [
 		{
 			title: "The Bestiary"
 			icon: "minecraft:writable_book"
 			x: 0.0d
 			y: 0.0d
+			subtitle: "Begin recording."
 			description: [
 				"Aldric's old notebook, half burned. \"Know what kills you,\" he wrote. \"Then it can't.\""
 				"Begin recording."
@@ -38,6 +40,7 @@
 			icon: "crownfall:goblin_spawn_egg"
 			x: 1.5d
 			y: -4.5d
+			subtitle: "Defeat a Goblin to record it."
 			description: ["Small, sneaky, sling-happy.", "Defeat a Goblin to record it."]
 			dependencies: ["CB2518DEF32BF4C3"]
 			id: "C5C0D4C2A9BCE00B"
@@ -68,6 +71,7 @@
 			icon: "crownfall:bandit_spawn_egg"
 			x: 1.5d
 			y: -3.0d
+			subtitle: "Defeat a Bandit to record it."
 			description: ["A knight's old trade, gone wrong.", "Defeat a Bandit to record it."]
 			dependencies: ["CB2518DEF32BF4C3"]
 			id: "A61925EA03A3BBD3"
@@ -98,6 +102,7 @@
 			icon: "crownfall:bandit_captain_spawn_egg"
 			x: 1.5d
 			y: -1.5d
+			subtitle: "Defeat a Bandit Captain to record it."
 			description: ["Clever, which is worse.", "Defeat a Bandit Captain to record it."]
 			dependencies: ["CB2518DEF32BF4C3"]
 			id: "E51B1957157FFAD7"
@@ -128,6 +133,7 @@
 			icon: "crownfall:cursed_templar_spawn_egg"
 			x: 1.5d
 			y: 0.0d
+			subtitle: "Defeat a Cursed Templar to record it."
 			description: [
 				"An order that forgot why it fought."
 				"Defeat a Cursed Templar to record it."
@@ -161,6 +167,7 @@
 			icon: "crownfall:bog_troll_spawn_egg"
 			x: 1.5d
 			y: 1.5d
+			subtitle: "Defeat a Bog Troll to record it."
 			description: ["A smell with legs.", "Defeat a Bog Troll to record it."]
 			dependencies: ["CB2518DEF32BF4C3"]
 			id: "91AAF6730246786A"
@@ -191,6 +198,7 @@
 			icon: "crownfall:mire_hag_spawn_egg"
 			x: 1.5d
 			y: 3.0d
+			subtitle: "Defeat a Mire Hag to record it."
 			description: ["She has a recipe for you.", "Defeat a Mire Hag to record it."]
 			dependencies: ["CB2518DEF32BF4C3"]
 			id: "B1A4BA94609E685E"
@@ -221,6 +229,7 @@
 			icon: "crownfall:thornling_spawn_egg"
 			x: 1.5d
 			y: 4.5d
+			subtitle: "Defeat a Thornling to record it."
 			description: ["A grief with thorns.", "Defeat a Thornling to record it."]
 			dependencies: ["CB2518DEF32BF4C3"]
 			id: "5A98AD103C121A2D"
@@ -251,6 +260,7 @@
 			icon: "crownfall:wild_elf_spawn_egg"
 			x: 3.0d
 			y: -4.5d
+			subtitle: "Defeat a Wild Elf to record it."
 			description: ["A ranger gone feral.", "Defeat a Wild Elf to record it."]
 			dependencies: ["CB2518DEF32BF4C3"]
 			id: "D5EE4F524E9B5B66"
@@ -281,6 +291,7 @@
 			icon: "crownfall:treant_spawn_egg"
 			x: 3.0d
 			y: -3.0d
+			subtitle: "Defeat a Treant to record it."
 			description: ["Old, rooted, very sorry.", "Defeat a Treant to record it."]
 			dependencies: ["CB2518DEF32BF4C3"]
 			id: "DF73B6B99237983E"
@@ -311,6 +322,7 @@
 			icon: "crownfall:deepforge_dwarf_spawn_egg"
 			x: 3.0d
 			y: -1.5d
+			subtitle: "Defeat a Deepforge Dwarf to record it."
 			description: ["Proud smiths, gone mad.", "Defeat a Deepforge Dwarf to record it."]
 			dependencies: ["CB2518DEF32BF4C3"]
 			id: "834BA2FF883DA585"
@@ -341,6 +353,7 @@
 			icon: "crownfall:dwarven_automaton_spawn_egg"
 			x: 3.0d
 			y: 0.0d
+			subtitle: "Defeat a Dwarven Automaton to record it."
 			description: ["Running its route forever.", "Defeat a Dwarven Automaton to record it."]
 			dependencies: ["CB2518DEF32BF4C3"]
 			id: "C136ED62B791DB56"
@@ -371,6 +384,7 @@
 			icon: "crownfall:ember_salamander_spawn_egg"
 			x: 3.0d
 			y: 1.5d
+			subtitle: "Defeat a Ember Salamander to record it."
 			description: ["Lava's favourite pet.", "Defeat a Ember Salamander to record it."]
 			dependencies: ["CB2518DEF32BF4C3"]
 			id: "7ABE3005A801EF1F"
@@ -401,6 +415,7 @@
 			icon: "crownfall:coral_knight_spawn_egg"
 			x: 3.0d
 			y: 3.0d
+			subtitle: "Defeat a Coral Knight to record it."
 			description: ["An honour guard, overgrown.", "Defeat a Coral Knight to record it."]
 			dependencies: ["CB2518DEF32BF4C3"]
 			id: "9AE7205FB4007BCD"
@@ -431,6 +446,7 @@
 			icon: "crownfall:tide_wraith_spawn_egg"
 			x: 3.0d
 			y: 4.5d
+			subtitle: "Defeat a Tide Wraith to record it."
 			description: ["Drowned sailors.", "Defeat a Tide Wraith to record it."]
 			dependencies: ["CB2518DEF32BF4C3"]
 			id: "BACD67198EA52E6E"
@@ -461,6 +477,7 @@
 			icon: "crownfall:hollow_cultist_spawn_egg"
 			x: 4.5d
 			y: -4.5d
+			subtitle: "Defeat a Hollow Cultist to record it."
 			description: ["A name nobody remembers.", "Defeat a Hollow Cultist to record it."]
 			dependencies: ["CB2518DEF32BF4C3"]
 			id: "938463520C2733FE"
@@ -491,6 +508,7 @@
 			icon: "crownfall:grave_hound_spawn_egg"
 			x: 4.5d
 			y: -3.0d
+			subtitle: "Defeat a Grave Hound to record it."
 			description: ["Loyal past death.", "Defeat a Grave Hound to record it."]
 			dependencies: ["CB2518DEF32BF4C3"]
 			id: "C51F48560882CB00"
@@ -521,6 +539,7 @@
 			icon: "crownfall:crypt_lantern_spawn_egg"
 			x: 4.5d
 			y: -1.5d
+			subtitle: "Defeat a Crypt Lantern to record it."
 			description: ["A light that leads you down.", "Defeat a Crypt Lantern to record it."]
 			dependencies: ["CB2518DEF32BF4C3"]
 			id: "FA730EF00A7C7998"
@@ -551,6 +570,7 @@
 			icon: "crownfall:hollow_soldier_spawn_egg"
 			x: 4.5d
 			y: 0.0d
+			subtitle: "Defeat a Hollow Soldier to record it."
 			description: ["A suit of armor, nothing inside.", "Defeat a Hollow Soldier to record it."]
 			dependencies: ["CB2518DEF32BF4C3"]
 			id: "A3DA1C043B1D0DD5"
@@ -581,6 +601,7 @@
 			icon: "crownfall:sky_harpy_spawn_egg"
 			x: 4.5d
 			y: 1.5d
+			subtitle: "Defeat a Sky Harpy to record it."
 			description: ["Screech and swoop.", "Defeat a Sky Harpy to record it."]
 			dependencies: ["CB2518DEF32BF4C3"]
 			id: "EA15B498EC5C28B5"
@@ -611,6 +632,7 @@
 			icon: "crownfall:storm_elemental_spawn_egg"
 			x: 4.5d
 			y: 3.0d
+			subtitle: "Defeat a Storm Elemental to record it."
 			description: ["Thunder with a temper.", "Defeat a Storm Elemental to record it."]
 			dependencies: ["CB2518DEF32BF4C3"]
 			id: "5504F74114F104D8"
@@ -641,6 +663,7 @@
 			icon: "crownfall:forest_deer_spawn_egg"
 			x: 4.5d
 			y: 4.5d
+			subtitle: "Spot one. Observe, do not harm."
 			description: ["Quiet, wide-eyed, rare luck.", "Spot one. Observe, do not harm."]
 			dependencies: ["CB2518DEF32BF4C3"]
 			optional: true
@@ -664,6 +687,7 @@
 			icon: "crownfall:glowmoth_spawn_egg"
 			x: 6.0d
 			y: -3.75d
+			subtitle: "Spot one. Observe, do not harm."
 			description: ["A tiny lamp that follows you.", "Spot one. Observe, do not harm."]
 			dependencies: ["CB2518DEF32BF4C3"]
 			optional: true
@@ -687,6 +711,7 @@
 			icon: "crownfall:river_otter_spawn_egg"
 			x: 6.0d
 			y: -2.25d
+			subtitle: "Spot one. Observe, do not harm."
 			description: ["A fish thief and a friend.", "Spot one. Observe, do not harm."]
 			dependencies: ["CB2518DEF32BF4C3"]
 			optional: true
@@ -710,6 +735,7 @@
 			icon: "crownfall:lantern_fish_spawn_egg"
 			x: 6.0d
 			y: -0.75d
+			subtitle: "Spot one. Observe, do not harm."
 			description: ["A lamp in the deep.", "Spot one. Observe, do not harm."]
 			dependencies: ["CB2518DEF32BF4C3"]
 			optional: true
@@ -733,6 +759,7 @@
 			icon: "crownfall:grey_stag_spawn_egg"
 			x: 6.0d
 			y: 0.75d
+			subtitle: "Spot one. Observe, do not harm."
 			description: ["The forest's spirit; just look.", "Spot one. Observe, do not harm."]
 			dependencies: ["CB2518DEF32BF4C3"]
 			optional: true
@@ -756,6 +783,7 @@
 			icon: "crownfall:sky_whale_spawn_egg"
 			x: 6.0d
 			y: 2.25d
+			subtitle: "Spot one. Observe, do not harm."
 			description: ["Gentle, huge and lonely.", "Spot one. Observe, do not harm."]
 			dependencies: ["CB2518DEF32BF4C3"]
 			optional: true
@@ -779,6 +807,7 @@
 			icon: "crownfall:cliff_goat_spawn_egg"
 			x: 6.0d
 			y: 3.75d
+			subtitle: "Spot one. Observe, do not harm."
 			description: ["Impossible climbs, little care.", "Spot one. Observe, do not harm."]
 			dependencies: ["CB2518DEF32BF4C3"]
 			optional: true
@@ -802,6 +831,7 @@
 			icon: "minecraft:book"
 			x: 7.5d
 			y: 0.0d
+			subtitle: "Record all of Crownfall's creatures."
 			description: [
 				"Every page filled, every name known."
 				"Record all of Crownfall's creatures."

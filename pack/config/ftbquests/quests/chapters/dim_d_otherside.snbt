@@ -1,18 +1,22 @@
 {
 	id: "AF7A13EB0F937511"
 	group: "420247115BC5180C"
-	order_index: 17
+	order_index: 19
 	filename: "dim_d_otherside"
 	title: "The Otherside and the Deep Dark"
 	icon: "minecraft:sculk"
 	default_quest_shape: ""
 	default_hide_dependency_lines: false
+	subtitle: [
+		"Realms beyond the overworld. Each opens when you beat the previous tier's boss."
+	]
 	quests: [
 		{
 			title: "Silence"
 			icon: "deeperdarker:echo_log"
 			x: 0.0d
 			y: -0.75d
+			subtitle: "Enter the Otherside."
 			description: ["It does not echo. It listens.", "Enter the Otherside."]
 			id: "199CF6F91E5E1678"
 			tasks: [
@@ -41,6 +45,7 @@
 			icon: "minecraft:reinforced_deepslate"
 			x: 0.0d
 			y: 0.75d
+			subtitle: "Find an Ancient City."
 			description: [
 				"Reinforced deepslate and a thousand watchful stones."
 				"Find an Ancient City."
@@ -66,6 +71,7 @@
 			icon: "minecraft:sculk_sensor"
 			x: 1.5d
 			y: -1.5d
+			subtitle: "Slay sculk creatures."
 			description: ["Everything here feels you.", "Slay sculk creatures."]
 			dependencies: ["199CF6F91E5E1678"]
 			id: "986C063194AC89E0"
@@ -90,6 +96,7 @@
 			icon: "deeperdarker:stalker_spawn_egg"
 			x: 3.0d
 			y: 0.0d
+			subtitle: "Defeat the Stalker."
 			description: ["It knows your name, and says it quietly.", "Defeat the Stalker."]
 			dependencies: ["986C063194AC89E0"]
 			id: "F6A9AE3AEB1A1EEC"
@@ -119,6 +126,7 @@
 			icon: "minecraft:warden_spawn_egg"
 			x: 1.5d
 			y: 0.0d
+			subtitle: "Defeat a Warden."
 			description: ["The first thing the dark made.", "Defeat a Warden."]
 			dependencies: ["523E46CFDF1AB2E3"]
 			id: "AC58A87C87588FF5"
@@ -148,6 +156,7 @@
 			icon: "minecraft:echo_shard"
 			x: 1.5d
 			y: 1.5d
+			subtitle: "Gather echo shards."
 			description: ["The city's memory, in shards.", "Gather echo shards."]
 			dependencies: ["523E46CFDF1AB2E3"]
 			id: "E012F9EA326F1D7E"

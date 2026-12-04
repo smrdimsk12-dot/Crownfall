@@ -1,18 +1,20 @@
 {
 	id: "4D6931E66F1F3AA9"
 	group: "21C699FCF4C25E69"
-	order_index: 28
+	order_index: 30
 	filename: "boss_b_modded"
 	title: "Boss Bounties: Foreign Foes"
 	icon: "minecraft:nether_star"
 	default_quest_shape: ""
 	default_hide_dependency_lines: false
+	subtitle: ["Optional bounties for every boss. Prepare first, then hunt."]
 	quests: [
 		{
 			title: "Ferrous Wroughtnaut"
 			icon: "mowziesmobs:wroughtnaut_spawn_egg"
 			x: 0.0d
 			y: -4.5d
+			subtitle: "Defeat Ferrous Wroughtnaut."
 			description: ["Iron, anger and a very big axe.", "Defeat Ferrous Wroughtnaut."]
 			optional: true
 			id: "1C631E76082152F0"
@@ -42,6 +44,7 @@
 			icon: "mowziesmobs:frostmaw_spawn_egg"
 			x: 0.0d
 			y: -3.0d
+			subtitle: "Defeat Frostmaw."
 			description: ["A mammoth of the frozen north.", "Defeat Frostmaw."]
 			optional: true
 			id: "33EC6B1DD389E32B"
@@ -71,6 +74,7 @@
 			icon: "mowziesmobs:umvuthi_spawn_egg"
 			x: 0.0d
 			y: -1.5d
+			subtitle: "Defeat Barako, the Sun Chief."
 			description: [
 				"He wants a fair fight. You will want a fair fight too."
 				"Defeat Barako, the Sun Chief."
@@ -103,6 +107,7 @@
 			icon: "aquamirae:captain_cornelia_spawn_egg"
 			x: 0.0d
 			y: 0.0d
+			subtitle: "Defeat Captain Cornelia."
 			description: ["A ghost pirate captain with a frozen heart.", "Defeat Captain Cornelia."]
 			optional: true
 			id: "786717AC5AAF83E2"
@@ -132,6 +137,7 @@
 			icon: "cataclysm:ignis_spawn_egg"
 			x: 0.0d
 			y: 1.5d
+			subtitle: "Defeat Ignis."
 			description: ["A knight whose sword is a flame.", "Defeat Ignis."]
 			optional: true
 			id: "528DF7713735CBE5"
@@ -161,6 +167,7 @@
 			icon: "cataclysm:netherite_monstrosity_spawn_egg"
 			x: 0.0d
 			y: 3.0d
+			subtitle: "Defeat Netherite Monstrosity."
 			description: ["Molten and furious.", "Defeat Netherite Monstrosity."]
 			optional: true
 			id: "B5BFE4243A3ECD52"
@@ -190,6 +197,7 @@
 			icon: "cataclysm:the_harbinger_spawn_egg"
 			x: 0.0d
 			y: 4.5d
+			subtitle: "Defeat The Harbinger."
 			description: ["Machine-mind of a forgotten age.", "Defeat The Harbinger."]
 			optional: true
 			id: "B8D31558D50E4835"
@@ -219,6 +227,7 @@
 			icon: "cataclysm:ancient_remnant_spawn_egg"
 			x: 1.5d
 			y: -4.5d
+			subtitle: "Defeat Ancient Remnant."
 			description: [
 				"A sand-wrapped guardian of an old desert vault."
 				"Defeat Ancient Remnant."
@@ -251,6 +260,7 @@
 			icon: "cataclysm:the_leviathan_spawn_egg"
 			x: 1.5d
 			y: -3.0d
+			subtitle: "Defeat The Leviathan."
 			description: ["It rules the deep sea like a bad dream.", "Defeat The Leviathan."]
 			optional: true
 			id: "A0315AFDE01E0BFA"
@@ -280,6 +290,7 @@
 			icon: "cataclysm:maledictus_spawn_egg"
 			x: 1.5d
 			y: -1.5d
+			subtitle: "Defeat Maledictus."
 			description: ["Cursed sands and a cursed grin.", "Defeat Maledictus."]
 			optional: true
 			id: "476ECB39B56C7D04"
@@ -309,6 +320,7 @@
 			icon: "cataclysm:ender_guardian_spawn_egg"
 			x: 1.5d
 			y: 0.0d
+			subtitle: "Defeat Ender Guardian."
 			description: ["A void-warden who never sleeps.", "Defeat Ender Guardian."]
 			optional: true
 			id: "AD0DFE58B8B24A27"
@@ -338,6 +350,7 @@
 			icon: "bosses_of_mass_destruction:soul_star"
 			x: 1.5d
 			y: 1.5d
+			subtitle: "Defeat The Night Lich."
 			description: ["Magic, missiles, moonlight.", "Defeat The Night Lich."]
 			optional: true
 			id: "F77A69D5C4BD9699"
@@ -367,6 +380,7 @@
 			icon: "bosses_of_mass_destruction:obsidilith_rune"
 			x: 1.5d
 			y: 3.0d
+			subtitle: "Defeat Obsidilith."
 			description: ["A pillar of fury in the Nether.", "Defeat Obsidilith."]
 			optional: true
 			id: "7E02A14D5F2D7F79"
@@ -396,6 +410,7 @@
 			icon: "bosses_of_mass_destruction:void_blossom"
 			x: 1.5d
 			y: 4.5d
+			subtitle: "Defeat Void Blossom."
 			description: ["It blooms where the world ends.", "Defeat Void Blossom."]
 			optional: true
 			id: "7C77894B5ECFEFF9"
@@ -425,6 +440,7 @@
 			icon: "bosses_of_mass_destruction:gauntlet_blackstone"
 			x: 3.0d
 			y: -4.5d
+			subtitle: "Defeat The Gauntlet."
 			description: ["A fist the size of a house.", "Defeat The Gauntlet."]
 			optional: true
 			id: "EF0BB24C39BA3D67"
@@ -454,6 +470,7 @@
 			icon: "minecraft:nether_star"
 			x: 3.0d
 			y: -3.0d
+			subtitle: "Defeat The Wither."
 			description: ["A lesson in humility.", "Defeat The Wither."]
 			id: "89E673D5923E5F00"
 			tasks: [
@@ -482,6 +499,7 @@
 			icon: "minecraft:elder_guardian_spawn_egg"
 			x: 3.0d
 			y: -1.5d
+			subtitle: "Defeat Elder Guardian."
 			description: ["An ancient eye that never closes.", "Defeat Elder Guardian."]
 			optional: true
 			id: "AE279A7996BD623E"
@@ -511,6 +529,7 @@
 			icon: "minecraft:warden_spawn_egg"
 			x: 3.0d
 			y: 0.0d
+			subtitle: "Defeat The Warden."
 			description: ["A creature of silence.", "Defeat The Warden."]
 			optional: true
 			id: "A30BEEA415630F3D"
@@ -540,6 +559,7 @@
 			icon: "minecraft:dragon_head"
 			x: 3.0d
 			y: 1.5d
+			subtitle: "Defeat The Ender Dragon."
 			description: ["The beast at the edge of the world.", "Defeat The Ender Dragon."]
 			id: "607617EA91A08630"
 			tasks: [
@@ -568,6 +588,7 @@
 			icon: "aether:slider_spawn_egg"
 			x: 3.0d
 			y: 3.0d
+			subtitle: "Defeat The Slider."
 			description: ["A block with a temper.", "Defeat The Slider."]
 			optional: true
 			id: "A9CDD4981AD48698"
@@ -597,6 +618,7 @@
 			icon: "aether:valkyrie_queen_spawn_egg"
 			x: 3.0d
 			y: 4.5d
+			subtitle: "Defeat Valkyrie Queen."
 			description: ["A duelist of the sky.", "Defeat Valkyrie Queen."]
 			optional: true
 			id: "63A6D355427A0A4B"
@@ -626,6 +648,7 @@
 			icon: "aether:sun_spirit_spawn_egg"
 			x: 4.5d
 			y: -4.5d
+			subtitle: "Defeat Sun Spirit."
 			description: ["Light made angry.", "Defeat Sun Spirit."]
 			optional: true
 			id: "88F168ABF3A9347F"
@@ -655,6 +678,7 @@
 			icon: "twilightforest:naga_spawn_egg"
 			x: 4.5d
 			y: -3.0d
+			subtitle: "Defeat The Twilight Naga."
 			description: ["A snake the length of a feast.", "Defeat The Twilight Naga."]
 			optional: true
 			id: "8B88CAA376BFAE78"
@@ -684,6 +708,7 @@
 			icon: "twilightforest:hydra_spawn_egg"
 			x: 4.5d
 			y: -1.5d
+			subtitle: "Defeat The Twilight Hydra."
 			description: ["Many heads, one bad idea.", "Defeat The Twilight Hydra."]
 			optional: true
 			id: "AC722BC31633511B"
@@ -713,6 +738,7 @@
 			icon: "twilightforest:snow_queen_spawn_egg"
 			x: 4.5d
 			y: 0.0d
+			subtitle: "Defeat The Snow Queen."
 			description: ["A queen of ice with a very long memory.", "Defeat The Snow Queen."]
 			optional: true
 			id: "BB2B109D708EDF72"
@@ -742,6 +768,7 @@
 			icon: "twilightforest:alpha_yeti_spawn_egg"
 			x: 4.5d
 			y: 1.5d
+			subtitle: "Defeat The Alpha Yeti."
 			description: ["A cold, cuddly nightmare.", "Defeat The Alpha Yeti."]
 			optional: true
 			id: "FBB7AB43E728914E"
@@ -771,6 +798,7 @@
 			icon: "deeperdarker:stalker_spawn_egg"
 			x: 4.5d
 			y: 3.0d
+			subtitle: "Defeat The Stalker."
 			description: ["It follows you home.", "Defeat The Stalker."]
 			optional: true
 			id: "72BDEC72E198F33F"
@@ -800,6 +828,7 @@
 			icon: "undergarden:forgotten_guardian_spawn_egg"
 			x: 4.5d
 			y: 4.5d
+			subtitle: "Defeat Forgotten Guardian."
 			description: ["Stone and sorrow.", "Defeat Forgotten Guardian."]
 			optional: true
 			id: "7A619671A9315A7C"
@@ -829,6 +858,7 @@
 			icon: "blue_skies:summoner_spawn_egg"
 			x: 6.0d
 			y: -2.25d
+			subtitle: "Defeat The Summoner."
 			description: ["He knows too many spirits.", "Defeat The Summoner."]
 			optional: true
 			id: "AB8812E7B0DE5B28"
@@ -858,6 +888,7 @@
 			icon: "blue_skies:alchemist_spawn_egg"
 			x: 6.0d
 			y: -0.75d
+			subtitle: "Defeat The Alchemist."
 			description: ["Experiments on his guests.", "Defeat The Alchemist."]
 			optional: true
 			id: "BCFC8DBB0E0E2BAA"
@@ -887,6 +918,7 @@
 			icon: "blue_skies:starlit_crusher_spawn_egg"
 			x: 6.0d
 			y: 0.75d
+			subtitle: "Defeat Starlit Crusher."
 			description: ["A very big, very bright rock.", "Defeat Starlit Crusher."]
 			optional: true
 			id: "5C29DA9826E3B280"
@@ -916,6 +948,7 @@
 			icon: "blue_skies:arachnarch_spawn_egg"
 			x: 6.0d
 			y: 2.25d
+			subtitle: "Defeat Arachnarch."
 			description: ["Eight legs and eight bad ideas.", "Defeat Arachnarch."]
 			optional: true
 			id: "9B816FC2B9740148"
@@ -945,6 +978,7 @@
 			icon: "minecraft:netherite_sword"
 			x: 7.5d
 			y: 0.0d
+			subtitle: "Defeat the Wither, the Dragon and the Warden."
 			description: [
 				"You've walked into other kingdoms' nightmares and walked out."
 				"Defeat the Wither, the Dragon and the Warden."

@@ -1,18 +1,22 @@
 {
 	id: "3C15227A752E5383"
 	group: "CBD4F5A1379DA4D1"
-	order_index: 41
+	order_index: 43
 	filename: "skill_s_alchemy"
 	title: "Alchemy and Brewing"
 	icon: "minecraft:brewing_stand"
 	default_quest_shape: ""
 	default_hide_dependency_lines: false
+	subtitle: [
+		"Side skills: cooking, smithing, farming, fishing, brewing and building."
+	]
 	quests: [
 		{
 			title: "The Brewing Stand"
 			icon: "minecraft:brewing_stand"
 			x: 0.0d
 			y: 0.0d
+			subtitle: "Brew a potion."
 			description: ["Bubbles and smoke.", "Brew a potion."]
 			id: "AC692F08FD31A0B6"
 			tasks: [
@@ -42,6 +46,7 @@
 			icon: "minecraft:brewing_stand"
 			x: 1.5d
 			y: 0.0d
+			subtitle: "Brew every potion."
 			description: ["Taste each, regret none.", "Brew every potion."]
 			dependencies: ["AC692F08FD31A0B6"]
 			id: "4735A0928C5C2FEC"
@@ -72,6 +77,7 @@
 			icon: "minecraft:brewing_stand"
 			x: 3.0d
 			y: 0.0d
+			subtitle: "Have every effect at once."
 			description: ["A cocktail of every effect.", "Have every effect at once."]
 			dependencies: ["4735A0928C5C2FEC"]
 			id: "2404858B56B92F4A"
@@ -101,6 +107,7 @@
 			icon: "minecraft:brewing_stand"
 			x: 4.5d
 			y: 0.0d
+			subtitle: "Brew with a hexerei cauldron."
 			description: ["Witchcraft by moonlight.", "Brew with a hexerei cauldron."]
 			dependencies: ["2404858B56B92F4A"]
 			id: "F6E2C4AADD22CBF8"
@@ -131,6 +138,7 @@
 			icon: "minecraft:brewing_stand"
 			x: 6.0d
 			y: 0.0d
+			subtitle: "Craft an occultism dimension tool."
 			description: ["Rituals have rules.", "Craft an occultism dimension tool."]
 			dependencies: ["F6E2C4AADD22CBF8"]
 			id: "AEC9C1634DAA8F4D"
@@ -161,6 +169,7 @@
 			icon: "minecraft:brewing_stand"
 			x: 7.5d
 			y: 0.0d
+			subtitle: "Defeat a Mire Hag."
 			description: ["The Witch-Queen's mire is a test of cleansing.", "Defeat a Mire Hag."]
 			dependencies: ["AEC9C1634DAA8F4D"]
 			id: "825E3D6C10C7EA7E"

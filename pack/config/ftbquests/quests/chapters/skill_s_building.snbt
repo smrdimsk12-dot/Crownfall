@@ -1,26 +1,33 @@
 {
 	id: "5B4844F96265D84F"
 	group: "CBD4F5A1379DA4D1"
-	order_index: 42
+	order_index: 44
 	filename: "skill_s_building"
 	title: "Building and Construction"
 	icon: "minecraft:bricks"
 	default_quest_shape: ""
 	default_hide_dependency_lines: false
+	subtitle: [
+		"Side skills: cooking, smithing, farming, fishing, brewing and building."
+	]
 	quests: [
 		{
 			title: "A Place to Sleep"
 			icon: "minecraft:bricks"
 			x: 0.0d
 			y: 0.0d
-			description: ["Four walls and a door.", "Sleep in a bed."]
+			subtitle: "Put a door in your doorway. Any race can hold a hearth."
+			description: [
+				"Four walls and a door."
+				"Put a door in your doorway. Any race can hold a hearth."
+			]
 			id: "91585237383D0492"
 			tasks: [
 				{
 					id: "A2099ED923FC67B9"
-					type: "advancement"
-					advancement: "minecraft:adventure/sleep_in_bed"
-					criterion: ""
+					type: "item"
+					item: {id: "minecraft:oak_door", Count: 1}
+					count: 1L
 				}
 			]
 			rewards: [
@@ -42,6 +49,7 @@
 			icon: "minecraft:bricks"
 			x: 1.5d
 			y: 0.0d
+			subtitle: "Create a beacon."
 			description: ["A pillar of light.", "Create a beacon."]
 			dependencies: ["91585237383D0492"]
 			id: "A656523C2EBA6B13"
@@ -72,6 +80,7 @@
 			icon: "minecraft:bricks"
 			x: 3.0d
 			y: 0.0d
+			subtitle: "Craft a Macaw's door."
 			description: ["Fancy doors and fencing.", "Craft a Macaw's door."]
 			dependencies: ["A656523C2EBA6B13"]
 			id: "556FD9B398B9EABE"
@@ -101,6 +110,7 @@
 			icon: "minecraft:bricks"
 			x: 4.5d
 			y: 0.0d
+			subtitle: "Craft a waystone."
 			description: ["Light the way.", "Craft a waystone."]
 			dependencies: ["556FD9B398B9EABE"]
 			id: "C160DDC1549FAB30"
@@ -131,6 +141,7 @@
 			icon: "minecraft:bricks"
 			x: 6.0d
 			y: 0.0d
+			subtitle: "Craft an architect's cutter."
 			description: ["Domum Ornamentum carves your dreams.", "Craft an architect's cutter."]
 			dependencies: ["C160DDC1549FAB30"]
 			id: "1A318CADF4DE95B9"
@@ -161,6 +172,7 @@
 			icon: "minecraft:bricks"
 			x: 7.5d
 			y: 0.0d
+			subtitle: "Craft a build tool."
 			description: ["A build tool, a promise.", "Craft a build tool."]
 			dependencies: ["1A318CADF4DE95B9"]
 			id: "AE4110D32C257DAF"
@@ -190,6 +202,7 @@
 			icon: "minecraft:bricks"
 			x: 9.0d
 			y: 0.0d
+			subtitle: "Craft a handcrafted bench."
 			description: ["Cosy tables, warm lamps.", "Craft a handcrafted bench."]
 			dependencies: ["AE4110D32C257DAF"]
 			id: "416F32741615D410"

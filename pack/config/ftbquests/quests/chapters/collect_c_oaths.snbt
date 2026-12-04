@@ -1,18 +1,20 @@
 {
 	id: "10C2D3E6052D7532"
 	group: "83F21731E8370B9A"
-	order_index: 47
+	order_index: 49
 	filename: "collect_c_oaths"
 	title: "Oath Trials"
 	icon: "minecraft:lectern"
 	default_quest_shape: ""
 	default_hide_dependency_lines: false
+	subtitle: ["Collect tomes, relics and curiosities."]
 	quests: [
 		{
 			title: "Shrines of the Realm"
 			icon: "minecraft:lectern"
 			x: 0.0d
 			y: 0.0d
+			subtitle: "Find any Oath shrine."
 			description: [
 				"Shrines stand along old roads. Each asks a question and answers with a perk and a drawback."
 				"Find any Oath shrine."
@@ -38,6 +40,7 @@
 			icon: "minecraft:sunflower"
 			x: 1.5d
 			y: -3.75d
+			subtitle: "Pass the shrine's trial, then swear."
 			description: ["Holy, healing, warm.", "Pass the shrine's trial, then swear."]
 			dependencies: ["CCE79C74A4A63657"]
 			id: "C53BCFB81ECEC3A0"
@@ -67,6 +70,7 @@
 			icon: "minecraft:prismarine_shard"
 			x: 1.5d
 			y: -2.25d
+			subtitle: "Pass the shrine's trial, then swear."
 			description: ["Water, mobility.", "Pass the shrine's trial, then swear."]
 			dependencies: ["CCE79C74A4A63657"]
 			id: "FB55256E7EC1F04B"
@@ -96,6 +100,7 @@
 			icon: "minecraft:iron_block"
 			x: 1.5d
 			y: -0.75d
+			subtitle: "Pass the shrine's trial, then swear."
 			description: ["Defence, discipline.", "Pass the shrine's trial, then swear."]
 			dependencies: ["CCE79C74A4A63657"]
 			id: "ED790CD152AB4179"
@@ -125,6 +130,7 @@
 			icon: "minecraft:oak_sapling"
 			x: 1.5d
 			y: 0.75d
+			subtitle: "Pass the shrine's trial, then swear."
 			description: ["Nature, regeneration.", "Pass the shrine's trial, then swear."]
 			dependencies: ["CCE79C74A4A63657"]
 			id: "3EE51449EACAC7D5"
@@ -154,6 +160,7 @@
 			icon: "minecraft:blaze_powder"
 			x: 1.5d
 			y: 2.25d
+			subtitle: "Pass the shrine's trial, then swear."
 			description: ["Fire, damage.", "Pass the shrine's trial, then swear."]
 			dependencies: ["CCE79C74A4A63657"]
 			id: "E68E7000E0417626"
@@ -183,6 +190,7 @@
 			icon: "minecraft:bone"
 			x: 1.5d
 			y: 3.75d
+			subtitle: "Pass the shrine's trial, then swear."
 			description: ["Lifesteal, less healing.", "Pass the shrine's trial, then swear."]
 			dependencies: ["CCE79C74A4A63657"]
 			id: "EF31C9D028E7DF08"
@@ -212,6 +220,7 @@
 			icon: "minecraft:book"
 			x: 3.0d
 			y: 0.0d
+			subtitle: "Change your Oath once."
 			description: ["You may swear a new Oath, for a price.", "Change your Oath once."]
 			dependencies: ["C53BCFB81ECEC3A0", "FB55256E7EC1F04B"]
 			optional: true

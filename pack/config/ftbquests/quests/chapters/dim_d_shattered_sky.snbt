@@ -1,18 +1,22 @@
 {
 	id: "79DF00915661D053"
 	group: "420247115BC5180C"
-	order_index: 20
+	order_index: 22
 	filename: "dim_d_shattered_sky"
 	title: "The Shattered Sky"
 	icon: "minecraft:elytra"
 	default_quest_shape: ""
 	default_hide_dependency_lines: false
+	subtitle: [
+		"Realms beyond the overworld. Each opens when you beat the previous tier's boss."
+	]
 	quests: [
 		{
 			title: "Fallen Heavens"
 			icon: "minecraft:white_wool"
 			x: 0.0d
 			y: 0.0d
+			subtitle: "Enter the Shattered Sky."
 			description: ["An empire of islands, still falling.", "Enter the Shattered Sky."]
 			id: "A36D5935F2039320"
 			tasks: [
@@ -41,6 +45,7 @@
 			icon: "minecraft:quartz_pillar"
 			x: 1.5d
 			y: -1.5d
+			subtitle: "Find sky ruins."
 			description: ["Marble bridges between nothing and nothing.", "Find sky ruins."]
 			dependencies: ["A36D5935F2039320"]
 			id: "6A1E021D095ECD8B"
@@ -64,6 +69,7 @@
 			icon: "crownfall:sky_harpy_spawn_egg"
 			x: 1.5d
 			y: 0.0d
+			subtitle: "Slay sky harpies."
 			description: ["Screech, swoop, regret.", "Slay sky harpies."]
 			dependencies: ["A36D5935F2039320"]
 			id: "5DED21FE04F0A3F9"
@@ -88,6 +94,7 @@
 			icon: "crownfall:storm_elemental_spawn_egg"
 			x: 3.0d
 			y: -0.75d
+			subtitle: "Slay storm elementals."
 			description: ["Lightning with a grudge.", "Slay storm elementals."]
 			dependencies: ["5DED21FE04F0A3F9"]
 			id: "CAC4BB5C1F95C49E"
@@ -112,6 +119,7 @@
 			icon: "minecraft:cod_bucket"
 			x: 1.5d
 			y: 1.5d
+			subtitle: "Find a sky whale."
 			description: ["Gentle, huge and lonely. Don't hit them.", "Find a sky whale."]
 			dependencies: ["A36D5935F2039320"]
 			optional: true
@@ -135,6 +143,7 @@
 			icon: "minecraft:lightning_rod"
 			x: 3.0d
 			y: 0.75d
+			subtitle: "Find the citadel."
 			description: ["Her fortress of thunder.", "Find the citadel."]
 			dependencies: ["6A1E021D095ECD8B"]
 			id: "73190A6072AD56AE"
@@ -158,6 +167,7 @@
 			icon: "crownfall:storm_paladin_spawn_egg"
 			x: 4.5d
 			y: 0.0d
+			subtitle: "Defeat Dame Seraphine."
 			description: ["\"I wanted you to be proud of me.\"", "Defeat Dame Seraphine."]
 			dependencies: ["73190A6072AD56AE", "CAC4BB5C1F95C49E"]
 			id: "903C68BEBD8AA9F8"

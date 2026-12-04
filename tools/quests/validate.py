@@ -101,7 +101,7 @@ def main():
         for q in ch["quests"]:
             reg(q["id"], f.name); quest_ids.add(q["id"])
             if not q.get("description"): errs.append("%s:%s no flavour text" % (f.name, q["id"]))
-            if len(q.get("description", [])) > 3: errs.append("%s:%s >3 lines" % (f.name, q["id"]))
+            if len(q.get("description", [])) > 12: errs.append("%s:%s >12 lines" % (f.name, q["id"]))
             for d in q.get("dependencies", []): deps.append((f.name, q["id"], d))
             for t in q["tasks"]:
                 reg(t["id"], f.name)

@@ -1,18 +1,20 @@
 {
 	id: "D9077FD03F0E55ED"
 	group: "69278B2B69518538"
-	order_index: 49
+	order_index: 51
 	filename: "repeat_rp_board"
 	title: "The Bounty Board"
 	icon: "minecraft:clock"
 	default_quest_shape: ""
 	default_hide_dependency_lines: false
+	subtitle: ["Repeatable work for steady coin."]
 	quests: [
 		{
 			title: "Squire's Patrol"
 			icon: "minecraft:clock"
 			x: 0.0d
 			y: -4.5d
+			subtitle: "Repeatable. Resets daily."
 			description: ["Clear a patrol of bandits for the board.", "Repeatable. Resets daily."]
 			repeat_cooldown: 1728000
 			id: "73DE95AEBEB95429"
@@ -43,6 +45,7 @@
 			icon: "minecraft:clock"
 			x: 0.0d
 			y: -3.0d
+			subtitle: "Repeatable. Resets daily."
 			description: ["Cursed templars never quite stop.", "Repeatable. Resets daily."]
 			repeat_cooldown: 1728000
 			id: "D74A5AB712DAA115"
@@ -73,6 +76,7 @@
 			icon: "minecraft:clock"
 			x: 0.0d
 			y: -1.5d
+			subtitle: "Repeatable. Resets daily."
 			description: ["The thornlings grow back.", "Repeatable. Resets daily."]
 			repeat_cooldown: 1728000
 			id: "E6A2A24A519B3AEB"
@@ -103,6 +107,7 @@
 			icon: "minecraft:clock"
 			x: 0.0d
 			y: 0.0d
+			subtitle: "Repeatable. Resets daily."
 			description: ["Automatons hammering at nothing, again.", "Repeatable. Resets daily."]
 			repeat_cooldown: 1728000
 			id: "A1EC25644F5F27E4"
@@ -133,6 +138,7 @@
 			icon: "minecraft:clock"
 			x: 0.0d
 			y: 1.5d
+			subtitle: "Repeatable. Resets daily."
 			description: ["Tide-wraiths rise with each tide.", "Repeatable. Resets daily."]
 			repeat_cooldown: 1728000
 			id: "A0D4EA50AA3BD7C1"
@@ -163,6 +169,7 @@
 			icon: "minecraft:clock"
 			x: 0.0d
 			y: 3.0d
+			subtitle: "Repeatable. Resets daily."
 			description: ["Hollow cultists, again and again.", "Repeatable. Resets daily."]
 			repeat_cooldown: 1728000
 			id: "965888CA14C5BD7D"
@@ -193,6 +200,7 @@
 			icon: "minecraft:clock"
 			x: 0.0d
 			y: 4.5d
+			subtitle: "Repeatable. Resets daily."
 			description: ["The void shifts its shulkers.", "Repeatable. Resets daily."]
 			repeat_cooldown: 1728000
 			id: "D649789C87FD0F3C"
@@ -223,6 +231,7 @@
 			icon: "minecraft:clock"
 			x: 1.5d
 			y: -4.5d
+			subtitle: "Repeatable. Resets daily."
 			description: ["The Host never rests.", "Repeatable. Resets daily."]
 			repeat_cooldown: 1728000
 			id: "176571C55D2BD5A2"
@@ -253,6 +262,7 @@
 			icon: "minecraft:clock"
 			x: 1.5d
 			y: -3.0d
+			subtitle: "Repeatable. Resets weekly."
 			description: ["The hags keep multiplying.", "Repeatable. Resets weekly."]
 			repeat_cooldown: 12096000
 			id: "552F16ADBF7D6105"
@@ -283,6 +293,7 @@
 			icon: "minecraft:clock"
 			x: 1.5d
 			y: -1.5d
+			subtitle: "Repeatable. Resets weekly."
 			description: ["The salamanders get bolder.", "Repeatable. Resets weekly."]
 			repeat_cooldown: 12096000
 			id: "A1D8CA89659D273B"
@@ -313,6 +324,7 @@
 			icon: "minecraft:clock"
 			x: 1.5d
 			y: 0.0d
+			subtitle: "Repeatable. Resets weekly."
 			description: ["Clear the coral knights.", "Repeatable. Resets weekly."]
 			repeat_cooldown: 12096000
 			id: "B45C23D3253BFD94"
@@ -343,6 +355,7 @@
 			icon: "minecraft:clock"
 			x: 1.5d
 			y: 1.5d
+			subtitle: "Repeatable. Resets weekly."
 			description: ["Grave hounds gather.", "Repeatable. Resets weekly."]
 			repeat_cooldown: 12096000
 			id: "1869FA34D0CB2D47"
@@ -373,6 +386,7 @@
 			icon: "minecraft:clock"
 			x: 1.5d
 			y: 3.0d
+			subtitle: "Repeatable. Resets weekly."
 			description: ["He's back, and meaner.", "Repeatable. Resets weekly."]
 			repeat_cooldown: 12096000
 			id: "D6EFB8DF573ABD1A"
@@ -403,6 +417,7 @@
 			icon: "minecraft:clock"
 			x: 1.5d
 			y: 4.5d
+			subtitle: "Repeatable. Resets weekly."
 			description: ["The cathedral again.", "Repeatable. Resets weekly."]
 			repeat_cooldown: 12096000
 			id: "39154BCB04F7C25E"
@@ -433,6 +448,7 @@
 			icon: "minecraft:clock"
 			x: 3.0d
 			y: -4.5d
+			subtitle: "Repeatable. Resets weekly."
 			description: ["The mire deepens.", "Repeatable. Resets weekly."]
 			repeat_cooldown: 12096000
 			id: "7860BE4272E05A24"
@@ -463,6 +479,7 @@
 			icon: "minecraft:clock"
 			x: 3.0d
 			y: -3.0d
+			subtitle: "Repeatable. Resets weekly."
 			description: ["The forge relights.", "Repeatable. Resets weekly."]
 			repeat_cooldown: 12096000
 			id: "A707842E8BE02C0A"
@@ -493,6 +510,7 @@
 			icon: "minecraft:clock"
 			x: 3.0d
 			y: -1.5d
+			subtitle: "Repeatable. Resets weekly."
 			description: ["It looks freshly polished.", "Repeatable. Resets weekly."]
 			repeat_cooldown: 12096000
 			id: "A21C6E0AAF163253"
@@ -523,6 +541,7 @@
 			icon: "minecraft:clock"
 			x: 3.0d
 			y: 0.0d
+			subtitle: "Repeatable. Resets weekly."
 			description: ["He waits for Aldric.", "Repeatable. Resets weekly."]
 			repeat_cooldown: 12096000
 			id: "4A3DF831A3ADC1B5"
@@ -553,6 +572,7 @@
 			icon: "minecraft:clock"
 			x: 3.0d
 			y: 1.5d
+			subtitle: "Repeatable. Resets weekly."
 			description: ["The Siege Warlord marches on your walls.", "Repeatable. Resets weekly."]
 			repeat_cooldown: 12096000
 			id: "BA2CE73E71006C76"
@@ -583,6 +603,7 @@
 			icon: "minecraft:clock"
 			x: 3.0d
 			y: 3.0d
+			subtitle: "Repeatable. Resets daily."
 			description: ["Trader on the road needs bread.", "Repeatable. Resets daily."]
 			repeat_cooldown: 1728000
 			id: "C4D39761A12492C0"
@@ -613,6 +634,7 @@
 			icon: "minecraft:clock"
 			x: 3.0d
 			y: 4.5d
+			subtitle: "Repeatable. Resets daily."
 			description: ["The smith needs iron.", "Repeatable. Resets daily."]
 			repeat_cooldown: 1728000
 			id: "D1FE7BDC5DC77538"

@@ -1,18 +1,20 @@
 {
 	id: "CF1A47C4A401728C"
 	group: "DDE5DA8DB94DE964"
-	order_index: 34
+	order_index: 36
 	filename: "dungeon_g_t6"
 	title: "Delving VI: Deep and Dark"
 	icon: "minecraft:deepslate_bricks"
 	default_quest_shape: ""
 	default_hide_dependency_lines: false
+	subtitle: ["Ruins, keeps and lairs worth the trip."]
 	quests: [
 		{
 			title: "Ancient Cities"
 			icon: "minecraft:deepslate_bricks"
 			x: 0.0d
 			y: 0.0d
+			subtitle: "Find it, clear it, loot it."
 			description: ["Quiet, quiet, quiet.", "Find it, clear it, loot it."]
 			id: "BA26BD5214DF812D"
 			tasks: [
@@ -46,6 +48,7 @@
 			icon: "minecraft:deepslate_bricks"
 			x: 1.5d
 			y: -4.5d
+			subtitle: "Find it, clear it, loot it."
 			description: ["The kings of false oaths.", "Find it, clear it, loot it."]
 			dependencies: ["BA26BD5214DF812D"]
 			id: "A51B23F632E1D47A"
@@ -80,6 +83,7 @@
 			icon: "minecraft:deepslate_bricks"
 			x: 1.5d
 			y: -3.0d
+			subtitle: "Find it, clear it, loot it."
 			description: ["Old and soft.", "Find it, clear it, loot it."]
 			dependencies: ["BA26BD5214DF812D"]
 			id: "E2368360CFBD0E4F"
@@ -108,6 +112,7 @@
 			icon: "minecraft:deepslate_bricks"
 			x: 1.5d
 			y: -1.5d
+			subtitle: "Find it, clear it, loot it."
 			description: ["Marble over nothing.", "Find it, clear it, loot it."]
 			dependencies: ["BA26BD5214DF812D"]
 			id: "1B3640275BF29892"
@@ -142,6 +147,7 @@
 			icon: "minecraft:deepslate_bricks"
 			x: 1.5d
 			y: 0.0d
+			subtitle: "Find it, clear it, loot it."
 			description: ["Thunder in the walls.", "Find it, clear it, loot it."]
 			dependencies: ["BA26BD5214DF812D"]
 			id: "9F69647F8579F6FF"
@@ -170,6 +176,7 @@
 			icon: "minecraft:deepslate_bricks"
 			x: 1.5d
 			y: 1.5d
+			subtitle: "Find it, clear it, loot it."
 			description: ["Purple, tall, shulked.", "Find it, clear it, loot it."]
 			dependencies: ["BA26BD5214DF812D"]
 			id: "D16F015BDBC58AD9"
@@ -204,6 +211,7 @@
 			icon: "minecraft:deepslate_bricks"
 			x: 1.5d
 			y: 3.0d
+			subtitle: "Find it, clear it, loot it."
 			description: ["Empty thrones in a row.", "Find it, clear it, loot it."]
 			dependencies: ["BA26BD5214DF812D"]
 			id: "40CA3BF7582DD97B"
@@ -238,6 +246,7 @@
 			icon: "minecraft:deepslate_bricks"
 			x: 1.5d
 			y: 4.5d
+			subtitle: "Find it, clear it, loot it."
 			description: ["Where the Void Sovereign waits.", "Find it, clear it, loot it."]
 			dependencies: ["BA26BD5214DF812D"]
 			id: "3E4D891F76CEC7CA"

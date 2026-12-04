@@ -1,18 +1,22 @@
 {
 	id: "C328E48074C7FD35"
 	group: "420247115BC5180C"
-	order_index: 24
+	order_index: 26
 	filename: "dim_d_alexcaves"
 	title: "Alex's Caves"
 	icon: "minecraft:glow_berries"
 	default_quest_shape: ""
 	default_hide_dependency_lines: false
+	subtitle: [
+		"Realms beyond the overworld. Each opens when you beat the previous tier's boss."
+	]
 	quests: [
 		{
 			title: "Magnetic Caves"
 			icon: "minecraft:iron_block"
 			x: 0.0d
 			y: -3.75d
+			subtitle: "Find the Magnetic Caves."
 			description: ["Iron hums, the floor pulls at your boots.", "Find the Magnetic Caves."]
 			id: "4E089B4457DA26D4"
 			tasks: [
@@ -41,6 +45,7 @@
 			icon: "minecraft:sugar"
 			x: 0.0d
 			y: -2.25d
+			subtitle: "Find the Candy Cavity."
 			description: ["Sweet. Dangerously so.", "Find the Candy Cavity."]
 			id: "369A460E08EDA3C7"
 			tasks: [
@@ -69,6 +74,7 @@
 			icon: "minecraft:slime_ball"
 			x: 0.0d
 			y: -0.75d
+			subtitle: "Find the Toxic Caves."
 			description: ["Glowing, green, ill-advised.", "Find the Toxic Caves."]
 			id: "649F5D32E76ECE02"
 			tasks: [
@@ -96,6 +102,7 @@
 			icon: "minecraft:prismarine_crystals"
 			x: 0.0d
 			y: 0.75d
+			subtitle: "Find the Abyssal Chasm."
 			description: ["The deep sea has a deeper floor.", "Find the Abyssal Chasm."]
 			id: "D297D1DB377F66B2"
 			tasks: [
@@ -124,6 +131,7 @@
 			icon: "minecraft:soul_sand"
 			x: 0.0d
 			y: 2.25d
+			subtitle: "Find the Forlorn Hollows."
 			description: ["Dark, dry, and watching.", "Find the Forlorn Hollows."]
 			id: "9A6E56DB65EA9621"
 			tasks: [
@@ -152,6 +160,7 @@
 			icon: "minecraft:bone"
 			x: 0.0d
 			y: 3.75d
+			subtitle: "Find the Primordial Caves."
 			description: ["Dinosaurs? In a cave? Of course.", "Find the Primordial Caves."]
 			id: "936246AF3F2D9315"
 			tasks: [
@@ -180,6 +189,7 @@
 			icon: "minecraft:map"
 			x: 1.5d
 			y: 0.0d
+			subtitle: "Visit all six."
 			description: ["Six caves, six stories.", "Visit all six."]
 			dependencies: [
 				"4E089B4457DA26D4"

@@ -1,18 +1,22 @@
 {
 	id: "F02AC5F5222979B7"
 	group: "E2258AA71B17E0A3"
-	order_index: 0
+	order_index: 2
 	filename: "main_t0"
 	title: "Prologue: Ashes of Hollowmere"
 	icon: "minecraft:wooden_sword"
 	default_quest_shape: ""
 	default_hide_dependency_lines: false
+	subtitle: [
+		"Tier 0, Peasant (level 1-5). Goal: the Bandit Lord at the Bandit Fort."
+	]
 	quests: [
 		{
 			title: "A Burned Village"
 			icon: "minecraft:campfire"
 			x: 0.0d
 			y: 0.0d
+			subtitle: "Somewhere a kettle is still singing. Stand up, peasant."
 			description: [
 				"You wake in the ashes of a village the kingdom forgot."
 				"Somewhere a kettle is still singing. Stand up, peasant."
@@ -41,6 +45,7 @@
 			description: [
 				"An old knight leans on a broken spear. \"Rusty, but it'll do,\" he says, and hands you a blade used as a shovel."
 				"\"Kill three of anything that tries to kill you first. Then we talk.\""
+				"&aReward: an explorer map to the Bandit Fort. Right-click it to see the marker."
 			]
 			dependencies: ["4592FE0D855999B3"]
 			id: "5F3714935BF326ED"
@@ -63,6 +68,12 @@
 					type: "item"
 					item: {id: "minecraft:stone_sword", Count: 1}
 				}
+				{
+					id: "7E0B3E249F867F80"
+					type: "command"
+					command: "/execute as {p} at @s run loot give @s loot crownfall:maps/bandit_fort"
+					elevate_perms: true
+				}
 			]
 		}
 		{
@@ -73,15 +84,16 @@
 			description: [
 				"The dark has teeth in these parts. Hold the line until the sun comes back."
 				"Aldric snores. You do not."
+				"&aTip: build a shelter, light torches, keep your back to a wall. Any race or class can do this one."
 			]
 			dependencies: ["5F3714935BF326ED"]
 			id: "42A6D5D425FD199D"
 			tasks: [
 				{
 					id: "FD47452D96795FA2"
-					type: "advancement"
-					advancement: "minecraft:adventure/sleep_in_bed"
-					criterion: ""
+					type: "stat"
+					stat: "minecraft:play_time"
+					value: 24000
 				}
 			]
 			rewards: [
@@ -104,6 +116,7 @@
 			icon: "minecraft:stone_pickaxe"
 			x: 4.5d
 			y: -0.75d
+			subtitle: "Make yourself a proper stone pickaxe."
 			description: [
 				"A peasant with a pickaxe is worth ten with a prayer."
 				"Make yourself a proper stone pickaxe."
@@ -113,9 +126,9 @@
 			tasks: [
 				{
 					id: "B6E7DD85F19A92A2"
-					type: "advancement"
-					advancement: "minecraft:story/upgrade_tools"
-					criterion: ""
+					type: "item"
+					item: {id: "minecraft:stone_pickaxe", Count: 1}
+					count: 1L
 				}
 			]
 			rewards: [
@@ -131,6 +144,7 @@
 			icon: "minecraft:player_head"
 			x: 6.0d
 			y: -0.75d
+			subtitle: "The quest book will remember."
 			description: [
 				"Every hero starts as someone. Pick the folk you are born of, and the calling you will answer to."
 				"The quest book will remember."
@@ -162,6 +176,7 @@
 			icon: "minecraft:bow"
 			x: 7.5d
 			y: 0.0d
+			subtitle: "Fight a skeleton, and live."
 			description: [
 				"Aldric: \"The ones who die young stand still. Learn to dodge.\""
 				"Fight a skeleton, and live."
@@ -191,16 +206,16 @@
 			y: 0.75d
 			description: [
 				"A bed, a door, a fire. It is not a castle, but it is yours."
-				"Sleep through a night under it."
+				"Light a campfire and hang a door. Any race can keep a hearth."
 			]
 			dependencies: ["42A6D5D425FD199D"]
 			id: "2FF6BD13D90A08C8"
 			tasks: [
 				{
 					id: "4C6B5B380739B57B"
-					type: "advancement"
-					advancement: "minecraft:adventure/sleep_in_bed"
-					criterion: ""
+					type: "item"
+					item: {id: "minecraft:campfire", Count: 1}
+					count: 1L
 				}
 			]
 			rewards: [
@@ -216,6 +231,7 @@
 			icon: "minecraft:iron_ingot"
 			x: 6.0d
 			y: 0.75d
+			subtitle: "Aldric looks away when you light the furnace."
 			description: [
 				"Smelt your first iron. The kingdom was built on it, and unbuilt by it too."
 				"Aldric looks away when you light the furnace."
@@ -225,9 +241,9 @@
 			tasks: [
 				{
 					id: "6360B8C09FD1C634"
-					type: "advancement"
-					advancement: "minecraft:story/smelt_iron"
-					criterion: ""
+					type: "item"
+					item: {id: "minecraft:iron_ingot", Count: 1}
+					count: 1L
 				}
 			]
 			rewards: [
@@ -243,6 +259,7 @@
 			icon: "minecraft:map"
 			x: 9.0d
 			y: 0.0d
+			subtitle: "Find a village that still has people in it."
 			description: [
 				"The old roads are overgrown, but they still go somewhere."
 				"Find a village that still has people in it."
@@ -270,6 +287,7 @@
 			icon: "minecraft:golden_boots"
 			x: 10.5d
 			y: 0.0d
+			subtitle: "First, the Bandit Fort to the east. They took everything."
 			description: [
 				"Aldric shoulders his pack. \"Earn your spurs and I'll show you where the shards went.\""
 				"First, the Bandit Fort to the east. They took everything."

@@ -1,18 +1,22 @@
 {
 	id: "5B99C0A8E71BB266"
 	group: "E2258AA71B17E0A3"
-	order_index: 8
+	order_index: 10
 	filename: "main_t8"
 	title: "Chapter VIII: Legend"
 	icon: "crownfall:crown_of_dawn"
 	default_quest_shape: ""
 	default_hide_dependency_lines: false
+	subtitle: [
+		"Tier 8, Legend (level 90-100). Goal: end the Hollow Emperor, then climb the Ascension."
+	]
 	quests: [
 		{
 			title: "The Throne Gate"
 			icon: "crownfall:throne_gate_keystone"
 			x: 0.0d
 			y: 0.0d
+			subtitle: "Aldric stands with his back to the arch."
 			description: [
 				"Five shards, a heart, and a bad feeling. Assemble the Gate."
 				"Aldric stands with his back to the arch."
@@ -40,6 +44,7 @@
 			icon: "minecraft:white_banner"
 			x: 1.5d
 			y: 0.0d
+			subtitle: "You do not look back. You do, a little."
 			description: [
 				"\"Go. I have held a door open before. This time I'll do it right.\""
 				"You do not look back. You do, a little."
@@ -66,6 +71,7 @@
 			icon: "crownfall:hollow_cultist_spawn_egg"
 			x: 3.0d
 			y: 0.0d
+			subtitle: "Cross the gate."
 			description: ["A palace where the floors remember.", "Cross the gate."]
 			dependencies: ["AF2C6103292D87F6"]
 			id: "8987740FCC657D6A"
@@ -95,6 +101,7 @@
 			icon: "crownfall:hollow_soldier_spawn_egg"
 			x: 4.5d
 			y: 0.0d
+			subtitle: "Cut your way through the Host."
 			description: ["They kneel to a king who isn't there.", "Cut your way through the Host."]
 			dependencies: ["8987740FCC657D6A"]
 			id: "322E4BE11122EA68"
@@ -125,6 +132,7 @@
 			icon: "minecraft:gold_block"
 			x: 6.0d
 			y: 0.0d
+			subtitle: "Walk the Hall."
 			description: ["Every throne holds an empty suit of armor.", "Walk the Hall."]
 			dependencies: ["322E4BE11122EA68"]
 			id: "C318115C28532B21"
@@ -145,15 +153,56 @@
 			]
 		}
 		{
-			title: "The Hollow Emperor"
-			icon: "crownfall:hollow_emperor_spawn_egg"
+			title: "Prepare for the Hollow Emperor"
+			icon: "crownfall:eternium_chestplate"
 			x: 7.5d
 			y: 0.0d
+			subtitle: "Gear check before the Hollow Emperor"
+			description: [
+				"&6Recommended level: &f92-100"
+				"&6Armor: &fFull Eternium armor."
+				"&6Weapon: &fEternium greatsword, glaive or hammer, plus an Eternium shield."
+				"&6Bring: &fEnchanted golden apples, healing potions, ender pearls, food, a full stack of everything, and as many friends as you can bring."
+				"&6Trinkets: &fEternium Band, Eclipse Pendant, Elowen's Ribbon, Colossus Heartstone."
+				"&aTip: Phase 1: the Emperor and the Hollow Host. Clear the adds, then dodge his greatsword."
+				"&aTip: Phase 2: his armor comes apart and fights as floating pieces. Every lesson so far is in this phase."
+				"&aTip: Phase 3: Caedmon is inside the armor. It is the last fight of the story. Take your time."
+			]
+			dependencies: ["C318115C28532B21"]
+			id: "A824B38276876676"
+			tasks: [
+				{
+					id: "53F2DCEF1C339492"
+					type: "item"
+					item: {id: "crownfall:eternium_chestplate", Count: 1}
+					count: 1L
+				}
+				{
+					id: "ACD713C23B8BB48C"
+					type: "item"
+					item: {id: "crownfall:eternium_shield", Count: 1}
+					count: 1L
+				}
+			]
+			rewards: [
+				{
+					id: "CE462E89272A3FFD"
+					type: "random"
+					table_id: -7762297480290204604L
+				}
+			]
+		}
+		{
+			title: "The Hollow Emperor"
+			icon: "crownfall:hollow_emperor_spawn_egg"
+			x: 9.0d
+			y: 0.0d
+			subtitle: "To end it, you must release Elowen from the Crown."
 			description: [
 				"In his last phase you see Caedmon, just for a moment."
 				"To end it, you must release Elowen from the Crown."
 			]
-			dependencies: ["C318115C28532B21"]
+			dependencies: ["A824B38276876676"]
 			size: 1.5d
 			id: "22F37964DE352CD0"
 			tasks: [
@@ -180,8 +229,9 @@
 		{
 			title: "Elowen"
 			icon: "minecraft:amethyst_shard"
-			x: 9.0d
+			x: 10.5d
 			y: 0.0d
+			subtitle: "The Crown is yours."
 			description: [
 				"She laughs once, like the shard did. Caedmon remembers his name, and holds her. Both are gone."
 				"The Crown is yours."
@@ -211,8 +261,9 @@
 		{
 			title: "Wear the Crown"
 			icon: "minecraft:golden_helmet"
-			x: 10.5d
+			x: 12.0d
 			y: 0.0d
+			subtitle: "Choose. Either is allowed."
 			description: [
 				"Or set it on the head of a kingdom that doesn't exist yet."
 				"Choose. Either is allowed."
@@ -236,8 +287,9 @@
 		{
 			title: "Rebuild"
 			icon: "minecraft:white_banner"
-			x: 12.0d
+			x: 13.5d
 			y: -0.75d
+			subtitle: "Found your own kingdom with the Banner of the Realm."
 			description: [
 				"The realm is quiet. There is a lot of mending to do."
 				"Found your own kingdom with the Banner of the Realm."
@@ -262,8 +314,9 @@
 		{
 			title: "Ascension"
 			icon: "minecraft:nether_star"
-			x: 12.0d
+			x: 13.5d
 			y: 0.75d
+			subtitle: "Begin the climb. There is no top."
 			description: [
 				"The Throne Realm is still there, and now it's taller."
 				"Begin the climb. There is no top."

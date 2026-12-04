@@ -1,18 +1,20 @@
 {
 	id: "8583C89B2231E78B"
 	group: "DDE5DA8DB94DE964"
-	order_index: 33
+	order_index: 35
 	filename: "dungeon_g_t5"
 	title: "Delving V: Sky and Sea"
 	icon: "minecraft:prismarine_bricks"
 	default_quest_shape: ""
 	default_hide_dependency_lines: false
+	subtitle: ["Ruins, keeps and lairs worth the trip."]
 	quests: [
 		{
 			title: "Bronze Dungeons"
 			icon: "minecraft:prismarine_bricks"
 			x: 0.0d
 			y: 0.0d
+			subtitle: "Find it, clear it, loot it."
 			description: ["The Aether's lowest vault.", "Find it, clear it, loot it."]
 			id: "36D13B940BA612D5"
 			tasks: [
@@ -46,6 +48,7 @@
 			icon: "minecraft:prismarine_bricks"
 			x: 1.5d
 			y: -4.5d
+			subtitle: "Find it, clear it, loot it."
 			description: ["Valkyrie halls.", "Find it, clear it, loot it."]
 			dependencies: ["36D13B940BA612D5"]
 			id: "6FA9506FB03F2683"
@@ -74,6 +77,7 @@
 			icon: "minecraft:prismarine_bricks"
 			x: 1.5d
 			y: -3.0d
+			subtitle: "Find it, clear it, loot it."
 			description: ["The Sun Spirit's shrine.", "Find it, clear it, loot it."]
 			dependencies: ["36D13B940BA612D5"]
 			id: "A25B5B7EF992579B"
@@ -102,6 +106,7 @@
 			icon: "minecraft:prismarine_bricks"
 			x: 1.5d
 			y: -1.5d
+			subtitle: "Find it, clear it, loot it."
 			description: ["Blue Skies' sky ruins.", "Find it, clear it, loot it."]
 			dependencies: ["36D13B940BA612D5"]
 			id: "7FB311E31DC5925B"
@@ -130,6 +135,7 @@
 			icon: "minecraft:prismarine_bricks"
 			x: 1.5d
 			y: 0.0d
+			subtitle: "Find it, clear it, loot it."
 			description: ["A cathedral grown by the tide.", "Find it, clear it, loot it."]
 			dependencies: ["36D13B940BA612D5"]
 			id: "C8D784ABB390068D"
@@ -164,6 +170,7 @@
 			icon: "minecraft:prismarine_bricks"
 			x: 1.5d
 			y: 1.5d
+			subtitle: "Find it, clear it, loot it."
 			description: ["Dry rooms under the sea.", "Find it, clear it, loot it."]
 			dependencies: ["36D13B940BA612D5"]
 			id: "DF47FEFE32C552DF"
@@ -198,6 +205,7 @@
 			icon: "minecraft:prismarine_bricks"
 			x: 1.5d
 			y: 3.0d
+			subtitle: "Find it, clear it, loot it."
 			description: ["The deep sea's throne.", "Find it, clear it, loot it."]
 			dependencies: ["36D13B940BA612D5"]
 			id: "C5BA05612993026D"
@@ -226,6 +234,7 @@
 			icon: "minecraft:prismarine_bricks"
 			x: 1.5d
 			y: 4.5d
+			subtitle: "Find it, clear it, loot it."
 			description: ["Aquamirae's ghost pirates.", "Find it, clear it, loot it."]
 			dependencies: ["36D13B940BA612D5"]
 			id: "A7B1C6A66F4592F3"

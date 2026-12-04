@@ -1,18 +1,22 @@
 {
 	id: "D6BED6ABF01D623D"
 	group: "CBD4F5A1379DA4D1"
-	order_index: 40
+	order_index: 42
 	filename: "skill_s_fishing"
 	title: "Fishing and Foraging"
 	icon: "minecraft:fishing_rod"
 	default_quest_shape: ""
 	default_hide_dependency_lines: false
+	subtitle: [
+		"Side skills: cooking, smithing, farming, fishing, brewing and building."
+	]
 	quests: [
 		{
 			title: "A Line in the Water"
 			icon: "minecraft:fishing_rod"
 			x: 0.0d
 			y: 0.0d
+			subtitle: "Catch a fish."
 			description: ["Patience is a weapon.", "Catch a fish."]
 			id: "F1A42299BB9E71D8"
 			tasks: [
@@ -42,6 +46,7 @@
 			icon: "minecraft:fishing_rod"
 			x: 1.5d
 			y: 0.0d
+			subtitle: "Catch a fish in a bucket."
 			description: ["A bucket of fish, a plan.", "Catch a fish in a bucket."]
 			dependencies: ["F1A42299BB9E71D8"]
 			id: "637485613C6E4664"
@@ -72,6 +77,7 @@
 			icon: "minecraft:fishing_rod"
 			x: 3.0d
 			y: 0.0d
+			subtitle: "Catch an axolotl."
 			description: ["Pink, grinning, a good friend.", "Catch an axolotl."]
 			dependencies: ["637485613C6E4664"]
 			id: "91A8880A1079A3C5"
@@ -101,6 +107,7 @@
 			icon: "minecraft:fishing_rod"
 			x: 4.5d
 			y: 0.0d
+			subtitle: "Catch a lantern-fish."
 			description: ["The deep gives back, if you ask nicely.", "Catch a lantern-fish."]
 			dependencies: ["91A8880A1079A3C5"]
 			id: "F865F61E9733A510"
@@ -131,6 +138,7 @@
 			icon: "minecraft:fishing_rod"
 			x: 6.0d
 			y: 0.0d
+			subtitle: "Befriend river otters."
 			description: ["They steal your fish. You forgive them.", "Befriend river otters."]
 			dependencies: ["F865F61E9733A510"]
 			id: "F4603A3066884588"
@@ -161,6 +169,7 @@
 			icon: "minecraft:fishing_rod"
 			x: 7.5d
 			y: 0.0d
+			subtitle: "Find buried treasure."
 			description: ["A boot and a bad mood, usually.", "Find buried treasure."]
 			dependencies: ["F4603A3066884588"]
 			id: "7157B52707FB3474"

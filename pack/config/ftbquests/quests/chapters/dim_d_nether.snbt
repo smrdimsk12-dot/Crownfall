@@ -1,18 +1,22 @@
 {
 	id: "61FE3D7FEE6463C0"
 	group: "420247115BC5180C"
-	order_index: 12
+	order_index: 14
 	filename: "dim_d_nether"
 	title: "The Nether"
 	icon: "minecraft:netherrack"
 	default_quest_shape: ""
 	default_hide_dependency_lines: false
+	subtitle: [
+		"Realms beyond the overworld. Each opens when you beat the previous tier's boss."
+	]
 	quests: [
 		{
 			title: "A Hot Welcome"
 			icon: "minecraft:obsidian"
 			x: 0.0d
 			y: 0.0d
+			subtitle: "Enter the Nether."
 			description: ["It smells of sulphur and ancient mistakes.", "Enter the Nether."]
 			id: "68BD38AEC6E6969A"
 			tasks: [
@@ -41,6 +45,7 @@
 			icon: "minecraft:gilded_blackstone"
 			x: 1.5d
 			y: -0.75d
+			subtitle: "Find a bastion."
 			description: ["Piglins guard their gold as hard as kings do.", "Find a bastion."]
 			dependencies: ["68BD38AEC6E6969A"]
 			id: "AB3B8136E95395EF"
@@ -64,6 +69,7 @@
 			icon: "minecraft:nether_bricks"
 			x: 3.0d
 			y: -0.75d
+			subtitle: "Find a fortress."
 			description: ["Bricks, bridges, and blazes with a sense of occasion.", "Find a fortress."]
 			dependencies: ["AB3B8136E95395EF"]
 			id: "1BADD1DECAAD1AE9"
@@ -87,6 +93,7 @@
 			icon: "minecraft:blaze_rod"
 			x: 4.5d
 			y: -0.75d
+			subtitle: "Slay blazes."
 			description: ["Rods are worth the burns.", "Slay blazes."]
 			dependencies: ["1BADD1DECAAD1AE9"]
 			id: "931B80B6505313C9"
@@ -111,6 +118,7 @@
 			icon: "minecraft:wither_skeleton_skull"
 			x: 4.5d
 			y: 0.75d
+			subtitle: "Slay wither skeletons."
 			description: [
 				"Wither skeletons are patient. You should not be."
 				"Slay wither skeletons."
@@ -138,6 +146,7 @@
 			icon: "minecraft:crying_obsidian"
 			x: 1.5d
 			y: 0.75d
+			subtitle: "Find a ruined portal."
 			description: ["Somebody tried to leave and didn't make it.", "Find a ruined portal."]
 			dependencies: ["68BD38AEC6E6969A"]
 			id: "17536E1CE3CD9F04"
@@ -162,6 +171,7 @@
 			icon: "minecraft:cooked_porkchop"
 			x: 3.0d
 			y: 0.75d
+			subtitle: "Slay hoglins."
 			description: ["Tusks and fury. They're good eating, if you survive.", "Slay hoglins."]
 			dependencies: ["AB3B8136E95395EF"]
 			id: "CA6AD2F024110FB0"
@@ -187,6 +197,7 @@
 			icon: "minecraft:ancient_debris"
 			x: 6.0d
 			y: 0.0d
+			subtitle: "Find debris. (Netherite ingots wait for Tier V.)"
 			description: [
 				"Netherite scrap: the rarest metal in a place full of rare things."
 				"Find debris. (Netherite ingots wait for Tier V.)"

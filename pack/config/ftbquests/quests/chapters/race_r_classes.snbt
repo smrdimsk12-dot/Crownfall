@@ -1,18 +1,20 @@
 {
 	id: "A494BDAFE08F5C24"
 	group: "EF0AD561F621F0B6"
-	order_index: 36
+	order_index: 38
 	filename: "race_r_classes"
 	title: "Callings of the Realm"
 	icon: "minecraft:iron_sword"
 	default_quest_shape: ""
 	default_hide_dependency_lines: false
+	subtitle: ["Your race and class perks, and how to earn their gear."]
 	quests: [
 		{
 			title: "Answer the Call: Knight"
 			icon: "minecraft:iron_sword"
 			x: 0.0d
 			y: -3.0d
+			subtitle: "Take up the calling in the quest book."
 			description: ["Steel, shield and sworn word.", "Take up the calling in the quest book."]
 			id: "13395C39C90725EE"
 			tasks: [
@@ -40,6 +42,7 @@
 			icon: "minecraft:iron_sword"
 			x: 3.0d
 			y: -3.0d
+			subtitle: "Beat a pack of foes using your class's strengths."
 			description: [
 				"Every class has two or three perks and one drawback. Learn all of them."
 				"Beat a pack of foes using your class's strengths."
@@ -73,6 +76,7 @@
 			icon: "minecraft:iron_sword"
 			x: 6.0d
 			y: -3.0d
+			subtitle: "Earn them by defeating a champion."
 			description: [
 				"Your class armor set and weapon come from this line. Not from a chest, from the work."
 				"Earn them by defeating a champion."
@@ -110,6 +114,7 @@
 			icon: "minecraft:golden_sword"
 			x: 0.0d
 			y: -1.5d
+			subtitle: "Take up the calling in the quest book."
 			description: ["Holy light on a heavy blade.", "Take up the calling in the quest book."]
 			id: "C8A7ECB7A72467E0"
 			tasks: [
@@ -137,6 +142,7 @@
 			icon: "minecraft:golden_sword"
 			x: 3.0d
 			y: -1.5d
+			subtitle: "Beat a pack of foes using your class's strengths."
 			description: [
 				"Every class has two or three perks and one drawback. Learn all of them."
 				"Beat a pack of foes using your class's strengths."
@@ -170,6 +176,7 @@
 			icon: "minecraft:golden_sword"
 			x: 6.0d
 			y: -1.5d
+			subtitle: "Earn them by defeating a champion."
 			description: [
 				"Your class armor set and weapon come from this line. Not from a chest, from the work."
 				"Earn them by defeating a champion."
@@ -207,6 +214,7 @@
 			icon: "minecraft:bow"
 			x: 0.0d
 			y: 0.0d
+			subtitle: "Take up the calling in the quest book."
 			description: ["Arrows from the shadows.", "Take up the calling in the quest book."]
 			id: "8BC281B9F573DC5F"
 			tasks: [
@@ -234,6 +242,7 @@
 			icon: "minecraft:bow"
 			x: 3.0d
 			y: 0.0d
+			subtitle: "Beat a pack of foes using your class's strengths."
 			description: [
 				"Every class has two or three perks and one drawback. Learn all of them."
 				"Beat a pack of foes using your class's strengths."
@@ -267,6 +276,7 @@
 			icon: "minecraft:bow"
 			x: 6.0d
 			y: 0.0d
+			subtitle: "Earn them by defeating a champion."
 			description: [
 				"Your class armor set and weapon come from this line. Not from a chest, from the work."
 				"Earn them by defeating a champion."
@@ -304,6 +314,7 @@
 			icon: "minecraft:iron_axe"
 			x: 0.0d
 			y: 1.5d
+			subtitle: "Take up the calling in the quest book."
 			description: ["Fury is a fine armor.", "Take up the calling in the quest book."]
 			id: "942B9ED39ECB2A6D"
 			tasks: [
@@ -331,6 +342,7 @@
 			icon: "minecraft:iron_axe"
 			x: 3.0d
 			y: 1.5d
+			subtitle: "Beat a pack of foes using your class's strengths."
 			description: [
 				"Every class has two or three perks and one drawback. Learn all of them."
 				"Beat a pack of foes using your class's strengths."
@@ -364,6 +376,7 @@
 			icon: "minecraft:iron_axe"
 			x: 6.0d
 			y: 1.5d
+			subtitle: "Earn them by defeating a champion."
 			description: [
 				"Your class armor set and weapon come from this line. Not from a chest, from the work."
 				"Earn them by defeating a champion."
@@ -401,6 +414,7 @@
 			icon: "minecraft:iron_sword"
 			x: 0.0d
 			y: 3.0d
+			subtitle: "Take up the calling in the quest book."
 			description: ["A dagger and good timing.", "Take up the calling in the quest book."]
 			id: "2414C20CFFA20372"
 			tasks: [
@@ -428,6 +442,7 @@
 			icon: "minecraft:iron_sword"
 			x: 3.0d
 			y: 3.0d
+			subtitle: "Beat a pack of foes using your class's strengths."
 			description: [
 				"Every class has two or three perks and one drawback. Learn all of them."
 				"Beat a pack of foes using your class's strengths."
@@ -461,6 +476,7 @@
 			icon: "minecraft:iron_sword"
 			x: 6.0d
 			y: 3.0d
+			subtitle: "Earn them by defeating a champion."
 			description: [
 				"Your class armor set and weapon come from this line. Not from a chest, from the work."
 				"Earn them by defeating a champion."
@@ -498,6 +514,7 @@
 			icon: "minecraft:blaze_rod"
 			x: 1.5d
 			y: -3.0d
+			subtitle: "Take up the calling in the quest book."
 			description: [
 				"Blade in one hand, bolt in the other."
 				"Take up the calling in the quest book."
@@ -528,6 +545,7 @@
 			icon: "minecraft:blaze_rod"
 			x: 4.5d
 			y: -3.0d
+			subtitle: "Beat a pack of foes using your class's strengths."
 			description: [
 				"Every class has two or three perks and one drawback. Learn all of them."
 				"Beat a pack of foes using your class's strengths."
@@ -561,6 +579,7 @@
 			icon: "minecraft:blaze_rod"
 			x: 7.5d
 			y: -3.0d
+			subtitle: "Earn them by defeating a champion."
 			description: [
 				"Your class armor set and weapon come from this line. Not from a chest, from the work."
 				"Earn them by defeating a champion."
@@ -598,6 +617,7 @@
 			icon: "minecraft:golden_apple"
 			x: 1.5d
 			y: -1.5d
+			subtitle: "Take up the calling in the quest book."
 			description: ["Healing hands, hard prayers.", "Take up the calling in the quest book."]
 			id: "6E8603C50B065D44"
 			tasks: [
@@ -625,6 +645,7 @@
 			icon: "minecraft:golden_apple"
 			x: 4.5d
 			y: -1.5d
+			subtitle: "Beat a pack of foes using your class's strengths."
 			description: [
 				"Every class has two or three perks and one drawback. Learn all of them."
 				"Beat a pack of foes using your class's strengths."
@@ -658,6 +679,7 @@
 			icon: "minecraft:golden_apple"
 			x: 7.5d
 			y: -1.5d
+			subtitle: "Earn them by defeating a champion."
 			description: [
 				"Your class armor set and weapon come from this line. Not from a chest, from the work."
 				"Earn them by defeating a champion."
@@ -695,6 +717,7 @@
 			icon: "minecraft:shield"
 			x: 1.5d
 			y: 0.0d
+			subtitle: "Take up the calling in the quest book."
 			description: ["The wall that doesn't move.", "Take up the calling in the quest book."]
 			id: "EB7DC4D54B9436A9"
 			tasks: [
@@ -722,6 +745,7 @@
 			icon: "minecraft:shield"
 			x: 4.5d
 			y: 0.0d
+			subtitle: "Beat a pack of foes using your class's strengths."
 			description: [
 				"Every class has two or three perks and one drawback. Learn all of them."
 				"Beat a pack of foes using your class's strengths."
@@ -755,6 +779,7 @@
 			icon: "minecraft:shield"
 			x: 7.5d
 			y: 0.0d
+			subtitle: "Earn them by defeating a champion."
 			description: [
 				"Your class armor set and weapon come from this line. Not from a chest, from the work."
 				"Earn them by defeating a champion."
@@ -792,6 +817,7 @@
 			icon: "minecraft:saddle"
 			x: 1.5d
 			y: 1.5d
+			subtitle: "Take up the calling in the quest book."
 			description: [
 				"Mounted charges, bright pennons."
 				"Take up the calling in the quest book."
@@ -822,6 +848,7 @@
 			icon: "minecraft:saddle"
 			x: 4.5d
 			y: 1.5d
+			subtitle: "Beat a pack of foes using your class's strengths."
 			description: [
 				"Every class has two or three perks and one drawback. Learn all of them."
 				"Beat a pack of foes using your class's strengths."
@@ -855,6 +882,7 @@
 			icon: "minecraft:saddle"
 			x: 7.5d
 			y: 1.5d
+			subtitle: "Earn them by defeating a champion."
 			description: [
 				"Your class armor set and weapon come from this line. Not from a chest, from the work."
 				"Earn them by defeating a champion."
@@ -892,6 +920,7 @@
 			icon: "minecraft:enchanted_book"
 			x: 1.5d
 			y: 3.0d
+			subtitle: "Take up the calling in the quest book."
 			description: ["A sword that remembers spells.", "Take up the calling in the quest book."]
 			id: "E04BA05F7E82C09F"
 			tasks: [
@@ -919,6 +948,7 @@
 			icon: "minecraft:enchanted_book"
 			x: 4.5d
 			y: 3.0d
+			subtitle: "Beat a pack of foes using your class's strengths."
 			description: [
 				"Every class has two or three perks and one drawback. Learn all of them."
 				"Beat a pack of foes using your class's strengths."
@@ -952,6 +982,7 @@
 			icon: "minecraft:enchanted_book"
 			x: 7.5d
 			y: 3.0d
+			subtitle: "Earn them by defeating a champion."
 			description: [
 				"Your class armor set and weapon come from this line. Not from a chest, from the work."
 				"Earn them by defeating a champion."

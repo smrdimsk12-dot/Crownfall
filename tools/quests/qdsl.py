@@ -16,6 +16,7 @@ def gate(n):                return stage("crownfall:gate_%d" % n)
 def check():                return {"type": "checkmark"}
 def biome(b):               return {"type": "biome", "biome": b}
 def xp(levels):             return {"type": "xp", "value": ("L", levels)}
+def stat(name, n):          return {"type": "stat", "stat": name, "value": n}   # e.g. stat("minecraft:play_time", 24000)
 
 # ---- reward constructors ----
 COIN = {"copper": "lightmanscurrency:coin_copper", "silver": "lightmanscurrency:coin_iron",
@@ -25,11 +26,27 @@ def xpr(n):                 return {"type": "xp", "xp": n}
 def lvl(n):                 return {"type": "xp_levels", "xp_levels": n}
 def ritem(item_id, n=1):    return {"type": "item", "item": item_id, "count": n}
 def crate(name):            return {"type": "random", "table": name}
-def cmd(c):                 return {"type": "command", "command": c}
+def cmd(c):                 return {"type": "command", "command": c, "elevate_perms": True}
+def mapr(structure):        return cmd("/execute as {p} at @s run loot give @s loot crownfall:maps/" + structure)   # explorer map to the nearest structure
+
+# ---- text formatting (FTB Quests understands & colour codes in descriptions) ----
+# &6 gold headings, &e places, &a tips, &c warnings, &f plain, &7 flavour, &l bold
+def H(t):                   return "&6&l" + t
+def field(label, val):      return "&6" + label + ": &f" + val
+def place(t):               return "&e" + t + "&f"
+def tip(t):                 return "&a" + t
+def warn(t):                return "&c" + t
+
+def prep(key, boss, level, armor, weapon, bring, trinkets, tips, tasks, rewards, after, icon, optional=False):
+    """A 'Prepare for <boss>' quest with a fixed, readable layout."""
+    text = [field("Recommended level", level), field("Armor", armor), field("Weapon", weapon),
+            field("Bring", bring), field("Trinkets", trinkets)] + [tip("Tip: " + t) for t in tips]
+    return Q(key, "Prepare for " + boss, text, tasks, rewards, after=after, icon=icon, optional=optional,
+             sub="Gear check before " + boss)
 
 class Q:
     def __init__(self, key, title, text, tasks, rewards, after=None, icon=None,
-                 shape=None, optional=False, size=None, repeat=0, hidden=False):
+                 shape=None, optional=False, size=None, repeat=0, hidden=False, sub=None):
         self.key, self.title = key, title
         self.text = [text] if isinstance(text, str) else list(text)
         self.tasks = tasks if isinstance(tasks, list) else [tasks]
@@ -37,6 +54,7 @@ class Q:
         self.after = after          # None = previous quest; [] = root; list of keys (or "chapter:key")
         self.icon, self.shape, self.optional = icon, shape, optional
         self.size, self.repeat, self.hidden = size, repeat, hidden
+        self.sub = sub
         self.x = self.y = None
 
 def chapter(key, title, icon, quests, subtitle=None):

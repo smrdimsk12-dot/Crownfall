@@ -1,18 +1,22 @@
 {
 	id: "FD29EAB964B63114"
 	group: "E2258AA71B17E0A3"
-	order_index: 2
+	order_index: 4
 	filename: "main_t2"
 	title: "Chapter II: Knight"
 	icon: "crownfall:knights_seal"
 	default_quest_shape: ""
 	default_hide_dependency_lines: false
+	subtitle: [
+		"Tier 2, Knight (level 15-25). Goal: the Thornmother in the Verdant Reach."
+	]
 	quests: [
 		{
 			title: "The Ruined Cathedral"
 			icon: "minecraft:bell"
 			x: 0.0d
 			y: 0.0d
+			subtitle: "Find the cathedral."
 			description: [
 				"Aldric: \"There was an order here once. Seven hundred knights, and a bell that rang for all of them.\""
 				"Find the cathedral."
@@ -42,6 +46,7 @@
 			description: [
 				"Their armor still stands, but the knights inside forgot why."
 				"Put the cursed templars to rest."
+				"&aReward: a map to a Knight Order Keep."
 			]
 			dependencies: ["63106C8ECDBD7662"]
 			id: "E0F516888E5FEFD3"
@@ -65,6 +70,12 @@
 					type: "xp"
 					xp: 120
 				}
+				{
+					id: "AAA8CEE74F29FC9F"
+					type: "command"
+					command: "/execute as {p} at @s run loot give @s loot crownfall:maps/knight_keep"
+					elevate_perms: true
+				}
 			]
 		}
 		{
@@ -72,6 +83,7 @@
 			icon: "minecraft:stone_bricks"
 			x: 1.5d
 			y: 0.75d
+			subtitle: "Aldric won't come down. \"Bad memories,\" he says."
 			description: [
 				"Every kingdom keeps its secrets deep. Find a stronghold and read its walls."
 				"Aldric won't come down. \"Bad memories,\" he says."
@@ -99,6 +111,7 @@
 			icon: "minecraft:shield"
 			x: 3.0d
 			y: -0.75d
+			subtitle: "Block, parry, and strike back."
 			description: [
 				"The Paladin's lesson is simple: a good shield is a second sword."
 				"Block, parry, and strike back."
@@ -126,6 +139,7 @@
 			icon: "crownfall:knightsteel_shield"
 			x: 4.5d
 			y: 0.0d
+			subtitle: "Craft a knightsteel crossbow or shield."
 			description: [
 				"Heavier, truer, and somehow warm to the touch."
 				"Craft a knightsteel crossbow or shield."
@@ -162,6 +176,7 @@
 			description: [
 				"The swamp has opinions about trespassers, mostly voiced by hags."
 				"Clear a hag out of the bog."
+				"&aReward: a map to a Mire Witch Hut."
 			]
 			dependencies: ["E0F516888E5FEFD3"]
 			id: "5E61162E134B6F88"
@@ -185,25 +200,62 @@
 					type: "xp"
 					xp: 100
 				}
+				{
+					id: "75AE3ADB0D6E7AD8"
+					type: "command"
+					command: "/execute as {p} at @s run loot give @s loot crownfall:maps/mire_witch_hut"
+					elevate_perms: true
+				}
 			]
 		}
 		{
-			title: "A Knight's Resolve"
-			icon: "minecraft:diamond"
+			title: "Prepare for the Fallen Paladin"
+			icon: "crownfall:squires_steel_chestplate"
 			x: 6.0d
 			y: 0.0d
+			subtitle: "Gear check before the Fallen Paladin"
 			description: [
-				"The Fallen Paladin will not strike first. He is waiting for someone brave enough to ask."
-				"Gather yourself, then walk in."
+				"&6Recommended level: &f15-20"
+				"&6Armor: &fFull Squire's Steel, medium or heavy set."
+				"&6Weapon: &fSquire's Steel longsword or mace, plus a shield."
+				"&6Bring: &fFood, healing potions, Squire's Steel repair kit or spare weapon, antidote or milk for curses."
+				"&6Trinkets: &fVigil Ring and Knight's Signet help; Pilgrim's Pendant for regen between rounds."
+				"&aTip: Block and parry his sword: he flashes just before every blade swing. Raise your shield on the glint."
+				"&aTip: Holy beams and the judgment leap cannot be blocked. Dodge them when the red marker shows on the floor."
+				"&aTip: He targets the last player who hit him, so swap aggro with a friend and he never settles."
 			]
 			dependencies: ["1AFD5DFC7FD633F4", "BDD9CB1F815FCDAC"]
 			id: "A4994CFA878D8186"
 			tasks: [
 				{
 					id: "A02C997508466F37"
-					type: "advancement"
-					advancement: "minecraft:story/mine_diamond"
-					criterion: ""
+					type: "item"
+					item: {id: "crownfall:squires_steel_helmet", Count: 1}
+					count: 1L
+				}
+				{
+					id: "9E58E481807AB6A0"
+					type: "item"
+					item: {id: "crownfall:squires_steel_chestplate", Count: 1}
+					count: 1L
+				}
+				{
+					id: "96103878A7B52CFC"
+					type: "item"
+					item: {id: "crownfall:squires_steel_leggings", Count: 1}
+					count: 1L
+				}
+				{
+					id: "16DE752645D3DF26"
+					type: "item"
+					item: {id: "crownfall:squires_steel_boots", Count: 1}
+					count: 1L
+				}
+				{
+					id: "7E31B41EF71B8BCF"
+					type: "item"
+					item: {id: "minecraft:shield", Count: 1}
+					count: 1L
 				}
 			]
 			rewards: [
@@ -219,6 +271,7 @@
 			icon: "crownfall:fallen_paladin_spawn_egg"
 			x: 7.5d
 			y: 0.0d
+			subtitle: "Break the curse."
 			description: [
 				"He dies thanking you. Aldric bows his head and says nothing at all."
 				"Break the curse."
@@ -252,6 +305,7 @@
 			icon: "crownfall:knights_seal"
 			x: 9.0d
 			y: 0.0d
+			subtitle: "You are a Knight now."
 			description: [
 				"The Knight's Seal is warm. \"Seek the Twilight,\" the Paladin whispered, \"and the green kingdom of roots.\""
 				"You are a Knight now."
@@ -291,6 +345,7 @@
 			icon: "minecraft:ender_pearl"
 			x: 10.5d
 			y: 0.0d
+			subtitle: "Aldric tightens his belt. \"Don't touch anything glowing.\""
 			description: [
 				"Two realms stand open: the Twilight Forest and the Verdant Reach."
 				"Aldric tightens his belt. \"Don't touch anything glowing.\""

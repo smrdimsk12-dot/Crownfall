@@ -1,18 +1,22 @@
 {
 	id: "20ABDCDCE4F3C8C0"
 	group: "420247115BC5180C"
-	order_index: 19
+	order_index: 21
 	filename: "dim_d_necropolis"
 	title: "The Hollow Necropolis"
 	icon: "crownfall:kings_grave_coin"
 	default_quest_shape: ""
 	default_hide_dependency_lines: false
+	subtitle: [
+		"Realms beyond the overworld. Each opens when you beat the previous tier's boss."
+	]
 	quests: [
 		{
 			title: "The Tomb of Kings"
 			icon: "minecraft:soul_lantern"
 			x: 0.0d
 			y: 0.0d
+			subtitle: "Enter the Hollow Necropolis."
 			description: [
 				"A city of the dead, built for kings who swore false."
 				"Enter the Hollow Necropolis."
@@ -44,6 +48,7 @@
 			icon: "minecraft:deepslate_bricks"
 			x: 1.5d
 			y: -1.5d
+			subtitle: "Find a crypt."
 			description: ["Each coffin has a name. Most are scratched out.", "Find a crypt."]
 			dependencies: ["CC45F100331EDC9C"]
 			id: "CC5258A37E5D5023"
@@ -67,6 +72,7 @@
 			icon: "crownfall:grave_hound_spawn_egg"
 			x: 1.5d
 			y: 0.0d
+			subtitle: "Slay grave hounds."
 			description: ["Loyal to the end, which is now.", "Slay grave hounds."]
 			dependencies: ["CC45F100331EDC9C"]
 			id: "6814111B40EFE717"
@@ -91,6 +97,7 @@
 			icon: "crownfall:hollow_cultist_spawn_egg"
 			x: 1.5d
 			y: 1.5d
+			subtitle: "Slay hollow cultists."
 			description: ["Chanting a name no one else remembers.", "Slay hollow cultists."]
 			dependencies: ["CC45F100331EDC9C"]
 			id: "17D898E8DE41AF02"
@@ -115,6 +122,7 @@
 			icon: "crownfall:crypt_lantern_spawn_egg"
 			x: 3.0d
 			y: 0.0d
+			subtitle: "Slay crypt-lanterns."
 			description: ["They light the way down.", "Slay crypt-lanterns."]
 			dependencies: ["CC5258A37E5D5023"]
 			id: "A6034C933840C660"
@@ -140,6 +148,7 @@
 			icon: "crownfall:kings_grave_coin"
 			x: 4.5d
 			y: 0.0d
+			subtitle: "Find a king's grave coin."
 			description: ["The ferryman's fee. Keep it close.", "Find a king's grave coin."]
 			dependencies: ["A6034C933840C660"]
 			id: "FFF24BAE997F260C"
@@ -164,6 +173,7 @@
 			icon: "crownfall:hollow_king_spawn_egg"
 			x: 6.0d
 			y: 0.0d
+			subtitle: "Defeat the Hollow King."
 			description: ["He's been waiting since before the Emperor.", "Defeat the Hollow King."]
 			dependencies: ["6814111B40EFE717", "17D898E8DE41AF02", "FFF24BAE997F260C"]
 			id: "DF891761465B309C"

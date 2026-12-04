@@ -1,18 +1,20 @@
 {
 	id: "CA53B200F52A4683"
 	group: "EF0AD561F621F0B6"
-	order_index: 35
+	order_index: 37
 	filename: "race_r_races"
 	title: "Races of the Realm"
 	icon: "minecraft:player_head"
 	default_quest_shape: ""
 	default_hide_dependency_lines: false
+	subtitle: ["Your race and class perks, and how to earn their gear."]
 	quests: [
 		{
 			title: "Walk as a Human"
 			icon: "minecraft:player_head"
 			x: 0.0d
 			y: -3.0d
+			subtitle: "Humans earn skill points faster."
 			description: [
 				"Stubborn, adaptable, always one more try."
 				"Humans earn skill points faster."
@@ -43,6 +45,7 @@
 			icon: "minecraft:villager_spawn_egg"
 			x: 3.0d
 			y: -3.0d
+			subtitle: "A race is a promise you keep."
 			description: [
 				"Humans earn skill points faster. Prove that you deserve them: level up in the wild."
 				"A race is a promise you keep."
@@ -75,6 +78,7 @@
 			icon: "minecraft:player_head"
 			x: 0.0d
 			y: -1.5d
+			subtitle: "You draw faster and fall softly."
 			description: ["Quiet steps, quick arrows.", "You draw faster and fall softly."]
 			id: "915CF1C57A240AF9"
 			tasks: [
@@ -102,6 +106,7 @@
 			icon: "minecraft:arrow"
 			x: 3.0d
 			y: -1.5d
+			subtitle: "A race is a promise you keep."
 			description: [
 				"You draw faster and fall softly. Hunt wild elves in their own woods."
 				"A race is a promise you keep."
@@ -134,6 +139,7 @@
 			icon: "minecraft:player_head"
 			x: 0.0d
 			y: 0.0d
+			subtitle: "Mining speed is yours."
 			description: ["Stone is a conversation, and you start it.", "Mining speed is yours."]
 			id: "4DD3463866843908"
 			tasks: [
@@ -161,6 +167,7 @@
 			icon: "minecraft:iron_pickaxe"
 			x: 3.0d
 			y: 0.0d
+			subtitle: "A race is a promise you keep."
 			description: [
 				"Mining speed is yours. Put the ringing automatons to rest."
 				"A race is a promise you keep."
@@ -193,6 +200,7 @@
 			icon: "minecraft:player_head"
 			x: 0.0d
 			y: 1.5d
+			subtitle: "Mobs flee when you roar."
 			description: ["Strength and a short temper.", "Mobs flee when you roar."]
 			id: "18EB24DBDA3F489E"
 			tasks: [
@@ -220,6 +228,7 @@
 			icon: "minecraft:iron_axe"
 			x: 3.0d
 			y: 1.5d
+			subtitle: "A race is a promise you keep."
 			description: [
 				"Mobs flee when you roar. Test it on vindicators."
 				"A race is a promise you keep."
@@ -252,6 +261,7 @@
 			icon: "minecraft:player_head"
 			x: 0.0d
 			y: 3.0d
+			subtitle: "Stealth is a gift."
 			description: ["Small, lucky and unreasonably brave.", "Stealth is a gift."]
 			id: "5F43BAD6ECCCE0B8"
 			tasks: [
@@ -279,6 +289,7 @@
 			icon: "minecraft:rabbit_foot"
 			x: 3.0d
 			y: 3.0d
+			subtitle: "A race is a promise you keep."
 			description: [
 				"Stealth is a gift. Sneak up on spiders and win."
 				"A race is a promise you keep."
@@ -311,6 +322,7 @@
 			icon: "minecraft:player_head"
 			x: 1.5d
 			y: -3.0d
+			subtitle: "Water breathing, water speed."
 			description: ["The tide knows your name.", "Water breathing, water speed."]
 			id: "469CC6C3AF1A4CEE"
 			tasks: [
@@ -338,6 +350,7 @@
 			icon: "minecraft:heart_of_the_sea"
 			x: 4.5d
 			y: -3.0d
+			subtitle: "A race is a promise you keep."
 			description: [
 				"Water breathing, water speed. Cleanse the tide-wraiths."
 				"A race is a promise you keep."
@@ -370,6 +383,7 @@
 			icon: "minecraft:player_head"
 			x: 1.5d
 			y: -1.5d
+			subtitle: "Holy damage, sun regen."
 			description: ["Light on your shoulders.", "Holy damage, sun regen."]
 			id: "FC091F3DAB180B8A"
 			tasks: [
@@ -397,6 +411,7 @@
 			icon: "minecraft:sunflower"
 			x: 4.5d
 			y: -1.5d
+			subtitle: "A race is a promise you keep."
 			description: [
 				"Holy damage, sun regen. Smite the undead."
 				"A race is a promise you keep."
@@ -429,6 +444,7 @@
 			icon: "minecraft:player_head"
 			x: 1.5d
 			y: 0.0d
+			subtitle: "Knockback immunity."
 			description: ["Heavy, patient and unstoppable.", "Knockback immunity."]
 			id: "DD750F0F66E82D80"
 			tasks: [
@@ -456,6 +472,7 @@
 			icon: "minecraft:stone"
 			x: 4.5d
 			y: 0.0d
+			subtitle: "A race is a promise you keep."
 			description: [
 				"Knockback immunity. Stand against grave hounds."
 				"A race is a promise you keep."
@@ -488,6 +505,7 @@
 			icon: "minecraft:player_head"
 			x: 1.5d
 			y: 1.5d
+			subtitle: "Blink-step and magic power."
 			description: ["Blink and you've missed it.", "Blink-step and magic power."]
 			id: "38EB58008EF4746B"
 			tasks: [
@@ -515,6 +533,7 @@
 			icon: "minecraft:amethyst_shard"
 			x: 4.5d
 			y: 1.5d
+			subtitle: "A race is a promise you keep."
 			description: [
 				"Blink-step and magic power. Out-trick evokers."
 				"A race is a promise you keep."
@@ -547,6 +566,7 @@
 			icon: "minecraft:player_head"
 			x: 1.5d
 			y: 3.0d
+			subtitle: "Tracking by scent."
 			description: ["Sprint, scent, instinct.", "Tracking by scent."]
 			id: "EE260F2E15B01E20"
 			tasks: [
@@ -574,6 +594,7 @@
 			icon: "minecraft:rabbit_hide"
 			x: 4.5d
 			y: 3.0d
+			subtitle: "A race is a promise you keep."
 			description: [
 				"Tracking by scent. Hunt the Grey Stag, humbly."
 				"A race is a promise you keep."

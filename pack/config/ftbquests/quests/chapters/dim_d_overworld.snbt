@@ -1,18 +1,22 @@
 {
 	id: "5A1935268FC7DFD3"
 	group: "420247115BC5180C"
-	order_index: 9
+	order_index: 11
 	filename: "dim_d_overworld"
 	title: "The Realm: Overworld"
 	icon: "minecraft:grass_block"
 	default_quest_shape: ""
 	default_hide_dependency_lines: false
+	subtitle: [
+		"Realms beyond the overworld. Each opens when you beat the previous tier's boss."
+	]
 	quests: [
 		{
 			title: "Where People Still Live"
 			icon: "minecraft:bell"
 			x: 0.0d
 			y: 0.0d
+			subtitle: "Find a village."
 			description: [
 				"Smoke from a chimney. Bread. A dog that barks at you and then loves you."
 				"Find a village."
@@ -39,6 +43,7 @@
 			icon: "minecraft:crossbow"
 			x: 1.5d
 			y: 0.0d
+			subtitle: "Find an outpost."
 			description: [
 				"Pillagers don't build for beauty. They build for watching."
 				"Find an outpost."
@@ -71,6 +76,7 @@
 			icon: "minecraft:totem_of_undying"
 			x: 3.0d
 			y: 0.0d
+			subtitle: "Find a woodland mansion."
 			description: ["Somebody lives there. Nobody should.", "Find a woodland mansion."]
 			dependencies: ["658A300A7A8D42C9"]
 			id: "DF9D715E6139946A"
@@ -99,6 +105,7 @@
 			icon: "minecraft:prismarine"
 			x: 4.5d
 			y: 0.0d
+			subtitle: "Find an ocean monument."
 			description: ["Deep, wet, and watched by elders.", "Find an ocean monument."]
 			dependencies: ["DF9D715E6139946A"]
 			id: "F2CDC6BD8A252BEB"
@@ -127,6 +134,7 @@
 			icon: "minecraft:sculk_shrieker"
 			x: 6.0d
 			y: 0.0d
+			subtitle: "Find an ancient city."
 			description: ["Don't breathe loudly.", "Find an ancient city."]
 			dependencies: ["F2CDC6BD8A252BEB"]
 			id: "C90DC73B984A2830"
@@ -150,6 +158,7 @@
 			icon: "minecraft:brush"
 			x: 7.5d
 			y: 0.0d
+			subtitle: "Find trail ruins."
 			description: [
 				"Someone dug here a thousand years ago, and left their dreams buried."
 				"Find trail ruins."
@@ -176,6 +185,7 @@
 			icon: "minecraft:mossy_cobblestone"
 			x: 9.0d
 			y: 0.0d
+			subtitle: "Find a jungle temple."
 			description: ["Vines, arrows, a lever with a mind of its own.", "Find a jungle temple."]
 			dependencies: ["71D3CBBC4149E130"]
 			id: "860A13F4D28993EE"
@@ -200,6 +210,7 @@
 			icon: "minecraft:sandstone"
 			x: 10.5d
 			y: 0.0d
+			subtitle: "Find a desert pyramid."
 			description: ["Sand covers the bones of a fine idea.", "Find a desert pyramid."]
 			dependencies: ["860A13F4D28993EE"]
 			id: "FFA0CD4F3747F731"

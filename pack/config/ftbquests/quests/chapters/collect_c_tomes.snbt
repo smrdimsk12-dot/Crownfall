@@ -1,18 +1,20 @@
 {
 	id: "F4D6707B90C3350E"
 	group: "83F21731E8370B9A"
-	order_index: 48
+	order_index: 50
 	filename: "collect_c_tomes"
 	title: "Tomes and Lore"
 	icon: "minecraft:written_book"
 	default_quest_shape: ""
 	default_hide_dependency_lines: false
+	subtitle: ["Collect tomes, relics and curiosities."]
 	quests: [
 		{
 			title: "Tome: The Burned Village"
 			icon: "minecraft:written_book"
 			x: 0.0d
 			y: 0.0d
+			subtitle: "Find the tome in the ruin where it lies."
 			description: [
 				"A notebook found in the ashes. Someone was writing to a daughter."
 				"Find the tome in the ruin where it lies."
@@ -44,6 +46,7 @@
 			icon: "minecraft:written_book"
 			x: 1.5d
 			y: 0.0d
+			subtitle: "Find the tome in the ruin where it lies."
 			description: [
 				"Five guardians, five oaths, one king."
 				"Find the tome in the ruin where it lies."
@@ -76,6 +79,7 @@
 			icon: "minecraft:written_book"
 			x: 3.0d
 			y: 0.0d
+			subtitle: "Find the tome in the ruin where it lies."
 			description: [
 				"A child's songbook. The last page is torn out."
 				"Find the tome in the ruin where it lies."
@@ -108,6 +112,7 @@
 			icon: "minecraft:written_book"
 			x: 4.5d
 			y: 0.0d
+			subtitle: "Find the tome in the ruin where it lies."
 			description: [
 				"A smith's log. \"I made it too well.\""
 				"Find the tome in the ruin where it lies."
@@ -140,6 +145,7 @@
 			icon: "minecraft:written_book"
 			x: 6.0d
 			y: 0.0d
+			subtitle: "Find the tome in the ruin where it lies."
 			description: [
 				"A ship's log with a little drawing at the bottom."
 				"Find the tome in the ruin where it lies."
@@ -172,6 +178,7 @@
 			icon: "minecraft:written_book"
 			x: 7.5d
 			y: 0.0d
+			subtitle: "Find the tome in the ruin where it lies."
 			description: [
 				"Letters to a friend who didn't write back."
 				"Find the tome in the ruin where it lies."
@@ -204,6 +211,7 @@
 			icon: "minecraft:written_book"
 			x: 9.0d
 			y: 0.0d
+			subtitle: "Find the tome in the ruin where it lies."
 			description: [
 				"She idolised him. It's all over the pages."
 				"Find the tome in the ruin where it lies."
@@ -236,6 +244,7 @@
 			icon: "minecraft:written_book"
 			x: 10.5d
 			y: 0.0d
+			subtitle: "Find the tome in the ruin where it lies."
 			description: [
 				"What he wrote when no one would read it."
 				"Find the tome in the ruin where it lies."
@@ -268,6 +277,7 @@
 			icon: "minecraft:enchanted_book"
 			x: 12.0d
 			y: 0.0d
+			subtitle: "Read every tome."
 			description: ["The whole story, read.", "Read every tome."]
 			dependencies: [
 				"705841657C9D674B"

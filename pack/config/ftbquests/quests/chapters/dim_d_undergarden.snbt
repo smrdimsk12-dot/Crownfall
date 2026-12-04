@@ -1,18 +1,22 @@
 {
 	id: "A21FEC093D358028"
 	group: "420247115BC5180C"
-	order_index: 18
+	order_index: 20
 	filename: "dim_d_undergarden"
 	title: "The Undergarden"
 	icon: "undergarden:depthrock"
 	default_quest_shape: ""
 	default_hide_dependency_lines: false
+	subtitle: [
+		"Realms beyond the overworld. Each opens when you beat the previous tier's boss."
+	]
 	quests: [
 		{
 			title: "Fungus Skies"
 			icon: "undergarden:catalyst"
 			x: 0.0d
 			y: 0.0d
+			subtitle: "Enter the Undergarden."
 			description: ["No sun, only bright mushrooms.", "Enter the Undergarden."]
 			id: "AA2FEA47667D110D"
 			tasks: [
@@ -41,6 +45,7 @@
 			icon: "undergarden:rotwalker_spawn_egg"
 			x: 1.5d
 			y: -0.75d
+			subtitle: "Slay rotwalkers."
 			description: ["Slow, soft and very patient.", "Slay rotwalkers."]
 			dependencies: ["AA2FEA47667D110D"]
 			id: "54DE27CCED082F5A"
@@ -65,6 +70,7 @@
 			icon: "undergarden:scintling_spawn_egg"
 			x: 3.0d
 			y: -0.75d
+			subtitle: "Slay scintlings."
 			description: ["They glow, then they bite.", "Slay scintlings."]
 			dependencies: ["54DE27CCED082F5A"]
 			id: "A86B979C8C1E6CA2"
@@ -89,6 +95,7 @@
 			icon: "undergarden:muncher_spawn_egg"
 			x: 3.0d
 			y: 0.75d
+			subtitle: "Defeat a Muncher."
 			description: ["A mouth with legs. Run.", "Defeat a Muncher."]
 			dependencies: ["54DE27CCED082F5A"]
 			id: "F8265F944B07A3AE"
@@ -118,6 +125,7 @@
 			icon: "undergarden:forgotten_guardian_spawn_egg"
 			x: 4.5d
 			y: 0.0d
+			subtitle: "Defeat the Forgotten Guardian."
 			description: ["It guards the oldest door.", "Defeat the Forgotten Guardian."]
 			dependencies: ["F8265F944B07A3AE", "A86B979C8C1E6CA2"]
 			id: "78EC9B47798B9757"
@@ -147,6 +155,7 @@
 			icon: "undergarden:forgotten_block"
 			x: 1.5d
 			y: 0.75d
+			subtitle: "Find a catacomb."
 			description: ["Long dead, still keeping house.", "Find a catacomb."]
 			dependencies: ["AA2FEA47667D110D"]
 			id: "AA75494ADAE762EF"

@@ -1,18 +1,22 @@
 {
 	id: "57CF70DD51A58511"
 	group: "E2258AA71B17E0A3"
-	order_index: 6
+	order_index: 8
 	filename: "main_t6"
 	title: "Chapter VI: Warlord"
 	icon: "crownfall:shard_of_stone"
 	default_quest_shape: ""
 	default_hide_dependency_lines: false
+	subtitle: [
+		"Tier 6, Warlord (level 62-75). Goal: the Storm Paladin, then the Ender Dragon."
+	]
 	quests: [
 		{
 			title: "The Otherside"
 			icon: "minecraft:sculk"
 			x: 0.0d
 			y: -1.5d
+			subtitle: "Cross into the Otherside."
 			description: [
 				"The Deep Dark is quiet in the way a held breath is quiet."
 				"Cross into the Otherside."
@@ -45,6 +49,7 @@
 			icon: "undergarden:depthrock"
 			x: 0.0d
 			y: 0.0d
+			subtitle: "Descend to the Undergarden."
 			description: ["Fungus, forgotten gods and blind fish.", "Descend to the Undergarden."]
 			dependencies: ["9ABC790A1186991D"]
 			id: "988E15D4F982DC0D"
@@ -74,6 +79,7 @@
 			icon: "crownfall:hollow_cultist_spawn_egg"
 			x: 0.0d
 			y: 1.5d
+			subtitle: "Aldric insists on coming. He doesn't say why."
 			description: [
 				"The tomb of all the kings who swore false oaths."
 				"Aldric insists on coming. He doesn't say why."
@@ -106,6 +112,7 @@
 			icon: "crownfall:grave_hound_spawn_egg"
 			x: 1.5d
 			y: -1.5d
+			subtitle: "Put them down."
 			description: ["They smell of old iron and older promises.", "Put them down."]
 			dependencies: ["E4A2CCF4D624DA4A"]
 			id: "12802B6C4CF7A08D"
@@ -136,6 +143,7 @@
 			icon: "crownfall:hollow_cultist_spawn_egg"
 			x: 1.5d
 			y: 0.0d
+			subtitle: "Silence them."
 			description: ["They chant a king's name that nobody else remembers.", "Silence them."]
 			dependencies: ["E4A2CCF4D624DA4A"]
 			id: "A5C432262CE04AB6"
@@ -166,6 +174,7 @@
 			icon: "minecraft:sculk_catalyst"
 			x: 1.5d
 			y: 1.5d
+			subtitle: "Slay the Warden."
 			description: ["You are not supposed to wake this. You will, anyway.", "Slay the Warden."]
 			dependencies: ["66D3B404775A07FB"]
 			optional: true
@@ -196,6 +205,7 @@
 			icon: "crownfall:crypt_lantern_spawn_egg"
 			x: 3.0d
 			y: 0.0d
+			subtitle: "Pop them before they lead you."
 			description: [
 				"Little floating lights that lead the careless downward."
 				"Pop them before they lead you."
@@ -220,15 +230,74 @@
 			]
 		}
 		{
-			title: "The Hollow King"
-			icon: "crownfall:hollow_king_spawn_egg"
+			title: "Prepare for the Hollow King"
+			icon: "crownfall:abyssal_chestplate"
 			x: 4.5d
 			y: 0.0d
+			subtitle: "Gear check before the Hollow King"
+			description: [
+				"&6Recommended level: &f64-70"
+				"&6Armor: &fFull Abyssal Iron armor."
+				"&6Weapon: &fAbyssal greatsword, poleaxe or waraxe, plus an Abyssal shield."
+				"&6Bring: &fTorches or glowstone, night vision potions, healing potions, golden apples, food."
+				"&6Trinkets: &fAbyssal Signet, Crypt-Lantern Charm (a little light follows you), Hound Tag."
+				"&aTip: Phase 1 is a lit duel: block his sword and shield bash. Light everything."
+				"&aTip: At half health he puts out the lights and hunts by sound. Bring your own light and walk, do not sprint."
+				"&aTip: He calls crypt-lanterns: pop them fast so they do not lead you astray. Control the adds, then hit him."
+			]
+			dependencies: ["43FF22A3D5E6C443"]
+			id: "CAB69C84EEC3EEFF"
+			tasks: [
+				{
+					id: "6B09D8C384C739C4"
+					type: "item"
+					item: {id: "crownfall:abyssal_helmet", Count: 1}
+					count: 1L
+				}
+				{
+					id: "746ABCF9E0721626"
+					type: "item"
+					item: {id: "crownfall:abyssal_chestplate", Count: 1}
+					count: 1L
+				}
+				{
+					id: "9906A568BF13B720"
+					type: "item"
+					item: {id: "crownfall:abyssal_leggings", Count: 1}
+					count: 1L
+				}
+				{
+					id: "E7619C2E0943EFA1"
+					type: "item"
+					item: {id: "crownfall:abyssal_boots", Count: 1}
+					count: 1L
+				}
+				{
+					id: "F448EF948A41B2DA"
+					type: "item"
+					item: {id: "crownfall:abyssal_shield", Count: 1}
+					count: 1L
+				}
+			]
+			rewards: [
+				{
+					id: "A513611B9A5D528F"
+					type: "random"
+					table_id: 1998301533090082370L
+				}
+			]
+		}
+		{
+			title: "The Hollow King"
+			icon: "crownfall:hollow_king_spawn_egg"
+			x: 6.0d
+			y: 0.0d
+			subtitle: "Ser Hollin the Steadfast waited a very long time."
 			description: [
 				"\"Aldric. You came. You always came, in the end.\""
 				"Ser Hollin the Steadfast waited a very long time."
 			]
-			dependencies: ["43FF22A3D5E6C443"]
+			dependencies: ["CAB69C84EEC3EEFF"]
 			size: 1.5d
 			id: "73ACA9332A26E667"
 			tasks: [
@@ -255,8 +324,9 @@
 		{
 			title: "The Shard of Stone"
 			icon: "crownfall:shard_of_stone"
-			x: 6.0d
+			x: 7.5d
 			y: 0.0d
+			subtitle: "He holds it a long time before he lets you hold the shard."
 			description: [
 				"Aldric's old knight's spur, kept all these years by the friend he abandoned."
 				"He holds it a long time before he lets you hold the shard."
@@ -294,8 +364,9 @@
 		{
 			title: "The Shattered Sky"
 			icon: "minecraft:elytra"
-			x: 7.5d
+			x: 9.0d
 			y: 0.0d
+			subtitle: "Climb to the Shattered Sky."
 			description: [
 				"High above, a sky empire still falls, slowly, forever."
 				"Climb to the Shattered Sky."
