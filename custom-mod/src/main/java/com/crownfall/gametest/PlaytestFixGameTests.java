@@ -86,4 +86,17 @@ public final class PlaytestFixGameTests {
         }
         h.succeed();
     }
+
+    @GameTest(template = PLATFORM)
+    public static void structureBarrelsAndChestsGetLoot(GameTestHelper h) {
+        var proc = new com.crownfall.world.FillChestsProcessor(ResourceLocation.fromNamespaceAndPath(Crownfall.MOD_ID, "chests/bandit_fort"));
+        var settings = new net.minecraft.world.level.levelgen.structure.templatesystem.StructurePlaceSettings();
+        for (var block : new net.minecraft.world.level.block.Block[]{net.minecraft.world.level.block.Blocks.CHEST,
+                net.minecraft.world.level.block.Blocks.TRAPPED_CHEST, net.minecraft.world.level.block.Blocks.BARREL}) {
+            var info = new net.minecraft.world.level.levelgen.structure.templatesystem.StructureTemplate.StructureBlockInfo(BlockPos.ZERO, block.defaultBlockState(), null);
+            var out = proc.processBlock(h.getLevel(), BlockPos.ZERO, BlockPos.ZERO, info, info, settings);
+            h.assertTrue(out != null && out.nbt() != null && out.nbt().getString("LootTable").equals("crownfall:chests/bandit_fort"), block + " gets the loot table");
+        }
+        h.succeed();
+    }
 }

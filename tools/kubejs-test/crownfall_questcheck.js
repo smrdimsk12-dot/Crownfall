@@ -72,3 +72,17 @@ ServerEvents.commandRegistry(event => {
     console.info('QCHECK structures within 1500 of spawn ' + spawn.toShortString() + ': ' + near.length + ' of ' + total + ' types: ' + near.join(', '))
     return 1 }))
 })
+
+ServerEvents.commandRegistry(event => {
+  let { commands: Commands } = event
+  event.register(Commands.literal('crownfall_starts').requires(s => s.hasPermission(2)).executes(ctx => {
+    let level = ctx.source.server.overworld()
+    let spawn = level.getSharedSpawnPos()
+    let cx = spawn.getX() >> 4, cz = spawn.getZ() >> 4, R = 16, starts = {}, n = 0
+    for (let x = -R; x <= R; x++) for (let z = -R; z <= R; z++) {
+      let c = level.getChunk(cx + x, cz + z)
+      c.getAllStarts().forEach((st, start) => { if (start.isValid()) { n++; let k = String(st.toString()); starts[k] = (starts[k] || 0) + 1 } })
+    }
+    console.info('QCHECK starts within ' + R + ' chunks of spawn ' + spawn.toShortString() + ': ' + n + ' ' + JSON.stringify(starts))
+    return 1 }))
+})

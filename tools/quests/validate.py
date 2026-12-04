@@ -163,6 +163,9 @@ def main():
     if unknown_ns:
         for ns, v in sorted(unknown_ns.items()): errs.append("unknown namespace %s: %s" % (ns, sorted(v)[:3]))
     check_reward_tiers(errs)
+    # FTB Quests reads ids with Long.parseLong(hex, 16): an id starting 8-F fails and is re-rolled on every load.
+    bad = sorted(i for i in ids if isinstance(i, str) and len(i) == 16 and i[0] in "89ABCDEF")
+    if bad: errs.append("%d object ids start with 8-F (FTB Quests can't parse them), e.g. %s" % (len(bad), bad[:3]))
     total = sum(counts.values())
     print("quests per group:"); [print("  %-36s %d" % kv) for kv in counts.items()]
     print("total quests:", total, "| chapters:", len(per_chapter), "| unique ids:", len(ids), "| pending crownfall ids used:", len([c for c in crown if c in pend]))
