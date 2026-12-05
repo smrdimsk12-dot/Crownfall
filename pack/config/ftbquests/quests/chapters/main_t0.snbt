@@ -270,7 +270,7 @@
 				{
 					id: "5A8233A1320F3AB7"
 					type: "structure"
-					structure: "minecraft:village_plains"
+					structure: "#crownfall:any_village"
 				}
 			]
 			rewards: [

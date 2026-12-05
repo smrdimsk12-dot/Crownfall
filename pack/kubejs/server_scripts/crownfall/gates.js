@@ -108,7 +108,9 @@ EntityEvents.death(event => {
   if (!n) return
   let e = event.entity
   event.level.getPlayers().forEach(p => {
-    if (p.distanceToEntity(e) <= GATE_BOSS_RADIUS) global.crownfallGrantGate(p, n, 'defeated ' + id)
+    if (p.distanceToEntity(e) > GATE_BOSS_RADIUS) return
+    global.crownfallGrantGate(p, n, 'defeated ' + id)
+    if (global.crownfallBossPack) p.give(global.crownfallBossPack(n))
   })
 })
 
@@ -129,6 +131,9 @@ for (let t = 2; t <= GATE_COUNT + 1; t++) {
 global.crownfallStackHasTier = (stack, t) => global.CROWNFALL_TIER_SETS[t].contains(stack.getItemHolder())
 
 global.crownfallRegisterRestrictions = () => {
+  // marko 2026-12-05: no item locks any more. Anyone can carry, wear and use anything; only dimensions stay
+  // behind the story bosses (startup crownfall_gates_startup.js). Set CROWNFALL_ITEM_LOCKS = true to bring them back.
+  if (!global.CROWNFALL_ITEM_LOCKS) { console.info('[crownfall-gates] item locks off (dimension gates only)'); return }
   for (let n = 1; n < GATE_COUNT + 1; n++) {
     let tier = n + 1
     let r = new $Restriction(gateStage(n))

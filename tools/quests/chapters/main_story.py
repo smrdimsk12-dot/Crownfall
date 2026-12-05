@@ -10,7 +10,7 @@ t0 = chapter("t0", "Prologue: Ashes of Hollowmere", "minecraft:wooden_sword", [
  Q("dodge", "Roll With It", ["Aldric: \"The ones who die young stand still. Learn to dodge.\"", "Fight a skeleton, and live."], kill("minecraft:skeleton", 3), [xpr(30)], icon="minecraft:bow"),
  Q("hearth", "A Roof Over Your Head", ["A bed, a door, a fire. It is not a castle, but it is yours.", "Light a campfire and hang a door. Any race can keep a hearth."], item("minecraft:campfire"), [crate("crate_t0")], after=["first_night"], icon="minecraft:oak_door"),
  Q("iron", "Iron in the Hands", ["Smelt your first iron. The kingdom was built on it, and unbuilt by it too.", "Aldric looks away when you light the furnace."], item("minecraft:iron_ingot"), [xpr(40)], after=["tools"], icon="minecraft:iron_ingot"),
- Q("waystone_dream", "The Wide World", ["The old roads are overgrown, but they still go somewhere.", "Find a village that still has people in it."], struct("minecraft:village_plains"), [coins("copper", 8)], after=["dodge"], icon="minecraft:map"),
+ Q("waystone_dream", "The Wide World", ["The old roads are overgrown, but they still go somewhere.", "Find a village that still has people in it."], struct("#crownfall:any_village"), [coins("copper", 8)], after=["dodge"], icon="minecraft:map"),
  Q("ready", "Ready for the Road", ["Aldric shoulders his pack. \"Earn your spurs and I'll show you where the shards went.\"", "First, the Bandit Fort to the east. They took everything."], kill("minecraft:creeper", 3), [crate("crate_t0"), xpr(60)], after=["iron", "hearth", "waystone_dream", "calling"], icon="minecraft:golden_boots"),
 ])
 

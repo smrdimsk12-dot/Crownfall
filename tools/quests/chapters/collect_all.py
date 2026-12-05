@@ -58,7 +58,7 @@ oaths = chapter("c_oaths", "Oath Trials", "minecraft:lectern", oq)
 
 # ---------- Tomes (lore) ----------
 TOMES = [
- ("prologue", "Tome: The Burned Village", "A notebook found in the ashes. Someone was writing to a daughter.", struct("minecraft:village_plains")),
+ ("prologue", "Tome: The Burned Village", "A notebook found in the ashes. Someone was writing to a daughter.", struct("#crownfall:any_village")),
  ("pentarchy", "Tome: The Pentarchy", "Five guardians, five oaths, one king.", struct("crownfall:ruined_cathedral")),
  ("elowen", "Tome: Elowen's Songs", "A child's songbook. The last page is torn out.", struct("crownfall:heartwood_glade")),
  ("brannoc", "Tome: Brannoc's Regret", "A smith's log. \"I made it too well.\"", struct("crownfall:great_forge")),

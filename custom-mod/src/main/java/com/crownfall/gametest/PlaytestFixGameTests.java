@@ -138,4 +138,15 @@ public final class PlaytestFixGameTests {
         h.assertTrue(inv.countItem(net.minecraft.world.item.Items.DIRT) == 5, "unmatched items kept");
         h.succeed();
     }
+
+    @GameTest(template = PLATFORM)
+    public static void adventurerPacksOpenIntoLoot(GameTestHelper h) {
+        for (var pack : java.util.List.of(com.crownfall.registry.EndgameItems.REWARD_CRATE_COMMON, com.crownfall.registry.EndgameItems.REWARD_CRATE_RARE,
+                com.crownfall.registry.EndgameItems.REWARD_CRATE_EPIC, com.crownfall.registry.EndgameItems.REWARD_CRATE_LEGENDARY)) {
+            var bag = (com.crownfall.item.LootBagItem) pack.get();
+            h.assertTrue(h.getLevel().getServer().getLootData().getLootTable(bag.table()) != net.minecraft.world.level.storage.loot.LootTable.EMPTY, bag.table() + " exists");
+            h.assertTrue(bag.roll(h.getLevel(), net.minecraft.world.phys.Vec3.atCenterOf(h.absolutePos(net.minecraft.core.BlockPos.ZERO)), null).size() >= 3, bag.table() + " gives at least 3 stacks");
+        }
+        h.succeed();
+    }
 }

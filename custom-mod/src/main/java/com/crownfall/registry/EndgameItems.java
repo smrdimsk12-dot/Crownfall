@@ -180,7 +180,8 @@ public final class EndgameItems {
             new Item.Properties().stacksTo(1).rarity(Rarity.UNCOMMON), "item.crownfall.banner_of_the_realm"));
 
     private static FlavourItem crate(String grade, Rarity rarity) {
-        return new FlavourItem(new Item.Properties().stacksTo(16).rarity(rarity), "item.crownfall.reward_crate");
+        return new com.crownfall.item.LootBagItem(new Item.Properties().stacksTo(16).rarity(rarity), "item.crownfall.reward_crate",
+                new net.minecraft.resources.ResourceLocation("crownfall", "packs/" + grade));
     }
 
     public static final RegistryObject<net.minecraft.world.level.block.Block> BOUNTY_BOARD = ModBlocks.block("bounty_board",

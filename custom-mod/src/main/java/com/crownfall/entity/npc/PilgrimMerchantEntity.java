@@ -104,6 +104,8 @@ public class PilgrimMerchantEntity extends WanderingTrader implements GeoEntity 
         shelf.add(offer(new ItemStack(Items.EMERALD, 14), new ItemStack(ModItems.PILGRIMS_PENDANT.get()), 1, 10));
         shelf.add(offer(new ItemStack(Items.EMERALD, 16), new ItemStack(ModItems.LUCKY_HORSESHOE.get()), 1, 10));
         shelf.add(offer(new ItemStack(Items.EMERALD, 16), new ItemStack(ModItems.WAYWATCHER_LANTERN.get()), 1, 10));
+        offers.add(offer(new ItemStack(Items.EMERALD, 8), new ItemStack(EndgameItems.REWARD_CRATE_COMMON.get()), 4, 5)); // Adventurer's Pack, always
+        shelf.add(offer(new ItemStack(Items.EMERALD, 24), new ItemStack(EndgameItems.REWARD_CRATE_RARE.get()), 2, 10)); // Veteran's Pack
         shelf.add(offer(new ItemStack(Items.EMERALD, 1), new ItemStack(Items.BREAD, 4), 12, 1));
         shelf.add(offer(new ItemStack(Items.EMERALD, 2), new ItemStack(Items.ARROW, 16), 8, 1));
         Collections.shuffle(shelf, new java.util.Random(random.nextLong()));

@@ -182,11 +182,11 @@ final class EndgameData {
         coin(l, EndgameItems.GOLD_COIN, "Gold Coin", "Stamped with a sword. An old keepsake, not money: trade with emeralds.");
         coin(l, EndgameItems.CROWN_COIN, "Crown Coin", "A heavy coin with a five-point crown and a purple rim. A quest token.");
         coin(l, EndgameItems.COIN_POUCH, "Coin Pouch", "A leather drawstring pouch with two coins peeking out.");
-        l.add(EndgameItems.REWARD_CRATE_COMMON.get(), "Common Reward Crate");
-        l.add(EndgameItems.REWARD_CRATE_RARE.get(), "Rare Reward Crate");
-        l.add(EndgameItems.REWARD_CRATE_EPIC.get(), "Epic Reward Crate");
-        l.add(EndgameItems.REWARD_CRATE_LEGENDARY.get(), "Legendary Reward Crate");
-        l.add("item.crownfall.reward_crate.desc", "A quest reward. Opened by the quest book.");
+        l.add(EndgameItems.REWARD_CRATE_COMMON.get(), "Adventurer's Pack");
+        l.add(EndgameItems.REWARD_CRATE_RARE.get(), "Veteran's Pack");
+        l.add(EndgameItems.REWARD_CRATE_EPIC.get(), "Hero's Pack");
+        l.add(EndgameItems.REWARD_CRATE_LEGENDARY.get(), "Royal Pack");
+        l.add("item.crownfall.reward_crate.desc", "Right-click to open. Supplies, gems and enchanted gear.");
         coin(l, EndgameItems.SKILL_TOME, "Skill Tome", "A thick book with a star on the cover: skill points.");
         coin(l, EndgameItems.RESPEC_SCROLL, "Respec Scroll", "A scroll with a circular arrow. Start your choices again.");
         coin(l, EndgameItems.RECIPE_SCROLL, "Recipe Scroll", "A scroll with a hammer mark and a wax seal.");

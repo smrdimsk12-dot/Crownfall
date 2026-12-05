@@ -14,8 +14,10 @@ function crownfallHasGate(player, stage) {
 }
 
 ItemEvents.tooltip(event => {
+  // marko 2026-12-05: items are not locked any more (only dimensions), so no "Locked" line.
+  const CROWNFALL_ITEM_LOCKS = false
   let tiers = global.CROWNFALL_TOOLTIP_TIERS
-  if (!tiers) return
+  if (!CROWNFALL_ITEM_LOCKS || !tiers) return
   Object.keys(tiers).forEach(key => {
     let tier = Number(key)
     let gate = 'crownfall:gate_' + (tier - 1)

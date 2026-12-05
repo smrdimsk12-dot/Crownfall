@@ -556,6 +556,7 @@ public class ModLang extends LanguageProvider {
         add("key.crownfall.pickup_manual", "Pick up items (hold)");
         add("message.crownfall.pickup.on", "Auto-pickup: ON");
         add("message.crownfall.pickup.off", "Auto-pickup: OFF (only tops up stacks you carry; hold Left Alt to pick up)");
+        add("message.crownfall.pack_opened", "Opened %s");
         add("message.crownfall.death_restore", "Your gear is back where it was");
         add("dialogue.crownfall.ser_aldric.follow", "Lead on. I'll keep up.");
         add("dialogue.crownfall.ser_aldric.next", "§6Next step:§r %s");

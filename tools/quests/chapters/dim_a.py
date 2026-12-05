@@ -4,7 +4,7 @@ def D(key, title, icon, tier, quests):
     return chapter("d_" + key, title, icon, quests)
 
 ow = D("overworld", "The Realm: Overworld", "minecraft:grass_block", 0, [
- Q("village", "Where People Still Live", ["Smoke from a chimney. Bread. A dog that barks at you and then loves you.", "Find a village."], struct("minecraft:village_plains"), [coins("copper", 5)], after=[], icon="minecraft:bell"),
+ Q("village", "Where People Still Live", ["Smoke from a chimney. Bread. A dog that barks at you and then loves you.", "Find a village."], struct("#crownfall:any_village"), [coins("copper", 5)], after=[], icon="minecraft:bell"),
  Q("pillage", "Outposts", ["Pillagers don't build for beauty. They build for watching.", "Find an outpost."], struct("minecraft:pillager_outpost"), [xpr(50), coins("copper", 8)], icon="minecraft:crossbow"),
  Q("mansion", "The Woodland Mansion", ["Somebody lives there. Nobody should.", "Find a woodland mansion."], struct("minecraft:mansion"), [crate("crate_t2"), xpr(150)], icon="minecraft:totem_of_undying"),
  Q("monument", "Ocean Monument", ["Deep, wet, and watched by elders.", "Find an ocean monument."], struct("minecraft:monument"), [crate("crate_t2"), xpr(150)], icon="minecraft:prismarine"),

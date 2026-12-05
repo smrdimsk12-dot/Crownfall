@@ -62,7 +62,7 @@ hash = "4d5f2d0cdf5ad849feafa16f339d2538216ec5ecea5808259e7cdc0161b17f7a"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/collect_c_tomes.snbt"
-hash = "9ee3ea0a9ec78d45a143a1b83a300848bb524014a6e52a5c8046d965bddf85a3"
+hash = "8b3d7dc828c9b02f54da818dc22fb9ccfc4bf2c1262c37d1fdbde63a6a9f8745"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/collect_c_trinkets.snbt"
@@ -110,7 +110,7 @@ hash = "1296517cfe21eae04d03020ad883653f835c6cd43035db7d903f44247a1c09e3"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/dim_d_overworld.snbt"
-hash = "adfe6a359cb9b0140883d677dbc24edefa99269d0f9e5c04a38cf8c51abbd42f"
+hash = "016b22012d865d39c3009720783afa21519daf484050e96dc10b238687459364"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/dim_d_shattered_sky.snbt"
@@ -174,7 +174,7 @@ hash = "4c780f8593868483477b0af7aa81a7fc2e633c9f2475e83c1b292733b00f59ca"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/main_t0.snbt"
-hash = "29f5e015de2ecc513a5d1dbcb55d62f20a1ab82859b32ce22af8b639c2282e18"
+hash = "7eb13830cb8df87106ee4c4cc8c04c72f92e5aea28e66a50bf77d7dd7037c09b"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/main_t1.snbt"
@@ -330,7 +330,7 @@ hash = "3b02d5df996a089cfe3a76bb4e7cb17a40dbcda6c0a7ddf263bb4389d9137ae2"
 
 [[files]]
 file = "config/improvedmobs/common.toml"
-hash = "55ea1720f5bb8c750b964f4cce3c2781fc5f39001e222360ab6964f0c6b1a92a"
+hash = "6885c8e473f7f0eb5f8ba7247280854e7bafb4394d40ceb168a6d8fb05c804f2"
 
 [[files]]
 file = "config/incontrol/areas.json"
@@ -378,7 +378,7 @@ hash = "558fa190dda335f33af5d7627264ada48b19ffdeeef3357104ed745910842d1f"
 
 [[files]]
 file = "kubejs/client_scripts/crownfall_tooltips.js"
-hash = "186303c20e1b8a00b589a8e34885354fbc12ecb039293bbcb1abb39bec42a245"
+hash = "7ea843b4ead15b1343f50d1675b83e2988304fd050cc8cc2724083c758f92011"
 
 [[files]]
 file = "kubejs/data/aether/leveling_settings/dimensions/the_aether.json"
@@ -407,6 +407,10 @@ hash = "1c2503a5390dc8a0e251a02dec5b9c08fb8ae0af3645947a35a01a84786c77c8"
 [[files]]
 file = "kubejs/data/corn_delight/loot_modifiers/village_house.json"
 hash = "ca39b9a991dedecb2b7ab28bea16cfc82e9c735971e245b47aadda5bc9c23797"
+
+[[files]]
+file = "kubejs/data/crownfall/tags/worldgen/structure/any_village.json"
+hash = "df07c5904b1661ad1714a022b4caa4c684d38e06db828530ffae4c99a706dfb7"
 
 [[files]]
 file = "kubejs/data/deeperdarker/leveling_settings/dimensions/otherside.json"
@@ -450,7 +454,7 @@ hash = "8c1d5b58754ddf6fd22fe601ca333bce9fc7af75dc793e59e12afbaa8e4d133b"
 
 [[files]]
 file = "kubejs/server_scripts/crownfall/gates.js"
-hash = "7ca11beaea3c5f788e383f9c0486b3ddeeb16eb0c3bc7d0d51ab4ae17e984645"
+hash = "c158e8354945d4863426c96ca30d38db560b06172c4228929d654131ed6ba892"
 
 [[files]]
 file = "kubejs/server_scripts/crownfall/generated_item_tiers.js"
@@ -462,7 +466,11 @@ hash = "6641d416be4e6db5bb3b2eab24de8b2bb34a18cc009264183b74651077eeb8a4"
 
 [[files]]
 file = "kubejs/server_scripts/crownfall/loot.js"
-hash = "fc80f48d152fd38c09677739e3a55e520489335d3a5dd4c137f3d23a195015dd"
+hash = "b97020a98e04d30e010a3d1d26ce62aef2cfd35806db27b7aa2e62bf68246227"
+
+[[files]]
+file = "kubejs/server_scripts/crownfall/packs.js"
+hash = "5ce617a63bfb99ed3fb24c65fc17e41d94a9fbfc764fd32f72d12dba2b28151c"
 
 [[files]]
 file = "kubejs/server_scripts/no_dragons.js"
@@ -877,8 +885,8 @@ hash = "6a62d8663df5fe33f18c8a0d3784a3aab183b252c620c45fc98e677a71b06cde"
 metafile = true
 
 [[files]]
-file = "mods/crownfall-0.3.0-alpha.19.jar"
-hash = "f0488bcdd2f152c02c64f4399727ea604a42a3891af08578d61d0eaabaef7ea4"
+file = "mods/crownfall-0.3.0-alpha.20.jar"
+hash = "e13fe683f12dea51bed7b6e9d61870ee2a1bf94a5f2a4bfa403c551135c83395"
 
 [[files]]
 file = "mods/cultural-delights.pw.toml"

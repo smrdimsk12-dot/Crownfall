@@ -137,6 +137,9 @@ def main():
     slugs = {p.name[:-8] for p in MODS.glob("*.pw.toml")} | {p.name.split("-0")[0] for p in MODS.glob("crownfall*")}
     for f, k, v in refs:
         if not v or ":" not in v: errs.append("%s: bad %s id %r" % (f, k, v)); continue
+        if v.startswith("#"):  # tag reference (e.g. #crownfall:any_village in kubejs/data); not a registry id
+            if not (ROOT / "pack/kubejs/data" / v[1:].split(":")[0]).exists() and not v.startswith("#minecraft:"): errs.append("%s: tag %s has no kubejs data" % (f, v))
+            continue
         ns = v.split(":")[0]
         if ns == "crownfall": crown.add(v); continue
         if ns not in NS: unknown_ns[ns].add(v)

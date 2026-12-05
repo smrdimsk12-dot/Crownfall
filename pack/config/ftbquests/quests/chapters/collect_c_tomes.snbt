@@ -24,7 +24,7 @@
 				{
 					id: "5ABD553661FFF01C"
 					type: "structure"
-					structure: "minecraft:village_plains"
+					structure: "#crownfall:any_village"
 				}
 			]
 			rewards: [
