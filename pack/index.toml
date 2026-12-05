@@ -346,7 +346,7 @@ hash = "85b936ffa1d6621139f1853765807709bd444fd39330ddfd9ed980db75cf05d4"
 
 [[files]]
 file = "config/modernfix-mixins.properties"
-hash = "175c660d5d37474f9eb30c764f4ecb4ac4f9b59910e2cdf468674256d0bf2b87"
+hash = "7b3e2c3e8af60feabf0f7822f3578ba20372ab8bb850271caa260fee068349d0"
 
 [[files]]
 file = "config/quark-common.toml"
@@ -363,6 +363,10 @@ hash = "5d064d34c7b1261af91665a0d6904fb87fbfc57efb6c1c46186b1cc7801cc513"
 [[files]]
 file = "kubejs/assets/kubejs/lang/en_us.json"
 hash = "ee485b3bb8f3fe32f49ccd40bfb5c735e071d14df21be035dcd677a6172030be"
+
+[[files]]
+file = "kubejs/assets/minecraft/atlases/shield_patterns.json"
+hash = "a8e797223d288e8a37c360c99805d2c29fde07b2ba3bf69ffe86d52a0136f8dd"
 
 [[files]]
 file = "kubejs/client_scripts/crownfall_generated_tooltips.js"
