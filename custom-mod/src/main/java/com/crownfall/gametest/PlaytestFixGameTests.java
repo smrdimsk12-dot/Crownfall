@@ -111,4 +111,31 @@ public final class PlaytestFixGameTests {
         h.assertTrue(com.crownfall.world.PickupControl.roomInExistingStacks(inv, new net.minecraft.world.item.ItemStack(net.minecraft.world.item.Items.DIRT)) == 0, "items you don't carry are left");
         h.succeed();
     }
+
+    @GameTest(template = PLATFORM)
+    public static void deathRestorePutsItemsBackInTheirSlots(GameTestHelper h) {
+        var p = h.makeMockPlayer();
+        var inv = p.getInventory();
+        inv.items.set(3, new net.minecraft.world.item.ItemStack(net.minecraft.world.item.Items.IRON_SWORD));
+        inv.items.set(10, new net.minecraft.world.item.ItemStack(net.minecraft.world.item.Items.APPLE, 20));
+        inv.armor.set(3, new net.minecraft.world.item.ItemStack(net.minecraft.world.item.Items.IRON_HELMET));
+        inv.offhand.set(0, new net.minecraft.world.item.ItemStack(net.minecraft.world.item.Items.SHIELD));
+        var snap = com.crownfall.world.DeathSlotRestore.snapshot(p);
+        inv.clearContent();
+        // What the vessel does: Inventory.add into first free slots, split stacks.
+        inv.items.set(0, new net.minecraft.world.item.ItemStack(net.minecraft.world.item.Items.APPLE, 10));
+        inv.items.set(1, new net.minecraft.world.item.ItemStack(net.minecraft.world.item.Items.SHIELD));
+        inv.items.set(2, new net.minecraft.world.item.ItemStack(net.minecraft.world.item.Items.IRON_HELMET));
+        inv.items.set(4, new net.minecraft.world.item.ItemStack(net.minecraft.world.item.Items.IRON_SWORD));
+        inv.items.set(5, new net.minecraft.world.item.ItemStack(net.minecraft.world.item.Items.APPLE, 10));
+        inv.items.set(6, new net.minecraft.world.item.ItemStack(net.minecraft.world.item.Items.DIRT, 5));
+        int placed = com.crownfall.world.DeathSlotRestore.restore(p, snap, false);
+        h.assertTrue(placed == 4, "4 slots restored, got " + placed);
+        h.assertTrue(inv.items.get(3).is(net.minecraft.world.item.Items.IRON_SWORD), "sword back in hotbar 4");
+        h.assertTrue(inv.items.get(10).is(net.minecraft.world.item.Items.APPLE) && inv.items.get(10).getCount() == 20, "apples merged back");
+        h.assertTrue(inv.armor.get(3).is(net.minecraft.world.item.Items.IRON_HELMET), "helmet worn");
+        h.assertTrue(inv.offhand.get(0).is(net.minecraft.world.item.Items.SHIELD), "shield in offhand");
+        h.assertTrue(inv.countItem(net.minecraft.world.item.Items.DIRT) == 5, "unmatched items kept");
+        h.succeed();
+    }
 }

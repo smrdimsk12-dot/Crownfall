@@ -63,3 +63,4 @@
 - 2026-12-04: 0.5.0-alpha.4: GraveStone Mod replaces Corpse (only the owner can open their grave; sneak on it to take items back).
 - 2026-12-04: 0.5.0-alpha.5: locked (gated) items can be picked up and stored; wearing, wielding, using and Curios slots stay blocked until the gate opens; tooltip says so.
 - 2026-12-05: 0.5.0-alpha.6 (mod 0.3.0-alpha.15): auto-pickup toggle (N) + hold-to-pick-up key (G); with auto-pickup off, items only top up stacks you already carry. Enigmatic Amulet no longer summons the Extradimensional Vessel on death, so GraveStone handles every death.
+- 2026-12-05: 0.5.0-alpha.7 (mod 0.3.0-alpha.16): deaths go back to the Enigmatic Amulet's Extradimensional Vessel (GraveStone removed): only the owner can pick it up, it keeps 50% of your XP, and the crownfall mod puts every item back in its old slot (hotbar, bag, armor, offhand, Curios rings/charms) when you pick it up. Manual pickup key defaults to Left Alt (G clashed with Essential).
