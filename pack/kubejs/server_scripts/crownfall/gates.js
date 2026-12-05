@@ -151,3 +151,36 @@ global.crownfallRegisterRestrictions = () => {
 }
 
 ServerEvents.loaded(event => global.crownfallRegisterRestrictions())
+
+// /crownfall gate give <players> <n>: grants gates 1..n in order (op). /crownfall gate take <players> <n>: removes gates n..8.
+// /crownfall gate list <players>. GameStages' own /gamestage command can't take "crownfall:gate_1" (the colon ends its argument).
+ServerEvents.commandRegistry(event => {
+  const { commands: Commands, arguments: Arguments } = event
+  let gateArg = () => Commands.argument('gate', Arguments.INTEGER.create(event))
+  let targets = () => Commands.argument('targets', Arguments.PLAYERS.create(event))
+  let highest = p => { let h = 0; for (let i = 1; i <= FINAL_GATE; i++) if ($GameStageHelper.hasStage(p, gateStage(i))) h = i; return h }
+  event.register(Commands.literal('crownfall').then(Commands.literal('gate').requires(s => s.hasPermission(2))
+    .then(Commands.literal('give').then(targets().then(gateArg().executes(ctx => {
+      let n = Math.max(0, Math.min(FINAL_GATE, Arguments.INTEGER.getResult(ctx, 'gate')))
+      let players = Arguments.PLAYERS.getResult(ctx, 'targets')
+      players.forEach(p => {
+        for (let i = 1; i <= n; i++) if (!$GameStageHelper.hasStage(p, gateStage(i))) $GameStageHelper.addStage(p, gateStage(i))
+        p.tell(Text.gold('A new road opens before you. Tier ' + (highest(p) + 1) + ' unlocked.').bold())
+        console.info('[crownfall-gates] ' + p.getName().getString() + ' given gates 1-' + n + ' by command')
+      })
+      ctx.source.sendSuccess(Text.of('Gave gates 1-' + n + ' to ' + players.size() + ' player(s).'), true)
+      return players.size()
+    }))))
+    .then(Commands.literal('take').then(targets().then(gateArg().executes(ctx => {
+      let n = Math.max(1, Arguments.INTEGER.getResult(ctx, 'gate'))
+      let players = Arguments.PLAYERS.getResult(ctx, 'targets')
+      players.forEach(p => { for (let i = n; i <= FINAL_GATE; i++) if ($GameStageHelper.hasStage(p, gateStage(i))) $GameStageHelper.removeStage(p, gateStage(i)) })
+      ctx.source.sendSuccess(Text.of('Removed gates ' + n + '-' + FINAL_GATE + ' from ' + players.size() + ' player(s).'), true)
+      return players.size()
+    }))))
+    .then(Commands.literal('list').then(targets().executes(ctx => {
+      let players = Arguments.PLAYERS.getResult(ctx, 'targets')
+      players.forEach(p => ctx.source.sendSuccess(Text.of(p.getName().getString() + ': gate ' + highest(p) + ' (tier ' + (highest(p) + 1) + ' unlocked)'), false))
+      return players.size()
+    })))))
+})

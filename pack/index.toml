@@ -454,7 +454,7 @@ hash = "8c1d5b58754ddf6fd22fe601ca333bce9fc7af75dc793e59e12afbaa8e4d133b"
 
 [[files]]
 file = "kubejs/server_scripts/crownfall/gates.js"
-hash = "c158e8354945d4863426c96ca30d38db560b06172c4228929d654131ed6ba892"
+hash = "4843fada6a0da18585f7b424198f64e54c8bc961f32033ea0b7c17cc436c9e36"
 
 [[files]]
 file = "kubejs/server_scripts/crownfall/generated_item_tiers.js"
