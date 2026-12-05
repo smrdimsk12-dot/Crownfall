@@ -1,23 +1,27 @@
 {
-	id: "A4A9CD7245CADFB7"
-	group: "CBD4F5A1379DA4D1"
-	order_index: 38
+	id: "14A9CD7245CADFB7"
+	group: "4BD4F5A1379DA4D1"
+	order_index: 40
 	filename: "skill_s_smithing"
 	title: "Smithing and the Forge"
 	icon: "minecraft:anvil"
 	default_quest_shape: ""
 	default_hide_dependency_lines: false
+	subtitle: [
+		"Side skills: cooking, smithing, farming, fishing, brewing and building."
+	]
 	quests: [
 		{
 			title: "The Forge"
 			icon: "minecraft:anvil"
 			x: 0.0d
 			y: 0.0d
+			subtitle: "Smelt iron."
 			description: ["Hammers sing better than swords.", "Smelt iron."]
-			id: "81E66F1451696EC2"
+			id: "11E66F1451696EC2"
 			tasks: [
 				{
-					id: "47DDAEB793D717DD"
+					id: "4637275D4C692006"
 					type: "advancement"
 					advancement: "minecraft:story/smelt_iron"
 					criterion: ""
@@ -25,13 +29,13 @@
 			]
 			rewards: [
 				{
-					id: "4726248448115235"
+					id: "49546C33427D7CA6"
 					type: "item"
-					item: {id: "lightmanscurrency:coin_copper", Count: 1}
-					count: 4
+					item: {id: "minecraft:emerald", Count: 1}
+					count: 2
 				}
 				{
-					id: "E8A95757D0CFA23F"
+					id: "548E57E5448824F4"
 					type: "xp"
 					xp: 30
 				}
@@ -42,12 +46,13 @@
 			icon: "minecraft:anvil"
 			x: 1.5d
 			y: 0.0d
+			subtitle: "Craft iron tools."
 			description: ["Aldric: \"A good tool will save a bad day.\"", "Craft iron tools."]
-			dependencies: ["81E66F1451696EC2"]
+			dependencies: ["11E66F1451696EC2"]
 			id: "43665966B423C09D"
 			tasks: [
 				{
-					id: "83D83E52B6B00C62"
+					id: "13D83E52B6B00C62"
 					type: "advancement"
 					advancement: "minecraft:story/iron_tools"
 					criterion: ""
@@ -55,13 +60,13 @@
 			]
 			rewards: [
 				{
-					id: "CAC4B42FAEBFEF99"
+					id: "4AC4B42FAEBFEF99"
 					type: "item"
-					item: {id: "lightmanscurrency:coin_copper", Count: 1}
-					count: 6
+					item: {id: "minecraft:emerald", Count: 1}
+					count: 3
 				}
 				{
-					id: "A3AFAFAF4E728CC8"
+					id: "23AFAFAF4E728CC8"
 					type: "xp"
 					xp: 50
 				}
@@ -72,6 +77,7 @@
 			icon: "minecraft:anvil"
 			x: 3.0d
 			y: 0.0d
+			subtitle: "Craft Squire's Steel armor."
 			description: ["Steel is iron that listened.", "Craft Squire's Steel armor."]
 			dependencies: ["43665966B423C09D"]
 			id: "2DD0F0D6C17727AB"
@@ -87,7 +93,7 @@
 				{
 					id: "78F12BC0FB5C430B"
 					type: "random"
-					table_id: -1695656693669658701L
+					table_id: 7527715343185117107L
 				}
 				{
 					id: "3E61BF9515AB9D90"
@@ -101,12 +107,13 @@
 			icon: "minecraft:anvil"
 			x: 4.5d
 			y: 0.0d
+			subtitle: "Enchant an item."
 			description: ["Words in a book that make the blade hum.", "Enchant an item."]
 			dependencies: ["2DD0F0D6C17727AB"]
 			id: "764578AEC5D96742"
 			tasks: [
 				{
-					id: "EF03C3C5225C2645"
+					id: "6F03C3C5225C2645"
 					type: "advancement"
 					advancement: "minecraft:story/enchant_item"
 					criterion: ""
@@ -114,13 +121,13 @@
 			]
 			rewards: [
 				{
-					id: "ECA10D99DF4126A4"
+					id: "6CA10D99DF4126A4"
 					type: "item"
-					item: {id: "lightmanscurrency:coin_iron", Count: 1}
+					item: {id: "minecraft:emerald", Count: 1}
 					count: 8
 				}
 				{
-					id: "C4E7AF6E749CC65D"
+					id: "44E7AF6E749CC65D"
 					type: "xp"
 					xp: 70
 				}
@@ -131,12 +138,13 @@
 			icon: "minecraft:anvil"
 			x: 6.0d
 			y: 0.0d
+			subtitle: "Mine a diamond."
 			description: ["Sparkle and sharpness.", "Mine a diamond."]
 			dependencies: ["764578AEC5D96742"]
-			id: "901860ED3F7525A8"
+			id: "101860ED3F7525A8"
 			tasks: [
 				{
-					id: "9A0D3BC38371CF20"
+					id: "45F93F5DCCA4A371"
 					type: "advancement"
 					advancement: "minecraft:story/mine_diamond"
 					criterion: ""
@@ -144,13 +152,13 @@
 			]
 			rewards: [
 				{
-					id: "AE5ACC3AA19D8D08"
+					id: "57D4C4B1BB9784C7"
 					type: "item"
-					item: {id: "lightmanscurrency:coin_iron", Count: 1}
+					item: {id: "minecraft:emerald", Count: 1}
 					count: 10
 				}
 				{
-					id: "FCBD4AD696229AA5"
+					id: "1BB778C104E6316F"
 					type: "xp"
 					xp: 90
 				}
@@ -161,12 +169,13 @@
 			icon: "minecraft:anvil"
 			x: 7.5d
 			y: 0.0d
+			subtitle: "Wear a full diamond set."
 			description: ["A full set, shined.", "Wear a full diamond set."]
-			dependencies: ["901860ED3F7525A8"]
-			id: "E2A1469BB18DACC4"
+			dependencies: ["101860ED3F7525A8"]
+			id: "62A1469BB18DACC4"
 			tasks: [
 				{
-					id: "A969A2B432F90667"
+					id: "17EEAF90FBE1D7D1"
 					type: "advancement"
 					advancement: "minecraft:story/shiny_gear"
 					criterion: ""
@@ -174,12 +183,12 @@
 			]
 			rewards: [
 				{
-					id: "850DF08022CB40F0"
+					id: "66F501CA72EFF9C2"
 					type: "random"
-					table_id: 3665097527018081091L
+					table_id: 7527715343185117107L
 				}
 				{
-					id: "D8AC8FF807255215"
+					id: "529870910FD5BD76"
 					type: "xp"
 					xp: 90
 				}
@@ -190,12 +199,13 @@
 			icon: "minecraft:anvil"
 			x: 9.0d
 			y: 0.0d
+			subtitle: "Craft an emberforged ingot."
 			description: ["The dwarves' craft, borrowed.", "Craft an emberforged ingot."]
-			dependencies: ["E2A1469BB18DACC4"]
-			id: "F036F788C58B0BA9"
+			dependencies: ["62A1469BB18DACC4"]
+			id: "7036F788C58B0BA9"
 			tasks: [
 				{
-					id: "A02CD63545171AB5"
+					id: "170025A6A7B81EE0"
 					type: "item"
 					item: {id: "crownfall:emberforged_ingot", Count: 1}
 					count: 1L
@@ -203,13 +213,13 @@
 			]
 			rewards: [
 				{
-					id: "BEF486AACA0A8895"
+					id: "6F7AB6B4F118D4E7"
 					type: "item"
-					item: {id: "lightmanscurrency:coin_iron", Count: 1}
+					item: {id: "minecraft:emerald", Count: 1}
 					count: 12
 				}
 				{
-					id: "CE58CE235713C270"
+					id: "717584F4EF8EF7C9"
 					type: "xp"
 					xp: 110
 				}
@@ -220,15 +230,16 @@
 			icon: "minecraft:anvil"
 			x: 10.5d
 			y: 0.0d
+			subtitle: "Obtain a netherite ingot (Tier V)."
 			description: [
 				"It was always going to end in netherite."
 				"Obtain a netherite ingot (Tier V)."
 			]
-			dependencies: ["F036F788C58B0BA9"]
+			dependencies: ["7036F788C58B0BA9"]
 			id: "4B47BDDB7997A75D"
 			tasks: [
 				{
-					id: "C7C673F2C6A816CA"
+					id: "47C673F2C6A816CA"
 					type: "item"
 					item: {id: "minecraft:netherite_ingot", Count: 1}
 					count: 1L
@@ -236,9 +247,9 @@
 			]
 			rewards: [
 				{
-					id: "E24ADA7EA87BE472"
+					id: "624ADA7EA87BE472"
 					type: "item"
-					item: {id: "lightmanscurrency:coin_iron", Count: 1}
+					item: {id: "minecraft:emerald", Count: 1}
 					count: 14
 				}
 				{

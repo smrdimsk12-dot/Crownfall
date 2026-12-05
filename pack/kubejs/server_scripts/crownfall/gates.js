@@ -134,6 +134,12 @@ global.crownfallRegisterRestrictions = () => {
     let r = new $Restriction(gateStage(n))
     r.restrict(stack => global.crownfallStackHasTier(stack, tier))
     r.setHideInJEI(true)
+    // marko 2026-12-04: locked items can be picked up and stored, just not used, worn or fought with.
+    r.setPreventPickup(false)
+    r.setPreventInventory(false)
+    r.setPreventEquipment(true)
+    r.setPreventAttacking(true)
+    r.setPreventUsing(true)
     $RestrictionManager.INSTANCE.addRestriction(r)
   }
   console.info('[crownfall-gates] item restrictions registered for tiers 2-' + (GATE_COUNT + 1))

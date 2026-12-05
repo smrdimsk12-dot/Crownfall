@@ -1,37 +1,41 @@
 {
 	id: "4FD19A41FE15D6D5"
 	group: "420247115BC5180C"
-	order_index: 21
+	order_index: 23
 	filename: "dim_d_end"
 	title: "The End"
 	icon: "minecraft:end_stone"
 	default_quest_shape: ""
 	default_hide_dependency_lines: false
+	subtitle: [
+		"Realms beyond the overworld. Each opens when you beat the previous tier's boss."
+	]
 	quests: [
 		{
 			title: "Where the World Ends"
 			icon: "minecraft:end_portal_frame"
 			x: 0.0d
 			y: 0.0d
+			subtitle: "Enter the End."
 			description: ["It ends here. Probably.", "Enter the End."]
 			id: "48111157B6D7FBE0"
 			tasks: [
 				{
-					id: "D23C716AA8AF0D70"
+					id: "523C716AA8AF0D70"
 					type: "dimension"
 					dimension: "minecraft:the_end"
 				}
 			]
 			rewards: [
 				{
-					id: "9B5128F14F5B15EC"
+					id: "1B5128F14F5B15EC"
 					type: "xp"
 					xp: 300
 				}
 				{
 					id: "7DA18560A5D82C30"
 					type: "item"
-					item: {id: "lightmanscurrency:coin_emerald", Count: 1}
+					item: {id: "minecraft:emerald_block", Count: 1}
 				}
 			]
 		}
@@ -40,12 +44,13 @@
 			icon: "minecraft:dragon_egg"
 			x: 1.5d
 			y: 0.0d
+			subtitle: "Defeat the Ender Dragon."
 			description: ["The island is hers. Not for long.", "Defeat the Ender Dragon."]
 			dependencies: ["48111157B6D7FBE0"]
-			id: "FED9A82549D71760"
+			id: "7ED9A82549D71760"
 			tasks: [
 				{
-					id: "1FB945313DC800B2"
+					id: "176E8B8AE26549A3"
 					type: "kill"
 					entity: "minecraft:ender_dragon"
 					value: 1L
@@ -53,12 +58,12 @@
 			]
 			rewards: [
 				{
-					id: "D8CE4877448FA9B6"
+					id: "1BC1C2DE7F2B257E"
 					type: "random"
-					table_id: -6680517496088181263L
+					table_id: 1389933036159747569L
 				}
 				{
-					id: "D40E74D051196268"
+					id: "1852995AD4F01067"
 					type: "xp"
 					xp: 800
 				}
@@ -69,21 +74,22 @@
 			icon: "minecraft:purpur_block"
 			x: 3.0d
 			y: -0.75d
+			subtitle: "Find an End City."
 			description: ["Purple towers, hungry shulkers.", "Find an End City."]
-			dependencies: ["FED9A82549D71760"]
-			id: "985D4366153A7B36"
+			dependencies: ["7ED9A82549D71760"]
+			id: "185D4366153A7B36"
 			tasks: [
 				{
-					id: "C89C791CDA7DEE39"
+					id: "1B8DB4289DF5FC74"
 					type: "structure"
 					structure: "minecraft:end_city"
 				}
 			]
 			rewards: [
 				{
-					id: "432E62DF0A5E1740"
+					id: "5A2D67BB291E255F"
 					type: "random"
-					table_id: -6866200830426883571L
+					table_id: 1204249701821045261L
 				}
 			]
 		}
@@ -92,12 +98,13 @@
 			icon: "minecraft:shulker_shell"
 			x: 4.5d
 			y: -0.75d
+			subtitle: "Slay shulkers."
 			description: ["The shells open more than they close.", "Slay shulkers."]
-			dependencies: ["985D4366153A7B36"]
+			dependencies: ["185D4366153A7B36"]
 			id: "41F191C98DAEF4B9"
 			tasks: [
 				{
-					id: "8096CDDCD91441F1"
+					id: "1096CDDCD91441F1"
 					type: "kill"
 					entity: "minecraft:shulker"
 					value: 8L
@@ -107,7 +114,7 @@
 				{
 					id: "574C5BC5CF5B0F06"
 					type: "item"
-					item: {id: "lightmanscurrency:coin_emerald", Count: 1}
+					item: {id: "minecraft:emerald_block", Count: 1}
 				}
 			]
 		}
@@ -116,22 +123,23 @@
 			icon: "minecraft:chorus_flower"
 			x: 3.0d
 			y: 0.75d
+			subtitle: "Visit the outer islands."
 			description: [
 				"Past the gateway: stranger islands, stranger things."
 				"Visit the outer islands."
 			]
-			dependencies: ["FED9A82549D71760"]
-			id: "D839477339B578C3"
+			dependencies: ["7ED9A82549D71760"]
+			id: "5839477339B578C3"
 			tasks: [
 				{
-					id: "97620D08578C3037"
+					id: "158ADB1065E37A3F"
 					type: "biome"
 					biome: "minecraft:end_highlands"
 				}
 			]
 			rewards: [
 				{
-					id: "D6214421510C82DD"
+					id: "5D91B5B6A4025DDF"
 					type: "xp"
 					xp: 250
 				}
@@ -142,11 +150,12 @@
 			icon: "crownfall:void_sovereign_spawn_egg"
 			x: 4.5d
 			y: 0.75d
+			subtitle: "Defeat the Void Sovereign (optional)."
 			description: [
 				"The herald of the Emperor holds an empty door open."
 				"Defeat the Void Sovereign (optional)."
 			]
-			dependencies: ["D839477339B578C3"]
+			dependencies: ["5839477339B578C3"]
 			optional: true
 			id: "10896EEA7F6AF517"
 			tasks: [
@@ -159,12 +168,12 @@
 			]
 			rewards: [
 				{
-					id: "DC2D19876095A1E0"
+					id: "5C2D19876095A1E0"
 					type: "random"
-					table_id: -6680517496088181263L
+					table_id: 1389933036159747569L
 				}
 				{
-					id: "CAC185A1954EB687"
+					id: "4AC185A1954EB687"
 					type: "xp"
 					xp: 1000
 				}

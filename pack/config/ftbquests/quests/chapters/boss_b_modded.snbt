@@ -1,18 +1,20 @@
 {
 	id: "4D6931E66F1F3AA9"
 	group: "21C699FCF4C25E69"
-	order_index: 28
+	order_index: 30
 	filename: "boss_b_modded"
 	title: "Boss Bounties: Foreign Foes"
 	icon: "minecraft:nether_star"
 	default_quest_shape: ""
 	default_hide_dependency_lines: false
+	subtitle: ["Optional bounties for every boss. Prepare first, then hunt."]
 	quests: [
 		{
 			title: "Ferrous Wroughtnaut"
 			icon: "mowziesmobs:wroughtnaut_spawn_egg"
 			x: 0.0d
 			y: -4.5d
+			subtitle: "Defeat Ferrous Wroughtnaut."
 			description: ["Iron, anger and a very big axe.", "Defeat Ferrous Wroughtnaut."]
 			optional: true
 			id: "1C631E76082152F0"
@@ -28,10 +30,10 @@
 				{
 					id: "5A202823E2CF7C02"
 					type: "random"
-					table_id: -1312734510405922324L
+					table_id: 7910637526448853484L
 				}
 				{
-					id: "E2C445ED1F62FD85"
+					id: "62C445ED1F62FD85"
 					type: "xp"
 					xp: 200
 				}
@@ -42,6 +44,7 @@
 			icon: "mowziesmobs:frostmaw_spawn_egg"
 			x: 0.0d
 			y: -3.0d
+			subtitle: "Defeat Frostmaw."
 			description: ["A mammoth of the frozen north.", "Defeat Frostmaw."]
 			optional: true
 			id: "33EC6B1DD389E32B"
@@ -57,7 +60,7 @@
 				{
 					id: "672796F686053D02"
 					type: "random"
-					table_id: -8616538735237555846L
+					table_id: 1759754806224066938L
 				}
 				{
 					id: "238B726A81393F92"
@@ -71,15 +74,16 @@
 			icon: "mowziesmobs:umvuthi_spawn_egg"
 			x: 0.0d
 			y: -1.5d
+			subtitle: "Defeat Barako, the Sun Chief."
 			description: [
 				"He wants a fair fight. You will want a fair fight too."
 				"Defeat Barako, the Sun Chief."
 			]
 			optional: true
-			id: "F520F871559EEBE6"
+			id: "7520F871559EEBE6"
 			tasks: [
 				{
-					id: "A1DD7933265B9DBF"
+					id: "7F9C864F8C55EC8D"
 					type: "kill"
 					entity: "mowziesmobs:umvuthi"
 					value: 1L
@@ -87,12 +91,12 @@
 			]
 			rewards: [
 				{
-					id: "53CDA04CF4D3A0AC"
+					id: "312AB4314A1313B6"
 					type: "random"
 					table_id: 1742597412718887102L
 				}
 				{
-					id: "2FC74EF4B7D68069"
+					id: "441E019F38CF2799"
 					type: "xp"
 					xp: 400
 				}
@@ -103,12 +107,13 @@
 			icon: "aquamirae:captain_cornelia_spawn_egg"
 			x: 0.0d
 			y: 0.0d
+			subtitle: "Defeat Captain Cornelia."
 			description: ["A ghost pirate captain with a frozen heart.", "Defeat Captain Cornelia."]
 			optional: true
 			id: "786717AC5AAF83E2"
 			tasks: [
 				{
-					id: "A789BBEC49360B16"
+					id: "2789BBEC49360B16"
 					type: "kill"
 					entity: "aquamirae:captain_cornelia"
 					value: 1L
@@ -118,7 +123,7 @@
 				{
 					id: "318DD22755872E5C"
 					type: "random"
-					table_id: -8616538735237555846L
+					table_id: 1759754806224066938L
 				}
 				{
 					id: "77C400F8ED7980CD"
@@ -132,6 +137,7 @@
 			icon: "cataclysm:ignis_spawn_egg"
 			x: 0.0d
 			y: 1.5d
+			subtitle: "Defeat Ignis."
 			description: ["A knight whose sword is a flame.", "Defeat Ignis."]
 			optional: true
 			id: "528DF7713735CBE5"
@@ -150,7 +156,7 @@
 					table_id: 1511911973849219147L
 				}
 				{
-					id: "B9D434618C8E3185"
+					id: "39D434618C8E3185"
 					type: "xp"
 					xp: 500
 				}
@@ -161,12 +167,13 @@
 			icon: "cataclysm:netherite_monstrosity_spawn_egg"
 			x: 0.0d
 			y: 3.0d
+			subtitle: "Defeat Netherite Monstrosity."
 			description: ["Molten and furious.", "Defeat Netherite Monstrosity."]
 			optional: true
-			id: "B5BFE4243A3ECD52"
+			id: "35BFE4243A3ECD52"
 			tasks: [
 				{
-					id: "2496D6E825C754B8"
+					id: "4849B7C5E671CCA9"
 					type: "kill"
 					entity: "cataclysm:netherite_monstrosity"
 					value: 1L
@@ -174,12 +181,12 @@
 			]
 			rewards: [
 				{
-					id: "71566405C56F2451"
+					id: "1A5667AEF6339665"
 					type: "random"
 					table_id: 1511911973849219147L
 				}
 				{
-					id: "D3A0FB611BBB9DC7"
+					id: "60A5887FCEB911FB"
 					type: "xp"
 					xp: 500
 				}
@@ -190,12 +197,13 @@
 			icon: "cataclysm:the_harbinger_spawn_egg"
 			x: 0.0d
 			y: 4.5d
+			subtitle: "Defeat The Harbinger."
 			description: ["Machine-mind of a forgotten age.", "Defeat The Harbinger."]
 			optional: true
-			id: "B8D31558D50E4835"
+			id: "38D31558D50E4835"
 			tasks: [
 				{
-					id: "39C774C41E33B063"
+					id: "167791341DC1BDDF"
 					type: "kill"
 					entity: "cataclysm:the_harbinger"
 					value: 1L
@@ -203,12 +211,12 @@
 			]
 			rewards: [
 				{
-					id: "67EDEDAF4AF8D5E0"
+					id: "12C17BD303292470"
 					type: "random"
 					table_id: 3846517538521064725L
 				}
 				{
-					id: "4137A23E398734CC"
+					id: "72E9AC6B90E74880"
 					type: "xp"
 					xp: 700
 				}
@@ -219,6 +227,7 @@
 			icon: "cataclysm:ancient_remnant_spawn_egg"
 			x: 1.5d
 			y: -4.5d
+			subtitle: "Defeat Ancient Remnant."
 			description: [
 				"A sand-wrapped guardian of an old desert vault."
 				"Defeat Ancient Remnant."
@@ -235,12 +244,12 @@
 			]
 			rewards: [
 				{
-					id: "BCA207E6B7D17D26"
+					id: "3CA207E6B7D17D26"
 					type: "random"
 					table_id: 3846517538521064725L
 				}
 				{
-					id: "B2E6423B88C11009"
+					id: "32E6423B88C11009"
 					type: "xp"
 					xp: 700
 				}
@@ -251,12 +260,13 @@
 			icon: "cataclysm:the_leviathan_spawn_egg"
 			x: 1.5d
 			y: -3.0d
+			subtitle: "Defeat The Leviathan."
 			description: ["It rules the deep sea like a bad dream.", "Defeat The Leviathan."]
 			optional: true
-			id: "A0315AFDE01E0BFA"
+			id: "20315AFDE01E0BFA"
 			tasks: [
 				{
-					id: "B0B719D752FA2DFC"
+					id: "1808E2780D3CACDA"
 					type: "kill"
 					entity: "cataclysm:the_leviathan"
 					value: 1L
@@ -264,12 +274,12 @@
 			]
 			rewards: [
 				{
-					id: "B402539BD1F8DD56"
+					id: "61BE14FF892ABAF7"
 					type: "random"
-					table_id: -694988975355533974L
+					table_id: 8528383061499241834L
 				}
 				{
-					id: "716BFF1DC4F9A4FA"
+					id: "53AAEA6E05374E29"
 					type: "xp"
 					xp: 600
 				}
@@ -280,12 +290,13 @@
 			icon: "cataclysm:maledictus_spawn_egg"
 			x: 1.5d
 			y: -1.5d
+			subtitle: "Defeat Maledictus."
 			description: ["Cursed sands and a cursed grin.", "Defeat Maledictus."]
 			optional: true
 			id: "476ECB39B56C7D04"
 			tasks: [
 				{
-					id: "92C2497EE44E9437"
+					id: "12C2497EE44E9437"
 					type: "kill"
 					entity: "cataclysm:maledictus"
 					value: 1L
@@ -298,7 +309,7 @@
 					table_id: 3846517538521064725L
 				}
 				{
-					id: "97331729FAB23E3F"
+					id: "17331729FAB23E3F"
 					type: "xp"
 					xp: 700
 				}
@@ -309,12 +320,13 @@
 			icon: "cataclysm:ender_guardian_spawn_egg"
 			x: 1.5d
 			y: 0.0d
+			subtitle: "Defeat Ender Guardian."
 			description: ["A void-warden who never sleeps.", "Defeat Ender Guardian."]
 			optional: true
-			id: "AD0DFE58B8B24A27"
+			id: "2D0DFE58B8B24A27"
 			tasks: [
 				{
-					id: "1D1BD86FE1AC3E08"
+					id: "49D3FF54C5BCB155"
 					type: "kill"
 					entity: "cataclysm:ender_guardian"
 					value: 1L
@@ -322,12 +334,12 @@
 			]
 			rewards: [
 				{
-					id: "5F6E22DC15C0E4E2"
+					id: "5DD4DD73B50DE344"
 					type: "random"
-					table_id: -6680517496088181263L
+					table_id: 1389933036159747569L
 				}
 				{
-					id: "35D6781C83CDEC6E"
+					id: "1DFF7314631555C2"
 					type: "xp"
 					xp: 800
 				}
@@ -338,12 +350,13 @@
 			icon: "bosses_of_mass_destruction:soul_star"
 			x: 1.5d
 			y: 1.5d
+			subtitle: "Defeat The Night Lich."
 			description: ["Magic, missiles, moonlight.", "Defeat The Night Lich."]
 			optional: true
-			id: "F77A69D5C4BD9699"
+			id: "777A69D5C4BD9699"
 			tasks: [
 				{
-					id: "A2EACDD8F90C455A"
+					id: "2B74336DCE0519C8"
 					type: "kill"
 					entity: "bosses_of_mass_destruction:lich"
 					value: 1L
@@ -351,12 +364,12 @@
 			]
 			rewards: [
 				{
-					id: "13EFDEC2DC4DA556"
+					id: "2C40C868C3AF0CB8"
 					type: "random"
 					table_id: 1742597412718887102L
 				}
 				{
-					id: "8F6DACC1AE16E6AE"
+					id: "4AE0897F288CF09E"
 					type: "xp"
 					xp: 400
 				}
@@ -367,6 +380,7 @@
 			icon: "bosses_of_mass_destruction:obsidilith_rune"
 			x: 1.5d
 			y: 3.0d
+			subtitle: "Defeat Obsidilith."
 			description: ["A pillar of fury in the Nether.", "Defeat Obsidilith."]
 			optional: true
 			id: "7E02A14D5F2D7F79"
@@ -385,7 +399,7 @@
 					table_id: 1511911973849219147L
 				}
 				{
-					id: "E7E03CA23CC50545"
+					id: "67E03CA23CC50545"
 					type: "xp"
 					xp: 500
 				}
@@ -396,12 +410,13 @@
 			icon: "bosses_of_mass_destruction:void_blossom"
 			x: 1.5d
 			y: 4.5d
+			subtitle: "Defeat Void Blossom."
 			description: ["It blooms where the world ends.", "Defeat Void Blossom."]
 			optional: true
 			id: "7C77894B5ECFEFF9"
 			tasks: [
 				{
-					id: "A7DBBFEAAEEA27E7"
+					id: "27DBBFEAAEEA27E7"
 					type: "kill"
 					entity: "bosses_of_mass_destruction:void_blossom"
 					value: 1L
@@ -409,12 +424,12 @@
 			]
 			rewards: [
 				{
-					id: "A250BE2451275565"
+					id: "2250BE2451275565"
 					type: "random"
-					table_id: -6680517496088181263L
+					table_id: 1389933036159747569L
 				}
 				{
-					id: "9662277C2C8FF965"
+					id: "1662277C2C8FF965"
 					type: "xp"
 					xp: 800
 				}
@@ -425,12 +440,13 @@
 			icon: "bosses_of_mass_destruction:gauntlet_blackstone"
 			x: 3.0d
 			y: -4.5d
+			subtitle: "Defeat The Gauntlet."
 			description: ["A fist the size of a house.", "Defeat The Gauntlet."]
 			optional: true
-			id: "EF0BB24C39BA3D67"
+			id: "6F0BB24C39BA3D67"
 			tasks: [
 				{
-					id: "7D3B864D7161938D"
+					id: "61671D006873986D"
 					type: "kill"
 					entity: "bosses_of_mass_destruction:gauntlet"
 					value: 1L
@@ -438,12 +454,12 @@
 			]
 			rewards: [
 				{
-					id: "9A3F4306E7603FF6"
+					id: "7170F2FBD847DB6D"
 					type: "random"
 					table_id: 3846517538521064725L
 				}
 				{
-					id: "70BD6385FE6CF536"
+					id: "6E5199139F519D90"
 					type: "xp"
 					xp: 700
 				}
@@ -454,11 +470,12 @@
 			icon: "minecraft:nether_star"
 			x: 3.0d
 			y: -3.0d
+			subtitle: "Defeat The Wither."
 			description: ["A lesson in humility.", "Defeat The Wither."]
-			id: "89E673D5923E5F00"
+			id: "19E673D5923E5F00"
 			tasks: [
 				{
-					id: "DBB4497E1EE729FF"
+					id: "1454C726E1241E7A"
 					type: "kill"
 					entity: "minecraft:wither"
 					value: 1L
@@ -466,12 +483,12 @@
 			]
 			rewards: [
 				{
-					id: "596E804A902CD353"
+					id: "59D43C088980E273"
 					type: "random"
 					table_id: 1511911973849219147L
 				}
 				{
-					id: "3B1FCBBA646FCD0C"
+					id: "3AE68C35165241BF"
 					type: "xp"
 					xp: 500
 				}
@@ -482,12 +499,13 @@
 			icon: "minecraft:elder_guardian_spawn_egg"
 			x: 3.0d
 			y: -1.5d
+			subtitle: "Defeat Elder Guardian."
 			description: ["An ancient eye that never closes.", "Defeat Elder Guardian."]
 			optional: true
-			id: "AE279A7996BD623E"
+			id: "2E279A7996BD623E"
 			tasks: [
 				{
-					id: "209C80393230E3CF"
+					id: "224D2EE4804C3234"
 					type: "kill"
 					entity: "minecraft:elder_guardian"
 					value: 1L
@@ -495,12 +513,12 @@
 			]
 			rewards: [
 				{
-					id: "755978C7F648740F"
+					id: "74C2F9A5F237CD73"
 					type: "random"
-					table_id: -8616538735237555846L
+					table_id: 1759754806224066938L
 				}
 				{
-					id: "8F29D03F7BAEA2AA"
+					id: "45E6794C0E361EFF"
 					type: "xp"
 					xp: 300
 				}
@@ -511,12 +529,13 @@
 			icon: "minecraft:warden_spawn_egg"
 			x: 3.0d
 			y: 0.0d
+			subtitle: "Defeat The Warden."
 			description: ["A creature of silence.", "Defeat The Warden."]
 			optional: true
-			id: "A30BEEA415630F3D"
+			id: "130BEEA415630F3D"
 			tasks: [
 				{
-					id: "5CEDEBAC520635DA"
+					id: "52D5B656FA77353A"
 					type: "kill"
 					entity: "minecraft:warden"
 					value: 1L
@@ -524,12 +543,12 @@
 			]
 			rewards: [
 				{
-					id: "563497457A80EC87"
+					id: "373A2B02A042083E"
 					type: "random"
 					table_id: 3846517538521064725L
 				}
 				{
-					id: "1A94B90474FB1016"
+					id: "7659DF4344D59508"
 					type: "xp"
 					xp: 700
 				}
@@ -540,6 +559,7 @@
 			icon: "minecraft:dragon_head"
 			x: 3.0d
 			y: 1.5d
+			subtitle: "Defeat The Ender Dragon."
 			description: ["The beast at the edge of the world.", "Defeat The Ender Dragon."]
 			id: "607617EA91A08630"
 			tasks: [
@@ -552,12 +572,12 @@
 			]
 			rewards: [
 				{
-					id: "AC0DD36A5A4FC5EA"
+					id: "2C0DD36A5A4FC5EA"
 					type: "random"
-					table_id: -6680517496088181263L
+					table_id: 1389933036159747569L
 				}
 				{
-					id: "ED0367ED08EDD894"
+					id: "6D0367ED08EDD894"
 					type: "xp"
 					xp: 800
 				}
@@ -568,12 +588,13 @@
 			icon: "aether:slider_spawn_egg"
 			x: 3.0d
 			y: 3.0d
+			subtitle: "Defeat The Slider."
 			description: ["A block with a temper.", "Defeat The Slider."]
 			optional: true
-			id: "A9CDD4981AD48698"
+			id: "19CDD4981AD48698"
 			tasks: [
 				{
-					id: "8D4578B3A5734DCB"
+					id: "49D44EC8B98FABE1"
 					type: "kill"
 					entity: "aether:slider"
 					value: 1L
@@ -581,12 +602,12 @@
 			]
 			rewards: [
 				{
-					id: "83309ABE5FE6905B"
+					id: "28F91F071423F228"
 					type: "random"
-					table_id: -694988975355533974L
+					table_id: 8528383061499241834L
 				}
 				{
-					id: "29A481071238B765"
+					id: "2BC6AABAE313A484"
 					type: "xp"
 					xp: 600
 				}
@@ -597,6 +618,7 @@
 			icon: "aether:valkyrie_queen_spawn_egg"
 			x: 3.0d
 			y: 4.5d
+			subtitle: "Defeat Valkyrie Queen."
 			description: ["A duelist of the sky.", "Defeat Valkyrie Queen."]
 			optional: true
 			id: "63A6D355427A0A4B"
@@ -612,7 +634,7 @@
 				{
 					id: "567202337F395DBF"
 					type: "random"
-					table_id: -694988975355533974L
+					table_id: 8528383061499241834L
 				}
 				{
 					id: "5F46BC35D14372A3"
@@ -626,12 +648,13 @@
 			icon: "aether:sun_spirit_spawn_egg"
 			x: 4.5d
 			y: -4.5d
+			subtitle: "Defeat Sun Spirit."
 			description: ["Light made angry.", "Defeat Sun Spirit."]
 			optional: true
-			id: "88F168ABF3A9347F"
+			id: "18F168ABF3A9347F"
 			tasks: [
 				{
-					id: "CA72A2FC189D85BC"
+					id: "27254128290FBEB7"
 					type: "kill"
 					entity: "aether:sun_spirit"
 					value: 1L
@@ -639,12 +662,12 @@
 			]
 			rewards: [
 				{
-					id: "5C9B91B2820DE8B4"
+					id: "6B8B76EFBE7E4F4D"
 					type: "random"
-					table_id: -694988975355533974L
+					table_id: 8528383061499241834L
 				}
 				{
-					id: "41B22DB0A2F3B41D"
+					id: "357172914E548F97"
 					type: "xp"
 					xp: 600
 				}
@@ -655,12 +678,13 @@
 			icon: "twilightforest:naga_spawn_egg"
 			x: 4.5d
 			y: -3.0d
+			subtitle: "Defeat The Twilight Naga."
 			description: ["A snake the length of a feast.", "Defeat The Twilight Naga."]
 			optional: true
-			id: "8B88CAA376BFAE78"
+			id: "1B88CAA376BFAE78"
 			tasks: [
 				{
-					id: "1CC1C232333979CA"
+					id: "57AFFCFABE2EF828"
 					type: "kill"
 					entity: "twilightforest:naga"
 					value: 1L
@@ -668,12 +692,12 @@
 			]
 			rewards: [
 				{
-					id: "4018FBEFF4023A7F"
+					id: "5828888342B0A616"
 					type: "random"
 					table_id: 1742597412718887102L
 				}
 				{
-					id: "ABBB4D4631EC0360"
+					id: "70B83BCF105C7C8A"
 					type: "xp"
 					xp: 400
 				}
@@ -684,12 +708,13 @@
 			icon: "twilightforest:hydra_spawn_egg"
 			x: 4.5d
 			y: -1.5d
+			subtitle: "Defeat The Twilight Hydra."
 			description: ["Many heads, one bad idea.", "Defeat The Twilight Hydra."]
 			optional: true
-			id: "AC722BC31633511B"
+			id: "1C722BC31633511B"
 			tasks: [
 				{
-					id: "49816E61F1D24E57"
+					id: "3724A77129E8BF14"
 					type: "kill"
 					entity: "twilightforest:hydra"
 					value: 1L
@@ -697,12 +722,12 @@
 			]
 			rewards: [
 				{
-					id: "4A66154FBD44CD50"
+					id: "6CC35790A3137623"
 					type: "random"
 					table_id: 1742597412718887102L
 				}
 				{
-					id: "5EB5C7E525748497"
+					id: "2EC0AF19EBB76A63"
 					type: "xp"
 					xp: 400
 				}
@@ -713,12 +738,13 @@
 			icon: "twilightforest:snow_queen_spawn_egg"
 			x: 4.5d
 			y: 0.0d
+			subtitle: "Defeat The Snow Queen."
 			description: ["A queen of ice with a very long memory.", "Defeat The Snow Queen."]
 			optional: true
-			id: "BB2B109D708EDF72"
+			id: "3B2B109D708EDF72"
 			tasks: [
 				{
-					id: "406BB631DD5B510C"
+					id: "47C427FCBAF54860"
 					type: "kill"
 					entity: "twilightforest:snow_queen"
 					value: 1L
@@ -726,12 +752,12 @@
 			]
 			rewards: [
 				{
-					id: "6056E2FD3BA09EF3"
+					id: "4BFC79C61C776D71"
 					type: "random"
 					table_id: 1742597412718887102L
 				}
 				{
-					id: "6EF7B388B62A5758"
+					id: "15A3EEECCEA2B9EB"
 					type: "xp"
 					xp: 400
 				}
@@ -742,12 +768,13 @@
 			icon: "twilightforest:alpha_yeti_spawn_egg"
 			x: 4.5d
 			y: 1.5d
+			subtitle: "Defeat The Alpha Yeti."
 			description: ["A cold, cuddly nightmare.", "Defeat The Alpha Yeti."]
 			optional: true
-			id: "FBB7AB43E728914E"
+			id: "7BB7AB43E728914E"
 			tasks: [
 				{
-					id: "17B5E63A286242EB"
+					id: "1771A6A936BC6A44"
 					type: "kill"
 					entity: "twilightforest:alpha_yeti"
 					value: 1L
@@ -755,12 +782,12 @@
 			]
 			rewards: [
 				{
-					id: "3FD32A3419322B40"
+					id: "4D23573E193A93B3"
 					type: "random"
 					table_id: 1742597412718887102L
 				}
 				{
-					id: "9A8EE27B3F421686"
+					id: "24ED155EBF7B41B3"
 					type: "xp"
 					xp: 400
 				}
@@ -771,6 +798,7 @@
 			icon: "deeperdarker:stalker_spawn_egg"
 			x: 4.5d
 			y: 3.0d
+			subtitle: "Defeat The Stalker."
 			description: ["It follows you home.", "Defeat The Stalker."]
 			optional: true
 			id: "72BDEC72E198F33F"
@@ -789,7 +817,7 @@
 					table_id: 3846517538521064725L
 				}
 				{
-					id: "9616EEED8DCC7B0A"
+					id: "1616EEED8DCC7B0A"
 					type: "xp"
 					xp: 700
 				}
@@ -800,6 +828,7 @@
 			icon: "undergarden:forgotten_guardian_spawn_egg"
 			x: 4.5d
 			y: 4.5d
+			subtitle: "Defeat Forgotten Guardian."
 			description: ["Stone and sorrow.", "Defeat Forgotten Guardian."]
 			optional: true
 			id: "7A619671A9315A7C"
@@ -829,12 +858,13 @@
 			icon: "blue_skies:summoner_spawn_egg"
 			x: 6.0d
 			y: -2.25d
+			subtitle: "Defeat The Summoner."
 			description: ["He knows too many spirits.", "Defeat The Summoner."]
 			optional: true
-			id: "AB8812E7B0DE5B28"
+			id: "2B8812E7B0DE5B28"
 			tasks: [
 				{
-					id: "FFC3091A282111F0"
+					id: "69CE4BCF477B0635"
 					type: "kill"
 					entity: "blue_skies:summoner"
 					value: 1L
@@ -842,12 +872,12 @@
 			]
 			rewards: [
 				{
-					id: "CE0BEDB99D79B269"
+					id: "54A211FC33657B6A"
 					type: "random"
-					table_id: -694988975355533974L
+					table_id: 8528383061499241834L
 				}
 				{
-					id: "5F1FDCAA4F653F0A"
+					id: "11506C82A580B283"
 					type: "xp"
 					xp: 600
 				}
@@ -858,12 +888,13 @@
 			icon: "blue_skies:alchemist_spawn_egg"
 			x: 6.0d
 			y: -0.75d
+			subtitle: "Defeat The Alchemist."
 			description: ["Experiments on his guests.", "Defeat The Alchemist."]
 			optional: true
-			id: "BCFC8DBB0E0E2BAA"
+			id: "3CFC8DBB0E0E2BAA"
 			tasks: [
 				{
-					id: "ADFF4F7F6368ED15"
+					id: "126B7EEC6EE1AC2F"
 					type: "kill"
 					entity: "blue_skies:alchemist"
 					value: 1L
@@ -871,12 +902,12 @@
 			]
 			rewards: [
 				{
-					id: "A77AAEE9C8C857D7"
+					id: "48AC85EF81718A23"
 					type: "random"
-					table_id: -694988975355533974L
+					table_id: 8528383061499241834L
 				}
 				{
-					id: "4EE15D9F4EF6DF12"
+					id: "4542B110055EF2D8"
 					type: "xp"
 					xp: 600
 				}
@@ -887,6 +918,7 @@
 			icon: "blue_skies:starlit_crusher_spawn_egg"
 			x: 6.0d
 			y: 0.75d
+			subtitle: "Defeat Starlit Crusher."
 			description: ["A very big, very bright rock.", "Defeat Starlit Crusher."]
 			optional: true
 			id: "5C29DA9826E3B280"
@@ -902,10 +934,10 @@
 				{
 					id: "46C8C12BF141A86C"
 					type: "random"
-					table_id: -694988975355533974L
+					table_id: 8528383061499241834L
 				}
 				{
-					id: "E76DDD53016ABB8E"
+					id: "676DDD53016ABB8E"
 					type: "xp"
 					xp: 600
 				}
@@ -916,12 +948,13 @@
 			icon: "blue_skies:arachnarch_spawn_egg"
 			x: 6.0d
 			y: 2.25d
+			subtitle: "Defeat Arachnarch."
 			description: ["Eight legs and eight bad ideas.", "Defeat Arachnarch."]
 			optional: true
-			id: "9B816FC2B9740148"
+			id: "1B816FC2B9740148"
 			tasks: [
 				{
-					id: "9FCF3125A0C70FE4"
+					id: "2AC4DCC526908204"
 					type: "kill"
 					entity: "blue_skies:arachnarch"
 					value: 1L
@@ -929,12 +962,12 @@
 			]
 			rewards: [
 				{
-					id: "4AD881ED1C6DB997"
+					id: "69F76405C4CFE518"
 					type: "random"
-					table_id: -694988975355533974L
+					table_id: 8528383061499241834L
 				}
 				{
-					id: "2E0874866B9A9C71"
+					id: "773170865D879ACC"
 					type: "xp"
 					xp: 600
 				}
@@ -945,28 +978,29 @@
 			icon: "minecraft:netherite_sword"
 			x: 7.5d
 			y: 0.0d
+			subtitle: "Defeat the Wither, the Dragon and the Warden."
 			description: [
 				"You've walked into other kingdoms' nightmares and walked out."
 				"Defeat the Wither, the Dragon and the Warden."
 			]
-			dependencies: ["89E673D5923E5F00", "607617EA91A08630", "A30BEEA415630F3D"]
+			dependencies: ["19E673D5923E5F00", "607617EA91A08630", "130BEEA415630F3D"]
 			size: 1.5d
-			id: "AC6F7C8C7B495CC6"
+			id: "1C6F7C8C7B495CC6"
 			tasks: [
 				{
-					id: "6D44E8CA038313CC"
+					id: "78B2361DEF87022F"
 					type: "kill"
 					entity: "minecraft:wither"
 					value: 1L
 				}
 				{
-					id: "EFEFC0C5FA15F10F"
+					id: "7AEA0BE31DB11CD8"
 					type: "kill"
 					entity: "minecraft:ender_dragon"
 					value: 1L
 				}
 				{
-					id: "9E8B158D775FB4F4"
+					id: "36A053DF3A8E2E40"
 					type: "kill"
 					entity: "minecraft:warden"
 					value: 1L
@@ -974,14 +1008,14 @@
 			]
 			rewards: [
 				{
-					id: "10F09FDF794F3BC5"
+					id: "4ECED9C3116AF74D"
 					type: "random"
-					table_id: -6866200830426883571L
+					table_id: 7527715343185117107L
 				}
 				{
-					id: "759A748FD207C40C"
+					id: "5B819415F748A6B7"
 					type: "item"
-					item: {id: "lightmanscurrency:coin_emerald", Count: 1}
+					item: {id: "minecraft:emerald_block", Count: 1}
 					count: 2
 				}
 			]

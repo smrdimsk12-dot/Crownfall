@@ -1,11 +1,11 @@
 {
-	id: "A34A08BB71E1C5F1"
+	id: "134A08BB71E1C5F1"
 	order_index: 14
 	title: "Boss Cache: Crownbearer"
 	loot_size: 2
 	rewards: [
 		{
-			item: {id: "lightmanscurrency:coin_emerald", Count: 3}
+			item: {id: "minecraft:emerald_block", Count: 3}
 			weight: 2.0f
 		}
 		{

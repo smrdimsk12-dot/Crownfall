@@ -1,40 +1,44 @@
 {
 	id: "12B06A18F6CFA7FB"
 	group: "420247115BC5180C"
-	order_index: 10
+	order_index: 12
 	filename: "dim_d_twilight"
 	title: "The Twilight Forest"
 	icon: "twilightforest:twilight_portal_miniature_structure"
 	default_quest_shape: ""
 	default_hide_dependency_lines: false
+	subtitle: [
+		"Realms beyond the overworld. Each opens when you beat the previous tier's boss."
+	]
 	quests: [
 		{
 			title: "Enter the Twilight"
 			icon: "minecraft:diamond"
 			x: 0.0d
 			y: 0.0d
+			subtitle: "Step through, carefully."
 			description: [
 				"A portal of vines and diamonds, a lightning bolt to light it."
 				"Step through, carefully."
 			]
-			id: "A5B6369C1A679140"
+			id: "15B6369C1A679140"
 			tasks: [
 				{
-					id: "596334D5DB4A203C"
+					id: "385E0C856E9CDCCA"
 					type: "dimension"
 					dimension: "twilightforest:twilight_forest"
 				}
 			]
 			rewards: [
 				{
-					id: "7F5298AFA23F579D"
+					id: "1D086AC1E68B628A"
 					type: "xp"
 					xp: 80
 				}
 				{
-					id: "8A4DDF8EA3BA6C32"
+					id: "64BAA9CD477CEB4D"
 					type: "item"
-					item: {id: "lightmanscurrency:coin_iron", Count: 1}
+					item: {id: "minecraft:emerald", Count: 1}
 					count: 2
 				}
 			]
@@ -44,21 +48,22 @@
 			icon: "minecraft:moss_block"
 			x: 1.5d
 			y: 0.0d
+			subtitle: "Find a hollow hill."
 			description: ["Little mounds that hum.", "Find a hollow hill."]
-			dependencies: ["A5B6369C1A679140"]
-			id: "B6422FEC90FD7CE3"
+			dependencies: ["15B6369C1A679140"]
+			id: "36422FEC90FD7CE3"
 			tasks: [
 				{
-					id: "4C6939961A33F594"
+					id: "70999FCB22A1A025"
 					type: "structure"
 					structure: "twilightforest:large_hollow_hill"
 				}
 			]
 			rewards: [
 				{
-					id: "C52A5D1156B8972A"
+					id: "250FB9D55361BA27"
 					type: "item"
-					item: {id: "lightmanscurrency:coin_iron", Count: 1}
+					item: {id: "minecraft:emerald", Count: 1}
 					count: 2
 				}
 			]
@@ -68,12 +73,13 @@
 			icon: "twilightforest:naga_scale"
 			x: 3.0d
 			y: 0.0d
+			subtitle: "Defeat the Naga."
 			description: ["A serpent as long as a feast table.", "Defeat the Naga."]
-			dependencies: ["B6422FEC90FD7CE3"]
-			id: "83806FA5C12C84F5"
+			dependencies: ["36422FEC90FD7CE3"]
+			id: "13806FA5C12C84F5"
 			tasks: [
 				{
-					id: "882A3594D18A1382"
+					id: "735A57B410DBBD3E"
 					type: "kill"
 					entity: "twilightforest:naga"
 					value: 1L
@@ -81,12 +87,12 @@
 			]
 			rewards: [
 				{
-					id: "A4263B9C33810A3B"
+					id: "28A8F7FE3F7827F6"
 					type: "random"
 					table_id: 3665097527018081091L
 				}
 				{
-					id: "687F533B804F8B34"
+					id: "4DD6B7E1A313667C"
 					type: "xp"
 					xp: 150
 				}
@@ -97,12 +103,13 @@
 			icon: "twilightforest:lich_spawn_egg"
 			x: 4.5d
 			y: 0.0d
+			subtitle: "Defeat the Lich."
 			description: ["He still wants his tower back.", "Defeat the Lich."]
-			dependencies: ["83806FA5C12C84F5"]
+			dependencies: ["13806FA5C12C84F5"]
 			id: "7A0BB10D54BF58B0"
 			tasks: [
 				{
-					id: "E64B16893B5B50B0"
+					id: "664B16893B5B50B0"
 					type: "kill"
 					entity: "twilightforest:lich"
 					value: 1L
@@ -110,7 +117,7 @@
 			]
 			rewards: [
 				{
-					id: "E692C84A73F07067"
+					id: "6692C84A73F07067"
 					type: "random"
 					table_id: 3665097527018081091L
 				}
@@ -126,12 +133,13 @@
 			icon: "twilightforest:minoshroom_spawn_egg"
 			x: 6.0d
 			y: -0.75d
+			subtitle: "Defeat the Minoshroom."
 			description: ["A mushroom, a bull, and a very bad mood.", "Defeat the Minoshroom."]
 			dependencies: ["7A0BB10D54BF58B0"]
-			id: "880BE1341865B617"
+			id: "180BE1341865B617"
 			tasks: [
 				{
-					id: "2556A01714494DFE"
+					id: "50C18B20A53C181D"
 					type: "kill"
 					entity: "twilightforest:minoshroom"
 					value: 1L
@@ -139,12 +147,12 @@
 			]
 			rewards: [
 				{
-					id: "BC007476D85AC3A6"
+					id: "4E045507383FEE4C"
 					type: "random"
 					table_id: 3665097527018081091L
 				}
 				{
-					id: "ABE38E75C7C7B4EA"
+					id: "44742344E9EFB1C4"
 					type: "xp"
 					xp: 220
 				}
@@ -155,12 +163,13 @@
 			icon: "twilightforest:hydra_spawn_egg"
 			x: 7.5d
 			y: -0.75d
+			subtitle: "Defeat the Hydra."
 			description: ["Cut one head and three look back at you.", "Defeat the Hydra."]
-			dependencies: ["880BE1341865B617"]
-			id: "D8B21E3F8C717E84"
+			dependencies: ["180BE1341865B617"]
+			id: "58B21E3F8C717E84"
 			tasks: [
 				{
-					id: "F4791E1FB1E26331"
+					id: "6FE657829BECF316"
 					type: "kill"
 					entity: "twilightforest:hydra"
 					value: 1L
@@ -168,12 +177,12 @@
 			]
 			rewards: [
 				{
-					id: "8CA4AEAC8BD81BA0"
+					id: "2F17BC082CB1E43B"
 					type: "random"
 					table_id: 1742597412718887102L
 				}
 				{
-					id: "81CBA9BD8A5751F3"
+					id: "5E8D24311A2988C8"
 					type: "xp"
 					xp: 300
 				}
@@ -184,6 +193,7 @@
 			icon: "twilightforest:knight_phantom_spawn_egg"
 			x: 6.0d
 			y: 0.75d
+			subtitle: "Defeat the Knight Phantoms."
 			description: [
 				"Eleven ghosts in tin armor and a rude sense of humour."
 				"Defeat the Knight Phantoms."
@@ -200,9 +210,10 @@
 			]
 			rewards: [
 				{
-					id: "951E16D217BC96DB"
+					id: "151E16D217BC96DB"
 					type: "item"
-					item: {id: "lightmanscurrency:coin_gold", Count: 1}
+					item: {id: "minecraft:emerald", Count: 1}
+					count: 4
 				}
 				{
 					id: "749198D80AAAC5DE"
@@ -216,13 +227,14 @@
 			icon: "twilightforest:ur_ghast_spawn_egg"
 			x: 7.5d
 			y: 0.75d
+			subtitle: "Defeat the Ur-Ghast."
 			description: ["A tower of tears. Don't lose heart.", "Defeat the Ur-Ghast."]
 			dependencies: ["557833866D779C88"]
 			optional: true
-			id: "F2F29121F33FF8BA"
+			id: "72F29121F33FF8BA"
 			tasks: [
 				{
-					id: "AF2AEC13DCBB7A8F"
+					id: "13DD57069A5F1CA7"
 					type: "kill"
 					entity: "twilightforest:ur_ghast"
 					value: 1L
@@ -230,12 +242,12 @@
 			]
 			rewards: [
 				{
-					id: "C1EB409447855476"
+					id: "39E2C10EB501A268"
 					type: "random"
 					table_id: 1742597412718887102L
 				}
 				{
-					id: "61B5EB185902F467"
+					id: "7964FBA2C662985B"
 					type: "xp"
 					xp: 300
 				}

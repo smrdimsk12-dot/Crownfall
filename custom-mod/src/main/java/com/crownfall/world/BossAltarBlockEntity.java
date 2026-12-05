@@ -41,6 +41,8 @@ public class BossAltarBlockEntity extends BlockEntity {
     private final List<BlockPos> sealed = new ArrayList<>();
     private int missing;
     private boolean warned;
+    private boolean markersLooked;
+    private BlockPos arenaCentre, arenaDoor;
 
     public BossAltarBlockEntity(BlockPos pos, BlockState state) {
         super(WorldgenRegistries.BOSS_ALTAR_BE.get(), pos, state);
@@ -75,8 +77,29 @@ public class BossAltarBlockEntity extends BlockEntity {
             }
             return;
         }
-        double x = worldPosition.getX() + 0.5, y = worldPosition.getY() + 0.5, z = worldPosition.getZ() + 0.5;
-        if (level.getNearestPlayer(x, y, z, TRIGGER_RANGE, EntitySelector.NO_SPECTATORS) != null) trySpawn(level);
+        for (var p : level.players()) {
+            if (!p.isSpectator() && wakesFor(level, p.getX(), p.getY(), p.getZ())) { trySpawn(level); return; }
+        }
+    }
+
+    /**
+     * True if a player standing here wakes the boss: within {@link #TRIGGER_RANGE} of the altar, or (big rooms such as
+     * the cathedral crossing, whose door is 25 blocks from the altar) of the arena centre, or within 8 of its door, so
+     * players never stand in an empty boss room (marko 2026-12-05). Public for GameTests.
+     */
+    public boolean wakesFor(ServerLevel level, double x, double y, double z) {
+        if (near(worldPosition, x, y, z, TRIGGER_RANGE)) return true;
+        if (!markersLooked) {
+            markersLooked = true;
+            arenaCentre = ArenaMarkers.first(level, worldPosition, "arena:center");
+            arenaDoor = ArenaMarkers.first(level, worldPosition, "arena:door");
+        }
+        return (arenaCentre != null && near(arenaCentre, x, y, z, TRIGGER_RANGE)) || (arenaDoor != null && near(arenaDoor, x, y, z, 8));
+    }
+
+    private static boolean near(BlockPos p, double x, double y, double z, double r) {
+        double dx = p.getX() + 0.5 - x, dy = p.getY() + 0.5 - y, dz = p.getZ() + 0.5 - z;
+        return dx * dx + dy * dy + dz * dz <= r * r;
     }
 
     /** Spawns the boss now if it is not alive.  Returns it, or null (unknown boss id, already alive, spent). */

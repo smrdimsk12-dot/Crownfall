@@ -1,28 +1,30 @@
 {
 	id: "5AEA7DFABFA38EE9"
-	group: "DDE5DA8DB94DE964"
-	order_index: 32
+	group: "5DE5DA8DB94DE964"
+	order_index: 34
 	filename: "dungeon_g_t4"
 	title: "Delving IV: Fire and Forge"
 	icon: "minecraft:blackstone"
 	default_quest_shape: ""
 	default_hide_dependency_lines: false
+	subtitle: ["Ruins, keeps and lairs worth the trip."]
 	quests: [
 		{
 			title: "Rail-Cart Dungeons"
 			icon: "minecraft:blackstone"
 			x: 0.0d
 			y: 0.0d
+			subtitle: "Find it, clear it, loot it."
 			description: ["Mine carts with grudges.", "Find it, clear it, loot it."]
-			id: "834986AFA6372DDE"
+			id: "134986AFA6372DDE"
 			tasks: [
 				{
-					id: "3BE0CC5394F833E7"
+					id: "4F075F30A94FA766"
 					type: "structure"
 					structure: "crownfall:great_forge"
 				}
 				{
-					id: "ACB5E10A8F59CB85"
+					id: "61A76C39F4411127"
 					type: "kill"
 					entity: "crownfall:dwarven_automaton"
 					value: 6L
@@ -30,12 +32,12 @@
 			]
 			rewards: [
 				{
-					id: "B330AD4D6BBE359B"
+					id: "5D6946A5C2E8D5F3"
 					type: "random"
 					table_id: 3229382233231291281L
 				}
 				{
-					id: "1F333EA7546CE98B"
+					id: "473FA1C2AFE6278D"
 					type: "xp"
 					xp: 140
 				}
@@ -46,17 +48,18 @@
 			icon: "minecraft:blackstone"
 			x: 1.5d
 			y: -4.5d
+			subtitle: "Find it, clear it, loot it."
 			description: ["Empty streets, lit windows.", "Find it, clear it, loot it."]
-			dependencies: ["834986AFA6372DDE"]
-			id: "ACBC9B8826F4917A"
+			dependencies: ["134986AFA6372DDE"]
+			id: "2CBC9B8826F4917A"
 			tasks: [
 				{
-					id: "956E0A40A171E238"
+					id: "566E8EFA4C23F78F"
 					type: "structure"
 					structure: "crownfall:great_forge"
 				}
 				{
-					id: "AB826C17D3B57D9A"
+					id: "13C0E51D71CA88C6"
 					type: "kill"
 					entity: "crownfall:deepforge_dwarf"
 					value: 6L
@@ -64,12 +67,12 @@
 			]
 			rewards: [
 				{
-					id: "A40EEC4C7F93BAD3"
+					id: "460426965E778B46"
 					type: "random"
 					table_id: 3229382233231291281L
 				}
 				{
-					id: "58AA98AE173E1416"
+					id: "5F75776133E32103"
 					type: "xp"
 					xp: 140
 				}
@@ -80,17 +83,18 @@
 			icon: "minecraft:blackstone"
 			x: 1.5d
 			y: -3.0d
+			subtitle: "Find it, clear it, loot it."
 			description: ["Bricks and blazes.", "Find it, clear it, loot it."]
-			dependencies: ["834986AFA6372DDE"]
-			id: "DE88E649E4912F2F"
+			dependencies: ["134986AFA6372DDE"]
+			id: "5E88E649E4912F2F"
 			tasks: [
 				{
-					id: "29EC50DE9BCEBDF3"
+					id: "74737556B4FA80EB"
 					type: "structure"
 					structure: "minecraft:fortress"
 				}
 				{
-					id: "9332E4A3D11C1EFC"
+					id: "2F30D783A94FAB9D"
 					type: "kill"
 					entity: "minecraft:blaze"
 					value: 6L
@@ -98,12 +102,12 @@
 			]
 			rewards: [
 				{
-					id: "5D0200AA5C5E92C1"
+					id: "6C9E44AAF60B946E"
 					type: "random"
 					table_id: 3229382233231291281L
 				}
 				{
-					id: "F68966D6F6C46213"
+					id: "33CD42C395F88B08"
 					type: "xp"
 					xp: 140
 				}
@@ -114,8 +118,9 @@
 			icon: "minecraft:blackstone"
 			x: 1.5d
 			y: -1.5d
+			subtitle: "Find it, clear it, loot it."
 			description: ["Gold and piglins.", "Find it, clear it, loot it."]
-			dependencies: ["834986AFA6372DDE"]
+			dependencies: ["134986AFA6372DDE"]
 			id: "52089768D4110DC6"
 			tasks: [
 				{
@@ -124,7 +129,7 @@
 					structure: "minecraft:bastion_remnant"
 				}
 				{
-					id: "A699F574EB4B577E"
+					id: "1699F574EB4B577E"
 					type: "kill"
 					entity: "minecraft:piglin_brute"
 					value: 4L
@@ -132,7 +137,7 @@
 			]
 			rewards: [
 				{
-					id: "DBF551C630A05A8E"
+					id: "5BF551C630A05A8E"
 					type: "random"
 					table_id: 3229382233231291281L
 				}
@@ -148,24 +153,25 @@
 			icon: "minecraft:blackstone"
 			x: 1.5d
 			y: 0.0d
+			subtitle: "Find it, clear it, loot it."
 			description: ["Someone left in a hurry.", "Find it, clear it, loot it."]
-			dependencies: ["834986AFA6372DDE"]
+			dependencies: ["134986AFA6372DDE"]
 			id: "4FDBA1DEB78D54EF"
 			tasks: [
 				{
-					id: "CEA17C8C53104A1A"
+					id: "4EA17C8C53104A1A"
 					type: "structure"
 					structure: "minecraft:ruined_portal_nether"
 				}
 			]
 			rewards: [
 				{
-					id: "FCFE5AE85887997E"
+					id: "7CFE5AE85887997E"
 					type: "random"
 					table_id: 3229382233231291281L
 				}
 				{
-					id: "AFB8E32CBF773B89"
+					id: "1FB8E32CBF773B89"
 					type: "xp"
 					xp: 140
 				}
@@ -176,8 +182,9 @@
 			icon: "minecraft:blackstone"
 			x: 1.5d
 			y: 1.5d
+			subtitle: "Find it, clear it, loot it."
 			description: ["Moog's nether fortress.", "Find it, clear it, loot it."]
-			dependencies: ["834986AFA6372DDE"]
+			dependencies: ["134986AFA6372DDE"]
 			id: "340BC9E0014804E7"
 			tasks: [
 				{
@@ -188,7 +195,7 @@
 			]
 			rewards: [
 				{
-					id: "DA343542A94C6636"
+					id: "5A343542A94C6636"
 					type: "random"
 					table_id: 3229382233231291281L
 				}
@@ -204,24 +211,25 @@
 			icon: "minecraft:blackstone"
 			x: 1.5d
 			y: 3.0d
+			subtitle: "Find it, clear it, loot it."
 			description: ["Netherite Monstrosity's lair.", "Find it, clear it, loot it."]
-			dependencies: ["834986AFA6372DDE"]
-			id: "EFC80C5B9B08DA84"
+			dependencies: ["134986AFA6372DDE"]
+			id: "6FC80C5B9B08DA84"
 			tasks: [
 				{
-					id: "4C43B6F1FA4C9FDB"
+					id: "18832A0F9727373A"
 					type: "structure"
 					structure: "cataclysm:soul_black_smith"
 				}
 			]
 			rewards: [
 				{
-					id: "2FC29DB73E6C0868"
+					id: "336A295E35FD1B31"
 					type: "random"
 					table_id: 3229382233231291281L
 				}
 				{
-					id: "62834629FBD283B3"
+					id: "2EE85A2AB9DD296D"
 					type: "xp"
 					xp: 140
 				}
@@ -232,24 +240,25 @@
 			icon: "minecraft:blackstone"
 			x: 1.5d
 			y: 4.5d
+			subtitle: "Find it, clear it, loot it."
 			description: ["A castle of fire.", "Find it, clear it, loot it."]
-			dependencies: ["834986AFA6372DDE"]
-			id: "B5B5FF38BC7995DE"
+			dependencies: ["134986AFA6372DDE"]
+			id: "35B5FF38BC7995DE"
 			tasks: [
 				{
-					id: "E2ED0C6873DAAE3C"
+					id: "1E11A39EFF1E9A57"
 					type: "structure"
 					structure: "incendium:forbidden_castle"
 				}
 			]
 			rewards: [
 				{
-					id: "F72CF74D1BEC2497"
+					id: "1C59E35743E21019"
 					type: "random"
 					table_id: 3229382233231291281L
 				}
 				{
-					id: "B5F03A4FB306054D"
+					id: "6B47DF08A4DBB266"
 					type: "xp"
 					xp: 140
 				}

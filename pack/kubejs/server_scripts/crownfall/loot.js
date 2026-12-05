@@ -32,10 +32,7 @@ global.crownfallLootTableTier = id => {
   return t === undefined ? global.CROWNFALL_LOOT_DEFAULT : t
 }
 
-// Coins replace what was taken out, worth a little more for higher tiers.
-const COIN_BY_TIER = ['lightmanscurrency:coin_copper', 'lightmanscurrency:coin_copper', 'lightmanscurrency:coin_iron',
-  'lightmanscurrency:coin_iron', 'lightmanscurrency:coin_gold', 'lightmanscurrency:coin_gold',
-  'lightmanscurrency:coin_emerald', 'lightmanscurrency:coin_emerald', 'lightmanscurrency:coin_diamond']
+// Emeralds replace what was taken out, a few more for higher tiers (money is emeralds; coins removed 2026-12-05).
 
 // Returns the number of stacks removed. Also used by the gate test.
 global.crownfallCapLoot = (loot, cap) => {
@@ -45,7 +42,7 @@ global.crownfallCapLoot = (loot, cap) => {
     let t = global.crownfallItemTier(stack)
     if (t > cap) {
       loot.remove(i)
-      loot.add(Item.of(COIN_BY_TIER[Math.min(cap, 8)], 1 + Math.min(t, 4)))
+      loot.add(Item.of('minecraft:emerald', 1 + Math.min(t, 4) + Math.min(cap, 8)))
       removed++
     }
   }

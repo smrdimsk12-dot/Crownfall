@@ -1,11 +1,11 @@
 {
-	id: "9446C7916E648444"
+	id: "1446C7916E648444"
 	order_index: 15
 	title: "Bounty Crate: Legend"
 	loot_size: 1
 	rewards: [
 		{
-			item: {id: "lightmanscurrency:coin_emerald", Count: 5}
+			item: {id: "minecraft:emerald_block", Count: 5}
 			weight: 2.0f
 		}
 		{

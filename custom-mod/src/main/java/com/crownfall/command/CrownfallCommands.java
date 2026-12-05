@@ -252,7 +252,7 @@ public final class CrownfallCommands {
     public static BanditLordEntity buildArena(ServerLevel level, BlockPos origin) {
         Optional<StructureTemplate> template = level.getStructureManager().get(PLACEHOLDER_HALL);
         if (template.isEmpty()) return null;
-        template.get().placeInWorld(level, origin, origin, new StructurePlaceSettings(), level.random, 2);
+        template.get().placeInWorld(level, origin, origin, com.crownfall.world.FillChestsProcessor.settingsFor(level, PLACEHOLDER_HALL), level.random, 2);
         BanditLordEntity lord = ModEntities.BANDIT_LORD.get().create(level);
         if (lord == null) return null;
         BlockPos home = origin.offset(LORD_OFFSET);
@@ -268,7 +268,7 @@ public final class CrownfallCommands {
     public static FallenPaladinEntity buildCathedral(ServerLevel level, BlockPos origin) {
         Optional<StructureTemplate> template = level.getStructureManager().get(PLACEHOLDER_CROSSING);
         if (template.isEmpty()) return null;
-        template.get().placeInWorld(level, origin, origin, new StructurePlaceSettings(), level.random, 2);
+        template.get().placeInWorld(level, origin, origin, com.crownfall.world.FillChestsProcessor.settingsFor(level, PLACEHOLDER_CROSSING), level.random, 2);
         FallenPaladinEntity paladin = ModEntities.FALLEN_PALADIN.get().create(level);
         if (paladin == null) return null;
         BlockPos home = origin.offset(PALADIN_OFFSET);
@@ -548,7 +548,7 @@ public final class CrownfallCommands {
         Optional<StructureTemplate> template = level.getStructureManager().get(SPIRE_TOP);
         if (template.isEmpty()) return null;
         BlockPos origin = player.offset(-18, -19, -33);
-        template.get().placeInWorld(level, origin, origin, new StructurePlaceSettings(), level.random, 2);
+        template.get().placeInWorld(level, origin, origin, com.crownfall.world.FillChestsProcessor.settingsFor(level, SPIRE_TOP), level.random, 2);
         BlockPos center = null, spawn = null;
         for (var m : com.crownfall.entity.stormpaladin.StormArena.findMarkers(level, origin.offset(18, 19, 18), 22, 6, 6)) {
             if (m.name().equals(com.crownfall.entity.stormpaladin.StormArena.CENTER)) center = m.pos();
@@ -623,7 +623,7 @@ public final class CrownfallCommands {
         Optional<StructureTemplate> template = level.getStructureManager().get(HERALDS_LANDING);
         if (template.isPresent()) {
             BlockPos origin = player.offset(-23, -9, -45);
-            template.get().placeInWorld(level, origin, origin, new StructurePlaceSettings(), level.random, 2);
+            template.get().placeInWorld(level, origin, origin, com.crownfall.world.FillChestsProcessor.settingsFor(level, HERALDS_LANDING), level.random, 2);
             var m = takeMarkers(level, origin.offset(23, 9, 23), 26);
             BlockPos center = first(m, "arena:center", origin.offset(23, 9, 23));
             BlockPos spawn = first(m, "spawn:void_sovereign", center.offset(0, 0, -14));
@@ -695,7 +695,7 @@ public final class CrownfallCommands {
         Optional<StructureTemplate> template = level.getStructureManager().get(ECLIPSE_THRONE);
         if (template.isPresent()) {
             BlockPos origin = player.offset(-23, -3, -47);
-            template.get().placeInWorld(level, origin, origin, new StructurePlaceSettings(), level.random, 2);
+            template.get().placeInWorld(level, origin, origin, com.crownfall.world.FillChestsProcessor.settingsFor(level, ECLIPSE_THRONE), level.random, 2);
             var m = takeMarkers(level, origin.offset(23, 3, 23), 26);
             BlockPos center = first(m, "arena:center", origin.offset(23, 3, 23));
             BlockPos spawn = first(m, "spawn:hollow_emperor", center.offset(0, 3, -17));
@@ -806,7 +806,7 @@ public final class CrownfallCommands {
         Optional<StructureTemplate> template = level.getStructureManager().get(BOG_HEART);
         if (template.isPresent()) {
             BlockPos origin = player.offset(-22, -5, -46);
-            template.get().placeInWorld(level, origin, origin, new StructurePlaceSettings(), level.random, 2);
+            template.get().placeInWorld(level, origin, origin, com.crownfall.world.FillChestsProcessor.settingsFor(level, BOG_HEART), level.random, 2);
             var m = takeMarkers(level, origin.offset(22, 9, 22), 26);
             BlockPos center = first(m, "arena:center", origin.offset(22, 9, 22));
             BlockPos spawn = first(m, "spawn:witch_queen", center);
@@ -895,7 +895,7 @@ public final class CrownfallCommands {
         Optional<StructureTemplate> template = level.getStructureManager().get(COLOSSUS_COURT);
         if (template.isPresent()) {
             BlockPos origin = player.offset(-23, -13, -49);
-            template.get().placeInWorld(level, origin, origin, new StructurePlaceSettings(), level.random, 2);
+            template.get().placeInWorld(level, origin, origin, com.crownfall.world.FillChestsProcessor.settingsFor(level, COLOSSUS_COURT), level.random, 2);
             var m = takeMarkers(level, origin.offset(23, 13, 23), 26);
             BlockPos center = first(m, "arena:center", origin.offset(23, 13, 23));
             BlockPos spawn = first(m, "spawn:gilded_colossus", center);

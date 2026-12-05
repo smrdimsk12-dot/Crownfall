@@ -124,3 +124,14 @@ ForgeEvents.onEvent('net.minecraftforge.event.ItemAttributeModifierEvent', event
     event.addModifier(attr, new $AttributeModifier(first.getId(), first.getName(), cap, $Operation.ADDITION))
   }
 })
+
+// Locked (gated) items can be carried since 0.5.0-alpha.5, so Curios slots must refuse them too
+// (Item Stages only guards armor and hands).
+const $CFRestrictionManager = Java.loadClass('net.darkhax.itemstages.RestrictionManager')
+const $CFEventResult = Java.loadClass('net.minecraftforge.eventbus.api.Event$Result')
+const $CFPlayer = Java.loadClass('net.minecraft.world.entity.player.Player')
+ForgeEvents.onEvent('top.theillusivec4.curios.api.event.CurioEquipEvent', event => {
+  let entity = event.getEntity()
+  if (!(entity instanceof $CFPlayer) || entity.isCreative()) return
+  if ($CFRestrictionManager.INSTANCE.getRestriction(entity, event.getStack()) != null) event.setResult($CFEventResult.DENY)
+})

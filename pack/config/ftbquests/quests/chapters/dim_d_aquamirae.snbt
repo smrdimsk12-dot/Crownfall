@@ -1,37 +1,41 @@
 {
 	id: "2767F81B2695F82D"
 	group: "420247115BC5180C"
-	order_index: 26
+	order_index: 28
 	filename: "dim_d_aquamirae"
 	title: "The Frozen Sea"
 	icon: "aquamirae:shell_horn"
 	default_quest_shape: ""
 	default_hide_dependency_lines: false
+	subtitle: [
+		"Realms beyond the overworld. Each opens when you beat the previous tier's boss."
+	]
 	quests: [
 		{
 			title: "The Frozen Sea"
 			icon: "minecraft:blue_ice"
 			x: 0.0d
 			y: 0.0d
+			subtitle: "Find the frozen sea."
 			description: ["Ghost ships in an ice-sealed harbour.", "Find the frozen sea."]
-			id: "A07DD4FED3AF6E96"
+			id: "107DD4FED3AF6E96"
 			tasks: [
 				{
-					id: "63877CD0AC5431EA"
+					id: "1D4400EFF5FB84AC"
 					type: "biome"
 					biome: "aquamirae:ice_maze"
 				}
 			]
 			rewards: [
 				{
-					id: "E5BCE25960F74C4B"
+					id: "5B9A538E5D6406EF"
 					type: "xp"
 					xp: 100
 				}
 				{
-					id: "DAB439975F02B09E"
+					id: "615686FD30F713F9"
 					type: "item"
-					item: {id: "lightmanscurrency:coin_iron", Count: 1}
+					item: {id: "minecraft:emerald", Count: 1}
 					count: 2
 				}
 			]
@@ -41,12 +45,13 @@
 			icon: "aquamirae:maw_spawn_egg"
 			x: 1.5d
 			y: -0.75d
+			subtitle: "Defeat an eel."
 			description: ["Something big lives down there.", "Defeat an eel."]
-			dependencies: ["A07DD4FED3AF6E96"]
-			id: "A5B1312C6A4D6C50"
+			dependencies: ["107DD4FED3AF6E96"]
+			id: "15B1312C6A4D6C50"
 			tasks: [
 				{
-					id: "AFDAF0955BF6649F"
+					id: "285F1B86D266376E"
 					type: "kill"
 					entity: "aquamirae:maw"
 					value: 3L
@@ -54,9 +59,9 @@
 			]
 			rewards: [
 				{
-					id: "C4E1C4AD74D56BD5"
+					id: "63CFB388E4BDA3DE"
 					type: "item"
-					item: {id: "lightmanscurrency:coin_iron", Count: 1}
+					item: {id: "minecraft:emerald", Count: 1}
 					count: 3
 				}
 			]
@@ -66,8 +71,9 @@
 			icon: "minecraft:oak_boat"
 			x: 1.5d
 			y: 0.75d
+			subtitle: "Find a ghost ship."
 			description: ["It has been sailing since before the Crown.", "Find a ghost ship."]
-			dependencies: ["A07DD4FED3AF6E96"]
+			dependencies: ["107DD4FED3AF6E96"]
 			id: "4E87ECFCF3090CB6"
 			tasks: [
 				{
@@ -78,9 +84,9 @@
 			]
 			rewards: [
 				{
-					id: "A8EB3832F6B6F257"
+					id: "28EB3832F6B6F257"
 					type: "random"
-					table_id: -6736341646643989311L
+					table_id: 7527715343185117107L
 				}
 			]
 		}
@@ -89,12 +95,13 @@
 			icon: "aquamirae:captain_cornelia_spawn_egg"
 			x: 3.0d
 			y: -0.75d
+			subtitle: "Defeat Captain Cornelia."
 			description: ["She's very, very proud of the ship.", "Defeat Captain Cornelia."]
 			dependencies: ["4E87ECFCF3090CB6"]
 			id: "50A403D34F4CF501"
 			tasks: [
 				{
-					id: "A0441C2DE8A65133"
+					id: "10441C2DE8A65133"
 					type: "kill"
 					entity: "aquamirae:captain_cornelia"
 					value: 1L
@@ -102,9 +109,9 @@
 			]
 			rewards: [
 				{
-					id: "A0DE5E4A71FB6D8D"
+					id: "20DE5E4A71FB6D8D"
 					type: "random"
-					table_id: -8616538735237555846L
+					table_id: 1759754806224066938L
 				}
 				{
 					id: "524EBA3B2D9596FE"
@@ -118,6 +125,7 @@
 			icon: "minecraft:soul_lantern"
 			x: 3.0d
 			y: 0.75d
+			subtitle: "Slay the souls."
 			description: ["Drowned sailors, still on duty.", "Slay the souls."]
 			dependencies: ["4E87ECFCF3090CB6"]
 			id: "5A3E8658A3561709"
@@ -131,7 +139,7 @@
 			]
 			rewards: [
 				{
-					id: "B132A0F58D8A2ECB"
+					id: "3132A0F58D8A2ECB"
 					type: "xp"
 					xp: 100
 				}

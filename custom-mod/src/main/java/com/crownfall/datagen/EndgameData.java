@@ -178,8 +178,8 @@ final class EndgameData {
         l.add("item.crownfall.chronicle_of_the_realm.memory.3", "Someone has to carry them home. The pages are still filling.");
 
         coin(l, EndgameItems.COPPER_COIN, "Copper Coin", "A worn coin stamped with a wheat sheaf. A keepsake of the old kingdom, not money.");
-        coin(l, EndgameItems.SILVER_COIN, "Silver Coin", "Stamped with a shield. Decorative: real money is Lightman's Currency.");
-        coin(l, EndgameItems.GOLD_COIN, "Gold Coin", "Stamped with a sword. Decorative: real money is Lightman's Currency.");
+        coin(l, EndgameItems.SILVER_COIN, "Silver Coin", "Stamped with a shield. An old keepsake, not money: trade with emeralds.");
+        coin(l, EndgameItems.GOLD_COIN, "Gold Coin", "Stamped with a sword. An old keepsake, not money: trade with emeralds.");
         coin(l, EndgameItems.CROWN_COIN, "Crown Coin", "A heavy coin with a five-point crown and a purple rim. A quest token.");
         coin(l, EndgameItems.COIN_POUCH, "Coin Pouch", "A leather drawstring pouch with two coins peeking out.");
         l.add(EndgameItems.REWARD_CRATE_COMMON.get(), "Common Reward Crate");

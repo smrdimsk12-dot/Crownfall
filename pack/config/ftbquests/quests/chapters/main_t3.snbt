@@ -1,41 +1,45 @@
 {
-	id: "FB45D6352BE28DB8"
-	group: "E2258AA71B17E0A3"
-	order_index: 3
+	id: "7B45D6352BE28DB8"
+	group: "62258AA71B17E0A3"
+	order_index: 5
 	filename: "main_t3"
 	title: "Chapter III: Templar"
 	icon: "crownfall:shard_of_wood"
 	default_quest_shape: ""
 	default_hide_dependency_lines: false
+	subtitle: [
+		"Tier 3, Templar (level 25-38). Goal: the Forgefather in the Emberforge Highlands."
+	]
 	quests: [
 		{
 			title: "Into the Twilight"
 			icon: "minecraft:oak_leaves"
 			x: 0.0d
 			y: -0.75d
+			subtitle: "Step through into the Twilight Forest."
 			description: [
 				"The sun forgets itself here, and the trees remember too much."
 				"Step through into the Twilight Forest."
 			]
-			dependencies: ["B08918B7B459CCB9"]
-			id: "C07F3EAD520C5759"
+			dependencies: ["308918B7B459CCB9"]
+			id: "407F3EAD520C5759"
 			tasks: [
 				{
-					id: "34E88895E04A7118"
+					id: "640682B9FFDE7475"
 					type: "dimension"
 					dimension: "twilightforest:twilight_forest"
 				}
 			]
 			rewards: [
 				{
-					id: "A7E1DFAA150B94F6"
+					id: "3173263FF26329A1"
 					type: "xp"
 					xp: 120
 				}
 				{
-					id: "DC5BC502DD5889B5"
+					id: "55099FEF84BCB151"
 					type: "item"
-					item: {id: "lightmanscurrency:coin_iron", Count: 1}
+					item: {id: "minecraft:emerald", Count: 1}
 					count: 3
 				}
 			]
@@ -45,29 +49,30 @@
 			icon: "crownfall:thornling_spawn_egg"
 			x: 0.0d
 			y: 0.75d
+			subtitle: "Cross into the Verdant Reach."
 			description: [
 				"The elven kingdom, grown wild. Every leaf is a watcher."
 				"Cross into the Verdant Reach."
 			]
-			dependencies: ["B08918B7B459CCB9"]
-			id: "80E4FA12B8AA056C"
+			dependencies: ["308918B7B459CCB9"]
+			id: "10E4FA12B8AA056C"
 			tasks: [
 				{
-					id: "550FBC053B2E4A59"
+					id: "7925E9178ECB1117"
 					type: "dimension"
 					dimension: "crownfall:verdant_reach"
 				}
 			]
 			rewards: [
 				{
-					id: "60C07EF7AA8031EA"
+					id: "12CDEA0FB76760C5"
 					type: "xp"
 					xp: 120
 				}
 				{
-					id: "19DAA8BB1BDA3F65"
+					id: "551195E4F98721C0"
 					type: "item"
-					item: {id: "lightmanscurrency:coin_iron", Count: 1}
+					item: {id: "minecraft:emerald", Count: 1}
 					count: 3
 				}
 			]
@@ -77,15 +82,16 @@
 			icon: "crownfall:thornling_spawn_egg"
 			x: 1.5d
 			y: -1.5d
+			subtitle: "Cull the thornlings at the roots."
 			description: [
 				"Small, angry, and made of the forest's grief."
 				"Cull the thornlings at the roots."
 			]
-			dependencies: ["80E4FA12B8AA056C"]
+			dependencies: ["10E4FA12B8AA056C"]
 			id: "4A34111E17C42F67"
 			tasks: [
 				{
-					id: "CC0BCB33E511AAFD"
+					id: "4C0BCB33E511AAFD"
 					type: "kill"
 					entity: "crownfall:thornling"
 					value: 12L
@@ -95,7 +101,7 @@
 				{
 					id: "77D71D8D3E516C3B"
 					type: "item"
-					item: {id: "lightmanscurrency:coin_iron", Count: 1}
+					item: {id: "minecraft:emerald", Count: 1}
 					count: 3
 				}
 				{
@@ -110,12 +116,13 @@
 			icon: "crownfall:wild_elf_spawn_egg"
 			x: 1.5d
 			y: 0.0d
+			subtitle: "Beat back their patrols."
 			description: ["They were rangers once. Now they shoot first.", "Beat back their patrols."]
-			dependencies: ["80E4FA12B8AA056C"]
-			id: "B441568F375BC096"
+			dependencies: ["10E4FA12B8AA056C"]
+			id: "3441568F375BC096"
 			tasks: [
 				{
-					id: "DF415BB15E302BD4"
+					id: "514762EB1B308754"
 					type: "kill"
 					entity: "crownfall:wild_elf"
 					value: 8L
@@ -123,13 +130,13 @@
 			]
 			rewards: [
 				{
-					id: "5C4173F66F0BE225"
+					id: "7E9B2D1E4FC32066"
 					type: "item"
-					item: {id: "lightmanscurrency:coin_iron", Count: 1}
+					item: {id: "minecraft:emerald", Count: 1}
 					count: 3
 				}
 				{
-					id: "13B1C817F8F5A8C0"
+					id: "77B1B26260344CCC"
 					type: "xp"
 					xp: 130
 				}
@@ -140,15 +147,16 @@
 			icon: "twilightforest:naga_scale"
 			x: 1.5d
 			y: 1.5d
+			subtitle: "Defeat the Naga."
 			description: [
 				"Aldric: \"If it hisses, it's fast. If it's big and it hisses, it's very fast.\""
 				"Defeat the Naga."
 			]
-			dependencies: ["C07F3EAD520C5759"]
+			dependencies: ["407F3EAD520C5759"]
 			id: "61FEC3E2F2E8C71F"
 			tasks: [
 				{
-					id: "893653303D19B959"
+					id: "193653303D19B959"
 					type: "kill"
 					entity: "twilightforest:naga"
 					value: 1L
@@ -156,13 +164,13 @@
 			]
 			rewards: [
 				{
-					id: "B22202FEC609FF30"
+					id: "322202FEC609FF30"
 					type: "item"
-					item: {id: "lightmanscurrency:coin_iron", Count: 1}
+					item: {id: "minecraft:emerald", Count: 1}
 					count: 4
 				}
 				{
-					id: "AA863150734CA7AA"
+					id: "1A863150734CA7AA"
 					type: "xp"
 					xp: 180
 				}
@@ -173,12 +181,13 @@
 			icon: "twilightforest:lich_spawn_egg"
 			x: 3.0d
 			y: -0.75d
+			subtitle: "End the Lich."
 			description: ["Four crowns and a dead king. It's the Lich's tower now.", "End the Lich."]
 			dependencies: ["61FEC3E2F2E8C71F"]
-			id: "F43388397A48323D"
+			id: "743388397A48323D"
 			tasks: [
 				{
-					id: "E8C523D7BA6E060C"
+					id: "76235AA4C6A06B52"
 					type: "kill"
 					entity: "twilightforest:lich"
 					value: 1L
@@ -186,12 +195,13 @@
 			]
 			rewards: [
 				{
-					id: "AD6EBEC3F5E2FA8F"
+					id: "588DEB381ACE1CCE"
 					type: "item"
-					item: {id: "lightmanscurrency:coin_gold", Count: 1}
+					item: {id: "minecraft:emerald", Count: 1}
+					count: 4
 				}
 				{
-					id: "21897355279AC964"
+					id: "545A320E48DC907C"
 					type: "xp"
 					xp: 220
 				}
@@ -202,12 +212,13 @@
 			icon: "crownfall:treant_spawn_egg"
 			x: 3.0d
 			y: 0.75d
+			subtitle: "Fell the treants."
 			description: ["Old guardians, rooted to their grief.", "Fell the treants."]
-			dependencies: ["4A34111E17C42F67", "B441568F375BC096"]
-			id: "A2DBAA14AC1A0AD0"
+			dependencies: ["4A34111E17C42F67", "3441568F375BC096"]
+			id: "12DBAA14AC1A0AD0"
 			tasks: [
 				{
-					id: "3B5A6C64BF8AAE8F"
+					id: "2FC0B4AEEF1184A3"
 					type: "kill"
 					entity: "crownfall:treant"
 					value: 4L
@@ -215,38 +226,71 @@
 			]
 			rewards: [
 				{
-					id: "8499C5FD7D56F5B0"
+					id: "14C65E42A91A2604"
 					type: "item"
-					item: {id: "lightmanscurrency:coin_iron", Count: 1}
+					item: {id: "minecraft:emerald", Count: 1}
 					count: 4
 				}
 				{
-					id: "615316210528D69E"
+					id: "21FA54EB1CA20B96"
 					type: "xp"
 					xp: 150
 				}
 			]
 		}
 		{
-			title: "Roots and Reckoning"
-			icon: "minecraft:bone_meal"
+			title: "Prepare for the Thornmother"
+			icon: "crownfall:knightsteel_chestplate"
 			x: 4.5d
 			y: 0.0d
+			subtitle: "Gear check before the Thornmother"
 			description: [
-				"The Thornmother used to teach a girl to name every bird."
-				"Go prepared. Aldric says to bring fire. You say that sounds cruel."
+				"&6Recommended level: &f25-30"
+				"&6Armor: &fFull Knightsteel, or Twilight Forest / diamond armor."
+				"&6Weapon: &fKnightsteel longsword or spear, plus a shield. A bow helps against adds."
+				"&6Bring: &fFood, healing potions, a fire-aspect or flame weapon (Aldric swears by it), a bed to respawn."
+				"&6Trinkets: &fTwilight Band, Starbloom Pendant, Ranger's Quiver Belt."
+				"&aTip: Kill the thornlings first, then hit her. Left alone the adds bury you."
+				"&aTip: Roots erupt where you stand. Never stop moving, and leave the ground marker before it pops."
+				"&aTip: At half health she tears loose from the earth and walks. Fight her in the open, not in a corner."
 			]
-			dependencies: ["A2DBAA14AC1A0AD0"]
+			dependencies: ["12DBAA14AC1A0AD0"]
 			id: "16F254C67EC3039E"
 			tasks: [
 				{
 					id: "146661F09E3A9107"
-					type: "checkmark"
+					type: "item"
+					item: {id: "crownfall:knightsteel_helmet", Count: 1}
+					count: 1L
+				}
+				{
+					id: "4056825499A582E9"
+					type: "item"
+					item: {id: "crownfall:knightsteel_chestplate", Count: 1}
+					count: 1L
+				}
+				{
+					id: "4D16ADABE07C212D"
+					type: "item"
+					item: {id: "crownfall:knightsteel_leggings", Count: 1}
+					count: 1L
+				}
+				{
+					id: "2C9A75D05794CF37"
+					type: "item"
+					item: {id: "crownfall:knightsteel_boots", Count: 1}
+					count: 1L
+				}
+				{
+					id: "1FFF2BB44142C511"
+					type: "item"
+					item: {id: "crownfall:knightsteel_shield", Count: 1}
+					count: 1L
 				}
 			]
 			rewards: [
 				{
-					id: "CCF98CF6301221A3"
+					id: "4CF98CF6301221A3"
 					type: "random"
 					table_id: 3665097527018081091L
 				}
@@ -257,6 +301,7 @@
 			icon: "crownfall:thornmother_spawn_egg"
 			x: 6.0d
 			y: 0.0d
+			subtitle: "Free Lady Maelis of the Sylvan Court."
 			description: [
 				"\"Tell her... the starlings came back this year.\""
 				"Free Lady Maelis of the Sylvan Court."
@@ -266,7 +311,7 @@
 			id: "7D0A8C8F3F67BC10"
 			tasks: [
 				{
-					id: "C9D4FAC77C0A101E"
+					id: "49D4FAC77C0A101E"
 					type: "kill"
 					entity: "crownfall:thornmother"
 					value: 1L
@@ -274,7 +319,7 @@
 			]
 			rewards: [
 				{
-					id: "C8B6FC672CA310E9"
+					id: "48B6FC672CA310E9"
 					type: "random"
 					table_id: 1742597412718887102L
 				}
@@ -290,6 +335,7 @@
 			icon: "crownfall:shard_of_wood"
 			x: 7.5d
 			y: 0.0d
+			subtitle: "The road to the Nether opens."
 			description: [
 				"The first shard of the shattered Crown is warm and humming. It sounds like a girl laughing, very far away."
 				"The road to the Nether opens."
@@ -305,7 +351,7 @@
 					count: 1L
 				}
 				{
-					id: "FADB38DF0E9C85F2"
+					id: "7ADB38DF0E9C85F2"
 					type: "gamestage"
 					stage: "crownfall:gate_3"
 				}
@@ -314,11 +360,11 @@
 				{
 					id: "58CD2E50F29923E9"
 					type: "item"
-					item: {id: "lightmanscurrency:coin_gold", Count: 1}
-					count: 2
+					item: {id: "minecraft:emerald", Count: 1}
+					count: 8
 				}
 				{
-					id: "872B3AE4857A65D9"
+					id: "172B3AE4857A65D9"
 					type: "xp"
 					xp: 350
 				}

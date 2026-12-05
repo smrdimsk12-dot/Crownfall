@@ -17,7 +17,8 @@ CUSTOM = [
 ]
 t = []
 for k, n, T, a, b, c in CUSTOM:
-    t.append(Q(k, n, [a, "Defeat " + n + "."], kill("crownfall:" + k), [crate("boss_t%d" % T), xpr(120 * T + 100)], after=[], icon="crownfall:%s_spawn_egg" % k))
+    extra = [mapr("witch_lair")] if k == "witch_queen" else []
+    t.append(Q(k, n, [a, "Defeat " + n + "." + (" Reward: a map to the Witch Lair." if extra else "")], kill("crownfall:" + k), [crate("boss_t%d" % T), xpr(120 * T + 100)] + extra, after=[], icon="crownfall:%s_spawn_egg" % k))
 for k, n, T, a, b, c in CUSTOM:
     t.append(Q(k + "_asc", n + " (Ascended)", [b, "Return when you are stronger and defeat " + n + " again. (The Ascended variant is a world flag, not a separate mob.)"], kill("crownfall:" + k), [crate("boss_t%d" % min(8, T + 1)), coins("crown", 1), xpr(200 * T)], after=[k], icon="crownfall:%s_spawn_egg" % k, optional=True))
 t.append(Q("first_blood", "First Blood", ["Every legend starts with a first kill.", "Defeat any story boss."], kill("crownfall:bandit_lord"), [xpr(50)], after=[], icon="minecraft:iron_sword"))

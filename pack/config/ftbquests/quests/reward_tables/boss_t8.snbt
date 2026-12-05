@@ -1,11 +1,11 @@
 {
-	id: "A65AC3A4AEECAA50"
+	id: "165AC3A4AEECAA50"
 	order_index: 16
 	title: "Boss Cache: Legend"
 	loot_size: 2
 	rewards: [
 		{
-			item: {id: "lightmanscurrency:coin_emerald", Count: 5}
+			item: {id: "minecraft:emerald_block", Count: 5}
 			weight: 2.0f
 		}
 		{

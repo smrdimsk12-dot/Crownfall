@@ -1,0 +1,16 @@
+{
+  "sources": [
+    {
+      "type": "filter",
+      "pattern": { "namespace": "^(?!minecraft$|spartanshields$|magistuarmory$|antiquelegacy$|twilightforest$).*$" }
+    },
+    {
+      "type": "filter",
+      "pattern": { "namespace": "minecraft", "path": "^entity/(?!shield).*$" }
+    },
+    {
+      "type": "filter",
+      "pattern": { "namespace": "twilightforest", "path": "^entity/.*$" }
+    }
+  ]
+}

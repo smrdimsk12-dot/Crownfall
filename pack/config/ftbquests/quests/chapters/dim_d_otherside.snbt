@@ -1,38 +1,42 @@
 {
-	id: "AF7A13EB0F937511"
+	id: "1F7A13EB0F937511"
 	group: "420247115BC5180C"
-	order_index: 17
+	order_index: 19
 	filename: "dim_d_otherside"
 	title: "The Otherside and the Deep Dark"
 	icon: "minecraft:sculk"
 	default_quest_shape: ""
 	default_hide_dependency_lines: false
+	subtitle: [
+		"Realms beyond the overworld. Each opens when you beat the previous tier's boss."
+	]
 	quests: [
 		{
 			title: "Silence"
 			icon: "deeperdarker:echo_log"
 			x: 0.0d
 			y: -0.75d
+			subtitle: "Enter the Otherside."
 			description: ["It does not echo. It listens.", "Enter the Otherside."]
 			id: "199CF6F91E5E1678"
 			tasks: [
 				{
-					id: "A8516F842807DCD9"
+					id: "18516F842807DCD9"
 					type: "dimension"
 					dimension: "deeperdarker:otherside"
 				}
 			]
 			rewards: [
 				{
-					id: "8283E02D18B27BBB"
+					id: "1283E02D18B27BBB"
 					type: "xp"
 					xp: 200
 				}
 				{
 					id: "4EC4CB5092C7A2A7"
 					type: "item"
-					item: {id: "lightmanscurrency:coin_gold", Count: 1}
-					count: 3
+					item: {id: "minecraft:emerald", Count: 1}
+					count: 12
 				}
 			]
 		}
@@ -41,6 +45,7 @@
 			icon: "minecraft:reinforced_deepslate"
 			x: 0.0d
 			y: 0.75d
+			subtitle: "Find an Ancient City."
 			description: [
 				"Reinforced deepslate and a thousand watchful stones."
 				"Find an Ancient City."
@@ -48,16 +53,16 @@
 			id: "523E46CFDF1AB2E3"
 			tasks: [
 				{
-					id: "AE6AB2D7109FDBCB"
+					id: "1E6AB2D7109FDBCB"
 					type: "structure"
 					structure: "minecraft:ancient_city"
 				}
 			]
 			rewards: [
 				{
-					id: "BECC81CE95AFD9D6"
+					id: "3ECC81CE95AFD9D6"
 					type: "random"
-					table_id: 1998301533090082370L
+					table_id: 7527715343185117107L
 				}
 			]
 		}
@@ -66,12 +71,13 @@
 			icon: "minecraft:sculk_sensor"
 			x: 1.5d
 			y: -1.5d
+			subtitle: "Slay sculk creatures."
 			description: ["Everything here feels you.", "Slay sculk creatures."]
 			dependencies: ["199CF6F91E5E1678"]
-			id: "986C063194AC89E0"
+			id: "186C063194AC89E0"
 			tasks: [
 				{
-					id: "A94BB91D587B54A6"
+					id: "6CBD786BDA17D6CD"
 					type: "kill"
 					entity: "deeperdarker:sculk_snapper"
 					value: 6L
@@ -79,7 +85,7 @@
 			]
 			rewards: [
 				{
-					id: "3B03EE0745945D0C"
+					id: "36A4F3D2A2EBC248"
 					type: "xp"
 					xp: 200
 				}
@@ -90,12 +96,13 @@
 			icon: "deeperdarker:stalker_spawn_egg"
 			x: 3.0d
 			y: 0.0d
+			subtitle: "Defeat the Stalker."
 			description: ["It knows your name, and says it quietly.", "Defeat the Stalker."]
-			dependencies: ["986C063194AC89E0"]
-			id: "F6A9AE3AEB1A1EEC"
+			dependencies: ["186C063194AC89E0"]
+			id: "76A9AE3AEB1A1EEC"
 			tasks: [
 				{
-					id: "4ACDCB07B0751652"
+					id: "1D9F7B02C52E5CC7"
 					type: "kill"
 					entity: "deeperdarker:stalker"
 					value: 1L
@@ -103,12 +110,12 @@
 			]
 			rewards: [
 				{
-					id: "9047684E3F8D963F"
+					id: "588861AAEE1E5AA1"
 					type: "random"
 					table_id: 3846517538521064725L
 				}
 				{
-					id: "44A9E1A2A7DF912D"
+					id: "111F83FFE8BE6E50"
 					type: "xp"
 					xp: 400
 				}
@@ -119,12 +126,13 @@
 			icon: "minecraft:warden_spawn_egg"
 			x: 1.5d
 			y: 0.0d
+			subtitle: "Defeat a Warden."
 			description: ["The first thing the dark made.", "Defeat a Warden."]
 			dependencies: ["523E46CFDF1AB2E3"]
-			id: "AC58A87C87588FF5"
+			id: "1C58A87C87588FF5"
 			tasks: [
 				{
-					id: "7D53F6DB3CD9BD98"
+					id: "273F1D15E1726811"
 					type: "kill"
 					entity: "minecraft:warden"
 					value: 1L
@@ -132,12 +140,12 @@
 			]
 			rewards: [
 				{
-					id: "BC1B6ADF09A3B97C"
+					id: "2867A2FA1E2A3D62"
 					type: "random"
 					table_id: 3846517538521064725L
 				}
 				{
-					id: "84358D48C5621545"
+					id: "3C99B4F5D6DDF12C"
 					type: "xp"
 					xp: 500
 				}
@@ -148,12 +156,13 @@
 			icon: "minecraft:echo_shard"
 			x: 1.5d
 			y: 1.5d
+			subtitle: "Gather echo shards."
 			description: ["The city's memory, in shards.", "Gather echo shards."]
 			dependencies: ["523E46CFDF1AB2E3"]
-			id: "E012F9EA326F1D7E"
+			id: "6012F9EA326F1D7E"
 			tasks: [
 				{
-					id: "35EB53B4ECABE5CF"
+					id: "5DE6D20B4BE89E54"
 					type: "item"
 					item: {id: "minecraft:echo_shard", Count: 1}
 					count: 6L
@@ -161,7 +170,7 @@
 			]
 			rewards: [
 				{
-					id: "AB778A96EAC4A9D8"
+					id: "7B8FB0BEBBDB1D14"
 					type: "xp"
 					xp: 150
 				}

@@ -1,23 +1,27 @@
 {
 	id: "61FE3D7FEE6463C0"
 	group: "420247115BC5180C"
-	order_index: 12
+	order_index: 14
 	filename: "dim_d_nether"
 	title: "The Nether"
 	icon: "minecraft:netherrack"
 	default_quest_shape: ""
 	default_hide_dependency_lines: false
+	subtitle: [
+		"Realms beyond the overworld. Each opens when you beat the previous tier's boss."
+	]
 	quests: [
 		{
 			title: "A Hot Welcome"
 			icon: "minecraft:obsidian"
 			x: 0.0d
 			y: 0.0d
+			subtitle: "Enter the Nether."
 			description: ["It smells of sulphur and ancient mistakes.", "Enter the Nether."]
 			id: "68BD38AEC6E6969A"
 			tasks: [
 				{
-					id: "A85E540F071B177B"
+					id: "285E540F071B177B"
 					type: "dimension"
 					dimension: "minecraft:the_nether"
 				}
@@ -31,7 +35,7 @@
 				{
 					id: "281298398C95A1D1"
 					type: "item"
-					item: {id: "lightmanscurrency:coin_iron", Count: 1}
+					item: {id: "minecraft:emerald", Count: 1}
 					count: 4
 				}
 			]
@@ -41,19 +45,20 @@
 			icon: "minecraft:gilded_blackstone"
 			x: 1.5d
 			y: -0.75d
+			subtitle: "Find a bastion."
 			description: ["Piglins guard their gold as hard as kings do.", "Find a bastion."]
 			dependencies: ["68BD38AEC6E6969A"]
-			id: "AB3B8136E95395EF"
+			id: "1B3B8136E95395EF"
 			tasks: [
 				{
-					id: "DBB02D1BFFE79502"
+					id: "1D7B51111D7CFF49"
 					type: "structure"
 					structure: "minecraft:bastion_remnant"
 				}
 			]
 			rewards: [
 				{
-					id: "48058E668088A4B8"
+					id: "164DF7C2BCB31ACE"
 					type: "random"
 					table_id: 3229382233231291281L
 				}
@@ -64,8 +69,9 @@
 			icon: "minecraft:nether_bricks"
 			x: 3.0d
 			y: -0.75d
+			subtitle: "Find a fortress."
 			description: ["Bricks, bridges, and blazes with a sense of occasion.", "Find a fortress."]
-			dependencies: ["AB3B8136E95395EF"]
+			dependencies: ["1B3B8136E95395EF"]
 			id: "1BADD1DECAAD1AE9"
 			tasks: [
 				{
@@ -76,7 +82,7 @@
 			]
 			rewards: [
 				{
-					id: "BB2B253061F02C5D"
+					id: "3B2B253061F02C5D"
 					type: "xp"
 					xp: 100
 				}
@@ -87,12 +93,13 @@
 			icon: "minecraft:blaze_rod"
 			x: 4.5d
 			y: -0.75d
+			subtitle: "Slay blazes."
 			description: ["Rods are worth the burns.", "Slay blazes."]
 			dependencies: ["1BADD1DECAAD1AE9"]
-			id: "931B80B6505313C9"
+			id: "131B80B6505313C9"
 			tasks: [
 				{
-					id: "5ED011CBBE945EC3"
+					id: "355AC8CADA2A99FE"
 					type: "kill"
 					entity: "minecraft:blaze"
 					value: 10L
@@ -100,7 +107,7 @@
 			]
 			rewards: [
 				{
-					id: "F6162269E9481375"
+					id: "713C46B1FE82BB06"
 					type: "xp"
 					xp: 120
 				}
@@ -111,6 +118,7 @@
 			icon: "minecraft:wither_skeleton_skull"
 			x: 4.5d
 			y: 0.75d
+			subtitle: "Slay wither skeletons."
 			description: [
 				"Wither skeletons are patient. You should not be."
 				"Slay wither skeletons."
@@ -129,7 +137,8 @@
 				{
 					id: "102796536A30FA48"
 					type: "item"
-					item: {id: "lightmanscurrency:coin_gold", Count: 1}
+					item: {id: "minecraft:emerald", Count: 1}
+					count: 4
 				}
 			]
 		}
@@ -138,6 +147,7 @@
 			icon: "minecraft:crying_obsidian"
 			x: 1.5d
 			y: 0.75d
+			subtitle: "Find a ruined portal."
 			description: ["Somebody tried to leave and didn't make it.", "Find a ruined portal."]
 			dependencies: ["68BD38AEC6E6969A"]
 			id: "17536E1CE3CD9F04"
@@ -150,9 +160,9 @@
 			]
 			rewards: [
 				{
-					id: "880ECEF90EC69990"
+					id: "180ECEF90EC69990"
 					type: "item"
-					item: {id: "lightmanscurrency:coin_iron", Count: 1}
+					item: {id: "minecraft:emerald", Count: 1}
 					count: 3
 				}
 			]
@@ -162,12 +172,13 @@
 			icon: "minecraft:cooked_porkchop"
 			x: 3.0d
 			y: 0.75d
+			subtitle: "Slay hoglins."
 			description: ["Tusks and fury. They're good eating, if you survive.", "Slay hoglins."]
-			dependencies: ["AB3B8136E95395EF"]
-			id: "CA6AD2F024110FB0"
+			dependencies: ["1B3B8136E95395EF"]
+			id: "4A6AD2F024110FB0"
 			tasks: [
 				{
-					id: "618318F1D081D96E"
+					id: "1A24384BC13B61F5"
 					type: "kill"
 					entity: "minecraft:hoglin"
 					value: 8L
@@ -175,9 +186,9 @@
 			]
 			rewards: [
 				{
-					id: "9979A5DB4BCF9B4A"
+					id: "3DDF6A2413878E4A"
 					type: "item"
-					item: {id: "lightmanscurrency:coin_iron", Count: 1}
+					item: {id: "minecraft:emerald", Count: 1}
 					count: 4
 				}
 			]
@@ -187,11 +198,12 @@
 			icon: "minecraft:ancient_debris"
 			x: 6.0d
 			y: 0.0d
+			subtitle: "Find debris. (Netherite ingots wait for Tier V.)"
 			description: [
 				"Netherite scrap: the rarest metal in a place full of rare things."
 				"Find debris. (Netherite ingots wait for Tier V.)"
 			]
-			dependencies: ["931B80B6505313C9"]
+			dependencies: ["131B80B6505313C9"]
 			id: "3DB9A14F790F8A31"
 			tasks: [
 				{

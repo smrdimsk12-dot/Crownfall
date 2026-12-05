@@ -1,23 +1,25 @@
 {
-	id: "FD03CC5D4AF77D87"
+	id: "7D03CC5D4AF77D87"
 	group: "21C699FCF4C25E69"
-	order_index: 27
+	order_index: 29
 	filename: "boss_b_custom"
 	title: "Boss Bounties: Crownfall's Twelve"
 	icon: "crownfall:hollow_emperor_spawn_egg"
 	default_quest_shape: ""
 	default_hide_dependency_lines: false
+	subtitle: ["Optional bounties for every boss. Prepare first, then hunt."]
 	quests: [
 		{
 			title: "The Bandit Lord"
 			icon: "crownfall:bandit_lord_spawn_egg"
 			x: 0.0d
 			y: -4.5d
+			subtitle: "Defeat The Bandit Lord."
 			description: ["A knight turned bandit to feed his village.", "Defeat The Bandit Lord."]
-			id: "9FC67E60796E941B"
+			id: "1FC67E60796E941B"
 			tasks: [
 				{
-					id: "E66307EFECA1852E"
+					id: "322EBAFCC24C1717"
 					type: "kill"
 					entity: "crownfall:bandit_lord"
 					value: 1L
@@ -25,12 +27,12 @@
 			]
 			rewards: [
 				{
-					id: "BBDBB42CA64A878A"
+					id: "59C0C70E1B424737"
 					type: "random"
-					table_id: -1312734510405922324L
+					table_id: 7910637526448853484L
 				}
 				{
-					id: "56322652CFF8454A"
+					id: "16AE905A71A9D489"
 					type: "xp"
 					xp: 220
 				}
@@ -41,11 +43,12 @@
 			icon: "crownfall:fallen_paladin_spawn_egg"
 			x: 0.0d
 			y: -3.0d
+			subtitle: "Defeat The Fallen Paladin."
 			description: ["He dies thanking you.", "Defeat The Fallen Paladin."]
 			id: "6D4048E3B9D73774"
 			tasks: [
 				{
-					id: "B566230E7A81E704"
+					id: "3566230E7A81E704"
 					type: "kill"
 					entity: "crownfall:fallen_paladin"
 					value: 1L
@@ -53,12 +56,12 @@
 			]
 			rewards: [
 				{
-					id: "B3751E37D2692ED2"
+					id: "33751E37D2692ED2"
 					type: "random"
-					table_id: -8616538735237555846L
+					table_id: 1759754806224066938L
 				}
 				{
-					id: "E89506875E22B695"
+					id: "689506875E22B695"
 					type: "xp"
 					xp: 340
 				}
@@ -69,14 +72,15 @@
 			icon: "crownfall:thornmother_spawn_egg"
 			x: 0.0d
 			y: -1.5d
+			subtitle: "Defeat The Thornmother."
 			description: [
 				"Lady Maelis, who taught a girl the names of birds."
 				"Defeat The Thornmother."
 			]
-			id: "8F679A90B941AFE7"
+			id: "1F679A90B941AFE7"
 			tasks: [
 				{
-					id: "D74C7AE4A0A36116"
+					id: "6DDE5BEE3CBA4A67"
 					type: "kill"
 					entity: "crownfall:thornmother"
 					value: 1L
@@ -84,12 +88,12 @@
 			]
 			rewards: [
 				{
-					id: "77C35A47B991C3F4"
+					id: "2F6283CF0FCD10C5"
 					type: "random"
 					table_id: 1742597412718887102L
 				}
 				{
-					id: "F8B8408C27D34588"
+					id: "5934E1F5AB993E55"
 					type: "xp"
 					xp: 460
 				}
@@ -102,12 +106,12 @@
 			y: 0.0d
 			description: [
 				"The swamp's own queen, with a cure for every curse and a curse for every cure."
-				"Defeat The Witch-Queen of the Mire."
+				"Defeat The Witch-Queen of the Mire. Reward: a map to the Witch Lair."
 			]
-			id: "ADC57A3FA17C1034"
+			id: "1DC57A3FA17C1034"
 			tasks: [
 				{
-					id: "29DBDA57520739B8"
+					id: "5AAB026BD679ED46"
 					type: "kill"
 					entity: "crownfall:witch_queen"
 					value: 1L
@@ -115,14 +119,20 @@
 			]
 			rewards: [
 				{
-					id: "86B7B4F132906413"
+					id: "729F94F6721C724F"
 					type: "random"
 					table_id: 1742597412718887102L
 				}
 				{
-					id: "6BDD8CEC9E6D6863"
+					id: "379CA3D4A45D5188"
 					type: "xp"
 					xp: 460
+				}
+				{
+					id: "2361377036A34158"
+					type: "command"
+					command: "/execute as {p} at @s run loot give @s loot crownfall:maps/witch_lair"
+					elevate_perms: true
 				}
 			]
 		}
@@ -131,14 +141,15 @@
 			icon: "crownfall:forgefather_spawn_egg"
 			x: 0.0d
 			y: 1.5d
+			subtitle: "Defeat Forgefather."
 			description: [
 				"Brannoc, who forged the Crown and blamed himself ever since."
 				"Defeat Forgefather."
 			]
-			id: "F8BA5A1C613AE6B1"
+			id: "78BA5A1C613AE6B1"
 			tasks: [
 				{
-					id: "50B15B2C0BEF2B4C"
+					id: "2EC8296733AD7FE7"
 					type: "kill"
 					entity: "crownfall:forgefather"
 					value: 1L
@@ -146,12 +157,12 @@
 			]
 			rewards: [
 				{
-					id: "134763776C5225B5"
+					id: "5FEE1AD17454B402"
 					type: "random"
 					table_id: 1511911973849219147L
 				}
 				{
-					id: "F459648F46745709"
+					id: "17529164F5C758E2"
 					type: "xp"
 					xp: 580
 				}
@@ -162,14 +173,15 @@
 			icon: "crownfall:drowned_king_spawn_egg"
 			x: 0.0d
 			y: 3.0d
+			subtitle: "Defeat The Drowned King."
 			description: [
 				"Admiral Corwen, who drowned a city to keep a promise."
 				"Defeat The Drowned King."
 			]
-			id: "9FB4E2A702C7B5E7"
+			id: "1FB4E2A702C7B5E7"
 			tasks: [
 				{
-					id: "D5B86BAF0CF56D7F"
+					id: "4E9016C0DE8A20BC"
 					type: "kill"
 					entity: "crownfall:drowned_king"
 					value: 1L
@@ -177,12 +189,12 @@
 			]
 			rewards: [
 				{
-					id: "C44E98CA71A88BC2"
+					id: "57F2150BEE168788"
 					type: "random"
-					table_id: -694988975355533974L
+					table_id: 8528383061499241834L
 				}
 				{
-					id: "A08739FEE2C19F64"
+					id: "174ABAE33E58327B"
 					type: "xp"
 					xp: 700
 				}
@@ -193,14 +205,15 @@
 			icon: "crownfall:gilded_colossus_spawn_egg"
 			x: 0.0d
 			y: 4.5d
+			subtitle: "Defeat The Gilded Colossus."
 			description: [
 				"A giant of gold, with a very specific weak point."
 				"Defeat The Gilded Colossus."
 			]
-			id: "ED76DCFB1C9369A0"
+			id: "6D76DCFB1C9369A0"
 			tasks: [
 				{
-					id: "6C3425D5F246C8AD"
+					id: "154008B68E62E930"
 					type: "kill"
 					entity: "crownfall:gilded_colossus"
 					value: 1L
@@ -208,12 +221,12 @@
 			]
 			rewards: [
 				{
-					id: "C54378A1037C2EC8"
+					id: "76C6A5203B858357"
 					type: "random"
-					table_id: -694988975355533974L
+					table_id: 8528383061499241834L
 				}
 				{
-					id: "5531B03FE8B1AA9B"
+					id: "7BB576179AA5C611"
 					type: "xp"
 					xp: 700
 				}
@@ -224,6 +237,7 @@
 			icon: "crownfall:storm_paladin_spawn_egg"
 			x: 1.5d
 			y: -3.75d
+			subtitle: "Defeat The Storm Paladin."
 			description: ["Aldric's squire, who became the storm.", "Defeat The Storm Paladin."]
 			id: "50647A3AAD5D5E8E"
 			tasks: [
@@ -252,6 +266,7 @@
 			icon: "crownfall:hollow_king_spawn_egg"
 			x: 1.5d
 			y: -2.25d
+			subtitle: "Defeat The Hollow King."
 			description: [
 				"Hollin the Steadfast, who waited for his friend."
 				"Defeat The Hollow King."
@@ -259,7 +274,7 @@
 			id: "32416D3DD3D8FD25"
 			tasks: [
 				{
-					id: "F08B8E1FB3259E7E"
+					id: "708B8E1FB3259E7E"
 					type: "kill"
 					entity: "crownfall:hollow_king"
 					value: 1L
@@ -267,7 +282,7 @@
 			]
 			rewards: [
 				{
-					id: "AC4B7431FAE33F4C"
+					id: "1C4B7431FAE33F4C"
 					type: "random"
 					table_id: 3846517538521064725L
 				}
@@ -283,6 +298,7 @@
 			icon: "crownfall:void_sovereign_spawn_egg"
 			x: 1.5d
 			y: -0.75d
+			subtitle: "Defeat The Void Sovereign."
 			description: [
 				"Herald of the Emperor, holding open a door to nowhere."
 				"Defeat The Void Sovereign."
@@ -290,7 +306,7 @@
 			id: "5C73CEF1EAD3F3E9"
 			tasks: [
 				{
-					id: "A346DEEAD0D22EA9"
+					id: "1346DEEAD0D22EA9"
 					type: "kill"
 					entity: "crownfall:void_sovereign"
 					value: 1L
@@ -300,10 +316,10 @@
 				{
 					id: "46E97FD4C4F00954"
 					type: "random"
-					table_id: -6680517496088181263L
+					table_id: 1389933036159747569L
 				}
 				{
-					id: "BB8A31CDC2C5C784"
+					id: "3B8A31CDC2C5C784"
 					type: "xp"
 					xp: 940
 				}
@@ -314,14 +330,15 @@
 			icon: "crownfall:siege_warlord_spawn_egg"
 			x: 1.5d
 			y: 0.75d
+			subtitle: "Defeat The Siege Warlord."
 			description: [
 				"He comes for every kingdom that grows too proud."
 				"Defeat The Siege Warlord."
 			]
-			id: "ED8E207B9F5A83EC"
+			id: "6D8E207B9F5A83EC"
 			tasks: [
 				{
-					id: "D4786950BF69D389"
+					id: "526915AF245F4F19"
 					type: "kill"
 					entity: "crownfall:siege_warlord"
 					value: 1L
@@ -329,12 +346,12 @@
 			]
 			rewards: [
 				{
-					id: "7F31915237832451"
+					id: "36B5BB5A8EDF2DB2"
 					type: "random"
-					table_id: -694988975355533974L
+					table_id: 8528383061499241834L
 				}
 				{
-					id: "ADFD0F4383BE4AE4"
+					id: "1B7201A29135DB32"
 					type: "xp"
 					xp: 700
 				}
@@ -345,11 +362,12 @@
 			icon: "crownfall:hollow_emperor_spawn_egg"
 			x: 1.5d
 			y: 2.25d
+			subtitle: "Defeat The Hollow Emperor."
 			description: ["A father in an empty suit of armor.", "Defeat The Hollow Emperor."]
-			id: "A1377F4A58D007E5"
+			id: "11377F4A58D007E5"
 			tasks: [
 				{
-					id: "AEEC6012364C1E50"
+					id: "1777E6AE9090610C"
 					type: "kill"
 					entity: "crownfall:hollow_emperor"
 					value: 1L
@@ -357,12 +375,12 @@
 			]
 			rewards: [
 				{
-					id: "F6A55842A1E47F3F"
+					id: "512381ABDADC1E8A"
 					type: "random"
-					table_id: -6459635603432756656L
+					table_id: 1610814928815172176L
 				}
 				{
-					id: "F3AE445D62A0DCDA"
+					id: "1726A3CAA754168F"
 					type: "xp"
 					xp: 1060
 				}
@@ -377,12 +395,12 @@
 				"He remembers the first fight, and is a little ashamed of it."
 				"Return when you are stronger and defeat The Bandit Lord again. (The Ascended variant is a world flag, not a separate mob.)"
 			]
-			dependencies: ["9FC67E60796E941B"]
+			dependencies: ["1FC67E60796E941B"]
 			optional: true
-			id: "D43374D993BEC9B5"
+			id: "543374D993BEC9B5"
 			tasks: [
 				{
-					id: "7EF76F6A68ABE1CA"
+					id: "1F4924EBFFF4238A"
 					type: "kill"
 					entity: "crownfall:bandit_lord"
 					value: 1L
@@ -390,17 +408,17 @@
 			]
 			rewards: [
 				{
-					id: "637E6A67C75AA4AF"
+					id: "3D10EDED50CA1AE7"
 					type: "random"
-					table_id: -8616538735237555846L
+					table_id: 1759754806224066938L
 				}
 				{
-					id: "2EC20C7C0F12C4DF"
+					id: "1AAE5934A2562D54"
 					type: "item"
-					item: {id: "lightmanscurrency:coin_emerald", Count: 1}
+					item: {id: "minecraft:emerald_block", Count: 1}
 				}
 				{
-					id: "D51EBFF1898CF88A"
+					id: "742F904DC74D8DA4"
 					type: "xp"
 					xp: 200
 				}
@@ -420,7 +438,7 @@
 			id: "7937CE2A4FFD1FEF"
 			tasks: [
 				{
-					id: "B7151D9A4BFEC0D8"
+					id: "37151D9A4BFEC0D8"
 					type: "kill"
 					entity: "crownfall:fallen_paladin"
 					value: 1L
@@ -433,9 +451,9 @@
 					table_id: 1742597412718887102L
 				}
 				{
-					id: "D5A7D1E7F3A4FF21"
+					id: "55A7D1E7F3A4FF21"
 					type: "item"
-					item: {id: "lightmanscurrency:coin_emerald", Count: 1}
+					item: {id: "minecraft:emerald_block", Count: 1}
 				}
 				{
 					id: "58D2B1003530C112"
@@ -453,7 +471,7 @@
 				"The forest grew back thorned. It remembers you."
 				"Return when you are stronger and defeat The Thornmother again. (The Ascended variant is a world flag, not a separate mob.)"
 			]
-			dependencies: ["8F679A90B941AFE7"]
+			dependencies: ["1F679A90B941AFE7"]
 			optional: true
 			id: "1D935DDA300729FE"
 			tasks: [
@@ -473,10 +491,10 @@
 				{
 					id: "76B40DC1594F63CD"
 					type: "item"
-					item: {id: "lightmanscurrency:coin_emerald", Count: 1}
+					item: {id: "minecraft:emerald_block", Count: 1}
 				}
 				{
-					id: "A68897FBA8658B94"
+					id: "268897FBA8658B94"
 					type: "xp"
 					xp: 600
 				}
@@ -491,12 +509,12 @@
 				"Her mire has deepened. Bring cleansing."
 				"Return when you are stronger and defeat The Witch-Queen of the Mire again. (The Ascended variant is a world flag, not a separate mob.)"
 			]
-			dependencies: ["ADC57A3FA17C1034"]
+			dependencies: ["1DC57A3FA17C1034"]
 			optional: true
-			id: "E613DB75D010ACB7"
+			id: "6613DB75D010ACB7"
 			tasks: [
 				{
-					id: "4507D99D7939C740"
+					id: "1684194D0FFDF1CE"
 					type: "kill"
 					entity: "crownfall:witch_queen"
 					value: 1L
@@ -504,17 +522,17 @@
 			]
 			rewards: [
 				{
-					id: "DCE5DE009B605EA6"
+					id: "1674EA871E04E1B9"
 					type: "random"
 					table_id: 1511911973849219147L
 				}
 				{
-					id: "D15A58377FC046DE"
+					id: "1C23D25286B76279"
 					type: "item"
-					item: {id: "lightmanscurrency:coin_emerald", Count: 1}
+					item: {id: "minecraft:emerald_block", Count: 1}
 				}
 				{
-					id: "48A023EC202075FE"
+					id: "3846D7DA87F17190"
 					type: "xp"
 					xp: 600
 				}
@@ -529,12 +547,12 @@
 				"He welded himself even tighter. Break the new plating."
 				"Return when you are stronger and defeat Forgefather again. (The Ascended variant is a world flag, not a separate mob.)"
 			]
-			dependencies: ["F8BA5A1C613AE6B1"]
+			dependencies: ["78BA5A1C613AE6B1"]
 			optional: true
-			id: "F7A6F8ABA69F3201"
+			id: "77A6F8ABA69F3201"
 			tasks: [
 				{
-					id: "8867E3D5B049EF51"
+					id: "44654F2D0F02F5B3"
 					type: "kill"
 					entity: "crownfall:forgefather"
 					value: 1L
@@ -542,17 +560,17 @@
 			]
 			rewards: [
 				{
-					id: "7894C8E3EDF1E47D"
+					id: "20AEF2BFFF302499"
 					type: "random"
-					table_id: -694988975355533974L
+					table_id: 8528383061499241834L
 				}
 				{
-					id: "7B2A5F842663C6C4"
+					id: "711D1F085C7C8512"
 					type: "item"
-					item: {id: "lightmanscurrency:coin_emerald", Count: 1}
+					item: {id: "minecraft:emerald_block", Count: 1}
 				}
 				{
-					id: "B39F4B571ADD0190"
+					id: "31EFA9D1CB0C8840"
 					type: "xp"
 					xp: 800
 				}
@@ -567,12 +585,12 @@
 				"The tide rises faster. The promise is the same."
 				"Return when you are stronger and defeat The Drowned King again. (The Ascended variant is a world flag, not a separate mob.)"
 			]
-			dependencies: ["9FB4E2A702C7B5E7"]
+			dependencies: ["1FB4E2A702C7B5E7"]
 			optional: true
-			id: "878FE7031610BD0D"
+			id: "178FE7031610BD0D"
 			tasks: [
 				{
-					id: "3293A3EB7ED7950A"
+					id: "4B2EF40E7A0CEDC9"
 					type: "kill"
 					entity: "crownfall:drowned_king"
 					value: 1L
@@ -580,17 +598,17 @@
 			]
 			rewards: [
 				{
-					id: "7E5EB7020C97602C"
+					id: "574D180C6D1FEA2E"
 					type: "random"
 					table_id: 3846517538521064725L
 				}
 				{
-					id: "BD5F033194192305"
+					id: "26E6BD33204514B6"
 					type: "item"
-					item: {id: "lightmanscurrency:coin_emerald", Count: 1}
+					item: {id: "minecraft:emerald_block", Count: 1}
 				}
 				{
-					id: "719DD61A0EA3D32F"
+					id: "3534681509C9DC32"
 					type: "xp"
 					xp: 1000
 				}
@@ -605,7 +623,7 @@
 				"More gold, less patience. Aim well."
 				"Return when you are stronger and defeat The Gilded Colossus again. (The Ascended variant is a world flag, not a separate mob.)"
 			]
-			dependencies: ["ED76DCFB1C9369A0"]
+			dependencies: ["6D76DCFB1C9369A0"]
 			optional: true
 			id: "6F86E85BD2819171"
 			tasks: [
@@ -625,7 +643,7 @@
 				{
 					id: "296003C9E0F2BE95"
 					type: "item"
-					item: {id: "lightmanscurrency:coin_emerald", Count: 1}
+					item: {id: "minecraft:emerald_block", Count: 1}
 				}
 				{
 					id: "76C5B19E527BF485"
@@ -645,10 +663,10 @@
 			]
 			dependencies: ["50647A3AAD5D5E8E"]
 			optional: true
-			id: "CD2165A01CCAFB52"
+			id: "4D2165A01CCAFB52"
 			tasks: [
 				{
-					id: "9C7816E0C42E8D68"
+					id: "50F1CED6E2A099D3"
 					type: "kill"
 					entity: "crownfall:storm_paladin"
 					value: 1L
@@ -656,17 +674,17 @@
 			]
 			rewards: [
 				{
-					id: "E54E332C198416D7"
+					id: "61665AA77E8857A1"
 					type: "random"
-					table_id: -6680517496088181263L
+					table_id: 1389933036159747569L
 				}
 				{
-					id: "2751FDC6923FF5B4"
+					id: "414EAD38D6B31700"
 					type: "item"
-					item: {id: "lightmanscurrency:coin_emerald", Count: 1}
+					item: {id: "minecraft:emerald_block", Count: 1}
 				}
 				{
-					id: "AB693CEEE81BD236"
+					id: "15442A35F22A5483"
 					type: "xp"
 					xp: 1200
 				}
@@ -683,10 +701,10 @@
 			]
 			dependencies: ["32416D3DD3D8FD25"]
 			optional: true
-			id: "AB26B2EF38F42F6E"
+			id: "1B26B2EF38F42F6E"
 			tasks: [
 				{
-					id: "39C41CE4D5BA87D7"
+					id: "43FED00F396E241F"
 					type: "kill"
 					entity: "crownfall:hollow_king"
 					value: 1L
@@ -694,17 +712,17 @@
 			]
 			rewards: [
 				{
-					id: "A06635B86A0A71C2"
+					id: "68B7E10D6B50DC48"
 					type: "random"
-					table_id: -6680517496088181263L
+					table_id: 1389933036159747569L
 				}
 				{
-					id: "AB47FBB6395FA009"
+					id: "59A04FD8F7085147"
 					type: "item"
-					item: {id: "lightmanscurrency:coin_emerald", Count: 1}
+					item: {id: "minecraft:emerald_block", Count: 1}
 				}
 				{
-					id: "D24689D7CDC284D1"
+					id: "4EFCE79529186ED7"
 					type: "xp"
 					xp: 1200
 				}
@@ -721,10 +739,10 @@
 			]
 			dependencies: ["5C73CEF1EAD3F3E9"]
 			optional: true
-			id: "8FA85EED676B3316"
+			id: "1FA85EED676B3316"
 			tasks: [
 				{
-					id: "5E63E57684C3BC12"
+					id: "140AF377F14A3868"
 					type: "kill"
 					entity: "crownfall:void_sovereign"
 					value: 1L
@@ -732,17 +750,17 @@
 			]
 			rewards: [
 				{
-					id: "A94F456C953B8E11"
+					id: "7EDB119A7A2672AF"
 					type: "random"
-					table_id: -6459635603432756656L
+					table_id: 1610814928815172176L
 				}
 				{
-					id: "E7B013E32CE91450"
+					id: "11008F62D2AE6A3C"
 					type: "item"
-					item: {id: "lightmanscurrency:coin_emerald", Count: 1}
+					item: {id: "minecraft:emerald_block", Count: 1}
 				}
 				{
-					id: "34DF3BA004FC8438"
+					id: "1D03E977A86D1271"
 					type: "xp"
 					xp: 1400
 				}
@@ -757,12 +775,12 @@
 				"The siege returns, bigger. Hold the walls."
 				"Return when you are stronger and defeat The Siege Warlord again. (The Ascended variant is a world flag, not a separate mob.)"
 			]
-			dependencies: ["ED8E207B9F5A83EC"]
+			dependencies: ["6D8E207B9F5A83EC"]
 			optional: true
 			id: "2EAE24DF54B85EE6"
 			tasks: [
 				{
-					id: "DE445339ADBA28E7"
+					id: "5E445339ADBA28E7"
 					type: "kill"
 					entity: "crownfall:siege_warlord"
 					value: 1L
@@ -775,12 +793,12 @@
 					table_id: 3846517538521064725L
 				}
 				{
-					id: "C0A749A80B1E7A29"
+					id: "40A749A80B1E7A29"
 					type: "item"
-					item: {id: "lightmanscurrency:coin_emerald", Count: 1}
+					item: {id: "minecraft:emerald_block", Count: 1}
 				}
 				{
-					id: "8BA52A59B103439A"
+					id: "1BA52A59B103439A"
 					type: "xp"
 					xp: 1000
 				}
@@ -795,7 +813,7 @@
 				"He hasn't forgotten you. He's learned."
 				"Return when you are stronger and defeat The Hollow Emperor again. (The Ascended variant is a world flag, not a separate mob.)"
 			]
-			dependencies: ["A1377F4A58D007E5"]
+			dependencies: ["11377F4A58D007E5"]
 			optional: true
 			id: "1884F8889EC8C4A5"
 			tasks: [
@@ -808,14 +826,14 @@
 			]
 			rewards: [
 				{
-					id: "A7C3274005336284"
+					id: "27C3274005336284"
 					type: "random"
-					table_id: -6459635603432756656L
+					table_id: 1610814928815172176L
 				}
 				{
-					id: "CC2B7BF6C0D1B119"
+					id: "4C2B7BF6C0D1B119"
 					type: "item"
-					item: {id: "lightmanscurrency:coin_emerald", Count: 1}
+					item: {id: "minecraft:emerald_block", Count: 1}
 				}
 				{
 					id: "26BADA64C4029484"
@@ -829,11 +847,12 @@
 			icon: "minecraft:iron_sword"
 			x: 1.5d
 			y: 3.75d
+			subtitle: "Defeat any story boss."
 			description: ["Every legend starts with a first kill.", "Defeat any story boss."]
-			id: "FE9E46548FF18531"
+			id: "7E9E46548FF18531"
 			tasks: [
 				{
-					id: "8EC7614FDF254CD1"
+					id: "29CA81A4EF979030"
 					type: "kill"
 					entity: "crownfall:bandit_lord"
 					value: 1L
@@ -841,7 +860,7 @@
 			]
 			rewards: [
 				{
-					id: "5D00026493A91AAB"
+					id: "7B69687B9460CD8E"
 					type: "xp"
 					xp: 50
 				}
@@ -852,20 +871,21 @@
 			icon: "minecraft:wither_skeleton_skull"
 			x: 4.5d
 			y: 3.75d
+			subtitle: "Defeat every custom boss."
 			description: ["The board is clear. The realm sleeps easier.", "Defeat every custom boss."]
 			dependencies: [
-				"9FC67E60796E941B"
+				"1FC67E60796E941B"
 				"6D4048E3B9D73774"
-				"8F679A90B941AFE7"
-				"ADC57A3FA17C1034"
-				"F8BA5A1C613AE6B1"
-				"9FB4E2A702C7B5E7"
-				"ED76DCFB1C9369A0"
+				"1F679A90B941AFE7"
+				"1DC57A3FA17C1034"
+				"78BA5A1C613AE6B1"
+				"1FB4E2A702C7B5E7"
+				"6D76DCFB1C9369A0"
 				"50647A3AAD5D5E8E"
 				"32416D3DD3D8FD25"
 				"5C73CEF1EAD3F3E9"
-				"ED8E207B9F5A83EC"
-				"A1377F4A58D007E5"
+				"6D8E207B9F5A83EC"
+				"11377F4A58D007E5"
 			]
 			size: 1.5d
 			id: "2914FE0FC8A4AD09"
@@ -877,13 +897,13 @@
 					value: 1L
 				}
 				{
-					id: "D1F818508CF8EB88"
+					id: "51F818508CF8EB88"
 					type: "kill"
 					entity: "crownfall:fallen_paladin"
 					value: 1L
 				}
 				{
-					id: "A5AABE15EBC3E286"
+					id: "15AABE15EBC3E286"
 					type: "kill"
 					entity: "crownfall:thornmother"
 					value: 1L
@@ -895,13 +915,13 @@
 					value: 1L
 				}
 				{
-					id: "E7C66F9FC1B7D712"
+					id: "67C66F9FC1B7D712"
 					type: "kill"
 					entity: "crownfall:forgefather"
 					value: 1L
 				}
 				{
-					id: "DF7850B50DAFC99D"
+					id: "5F7850B50DAFC99D"
 					type: "kill"
 					entity: "crownfall:drowned_king"
 					value: 1L
@@ -913,25 +933,25 @@
 					value: 1L
 				}
 				{
-					id: "DF5C11765AFBC06B"
+					id: "5F5C11765AFBC06B"
 					type: "kill"
 					entity: "crownfall:storm_paladin"
 					value: 1L
 				}
 				{
-					id: "E51591BA823850D2"
+					id: "651591BA823850D2"
 					type: "kill"
 					entity: "crownfall:hollow_king"
 					value: 1L
 				}
 				{
-					id: "AC88677AE2AFE8F1"
+					id: "1C88677AE2AFE8F1"
 					type: "kill"
 					entity: "crownfall:void_sovereign"
 					value: 1L
 				}
 				{
-					id: "F913EA3AF370425E"
+					id: "7913EA3AF370425E"
 					type: "kill"
 					entity: "crownfall:siege_warlord"
 					value: 1L
@@ -945,14 +965,14 @@
 			]
 			rewards: [
 				{
-					id: "F99690EB6164D55C"
+					id: "799690EB6164D55C"
 					type: "random"
-					table_id: -7762297480290204604L
+					table_id: 7527715343185117107L
 				}
 				{
-					id: "BA858C7A14F88D8E"
+					id: "3A858C7A14F88D8E"
 					type: "item"
-					item: {id: "lightmanscurrency:coin_emerald", Count: 1}
+					item: {id: "minecraft:emerald_block", Count: 1}
 					count: 3
 				}
 			]

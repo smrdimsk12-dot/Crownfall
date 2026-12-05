@@ -1,32 +1,36 @@
 {
-	id: "8D35C3BFB60359C2"
-	group: "E2258AA71B17E0A3"
-	order_index: 1
+	id: "1D35C3BFB60359C2"
+	group: "62258AA71B17E0A3"
+	order_index: 3
 	filename: "main_t1"
 	title: "Chapter I: Squire"
 	icon: "crownfall:squires_spurs"
 	default_quest_shape: ""
 	default_hide_dependency_lines: false
+	subtitle: [
+		"Tier 1, Squire (level 5-15). Goal: the Fallen Paladin at the Ruined Cathedral."
+	]
 	quests: [
 		{
 			title: "Squire's Steel"
 			icon: "minecraft:iron_chestplate"
 			x: 0.0d
 			y: 0.0d
+			subtitle: "Bring a good blade to a bad fort."
 			description: ["Iron is a start. Steel is a promise.", "Bring a good blade to a bad fort."]
 			dependencies: ["65A3AC9BFA237476"]
 			id: "560C4D5B2B889C9C"
 			tasks: [
 				{
 					id: "75B06001E0C17271"
-					type: "advancement"
-					advancement: "minecraft:story/obtain_armor"
-					criterion: ""
+					type: "item"
+					item: {id: "minecraft:iron_chestplate", Count: 1}
+					count: 1L
 				}
 			]
 			rewards: [
 				{
-					id: "B122E93A40C7B13A"
+					id: "3122E93A40C7B13A"
 					type: "xp"
 					xp: 50
 				}
@@ -37,15 +41,16 @@
 			icon: "crownfall:goblin_spawn_egg"
 			x: 1.5d
 			y: -0.75d
+			subtitle: "Clear the pests. A map to the Goblin Warrens is your reward."
 			description: [
 				"Goblins have been stealing from the roads again. They carry slings. They have opinions."
-				"Clear the pests."
+				"Clear the pests. A map to the Goblin Warrens is your reward."
 			]
 			dependencies: ["560C4D5B2B889C9C"]
-			id: "D1A6DEA6F8A4EA44"
+			id: "51A6DEA6F8A4EA44"
 			tasks: [
 				{
-					id: "A171F25EE1DD5A96"
+					id: "3B72D70B4D0075C8"
 					type: "kill"
 					entity: "crownfall:goblin"
 					value: 8L
@@ -53,15 +58,21 @@
 			]
 			rewards: [
 				{
-					id: "A64F0D6FE0658CEC"
+					id: "4B049FE665BA579E"
 					type: "item"
-					item: {id: "lightmanscurrency:coin_copper", Count: 1}
-					count: 12
+					item: {id: "minecraft:emerald", Count: 1}
+					count: 6
 				}
 				{
-					id: "FDF535E9102BB1E8"
+					id: "134236978B7CF729"
 					type: "xp"
 					xp: 60
+				}
+				{
+					id: "2736E003243D70DD"
+					type: "command"
+					command: "/execute as {p} at @s run loot give @s loot crownfall:maps/goblin_warrens"
+					elevate_perms: true
 				}
 			]
 		}
@@ -70,6 +81,7 @@
 			icon: "crownfall:bandit_spawn_egg"
 			x: 1.5d
 			y: 0.75d
+			subtitle: "Thin out their lookouts before the fort."
 			description: [
 				"The bandits watch the road. So do you, now."
 				"Thin out their lookouts before the fort."
@@ -86,10 +98,10 @@
 			]
 			rewards: [
 				{
-					id: "8E8AC68B714BCB53"
+					id: "1E8AC68B714BCB53"
 					type: "item"
-					item: {id: "lightmanscurrency:coin_copper", Count: 1}
-					count: 15
+					item: {id: "minecraft:emerald", Count: 1}
+					count: 8
 				}
 				{
 					id: "7D6733EF3A18CD55"
@@ -103,15 +115,16 @@
 			icon: "crownfall:bandit_captain_spawn_egg"
 			x: 3.0d
 			y: -0.75d
+			subtitle: "Their captains lead the patrols."
 			description: [
 				"Aldric: \"A captain is a clever bandit. Kill the clever ones first.\""
 				"Their captains lead the patrols."
 			]
 			dependencies: ["3FC7D6028ADCD9DD"]
-			id: "ABF271E188AC887D"
+			id: "1BF271E188AC887D"
 			tasks: [
 				{
-					id: "B69AD9745F017878"
+					id: "1DF756CB80115BB0"
 					type: "kill"
 					entity: "crownfall:bandit_captain"
 					value: 2L
@@ -119,12 +132,12 @@
 			]
 			rewards: [
 				{
-					id: "C0ED69D877FD03F9"
+					id: "6F9C91CE14946936"
 					type: "item"
-					item: {id: "lightmanscurrency:coin_iron", Count: 1}
+					item: {id: "minecraft:emerald", Count: 1}
 				}
 				{
-					id: "F1B681A429806C94"
+					id: "68CFEF7D81392B07"
 					type: "xp"
 					xp: 90
 				}
@@ -135,57 +148,89 @@
 			icon: "minecraft:crossbow"
 			x: 3.0d
 			y: 0.75d
+			subtitle: "Find their fort and stand in its shadow."
 			description: [
 				"Smoke on the horizon, and a banner that used to be a good one."
 				"Find their fort and stand in its shadow."
 			]
 			dependencies: ["3FC7D6028ADCD9DD"]
-			id: "92505D1AA4D70CED"
+			id: "12505D1AA4D70CED"
 			tasks: [
 				{
-					id: "8A30586FCE2E9988"
+					id: "744E8D543D496FFE"
 					type: "structure"
 					structure: "crownfall:bandit_fort"
 				}
 			]
 			rewards: [
 				{
-					id: "57DC81E9FB98E0C1"
+					id: "4F218589C722EC76"
 					type: "xp"
 					xp: 80
 				}
 				{
-					id: "B671FD9B3E031CE2"
+					id: "5F98AB8D9ED5B69D"
 					type: "item"
-					item: {id: "lightmanscurrency:coin_copper", Count: 1}
-					count: 20
+					item: {id: "minecraft:emerald", Count: 1}
+					count: 10
 				}
 			]
 		}
 		{
-			title: "Squire's Preparations"
-			icon: "minecraft:enchanting_table"
+			title: "Prepare for the Bandit Lord"
+			icon: "minecraft:iron_chestplate"
 			x: 4.5d
 			y: 0.0d
+			subtitle: "Gear check before the Bandit Lord"
 			description: [
-				"The Bandit Lord used to be a knight. He still fights like one."
-				"Craft your first Squire's Steel set and bring a few friends if you have them."
+				"&6Recommended level: &f8-12"
+				"&6Armor: &fFull iron armor (helmet, chestplate, leggings, boots) and a shield."
+				"&6Weapon: &fIron sword or iron axe. Squire's Steel if you have it."
+				"&6Bring: &fCooked food, 3+ healing potions, a bed or waystone nearby to respawn, a friend if you have one."
+				"&6Trinkets: &fCopper Band, Squire's Belt (leather + Squire's Steel)."
+				"&aTip: He is a dodge lesson: tap your Combat Roll the moment his weapon rises. His swings are slow and obvious."
+				"&aTip: After a big overhead swing his blade sticks for a second. That is your window to hit him hard."
+				"&aTip: At half health he drops his buckler and fights two-handed, faster. Stay calm and keep rolling."
 			]
-			dependencies: ["ABF271E188AC887D", "92505D1AA4D70CED"]
-			id: "90859CBD96176DBD"
+			dependencies: ["1BF271E188AC887D", "12505D1AA4D70CED"]
+			id: "10859CBD96176DBD"
 			tasks: [
 				{
-					id: "41BF88383FF85386"
-					type: "advancement"
-					advancement: "minecraft:story/enchant_item"
-					criterion: ""
+					id: "229368620F617C1C"
+					type: "item"
+					item: {id: "minecraft:iron_helmet", Count: 1}
+					count: 1L
+				}
+				{
+					id: "2BBB36EFF12A05DE"
+					type: "item"
+					item: {id: "minecraft:iron_chestplate", Count: 1}
+					count: 1L
+				}
+				{
+					id: "1156193836D9F5C9"
+					type: "item"
+					item: {id: "minecraft:iron_leggings", Count: 1}
+					count: 1L
+				}
+				{
+					id: "1AC83F9DCEEF3F08"
+					type: "item"
+					item: {id: "minecraft:iron_boots", Count: 1}
+					count: 1L
+				}
+				{
+					id: "20528DA1DDEB91E9"
+					type: "item"
+					item: {id: "minecraft:shield", Count: 1}
+					count: 1L
 				}
 			]
 			rewards: [
 				{
-					id: "5CE2E725DE28F240"
+					id: "4794986883F0A183"
 					type: "random"
-					table_id: -1695656693669658701L
+					table_id: 7527715343185117107L
 				}
 			]
 		}
@@ -194,16 +239,17 @@
 			icon: "crownfall:bandit_lord_spawn_egg"
 			x: 6.0d
 			y: 0.0d
+			subtitle: "Teach him how to lose with dignity."
 			description: [
 				"He turned to banditry to feed his village. It is not an excuse, but it is a reason."
 				"Teach him how to lose with dignity."
 			]
-			dependencies: ["90859CBD96176DBD"]
+			dependencies: ["10859CBD96176DBD"]
 			size: 1.5d
-			id: "BBA3BA1AB323A691"
+			id: "3BA3BA1AB323A691"
 			tasks: [
 				{
-					id: "83D48ECCDE22C780"
+					id: "229F5F8B89900E7B"
 					type: "kill"
 					entity: "crownfall:bandit_lord"
 					value: 1L
@@ -211,14 +257,20 @@
 			]
 			rewards: [
 				{
-					id: "A91A123C530C99CE"
+					id: "1454AC0DCAD658C9"
 					type: "random"
-					table_id: -1312734510405922324L
+					table_id: 7910637526448853484L
 				}
 				{
-					id: "4632481FB8AB0985"
+					id: "6C99FFCD6860E377"
 					type: "xp"
 					xp: 200
+				}
+				{
+					id: "402EE6AC54AAFC51"
+					type: "command"
+					command: "/execute as {p} at @s run loot give @s loot crownfall:maps/ruined_cathedral"
+					elevate_perms: true
 				}
 			]
 		}
@@ -227,35 +279,36 @@
 			icon: "crownfall:squires_spurs"
 			x: 7.5d
 			y: 0.0d
+			subtitle: "\"Well. Look at that. A squire.\""
 			description: [
 				"The gold spurs clink as you stand. Aldric stares at them a long moment."
 				"\"Well. Look at that. A squire.\""
 			]
-			dependencies: ["BBA3BA1AB323A691"]
+			dependencies: ["3BA3BA1AB323A691"]
 			size: 1.25d
-			id: "CFE14320FDDABF10"
+			id: "4FE14320FDDABF10"
 			tasks: [
 				{
-					id: "CB179D426EA86E3E"
+					id: "5738CF281CF550D3"
 					type: "item"
 					item: {id: "crownfall:squires_spurs", Count: 1}
 					count: 1L
 				}
 				{
-					id: "D8E9A8B528032BE3"
+					id: "6D4A28EC656F9141"
 					type: "gamestage"
 					stage: "crownfall:gate_1"
 				}
 			]
 			rewards: [
 				{
-					id: "59071DB924710FDA"
+					id: "3EC1E8AF7EC9A87C"
 					type: "item"
-					item: {id: "lightmanscurrency:coin_iron", Count: 1}
+					item: {id: "minecraft:emerald", Count: 1}
 					count: 2
 				}
 				{
-					id: "D6878CAF5F089913"
+					id: "17C979FF21DC684E"
 					type: "xp"
 					xp: 150
 				}
@@ -270,17 +323,17 @@
 				"With the Spurs, old skills wake up in you. A tree of them, wide and strange."
 				"Spend your first skill points. Choose carefully, choose bravely."
 			]
-			dependencies: ["CFE14320FDDABF10"]
+			dependencies: ["4FE14320FDDABF10"]
 			id: "691057BC2F4501C8"
 			tasks: [
 				{
-					id: "D664A2109F841319"
+					id: "5664A2109F841319"
 					type: "checkmark"
 				}
 			]
 			rewards: [
 				{
-					id: "A9F7D86F30B594EC"
+					id: "29F7D86F30B594EC"
 					type: "xp"
 					xp: 100
 				}
@@ -291,15 +344,16 @@
 			icon: "waystones:waystone"
 			x: 9.0d
 			y: 0.75d
+			subtitle: "Find your first waystone and wake it."
 			description: [
 				"Waystones hum as you pass. They know a squire when they feel one."
 				"Find your first waystone and wake it."
 			]
-			dependencies: ["CFE14320FDDABF10"]
-			id: "90057D584EE5E1D5"
+			dependencies: ["4FE14320FDDABF10"]
+			id: "10057D584EE5E1D5"
 			tasks: [
 				{
-					id: "ED2908D7782E8A2C"
+					id: "1021F9EB2974A358"
 					type: "advancement"
 					advancement: "minecraft:adventure/adventuring_time"
 					criterion: ""
@@ -307,15 +361,15 @@
 			]
 			rewards: [
 				{
-					id: "10C188F1DC3DE785"
+					id: "4096904B97C2C59A"
 					type: "item"
-					item: {id: "lightmanscurrency:coin_iron", Count: 1}
+					item: {id: "minecraft:emerald", Count: 1}
 					count: 2
 				}
 				{
-					id: "4080F5EB85A7C605"
+					id: "650EA4937D1EFC68"
 					type: "random"
-					table_id: -1695656693669658701L
+					table_id: 7527715343185117107L
 				}
 			]
 		}

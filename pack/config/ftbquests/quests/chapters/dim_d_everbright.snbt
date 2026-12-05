@@ -1,38 +1,42 @@
 {
 	id: "787D6A8ABF2921DD"
 	group: "420247115BC5180C"
-	order_index: 15
+	order_index: 17
 	filename: "dim_d_everbright"
 	title: "Blue Skies: Everbright and Everdawn"
 	icon: "blue_skies:diopside_gem"
 	default_quest_shape: ""
 	default_hide_dependency_lines: false
+	subtitle: [
+		"Realms beyond the overworld. Each opens when you beat the previous tier's boss."
+	]
 	quests: [
 		{
 			title: "Everbright"
 			icon: "blue_skies:everbright_portal"
 			x: 0.0d
 			y: 0.0d
+			subtitle: "Enter Everbright."
 			description: ["A sky of blue and bright. No night, only more light.", "Enter Everbright."]
-			id: "898DC9A131A7D8D7"
+			id: "198DC9A131A7D8D7"
 			tasks: [
 				{
-					id: "38E72CFC85D8F842"
+					id: "5554BFE93BD4460C"
 					type: "dimension"
 					dimension: "blue_skies:everbright"
 				}
 			]
 			rewards: [
 				{
-					id: "9819AED38AE6FDF1"
+					id: "1D28AA3E0A2B0A99"
 					type: "xp"
 					xp: 150
 				}
 				{
-					id: "9D3ECD8CE4F7C248"
+					id: "1C3A022E1C23D5D8"
 					type: "item"
-					item: {id: "lightmanscurrency:coin_gold", Count: 1}
-					count: 2
+					item: {id: "minecraft:emerald", Count: 1}
+					count: 8
 				}
 			]
 		}
@@ -41,12 +45,13 @@
 			icon: "blue_skies:summoner_spawn_egg"
 			x: 1.5d
 			y: -1.5d
+			subtitle: "Defeat the Summoner."
 			description: ["He calls a thousand shadows to every fight.", "Defeat the Summoner."]
-			dependencies: ["898DC9A131A7D8D7"]
-			id: "B0464D37071E2C5E"
+			dependencies: ["198DC9A131A7D8D7"]
+			id: "30464D37071E2C5E"
 			tasks: [
 				{
-					id: "A98F98807FA44922"
+					id: "6FA12072048B6D6F"
 					type: "kill"
 					entity: "blue_skies:summoner"
 					value: 1L
@@ -54,12 +59,12 @@
 			]
 			rewards: [
 				{
-					id: "ED09661A4C4E34E0"
+					id: "2128E6B00381359B"
 					type: "random"
-					table_id: -694988975355533974L
+					table_id: 8528383061499241834L
 				}
 				{
-					id: "2538F1330CDB5D92"
+					id: "602F64E5BB5B1FF8"
 					type: "xp"
 					xp: 300
 				}
@@ -70,12 +75,13 @@
 			icon: "blue_skies:alchemist_spawn_egg"
 			x: 1.5d
 			y: 0.0d
+			subtitle: "Defeat the Alchemist."
 			description: ["A brewer who experiments on visitors.", "Defeat the Alchemist."]
-			dependencies: ["898DC9A131A7D8D7"]
-			id: "911260DEB13F8CC3"
+			dependencies: ["198DC9A131A7D8D7"]
+			id: "111260DEB13F8CC3"
 			tasks: [
 				{
-					id: "E2BA35B1D63FFF00"
+					id: "1C45B096F10D22C6"
 					type: "kill"
 					entity: "blue_skies:alchemist"
 					value: 1L
@@ -83,12 +89,12 @@
 			]
 			rewards: [
 				{
-					id: "2FD5F8E04DF801AD"
+					id: "73B4D8860431A274"
 					type: "random"
-					table_id: -694988975355533974L
+					table_id: 8528383061499241834L
 				}
 				{
-					id: "7751D9C1C41CA2F4"
+					id: "455BF64D2C201F5F"
 					type: "xp"
 					xp: 300
 				}
@@ -99,22 +105,23 @@
 			icon: "crownfall:shard_of_water"
 			x: 1.5d
 			y: 1.5d
+			subtitle: "Complete the Drowned King's gate to proceed."
 			description: [
 				"Everdawn lies past the Drowned King's shadow."
 				"Complete the Drowned King's gate to proceed."
 			]
-			dependencies: ["898DC9A131A7D8D7"]
-			id: "8C71ED73A85F4F35"
+			dependencies: ["198DC9A131A7D8D7"]
+			id: "1C71ED73A85F4F35"
 			tasks: [
 				{
-					id: "4A162639BC46F032"
+					id: "61D4BE1E099A6942"
 					type: "gamestage"
 					stage: "crownfall:gate_5"
 				}
 			]
 			rewards: [
 				{
-					id: "3666483350135A95"
+					id: "7B3EC28AB167AEC5"
 					type: "xp"
 					xp: 100
 				}
@@ -125,27 +132,28 @@
 			icon: "blue_skies:everdawn_portal"
 			x: 3.0d
 			y: 0.0d
+			subtitle: "Enter Everdawn."
 			description: ["A twin realm, forever at the edge of dusk.", "Enter Everdawn."]
-			dependencies: ["8C71ED73A85F4F35"]
-			id: "E03456FDE76FA7B7"
+			dependencies: ["1C71ED73A85F4F35"]
+			id: "603456FDE76FA7B7"
 			tasks: [
 				{
-					id: "A76EDD7DCA359C30"
+					id: "7390441EB0DC7206"
 					type: "dimension"
 					dimension: "blue_skies:everdawn"
 				}
 			]
 			rewards: [
 				{
-					id: "56E77941215A1547"
+					id: "1A6C9252F5DA97AD"
 					type: "xp"
 					xp: 180
 				}
 				{
-					id: "89B4FB015C019EE9"
+					id: "6CFBEA752A48EBA7"
 					type: "item"
-					item: {id: "lightmanscurrency:coin_gold", Count: 1}
-					count: 2
+					item: {id: "minecraft:emerald", Count: 1}
+					count: 8
 				}
 			]
 		}
@@ -154,8 +162,9 @@
 			icon: "blue_skies:starlit_crusher_spawn_egg"
 			x: 4.5d
 			y: -0.75d
+			subtitle: "Defeat the Starlit Crusher."
 			description: ["It looks like a boulder with ideas.", "Defeat the Starlit Crusher."]
-			dependencies: ["E03456FDE76FA7B7"]
+			dependencies: ["603456FDE76FA7B7"]
 			id: "12DB0747125FD31B"
 			tasks: [
 				{
@@ -167,12 +176,12 @@
 			]
 			rewards: [
 				{
-					id: "CD24589E039536B7"
+					id: "4D24589E039536B7"
 					type: "random"
-					table_id: -694988975355533974L
+					table_id: 8528383061499241834L
 				}
 				{
-					id: "A9FFF0E1E0C808D1"
+					id: "29FFF0E1E0C808D1"
 					type: "xp"
 					xp: 350
 				}
@@ -183,12 +192,13 @@
 			icon: "blue_skies:arachnarch_spawn_egg"
 			x: 4.5d
 			y: 0.75d
+			subtitle: "Defeat the Arachnarch."
 			description: ["Eight eyes, eight legs and one very long night.", "Defeat the Arachnarch."]
-			dependencies: ["E03456FDE76FA7B7"]
-			id: "9C61BFA8E38EE5F0"
+			dependencies: ["603456FDE76FA7B7"]
+			id: "1C61BFA8E38EE5F0"
 			tasks: [
 				{
-					id: "9FB7B7F005793989"
+					id: "7DB481905A322023"
 					type: "kill"
 					entity: "blue_skies:arachnarch"
 					value: 1L
@@ -196,12 +206,12 @@
 			]
 			rewards: [
 				{
-					id: "F3FA92B32656F795"
+					id: "120CF078B87BD3CA"
 					type: "random"
-					table_id: -694988975355533974L
+					table_id: 8528383061499241834L
 				}
 				{
-					id: "7E7489CF56ACCFB7"
+					id: "3AF168C660E76195"
 					type: "xp"
 					xp: 350
 				}

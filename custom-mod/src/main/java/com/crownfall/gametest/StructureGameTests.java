@@ -172,4 +172,22 @@ public final class StructureGameTests {
 
     @GameTest(template = PLATFORM, timeoutTicks = 800)
     public static void heraldsLandingGeneratesInTheEnd(GameTestHelper h) { dimStructure(h, "minecraft:the_end", "heralds_landing", 60); }
+
+    @GameTest(template = PLATFORM, timeoutTicks = 800)
+    public static void ruinedCathedralSpawnsItsPaladin(GameTestHelper h) {
+        ServerLevel level = h.getLevel();
+        BlockPos at = new BlockPos(2000, 70, -2000);
+        place(h, level, "ruined_cathedral", at);
+        var marks = ArenaMarkers.findNear(level, at, "spawn:fallen_paladin", 160);
+        h.assertTrue(!marks.isEmpty(), "the crossing was jigsawed on and its paladin marker recorded");
+        BlockPos p = marks.get(0);
+        h.assertTrue(level.getBlockState(p).is(WorldgenRegistries.BOSS_ALTAR.get()), "an altar sits where the Paladin stands, found " + level.getBlockState(p));
+        var be = (com.crownfall.world.BossAltarBlockEntity) level.getBlockEntity(p);
+        h.assertTrue(be != null && be.bossName().equals("fallen_paladin"), "altar is set up for the paladin");
+        BlockPos door = ArenaMarkers.first(level, p, "arena:door");
+        h.assertTrue(door != null && Math.sqrt(door.distSqr(p)) > com.crownfall.world.BossAltarBlockEntity.TRIGGER_RANGE, "door is outside the altar's own range (the bug)");
+        h.assertTrue(be.wakesFor(level, door.getX() + 0.5, door.getY(), door.getZ() + 0.5), "a player at the door wakes the paladin");
+        h.assertTrue(!be.wakesFor(level, p.getX() + 60.5, p.getY(), p.getZ() + 60.5), "a player far away does not");
+        h.succeed();
+    }
 }

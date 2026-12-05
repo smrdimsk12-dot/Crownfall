@@ -1,41 +1,45 @@
 {
 	id: "20ABDCDCE4F3C8C0"
 	group: "420247115BC5180C"
-	order_index: 19
+	order_index: 21
 	filename: "dim_d_necropolis"
 	title: "The Hollow Necropolis"
 	icon: "crownfall:kings_grave_coin"
 	default_quest_shape: ""
 	default_hide_dependency_lines: false
+	subtitle: [
+		"Realms beyond the overworld. Each opens when you beat the previous tier's boss."
+	]
 	quests: [
 		{
 			title: "The Tomb of Kings"
 			icon: "minecraft:soul_lantern"
 			x: 0.0d
 			y: 0.0d
+			subtitle: "Enter the Hollow Necropolis."
 			description: [
 				"A city of the dead, built for kings who swore false."
 				"Enter the Hollow Necropolis."
 			]
-			id: "CC45F100331EDC9C"
+			id: "4C45F100331EDC9C"
 			tasks: [
 				{
-					id: "6C9C25F10DF0B23C"
+					id: "31DDF6AF56D5DCB4"
 					type: "dimension"
 					dimension: "crownfall:hollow_necropolis"
 				}
 			]
 			rewards: [
 				{
-					id: "7945FD7DC0C82948"
+					id: "5293EB3BD519D9F5"
 					type: "xp"
 					xp: 250
 				}
 				{
-					id: "E8EBCB67C8846F95"
+					id: "45AFD32E31465274"
 					type: "item"
-					item: {id: "lightmanscurrency:coin_gold", Count: 1}
-					count: 3
+					item: {id: "minecraft:emerald", Count: 1}
+					count: 12
 				}
 			]
 		}
@@ -44,19 +48,20 @@
 			icon: "minecraft:deepslate_bricks"
 			x: 1.5d
 			y: -1.5d
+			subtitle: "Find a crypt."
 			description: ["Each coffin has a name. Most are scratched out.", "Find a crypt."]
-			dependencies: ["CC45F100331EDC9C"]
-			id: "CC5258A37E5D5023"
+			dependencies: ["4C45F100331EDC9C"]
+			id: "4C5258A37E5D5023"
 			tasks: [
 				{
-					id: "836D93C76E660F70"
+					id: "392B6A8A1E044EA2"
 					type: "structure"
 					structure: "crownfall:necropolis"
 				}
 			]
 			rewards: [
 				{
-					id: "17C23617DE552A3A"
+					id: "3C2DAE7EA0A45566"
 					type: "random"
 					table_id: 1998301533090082370L
 				}
@@ -67,12 +72,13 @@
 			icon: "crownfall:grave_hound_spawn_egg"
 			x: 1.5d
 			y: 0.0d
+			subtitle: "Slay grave hounds."
 			description: ["Loyal to the end, which is now.", "Slay grave hounds."]
-			dependencies: ["CC45F100331EDC9C"]
+			dependencies: ["4C45F100331EDC9C"]
 			id: "6814111B40EFE717"
 			tasks: [
 				{
-					id: "BA0E7558B645329D"
+					id: "3A0E7558B645329D"
 					type: "kill"
 					entity: "crownfall:grave_hound"
 					value: 15L
@@ -80,7 +86,7 @@
 			]
 			rewards: [
 				{
-					id: "A074CFE293D58387"
+					id: "2074CFE293D58387"
 					type: "xp"
 					xp: 200
 				}
@@ -91,8 +97,9 @@
 			icon: "crownfall:hollow_cultist_spawn_egg"
 			x: 1.5d
 			y: 1.5d
+			subtitle: "Slay hollow cultists."
 			description: ["Chanting a name no one else remembers.", "Slay hollow cultists."]
-			dependencies: ["CC45F100331EDC9C"]
+			dependencies: ["4C45F100331EDC9C"]
 			id: "17D898E8DE41AF02"
 			tasks: [
 				{
@@ -115,12 +122,13 @@
 			icon: "crownfall:crypt_lantern_spawn_egg"
 			x: 3.0d
 			y: 0.0d
+			subtitle: "Slay crypt-lanterns."
 			description: ["They light the way down.", "Slay crypt-lanterns."]
-			dependencies: ["CC5258A37E5D5023"]
-			id: "A6034C933840C660"
+			dependencies: ["4C5258A37E5D5023"]
+			id: "26034C933840C660"
 			tasks: [
 				{
-					id: "59ECFA2470CC10B2"
+					id: "1A778A56FC27D9A6"
 					type: "kill"
 					entity: "crownfall:crypt_lantern"
 					value: 10L
@@ -128,10 +136,10 @@
 			]
 			rewards: [
 				{
-					id: "A74D01D1980D45BE"
+					id: "20DB59EA8664A1DF"
 					type: "item"
-					item: {id: "lightmanscurrency:coin_gold", Count: 1}
-					count: 3
+					item: {id: "minecraft:emerald", Count: 1}
+					count: 12
 				}
 			]
 		}
@@ -140,12 +148,13 @@
 			icon: "crownfall:kings_grave_coin"
 			x: 4.5d
 			y: 0.0d
+			subtitle: "Find a king's grave coin."
 			description: ["The ferryman's fee. Keep it close.", "Find a king's grave coin."]
-			dependencies: ["A6034C933840C660"]
-			id: "FFF24BAE997F260C"
+			dependencies: ["26034C933840C660"]
+			id: "7FF24BAE997F260C"
 			tasks: [
 				{
-					id: "C18032BE3031B2D6"
+					id: "4C7267C865109318"
 					type: "item"
 					item: {id: "crownfall:kings_grave_coin", Count: 1}
 					count: 1L
@@ -153,7 +162,7 @@
 			]
 			rewards: [
 				{
-					id: "193B7FE13EB06F28"
+					id: "5A2A047E20560FDF"
 					type: "xp"
 					xp: 250
 				}
@@ -164,12 +173,13 @@
 			icon: "crownfall:hollow_king_spawn_egg"
 			x: 6.0d
 			y: 0.0d
+			subtitle: "Defeat the Hollow King."
 			description: ["He's been waiting since before the Emperor.", "Defeat the Hollow King."]
-			dependencies: ["6814111B40EFE717", "17D898E8DE41AF02", "FFF24BAE997F260C"]
-			id: "DF891761465B309C"
+			dependencies: ["6814111B40EFE717", "17D898E8DE41AF02", "7FF24BAE997F260C"]
+			id: "5F891761465B309C"
 			tasks: [
 				{
-					id: "7E3BB96372CE4DBB"
+					id: "70C92C6CC0B6E86F"
 					type: "kill"
 					entity: "crownfall:hollow_king"
 					value: 1L
@@ -177,12 +187,12 @@
 			]
 			rewards: [
 				{
-					id: "DAC2C6B377F90069"
+					id: "59212C2BA72BCAE6"
 					type: "random"
 					table_id: 3846517538521064725L
 				}
 				{
-					id: "A8EBA241ED67B05B"
+					id: "20D5385646FB248D"
 					type: "xp"
 					xp: 500
 				}

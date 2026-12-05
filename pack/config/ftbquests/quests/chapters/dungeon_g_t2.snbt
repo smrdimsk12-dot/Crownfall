@@ -1,28 +1,30 @@
 {
-	id: "F6DA3540D9E43B5B"
-	group: "DDE5DA8DB94DE964"
-	order_index: 30
+	id: "76DA3540D9E43B5B"
+	group: "5DE5DA8DB94DE964"
+	order_index: 32
 	filename: "dungeon_g_t2"
 	title: "Delving II: Keeps and Crypts"
 	icon: "minecraft:stone_bricks"
 	default_quest_shape: ""
 	default_hide_dependency_lines: false
+	subtitle: ["Ruins, keeps and lairs worth the trip."]
 	quests: [
 		{
 			title: "Ruined Cathedral"
 			icon: "minecraft:stone_bricks"
 			x: 0.0d
 			y: 0.0d
+			subtitle: "Find it, clear it, loot it."
 			description: ["A seven-hundred-knight order, silent.", "Find it, clear it, loot it."]
-			id: "E5A81ABDD17FFFAB"
+			id: "65A81ABDD17FFFAB"
 			tasks: [
 				{
-					id: "1EB67DCED8F1511A"
+					id: "17E3245D7789ED29"
 					type: "structure"
 					structure: "crownfall:ruined_cathedral"
 				}
 				{
-					id: "E5E94EA20D474809"
+					id: "1C25954AB2BDF47D"
 					type: "kill"
 					entity: "crownfall:cursed_templar"
 					value: 6L
@@ -30,12 +32,12 @@
 			]
 			rewards: [
 				{
-					id: "121D097B079723BC"
+					id: "5134A25F82B855DC"
 					type: "random"
-					table_id: -6736341646643989311L
+					table_id: 1334108885603939521L
 				}
 				{
-					id: "8BA638ACCAADED88"
+					id: "164B11905A881353"
 					type: "xp"
 					xp: 90
 				}
@@ -46,17 +48,18 @@
 			icon: "minecraft:stone_bricks"
 			x: 1.5d
 			y: -3.0d
+			subtitle: "Find it, clear it, loot it."
 			description: ["Banner-hung halls of a forgotten order.", "Find it, clear it, loot it."]
-			dependencies: ["E5A81ABDD17FFFAB"]
+			dependencies: ["65A81ABDD17FFFAB"]
 			id: "24A334447D37A1E4"
 			tasks: [
 				{
-					id: "A74B4F4752EE7DBD"
+					id: "174B4F4752EE7DBD"
 					type: "structure"
 					structure: "crownfall:knight_keep"
 				}
 				{
-					id: "FCBEB66AF6ADD912"
+					id: "7CBEB66AF6ADD912"
 					type: "kill"
 					entity: "crownfall:cursed_templar"
 					value: 4L
@@ -64,12 +67,12 @@
 			]
 			rewards: [
 				{
-					id: "8D250AF8461479C3"
+					id: "1D250AF8461479C3"
 					type: "random"
-					table_id: -6736341646643989311L
+					table_id: 1334108885603939521L
 				}
 				{
-					id: "8A5644AD10522645"
+					id: "1A5644AD10522645"
 					type: "xp"
 					xp: 90
 				}
@@ -80,24 +83,25 @@
 			icon: "minecraft:stone_bricks"
 			x: 1.5d
 			y: -1.5d
+			subtitle: "Find it, clear it, loot it."
 			description: ["Wet stone and old promises.", "Find it, clear it, loot it."]
-			dependencies: ["E5A81ABDD17FFFAB"]
-			id: "863D3459F71B9968"
+			dependencies: ["65A81ABDD17FFFAB"]
+			id: "163D3459F71B9968"
 			tasks: [
 				{
-					id: "54ECC2DE71EF9195"
+					id: "12DAB3AFA82C36C0"
 					type: "structure"
 					structure: "crownfall:drowned_throne"
 				}
 			]
 			rewards: [
 				{
-					id: "F0B4890538CEEFF2"
+					id: "1D68EEDDD5DFBC9B"
 					type: "random"
-					table_id: -6736341646643989311L
+					table_id: 1334108885603939521L
 				}
 				{
-					id: "C00436C189AA8FF8"
+					id: "58EE751A0B497E0A"
 					type: "xp"
 					xp: 90
 				}
@@ -108,8 +112,9 @@
 			icon: "minecraft:stone_bricks"
 			x: 1.5d
 			y: 0.0d
+			subtitle: "Find it, clear it, loot it."
 			description: ["The hag is at home.", "Find it, clear it, loot it."]
-			dependencies: ["E5A81ABDD17FFFAB"]
+			dependencies: ["65A81ABDD17FFFAB"]
 			id: "2CCFD08E7A5F3130"
 			tasks: [
 				{
@@ -126,9 +131,9 @@
 			]
 			rewards: [
 				{
-					id: "8308D109E7F86160"
+					id: "1308D109E7F86160"
 					type: "random"
-					table_id: -6736341646643989311L
+					table_id: 1334108885603939521L
 				}
 				{
 					id: "29EA7AD32AAA088A"
@@ -142,8 +147,9 @@
 			icon: "minecraft:stone_bricks"
 			x: 1.5d
 			y: 1.5d
+			subtitle: "Find it, clear it, loot it."
 			description: ["Where the portal waits.", "Find it, clear it, loot it."]
-			dependencies: ["E5A81ABDD17FFFAB"]
+			dependencies: ["65A81ABDD17FFFAB"]
 			id: "42B6BF76F47780F2"
 			tasks: [
 				{
@@ -154,12 +160,12 @@
 			]
 			rewards: [
 				{
-					id: "E8D134A910A73C31"
+					id: "68D134A910A73C31"
 					type: "random"
-					table_id: -6736341646643989311L
+					table_id: 1334108885603939521L
 				}
 				{
-					id: "80BFDF65892B6B15"
+					id: "10BFDF65892B6B15"
 					type: "xp"
 					xp: 90
 				}
@@ -170,24 +176,25 @@
 			icon: "minecraft:stone_bricks"
 			x: 1.5d
 			y: 3.0d
+			subtitle: "Find it, clear it, loot it."
 			description: ["Pressure plates, patient sand.", "Find it, clear it, loot it."]
-			dependencies: ["E5A81ABDD17FFFAB"]
-			id: "85715771AFF16B6F"
+			dependencies: ["65A81ABDD17FFFAB"]
+			id: "15715771AFF16B6F"
 			tasks: [
 				{
-					id: "79C83C1C2CAA55AD"
+					id: "1F6283DE858270BB"
 					type: "structure"
 					structure: "betterdeserttemples:desert_temple"
 				}
 			]
 			rewards: [
 				{
-					id: "49655FF19B92D701"
+					id: "59C7717706E1507B"
 					type: "random"
-					table_id: -6736341646643989311L
+					table_id: 1334108885603939521L
 				}
 				{
-					id: "9D6C5D1B1E2B22AA"
+					id: "59E503CD69A32340"
 					type: "xp"
 					xp: 90
 				}
@@ -198,8 +205,9 @@
 			icon: "minecraft:stone_bricks"
 			x: 3.0d
 			y: -2.25d
+			subtitle: "Find it, clear it, loot it."
 			description: ["Roots and riddles.", "Find it, clear it, loot it."]
-			dependencies: ["E5A81ABDD17FFFAB"]
+			dependencies: ["65A81ABDD17FFFAB"]
 			id: "5D83BE27FF2E5AD7"
 			tasks: [
 				{
@@ -210,12 +218,12 @@
 			]
 			rewards: [
 				{
-					id: "929DA79655F3AC2D"
+					id: "129DA79655F3AC2D"
 					type: "random"
-					table_id: -6736341646643989311L
+					table_id: 1334108885603939521L
 				}
 				{
-					id: "EC911B5774105524"
+					id: "6C911B5774105524"
 					type: "xp"
 					xp: 90
 				}
@@ -226,17 +234,18 @@
 			icon: "minecraft:stone_bricks"
 			x: 3.0d
 			y: -0.75d
+			subtitle: "Find it, clear it, loot it."
 			description: ["Cauldrons and bad reviews.", "Find it, clear it, loot it."]
-			dependencies: ["E5A81ABDD17FFFAB"]
-			id: "FA02C0811449F3F2"
+			dependencies: ["65A81ABDD17FFFAB"]
+			id: "7A02C0811449F3F2"
 			tasks: [
 				{
-					id: "705E65FC90D93C89"
+					id: "3C5ADC8EDBAE9765"
 					type: "structure"
 					structure: "minecraft:swamp_hut"
 				}
 				{
-					id: "EA5FA2C98DC7C37C"
+					id: "7B3F0B3B6E7325E4"
 					type: "kill"
 					entity: "minecraft:witch"
 					value: 1L
@@ -244,12 +253,12 @@
 			]
 			rewards: [
 				{
-					id: "D820CA8DD4C7ECAC"
+					id: "5AA04A4B922C3F39"
 					type: "random"
-					table_id: -6736341646643989311L
+					table_id: 1334108885603939521L
 				}
 				{
-					id: "9BAE59B1B87B7786"
+					id: "1B833420F0290DEB"
 					type: "xp"
 					xp: 90
 				}
@@ -260,24 +269,25 @@
 			icon: "minecraft:stone_bricks"
 			x: 3.0d
 			y: 0.75d
+			subtitle: "Find it, clear it, loot it."
 			description: ["Warm inside, if you ignore the lab.", "Find it, clear it, loot it."]
-			dependencies: ["E5A81ABDD17FFFAB"]
-			id: "EB569E245CA3737F"
+			dependencies: ["65A81ABDD17FFFAB"]
+			id: "6B569E245CA3737F"
 			tasks: [
 				{
-					id: "B369269F4B4CB829"
+					id: "16B32C5740260E16"
 					type: "structure"
 					structure: "minecraft:igloo"
 				}
 			]
 			rewards: [
 				{
-					id: "8B66711966AB0369"
+					id: "2FE508F172F0A157"
 					type: "random"
-					table_id: -6736341646643989311L
+					table_id: 1334108885603939521L
 				}
 				{
-					id: "785C27BEDE0CB18A"
+					id: "54C5D3F5FFE655AC"
 					type: "xp"
 					xp: 90
 				}
@@ -288,17 +298,18 @@
 			icon: "minecraft:stone_bricks"
 			x: 3.0d
 			y: 2.25d
+			subtitle: "Find it, clear it, loot it."
 			description: ["Crossbows, cages and captains.", "Find it, clear it, loot it."]
-			dependencies: ["E5A81ABDD17FFFAB"]
-			id: "C5C4593257AC2C99"
+			dependencies: ["65A81ABDD17FFFAB"]
+			id: "45C4593257AC2C99"
 			tasks: [
 				{
-					id: "A77E5A21CB98FA67"
+					id: "14AA849C68EC9D27"
 					type: "structure"
 					structure: "minecraft:pillager_outpost"
 				}
 				{
-					id: "57066F78EF606892"
+					id: "734DB52B1B4B89E4"
 					type: "kill"
 					entity: "minecraft:pillager"
 					value: 8L
@@ -306,12 +317,12 @@
 			]
 			rewards: [
 				{
-					id: "FB33496A07937D4C"
+					id: "5643803C7DC5B4DD"
 					type: "random"
-					table_id: -6736341646643989311L
+					table_id: 1334108885603939521L
 				}
 				{
-					id: "77488621D6554FCE"
+					id: "5978AFA3A95E8195"
 					type: "xp"
 					xp: 90
 				}

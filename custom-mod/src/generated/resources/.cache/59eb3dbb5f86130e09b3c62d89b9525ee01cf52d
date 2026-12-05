@@ -1,4 +1,4 @@
-// 1.20.1	2026-12-03T18:50:49.778069127	Loot Tables
+// 1.20.1	2026-12-05T15:33:43.265254992	Loot Tables
 17330fef193e03a296223c1a937f89dcf58d7927 data/crownfall/loot_tables/blocks/abyssal_ingot_block.json
 295da35db241c6e0891090726b34b09665b773c6 data/crownfall/loot_tables/blocks/abyssal_iron_ore.json
 4dc987b4c59bf6c946a335d43ffa464a8e9f494d data/crownfall/loot_tables/blocks/ancientwood_door.json
@@ -154,8 +154,8 @@ cb42534517a1ff3bf9be6dfcac179970e9694014 data/crownfall/loot_tables/bosses/drown
 db008824ab0772fd02120c4179088f316483a7b8 data/crownfall/loot_tables/bosses/gilded_colossus.json
 dbd90011b4a98dcb6a906660ced11d9263b532a3 data/crownfall/loot_tables/bosses/hollow_emperor.json
 0430ef9100cde21662dc55eff988a00626e13643 data/crownfall/loot_tables/bosses/hollow_king.json
-c439b86120a48c314734b868df5b0ede8c894bbf data/crownfall/loot_tables/bosses/siege_warlord.json
-4e6365c025d4c8024f65dd36afbd543dafe878b6 data/crownfall/loot_tables/bosses/siege_warlord_hollow.json
+08a72b11dd52718244d13180fe27c15fe116176c data/crownfall/loot_tables/bosses/siege_warlord.json
+4fff4c10eadaecb372091c0b5d53a63cb608dedb data/crownfall/loot_tables/bosses/siege_warlord_hollow.json
 948774a484ac620464988d1a7ed8593c131d6c62 data/crownfall/loot_tables/bosses/storm_paladin.json
 5d7479b9d5042e0f1f04c6b5b38de06bb8191eaa data/crownfall/loot_tables/bosses/thornmother.json
 170f054304d5d6ceca128f44ce43eea3d542a31d data/crownfall/loot_tables/bosses/void_sovereign.json

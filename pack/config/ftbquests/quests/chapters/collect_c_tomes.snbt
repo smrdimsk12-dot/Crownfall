@@ -1,18 +1,20 @@
 {
-	id: "F4D6707B90C3350E"
-	group: "83F21731E8370B9A"
-	order_index: 48
+	id: "74D6707B90C3350E"
+	group: "13F21731E8370B9A"
+	order_index: 50
 	filename: "collect_c_tomes"
 	title: "Tomes and Lore"
 	icon: "minecraft:written_book"
 	default_quest_shape: ""
 	default_hide_dependency_lines: false
+	subtitle: ["Collect tomes, relics and curiosities."]
 	quests: [
 		{
 			title: "Tome: The Burned Village"
 			icon: "minecraft:written_book"
 			x: 0.0d
 			y: 0.0d
+			subtitle: "Find the tome in the ruin where it lies."
 			description: [
 				"A notebook found in the ashes. Someone was writing to a daughter."
 				"Find the tome in the ruin where it lies."
@@ -34,7 +36,7 @@
 				{
 					id: "21F7C0BFC26F5815"
 					type: "item"
-					item: {id: "lightmanscurrency:coin_iron", Count: 1}
+					item: {id: "minecraft:emerald", Count: 1}
 					count: 2
 				}
 			]
@@ -44,29 +46,30 @@
 			icon: "minecraft:written_book"
 			x: 1.5d
 			y: 0.0d
+			subtitle: "Find the tome in the ruin where it lies."
 			description: [
 				"Five guardians, five oaths, one king."
 				"Find the tome in the ruin where it lies."
 			]
 			dependencies: ["705841657C9D674B"]
-			id: "C2C109A4C5AC8ECC"
+			id: "42C109A4C5AC8ECC"
 			tasks: [
 				{
-					id: "AAA9ACAA3E566A6D"
+					id: "41606474E0298938"
 					type: "structure"
 					structure: "crownfall:ruined_cathedral"
 				}
 			]
 			rewards: [
 				{
-					id: "E26AD3A91AA1F49A"
+					id: "489A48999BC3CA31"
 					type: "xp"
 					xp: 140
 				}
 				{
-					id: "AF942811255D6B6C"
+					id: "71D2916E869708EF"
 					type: "item"
-					item: {id: "lightmanscurrency:coin_iron", Count: 1}
+					item: {id: "minecraft:emerald", Count: 1}
 					count: 2
 				}
 			]
@@ -76,15 +79,16 @@
 			icon: "minecraft:written_book"
 			x: 3.0d
 			y: 0.0d
+			subtitle: "Find the tome in the ruin where it lies."
 			description: [
 				"A child's songbook. The last page is torn out."
 				"Find the tome in the ruin where it lies."
 			]
-			dependencies: ["C2C109A4C5AC8ECC"]
+			dependencies: ["42C109A4C5AC8ECC"]
 			id: "4E8544B58131AD78"
 			tasks: [
 				{
-					id: "A60F88A01D6E3A39"
+					id: "260F88A01D6E3A39"
 					type: "structure"
 					structure: "crownfall:heartwood_glade"
 				}
@@ -98,7 +102,7 @@
 				{
 					id: "789D827D50609BF2"
 					type: "item"
-					item: {id: "lightmanscurrency:coin_iron", Count: 1}
+					item: {id: "minecraft:emerald", Count: 1}
 					count: 2
 				}
 			]
@@ -108,6 +112,7 @@
 			icon: "minecraft:written_book"
 			x: 4.5d
 			y: 0.0d
+			subtitle: "Find the tome in the ruin where it lies."
 			description: [
 				"A smith's log. \"I made it too well.\""
 				"Find the tome in the ruin where it lies."
@@ -123,14 +128,14 @@
 			]
 			rewards: [
 				{
-					id: "F28D6A6422F940E7"
+					id: "728D6A6422F940E7"
 					type: "xp"
 					xp: 220
 				}
 				{
-					id: "A2EA0A33C836BF5D"
+					id: "22EA0A33C836BF5D"
 					type: "item"
-					item: {id: "lightmanscurrency:coin_iron", Count: 1}
+					item: {id: "minecraft:emerald", Count: 1}
 					count: 2
 				}
 			]
@@ -140,6 +145,7 @@
 			icon: "minecraft:written_book"
 			x: 6.0d
 			y: 0.0d
+			subtitle: "Find the tome in the ruin where it lies."
 			description: [
 				"A ship's log with a little drawing at the bottom."
 				"Find the tome in the ruin where it lies."
@@ -148,7 +154,7 @@
 			id: "681D66287FF96F59"
 			tasks: [
 				{
-					id: "DD77C35FD79BF9A1"
+					id: "5D77C35FD79BF9A1"
 					type: "structure"
 					structure: "crownfall:ruined_cathedral"
 				}
@@ -160,10 +166,10 @@
 					xp: 260
 				}
 				{
-					id: "B666EAA757452095"
+					id: "3666EAA757452095"
 					type: "item"
-					item: {id: "lightmanscurrency:coin_gold", Count: 1}
-					count: 2
+					item: {id: "minecraft:emerald", Count: 1}
+					count: 8
 				}
 			]
 		}
@@ -172,30 +178,31 @@
 			icon: "minecraft:written_book"
 			x: 7.5d
 			y: 0.0d
+			subtitle: "Find the tome in the ruin where it lies."
 			description: [
 				"Letters to a friend who didn't write back."
 				"Find the tome in the ruin where it lies."
 			]
 			dependencies: ["681D66287FF96F59"]
-			id: "A3D64B2147228046"
+			id: "23D64B2147228046"
 			tasks: [
 				{
-					id: "397996052639F171"
+					id: "46C9897C463DFC83"
 					type: "structure"
 					structure: "crownfall:necropolis"
 				}
 			]
 			rewards: [
 				{
-					id: "C2671E99B4D28A6F"
+					id: "5BC3EE1433A4F3A9"
 					type: "xp"
 					xp: 300
 				}
 				{
-					id: "62C4502899B1ADAC"
+					id: "6A3F6D68F02C169D"
 					type: "item"
-					item: {id: "lightmanscurrency:coin_gold", Count: 1}
-					count: 2
+					item: {id: "minecraft:emerald", Count: 1}
+					count: 8
 				}
 			]
 		}
@@ -204,30 +211,31 @@
 			icon: "minecraft:written_book"
 			x: 9.0d
 			y: 0.0d
+			subtitle: "Find the tome in the ruin where it lies."
 			description: [
 				"She idolised him. It's all over the pages."
 				"Find the tome in the ruin where it lies."
 			]
-			dependencies: ["A3D64B2147228046"]
-			id: "A51CED1C60FA31D7"
+			dependencies: ["23D64B2147228046"]
+			id: "251CED1C60FA31D7"
 			tasks: [
 				{
-					id: "BEB10C3C28C243EE"
+					id: "717F93B6CD969C1F"
 					type: "structure"
 					structure: "crownfall:storm_citadel"
 				}
 			]
 			rewards: [
 				{
-					id: "AD20773F87E908FF"
+					id: "3A00269B8640895F"
 					type: "xp"
 					xp: 340
 				}
 				{
-					id: "3C0CF1FF46F8B095"
+					id: "3DC8A58A11AE490A"
 					type: "item"
-					item: {id: "lightmanscurrency:coin_gold", Count: 1}
-					count: 2
+					item: {id: "minecraft:emerald", Count: 1}
+					count: 8
 				}
 			]
 		}
@@ -236,11 +244,12 @@
 			icon: "minecraft:written_book"
 			x: 10.5d
 			y: 0.0d
+			subtitle: "Find the tome in the ruin where it lies."
 			description: [
 				"What he wrote when no one would read it."
 				"Find the tome in the ruin where it lies."
 			]
-			dependencies: ["A51CED1C60FA31D7"]
+			dependencies: ["251CED1C60FA31D7"]
 			id: "2D6575D12AB03B9F"
 			tasks: [
 				{
@@ -256,10 +265,10 @@
 					xp: 380
 				}
 				{
-					id: "EF2CEBA809BBDE2F"
+					id: "6F2CEBA809BBDE2F"
 					type: "item"
-					item: {id: "lightmanscurrency:coin_gold", Count: 1}
-					count: 2
+					item: {id: "minecraft:emerald", Count: 1}
+					count: 8
 				}
 			]
 		}
@@ -268,30 +277,31 @@
 			icon: "minecraft:enchanted_book"
 			x: 12.0d
 			y: 0.0d
+			subtitle: "Read every tome."
 			description: ["The whole story, read.", "Read every tome."]
 			dependencies: [
 				"705841657C9D674B"
-				"C2C109A4C5AC8ECC"
+				"42C109A4C5AC8ECC"
 				"4E8544B58131AD78"
 				"71F6B9DA5221412F"
 				"681D66287FF96F59"
-				"A3D64B2147228046"
-				"A51CED1C60FA31D7"
+				"23D64B2147228046"
+				"251CED1C60FA31D7"
 				"2D6575D12AB03B9F"
 			]
 			size: 1.5d
-			id: "B51E543F3749E3E2"
+			id: "351E543F3749E3E2"
 			tasks: [
 				{
-					id: "AFC2300D8F9FD9C6"
+					id: "2539E2A35909C19F"
 					type: "checkmark"
 				}
 			]
 			rewards: [
 				{
-					id: "7226FFE6D9110061"
+					id: "2DD9803386126535"
 					type: "random"
-					table_id: -6866200830426883571L
+					table_id: 7527715343185117107L
 				}
 			]
 		}

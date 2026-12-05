@@ -39,8 +39,11 @@ BUILDS = {
         dim="overworld", tier=2, boss="fallen_paladin", step="surface_structures", adapt="beard_thin",
         heightmap="WORLD_SURFACE_WG", ground_y=3, size=8, max_dist=112, start="start",
         biomes=["minecraft:windswept_hills", "minecraft:windswept_forest", "minecraft:windswept_gravelly_hills",
-                "minecraft:meadow", "minecraft:savanna_plateau", "minecraft:taiga", "minecraft:forest"],
-        spacing=52, separation=18, salt=1486002,
+                "minecraft:meadow", "minecraft:savanna_plateau", "minecraft:taiga", "minecraft:forest",
+                "minecraft:plains", "minecraft:birch_forest", "minecraft:dark_forest", "minecraft:old_growth_pine_taiga",
+                "minecraft:old_growth_spruce_taiga", "minecraft:savanna", "minecraft:snowy_plains"],
+        # 52/18 put it 5000 blocks out in a playtest (2026-12-04); ~800-1500 blocks is the target.
+        spacing=32, separation=12, salt=1486002,
         pools={"start": [("graveyard", 1)], "front": [("west_front", 1)], "nave": [("nave", 1)],
                "crossing": [("crossing", 1)], "chapel": [("chapel_intact", 1), ("chapel_collapsed", 1)],
                "bell": [("bell_tower", 1)], "crypt": [("crypt", 1)]},

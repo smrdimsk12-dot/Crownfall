@@ -1,38 +1,40 @@
 {
-	id: "CA53B200F52A4683"
-	group: "EF0AD561F621F0B6"
-	order_index: 35
+	id: "4A53B200F52A4683"
+	group: "6F0AD561F621F0B6"
+	order_index: 37
 	filename: "race_r_races"
 	title: "Races of the Realm"
 	icon: "minecraft:player_head"
 	default_quest_shape: ""
 	default_hide_dependency_lines: false
+	subtitle: ["Your race and class perks, and how to earn their gear."]
 	quests: [
 		{
 			title: "Walk as a Human"
 			icon: "minecraft:player_head"
 			x: 0.0d
 			y: -3.0d
+			subtitle: "Humans earn skill points faster."
 			description: [
 				"Stubborn, adaptable, always one more try."
 				"Humans earn skill points faster."
 			]
-			id: "99CD0752C47A911E"
+			id: "19CD0752C47A911E"
 			tasks: [
 				{
-					id: "1970ECA065A13DE9"
+					id: "56C8A2FCC28C207E"
 					type: "checkmark"
 				}
 			]
 			rewards: [
 				{
-					id: "71C540063AAEE1DA"
+					id: "14B5F1D833491441"
 					type: "item"
-					item: {id: "lightmanscurrency:coin_copper", Count: 1}
-					count: 5
+					item: {id: "minecraft:emerald", Count: 1}
+					count: 3
 				}
 				{
-					id: "E427DDD7A54AB480"
+					id: "1DE9BA67D29534FA"
 					type: "xp"
 					xp: 40
 				}
@@ -43,15 +45,16 @@
 			icon: "minecraft:villager_spawn_egg"
 			x: 3.0d
 			y: -3.0d
+			subtitle: "A race is a promise you keep."
 			description: [
 				"Humans earn skill points faster. Prove that you deserve them: level up in the wild."
 				"A race is a promise you keep."
 			]
-			dependencies: ["99CD0752C47A911E"]
-			id: "AB7039A5D076A63F"
+			dependencies: ["19CD0752C47A911E"]
+			id: "1B7039A5D076A63F"
 			tasks: [
 				{
-					id: "88C2925298155024"
+					id: "6FF3ADB6B2610F1E"
 					type: "kill"
 					entity: "minecraft:zombie"
 					value: 6L
@@ -59,12 +62,12 @@
 			]
 			rewards: [
 				{
-					id: "5B35ED10F75C4E40"
+					id: "6CAF982A1344CAD0"
 					type: "random"
-					table_id: -1695656693669658701L
+					table_id: 7527715343185117107L
 				}
 				{
-					id: "50BEF5F3B4CEF266"
+					id: "281DF8C741DA4992"
 					type: "xp"
 					xp: 100
 				}
@@ -75,23 +78,24 @@
 			icon: "minecraft:player_head"
 			x: 0.0d
 			y: -1.5d
+			subtitle: "You draw faster and fall softly."
 			description: ["Quiet steps, quick arrows.", "You draw faster and fall softly."]
-			id: "915CF1C57A240AF9"
+			id: "115CF1C57A240AF9"
 			tasks: [
 				{
-					id: "344FB23328DFAE00"
+					id: "20227F216FAD7D13"
 					type: "checkmark"
 				}
 			]
 			rewards: [
 				{
-					id: "A7F2EF2E7187A264"
+					id: "1772A9A76E6C6A09"
 					type: "item"
-					item: {id: "lightmanscurrency:coin_copper", Count: 1}
-					count: 5
+					item: {id: "minecraft:emerald", Count: 1}
+					count: 3
 				}
 				{
-					id: "D9BC4A6F74E9D195"
+					id: "4069D4916A1CDF18"
 					type: "xp"
 					xp: 40
 				}
@@ -102,15 +106,16 @@
 			icon: "minecraft:arrow"
 			x: 3.0d
 			y: -1.5d
+			subtitle: "A race is a promise you keep."
 			description: [
 				"You draw faster and fall softly. Hunt wild elves in their own woods."
 				"A race is a promise you keep."
 			]
-			dependencies: ["915CF1C57A240AF9"]
-			id: "A799026E2CAC6591"
+			dependencies: ["115CF1C57A240AF9"]
+			id: "2799026E2CAC6591"
 			tasks: [
 				{
-					id: "FA5F25B4782799D2"
+					id: "79C2EC9D5567C2B1"
 					type: "kill"
 					entity: "crownfall:wild_elf"
 					value: 6L
@@ -118,12 +123,12 @@
 			]
 			rewards: [
 				{
-					id: "CB4900F9B954601F"
+					id: "2402B9F1183F2415"
 					type: "random"
-					table_id: -1695656693669658701L
+					table_id: 7527715343185117107L
 				}
 				{
-					id: "E0F63EB2C58D4218"
+					id: "1C2C90DA60D806B5"
 					type: "xp"
 					xp: 100
 				}
@@ -134,6 +139,7 @@
 			icon: "minecraft:player_head"
 			x: 0.0d
 			y: 0.0d
+			subtitle: "Mining speed is yours."
 			description: ["Stone is a conversation, and you start it.", "Mining speed is yours."]
 			id: "4DD3463866843908"
 			tasks: [
@@ -146,11 +152,11 @@
 				{
 					id: "47EB3FDBD3BE3105"
 					type: "item"
-					item: {id: "lightmanscurrency:coin_copper", Count: 1}
-					count: 5
+					item: {id: "minecraft:emerald", Count: 1}
+					count: 3
 				}
 				{
-					id: "EAEFDEA835172A08"
+					id: "6AEFDEA835172A08"
 					type: "xp"
 					xp: 40
 				}
@@ -161,15 +167,16 @@
 			icon: "minecraft:iron_pickaxe"
 			x: 3.0d
 			y: 0.0d
+			subtitle: "A race is a promise you keep."
 			description: [
 				"Mining speed is yours. Put the ringing automatons to rest."
 				"A race is a promise you keep."
 			]
 			dependencies: ["4DD3463866843908"]
-			id: "D280689619C6179C"
+			id: "5280689619C6179C"
 			tasks: [
 				{
-					id: "16F6B04519F37129"
+					id: "11A3E93AD2143B10"
 					type: "kill"
 					entity: "crownfall:dwarven_automaton"
 					value: 6L
@@ -177,12 +184,12 @@
 			]
 			rewards: [
 				{
-					id: "7CB16DF2E5E2D4DD"
+					id: "187F8A48AC981201"
 					type: "random"
-					table_id: -1695656693669658701L
+					table_id: 7527715343185117107L
 				}
 				{
-					id: "AC502C66F11911D0"
+					id: "2FD7184F35B2850F"
 					type: "xp"
 					xp: 100
 				}
@@ -193,20 +200,21 @@
 			icon: "minecraft:player_head"
 			x: 0.0d
 			y: 1.5d
+			subtitle: "Mobs flee when you roar."
 			description: ["Strength and a short temper.", "Mobs flee when you roar."]
 			id: "18EB24DBDA3F489E"
 			tasks: [
 				{
-					id: "FF6531089BBF0DC6"
+					id: "7F6531089BBF0DC6"
 					type: "checkmark"
 				}
 			]
 			rewards: [
 				{
-					id: "854C9BF75E0049FD"
+					id: "154C9BF75E0049FD"
 					type: "item"
-					item: {id: "lightmanscurrency:coin_copper", Count: 1}
-					count: 5
+					item: {id: "minecraft:emerald", Count: 1}
+					count: 3
 				}
 				{
 					id: "253440D08650C2DB"
@@ -220,6 +228,7 @@
 			icon: "minecraft:iron_axe"
 			x: 3.0d
 			y: 1.5d
+			subtitle: "A race is a promise you keep."
 			description: [
 				"Mobs flee when you roar. Test it on vindicators."
 				"A race is a promise you keep."
@@ -228,7 +237,7 @@
 			id: "72C69D8424B31816"
 			tasks: [
 				{
-					id: "F7BF046234FA6C16"
+					id: "77BF046234FA6C16"
 					type: "kill"
 					entity: "minecraft:vindicator"
 					value: 6L
@@ -236,12 +245,12 @@
 			]
 			rewards: [
 				{
-					id: "FDB8DAE6EA8C3380"
+					id: "7DB8DAE6EA8C3380"
 					type: "random"
-					table_id: -1695656693669658701L
+					table_id: 7527715343185117107L
 				}
 				{
-					id: "D9CE345E5CEFA9B1"
+					id: "59CE345E5CEFA9B1"
 					type: "xp"
 					xp: 100
 				}
@@ -252,20 +261,21 @@
 			icon: "minecraft:player_head"
 			x: 0.0d
 			y: 3.0d
+			subtitle: "Stealth is a gift."
 			description: ["Small, lucky and unreasonably brave.", "Stealth is a gift."]
 			id: "5F43BAD6ECCCE0B8"
 			tasks: [
 				{
-					id: "D4FA3DAB1E741344"
+					id: "54FA3DAB1E741344"
 					type: "checkmark"
 				}
 			]
 			rewards: [
 				{
-					id: "D2942E8D0756DCE8"
+					id: "52942E8D0756DCE8"
 					type: "item"
-					item: {id: "lightmanscurrency:coin_copper", Count: 1}
-					count: 5
+					item: {id: "minecraft:emerald", Count: 1}
+					count: 3
 				}
 				{
 					id: "3021D00175675C8E"
@@ -279,6 +289,7 @@
 			icon: "minecraft:rabbit_foot"
 			x: 3.0d
 			y: 3.0d
+			subtitle: "A race is a promise you keep."
 			description: [
 				"Stealth is a gift. Sneak up on spiders and win."
 				"A race is a promise you keep."
@@ -287,7 +298,7 @@
 			id: "71B5066DC5FCD44A"
 			tasks: [
 				{
-					id: "B89E82F98648BE1C"
+					id: "389E82F98648BE1C"
 					type: "kill"
 					entity: "minecraft:spider"
 					value: 6L
@@ -295,12 +306,12 @@
 			]
 			rewards: [
 				{
-					id: "A0AB4809ABCA11F7"
+					id: "20AB4809ABCA11F7"
 					type: "random"
-					table_id: -1695656693669658701L
+					table_id: 7527715343185117107L
 				}
 				{
-					id: "AC58DD5794082350"
+					id: "1C58DD5794082350"
 					type: "xp"
 					xp: 100
 				}
@@ -311,6 +322,7 @@
 			icon: "minecraft:player_head"
 			x: 1.5d
 			y: -3.0d
+			subtitle: "Water breathing, water speed."
 			description: ["The tide knows your name.", "Water breathing, water speed."]
 			id: "469CC6C3AF1A4CEE"
 			tasks: [
@@ -323,8 +335,8 @@
 				{
 					id: "158801C01F5F9BD4"
 					type: "item"
-					item: {id: "lightmanscurrency:coin_copper", Count: 1}
-					count: 5
+					item: {id: "minecraft:emerald", Count: 1}
+					count: 3
 				}
 				{
 					id: "6E98E5A1FB20B204"
@@ -338,15 +350,16 @@
 			icon: "minecraft:heart_of_the_sea"
 			x: 4.5d
 			y: -3.0d
+			subtitle: "A race is a promise you keep."
 			description: [
 				"Water breathing, water speed. Cleanse the tide-wraiths."
 				"A race is a promise you keep."
 			]
 			dependencies: ["469CC6C3AF1A4CEE"]
-			id: "CB3E28CAB1CED166"
+			id: "4B3E28CAB1CED166"
 			tasks: [
 				{
-					id: "A1CD6AE193BF0520"
+					id: "6CB34B7580EB8FC8"
 					type: "kill"
 					entity: "crownfall:tide_wraith"
 					value: 6L
@@ -354,12 +367,12 @@
 			]
 			rewards: [
 				{
-					id: "26EF2BAAB5CB6AFA"
+					id: "65C24A05A6DA694E"
 					type: "random"
-					table_id: -1695656693669658701L
+					table_id: 7527715343185117107L
 				}
 				{
-					id: "9DB570D31FE4BCD5"
+					id: "664B8B8AFE907224"
 					type: "xp"
 					xp: 100
 				}
@@ -370,23 +383,24 @@
 			icon: "minecraft:player_head"
 			x: 1.5d
 			y: -1.5d
+			subtitle: "Holy damage, sun regen."
 			description: ["Light on your shoulders.", "Holy damage, sun regen."]
-			id: "FC091F3DAB180B8A"
+			id: "7C091F3DAB180B8A"
 			tasks: [
 				{
-					id: "C937CF3A57359A54"
+					id: "1BDF79B576D4DE41"
 					type: "checkmark"
 				}
 			]
 			rewards: [
 				{
-					id: "FDB6D5BF9B677390"
+					id: "460FCCE0946F846C"
 					type: "item"
-					item: {id: "lightmanscurrency:coin_copper", Count: 1}
-					count: 5
+					item: {id: "minecraft:emerald", Count: 1}
+					count: 3
 				}
 				{
-					id: "79F2596B47282931"
+					id: "416669E78D807649"
 					type: "xp"
 					xp: 40
 				}
@@ -397,11 +411,12 @@
 			icon: "minecraft:sunflower"
 			x: 4.5d
 			y: -1.5d
+			subtitle: "A race is a promise you keep."
 			description: [
 				"Holy damage, sun regen. Smite the undead."
 				"A race is a promise you keep."
 			]
-			dependencies: ["FC091F3DAB180B8A"]
+			dependencies: ["7C091F3DAB180B8A"]
 			id: "1164EB3FE6531531"
 			tasks: [
 				{
@@ -415,7 +430,7 @@
 				{
 					id: "6FBA0B9DC398F072"
 					type: "random"
-					table_id: -1695656693669658701L
+					table_id: 7527715343185117107L
 				}
 				{
 					id: "7C327F97FDA7F995"
@@ -429,23 +444,24 @@
 			icon: "minecraft:player_head"
 			x: 1.5d
 			y: 0.0d
+			subtitle: "Knockback immunity."
 			description: ["Heavy, patient and unstoppable.", "Knockback immunity."]
-			id: "DD750F0F66E82D80"
+			id: "5D750F0F66E82D80"
 			tasks: [
 				{
-					id: "542558B0DF65F82A"
+					id: "3E793428009E0606"
 					type: "checkmark"
 				}
 			]
 			rewards: [
 				{
-					id: "BC436117B70C981C"
+					id: "43F69D987DC1C517"
 					type: "item"
-					item: {id: "lightmanscurrency:coin_copper", Count: 1}
-					count: 5
+					item: {id: "minecraft:emerald", Count: 1}
+					count: 3
 				}
 				{
-					id: "4090C6CB2CEB037E"
+					id: "30E3B64023B63140"
 					type: "xp"
 					xp: 40
 				}
@@ -456,15 +472,16 @@
 			icon: "minecraft:stone"
 			x: 4.5d
 			y: 0.0d
+			subtitle: "A race is a promise you keep."
 			description: [
 				"Knockback immunity. Stand against grave hounds."
 				"A race is a promise you keep."
 			]
-			dependencies: ["DD750F0F66E82D80"]
-			id: "E7B950BA9C7B5536"
+			dependencies: ["5D750F0F66E82D80"]
+			id: "67B950BA9C7B5536"
 			tasks: [
 				{
-					id: "5766C444C49ED931"
+					id: "13BB1649D14659E0"
 					type: "kill"
 					entity: "crownfall:grave_hound"
 					value: 6L
@@ -472,12 +489,12 @@
 			]
 			rewards: [
 				{
-					id: "A2495406DC35489D"
+					id: "147D02F91E5CE2A3"
 					type: "random"
-					table_id: -1695656693669658701L
+					table_id: 7527715343185117107L
 				}
 				{
-					id: "A992D70C59CC28F3"
+					id: "5F5632BE08547EFA"
 					type: "xp"
 					xp: 100
 				}
@@ -488,6 +505,7 @@
 			icon: "minecraft:player_head"
 			x: 1.5d
 			y: 1.5d
+			subtitle: "Blink-step and magic power."
 			description: ["Blink and you've missed it.", "Blink-step and magic power."]
 			id: "38EB58008EF4746B"
 			tasks: [
@@ -498,10 +516,10 @@
 			]
 			rewards: [
 				{
-					id: "AB2251BB8EF4725A"
+					id: "1B2251BB8EF4725A"
 					type: "item"
-					item: {id: "lightmanscurrency:coin_copper", Count: 1}
-					count: 5
+					item: {id: "minecraft:emerald", Count: 1}
+					count: 3
 				}
 				{
 					id: "3580E3E960F6BEAC"
@@ -515,15 +533,16 @@
 			icon: "minecraft:amethyst_shard"
 			x: 4.5d
 			y: 1.5d
+			subtitle: "A race is a promise you keep."
 			description: [
 				"Blink-step and magic power. Out-trick evokers."
 				"A race is a promise you keep."
 			]
 			dependencies: ["38EB58008EF4746B"]
-			id: "B8F450D004F9C0E9"
+			id: "38F450D004F9C0E9"
 			tasks: [
 				{
-					id: "AF6AF5728A79428D"
+					id: "5BDF7091406C1789"
 					type: "kill"
 					entity: "minecraft:evoker"
 					value: 6L
@@ -531,12 +550,12 @@
 			]
 			rewards: [
 				{
-					id: "A64D1A08AD964F03"
+					id: "2B7C2E663429B6F8"
 					type: "random"
-					table_id: -1695656693669658701L
+					table_id: 7527715343185117107L
 				}
 				{
-					id: "A5EE79E68EE1ABA1"
+					id: "12913B1687FDC21A"
 					type: "xp"
 					xp: 100
 				}
@@ -547,23 +566,24 @@
 			icon: "minecraft:player_head"
 			x: 1.5d
 			y: 3.0d
+			subtitle: "Tracking by scent."
 			description: ["Sprint, scent, instinct.", "Tracking by scent."]
-			id: "EE260F2E15B01E20"
+			id: "6E260F2E15B01E20"
 			tasks: [
 				{
-					id: "B0C8F2CA44DEE60F"
+					id: "6CF9CCF12B7D33AE"
 					type: "checkmark"
 				}
 			]
 			rewards: [
 				{
-					id: "705A9A96AACC3363"
+					id: "31F1C0AACC0EBDE9"
 					type: "item"
-					item: {id: "lightmanscurrency:coin_copper", Count: 1}
-					count: 5
+					item: {id: "minecraft:emerald", Count: 1}
+					count: 3
 				}
 				{
-					id: "2218E3642E66808B"
+					id: "42DA9052D00417C4"
 					type: "xp"
 					xp: 40
 				}
@@ -574,15 +594,16 @@
 			icon: "minecraft:rabbit_hide"
 			x: 4.5d
 			y: 3.0d
+			subtitle: "A race is a promise you keep."
 			description: [
 				"Tracking by scent. Hunt the Grey Stag, humbly."
 				"A race is a promise you keep."
 			]
-			dependencies: ["EE260F2E15B01E20"]
-			id: "AF809548AD71D5B2"
+			dependencies: ["6E260F2E15B01E20"]
+			id: "2F809548AD71D5B2"
 			tasks: [
 				{
-					id: "6E4017A682210C32"
+					id: "6850D36B32598266"
 					type: "kill"
 					entity: "crownfall:grey_stag"
 					value: 6L
@@ -590,12 +611,12 @@
 			]
 			rewards: [
 				{
-					id: "90C5F521E14A50E9"
+					id: "1FBA427C9937CD86"
 					type: "random"
-					table_id: -1695656693669658701L
+					table_id: 7527715343185117107L
 				}
 				{
-					id: "E28D2309C6D06B2F"
+					id: "7C94BAF361554751"
 					type: "xp"
 					xp: 100
 				}

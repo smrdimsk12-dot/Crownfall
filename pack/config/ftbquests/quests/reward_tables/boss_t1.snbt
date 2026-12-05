@@ -1,15 +1,15 @@
 {
-	id: "EDC83AEAFEDBD1EC"
+	id: "6DC83AEAFEDBD1EC"
 	order_index: 2
 	title: "Boss Cache: Squire"
 	loot_size: 2
 	rewards: [
 		{
-			item: {id: "lightmanscurrency:coin_copper", Count: 12}
+			item: {id: "minecraft:emerald", Count: 6}
 			weight: 2.0f
 		}
 		{
-			item: {id: "lightmanscurrency:coin_iron", Count: 1}
+			item: {id: "minecraft:emerald", Count: 1}
 			weight: 2.0f
 		}
 		{

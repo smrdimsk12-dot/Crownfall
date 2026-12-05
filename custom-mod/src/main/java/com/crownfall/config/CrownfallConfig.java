@@ -35,6 +35,7 @@ public final class CrownfallConfig {
         public final ForgeConfigSpec.ConfigValue<List<? extends String>> dimensionTiers;
         public final ForgeConfigSpec.ConfigValue<List<? extends String>> levelBands;
         public final ForgeConfigSpec.BooleanValue scaleAllMonsters;
+        public final ForgeConfigSpec.IntValue killsPerGlobalLevel;
 
         // ---- Bandits ----
         public final ForgeConfigSpec.DoubleValue banditHealthRaider;
@@ -249,6 +250,8 @@ public final class CrownfallConfig {
                             o -> o instanceof String s && s.matches("[a-z0-9_.-]+:[a-z0-9_/.-]+=\\d+-\\d+"));
             scaleAllMonsters = b.comment("Scale every hostile mob (true) or only Crownfall's own mobs (false).")
                     .define("scaleAllMonsters", true);
+            killsPerGlobalLevel = b.comment("Every this many hostile mobs killed by players (whole server) adds 1 to Auto Leveling's global level bonus. 0 turns it off.")
+                    .defineInRange("killsPerGlobalLevel", 300, 0, 1000000);
             b.pop();
 
             b.comment("The Free Companies (bandits). Base stats at level 0; the scaling engine adds to them.").push("bandit");
