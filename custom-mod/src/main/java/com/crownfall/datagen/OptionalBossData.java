@@ -98,16 +98,15 @@ final class OptionalBossData {
         out.accept(SiegeWarlordEntity.PERSONAL_LOOT, LootTable.lootTable()
                 .withPool(one(EndgameItems.REWARD_CRATE_COMMON.get()))
                 .withPool(chance(EndgameItems.REWARD_CRATE_RARE.get(), 0.35f))
-                .withPool(some(EndgameItems.GOLD_COIN.get(), 2, 6))
-                .withPool(chance(EndgameItems.COIN_POUCH.get(), 0.4f))
-                .withPool(some(Items.EMERALD, 4, 10))
+                .withPool(some(Items.EMERALD, 12, 30))
+                .withPool(chance(Items.EMERALD_BLOCK, 0.4f))
                 .withPool(some(Items.IRON_INGOT, 4, 8))
                 .withPool(squire));
         // Hollow-bought (tiers 6-8): the Shard Rosary (t7-t8-trinkets.md: Siege Warlord loot) and the Emperor's pay.
         out.accept(SiegeWarlordEntity.HOLLOW_LOOT, LootTable.lootTable()
                 .withPool(chance(EndgameItems.SHARD_ROSARY.get(), 0.5f))
                 .withPool(one(EndgameItems.REWARD_CRATE_EPIC.get()))
-                .withPool(some(EndgameItems.CROWN_COIN.get(), 1, 2))
+                .withPool(some(Items.EMERALD_BLOCK, 1, 2))
                 .withPool(some(Items.DIAMOND, 4, 8))
                 .withPool(some(Items.EMERALD, 16, 24))
                 .withPool(chance(Items.NETHERITE_SCRAP, 0.25f)));

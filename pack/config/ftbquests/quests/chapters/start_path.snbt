@@ -34,8 +34,8 @@
 				{
 					id: "707F4889BAA469B5"
 					type: "item"
-					item: {id: "lightmanscurrency:coin_copper", Count: 1}
-					count: 8
+					item: {id: "minecraft:emerald", Count: 1}
+					count: 4
 				}
 			]
 		}
@@ -65,7 +65,7 @@
 				{
 					id: "11CF57CA96329572"
 					type: "item"
-					item: {id: "lightmanscurrency:coin_iron", Count: 1}
+					item: {id: "minecraft:emerald", Count: 1}
 					count: 2
 				}
 			]
@@ -96,7 +96,7 @@
 				{
 					id: "77CAA17689BB15BF"
 					type: "item"
-					item: {id: "lightmanscurrency:coin_iron", Count: 1}
+					item: {id: "minecraft:emerald", Count: 1}
 					count: 3
 				}
 			]
@@ -127,7 +127,8 @@
 				{
 					id: "187A748BA0882D9C"
 					type: "item"
-					item: {id: "lightmanscurrency:coin_gold", Count: 1}
+					item: {id: "minecraft:emerald", Count: 1}
+					count: 4
 				}
 			]
 		}
@@ -157,8 +158,8 @@
 				{
 					id: "331A13C65A32A688"
 					type: "item"
-					item: {id: "lightmanscurrency:coin_gold", Count: 1}
-					count: 2
+					item: {id: "minecraft:emerald", Count: 1}
+					count: 8
 				}
 			]
 		}
@@ -188,8 +189,8 @@
 				{
 					id: "178AA68ECC2C8D28"
 					type: "item"
-					item: {id: "lightmanscurrency:coin_gold", Count: 1}
-					count: 3
+					item: {id: "minecraft:emerald", Count: 1}
+					count: 12
 				}
 			]
 		}
@@ -219,8 +220,8 @@
 				{
 					id: "6B9F91BD0F0149A0"
 					type: "item"
-					item: {id: "lightmanscurrency:coin_gold", Count: 1}
-					count: 4
+					item: {id: "minecraft:emerald", Count: 1}
+					count: 16
 				}
 			]
 		}
@@ -250,7 +251,7 @@
 				{
 					id: "2560C15C52DE21F4"
 					type: "item"
-					item: {id: "lightmanscurrency:coin_emerald", Count: 1}
+					item: {id: "minecraft:emerald_block", Count: 1}
 					count: 2
 				}
 			]
@@ -280,7 +281,7 @@
 				{
 					id: "346B3A8603839BE5"
 					type: "item"
-					item: {id: "lightmanscurrency:coin_emerald", Count: 1}
+					item: {id: "minecraft:emerald_block", Count: 1}
 					count: 3
 				}
 				{

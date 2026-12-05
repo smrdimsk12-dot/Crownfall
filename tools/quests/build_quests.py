@@ -9,7 +9,7 @@ from collections import defaultdict
 
 HERE = pathlib.Path(__file__).resolve().parent
 sys.path.insert(0, str(HERE)); sys.path.insert(0, str(HERE / "chapters"))
-from qdsl import hid  # noqa: E402
+from qdsl import hid, emeralds  # noqa: E402
 import tiers  # noqa: E402
 
 ROOT = HERE.parent.parent
@@ -31,8 +31,7 @@ GROUPS = [
 ]
 
 # ---------- reward tables: (item, count, weight); every item is at or below the table's tier ----------
-def C(k, n): return ({"copper": "lightmanscurrency:coin_copper", "silver": "lightmanscurrency:coin_iron",
-                      "gold": "lightmanscurrency:coin_gold", "crown": "lightmanscurrency:coin_emerald"}[k], n)
+def C(k, n): return emeralds(k, n)
 TABLES = {
  0: [C("copper", 6), ("minecraft:bread", 6), ("minecraft:cooked_beef", 4), ("minecraft:torch", 16), ("minecraft:coal", 8), ("minecraft:arrow", 16), ("minecraft:leather", 4)],
  1: [C("copper", 12), C("silver", 1), ("minecraft:iron_ingot", 4), ("minecraft:cooked_porkchop", 6), ("minecraft:experience_bottle", 4), ("minecraft:arrow", 32)],
@@ -182,7 +181,7 @@ def build(out=OUT):
             tables.append((tid[("b", t)], "Boss Cache: %s" % TIER_NAMES[t], 2, rows, "boss_t%d" % t))
     for n, (i, title, size, rows, fn) in enumerate(tables):
         d = {"id": i, "order_index": n, "title": title, "loot_size": size, "rewards": [
-            {"item": Raw('{id: %s, Count: %d}' % (q(it), c)), "weight": ("f", float(2 if "coin" in it else 1))}
+            {"item": Raw('{id: %s, Count: %d}' % (q(it), c)), "weight": ("f", float(2 if "emerald" in it else 1))}
             for it, c in rows]}
         (out / "reward_tables" / f"{fn}.snbt").write_text(emit(d) + "\n")
 

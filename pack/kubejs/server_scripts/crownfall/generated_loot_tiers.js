@@ -253,8 +253,6 @@ global.CROWNFALL_LOOT_TIERS = {
  "irons_spellbooks:chests/ice_spider_den/spawner_reward": 3,
  "irons_spellbooks:chests/trial_chambers/additional_ominous_vault_loot": 3,
  "irons_spellbooks:chests/trial_chambers/additional_regular_vault_loot": 3,
- "lightmanscurrency:chest/ancient_city/ancient_ruins": 6,
- "lightmanscurrency:chest/village/idas_taiga_large_bank_vault": 3,
  "lootintegrations:chests/nether": 4,
  "lost_aether_content:chests/platinum_dungeon_loot": 5,
  "lost_aether_content:chests/platinum_treasure_loot": 5,

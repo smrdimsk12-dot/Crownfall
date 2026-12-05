@@ -5,7 +5,7 @@
 	loot_size: 2
 	rewards: [
 		{
-			item: {id: "lightmanscurrency:coin_emerald", Count: 3}
+			item: {id: "minecraft:emerald_block", Count: 3}
 			weight: 2.0f
 		}
 		{

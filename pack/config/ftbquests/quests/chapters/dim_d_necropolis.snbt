@@ -38,8 +38,8 @@
 				{
 					id: "45AFD32E31465274"
 					type: "item"
-					item: {id: "lightmanscurrency:coin_gold", Count: 1}
-					count: 3
+					item: {id: "minecraft:emerald", Count: 1}
+					count: 12
 				}
 			]
 		}
@@ -138,8 +138,8 @@
 				{
 					id: "20DB59EA8664A1DF"
 					type: "item"
-					item: {id: "lightmanscurrency:coin_gold", Count: 1}
-					count: 3
+					item: {id: "minecraft:emerald", Count: 1}
+					count: 12
 				}
 			]
 		}

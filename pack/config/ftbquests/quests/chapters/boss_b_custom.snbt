@@ -415,7 +415,7 @@
 				{
 					id: "1AAE5934A2562D54"
 					type: "item"
-					item: {id: "lightmanscurrency:coin_emerald", Count: 1}
+					item: {id: "minecraft:emerald_block", Count: 1}
 				}
 				{
 					id: "742F904DC74D8DA4"
@@ -453,7 +453,7 @@
 				{
 					id: "55A7D1E7F3A4FF21"
 					type: "item"
-					item: {id: "lightmanscurrency:coin_emerald", Count: 1}
+					item: {id: "minecraft:emerald_block", Count: 1}
 				}
 				{
 					id: "58D2B1003530C112"
@@ -491,7 +491,7 @@
 				{
 					id: "76B40DC1594F63CD"
 					type: "item"
-					item: {id: "lightmanscurrency:coin_emerald", Count: 1}
+					item: {id: "minecraft:emerald_block", Count: 1}
 				}
 				{
 					id: "268897FBA8658B94"
@@ -529,7 +529,7 @@
 				{
 					id: "1C23D25286B76279"
 					type: "item"
-					item: {id: "lightmanscurrency:coin_emerald", Count: 1}
+					item: {id: "minecraft:emerald_block", Count: 1}
 				}
 				{
 					id: "3846D7DA87F17190"
@@ -567,7 +567,7 @@
 				{
 					id: "711D1F085C7C8512"
 					type: "item"
-					item: {id: "lightmanscurrency:coin_emerald", Count: 1}
+					item: {id: "minecraft:emerald_block", Count: 1}
 				}
 				{
 					id: "31EFA9D1CB0C8840"
@@ -605,7 +605,7 @@
 				{
 					id: "26E6BD33204514B6"
 					type: "item"
-					item: {id: "lightmanscurrency:coin_emerald", Count: 1}
+					item: {id: "minecraft:emerald_block", Count: 1}
 				}
 				{
 					id: "3534681509C9DC32"
@@ -643,7 +643,7 @@
 				{
 					id: "296003C9E0F2BE95"
 					type: "item"
-					item: {id: "lightmanscurrency:coin_emerald", Count: 1}
+					item: {id: "minecraft:emerald_block", Count: 1}
 				}
 				{
 					id: "76C5B19E527BF485"
@@ -681,7 +681,7 @@
 				{
 					id: "414EAD38D6B31700"
 					type: "item"
-					item: {id: "lightmanscurrency:coin_emerald", Count: 1}
+					item: {id: "minecraft:emerald_block", Count: 1}
 				}
 				{
 					id: "15442A35F22A5483"
@@ -719,7 +719,7 @@
 				{
 					id: "59A04FD8F7085147"
 					type: "item"
-					item: {id: "lightmanscurrency:coin_emerald", Count: 1}
+					item: {id: "minecraft:emerald_block", Count: 1}
 				}
 				{
 					id: "4EFCE79529186ED7"
@@ -757,7 +757,7 @@
 				{
 					id: "11008F62D2AE6A3C"
 					type: "item"
-					item: {id: "lightmanscurrency:coin_emerald", Count: 1}
+					item: {id: "minecraft:emerald_block", Count: 1}
 				}
 				{
 					id: "1D03E977A86D1271"
@@ -795,7 +795,7 @@
 				{
 					id: "40A749A80B1E7A29"
 					type: "item"
-					item: {id: "lightmanscurrency:coin_emerald", Count: 1}
+					item: {id: "minecraft:emerald_block", Count: 1}
 				}
 				{
 					id: "1BA52A59B103439A"
@@ -833,7 +833,7 @@
 				{
 					id: "4C2B7BF6C0D1B119"
 					type: "item"
-					item: {id: "lightmanscurrency:coin_emerald", Count: 1}
+					item: {id: "minecraft:emerald_block", Count: 1}
 				}
 				{
 					id: "26BADA64C4029484"
@@ -972,7 +972,7 @@
 				{
 					id: "3A858C7A14F88D8E"
 					type: "item"
-					item: {id: "lightmanscurrency:coin_emerald", Count: 1}
+					item: {id: "minecraft:emerald_block", Count: 1}
 					count: 3
 				}
 			]

@@ -13,7 +13,7 @@ PENDING = ROOT / "tools/quests/pending_ids.txt"
 # namespace -> pw.toml slug(s) that provide it (None = built in)
 NS = {
  "minecraft": None, "forge": None, "crownfall": "crownfall",
- "lightmanscurrency": "lightmans-currency", "twilightforest": "the-twilight-forest", "aether": "aether",
+ "twilightforest": "the-twilight-forest", "aether": "aether",
  "deep_aether": "deep-aether", "blue_skies": "blue-skies", "deeperdarker": "deeperdarker", "undergarden": "the-undergarden",
  "cataclysm": "lendercataclysm", "mowziesmobs": "mowzies-mobs", "aquamirae": "aquamirae",
  "bosses_of_mass_destruction": "bosses-of-mass-destruction-forge", "the_bumblezone": "the-bumblezone-forge",

@@ -160,7 +160,7 @@ public final class EndgameItems {
             new Item.Properties().stacksTo(1).fireResistant().rarity(Rarity.RARE), "item.crownfall.chronicle_of_the_realm", 3));
 
     // ================================================================ coins and kingdom (coins-and-kingdom.md)
-    // Lightman's Currency is in the pack and owns real money: these four are decorative/quest items, never a price.
+    // Money is emeralds (Lightman's Currency removed 2026-12-05): these coins are old keepsakes, never a price or a drop.
     public static final RegistryObject<FlavourItem> COPPER_COIN = flat("copper_coin", () -> new FlavourItem(new Item.Properties(), "item.crownfall.copper_coin"));
     public static final RegistryObject<FlavourItem> SILVER_COIN = flat("silver_coin", () -> new FlavourItem(new Item.Properties(), "item.crownfall.silver_coin"));
     public static final RegistryObject<FlavourItem> GOLD_COIN = flat("gold_coin", () -> new FlavourItem(new Item.Properties(), "item.crownfall.gold_coin"));

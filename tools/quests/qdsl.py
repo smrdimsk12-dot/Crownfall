@@ -19,9 +19,11 @@ def xp(levels):             return {"type": "xp", "value": ("L", levels)}
 def stat(name, n):          return {"type": "stat", "stat": name, "value": n}   # e.g. stat("minecraft:play_time", 24000)
 
 # ---- reward constructors ----
-COIN = {"copper": "lightmanscurrency:coin_copper", "silver": "lightmanscurrency:coin_iron",
-        "gold": "lightmanscurrency:coin_gold", "crown": "lightmanscurrency:coin_emerald"}
-def coins(kind, n):         return {"type": "item", "item": COIN[kind], "count": n}
+# Money is emeralds (marko 2026-12-05: Lightman's Currency removed). Old coin sizes map to emerald amounts.
+def emeralds(kind, n):
+    return {"copper": ("minecraft:emerald", max(1, (n + 1) // 2)), "silver": ("minecraft:emerald", n),
+            "gold": ("minecraft:emerald", 4 * n), "crown": ("minecraft:emerald_block", n)}[kind]
+def coins(kind, n):         it, c = emeralds(kind, n); return {"type": "item", "item": it, "count": c}
 def xpr(n):                 return {"type": "xp", "xp": n}
 def lvl(n):                 return {"type": "xp_levels", "xp_levels": n}
 def ritem(item_id, n=1):    return {"type": "item", "item": item_id, "count": n}

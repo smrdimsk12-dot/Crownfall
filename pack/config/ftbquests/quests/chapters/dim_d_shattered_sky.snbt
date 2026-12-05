@@ -35,8 +35,8 @@
 				{
 					id: "39B0D432BE37C460"
 					type: "item"
-					item: {id: "lightmanscurrency:coin_gold", Count: 1}
-					count: 4
+					item: {id: "minecraft:emerald", Count: 1}
+					count: 16
 				}
 			]
 		}

@@ -1015,7 +1015,7 @@
 				{
 					id: "5B819415F748A6B7"
 					type: "item"
-					item: {id: "lightmanscurrency:coin_emerald", Count: 1}
+					item: {id: "minecraft:emerald_block", Count: 1}
 					count: 2
 				}
 			]
