@@ -345,6 +345,10 @@ file = "config/item_obliterator.json5"
 hash = "85b936ffa1d6621139f1853765807709bd444fd39330ddfd9ed980db75cf05d4"
 
 [[files]]
+file = "config/jade/plugins.json"
+hash = "01a4da5ea52d0fac907b84a6613c95bbfae5bb69b41f6e3eedf41564f4ff39c0"
+
+[[files]]
 file = "config/modernfix-mixins.properties"
 hash = "7b3e2c3e8af60feabf0f7822f3578ba20372ab8bb850271caa260fee068349d0"
 
