@@ -99,4 +99,16 @@ public final class PlaytestFixGameTests {
         }
         h.succeed();
     }
+
+    @GameTest(template = PLATFORM)
+    public static void pickupOffOnlyTopsUpExistingStacks(GameTestHelper h) {
+        var inv = new net.minecraft.world.entity.player.Inventory(null);
+        inv.items.set(0, new net.minecraft.world.item.ItemStack(net.minecraft.world.item.Items.EMERALD, 43));
+        var ground = new net.minecraft.world.item.ItemStack(net.minecraft.world.item.Items.EMERALD, 30);
+        h.assertTrue(com.crownfall.world.PickupControl.roomInExistingStacks(inv, ground) == 21, "room up to 64");
+        h.assertTrue(com.crownfall.world.PickupControl.topUp(inv, ground) == 21, "tops up 21");
+        h.assertTrue(inv.items.get(0).getCount() == 64 && inv.items.get(1).isEmpty(), "never starts a new stack");
+        h.assertTrue(com.crownfall.world.PickupControl.roomInExistingStacks(inv, new net.minecraft.world.item.ItemStack(net.minecraft.world.item.Items.DIRT)) == 0, "items you don't carry are left");
+        h.succeed();
+    }
 }

@@ -33,6 +33,10 @@ file = "config/defaultoptions/options.txt"
 hash = "6fa7b332635f91f1d2739f8471b0c95dda680c39618f80336e43ddd1d001e97a"
 
 [[files]]
+file = "config/enigmaticlegacy-common.omniconf"
+hash = "8e7de1a3ee29f925e78e2e8b78eb186ef4aa62d13566c8645bd82b05e716b208"
+
+[[files]]
 file = "config/fancymenu/options.txt"
 hash = "b7fc7dd6d1b19838d7e36ff4b2db4b714ef43d55ecb099e7b08df59ebdc3c558"
 
@@ -869,8 +873,8 @@ hash = "6a62d8663df5fe33f18c8a0d3784a3aab183b252c620c45fc98e677a71b06cde"
 metafile = true
 
 [[files]]
-file = "mods/crownfall-0.3.0-alpha.14.jar"
-hash = "9ea53b7607e973be0dc41498fef70c185f3833c1cee0b449ef1fe14332fc0afa"
+file = "mods/crownfall-0.3.0-alpha.15.jar"
+hash = "3ee4f0a67161a2d52c157ea52f1fcffade52117736b0060b8a751610371caff5"
 
 [[files]]
 file = "mods/cultural-delights.pw.toml"
