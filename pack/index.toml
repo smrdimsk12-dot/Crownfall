@@ -382,19 +382,19 @@ hash = "186303c20e1b8a00b589a8e34885354fbc12ecb039293bbcb1abb39bec42a245"
 
 [[files]]
 file = "kubejs/data/aether/leveling_settings/dimensions/the_aether.json"
-hash = "2d594dabfb0fd7c7fde6c7fa3568436084d91668d3859e28d6e9cdf61f6cde77"
+hash = "932cb6a3e2492ec298eb9623b219823fa99138fa62d0dfe4b762a6b6d0a1a23f"
 
 [[files]]
 file = "kubejs/data/aquamirae/leveling_settings/dimensions/the_maelstrom.json"
-hash = "99f416eb922d3d3f0658aff73e634a5a7a06eee1deee33ac6aa630527ee0aebf"
+hash = "722f460cfeb194d1d44c94df57f2375dbae7a28f4d1bb13fac45688df0465896"
 
 [[files]]
 file = "kubejs/data/blue_skies/leveling_settings/dimensions/everbright.json"
-hash = "2d594dabfb0fd7c7fde6c7fa3568436084d91668d3859e28d6e9cdf61f6cde77"
+hash = "932cb6a3e2492ec298eb9623b219823fa99138fa62d0dfe4b762a6b6d0a1a23f"
 
 [[files]]
 file = "kubejs/data/blue_skies/leveling_settings/dimensions/everdawn.json"
-hash = "f7af1be0cf7afcef9c7af0320c7c61383a3fb1f2519835f8bf21a237d537e779"
+hash = "8c1d5b58754ddf6fd22fe601ca333bce9fc7af75dc793e59e12afbaa8e4d133b"
 
 [[files]]
 file = "kubejs/data/corn_delight/loot_modifiers/readme.txt"
@@ -410,7 +410,7 @@ hash = "ca39b9a991dedecb2b7ab28bea16cfc82e9c735971e245b47aadda5bc9c23797"
 
 [[files]]
 file = "kubejs/data/deeperdarker/leveling_settings/dimensions/otherside.json"
-hash = "f7af1be0cf7afcef9c7af0320c7c61383a3fb1f2519835f8bf21a237d537e779"
+hash = "8c1d5b58754ddf6fd22fe601ca333bce9fc7af75dc793e59e12afbaa8e4d133b"
 
 [[files]]
 file = "kubejs/data/enhancedcelestials/enhancedcelestials/lunar/event/blood_moon.json"
@@ -426,27 +426,27 @@ hash = "e9556262a8980a58815d101ba181d487e845a2b43ebddaf1106a5036624b654d"
 
 [[files]]
 file = "kubejs/data/minecraft/leveling_settings/dimensions/overworld.json"
-hash = "cfaf55a61264f7933a6159aaa1b9edf7cb2e49a21865e9a87cdf69462986d378"
+hash = "4ec4f03e2f2ac887d5f7f5993e279797ba2eb8601999ba514f6890d430672035"
 
 [[files]]
 file = "kubejs/data/minecraft/leveling_settings/dimensions/the_end.json"
-hash = "83d9d41ef63b80522cfbbf01a294f2b6ee4f048d77f683db0d46b96700049387"
+hash = "c86b6abecff3f2994909849daf90fcf5cf2aad2f35185f3df69791aaa9cf3518"
 
 [[files]]
 file = "kubejs/data/minecraft/leveling_settings/dimensions/the_nether.json"
-hash = "54b5a59190d1fac3d68f840189778e1e20f3f0c1cfb4f579800d92379effcda9"
+hash = "d4b8b7d7fd826e218fe04f10529a2a953fad27ba5786ce594adbd7df4fb0accd"
 
 [[files]]
 file = "kubejs/data/the_bumblezone/leveling_settings/dimensions/the_bumblezone.json"
-hash = "99f416eb922d3d3f0658aff73e634a5a7a06eee1deee33ac6aa630527ee0aebf"
+hash = "722f460cfeb194d1d44c94df57f2375dbae7a28f4d1bb13fac45688df0465896"
 
 [[files]]
 file = "kubejs/data/twilightforest/leveling_settings/dimensions/twilight_forest.json"
-hash = "99f416eb922d3d3f0658aff73e634a5a7a06eee1deee33ac6aa630527ee0aebf"
+hash = "722f460cfeb194d1d44c94df57f2375dbae7a28f4d1bb13fac45688df0465896"
 
 [[files]]
 file = "kubejs/data/undergarden/leveling_settings/dimensions/undergarden.json"
-hash = "f7af1be0cf7afcef9c7af0320c7c61383a3fb1f2519835f8bf21a237d537e779"
+hash = "8c1d5b58754ddf6fd22fe601ca333bce9fc7af75dc793e59e12afbaa8e4d133b"
 
 [[files]]
 file = "kubejs/server_scripts/crownfall/gates.js"
@@ -877,8 +877,8 @@ hash = "6a62d8663df5fe33f18c8a0d3784a3aab183b252c620c45fc98e677a71b06cde"
 metafile = true
 
 [[files]]
-file = "mods/crownfall-0.3.0-alpha.17.jar"
-hash = "c68c64e9cc7161cc8a79aabe6376b606729ad481d1e6147da533fc87b614d2b5"
+file = "mods/crownfall-0.3.0-alpha.18.jar"
+hash = "1f5ae33a538ff50b6bdae44014cafd8739a0ac9d1800198e2d63ac34f71898de"
 
 [[files]]
 file = "mods/cultural-delights.pw.toml"
