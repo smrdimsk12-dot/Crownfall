@@ -14,11 +14,11 @@ import net.minecraftforge.eventbus.api.SubscribeEvent;
 import net.minecraftforge.fml.common.Mod;
 import org.lwjgl.glfw.GLFW;
 
-/** Keys: toggle auto-pickup (default N) and hold to pick up items by hand (default G). See world/PickupControl. */
+/** Keys: toggle auto-pickup (default N) and hold to pick up items by hand (default Left Alt). See world/PickupControl. */
 public final class PickupKeys {
     public static final String CATEGORY = "key.categories.crownfall";
     public static final KeyMapping TOGGLE = new KeyMapping("key.crownfall.pickup_toggle", InputConstants.Type.KEYSYM, GLFW.GLFW_KEY_N, CATEGORY);
-    public static final KeyMapping MANUAL = new KeyMapping("key.crownfall.pickup_manual", InputConstants.Type.KEYSYM, GLFW.GLFW_KEY_G, CATEGORY);
+    public static final KeyMapping MANUAL = new KeyMapping("key.crownfall.pickup_manual", InputConstants.Type.KEYSYM, GLFW.GLFW_KEY_LEFT_ALT, CATEGORY);
 
     private static boolean auto = true;
     private static boolean lastManual;

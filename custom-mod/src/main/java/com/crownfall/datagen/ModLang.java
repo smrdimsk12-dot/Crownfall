@@ -555,7 +555,7 @@ public class ModLang extends LanguageProvider {
         add("key.crownfall.pickup_toggle", "Toggle auto-pickup");
         add("key.crownfall.pickup_manual", "Pick up items (hold)");
         add("message.crownfall.pickup.on", "Auto-pickup: ON");
-        add("message.crownfall.pickup.off", "Auto-pickup: OFF (only tops up stacks you carry; hold G to pick up)");
+        add("message.crownfall.pickup.off", "Auto-pickup: OFF (only tops up stacks you carry; hold Left Alt to pick up)");
         add("dialogue.crownfall.ser_aldric.follow", "Lead on. I'll keep up.");
         add("dialogue.crownfall.ser_aldric.next", "§6Next step:§r %s");
         add("dialogue.crownfall.ser_aldric.next.0", "Find the §eBandit Fort§r in the plains and forests, a few hundred blocks out. Wear iron, carry a shield and food. Check your quest book for a map.");
