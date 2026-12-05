@@ -101,7 +101,7 @@ The Graveyard (Forge),531188,,graveyard-FORGE-4.0.1+mc1.20.1.jar,9346774,both,mo
 Guard Villagers,360203,guard-villagers,guardvillagers-1.20.1-1.6.19.jar,8719057,both,mobs,,Village guards for a living kingdom,,,Custom,,batch11,server boot PASS 2026-12-01,Overlaps Villager Recruits | latest 1.20.1 Forge file 2026-08-23,available,OPTION,2026-12-01
 Ribbits,622967,ribbits,Ribbits-1.20.1-Forge-3.0.5.jar,7354928,both,mobs,,Friendly swamp village,,,LGPL-3.0,,p2-batch04,server PASS 2026-12-01,latest 1.20.1 Forge file 2025-12-19,available,KEEP,2026-12-01
 Naturalist,627986,naturalist,naturalist-2.0.9-forge-1.20.1.jar,9289192,both,mobs,,Wildlife,,,Custom,,p2-batch04,server PASS 2026-12-01,latest 1.20.1 Forge file 2026-10-22,available,KEEP,2026-12-01
-Kobolds,484967,kobolds,Kobolds-2.12.0.jar,5605622,both,mobs,,Kobold villages and traders,,,MIT,,p2-batch08,server PASS 2026-12-01,latest 1.20.1 Forge file 2024-08-07,available,TBD,2026-12-01
+Kobolds,484967,kobolds,Kobolds-2.12.0.jar,5605622,both,mobs,,Kobold villages and traders,,,MIT,,p2-batch08,server PASS 2026-12-01,latest 1.20.1 Forge file 2024-08-07,removed 2026-12-05 (crash: Kobold warrior conversion vs Sophisticated Backpacks),TBD,2026-12-05
 Bosses'Rise,,bossesrise,2.1.2,,,bosses,,,,,ARR,,,N,latest 1.20.1 Forge file 2026-05-21 | Phase 2: adds a dragon boss (no-dragon rule),available,CUT,2026-12-01
 Block Factory's Bosses,-,,,,,bosses,,,,,,,,N,No 1.20.1 Forge result on CurseForge,not found,CUT,2026-12-01
 Gateways to Eternity,417802,gateways-to-eternity,GatewaysToEternity-1.20.1-4.2.6.jar,5703251,both,bosses,,Wave arenas,,,ARR,,p2-batch03,server PASS 2026-12-01,latest 1.20.1 Forge file 2026-06-19,available,KEEP,2026-12-01

@@ -7,7 +7,7 @@
   },
   {
     "dimension": "minecraft:overworld",
-    "mod": ["born_in_chaos_v1", "rottencreatures", "grimoireofgaia", "mowziesmobs", "kobolds", "graveyard"],
+    "mod": ["born_in_chaos_v1", "rottencreatures", "grimoireofgaia", "mowziesmobs", "graveyard"],
     "maxdist": 300,
     "result": "deny"
   }

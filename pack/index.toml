@@ -330,7 +330,7 @@ hash = "3b02d5df996a089cfe3a76bb4e7cb17a40dbcda6c0a7ddf263bb4389d9137ae2"
 
 [[files]]
 file = "config/improvedmobs/common.toml"
-hash = "6885c8e473f7f0eb5f8ba7247280854e7bafb4394d40ceb168a6d8fb05c804f2"
+hash = "b8bc2b6fcda51efd79d4f4564fab19112df5ccd7424f5a1c5b94397bf00f80a4"
 
 [[files]]
 file = "config/incontrol/areas.json"
@@ -338,7 +338,7 @@ hash = "37517e5f3dc66819f61f5a7bb8ace1921282415f10551d2defa5c3eb0985b570"
 
 [[files]]
 file = "config/incontrol/spawn.json"
-hash = "5654a1e158c93340e66efbdbd5be5d7d29fcb9ecdc94b4fa17084907dd02c866"
+hash = "d38f423421177e3556bda964ece765bda0f6a229d8220485d2de1c7bb62d088e"
 
 [[files]]
 file = "config/item_obliterator.json5"
@@ -1351,11 +1351,6 @@ metafile = true
 [[files]]
 file = "mods/knight-quest-reforged.pw.toml"
 hash = "7770c6648df0061baa5198d06c57f4532644665d19f6c96a39cedcd0034fa1ef"
-metafile = true
-
-[[files]]
-file = "mods/kobolds.pw.toml"
-hash = "6f794b39d1a212235889ec0bd428097e49e97967e9ab2bb72c386c7432e6abde"
 metafile = true
 
 [[files]]
