@@ -86,3 +86,41 @@ ServerEvents.commandRegistry(event => {
     console.info('QCHECK starts within ' + R + ' chunks of spawn ' + spawn.toShortString() + ': ' + n + ' ' + JSON.stringify(starts))
     return 1 }))
 })
+
+// Dev: find N ruined cathedrals, generate them fully, list their pieces and boss altars.
+const $QCBlockPos = Java.loadClass('net.minecraft.core.BlockPos')
+const $QCChunkStatus = Java.loadClass('net.minecraft.world.level.chunk.ChunkStatus')
+ServerEvents.commandRegistry(event => {
+  let { commands: Commands } = event
+  event.register(Commands.literal('crownfall_cathedrals').requires(s => s.hasPermission(2)).executes(ctx => {
+    let level = ctx.source.server.overworld()
+    let reg = level.registryAccess().registryOrThrow($QCRegs.STRUCTURE)
+    let key = reg.registryKeySet().toArray().find(k => String(k.location()) == 'crownfall:ruined_cathedral')
+    let h = reg.getHolderOrThrow(key)
+    let gen = level.getChunkSource().getGenerator()
+    let origins = [[0, 0], [3000, 0], [0, 3000], [-3000, 0], [0, -3000], [3000, 3000]]
+    origins.forEach(o => {
+      try {
+        let found = gen.findNearestMapStructure(level, $QCHolderSet.direct([h]), new $QCBlockPos(o[0], 64, o[1]), 50, false)
+        if (found == null) { console.info('QCATH none near ' + o); return }
+        let p = found.getFirst()
+        let chunk = level.getChunk(p.getX() >> 4, p.getZ() >> 4, $QCChunkStatus.STRUCTURE_STARTS)
+        let start = chunk.getStartForStructure(h.value())
+        if (start == null) { console.info('QCATH no start at ' + p.toShortString()); return }
+        let names = []
+        start.getPieces().forEach(pc => { let s = String(pc.toString()); let m = s.match(/ruined_cathedral\/([a-z_]+)/); names.push(m ? m[1] : s.substring(0, 40)) })
+        let bb = start.getBoundingBox()
+        for (let cx = bb.minX() >> 4; cx <= bb.maxX() >> 4; cx++) for (let cz = bb.minZ() >> 4; cz <= bb.maxZ() >> 4; cz++) level.getChunk(cx, cz)
+        let altars = []
+        for (let x = bb.minX(); x <= bb.maxX(); x++) for (let z = bb.minZ(); z <= bb.maxZ(); z++) for (let y = bb.minY(); y <= bb.maxY(); y++) {
+          let bp = new $QCBlockPos(x, y, z)
+          if (String(level.getBlockState(bp).getBlock().getId()) == 'crownfall:boss_altar') {
+            let be = level.getBlockEntity(bp)
+            altars.push(bp.toShortString() + '=' + (be ? be.bossName() + (be.isSpent() ? ' SPENT' : '') : 'NO_BE'))
+          }
+        }
+        console.info('QCATH at ' + p.toShortString() + ' pieces=' + names.join(',') + ' altars=' + (altars.length ? altars.join(';') : 'NONE'))
+      } catch (e) { console.info('QCATH error ' + e) }
+    })
+    return 1 }))
+})
