@@ -7,6 +7,13 @@
     "minecraft:meadow",
     "minecraft:savanna_plateau",
     "minecraft:taiga",
-    "minecraft:forest"
+    "minecraft:forest",
+    "minecraft:plains",
+    "minecraft:birch_forest",
+    "minecraft:dark_forest",
+    "minecraft:old_growth_pine_taiga",
+    "minecraft:old_growth_spruce_taiga",
+    "minecraft:savanna",
+    "minecraft:snowy_plains"
   ]
 }

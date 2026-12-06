@@ -1,0 +1,21 @@
+{
+  "name": "T3: The Thornmother",
+  "category": "crownfall:bosses",
+  "icon": "crownfall:shard_of_wood",
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "$(bold)Where:$() Heartwood Glade. $(bold)Level:$() 35. $(bold)Health:$() 1400. $(bold)Phases:$() 2.$(br2)Once the forest's protector, now she strangles it. This fight teaches $(bold)positioning and handling adds$().",
+      "title": "T3: The Thornmother"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "$(bold)Fight$()$(br)- Lash and thorn attacks, a seed burst, and a three-part thorn volley.$(br)- She summons thornlings: up to 2 + players, at most 6. Kill them or they swarm you.$(br2)- $(bold)Fire hurts her:$() she takes x1.5 fire damage. Bring fire arrows or flame weapons."
+    },
+    {
+      "type": "patchouli:text",
+      "text": "$(bold)Drops:$() the $(bold)Shard of Wood$() (gate 3), a keepsake (a carved bird), diamonds, emeralds, an ancientwood sapling and gear.$(br2)Opens the Nether and Emberforge. Next: $(l:crownfall:bosses/forgefather)Forgefather$(/l)."
+    }
+  ],
+  "sortnum": 4
+}

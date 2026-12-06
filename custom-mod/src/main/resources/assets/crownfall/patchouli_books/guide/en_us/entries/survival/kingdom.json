@@ -1,0 +1,29 @@
+{
+  "name": "Your kingdom",
+  "category": "crownfall:survival",
+  "icon": "minecraft:white_banner",
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "Crownfall asks you to rebuild a fallen kingdom, from a camp to a walled town with an army.",
+      "title": "Your kingdom"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "- $(bold)MineColonies$() lets you found a colony with workers who build, farm, mine and guard. Start with a Supply Camp or Supply Ship, then place the Town Hall.$(br)- $(bold)Villager Recruits$() lets you hire soldiers, archers and others to defend it."
+    },
+    {
+      "type": "patchouli:text",
+      "text": "The $(bold)Kingdom$() quest chapter guides you through it."
+    },
+    {
+      "type": "patchouli:text",
+      "text": "$(bold)Sieges.$() Once you own a colony, your kingdom is worth attacking. About every 7 days (after day 10), at nightfall and while you are within 96 blocks of your colony centre, waves of bandits gather and march on your colony. After three waves comes the $(bold)Siege Warlord$(): $(l:crownfall:bosses/siege_warlord)Siege Warlord$(/l)."
+    },
+    {
+      "type": "patchouli:text",
+      "text": "- Sieges grow with your tier.$(br)- If nobody defends, they withdraw after 15 minutes.$(br)- They never happen on Peaceful.$(br2)Ops can start one: /crownfall siege start. See $(l:crownfall:admin/commands)Commands$(/l)."
+    }
+  ],
+  "sortnum": 3
+}

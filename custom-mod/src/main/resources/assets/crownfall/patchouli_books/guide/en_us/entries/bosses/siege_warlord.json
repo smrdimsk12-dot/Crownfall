@@ -1,0 +1,21 @@
+{
+  "name": "Event: Siege Warlord",
+  "category": "crownfall:bosses",
+  "icon": "crownfall:siege_warlord_spawn_egg",
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "He attacks your $(bold)kingdom$(), not a structure. Sieges scale with your tier: from 450 health at tier 1 to 4800 at tier 8.",
+      "title": "Event: Siege Warlord"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "- His troops (up to 8) protect him: he takes only 30% damage while they stand. Kill the troops first.$(br)- His ram swing breaks walls up to hardness 3.$(br)- Defend with walls, towers and recruits: $(l:crownfall:survival/kingdom)Kingdom$(/l)."
+    },
+    {
+      "type": "patchouli:text",
+      "text": "$(bold)Drops:$() a reward crate, emeralds and iron. Double at tier 3 and above.$(br2)Ops start one with /crownfall siege start."
+    }
+  ],
+  "sortnum": 13
+}

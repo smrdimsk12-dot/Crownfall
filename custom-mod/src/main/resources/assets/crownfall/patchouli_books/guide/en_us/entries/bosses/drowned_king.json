@@ -1,0 +1,25 @@
+{
+  "name": "T5: The Drowned King",
+  "category": "crownfall:bosses",
+  "icon": "crownfall:shard_of_water",
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "$(bold)Where:$() the Sunken flagship. $(bold)Level:$() 55. $(bold)Health:$() 2600. $(bold)Phases:$() 2.$(br2)An admiral who drowned his own capital to keep a promise. The fight teaches $(bold)phase changes$().",
+      "title": "T5: The Drowned King"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "$(bold)Fight$()$(br)- Halberd chop (18), sweep, a chain hook that pulls you in, and a wave with a 3 s breath window.$(br)- In phase 2 the deck $(bold)floods one block deep$(). Plan your dodges for water.$(br)- Sailors join in: up to 2 + players, at most 6."
+    },
+    {
+      "type": "patchouli:text",
+      "text": "He cannot drown, so do not wait for the water to hurt him.$(br2)$(bold)Drops:$() the $(bold)Shard of Water$() (gate 5), a keepsake (a ship drawing), Sunforged ingots, diamonds, emeralds and a chance for a Heart of the Sea."
+    },
+    {
+      "type": "patchouli:text",
+      "text": "Opens Everdawn, the Otherside, the Undergarden, the Necropolis and the Shattered Sky."
+    }
+  ],
+  "sortnum": 6
+}

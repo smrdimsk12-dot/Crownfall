@@ -1,0 +1,17 @@
+{
+  "name": "Endgame and Ascension",
+  "category": "crownfall:progression",
+  "icon": "crownfall:heart_of_the_end",
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "Once you hold the Heart of the End and all five shards, you can open the $(bold)Throne Gate$(). It leads to the Throne Realm and the Hollow Emperor: see $(l:crownfall:bosses/hollow_emperor)The Hollow Emperor$(/l).$(br2)When he falls, the story ends, and you can reforge the $(bold)Crown of Dawn$().",
+      "title": "Endgame and Ascension"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "$(bold)After the story$()$(br)- Ascend levels past 100: $(l:crownfall:skills/ascension)Beyond level 100$(/l).$(br)- Eternium gear, the best in the pack: $(l:crownfall:gear/tiers)Gear tiers$(/l).$(br)- Optional bosses and Siege events keep scaling with you.$(br)- Repeatable bounties give a daily and weekly goal."
+    }
+  ],
+  "sortnum": 3
+}

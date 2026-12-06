@@ -1,15 +1,15 @@
 {
-	id: "F65AE735891EE56A"
+	id: "765AE735891EE56A"
 	order_index: 10
 	title: "Boss Cache: Paladin"
 	loot_size: 2
 	rewards: [
 		{
-			item: {id: "lightmanscurrency:coin_gold", Count: 4}
+			item: {id: "minecraft:emerald", Count: 16}
 			weight: 2.0f
 		}
 		{
-			item: {id: "lightmanscurrency:coin_emerald", Count: 1}
+			item: {id: "minecraft:emerald_block", Count: 1}
 			weight: 2.0f
 		}
 		{

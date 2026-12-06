@@ -44,8 +44,8 @@ import java.util.List;
 
 /**
  * The travelling pilgrim and merchant (pilgrim-merchant.md): one wandering-trader variant, two looks.
- * The merchant (about 3 in 4) sells Crownfall odds and ends for emeralds (Lightman's Currency owns real
- * money, so Crownfall's coins are goods, not prices). The pilgrim trades nothing: right-click for a lore line
+ * The merchant (about 3 in 4) sells Crownfall odds and ends for emeralds (money is emeralds; the old
+ * Crownfall coins are keepsakes, not prices). The pilgrim trades nothing: right-click for a lore line
  * and, once in a while, a small blessing. Both spawn like the vanilla wandering trader, rarely, and leave
  * again after two days.
  */
@@ -97,9 +97,6 @@ public class PilgrimMerchantEntity extends WanderingTrader implements GeoEntity 
         MerchantOffers offers = getOffers();
         offers.add(offer(new ItemStack(Items.EMERALD, 4), new ItemStack(EndgameItems.DUNGEON_ATLAS.get()), 1, 8));
         List<MerchantOffer> shelf = new ArrayList<>();
-        shelf.add(offer(new ItemStack(Items.EMERALD, 1), new ItemStack(EndgameItems.COPPER_COIN.get(), 6), 8, 1));
-        shelf.add(offer(new ItemStack(Items.EMERALD, 2), new ItemStack(EndgameItems.SILVER_COIN.get(), 3), 8, 1));
-        shelf.add(offer(new ItemStack(Items.EMERALD, 6), new ItemStack(EndgameItems.COIN_POUCH.get()), 2, 5));
         shelf.add(offer(new ItemStack(Items.EMERALD, 5), new ItemStack(EndgameItems.RECIPE_SCROLL.get()), 2, 5));
         shelf.add(offer(new ItemStack(Items.EMERALD, 9), new ItemStack(EndgameItems.RESPEC_SCROLL.get()), 1, 10));
         shelf.add(offer(new ItemStack(Items.EMERALD, 14), new ItemStack(EndgameItems.SKILL_TOME.get()), 1, 12));
@@ -107,6 +104,8 @@ public class PilgrimMerchantEntity extends WanderingTrader implements GeoEntity 
         shelf.add(offer(new ItemStack(Items.EMERALD, 14), new ItemStack(ModItems.PILGRIMS_PENDANT.get()), 1, 10));
         shelf.add(offer(new ItemStack(Items.EMERALD, 16), new ItemStack(ModItems.LUCKY_HORSESHOE.get()), 1, 10));
         shelf.add(offer(new ItemStack(Items.EMERALD, 16), new ItemStack(ModItems.WAYWATCHER_LANTERN.get()), 1, 10));
+        offers.add(offer(new ItemStack(Items.EMERALD, 8), new ItemStack(EndgameItems.REWARD_CRATE_COMMON.get()), 4, 5)); // Adventurer's Pack, always
+        shelf.add(offer(new ItemStack(Items.EMERALD, 24), new ItemStack(EndgameItems.REWARD_CRATE_RARE.get()), 2, 10)); // Veteran's Pack
         shelf.add(offer(new ItemStack(Items.EMERALD, 1), new ItemStack(Items.BREAD, 4), 12, 1));
         shelf.add(offer(new ItemStack(Items.EMERALD, 2), new ItemStack(Items.ARROW, 16), 8, 1));
         Collections.shuffle(shelf, new java.util.Random(random.nextLong()));

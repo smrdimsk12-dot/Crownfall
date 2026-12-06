@@ -1,7 +1,11 @@
 {
 	chapter_groups: [
 		{
-			id: "E2258AA71B17E0A3"
+			id: "41F6301AE58978D6"
+			title: "Start Here"
+		}
+		{
+			id: "62258AA71B17E0A3"
 			title: "Main Story: The Shattered Crown"
 		}
 		{
@@ -13,15 +17,15 @@
 			title: "Boss Bounties"
 		}
 		{
-			id: "DDE5DA8DB94DE964"
+			id: "5DE5DA8DB94DE964"
 			title: "Dungeon Delving"
 		}
 		{
-			id: "EF0AD561F621F0B6"
+			id: "6F0AD561F621F0B6"
 			title: "Race and Class"
 		}
 		{
-			id: "CBD4F5A1379DA4D1"
+			id: "4BD4F5A1379DA4D1"
 			title: "Skills and Professions"
 		}
 		{
@@ -33,7 +37,7 @@
 			title: "Magic"
 		}
 		{
-			id: "83F21731E8370B9A"
+			id: "13F21731E8370B9A"
 			title: "Collections and Tomes"
 		}
 		{

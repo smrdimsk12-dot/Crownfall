@@ -1,0 +1,21 @@
+{
+  "name": "Optional: Witch-Queen",
+  "category": "crownfall:bosses",
+  "icon": "minecraft:witch_spawn_egg",
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "$(bold)Where:$() the Bog Heart in swamp lairs. $(bold)Level:$() 40. $(bold)Health:$() 1700.$(br2)An optional boss of the mire. She teaches $(bold)cleansing debuffs$().",
+      "title": "Optional: Witch-Queen"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "- Hex bottles (8) and a hex wave (7) you can jump over.$(br)- Staff sweep (12): block it. Mud grab (15) roots you for 1.5 s.$(br)- After five hexes on you, every further hex does 12 magic damage. Wash them off in the clean springs of the arena."
+    },
+    {
+      "type": "patchouli:text",
+      "text": "- Her coven: up to 4 helpers.$(br2)$(bold)Drops:$() Agnes' thimble, diamonds, emeralds, a chance for a trinket and Wildwood gear."
+    }
+  ],
+  "sortnum": 11
+}

@@ -1,0 +1,29 @@
+{
+  "name": "The realms",
+  "category": "crownfall:dimensions",
+  "icon": "minecraft:ender_eye",
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "Crownfall has more than a dozen dimensions. Each one is $(bold)sealed$() until you beat the right story boss. Without it, a portal will not let you through: \"The way is sealed. Defeat <boss> first.\"",
+      "title": "The realms"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "- $(bold)Gate 2$() (Fallen Paladin): Twilight Forest, Verdant Reach, Bumblezone.$(br)- $(bold)Gate 3$() (Thornmother): Nether, Emberforge Highlands.$(br)- $(bold)Gate 4$() (Forgefather): Aether, Everbright, Sunken Kingdom."
+    },
+    {
+      "type": "patchouli:text",
+      "text": "- $(bold)Gate 5$() (Drowned King): Everdawn, Otherside, Undergarden, Hollow Necropolis, Shattered Sky.$(br)- $(bold)Gate 6$() (Hollow King or Storm Paladin): the End.$(br)- $(bold)Gate 7$() (Dragon or Void Sovereign): the Throne Realm."
+    },
+    {
+      "type": "patchouli:text",
+      "text": "$(bold)Mob levels differ per dimension.$() Overworld mobs start at level 1 and rise with distance (cap 26). The others start higher: Twilight Forest 20, Nether 32, Aether and Everbright 44, Undergarden, Everdawn and Otherside 56, the End 68. They add 0-5 more at random. See $(l:crownfall:combat/scaling)Mob scaling$(/l)."
+    },
+    {
+      "type": "patchouli:text",
+      "text": "Details for each portal follow in this chapter."
+    }
+  ],
+  "sortnum": 0
+}

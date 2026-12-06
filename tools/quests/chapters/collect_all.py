@@ -6,7 +6,7 @@ HOSTILE = [
  ("bandit_captain", "Bandit Captain", 1, "Clever, which is worse."), ("cursed_templar", "Cursed Templar", 2, "An order that forgot why it fought."),
  ("bog_troll", "Bog Troll", 2, "A smell with legs."), ("mire_hag", "Mire Hag", 2, "She has a recipe for you."),
  ("thornling", "Thornling", 3, "A grief with thorns."), ("wild_elf", "Wild Elf", 3, "A ranger gone feral."), ("treant", "Treant", 3, "Old, rooted, very sorry."),
- ("deepforge_dwarf", "Deepforge Dwarf", 4, "Proud smiths, gone mad."), ("dwarven_automaton", "Dwarven Automaton", 4, "Running its route forever."),
+ ("dwarven_automaton", "Dwarven Automaton", 4, "Running its route forever."),
  ("ember_salamander", "Ember Salamander", 4, "Lava's favourite pet."), ("coral_knight", "Coral Knight", 5, "An honour guard, overgrown."),
  ("tide_wraith", "Tide Wraith", 5, "Drowned sailors."), ("hollow_cultist", "Hollow Cultist", 6, "A name nobody remembers."),
  ("grave_hound", "Grave Hound", 6, "Loyal past death."), ("crypt_lantern", "Crypt Lantern", 6, "A light that leads you down."),
@@ -58,7 +58,7 @@ oaths = chapter("c_oaths", "Oath Trials", "minecraft:lectern", oq)
 
 # ---------- Tomes (lore) ----------
 TOMES = [
- ("prologue", "Tome: The Burned Village", "A notebook found in the ashes. Someone was writing to a daughter.", struct("minecraft:village_plains")),
+ ("prologue", "Tome: The Burned Village", "A notebook found in the ashes. Someone was writing to a daughter.", struct("#crownfall:any_village")),
  ("pentarchy", "Tome: The Pentarchy", "Five guardians, five oaths, one king.", struct("crownfall:ruined_cathedral")),
  ("elowen", "Tome: Elowen's Songs", "A child's songbook. The last page is torn out.", struct("crownfall:heartwood_glade")),
  ("brannoc", "Tome: Brannoc's Regret", "A smith's log. \"I made it too well.\"", struct("crownfall:great_forge")),

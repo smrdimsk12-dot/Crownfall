@@ -1,0 +1,21 @@
+{
+  "name": "Adventurer's Packs",
+  "category": "crownfall:gear",
+  "icon": "crownfall:reward_crate_common",
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "Packs are reward bags. Right-click to open. Inside: food, gems, supplies and enchanted gear.$(br2)- $(bold)Adventurer's Pack$() (common)$(br)- $(bold)Veteran's Pack$() (rare)$(br)- $(bold)Hero's Pack$() (epic)$(br)- $(bold)Royal Pack$() (legendary)",
+      "title": "Adventurer's Packs"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "$(bold)Where they come from$()$(br)- You start with one Adventurer's Pack.$(br)- Killed hostile mobs and opened chests may drop one. The farther from spawn, the better the grade and the higher the chance."
+    },
+    {
+      "type": "patchouli:text",
+      "text": "- Every story boss gives one to each nearby player: Veteran's for the first two, Hero's for the next three, then Royal.$(br)- The Pilgrim Merchant sells Adventurer's Packs (8 emeralds) and sometimes Veteran's.$(br2)Quests also reward packs."
+    }
+  ],
+  "sortnum": 3
+}

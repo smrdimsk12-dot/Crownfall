@@ -1,0 +1,21 @@
+{
+  "name": "T7: The Void Sovereign",
+  "category": "crownfall:bosses",
+  "icon": "crownfall:heart_of_the_end",
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "$(bold)Where:$() Herald's Landing, outer End islands. $(bold)Level:$() 85. $(bold)Health:$() 4200. $(bold)Phases:$() 3. $(bold)Optional.$()$(br2)The Emperor's herald. The fight uses everything you have learned.",
+      "title": "T7: The Void Sovereign"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "$(bold)Fight$()$(br)- Staff strike (22, can be parried), four tablets (14 each), a fire echo and a void floor that does 6 damage per half-second.$(br)- Climb the platforms when the void comes.$(br2)- Echo soldiers appear, up to 6. In his open windows he takes x1.25 damage."
+    },
+    {
+      "type": "patchouli:text",
+      "text": "$(bold)Drops:$() the $(bold)Heart of the End$() (a second gate 7 key), ender pearls, diamonds, netherite scrap and emeralds.$(br2)Alternatively the vanilla $(bold)Ender Dragon$() (stats set to T7) gives gate 7."
+    }
+  ],
+  "sortnum": 9
+}

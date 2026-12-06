@@ -1,0 +1,21 @@
+{
+  "name": "T6: The Hollow King",
+  "category": "crownfall:bosses",
+  "icon": "crownfall:shard_of_stone",
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "$(bold)Where:$() the King's Crypt in the Hollow Necropolis. $(bold)Level:$() 65. $(bold)Health:$() 3200. $(bold)Phases:$() 2.$(br2)Ser Hollin hollowed himself out so his king would not be alone. The fight is about $(bold)darkness and adds$().",
+      "title": "T6: The Hollow King"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "$(bold)Fight$()$(br)- Cleave (20), a shield-breaking bash (14), a stomp ring and a guard that blocks the front.$(br)- Phase 2: he $(bold)douses the campfires$(). Relight a brazier with flint and steel to stagger him for 2 s (x1.5 damage).$(br2)- Lanterns: up to 2 + players, at most 6."
+    },
+    {
+      "type": "patchouli:text",
+      "text": "Bring flint and steel, torches and night vision. He is immune to fire.$(br2)$(bold)Drops:$() the $(bold)Shard of Stone$() (gate 6), a keepsake (an old spur), Abyssal ingots, diamonds, echo shards.$(br2)Next: the Storm Paladin, or on to the End."
+    }
+  ],
+  "sortnum": 7
+}

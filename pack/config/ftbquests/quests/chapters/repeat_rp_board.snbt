@@ -1,24 +1,26 @@
 {
-	id: "D9077FD03F0E55ED"
+	id: "59077FD03F0E55ED"
 	group: "69278B2B69518538"
-	order_index: 49
+	order_index: 51
 	filename: "repeat_rp_board"
 	title: "The Bounty Board"
 	icon: "minecraft:clock"
 	default_quest_shape: ""
 	default_hide_dependency_lines: false
+	subtitle: ["Repeatable work for steady coin."]
 	quests: [
 		{
 			title: "Squire's Patrol"
 			icon: "minecraft:clock"
 			x: 0.0d
 			y: -4.5d
+			subtitle: "Repeatable. Resets daily."
 			description: ["Clear a patrol of bandits for the board.", "Repeatable. Resets daily."]
 			repeat_cooldown: 1728000
 			id: "73DE95AEBEB95429"
 			tasks: [
 				{
-					id: "C1BE37ECC3CC831C"
+					id: "41BE37ECC3CC831C"
 					type: "kill"
 					entity: "crownfall:bandit"
 					value: 15L
@@ -28,13 +30,13 @@
 				{
 					id: "1D74AD6A3600BD7A"
 					type: "random"
-					table_id: -1695656693669658701L
+					table_id: 7527715343185117107L
 				}
 				{
-					id: "E44BDC36D5AAE68A"
+					id: "644BDC36D5AAE68A"
 					type: "item"
-					item: {id: "lightmanscurrency:coin_copper", Count: 1}
-					count: 4
+					item: {id: "minecraft:emerald", Count: 1}
+					count: 2
 				}
 			]
 		}
@@ -43,12 +45,13 @@
 			icon: "minecraft:clock"
 			x: 0.0d
 			y: -3.0d
+			subtitle: "Repeatable. Resets daily."
 			description: ["Cursed templars never quite stop.", "Repeatable. Resets daily."]
 			repeat_cooldown: 1728000
-			id: "D74A5AB712DAA115"
+			id: "574A5AB712DAA115"
 			tasks: [
 				{
-					id: "F7E689E74CEC44DA"
+					id: "57F3A1D08F4424AB"
 					type: "kill"
 					entity: "crownfall:cursed_templar"
 					value: 15L
@@ -56,14 +59,14 @@
 			]
 			rewards: [
 				{
-					id: "D5E18E31CC6720A0"
+					id: "7AF075641F4C6604"
 					type: "random"
-					table_id: -6736341646643989311L
+					table_id: 7527715343185117107L
 				}
 				{
-					id: "75E3A73D6EF67A6D"
+					id: "3626F67E1149D156"
 					type: "item"
-					item: {id: "lightmanscurrency:coin_iron", Count: 1}
+					item: {id: "minecraft:emerald", Count: 1}
 					count: 5
 				}
 			]
@@ -73,12 +76,13 @@
 			icon: "minecraft:clock"
 			x: 0.0d
 			y: -1.5d
+			subtitle: "Repeatable. Resets daily."
 			description: ["The thornlings grow back.", "Repeatable. Resets daily."]
 			repeat_cooldown: 1728000
-			id: "E6A2A24A519B3AEB"
+			id: "66A2A24A519B3AEB"
 			tasks: [
 				{
-					id: "BE5359AB5A5165AB"
+					id: "2D63B587DB0AC0D1"
 					type: "kill"
 					entity: "crownfall:thornling"
 					value: 20L
@@ -86,14 +90,14 @@
 			]
 			rewards: [
 				{
-					id: "8468BDCD25BD5DAD"
+					id: "4CC0DE9237884208"
 					type: "random"
-					table_id: 3665097527018081091L
+					table_id: 7527715343185117107L
 				}
 				{
-					id: "29F9FA0F8C307F09"
+					id: "4746F58598EDB989"
 					type: "item"
-					item: {id: "lightmanscurrency:coin_iron", Count: 1}
+					item: {id: "minecraft:emerald", Count: 1}
 					count: 6
 				}
 			]
@@ -103,12 +107,13 @@
 			icon: "minecraft:clock"
 			x: 0.0d
 			y: 0.0d
+			subtitle: "Repeatable. Resets daily."
 			description: ["Automatons hammering at nothing, again.", "Repeatable. Resets daily."]
 			repeat_cooldown: 1728000
-			id: "A1EC25644F5F27E4"
+			id: "21EC25644F5F27E4"
 			tasks: [
 				{
-					id: "79D79B1629C15E11"
+					id: "32B9F2946E093C66"
 					type: "kill"
 					entity: "crownfall:dwarven_automaton"
 					value: 20L
@@ -116,14 +121,14 @@
 			]
 			rewards: [
 				{
-					id: "353F356887FA1E4A"
+					id: "2EFDE6FA90010782"
 					type: "random"
-					table_id: 3229382233231291281L
+					table_id: 7527715343185117107L
 				}
 				{
-					id: "88B2018855533B5E"
+					id: "7026305C2E0B3D78"
 					type: "item"
-					item: {id: "lightmanscurrency:coin_iron", Count: 1}
+					item: {id: "minecraft:emerald", Count: 1}
 					count: 7
 				}
 			]
@@ -133,12 +138,13 @@
 			icon: "minecraft:clock"
 			x: 0.0d
 			y: 1.5d
+			subtitle: "Repeatable. Resets daily."
 			description: ["Tide-wraiths rise with each tide.", "Repeatable. Resets daily."]
 			repeat_cooldown: 1728000
-			id: "A0D4EA50AA3BD7C1"
+			id: "20D4EA50AA3BD7C1"
 			tasks: [
 				{
-					id: "65D28EEB243A4A0E"
+					id: "50FE89059972FD0B"
 					type: "kill"
 					entity: "crownfall:tide_wraith"
 					value: 20L
@@ -146,15 +152,15 @@
 			]
 			rewards: [
 				{
-					id: "4DCF19C5BC9EE5DB"
+					id: "75DE63DA20A07F5B"
 					type: "random"
-					table_id: 8513281877547144792L
+					table_id: 7527715343185117107L
 				}
 				{
-					id: "D0EC00302DAF0A3E"
+					id: "1D255180E43266A2"
 					type: "item"
-					item: {id: "lightmanscurrency:coin_gold", Count: 1}
-					count: 8
+					item: {id: "minecraft:emerald", Count: 1}
+					count: 32
 				}
 			]
 		}
@@ -163,12 +169,13 @@
 			icon: "minecraft:clock"
 			x: 0.0d
 			y: 3.0d
+			subtitle: "Repeatable. Resets daily."
 			description: ["Hollow cultists, again and again.", "Repeatable. Resets daily."]
 			repeat_cooldown: 1728000
-			id: "965888CA14C5BD7D"
+			id: "165888CA14C5BD7D"
 			tasks: [
 				{
-					id: "2774E5D5175AFD9A"
+					id: "200F2004375CA9C5"
 					type: "kill"
 					entity: "crownfall:hollow_cultist"
 					value: 25L
@@ -176,15 +183,15 @@
 			]
 			rewards: [
 				{
-					id: "617CF099BE8BA24D"
+					id: "304C24B531FED942"
 					type: "random"
-					table_id: 1998301533090082370L
+					table_id: 7527715343185117107L
 				}
 				{
-					id: "6ABC6421161E3FFB"
+					id: "3D1587970A516D3D"
 					type: "item"
-					item: {id: "lightmanscurrency:coin_gold", Count: 1}
-					count: 9
+					item: {id: "minecraft:emerald", Count: 1}
+					count: 36
 				}
 			]
 		}
@@ -193,12 +200,13 @@
 			icon: "minecraft:clock"
 			x: 0.0d
 			y: 4.5d
+			subtitle: "Repeatable. Resets daily."
 			description: ["The void shifts its shulkers.", "Repeatable. Resets daily."]
 			repeat_cooldown: 1728000
-			id: "D649789C87FD0F3C"
+			id: "5649789C87FD0F3C"
 			tasks: [
 				{
-					id: "C7B460497156BD4F"
+					id: "6FDC15582A33A6ED"
 					type: "kill"
 					entity: "minecraft:shulker"
 					value: 20L
@@ -206,15 +214,15 @@
 			]
 			rewards: [
 				{
-					id: "DCCA7C4F2B3D33B7"
+					id: "7F85A79972177D61"
 					type: "random"
-					table_id: -6866200830426883571L
+					table_id: 7527715343185117107L
 				}
 				{
-					id: "69C17C8DE62FE580"
+					id: "275A1536ADDD63E2"
 					type: "item"
-					item: {id: "lightmanscurrency:coin_gold", Count: 1}
-					count: 10
+					item: {id: "minecraft:emerald", Count: 1}
+					count: 40
 				}
 			]
 		}
@@ -223,6 +231,7 @@
 			icon: "minecraft:clock"
 			x: 1.5d
 			y: -4.5d
+			subtitle: "Repeatable. Resets daily."
 			description: ["The Host never rests.", "Repeatable. Resets daily."]
 			repeat_cooldown: 1728000
 			id: "176571C55D2BD5A2"
@@ -236,15 +245,15 @@
 			]
 			rewards: [
 				{
-					id: "9C987A8F2D0BFAE1"
+					id: "1C987A8F2D0BFAE1"
 					type: "random"
-					table_id: -7762297480290204604L
+					table_id: 7527715343185117107L
 				}
 				{
-					id: "B83694210BC3421F"
+					id: "383694210BC3421F"
 					type: "item"
-					item: {id: "lightmanscurrency:coin_gold", Count: 1}
-					count: 11
+					item: {id: "minecraft:emerald", Count: 1}
+					count: 44
 				}
 			]
 		}
@@ -253,6 +262,7 @@
 			icon: "minecraft:clock"
 			x: 1.5d
 			y: -3.0d
+			subtitle: "Repeatable. Resets weekly."
 			description: ["The hags keep multiplying.", "Repeatable. Resets weekly."]
 			repeat_cooldown: 12096000
 			id: "552F16ADBF7D6105"
@@ -266,14 +276,14 @@
 			]
 			rewards: [
 				{
-					id: "E4428FD1F3D5FB79"
+					id: "64428FD1F3D5FB79"
 					type: "random"
-					table_id: 3665097527018081091L
+					table_id: 7527715343185117107L
 				}
 				{
 					id: "670A91E13D88DC97"
 					type: "item"
-					item: {id: "lightmanscurrency:coin_iron", Count: 1}
+					item: {id: "minecraft:emerald", Count: 1}
 					count: 6
 				}
 			]
@@ -283,12 +293,13 @@
 			icon: "minecraft:clock"
 			x: 1.5d
 			y: -1.5d
+			subtitle: "Repeatable. Resets weekly."
 			description: ["The salamanders get bolder.", "Repeatable. Resets weekly."]
 			repeat_cooldown: 12096000
-			id: "A1D8CA89659D273B"
+			id: "21D8CA89659D273B"
 			tasks: [
 				{
-					id: "362292C31F7A6B3D"
+					id: "61D0B0EE84FA966A"
 					type: "kill"
 					entity: "crownfall:ember_salamander"
 					value: 20L
@@ -296,14 +307,14 @@
 			]
 			rewards: [
 				{
-					id: "1FE2D3F9763AE506"
+					id: "118C4426A37E57C1"
 					type: "random"
-					table_id: 3229382233231291281L
+					table_id: 7527715343185117107L
 				}
 				{
-					id: "2C3015A475744422"
+					id: "3CF4959A23F82F88"
 					type: "item"
-					item: {id: "lightmanscurrency:coin_iron", Count: 1}
+					item: {id: "minecraft:emerald", Count: 1}
 					count: 7
 				}
 			]
@@ -313,12 +324,13 @@
 			icon: "minecraft:clock"
 			x: 1.5d
 			y: 0.0d
+			subtitle: "Repeatable. Resets weekly."
 			description: ["Clear the coral knights.", "Repeatable. Resets weekly."]
 			repeat_cooldown: 12096000
-			id: "B45C23D3253BFD94"
+			id: "345C23D3253BFD94"
 			tasks: [
 				{
-					id: "907E218F0F2D80E1"
+					id: "1981DA661343EDE2"
 					type: "kill"
 					entity: "crownfall:coral_knight"
 					value: 15L
@@ -326,15 +338,15 @@
 			]
 			rewards: [
 				{
-					id: "5A7F030748AA7C5B"
+					id: "3396E721BEBDCD54"
 					type: "random"
-					table_id: 8513281877547144792L
+					table_id: 7527715343185117107L
 				}
 				{
-					id: "8E9507C21D354568"
+					id: "1F46263143D1C212"
 					type: "item"
-					item: {id: "lightmanscurrency:coin_gold", Count: 1}
-					count: 8
+					item: {id: "minecraft:emerald", Count: 1}
+					count: 32
 				}
 			]
 		}
@@ -343,12 +355,13 @@
 			icon: "minecraft:clock"
 			x: 1.5d
 			y: 1.5d
+			subtitle: "Repeatable. Resets weekly."
 			description: ["Grave hounds gather.", "Repeatable. Resets weekly."]
 			repeat_cooldown: 12096000
 			id: "1869FA34D0CB2D47"
 			tasks: [
 				{
-					id: "CB9DC766EDDC5D33"
+					id: "4B9DC766EDDC5D33"
 					type: "kill"
 					entity: "crownfall:grave_hound"
 					value: 25L
@@ -358,13 +371,13 @@
 				{
 					id: "2050B787ED3CDC9E"
 					type: "random"
-					table_id: 1998301533090082370L
+					table_id: 7527715343185117107L
 				}
 				{
 					id: "4E0F1B30852CA400"
 					type: "item"
-					item: {id: "lightmanscurrency:coin_gold", Count: 1}
-					count: 9
+					item: {id: "minecraft:emerald", Count: 1}
+					count: 36
 				}
 			]
 		}
@@ -373,12 +386,13 @@
 			icon: "minecraft:clock"
 			x: 1.5d
 			y: 3.0d
+			subtitle: "Repeatable. Resets weekly."
 			description: ["He's back, and meaner.", "Repeatable. Resets weekly."]
 			repeat_cooldown: 12096000
-			id: "D6EFB8DF573ABD1A"
+			id: "56EFB8DF573ABD1A"
 			tasks: [
 				{
-					id: "E98E25492089E6DE"
+					id: "345C713159FC7B4B"
 					type: "kill"
 					entity: "crownfall:bandit_lord"
 					value: 1L
@@ -386,15 +400,15 @@
 			]
 			rewards: [
 				{
-					id: "19030787D41D2DF3"
+					id: "623EEDE1E106BE10"
 					type: "random"
-					table_id: -1695656693669658701L
+					table_id: 7527715343185117107L
 				}
 				{
-					id: "5A53061A8E0B7C88"
+					id: "1DA951BFF12BB2BB"
 					type: "item"
-					item: {id: "lightmanscurrency:coin_copper", Count: 1}
-					count: 4
+					item: {id: "minecraft:emerald", Count: 1}
+					count: 2
 				}
 			]
 		}
@@ -403,6 +417,7 @@
 			icon: "minecraft:clock"
 			x: 1.5d
 			y: 4.5d
+			subtitle: "Repeatable. Resets weekly."
 			description: ["The cathedral again.", "Repeatable. Resets weekly."]
 			repeat_cooldown: 12096000
 			id: "39154BCB04F7C25E"
@@ -418,12 +433,12 @@
 				{
 					id: "71FCD1042EBC2C5E"
 					type: "random"
-					table_id: -6736341646643989311L
+					table_id: 7527715343185117107L
 				}
 				{
-					id: "ABB1FDFB6DBDA274"
+					id: "1BB1FDFB6DBDA274"
 					type: "item"
-					item: {id: "lightmanscurrency:coin_iron", Count: 1}
+					item: {id: "minecraft:emerald", Count: 1}
 					count: 5
 				}
 			]
@@ -433,12 +448,13 @@
 			icon: "minecraft:clock"
 			x: 3.0d
 			y: -4.5d
+			subtitle: "Repeatable. Resets weekly."
 			description: ["The mire deepens.", "Repeatable. Resets weekly."]
 			repeat_cooldown: 12096000
 			id: "7860BE4272E05A24"
 			tasks: [
 				{
-					id: "DB751F927DF9AB82"
+					id: "5B751F927DF9AB82"
 					type: "kill"
 					entity: "crownfall:witch_queen"
 					value: 1L
@@ -446,14 +462,14 @@
 			]
 			rewards: [
 				{
-					id: "833BE08FDBA5B10E"
+					id: "133BE08FDBA5B10E"
 					type: "random"
-					table_id: 3665097527018081091L
+					table_id: 7527715343185117107L
 				}
 				{
-					id: "A26A8C40B8877DAE"
+					id: "226A8C40B8877DAE"
 					type: "item"
-					item: {id: "lightmanscurrency:coin_iron", Count: 1}
+					item: {id: "minecraft:emerald", Count: 1}
 					count: 6
 				}
 			]
@@ -463,12 +479,13 @@
 			icon: "minecraft:clock"
 			x: 3.0d
 			y: -3.0d
+			subtitle: "Repeatable. Resets weekly."
 			description: ["The forge relights.", "Repeatable. Resets weekly."]
 			repeat_cooldown: 12096000
-			id: "A707842E8BE02C0A"
+			id: "2707842E8BE02C0A"
 			tasks: [
 				{
-					id: "C9824318CD1AFE6C"
+					id: "4167F9FF92969A0B"
 					type: "kill"
 					entity: "crownfall:forgefather"
 					value: 1L
@@ -476,14 +493,14 @@
 			]
 			rewards: [
 				{
-					id: "C6695E9DB4EB3311"
+					id: "611F1F8659B23DFB"
 					type: "random"
-					table_id: 3229382233231291281L
+					table_id: 7527715343185117107L
 				}
 				{
-					id: "95E8EA3356D26CA5"
+					id: "6E826815185EEA7D"
 					type: "item"
-					item: {id: "lightmanscurrency:coin_iron", Count: 1}
+					item: {id: "minecraft:emerald", Count: 1}
 					count: 7
 				}
 			]
@@ -493,12 +510,13 @@
 			icon: "minecraft:clock"
 			x: 3.0d
 			y: -1.5d
+			subtitle: "Repeatable. Resets weekly."
 			description: ["It looks freshly polished.", "Repeatable. Resets weekly."]
 			repeat_cooldown: 12096000
-			id: "A21C6E0AAF163253"
+			id: "121C6E0AAF163253"
 			tasks: [
 				{
-					id: "C578DAC6041B6B7B"
+					id: "2DA5580604DB3B3F"
 					type: "kill"
 					entity: "crownfall:gilded_colossus"
 					value: 1L
@@ -506,15 +524,15 @@
 			]
 			rewards: [
 				{
-					id: "E94A2D9EB5696D25"
+					id: "241D6ECEB2DB1882"
 					type: "random"
-					table_id: 8513281877547144792L
+					table_id: 7527715343185117107L
 				}
 				{
-					id: "3178EB36391476B8"
+					id: "14A1D1B43EC1A5D8"
 					type: "item"
-					item: {id: "lightmanscurrency:coin_gold", Count: 1}
-					count: 8
+					item: {id: "minecraft:emerald", Count: 1}
+					count: 32
 				}
 			]
 		}
@@ -523,12 +541,13 @@
 			icon: "minecraft:clock"
 			x: 3.0d
 			y: 0.0d
+			subtitle: "Repeatable. Resets weekly."
 			description: ["He waits for Aldric.", "Repeatable. Resets weekly."]
 			repeat_cooldown: 12096000
 			id: "4A3DF831A3ADC1B5"
 			tasks: [
 				{
-					id: "86FB9C4CC84C89FE"
+					id: "16FB9C4CC84C89FE"
 					type: "kill"
 					entity: "crownfall:hollow_king"
 					value: 1L
@@ -538,13 +557,13 @@
 				{
 					id: "1F234E028FB1316C"
 					type: "random"
-					table_id: 1998301533090082370L
+					table_id: 7527715343185117107L
 				}
 				{
-					id: "AAA4BA81A4A05D2A"
+					id: "2AA4BA81A4A05D2A"
 					type: "item"
-					item: {id: "lightmanscurrency:coin_gold", Count: 1}
-					count: 9
+					item: {id: "minecraft:emerald", Count: 1}
+					count: 36
 				}
 			]
 		}
@@ -553,12 +572,13 @@
 			icon: "minecraft:clock"
 			x: 3.0d
 			y: 1.5d
+			subtitle: "Repeatable. Resets weekly."
 			description: ["The Siege Warlord marches on your walls.", "Repeatable. Resets weekly."]
 			repeat_cooldown: 12096000
-			id: "BA2CE73E71006C76"
+			id: "3A2CE73E71006C76"
 			tasks: [
 				{
-					id: "59978B569AD4C300"
+					id: "1E54DE1DB11709F5"
 					type: "kill"
 					entity: "crownfall:siege_warlord"
 					value: 1L
@@ -566,15 +586,15 @@
 			]
 			rewards: [
 				{
-					id: "E665D1C98BF87DF2"
+					id: "400F3FBF3054B7CB"
 					type: "random"
-					table_id: 8513281877547144792L
+					table_id: 7527715343185117107L
 				}
 				{
-					id: "4E0DF150109039F7"
+					id: "18C772F4BD0BAC33"
 					type: "item"
-					item: {id: "lightmanscurrency:coin_gold", Count: 1}
-					count: 8
+					item: {id: "minecraft:emerald", Count: 1}
+					count: 32
 				}
 			]
 		}
@@ -583,12 +603,13 @@
 			icon: "minecraft:clock"
 			x: 3.0d
 			y: 3.0d
+			subtitle: "Repeatable. Resets daily."
 			description: ["Trader on the road needs bread.", "Repeatable. Resets daily."]
 			repeat_cooldown: 1728000
-			id: "C4D39761A12492C0"
+			id: "44D39761A12492C0"
 			tasks: [
 				{
-					id: "53DC33E16593832F"
+					id: "4FA6CBFEC00D45B2"
 					type: "item"
 					item: {id: "minecraft:bread", Count: 1}
 					count: 16L
@@ -596,15 +617,15 @@
 			]
 			rewards: [
 				{
-					id: "F94918C3B2DFD9F5"
+					id: "114627EC0885BC31"
 					type: "random"
-					table_id: -3463233724072614984L
+					table_id: 5760138312782160824L
 				}
 				{
-					id: "66E4F5FDFCB5937F"
+					id: "68995351B5C74E4A"
 					type: "item"
-					item: {id: "lightmanscurrency:coin_copper", Count: 1}
-					count: 3
+					item: {id: "minecraft:emerald", Count: 1}
+					count: 2
 				}
 			]
 		}
@@ -613,12 +634,13 @@
 			icon: "minecraft:clock"
 			x: 3.0d
 			y: 4.5d
+			subtitle: "Repeatable. Resets daily."
 			description: ["The smith needs iron.", "Repeatable. Resets daily."]
 			repeat_cooldown: 1728000
-			id: "D1FE7BDC5DC77538"
+			id: "51FE7BDC5DC77538"
 			tasks: [
 				{
-					id: "F300DC15C9727DFB"
+					id: "253B6C0FC9F800B2"
 					type: "item"
 					item: {id: "minecraft:iron_ingot", Count: 1}
 					count: 16L
@@ -626,15 +648,15 @@
 			]
 			rewards: [
 				{
-					id: "DB76AD9B79C7588E"
+					id: "6EC1BFA8D602D621"
 					type: "random"
-					table_id: -1695656693669658701L
+					table_id: 7527715343185117107L
 				}
 				{
-					id: "BDA6EBFF8DD59D61"
+					id: "485212CD82833D69"
 					type: "item"
-					item: {id: "lightmanscurrency:coin_copper", Count: 1}
-					count: 4
+					item: {id: "minecraft:emerald", Count: 1}
+					count: 2
 				}
 			]
 		}

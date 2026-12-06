@@ -1,0 +1,25 @@
+{
+  "name": "Playing with friends",
+  "category": "crownfall:start",
+  "icon": "minecraft:player_head",
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "Crownfall uses $(bold)Essential$() for multiplayer. Open your world, then use Essential's invite button in the pause menu to invite friends to your single-player world. No server needed.",
+      "title": "Playing with friends"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "$(bold)Everyone must run the same Crownfall version.$() A friend on an older version will crash or see missing items.$(br2)The host's render distance sets how far the server simulates. If the host has low render distance, friends cannot see far."
+    },
+    {
+      "type": "patchouli:text",
+      "text": "$(bold)Bosses scale with players.$() Each extra player adds +35% boss health. Every player who fought gets the key item and loot.$(br2)$(bold)Teams.$() FTB Teams shares quest progress. Create a team from the quest book or the FTB menu so your party completes quests together."
+    },
+    {
+      "type": "patchouli:text",
+      "text": "$(bold)Chunks.$() FTB Chunks lets you claim land so strangers cannot break your build.$(br2)Death rules are per player: see $(l:crownfall:survival/death)Death and the vessel$(/l)."
+    }
+  ],
+  "sortnum": 4
+}

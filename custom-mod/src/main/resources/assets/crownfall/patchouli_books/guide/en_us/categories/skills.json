@@ -1,0 +1,6 @@
+{
+  "name": "Levels and Skills",
+  "description": "Your level, stat points, masteries, professions and the passive skill tree.",
+  "icon": "minecraft:experience_bottle",
+  "sortnum": 2
+}

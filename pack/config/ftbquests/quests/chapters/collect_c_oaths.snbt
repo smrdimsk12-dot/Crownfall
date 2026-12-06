@@ -1,34 +1,36 @@
 {
 	id: "10C2D3E6052D7532"
-	group: "83F21731E8370B9A"
-	order_index: 47
+	group: "13F21731E8370B9A"
+	order_index: 49
 	filename: "collect_c_oaths"
 	title: "Oath Trials"
 	icon: "minecraft:lectern"
 	default_quest_shape: ""
 	default_hide_dependency_lines: false
+	subtitle: ["Collect tomes, relics and curiosities."]
 	quests: [
 		{
 			title: "Shrines of the Realm"
 			icon: "minecraft:lectern"
 			x: 0.0d
 			y: 0.0d
+			subtitle: "Find any Oath shrine."
 			description: [
 				"Shrines stand along old roads. Each asks a question and answers with a perk and a drawback."
 				"Find any Oath shrine."
 			]
-			id: "CCE79C74A4A63657"
+			id: "4CE79C74A4A63657"
 			tasks: [
 				{
-					id: "E882111D6D508257"
+					id: "11A478225D9C04EE"
 					type: "checkmark"
 				}
 			]
 			rewards: [
 				{
-					id: "1C84F960380AA5C7"
+					id: "467B513A4DC02880"
 					type: "item"
-					item: {id: "lightmanscurrency:coin_iron", Count: 1}
+					item: {id: "minecraft:emerald", Count: 1}
 					count: 2
 				}
 			]
@@ -38,12 +40,13 @@
 			icon: "minecraft:sunflower"
 			x: 1.5d
 			y: -3.75d
+			subtitle: "Pass the shrine's trial, then swear."
 			description: ["Holy, healing, warm.", "Pass the shrine's trial, then swear."]
-			dependencies: ["CCE79C74A4A63657"]
-			id: "C53BCFB81ECEC3A0"
+			dependencies: ["4CE79C74A4A63657"]
+			id: "453BCFB81ECEC3A0"
 			tasks: [
 				{
-					id: "A52003826F64E2BB"
+					id: "2ECFAEEAE170F05B"
 					type: "kill"
 					entity: "minecraft:zombie"
 					value: 12L
@@ -51,12 +54,12 @@
 			]
 			rewards: [
 				{
-					id: "AA0B45AAC07FD21B"
+					id: "50E4E0639B6B0087"
 					type: "random"
-					table_id: 3665097527018081091L
+					table_id: 7527715343185117107L
 				}
 				{
-					id: "7A8079AAEB1D2B8B"
+					id: "5472F916B291962F"
 					type: "xp"
 					xp: 200
 				}
@@ -67,12 +70,13 @@
 			icon: "minecraft:prismarine_shard"
 			x: 1.5d
 			y: -2.25d
+			subtitle: "Pass the shrine's trial, then swear."
 			description: ["Water, mobility.", "Pass the shrine's trial, then swear."]
-			dependencies: ["CCE79C74A4A63657"]
-			id: "FB55256E7EC1F04B"
+			dependencies: ["4CE79C74A4A63657"]
+			id: "7B55256E7EC1F04B"
 			tasks: [
 				{
-					id: "BD6E83724CC89725"
+					id: "2A115FB98FEF6C32"
 					type: "kill"
 					entity: "minecraft:drowned"
 					value: 12L
@@ -80,12 +84,12 @@
 			]
 			rewards: [
 				{
-					id: "794D1BE3BC447123"
+					id: "2792B9FE1F56A615"
 					type: "random"
-					table_id: 3665097527018081091L
+					table_id: 7527715343185117107L
 				}
 				{
-					id: "36E9DDDE11E7A202"
+					id: "719698F61CA16F84"
 					type: "xp"
 					xp: 200
 				}
@@ -96,12 +100,13 @@
 			icon: "minecraft:iron_block"
 			x: 1.5d
 			y: -0.75d
+			subtitle: "Pass the shrine's trial, then swear."
 			description: ["Defence, discipline.", "Pass the shrine's trial, then swear."]
-			dependencies: ["CCE79C74A4A63657"]
-			id: "ED790CD152AB4179"
+			dependencies: ["4CE79C74A4A63657"]
+			id: "6D790CD152AB4179"
 			tasks: [
 				{
-					id: "EFE6F0F48AD38C4F"
+					id: "484086897D68404C"
 					type: "kill"
 					entity: "minecraft:iron_golem"
 					value: 12L
@@ -109,12 +114,12 @@
 			]
 			rewards: [
 				{
-					id: "BC74CD28E77827DA"
+					id: "16382AB6A0546D6C"
 					type: "random"
-					table_id: 3665097527018081091L
+					table_id: 7527715343185117107L
 				}
 				{
-					id: "F6EB23FEF35955AF"
+					id: "2ED83E5558552CCD"
 					type: "xp"
 					xp: 200
 				}
@@ -125,8 +130,9 @@
 			icon: "minecraft:oak_sapling"
 			x: 1.5d
 			y: 0.75d
+			subtitle: "Pass the shrine's trial, then swear."
 			description: ["Nature, regeneration.", "Pass the shrine's trial, then swear."]
-			dependencies: ["CCE79C74A4A63657"]
+			dependencies: ["4CE79C74A4A63657"]
 			id: "3EE51449EACAC7D5"
 			tasks: [
 				{
@@ -140,10 +146,10 @@
 				{
 					id: "6E0322A5F3FEF111"
 					type: "random"
-					table_id: 3665097527018081091L
+					table_id: 7527715343185117107L
 				}
 				{
-					id: "AE40CD7772F75F01"
+					id: "1E40CD7772F75F01"
 					type: "xp"
 					xp: 200
 				}
@@ -154,12 +160,13 @@
 			icon: "minecraft:blaze_powder"
 			x: 1.5d
 			y: 2.25d
+			subtitle: "Pass the shrine's trial, then swear."
 			description: ["Fire, damage.", "Pass the shrine's trial, then swear."]
-			dependencies: ["CCE79C74A4A63657"]
-			id: "E68E7000E0417626"
+			dependencies: ["4CE79C74A4A63657"]
+			id: "668E7000E0417626"
 			tasks: [
 				{
-					id: "4B61F9C43C5A834A"
+					id: "6158D201C68C2C5B"
 					type: "kill"
 					entity: "minecraft:blaze"
 					value: 12L
@@ -167,12 +174,12 @@
 			]
 			rewards: [
 				{
-					id: "CDFBDAE1AF58E6EC"
+					id: "1302732D0BEB98F7"
 					type: "random"
-					table_id: 3665097527018081091L
+					table_id: 7527715343185117107L
 				}
 				{
-					id: "135B6FC67A9FDDB9"
+					id: "6762C7CE507D5AB2"
 					type: "xp"
 					xp: 200
 				}
@@ -183,12 +190,13 @@
 			icon: "minecraft:bone"
 			x: 1.5d
 			y: 3.75d
+			subtitle: "Pass the shrine's trial, then swear."
 			description: ["Lifesteal, less healing.", "Pass the shrine's trial, then swear."]
-			dependencies: ["CCE79C74A4A63657"]
-			id: "EF31C9D028E7DF08"
+			dependencies: ["4CE79C74A4A63657"]
+			id: "6F31C9D028E7DF08"
 			tasks: [
 				{
-					id: "7C5443FD12BFE3A6"
+					id: "1C35B3AB0DBA77D0"
 					type: "kill"
 					entity: "crownfall:grave_hound"
 					value: 12L
@@ -196,12 +204,12 @@
 			]
 			rewards: [
 				{
-					id: "C13A7183A4BFCD8D"
+					id: "1AE1F7DFDE609E12"
 					type: "random"
-					table_id: 3665097527018081091L
+					table_id: 7527715343185117107L
 				}
 				{
-					id: "1E5FB852C4E95B3C"
+					id: "73F30CBB107F4EC2"
 					type: "xp"
 					xp: 200
 				}
@@ -212,21 +220,22 @@
 			icon: "minecraft:book"
 			x: 3.0d
 			y: 0.0d
+			subtitle: "Change your Oath once."
 			description: ["You may swear a new Oath, for a price.", "Change your Oath once."]
-			dependencies: ["C53BCFB81ECEC3A0", "FB55256E7EC1F04B"]
+			dependencies: ["453BCFB81ECEC3A0", "7B55256E7EC1F04B"]
 			optional: true
-			id: "B855D846AD11249C"
+			id: "3855D846AD11249C"
 			tasks: [
 				{
-					id: "81A63D86D65F3C91"
+					id: "306451E1AA73354B"
 					type: "checkmark"
 				}
 			]
 			rewards: [
 				{
-					id: "44B4CC486159936D"
+					id: "1A301413A9BADC5A"
 					type: "item"
-					item: {id: "lightmanscurrency:coin_iron", Count: 1}
+					item: {id: "minecraft:emerald", Count: 1}
 					count: 2
 				}
 			]

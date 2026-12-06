@@ -1,0 +1,33 @@
+{
+  "name": "Finding boss arenas",
+  "category": "crownfall:bosses",
+  "icon": "minecraft:filled_map",
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "Our structures are rare and spread out. To find them:",
+      "title": "Finding boss arenas"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "- $(bold)Quest rewards.$() Many quests give a map to the nearest structure of that kind.$(br)- $(bold)Explorer's Compass$() locates structures. Our structures are listed by default.$(br)- $(bold)Nature's Compass$() finds biomes.$(br2)- $(bold)Villagers and Ser Aldric$() hint at the next place."
+    },
+    {
+      "type": "patchouli:text",
+      "text": "- $(bold)Maps and waypoints.$() Xaero's minimap and world map mark where you have been. Add a waypoint at every structure you find."
+    },
+    {
+      "type": "patchouli:text",
+      "text": "$(bold)Structures by boss$()$(br)- Bandit Fort: Bandit Lord$(br)- Ruined Cathedral: Fallen Paladin$(br)- Heartwood Glade: Thornmother$(br)- Great Forge: Forgefather$(br)- Sunken flagship: Drowned King"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "- King's Crypt in the Necropolis: Hollow King$(br)- Storm Citadel: Storm Paladin$(br)- Herald's Landing (End): Void Sovereign$(br)- Eclipse Throne: Hollow Emperor$(br)- Bog Heart: Witch-Queen$(br)- Colossus Court: Gilded Colossus"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "Ops can use /locate structure crownfall:<name>."
+    }
+  ],
+  "sortnum": 1
+}

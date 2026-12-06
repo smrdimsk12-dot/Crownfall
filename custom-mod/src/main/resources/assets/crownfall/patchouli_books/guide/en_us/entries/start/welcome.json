@@ -1,0 +1,25 @@
+{
+  "name": "Welcome to Crownfall",
+  "category": "crownfall:start",
+  "icon": "minecraft:compass",
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "$(bold)Crownfall$() is a hard medieval fantasy RPG. You pick a race and a class, level up, raid dungeons across many dimensions, beat handmade bosses and win back a broken kingdom.",
+      "title": "Welcome to Crownfall"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "The realm of Aldermere fell when its king hollowed out his own heart for the Crown of Dawn. Five shards of that crown lie sealed in five realms, each held by a guardian who once loved the king.$(br2)$(bold)How this book is laid out$()"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "Every icon on the first page is a chapter. Click one, then click an entry.$(br2)- $(l:crownfall:start/first_hour)Your first hour$(/l): do this first$(br)- $(l:crownfall:start/controls)Controls$(/l): every key you need$(br)- $(l:crownfall:progression/ladder)The ladder$(/l): what to beat, in order$(br)- $(l:crownfall:bosses/overview)Bosses$(/l): where they are and how to win"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "Lost the book? Craft it again (see $(l:crownfall:admin/commands)Commands$(/l))."
+    }
+  ],
+  "sortnum": 0
+}

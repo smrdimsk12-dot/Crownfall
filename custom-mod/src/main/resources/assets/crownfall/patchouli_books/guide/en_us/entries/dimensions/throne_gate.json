@@ -1,0 +1,21 @@
+{
+  "name": "The Throne Gate",
+  "category": "crownfall:dimensions",
+  "icon": "minecraft:end_stone_bricks",
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "$(bold)Gate:$() 7 (Ender Dragon or Void Sovereign). $(bold)Key:$() Heart of the End.$(br2)$(bold)Also needed:$() you must carry $(bold)all five shards$() (Wood, Fire, Water, Stone, Sky) when you light it.",
+      "title": "The Throne Gate"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "$(bold)Frame recipe:$() 8 end stone bricks around 1 gold block.$(br2)It leads to the $(bold)Throne Realm$(), the Hollow Emperor's seat. Open the way with a full party and your best gear."
+    },
+    {
+      "type": "patchouli:text",
+      "text": "If you try with a shard missing: \"The gate stays dark. It wants the Heart of the End and all five Shards about you.\"$(br2)See $(l:crownfall:bosses/hollow_emperor)The Hollow Emperor$(/l)."
+    }
+  ],
+  "sortnum": 7
+}

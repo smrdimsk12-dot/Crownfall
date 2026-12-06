@@ -1,0 +1,17 @@
+{
+  "name": "Verdant Reach",
+  "category": "crownfall:dimensions",
+  "icon": "minecraft:moss_block",
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "$(bold)Gate:$() 2 (Fallen Paladin). $(bold)Key:$() Knight's Seal.$(br2)$(bold)Frame recipe:$() 8 mossy stone bricks around 1 moss block.",
+      "title": "Verdant Reach"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "An ancient elven forest kingdom of root-tunnels and canopy ruins. The Thornmother waits at its heart.$(br2)Tier: T3.$(br2)Return: step through the portal in the arrival hall."
+    }
+  ],
+  "sortnum": 2
+}

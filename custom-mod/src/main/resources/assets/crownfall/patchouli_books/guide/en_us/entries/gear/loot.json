@@ -1,0 +1,25 @@
+{
+  "name": "Loot and chests",
+  "category": "crownfall:gear",
+  "icon": "minecraft:chest",
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "Chests are filled per player (Lootr). Your loot is yours, and a friend can open the same chest for their own.",
+      "title": "Loot and chests"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "$(bold)Distance matters.$() The farther from spawn a chest or a mob is, the better its loot. Near spawn it is basic. Far away you find enchanted gear, gems and packs.$(br2)$(bold)Dungeons.$() Every dungeon has a tier. Higher tier dungeons have better chests. Look for $(bold)boss altars$() at their ends."
+    },
+    {
+      "type": "patchouli:text",
+      "text": "$(bold)Apotheosis$() adds affixes: random bonuses on gear. Look at tooltip colours: rarer gear has more affixes. Its table and gems reward exploring.$(br2)$(bold)Items from other mods$() are re-tiered. A powerful modded sword may be capped to fit its tier."
+    },
+    {
+      "type": "patchouli:text",
+      "text": "$(bold)Emeralds$() are the only money. You find them in chests, quests and kills."
+    }
+  ],
+  "sortnum": 4
+}

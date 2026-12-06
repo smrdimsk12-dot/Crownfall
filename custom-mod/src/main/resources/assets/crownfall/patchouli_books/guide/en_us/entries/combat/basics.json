@@ -1,0 +1,29 @@
+{
+  "name": "Combat basics",
+  "category": "crownfall:combat",
+  "icon": "minecraft:iron_sword",
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "Crownfall uses $(bold)Better Combat$(). Weapons swing in arcs and hit everything in the arc, so you can fight groups. Heavier weapons are slower but hit wider and harder. Keep clicking to chain a combo.",
+      "title": "Combat basics"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "$(bold)Combat Roll.$() Press $(k:keybinds.combatroll.roll) to roll in the direction you are moving. Rolling is the main way to avoid big hits. It has a short cooldown, so do not spam it.$(br2)$(bold)Shields.$() Blocking cuts most damage but some attacks break shields. Many mobs carry shields too: hit from the side, or use an axe."
+    },
+    {
+      "type": "patchouli:text",
+      "text": "$(bold)Ranged.$() Bows and crossbows reward Dexterity. Keep your distance and pick targets.$(br2)$(bold)Weapon families$() (you will see all of these):$(br)- Swords: balanced. Daggers: fast and light.$(br)- Maces and hammers: slow, heavy."
+    },
+    {
+      "type": "patchouli:text",
+      "text": "- Spears and glaives: reach.$(br)- Greatswords and greataxes: huge arcs, two hands.$(br)- Bows and crossbows: ranged.$(br2)Check a weapon's tooltip for its damage and speed. Gear is balanced by tier: $(l:crownfall:gear/tiers)Gear tiers$(/l)."
+    },
+    {
+      "type": "patchouli:text",
+      "text": "$(bold)Fighting groups.$() Fight in a doorway or a corridor. Never fight in the open against many."
+    }
+  ],
+  "sortnum": 0
+}

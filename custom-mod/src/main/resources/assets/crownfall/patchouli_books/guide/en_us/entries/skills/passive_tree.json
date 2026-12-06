@@ -1,0 +1,17 @@
+{
+  "name": "Passive Skill Tree",
+  "category": "crownfall:skills",
+  "icon": "minecraft:enchanted_golden_apple",
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "A second, separate tree: the $(bold)Passive Skill Tree$(). Press $(k:key.display_skill_tree) to open it.$(br2)You spend passive points on nodes that add stats and special effects. Choose a direction and follow it. Hover a node to see its effect before you click.",
+      "title": "Passive Skill Tree"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "If this key opens the Origins screen instead, two keys share a letter. Open Options > Controls and rebind one.$(br2)$(bold)Ascend vs the Passive Tree.$() Ascend is your level, attributes, masteries and professions. The Passive Tree is a separate web of bonuses."
+    }
+  ],
+  "sortnum": 5
+}

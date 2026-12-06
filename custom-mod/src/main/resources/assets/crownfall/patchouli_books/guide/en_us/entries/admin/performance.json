@@ -1,0 +1,29 @@
+{
+  "name": "Performance and settings",
+  "category": "crownfall:admin",
+  "icon": "minecraft:clock",
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "Crownfall is a big pack. These settings keep it smooth.",
+      "title": "Performance and settings"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "- $(bold)Memory: 8 GB$() (8192 MB) in the CurseForge app. More than 10 GB is worse, not better.$(br)- $(bold)Render distance 10 to 12$(), simulation distance 6. These are the defaults.$(br)- Lower particles or turn off shaders if you hit lag."
+    },
+    {
+      "type": "patchouli:text",
+      "text": "- $(bold)Java 17$() is required. Do not use a newer Java.$(br)- Do not run more than one world at a time. Close the first world fully before opening another, or Xaero's map crashes.$(br2)$(bold)Joining takes long?$() JEI builds its recipe list on first join: it can take a few minutes on a slow PC. This is normal."
+    },
+    {
+      "type": "patchouli:text",
+      "text": "$(bold)Lag spikes?$() Use /spark tps and /spark profiler to find the cause.$(br2)$(bold)Pregenerating.$() For a smoother world, run it once on purpose and leave the world idle: /chunky radius 1500 then /chunky start."
+    },
+    {
+      "type": "patchouli:text",
+      "text": "$(bold)Playing with friends:$() everybody uses the $(bold)same version$() of the pack, and the host picks a render distance that suits their PC."
+    }
+  ],
+  "sortnum": 1
+}

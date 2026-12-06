@@ -29,7 +29,7 @@ M = [
  ("spellblade", "Spellblade", ["The sword and the book agree.", "Defeat the Forgefather with a spell."], kill("crownfall:forgefather", 1), [crate("boss_t4")]),
  ("archmage", "Archmage", ["Magic made visible.", "Complete the Second Circle and defeat the Drowned King."], [gate(5), kill("crownfall:drowned_king", 1)], [crate("boss_t5")]),
  ("elemental", "Ars Elemental", ["The four elements, in one hand.", "Craft an elemental focus."], item("ars_elemental:fire_focus"), [coins("gold", 2)]),
- ("hexerei", "Hexerei", ["A broom, a book, a cauldron.", "Craft a hexerei broom."], item("hexerei:broom"), [coins("silver", 3)]),
+ ("hexerei", "Hexerei", ["A broom, a book, a cauldron.", "Craft a willow broom."], item("hexerei:willow_broom"), [coins("silver", 3)]),
  ("occult", "Occultism", ["The deep rites.", "Craft a ritual dowsing rod."], item("occultism:divination_rod"), [coins("silver", 3)]),
  ("forbidden", "Forbidden Arcanus", ["Knowledge has a price.", "Craft a hephaestus forge."], item("forbidden_arcanus:hephaestus_forge"), [coins("gold", 2)]),
  ("grandmage", "Grandmage", ["The archmage's last lesson.", "Defeat the Hollow King and the Storm Paladin."], [kill("crownfall:hollow_king", 1), kill("crownfall:storm_paladin", 1)], [crate("boss_t6"), coins("crown", 1)]),
@@ -39,7 +39,7 @@ mq = {q.key: q for q in magic["quests"]}
 for k, a in [("novice", ["first_spell"]), ("scroll", ["novice"]), ("ars_book", ["first_spell"]), ("source", ["ars_book"]), ("novice_c", ["source"]),
              ("evoker", ["novice"]), ("tier2", ["evoker", "novice_c"]), ("fire", ["tier2"]), ("ice", ["tier2"]), ("lightning", ["tier2"]), ("holy", ["tier2"]),
              ("blood", ["tier2"]), ("ender", ["tier2"]), ("nature", ["tier2"]), ("evocation", ["fire", "ice"]), ("familiar", ["novice_c"]), ("glyph", ["familiar"]),
-             ("spellblade", ["evocation"]), ("archmage", ["spellblade", "glyph"]), ("elemental", ["novice_c"]), ("hexerei", ["first_spell"]), ("occult", ["hexerei"]),
+             ("spellblade", ["evocation"]), ("archmage", ["spellblade", "glyph"]), ("elemental", ["novice_c"]), ("hexerei", ["first_spell"]), ("occult", ["first_spell"]),
              ("forbidden", ["occult"]), ("grandmage", ["archmage", "lightning", "holy"])]:
     mq[k].after = a
 CHAPTERS = [magic]

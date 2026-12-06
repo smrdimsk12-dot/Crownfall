@@ -1,0 +1,25 @@
+{
+  "name": "Travel and storage",
+  "category": "crownfall:survival",
+  "icon": "minecraft:lodestone",
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "$(bold)Waystones.$() Right-click a waystone to attune to it. Open any attuned waystone to teleport to another. You find them in villages and ruins, and can craft your own. Place one at home and one at every dungeon.",
+      "title": "Travel and storage"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "$(bold)Backpacks.$() Sophisticated Backpacks add wearable storage with upgrades. Craft a leather backpack, then add more slots and upgrades.$(br2)$(bold)Maps.$() Xaero's minimap shows the area around you. Open the world map to see where you have been. Set $(bold)waypoints$()."
+    },
+    {
+      "type": "patchouli:text",
+      "text": "$(bold)Atlas.$() The Dungeon Atlas (merchant) and Map Atlases help carry maps.$(br2)$(bold)Land claims.$() FTB Chunks lets you claim chunks so other players cannot grief you.$(br2)$(bold)Beds.$() Sleeping sets your spawn. Do it often."
+    },
+    {
+      "type": "patchouli:text",
+      "text": "$(bold)Ultimine.$() FTB Ultimine lets you mine whole veins at once.$(br2)$(bold)JEI.$() Hover any item and press R for how it is made, U for what it is used in."
+    }
+  ],
+  "sortnum": 2
+}

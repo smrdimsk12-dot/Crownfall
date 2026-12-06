@@ -386,6 +386,7 @@ public class StormPaladinEntity extends Monster implements GeoEntity {
         if (arena == null) scanArena();
         setPartySize(Math.max(1, playersInArena().size()));
         if (!introDone) {
+            com.crownfall.entity.common.BossHealth.freshStart(this);
             introDone = true;
             playSound(ModSounds.STORM_PALADIN_THUNDER.get(), 3.0f, 1.0f);
             showTitle();

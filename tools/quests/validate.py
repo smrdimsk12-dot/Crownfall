@@ -13,7 +13,7 @@ PENDING = ROOT / "tools/quests/pending_ids.txt"
 # namespace -> pw.toml slug(s) that provide it (None = built in)
 NS = {
  "minecraft": None, "forge": None, "crownfall": "crownfall",
- "lightmanscurrency": "lightmans-currency", "twilightforest": "the-twilight-forest", "aether": "aether",
+ "twilightforest": "the-twilight-forest", "aether": "aether",
  "deep_aether": "deep-aether", "blue_skies": "blue-skies", "deeperdarker": "deeperdarker", "undergarden": "the-undergarden",
  "cataclysm": "lendercataclysm", "mowziesmobs": "mowzies-mobs", "aquamirae": "aquamirae",
  "bosses_of_mass_destruction": "bosses-of-mass-destruction-forge", "the_bumblezone": "the-bumblezone-forge",
@@ -72,6 +72,12 @@ def parse(path):
     if p.i != len(p.t): raise ValueError("trailing data")
     return v
 
+
+def check_reward_tiers(errs):
+    sys.path.insert(0, str(ROOT / "tools/quests")); sys.path.insert(0, str(ROOT / "tools/quests/chapters"))
+    import build_quests as bq, tiers
+    errs += tiers.violations(bq.load_groups())
+
 def main():
     errs, warns = [], []
     ids = Counter(); where = {}
@@ -101,7 +107,7 @@ def main():
         for q in ch["quests"]:
             reg(q["id"], f.name); quest_ids.add(q["id"])
             if not q.get("description"): errs.append("%s:%s no flavour text" % (f.name, q["id"]))
-            if len(q.get("description", [])) > 3: errs.append("%s:%s >3 lines" % (f.name, q["id"]))
+            if len(q.get("description", [])) > 12: errs.append("%s:%s >12 lines" % (f.name, q["id"]))
             for d in q.get("dependencies", []): deps.append((f.name, q["id"], d))
             for t in q["tasks"]:
                 reg(t["id"], f.name)
@@ -131,6 +137,9 @@ def main():
     slugs = {p.name[:-8] for p in MODS.glob("*.pw.toml")} | {p.name.split("-0")[0] for p in MODS.glob("crownfall*")}
     for f, k, v in refs:
         if not v or ":" not in v: errs.append("%s: bad %s id %r" % (f, k, v)); continue
+        if v.startswith("#"):  # tag reference (e.g. #crownfall:any_village in kubejs/data); not a registry id
+            if not (ROOT / "pack/kubejs/data" / v[1:].split(":")[0]).exists() and not v.startswith("#minecraft:"): errs.append("%s: tag %s has no kubejs data" % (f, v))
+            continue
         ns = v.split(":")[0]
         if ns == "crownfall": crown.add(v); continue
         if ns not in NS: unknown_ns[ns].add(v)
@@ -156,6 +165,10 @@ def main():
     for c in unlisted: errs.append("crownfall id not in mod and not in pending_ids.txt: " + c)
     if unknown_ns:
         for ns, v in sorted(unknown_ns.items()): errs.append("unknown namespace %s: %s" % (ns, sorted(v)[:3]))
+    check_reward_tiers(errs)
+    # FTB Quests reads ids with Long.parseLong(hex, 16): an id starting 8-F fails and is re-rolled on every load.
+    bad = sorted(i for i in ids if isinstance(i, str) and len(i) == 16 and i[0] in "89ABCDEF")
+    if bad: errs.append("%d object ids start with 8-F (FTB Quests can't parse them), e.g. %s" % (len(bad), bad[:3]))
     total = sum(counts.values())
     print("quests per group:"); [print("  %-36s %d" % kv) for kv in counts.items()]
     print("total quests:", total, "| chapters:", len(per_chapter), "| unique ids:", len(ids), "| pending crownfall ids used:", len([c for c in crown if c in pend]))

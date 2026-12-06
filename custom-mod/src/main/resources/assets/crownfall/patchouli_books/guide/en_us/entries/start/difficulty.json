@@ -1,0 +1,25 @@
+{
+  "name": "How hard is it?",
+  "category": "crownfall:start",
+  "icon": "minecraft:iron_sword",
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "Very. The pack is balanced so that a player at one tier struggles badly against content two tiers above.",
+      "title": "How hard is it?"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "- Mobs carry gear, ride phantoms and block with shields.$(br)- Mob $(bold)levels$() rise with distance from spawn, time and kills: $(l:crownfall:combat/scaling)Mob scaling$(/l).$(br)- Bosses are real fights with phases, not damage sponges.$(br2)$(bold)Surviving the early game$()"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "- Do not run far from spawn in your first hours.$(br)- Roll ($(k:keybinds.combatroll.roll)) away from big hits. Do not stand and trade.$(br)- Eat. Keep a shield or bow ready.$(br)- Carry spare food and a bed: sleeping resets your spawn.$(br)- Open Adventurer's Packs when you are short of gear."
+    },
+    {
+      "type": "patchouli:text",
+      "text": "You level quickly early on. Something should level up every few minutes."
+    }
+  ],
+  "sortnum": 5
+}

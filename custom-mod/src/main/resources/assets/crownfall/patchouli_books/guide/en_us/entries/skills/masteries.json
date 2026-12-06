@@ -1,0 +1,29 @@
+{
+  "name": "Weapon masteries",
+  "category": "crownfall:skills",
+  "icon": "minecraft:diamond_sword",
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "Masteries level from what you do with a weapon:",
+      "title": "Weapon masteries"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "- $(bold)Melee$(): damage dealt with swords and axes.$(br)- $(bold)Ranged$(): damage dealt with bows, crossbows and tridents.$(br)- $(bold)Strength$(): damage dealt bare-handed or with anything that is not a weapon.$(br2)Open them from the tabs beside your inventory (or from the Ascend screen)."
+    },
+    {
+      "type": "patchouli:text",
+      "text": "Each mastery has two parts:$(br)- $(bold)A tree.$() Spend mastery points on nodes. $(bold)Double-click$() a node to take it. Drag to move, scroll to zoom. Some nodes shut off others: a warning tells you which."
+    },
+    {
+      "type": "patchouli:text",
+      "text": "- $(bold)Passives.$() Behaviours that unlock as the track levels. Click one for details, double-click to switch it. A passive only works while you hold the matching kind of weapon."
+    },
+    {
+      "type": "patchouli:text",
+      "text": "$(bold)Item leveling.$() Weapons and tools improve the more you use them. The tooltip shows \"Item Level 3 / 10\" and the progress. A fully trained item says so.$(br2)$(bold)Titles.$() Doing a lot of one thing earns titles such as Blademaster, Deadeye or Lumberjack."
+    }
+  ],
+  "sortnum": 2
+}

@@ -1,0 +1,17 @@
+{
+  "name": "Shattered Sky",
+  "category": "crownfall:dimensions",
+  "icon": "minecraft:quartz_bricks",
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "$(bold)Gate:$() 5 (Drowned King). $(bold)Key:$() Shard of Water.$(br2)$(bold)Frame recipe:$() 8 quartz bricks around 1 gold block.$(br2)Floating islands and the ruins of an old sky empire. Open air at high altitude: do not fall.",
+      "title": "Shattered Sky"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "Home to the Storm Paladin, the Gilded Colossus and harpies and storm elementals.$(br2)Tier: T5-T6. Bring slow falling and blocks to bridge."
+    }
+  ],
+  "sortnum": 6
+}

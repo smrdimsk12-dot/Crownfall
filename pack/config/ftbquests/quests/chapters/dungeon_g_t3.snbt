@@ -1,18 +1,20 @@
 {
-	id: "EB50D56CA114D6FB"
-	group: "DDE5DA8DB94DE964"
-	order_index: 31
+	id: "6B50D56CA114D6FB"
+	group: "5DE5DA8DB94DE964"
+	order_index: 33
 	filename: "dungeon_g_t3"
 	title: "Delving III: Mega-Dungeons"
 	icon: "minecraft:chiseled_stone_bricks"
 	default_quest_shape: ""
 	default_hide_dependency_lines: false
+	subtitle: ["Ruins, keeps and lairs worth the trip."]
 	quests: [
 		{
 			title: "Woodland Mansions"
 			icon: "minecraft:chiseled_stone_bricks"
 			x: 0.0d
 			y: 0.0d
+			subtitle: "Find it, clear it, loot it."
 			description: ["Illagers at tea.", "Find it, clear it, loot it."]
 			id: "59C4686735B7DED2"
 			tasks: [
@@ -35,7 +37,7 @@
 					table_id: 3665097527018081091L
 				}
 				{
-					id: "94E6C5EE87B9D9D8"
+					id: "14E6C5EE87B9D9D8"
 					type: "xp"
 					xp: 115
 				}
@@ -46,6 +48,7 @@
 			icon: "minecraft:chiseled_stone_bricks"
 			x: 1.5d
 			y: -3.0d
+			subtitle: "Find it, clear it, loot it."
 			description: ["Elders, sponges, and wet feet.", "Find it, clear it, loot it."]
 			dependencies: ["59C4686735B7DED2"]
 			id: "1C1880609BD59BFF"
@@ -64,7 +67,7 @@
 			]
 			rewards: [
 				{
-					id: "A4A1B1FE95218563"
+					id: "14A1B1FE95218563"
 					type: "random"
 					table_id: 3665097527018081091L
 				}
@@ -80,6 +83,7 @@
 			icon: "minecraft:chiseled_stone_bricks"
 			x: 1.5d
 			y: -1.5d
+			subtitle: "Find it, clear it, loot it."
 			description: ["Mounds in the Twilight.", "Find it, clear it, loot it."]
 			dependencies: ["59C4686735B7DED2"]
 			id: "21F244CD048E4704"
@@ -92,7 +96,7 @@
 			]
 			rewards: [
 				{
-					id: "81B205081EE827E8"
+					id: "11B205081EE827E8"
 					type: "random"
 					table_id: 3665097527018081091L
 				}
@@ -108,24 +112,25 @@
 			icon: "minecraft:chiseled_stone_bricks"
 			x: 1.5d
 			y: 0.0d
+			subtitle: "Find it, clear it, loot it."
 			description: ["A serpent's yard.", "Find it, clear it, loot it."]
 			dependencies: ["59C4686735B7DED2"]
-			id: "AC133BBFDCE30E11"
+			id: "1C133BBFDCE30E11"
 			tasks: [
 				{
-					id: "BF20E1CB03D233E2"
+					id: "2C364B383E411C24"
 					type: "structure"
 					structure: "twilightforest:naga_courtyard"
 				}
 			]
 			rewards: [
 				{
-					id: "27BF15A73C5FB22D"
+					id: "757BF7E730ED20C2"
 					type: "random"
 					table_id: 3665097527018081091L
 				}
 				{
-					id: "35DD668AFA818AE3"
+					id: "32922DDFD2C70699"
 					type: "xp"
 					xp: 115
 				}
@@ -136,19 +141,20 @@
 			icon: "minecraft:chiseled_stone_bricks"
 			x: 1.5d
 			y: 1.5d
+			subtitle: "Find it, clear it, loot it."
 			description: ["A tower of four crowns.", "Find it, clear it, loot it."]
 			dependencies: ["59C4686735B7DED2"]
 			id: "2C3EE5C9BA3428EA"
 			tasks: [
 				{
-					id: "AFF04AD21C65268D"
+					id: "2FF04AD21C65268D"
 					type: "structure"
 					structure: "twilightforest:lich_tower"
 				}
 			]
 			rewards: [
 				{
-					id: "8C19DB0735940535"
+					id: "1C19DB0735940535"
 					type: "random"
 					table_id: 3665097527018081091L
 				}
@@ -164,24 +170,25 @@
 			icon: "minecraft:chiseled_stone_bricks"
 			x: 1.5d
 			y: 3.0d
+			subtitle: "Find it, clear it, loot it."
 			description: ["Elven halls in the leaves.", "Find it, clear it, loot it."]
 			dependencies: ["59C4686735B7DED2"]
-			id: "FFDB195A9B02FF24"
+			id: "7FDB195A9B02FF24"
 			tasks: [
 				{
-					id: "6E8928075F6DDCC6"
+					id: "1CA96807235F23D9"
 					type: "structure"
 					structure: "crownfall:heartwood_glade"
 				}
 			]
 			rewards: [
 				{
-					id: "9D0A298917A37F82"
+					id: "751E92F0157DFE1B"
 					type: "random"
 					table_id: 3665097527018081091L
 				}
 				{
-					id: "242BA876E2C3D4A2"
+					id: "59BEF646AEB4DA4E"
 					type: "xp"
 					xp: 115
 				}
@@ -192,24 +199,25 @@
 			icon: "minecraft:chiseled_stone_bricks"
 			x: 3.0d
 			y: -2.25d
+			subtitle: "Find it, clear it, loot it."
 			description: ["Eaten by the forest.", "Find it, clear it, loot it."]
 			dependencies: ["59C4686735B7DED2"]
-			id: "A24CBF5237C53BDA"
+			id: "224CBF5237C53BDA"
 			tasks: [
 				{
-					id: "683BBBF966BB0005"
+					id: "141F76DD66673F04"
 					type: "structure"
 					structure: "crownfall:heartwood_glade"
 				}
 			]
 			rewards: [
 				{
-					id: "2CF9929A44C82339"
+					id: "1880E6406AC2A1C4"
 					type: "random"
 					table_id: 3665097527018081091L
 				}
 				{
-					id: "2691F8A625E2BF79"
+					id: "64424CC80C96B205"
 					type: "xp"
 					xp: 115
 				}
@@ -220,17 +228,18 @@
 			icon: "minecraft:chiseled_stone_bricks"
 			x: 3.0d
 			y: -0.75d
+			subtitle: "Find it, clear it, loot it."
 			description: ["A fort the size of a village.", "Find it, clear it, loot it."]
 			dependencies: ["59C4686735B7DED2"]
 			id: "74F99D44B2743CE8"
 			tasks: [
 				{
-					id: "CAD2D44D550D74C3"
+					id: "4AD2D44D550D74C3"
 					type: "structure"
 					structure: "dungeons_arise:illager_fort"
 				}
 				{
-					id: "B61DA8C99F8C080F"
+					id: "361DA8C99F8C080F"
 					type: "kill"
 					entity: "minecraft:vindicator"
 					value: 10L
@@ -243,7 +252,7 @@
 					table_id: 3665097527018081091L
 				}
 				{
-					id: "F352BC3B3360B150"
+					id: "7352BC3B3360B150"
 					type: "xp"
 					xp: 115
 				}
@@ -254,6 +263,7 @@
 			icon: "minecraft:chiseled_stone_bricks"
 			x: 3.0d
 			y: 0.75d
+			subtitle: "Find it, clear it, loot it."
 			description: ["Cold and old.", "Find it, clear it, loot it."]
 			dependencies: ["59C4686735B7DED2"]
 			id: "23B77DF9E58B9F42"
@@ -282,24 +292,25 @@
 			icon: "minecraft:chiseled_stone_bricks"
 			x: 3.0d
 			y: 2.25d
+			subtitle: "Find it, clear it, loot it."
 			description: ["A tower in the clouds.", "Find it, clear it, loot it."]
 			dependencies: ["59C4686735B7DED2"]
-			id: "82A5051F63AADDFF"
+			id: "12A5051F63AADDFF"
 			tasks: [
 				{
-					id: "2E82ACAFCC13EF0D"
+					id: "5F01EA614A65B088"
 					type: "structure"
 					structure: "dungeons_arise:heavenly_challenger"
 				}
 			]
 			rewards: [
 				{
-					id: "28732008B22B3D15"
+					id: "4376DE1740FE7299"
 					type: "random"
 					table_id: 3665097527018081091L
 				}
 				{
-					id: "110F6E831D9B5CA9"
+					id: "1FCCE5F8BC345942"
 					type: "xp"
 					xp: 115
 				}

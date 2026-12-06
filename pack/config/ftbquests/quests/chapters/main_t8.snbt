@@ -1,27 +1,31 @@
 {
 	id: "5B99C0A8E71BB266"
-	group: "E2258AA71B17E0A3"
-	order_index: 8
+	group: "62258AA71B17E0A3"
+	order_index: 10
 	filename: "main_t8"
 	title: "Chapter VIII: Legend"
 	icon: "crownfall:crown_of_dawn"
 	default_quest_shape: ""
 	default_hide_dependency_lines: false
+	subtitle: [
+		"Tier 8, Legend (level 90-100). Goal: end the Hollow Emperor, then climb the Ascension."
+	]
 	quests: [
 		{
 			title: "The Throne Gate"
 			icon: "crownfall:throne_gate_keystone"
 			x: 0.0d
 			y: 0.0d
+			subtitle: "Aldric stands with his back to the arch."
 			description: [
 				"Five shards, a heart, and a bad feeling. Assemble the Gate."
 				"Aldric stands with his back to the arch."
 			]
-			dependencies: ["8171C5F3A8D55AE0"]
-			id: "9DDC6CD531F3796C"
+			dependencies: ["1171C5F3A8D55AE0"]
+			id: "1DDC6CD531F3796C"
 			tasks: [
 				{
-					id: "4F6E755FBC9B8C3C"
+					id: "1586EBF26F4ADBA8"
 					type: "item"
 					item: {id: "crownfall:throne_gate_keystone", Count: 1}
 					count: 1L
@@ -29,7 +33,7 @@
 			]
 			rewards: [
 				{
-					id: "8EC82BFC9D04C3B5"
+					id: "3AC370630F8F687C"
 					type: "xp"
 					xp: 1000
 				}
@@ -40,23 +44,24 @@
 			icon: "minecraft:white_banner"
 			x: 1.5d
 			y: 0.0d
+			subtitle: "You do not look back. You do, a little."
 			description: [
 				"\"Go. I have held a door open before. This time I'll do it right.\""
 				"You do not look back. You do, a little."
 			]
-			dependencies: ["9DDC6CD531F3796C"]
-			id: "AF2C6103292D87F6"
+			dependencies: ["1DDC6CD531F3796C"]
+			id: "1F2C6103292D87F6"
 			tasks: [
 				{
-					id: "22E69ABF95A0D327"
+					id: "59B30834356D4254"
 					type: "checkmark"
 				}
 			]
 			rewards: [
 				{
-					id: "A77F65ECD24B34C5"
+					id: "75F5A3879536C626"
 					type: "item"
-					item: {id: "lightmanscurrency:coin_emerald", Count: 1}
+					item: {id: "minecraft:emerald_block", Count: 1}
 					count: 2
 				}
 			]
@@ -66,25 +71,29 @@
 			icon: "crownfall:hollow_cultist_spawn_egg"
 			x: 3.0d
 			y: 0.0d
-			description: ["A palace where the floors remember.", "Cross the gate."]
-			dependencies: ["AF2C6103292D87F6"]
-			id: "8987740FCC657D6A"
+			description: [
+				"A palace where the floors remember."
+				"Cross the gate."
+				"&eHow to get there:&f craft Throne Gate Portal Frames (8 End Stone Bricks around 1 Block of Gold makes 2). Place 10 of them around an empty space 2 wide and 3 tall (corners not needed), then right-click the frame with the Heart of the End while carrying all five Shards. The key is not used up."
+			]
+			dependencies: ["1F2C6103292D87F6"]
+			id: "1987740FCC657D6A"
 			tasks: [
 				{
-					id: "8181C1778EF3B251"
+					id: "2ED1914473C1C729"
 					type: "dimension"
 					dimension: "crownfall:throne_realm"
 				}
 			]
 			rewards: [
 				{
-					id: "972F2195718FBAE4"
+					id: "470804F7C883D620"
 					type: "item"
-					item: {id: "lightmanscurrency:coin_emerald", Count: 1}
+					item: {id: "minecraft:emerald_block", Count: 1}
 					count: 2
 				}
 				{
-					id: "35EAC3A08F1D3360"
+					id: "35A4E0D45B2FD270"
 					type: "xp"
 					xp: 1500
 				}
@@ -95,12 +104,13 @@
 			icon: "crownfall:hollow_soldier_spawn_egg"
 			x: 4.5d
 			y: 0.0d
+			subtitle: "Cut your way through the Host."
 			description: ["They kneel to a king who isn't there.", "Cut your way through the Host."]
-			dependencies: ["8987740FCC657D6A"]
+			dependencies: ["1987740FCC657D6A"]
 			id: "322E4BE11122EA68"
 			tasks: [
 				{
-					id: "DFAAF49E8F00EE80"
+					id: "5FAAF49E8F00EE80"
 					type: "kill"
 					entity: "crownfall:hollow_soldier"
 					value: 20L
@@ -110,11 +120,11 @@
 				{
 					id: "2DDCA960CC4A8024"
 					type: "item"
-					item: {id: "lightmanscurrency:coin_emerald", Count: 1}
+					item: {id: "minecraft:emerald_block", Count: 1}
 					count: 3
 				}
 				{
-					id: "9E4696838FD1E360"
+					id: "1E4696838FD1E360"
 					type: "xp"
 					xp: 1600
 				}
@@ -125,35 +135,77 @@
 			icon: "minecraft:gold_block"
 			x: 6.0d
 			y: 0.0d
+			subtitle: "Walk the Hall."
 			description: ["Every throne holds an empty suit of armor.", "Walk the Hall."]
 			dependencies: ["322E4BE11122EA68"]
-			id: "C318115C28532B21"
+			id: "4318115C28532B21"
 			tasks: [
 				{
-					id: "6A5E6DF7205BC55B"
+					id: "7CCAF824838364A9"
 					type: "structure"
 					structure: "crownfall:throne_realm"
 				}
 			]
 			rewards: [
 				{
-					id: "22E9096B3C2E880E"
+					id: "4F528E6E01D980F0"
 					type: "item"
-					item: {id: "lightmanscurrency:coin_emerald", Count: 1}
+					item: {id: "minecraft:emerald_block", Count: 1}
 					count: 3
+				}
+			]
+		}
+		{
+			title: "Prepare for the Hollow Emperor"
+			icon: "crownfall:eternium_chestplate"
+			x: 7.5d
+			y: 0.0d
+			subtitle: "Gear check before the Hollow Emperor"
+			description: [
+				"&6Recommended level: &f92-100"
+				"&6Armor: &fFull Eternium armor."
+				"&6Weapon: &fEternium greatsword, glaive or hammer, plus an Eternium shield."
+				"&6Bring: &fEnchanted golden apples, healing potions, ender pearls, food, a full stack of everything, and as many friends as you can bring."
+				"&6Trinkets: &fEternium Band, Eclipse Pendant, Elowen's Ribbon, Colossus Heartstone."
+				"&aTip: Phase 1: the Emperor and the Hollow Host. Clear the adds, then dodge his greatsword."
+				"&aTip: Phase 2: his armor comes apart and fights as floating pieces. Every lesson so far is in this phase."
+				"&aTip: Phase 3: Caedmon is inside the armor. It is the last fight of the story. Take your time."
+			]
+			dependencies: ["4318115C28532B21"]
+			id: "1824B38276876676"
+			tasks: [
+				{
+					id: "45BE76C9649D4835"
+					type: "item"
+					item: {id: "crownfall:eternium_chestplate", Count: 1}
+					count: 1L
+				}
+				{
+					id: "6C50F0EE4D6F7277"
+					type: "item"
+					item: {id: "crownfall:eternium_shield", Count: 1}
+					count: 1L
+				}
+			]
+			rewards: [
+				{
+					id: "7AC2B00730E8EE3C"
+					type: "random"
+					table_id: 1461074556564571204L
 				}
 			]
 		}
 		{
 			title: "The Hollow Emperor"
 			icon: "crownfall:hollow_emperor_spawn_egg"
-			x: 7.5d
+			x: 9.0d
 			y: 0.0d
+			subtitle: "To end it, you must release Elowen from the Crown."
 			description: [
 				"In his last phase you see Caedmon, just for a moment."
 				"To end it, you must release Elowen from the Crown."
 			]
-			dependencies: ["C318115C28532B21"]
+			dependencies: ["1824B38276876676"]
 			size: 1.5d
 			id: "22F37964DE352CD0"
 			tasks: [
@@ -168,7 +220,7 @@
 				{
 					id: "7DEAC8A34B99E6D6"
 					type: "random"
-					table_id: -6459635603432756656L
+					table_id: 1610814928815172176L
 				}
 				{
 					id: "67E038E0FC756EFC"
@@ -180,8 +232,9 @@
 		{
 			title: "Elowen"
 			icon: "minecraft:amethyst_shard"
-			x: 9.0d
+			x: 10.5d
 			y: 0.0d
+			subtitle: "The Crown is yours."
 			description: [
 				"She laughs once, like the shard did. Caedmon remembers his name, and holds her. Both are gone."
 				"The Crown is yours."
@@ -198,7 +251,7 @@
 				{
 					id: "118B11251D355214"
 					type: "item"
-					item: {id: "lightmanscurrency:coin_emerald", Count: 1}
+					item: {id: "minecraft:emerald_block", Count: 1}
 					count: 5
 				}
 				{
@@ -211,50 +264,52 @@
 		{
 			title: "Wear the Crown"
 			icon: "minecraft:golden_helmet"
-			x: 10.5d
+			x: 12.0d
 			y: 0.0d
+			subtitle: "Choose. Either is allowed."
 			description: [
 				"Or set it on the head of a kingdom that doesn't exist yet."
 				"Choose. Either is allowed."
 			]
 			dependencies: ["57965936A69531A1"]
-			id: "DE412CCFB753A3D9"
+			id: "5E412CCFB753A3D9"
 			tasks: [
 				{
-					id: "7D8D7EB0A6D3681B"
+					id: "5D3F9A9F0C597BCE"
 					type: "checkmark"
 				}
 			]
 			rewards: [
 				{
-					id: "F05B3D99893BCFAB"
+					id: "5DBFE812236F65AA"
 					type: "random"
-					table_id: -7762297480290204604L
+					table_id: 1461074556564571204L
 				}
 			]
 		}
 		{
 			title: "Rebuild"
 			icon: "minecraft:white_banner"
-			x: 12.0d
+			x: 13.5d
 			y: -0.75d
+			subtitle: "Found your own kingdom with the Banner of the Realm."
 			description: [
 				"The realm is quiet. There is a lot of mending to do."
 				"Found your own kingdom with the Banner of the Realm."
 			]
-			dependencies: ["DE412CCFB753A3D9"]
-			id: "916B6A43AC490AA5"
+			dependencies: ["5E412CCFB753A3D9"]
+			id: "116B6A43AC490AA5"
 			tasks: [
 				{
-					id: "A0DF859EB67E8F27"
+					id: "4164817A0D75732E"
 					type: "checkmark"
 				}
 			]
 			rewards: [
 				{
-					id: "8B2B4235C7F32C24"
+					id: "68EDD9A8D7943C2D"
 					type: "item"
-					item: {id: "lightmanscurrency:coin_emerald", Count: 1}
+					item: {id: "minecraft:emerald_block", Count: 1}
 					count: 3
 				}
 			]
@@ -262,17 +317,18 @@
 		{
 			title: "Ascension"
 			icon: "minecraft:nether_star"
-			x: 12.0d
+			x: 13.5d
 			y: 0.75d
+			subtitle: "Begin the climb. There is no top."
 			description: [
 				"The Throne Realm is still there, and now it's taller."
 				"Begin the climb. There is no top."
 			]
-			dependencies: ["DE412CCFB753A3D9"]
+			dependencies: ["5E412CCFB753A3D9"]
 			id: "3F9093C9C197052F"
 			tasks: [
 				{
-					id: "D4646953A24C27A5"
+					id: "54646953A24C27A5"
 					type: "checkmark"
 				}
 			]
@@ -280,7 +336,7 @@
 				{
 					id: "539D3D9975BC72CD"
 					type: "random"
-					table_id: -7762297480290204604L
+					table_id: 1461074556564571204L
 				}
 				{
 					id: "3C6B029890F1C7FA"

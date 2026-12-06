@@ -1,15 +1,15 @@
 {
-	id: "E877D13898CE7FB3"
+	id: "6877D13898CE7FB3"
 	order_index: 1
 	title: "Bounty Crate: Squire"
 	loot_size: 1
 	rewards: [
 		{
-			item: {id: "lightmanscurrency:coin_copper", Count: 12}
+			item: {id: "minecraft:emerald", Count: 6}
 			weight: 2.0f
 		}
 		{
-			item: {id: "lightmanscurrency:coin_iron", Count: 1}
+			item: {id: "minecraft:emerald", Count: 1}
 			weight: 2.0f
 		}
 		{

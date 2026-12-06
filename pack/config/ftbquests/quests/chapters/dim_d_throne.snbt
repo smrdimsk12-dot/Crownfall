@@ -1,19 +1,26 @@
 {
 	id: "5E30D9F48E4DD9D6"
 	group: "420247115BC5180C"
-	order_index: 22
+	order_index: 24
 	filename: "dim_d_throne"
 	title: "The Throne Realm"
 	icon: "crownfall:crown_of_dawn"
 	default_quest_shape: ""
 	default_hide_dependency_lines: false
+	subtitle: [
+		"Realms beyond the overworld. Each opens when you beat the previous tier's boss."
+	]
 	quests: [
 		{
 			title: "The Final Door"
 			icon: "crownfall:throne_gate_keystone"
 			x: 0.0d
 			y: 0.0d
-			description: ["The Throne Gate, open at last.", "Enter the Throne Realm."]
+			description: [
+				"The Throne Gate, open at last."
+				"Enter the Throne Realm."
+				"&eHow to get there:&f craft Throne Gate Portal Frames (8 End Stone Bricks around 1 Block of Gold makes 2). Place 10 of them around an empty space 2 wide and 3 tall (corners not needed), then right-click the frame with the Heart of the End while carrying all five Shards. The key is not used up."
+			]
 			id: "720613BAA27976D2"
 			tasks: [
 				{
@@ -31,7 +38,7 @@
 				{
 					id: "410D7123D2796302"
 					type: "item"
-					item: {id: "lightmanscurrency:coin_emerald", Count: 1}
+					item: {id: "minecraft:emerald_block", Count: 1}
 					count: 2
 				}
 			]
@@ -41,12 +48,13 @@
 			icon: "crownfall:hollow_soldier_spawn_egg"
 			x: 1.5d
 			y: 0.0d
+			subtitle: "Slay hollow knights."
 			description: ["A legion that doesn't know it's dead.", "Slay hollow knights."]
 			dependencies: ["720613BAA27976D2"]
-			id: "EDB509B0687273E0"
+			id: "6DB509B0687273E0"
 			tasks: [
 				{
-					id: "4D5E20F3898C42B0"
+					id: "1BE2B9F3572B66A3"
 					type: "kill"
 					entity: "crownfall:hollow_soldier"
 					value: 30L
@@ -54,13 +62,13 @@
 			]
 			rewards: [
 				{
-					id: "9946AF0AEB79B782"
+					id: "4C954E43649198CE"
 					type: "item"
-					item: {id: "lightmanscurrency:coin_emerald", Count: 1}
+					item: {id: "minecraft:emerald_block", Count: 1}
 					count: 2
 				}
 				{
-					id: "245490613DADFB88"
+					id: "14EF7105D5E166E6"
 					type: "xp"
 					xp: 500
 				}
@@ -71,15 +79,16 @@
 			icon: "crownfall:hollow_soldier_spawn_egg"
 			x: 3.0d
 			y: -0.75d
+			subtitle: "Slay hollow squires."
 			description: [
 				"They carried a king's shield and never put it down."
 				"Slay hollow squires."
 			]
-			dependencies: ["EDB509B0687273E0"]
+			dependencies: ["6DB509B0687273E0"]
 			id: "44192AFDB0B202F7"
 			tasks: [
 				{
-					id: "D2717A538B4F80E9"
+					id: "52717A538B4F80E9"
 					type: "kill"
 					entity: "crownfall:hollow_soldier"
 					value: 20L
@@ -89,7 +98,7 @@
 				{
 					id: "6E18BE49B726217F"
 					type: "item"
-					item: {id: "lightmanscurrency:coin_emerald", Count: 1}
+					item: {id: "minecraft:emerald_block", Count: 1}
 					count: 2
 				}
 			]
@@ -99,8 +108,9 @@
 			icon: "minecraft:gold_block"
 			x: 3.0d
 			y: 0.75d
+			subtitle: "Find the hall."
 			description: ["Empty thrones in a row.", "Find the hall."]
-			dependencies: ["EDB509B0687273E0"]
+			dependencies: ["6DB509B0687273E0"]
 			id: "1934F1F55D7003C8"
 			tasks: [
 				{
@@ -113,7 +123,7 @@
 				{
 					id: "6D301D834A63F6B4"
 					type: "random"
-					table_id: -7762297480290204604L
+					table_id: 1461074556564571204L
 				}
 			]
 		}
@@ -122,12 +132,13 @@
 			icon: "crownfall:hollow_emperor_spawn_egg"
 			x: 4.5d
 			y: 0.0d
+			subtitle: "Defeat the Hollow Emperor."
 			description: ["He was a father first.", "Defeat the Hollow Emperor."]
 			dependencies: ["1934F1F55D7003C8", "44192AFDB0B202F7"]
-			id: "9C6C0169D6F5C8FC"
+			id: "1C6C0169D6F5C8FC"
 			tasks: [
 				{
-					id: "D36EC6E01550702E"
+					id: "15EF6FEBFE035E7E"
 					type: "kill"
 					entity: "crownfall:hollow_emperor"
 					value: 1L
@@ -135,12 +146,12 @@
 			]
 			rewards: [
 				{
-					id: "B6B7B460CAA07772"
+					id: "1A773E4C1CE26CC1"
 					type: "random"
-					table_id: -6459635603432756656L
+					table_id: 1610814928815172176L
 				}
 				{
-					id: "191A5C4A3826C925"
+					id: "541ADDEB889D4772"
 					type: "xp"
 					xp: 2500
 				}
@@ -151,12 +162,13 @@
 			icon: "minecraft:nether_star"
 			x: 6.0d
 			y: 0.0d
+			subtitle: "Begin the Ascension."
 			description: ["The Throne Realm rises again. Climb.", "Begin the Ascension."]
-			dependencies: ["9C6C0169D6F5C8FC"]
+			dependencies: ["1C6C0169D6F5C8FC"]
 			id: "2F9E9515D42E10ED"
 			tasks: [
 				{
-					id: "BFD6B0394867A765"
+					id: "3FD6B0394867A765"
 					type: "checkmark"
 				}
 			]
@@ -164,7 +176,7 @@
 				{
 					id: "6E46D3C3A9DA8489"
 					type: "random"
-					table_id: -7762297480290204604L
+					table_id: 1461074556564571204L
 				}
 			]
 		}

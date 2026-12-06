@@ -1,0 +1,25 @@
+{
+  "name": "Trinkets and Curios",
+  "category": "crownfall:gear",
+  "icon": "crownfall:bandit_signet",
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "Trinkets are worn in $(bold)Curios$() slots, shown on the left of your inventory screen. They give small bonuses: damage, speed, luck, resistance, health.",
+      "title": "Trinkets and Curios"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "- Rings, belts, charms, signets, necklaces and a body slot for $(bold)tabards$().$(br)- Every tier has its own trinkets. Higher tier means stronger.$(br)- Sources: boss drops, dungeon chests, the Pilgrim Merchant and quests."
+    },
+    {
+      "type": "patchouli:text",
+      "text": "Examples: Copper Band, Lucky Horseshoe, Pilgrim's Pendant, Waywatcher Lantern (from the merchant), the Bandit Signet, the Knight's Signet and the Forgeheart Signet.$(br2)$(bold)Keepsakes.$() Bosses drop a keepsake with a memory behind it. They are story items you keep."
+    },
+    {
+      "type": "patchouli:text",
+      "text": "$(bold)Enigmatic Legacy$() adds relics and amulets, among them the vessel that keeps your items safe on death: $(l:crownfall:survival/death)Death and the vessel$(/l)."
+    }
+  ],
+  "sortnum": 2
+}

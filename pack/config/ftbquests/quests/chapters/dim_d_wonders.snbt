@@ -1,33 +1,36 @@
 {
 	id: "3E8C69D29DB23874"
 	group: "420247115BC5180C"
-	order_index: 25
+	order_index: 27
 	filename: "dim_d_wonders"
 	title: "Wonders of the Realm"
 	icon: "minecraft:spyglass"
 	default_quest_shape: ""
 	default_hide_dependency_lines: false
+	subtitle: [
+		"Realms beyond the overworld. Each opens when you beat the previous tier's boss."
+	]
 	quests: [
 		{
 			title: "A Traveler's Eye"
 			icon: "minecraft:compass"
 			x: 0.0d
 			y: -3.75d
-			description: ["The world has a name for every corner.", "Travel across a new biome."]
-			id: "BE9930028D9E8B9B"
+			subtitle: "Cross a desert."
+			description: ["The world has a name for every corner.", "Cross a desert."]
+			id: "3E9930028D9E8B9B"
 			tasks: [
 				{
-					id: "1E4F220CFCF33078"
-					type: "advancement"
-					advancement: "minecraft:adventure/adventuring_time"
-					criterion: ""
+					id: "736C172E682ADA91"
+					type: "biome"
+					biome: "minecraft:desert"
 				}
 			]
 			rewards: [
 				{
-					id: "5D69E6CA26D43292"
+					id: "5581E360851742E4"
 					type: "random"
-					table_id: -6736341646643989311L
+					table_id: 7527715343185117107L
 				}
 			]
 		}
@@ -36,23 +39,24 @@
 			icon: "minecraft:red_mushroom_block"
 			x: 0.0d
 			y: -2.25d
+			subtitle: "Find mushroom fields."
 			description: [
 				"The weirdest place on the map is also the safest."
 				"Find mushroom fields."
 			]
-			id: "F64BDEED69B957A7"
+			id: "764BDEED69B957A7"
 			tasks: [
 				{
-					id: "33876D764E4745C6"
+					id: "4A6E2939AEF7A88C"
 					type: "biome"
 					biome: "minecraft:mushroom_fields"
 				}
 			]
 			rewards: [
 				{
-					id: "F274598900922BBC"
+					id: "496066A37407B369"
 					type: "item"
-					item: {id: "lightmanscurrency:coin_iron", Count: 1}
+					item: {id: "minecraft:emerald", Count: 1}
 					count: 2
 				}
 			]
@@ -62,20 +66,21 @@
 			icon: "minecraft:cherry_log"
 			x: 0.0d
 			y: -0.75d
+			subtitle: "Find a cherry grove."
 			description: ["Petals, nothing but petals.", "Find a cherry grove."]
 			id: "28C12DE45908DED5"
 			tasks: [
 				{
-					id: "A2D029BA34F84ED5"
+					id: "12D029BA34F84ED5"
 					type: "biome"
 					biome: "minecraft:cherry_grove"
 				}
 			]
 			rewards: [
 				{
-					id: "E2C6D1075AE78603"
+					id: "62C6D1075AE78603"
 					type: "item"
-					item: {id: "lightmanscurrency:coin_iron", Count: 1}
+					item: {id: "minecraft:emerald", Count: 1}
 				}
 			]
 		}
@@ -84,20 +89,21 @@
 			icon: "minecraft:sculk"
 			x: 0.0d
 			y: 0.75d
+			subtitle: "Visit the deep dark."
 			description: ["Don't make a sound.", "Visit the deep dark."]
-			id: "AE8B7D4AFD5A150E"
+			id: "2E8B7D4AFD5A150E"
 			tasks: [
 				{
-					id: "83B2BBB31140DF66"
+					id: "785D12036E06B999"
 					type: "biome"
 					biome: "minecraft:deep_dark"
 				}
 			]
 			rewards: [
 				{
-					id: "D1C3B6F26A1BAFD4"
+					id: "13B6D4641D679E16"
 					type: "item"
-					item: {id: "lightmanscurrency:coin_iron", Count: 1}
+					item: {id: "minecraft:emerald", Count: 1}
 					count: 3
 				}
 			]
@@ -107,11 +113,12 @@
 			icon: "minecraft:glow_berries"
 			x: 0.0d
 			y: 2.25d
+			subtitle: "Visit lush caves."
 			description: ["Glow berries and soft moss.", "Visit lush caves."]
 			id: "504B8A62FD38CB41"
 			tasks: [
 				{
-					id: "92F85AE1B4E0C90D"
+					id: "12F85AE1B4E0C90D"
 					type: "biome"
 					biome: "minecraft:lush_caves"
 				}
@@ -120,7 +127,7 @@
 				{
 					id: "132BA7D23C94C457"
 					type: "item"
-					item: {id: "lightmanscurrency:coin_iron", Count: 1}
+					item: {id: "minecraft:emerald", Count: 1}
 				}
 			]
 		}
@@ -129,11 +136,12 @@
 			icon: "minecraft:packed_ice"
 			x: 0.0d
 			y: 3.75d
+			subtitle: "Visit frozen peaks."
 			description: ["Cold enough to hurt.", "Visit frozen peaks."]
 			id: "1F342057BD9583E1"
 			tasks: [
 				{
-					id: "FB6B028330E551A1"
+					id: "7B6B028330E551A1"
 					type: "biome"
 					biome: "minecraft:frozen_peaks"
 				}
@@ -142,7 +150,7 @@
 				{
 					id: "3251BBE91ACDE9BE"
 					type: "item"
-					item: {id: "lightmanscurrency:coin_iron", Count: 1}
+					item: {id: "minecraft:emerald", Count: 1}
 					count: 2
 				}
 			]

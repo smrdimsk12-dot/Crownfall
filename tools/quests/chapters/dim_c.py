@@ -12,7 +12,7 @@ caves = D("alexcaves", "Alex's Caves", "minecraft:glow_berries", 4, [
 ])
 
 wonders = D("wonders", "Wonders of the Realm", "minecraft:spyglass", 2, [
- Q("travelers", "A Traveler's Eye", ["The world has a name for every corner.", "Travel across a new biome."], adv("minecraft:adventure/adventuring_time"), [crate("crate_t2")], after=[], icon="minecraft:compass"),
+ Q("travelers", "A Traveler's Eye", ["The world has a name for every corner.", "Cross a desert."], biome("minecraft:desert"), [crate("crate_t2")], after=[], icon="minecraft:compass"),
  Q("mushroom", "Mushroom Fields", ["The weirdest place on the map is also the safest.", "Find mushroom fields."], biome("minecraft:mushroom_fields"), [coins("silver", 2)], after=[], icon="minecraft:red_mushroom_block"),
  Q("cherry", "Cherry Grove", ["Petals, nothing but petals.", "Find a cherry grove."], biome("minecraft:cherry_grove"), [coins("silver", 1)], after=[], icon="minecraft:cherry_log"),
  Q("deep_dark", "The Deep Dark", ["Don't make a sound.", "Visit the deep dark."], biome("minecraft:deep_dark"), [coins("silver", 3)], after=[], icon="minecraft:sculk"),

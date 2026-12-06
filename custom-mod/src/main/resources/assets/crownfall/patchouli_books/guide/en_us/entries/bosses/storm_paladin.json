@@ -1,0 +1,21 @@
+{
+  "name": "T6: The Storm Paladin",
+  "category": "crownfall:bosses",
+  "icon": "crownfall:shard_of_sky",
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "$(bold)Where:$() the Storm Citadel in the Shattered Sky. $(bold)Phases:$() 2.$(br2)Dame Seraphine, a squire who became the storm to prove her worth. She is smaller and faster than other guardians. The fight teaches $(bold)moving under pressure$().",
+      "title": "T6: The Storm Paladin"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "$(bold)Fight$()$(br)- Phase 1 is a fast duel on the citadel's top.$(br)- Phase 2: she breaks the floor into floating platforms, dashes between them as a bolt and calls lightning down on your platform. Keep moving, and do not fall."
+    },
+    {
+      "type": "patchouli:text",
+      "text": "$(bold)Drops:$() the $(bold)Shard of Sky$() (a second gate 6 key), a keepsake (a squire's ribbon), skyglass and gear.$(br2)The Hollow King and the Storm Paladin each give gate 6: either one lets you into the End."
+    }
+  ],
+  "sortnum": 8
+}

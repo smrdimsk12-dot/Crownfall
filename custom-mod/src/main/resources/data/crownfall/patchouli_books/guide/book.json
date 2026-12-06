@@ -1,0 +1,14 @@
+{
+  "name": "The Chronicle of the Realm",
+  "landing_text": "Everything you need to survive, grow and win in Crownfall.$(br2)Pick an icon to begin. Click any $(l:crownfall:start/welcome)blue link$(/l) to jump to it.$(br2)$(italic)Tip: the search bar finds any word.$()",
+  "subtitle": "Field guide for adventurers",
+  "version": 1,
+  "model": "patchouli:book_brown",
+  "show_progress": false,
+  "show_toasts": false,
+  "use_resource_pack": true,
+  "pause_game": false,
+  "i18n": false,
+  "text_overflow_mode": "resize",
+  "creative_tab": "minecraft:tools_and_utilities"
+}

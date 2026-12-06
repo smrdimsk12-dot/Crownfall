@@ -1,0 +1,295 @@
+{
+	id: "7B6EBBB4CE71BE23"
+	group: "41F6301AE58978D6"
+	order_index: 1
+	filename: "start_path"
+	title: "Your Path"
+	icon: "minecraft:compass"
+	default_quest_shape: ""
+	default_hide_dependency_lines: false
+	subtitle: ["One quest per tier: where you are, where to go, what to do."]
+	quests: [
+		{
+			title: "You Are Here: Peasant"
+			icon: "minecraft:campfire"
+			x: 0.0d
+			y: 0.0d
+			subtitle: "Next: defeat the Bandit Lord"
+			description: [
+				"&6You are here: &fPeasant (Tier 0)"
+				"&6Next: &fdefeat the Bandit Lord at &ethe Bandit Fort&f."
+				"&6How to find it: &fFinish the 'Ser Aldric' quest: its reward is a map to the nearest Bandit Fort (a wooden palisade in plains and forests, usually a few hundred blocks out)."
+				"&aRecommended: level 8-12, full iron, shield, food. See 'Prepare for the Bandit Lord'."
+				"&7Unsure? Right-click Ser Aldric: he prints the next step. Done when the gate opens."
+			]
+			id: "7250A209D165B6C6"
+			tasks: [
+				{
+					id: "2FDAA813510D87B0"
+					type: "gamestage"
+					stage: "crownfall:gate_1"
+				}
+			]
+			rewards: [
+				{
+					id: "707F4889BAA469B5"
+					type: "item"
+					item: {id: "minecraft:emerald", Count: 1}
+					count: 4
+				}
+			]
+		}
+		{
+			title: "You Are Here: Squire"
+			icon: "crownfall:squires_spurs"
+			x: 1.5d
+			y: 0.0d
+			subtitle: "Next: defeat the Fallen Paladin"
+			description: [
+				"&6You are here: &fSquire (Tier 1)"
+				"&6Next: &fdefeat the Fallen Paladin at &ethe Ruined Cathedral&f."
+				"&6How to find it: &fThe Bandit Lord quest gives you a map to the cathedral. Cursed templars and a Knight Order Keep stand near it."
+				"&aRecommended: level 15-20, full Squire's Steel, longsword or mace and shield."
+				"&7Unsure? Right-click Ser Aldric: he prints the next step. Done when the gate opens."
+			]
+			dependencies: ["7250A209D165B6C6"]
+			id: "64EF41F36CF4B30B"
+			tasks: [
+				{
+					id: "5AF3967C92A9A52C"
+					type: "gamestage"
+					stage: "crownfall:gate_2"
+				}
+			]
+			rewards: [
+				{
+					id: "11CF57CA96329572"
+					type: "item"
+					item: {id: "minecraft:emerald", Count: 1}
+					count: 2
+				}
+			]
+		}
+		{
+			title: "You Are Here: Knight"
+			icon: "crownfall:knights_seal"
+			x: 3.0d
+			y: 0.0d
+			subtitle: "Next: defeat the Thornmother"
+			description: [
+				"&6You are here: &fKnight (Tier 2)"
+				"&6Next: &fdefeat the Thornmother at &ethe Verdant Reach (Heartwood Glade)&f."
+				"&6How to find it: &fUse the Knight's Seal to open the Verdant Reach (see 'Doors to Elsewhere'). Follow thornlings and treants to the largest tree. The Twilight Forest next door has optional bosses."
+				"&aRecommended: level 25-30, full Knightsteel or Twilight gear."
+				"&7Unsure? Right-click Ser Aldric: he prints the next step. Done when the gate opens."
+			]
+			dependencies: ["64EF41F36CF4B30B"]
+			id: "288708FFBB682E51"
+			tasks: [
+				{
+					id: "1F20E6268C4683F7"
+					type: "gamestage"
+					stage: "crownfall:gate_3"
+				}
+			]
+			rewards: [
+				{
+					id: "77CAA17689BB15BF"
+					type: "item"
+					item: {id: "minecraft:emerald", Count: 1}
+					count: 3
+				}
+			]
+		}
+		{
+			title: "You Are Here: Templar"
+			icon: "crownfall:shard_of_wood"
+			x: 4.5d
+			y: 0.0d
+			subtitle: "Next: defeat the Forgefather"
+			description: [
+				"&6You are here: &fTemplar (Tier 3)"
+				"&6Next: &fdefeat the Forgefather at &ethe Emberforge Highlands (the Great Forge)&f."
+				"&6How to find it: &fTake the Nether portal, then find the Emberforge Highlands. Dwarven automatons and deepforge dwarves guard the forge."
+				"&aRecommended: level 40-46, full Emberforged Steel, fire resistance potions."
+				"&7Unsure? Right-click Ser Aldric: he prints the next step. Done when the gate opens."
+			]
+			dependencies: ["288708FFBB682E51"]
+			id: "7CD164E5AAF0386F"
+			tasks: [
+				{
+					id: "15698227A7BCF1A0"
+					type: "gamestage"
+					stage: "crownfall:gate_4"
+				}
+			]
+			rewards: [
+				{
+					id: "187A748BA0882D9C"
+					type: "item"
+					item: {id: "minecraft:emerald", Count: 1}
+					count: 4
+				}
+			]
+		}
+		{
+			title: "You Are Here: Champion"
+			icon: "crownfall:shard_of_fire"
+			x: 6.0d
+			y: 0.0d
+			subtitle: "Next: defeat the Drowned King"
+			description: [
+				"&6You are here: &fChampion (Tier 4)"
+				"&6Next: &fdefeat the Drowned King at &ethe Sunken Kingdom (the Drowned Throne)&f."
+				"&6How to find it: &fEnter the Sunken Kingdom, find a Pearl of Breath and follow the drowned barracks down to the throne."
+				"&aRecommended: level 52-58, full Sunforged, water breathing."
+				"&7Unsure? Right-click Ser Aldric: he prints the next step. Done when the gate opens."
+			]
+			dependencies: ["7CD164E5AAF0386F"]
+			id: "3923FCA39BD00D13"
+			tasks: [
+				{
+					id: "643E08270F39BAF3"
+					type: "gamestage"
+					stage: "crownfall:gate_5"
+				}
+			]
+			rewards: [
+				{
+					id: "331A13C65A32A688"
+					type: "item"
+					item: {id: "minecraft:emerald", Count: 1}
+					count: 8
+				}
+			]
+		}
+		{
+			title: "You Are Here: Paladin"
+			icon: "crownfall:shard_of_water"
+			x: 7.5d
+			y: 0.0d
+			subtitle: "Next: defeat the Hollow King"
+			description: [
+				"&6You are here: &fPaladin (Tier 5)"
+				"&6Next: &fdefeat the Hollow King at &ethe Hollow Necropolis&f."
+				"&6How to find it: &fCross into the Hollow Necropolis. Grave hounds, cultists and crypt-lanterns lead to the Hollow King's crypt."
+				"&aRecommended: level 64-70, full Abyssal Iron, torches and night vision."
+				"&7Unsure? Right-click Ser Aldric: he prints the next step. Done when the gate opens."
+			]
+			dependencies: ["3923FCA39BD00D13"]
+			id: "66FE0330BEF7A90A"
+			tasks: [
+				{
+					id: "1AE3F3F69BE55DE4"
+					type: "gamestage"
+					stage: "crownfall:gate_6"
+				}
+			]
+			rewards: [
+				{
+					id: "178AA68ECC2C8D28"
+					type: "item"
+					item: {id: "minecraft:emerald", Count: 1}
+					count: 12
+				}
+			]
+		}
+		{
+			title: "You Are Here: Warlord"
+			icon: "crownfall:shard_of_stone"
+			x: 9.0d
+			y: 0.0d
+			subtitle: "Next: defeat the Storm Paladin, then the Ender Dragon"
+			description: [
+				"&6You are here: &fWarlord (Tier 6)"
+				"&6Next: &fdefeat the Storm Paladin, then the Ender Dragon at &ethe Storm Citadel in the Shattered Sky, then the End&f."
+				"&6How to find it: &fClimb to the Shattered Sky and cross the floating isles to the citadel. Then take the stronghold to the End."
+				"&aRecommended: level 70-85, Crownsteel, slow falling and ender pearls."
+				"&7Unsure? Right-click Ser Aldric: he prints the next step. Done when the gate opens."
+			]
+			dependencies: ["66FE0330BEF7A90A"]
+			id: "79ED66F26C6E6FEB"
+			tasks: [
+				{
+					id: "49D28D173DD61CBF"
+					type: "gamestage"
+					stage: "crownfall:gate_7"
+				}
+			]
+			rewards: [
+				{
+					id: "6B9F91BD0F0149A0"
+					type: "item"
+					item: {id: "minecraft:emerald", Count: 1}
+					count: 16
+				}
+			]
+		}
+		{
+			title: "You Are Here: Crownbearer"
+			icon: "crownfall:heart_of_the_end"
+			x: 10.5d
+			y: 0.0d
+			subtitle: "Next: defeat the Hollow Emperor"
+			description: [
+				"&6You are here: &fCrownbearer (Tier 7)"
+				"&6Next: &fdefeat the Hollow Emperor at &ethe Throne Realm&f."
+				"&6How to find it: &fReforge the Crown with all five shards and the Heart of the End, assemble the Throne Gate and cross it."
+				"&aRecommended: level 92-100, full Eternium and as many friends as you can bring."
+				"&7Unsure? Right-click Ser Aldric: he prints the next step. Done when the gate opens."
+			]
+			dependencies: ["79ED66F26C6E6FEB"]
+			id: "53F9719757A4B4DF"
+			tasks: [
+				{
+					id: "6B42214ADE80AF7D"
+					type: "gamestage"
+					stage: "crownfall:gate_8"
+				}
+			]
+			rewards: [
+				{
+					id: "2560C15C52DE21F4"
+					type: "item"
+					item: {id: "minecraft:emerald_block", Count: 1}
+					count: 2
+				}
+			]
+		}
+		{
+			title: "You Are Here: Legend"
+			icon: "crownfall:crown_of_dawn"
+			x: 12.0d
+			y: 0.0d
+			subtitle: "Next: climb the Ascension"
+			description: [
+				"&6You are here: &fLegend (Tier 8)"
+				"&6Next: &fclimb the Ascension at &ethe Throne Realm floors&f."
+				"&6How to find it: &fReturn to the Throne Realm and keep climbing. There is no top. You may also rebuild your kingdom."
+				"&aRecommended: everything you own, and a party."
+				"&7Unsure? Right-click Ser Aldric: he prints the next step. Done when the gate opens."
+			]
+			dependencies: ["53F9719757A4B4DF"]
+			id: "18B5E85F203B0EB3"
+			tasks: [
+				{
+					id: "162A00ABED7176DA"
+					type: "checkmark"
+				}
+			]
+			rewards: [
+				{
+					id: "346B3A8603839BE5"
+					type: "item"
+					item: {id: "minecraft:emerald_block", Count: 1}
+					count: 3
+				}
+				{
+					id: "13F76FF1229058DF"
+					type: "xp"
+					xp: 1000
+				}
+			]
+		}
+	]
+}

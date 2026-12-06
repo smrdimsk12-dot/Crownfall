@@ -1,0 +1,25 @@
+{
+  "name": "Death and the vessel",
+  "category": "crownfall:survival",
+  "icon": "minecraft:totem_of_undying",
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "When you die your things are $(bold)not lost$(). An $(bold)Extradimensional Vessel$() (from Enigmatic Legacy) appears where you fell and holds your items.",
+      "title": "Death and the vessel"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "- $(bold)Only you can open it.$() Other players cannot take your things.$(br)- $(bold)Your XP.$() The vessel keeps $(bold)half$() of your experience.$(br)- $(bold)Your layout.$() When you take your items back, they return to the $(bold)same slots$(): hotbar, armour, off-hand and Curios."
+    },
+    {
+      "type": "patchouli:text",
+      "text": "$(bold)What to do$()$(br)1. Note your coordinates (press F3) when you die.$(br)2. Go back to where you fell. Heal and gear up first if you can.$(br)3. Walk up to the vessel and collect it.$(br2)Your Ascend level and points are $(bold)not$() lost on death."
+    },
+    {
+      "type": "patchouli:text",
+      "text": "$(bold)If you die in a dangerous place$() (lava, deep water, void), the vessel may be hard to reach. Take a friend, a bucket and spare gear.$(br2)Tip: leave a Waystone near your base so you can return fast: $(l:crownfall:survival/travel)Travel and storage$(/l)."
+    }
+  ],
+  "sortnum": 0
+}

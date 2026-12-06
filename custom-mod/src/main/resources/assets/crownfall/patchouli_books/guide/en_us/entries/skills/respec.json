@@ -1,0 +1,17 @@
+{
+  "name": "Respeccing",
+  "category": "crownfall:skills",
+  "icon": "minecraft:grindstone",
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "Crownfall lets you $(bold)refund points$(), so you can experiment.$(br2)The Ascend overview lists your $(bold)refundable points$(). Refund and respend as you like.",
+      "title": "Respeccing"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "Check the mastery and passive-tree screens for their own refund or reset controls.$(br2)$(bold)Ops$(): use /ascend refund <player> to refund, /ascend level add|set to move a level, /ascend points add and /ascend query. See $(l:crownfall:admin/commands)Commands$(/l)."
+    }
+  ],
+  "sortnum": 6
+}

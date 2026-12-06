@@ -1,0 +1,25 @@
+{
+  "name": "Materials and ores",
+  "category": "crownfall:gear",
+  "icon": "crownfall:emberforged_ingot",
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "Each tier has an ingot. Hover an item in JEI and press R for its exact recipe.",
+      "title": "Materials and ores"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "- $(bold)Squire's Steel, Knightsteel$(): look up the recipe in JEI.$(br)- $(bold)Twilight Silver, Wildwood$(): from the Twilight Forest and the Verdant Reach.$(br)- $(bold)Emberforged$(): blast $(bold)raw ember ore$() or ember ore in a blast furnace. Found in the Emberforge Highlands."
+    },
+    {
+      "type": "patchouli:text",
+      "text": "- $(bold)Sunforged$(): from the Aether and the Sunken Kingdom; skyglass shards come from the sky.$(br)- $(bold)Abyssal Iron$(): blast raw abyssal iron or abyssal iron ore. Found deep underground.$(br)- $(bold)Crownsteel and Eternium$(): endgame. Eternium dust is the upgrade material."
+    },
+    {
+      "type": "patchouli:text",
+      "text": "Each ingot also crafts into a storage block, and back.$(br2)$(bold)Smithing and repair.$() An anvil repairs gear. Blacksmiths and the Smithing profession improve the result.$(br2)$(bold)Money.$() The currency is the $(bold)emerald$(). Coins in the pack are keepsakes only."
+    }
+  ],
+  "sortnum": 1
+}

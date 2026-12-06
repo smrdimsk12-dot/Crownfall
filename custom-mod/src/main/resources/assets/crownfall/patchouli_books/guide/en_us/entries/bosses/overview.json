@@ -1,0 +1,25 @@
+{
+  "name": "How boss fights work",
+  "category": "crownfall:bosses",
+  "icon": "minecraft:wither_skeleton_skull",
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "Bosses live in $(bold)structures$() (forts, cathedrals, crypts). A boss wakes when you walk into its arena, and the doors and arena rules are part of the fight.",
+      "title": "How boss fights work"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "- $(bold)Phases.$() Most bosses change at half health.$(br)- $(bold)Telegraphs.$() Every big attack has a wind-up of at least 0.6 s. A red ground marker shows where it lands. Learn it, then roll ($(k:keybinds.combatroll.roll)).$(br)- $(bold)Scaling.$() Each extra player adds +35% boss health."
+    },
+    {
+      "type": "patchouli:text",
+      "text": "- $(bold)Rewards.$() Everyone near gets the key item and loot. Many bosses also drop a $(bold)keepsake$(): a small personal item with a memory behind it.$(br)- $(bold)A reset.$() If everyone dies or leaves, the boss resets after about 30 seconds.$(br)- $(bold)Bosses do not level up$() with distance or time, and they are never auto-scaled."
+    },
+    {
+      "type": "patchouli:text",
+      "text": "Find structures with the quest book's map rewards or an Explorer's Compass: $(l:crownfall:bosses/finding)Finding boss arenas$(/l).$(br2)Bring food, a shield and an escape. Go in with a party for the later tiers."
+    }
+  ],
+  "sortnum": 0
+}

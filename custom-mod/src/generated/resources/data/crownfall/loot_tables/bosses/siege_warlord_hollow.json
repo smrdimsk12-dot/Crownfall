@@ -43,7 +43,7 @@
               "function": "minecraft:set_count"
             }
           ],
-          "name": "crownfall:crown_coin"
+          "name": "minecraft:emerald_block"
         }
       ],
       "rolls": 1.0

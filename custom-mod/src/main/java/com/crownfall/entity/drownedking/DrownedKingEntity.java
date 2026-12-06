@@ -371,6 +371,7 @@ public class DrownedKingEntity extends Monster implements GeoEntity {
         noPlayerTicks = 0;
         setPartySize(Math.max(1, playersInArena().size()));
         if (!introDone) {
+            com.crownfall.entity.common.BossHealth.freshStart(this);
             introDone = true;
             startAction(DrownedKingAction.INTRO);
         }

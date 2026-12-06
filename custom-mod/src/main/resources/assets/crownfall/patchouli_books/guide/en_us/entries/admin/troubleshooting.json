@@ -1,0 +1,25 @@
+{
+  "name": "Troubleshooting",
+  "category": "crownfall:admin",
+  "icon": "minecraft:barrier",
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "$(bold)A key does nothing or opens the wrong screen.$() Two keys share a letter. Options > Controls, look for red conflicts, rebind.",
+      "title": "Troubleshooting"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "$(bold)A quest will not complete.$() Check its description for what it wants. If it truly does not complete, report it with the quest name.$(br2)$(bold)Crash on join or a friend cannot join.$() Make sure both of you run the same pack version."
+    },
+    {
+      "type": "patchouli:text",
+      "text": "$(bold)Out of memory.$() Give the game 8 GB and lower render distance.$(br2)$(bold)Chest will not open (Failed to create screen).$() Restart the game. If it keeps happening, report it."
+    },
+    {
+      "type": "patchouli:text",
+      "text": "$(bold)Reporting a crash.$() Upload the log to mclo.gs and send the link, plus what you did just before.$(br2)$(bold)Starting again.$() Your Ascend progress is tied to the world. A new world is a new character."
+    }
+  ],
+  "sortnum": 2
+}

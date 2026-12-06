@@ -1,38 +1,45 @@
 {
 	id: "79DF00915661D053"
 	group: "420247115BC5180C"
-	order_index: 20
+	order_index: 22
 	filename: "dim_d_shattered_sky"
 	title: "The Shattered Sky"
 	icon: "minecraft:elytra"
 	default_quest_shape: ""
 	default_hide_dependency_lines: false
+	subtitle: [
+		"Realms beyond the overworld. Each opens when you beat the previous tier's boss."
+	]
 	quests: [
 		{
 			title: "Fallen Heavens"
 			icon: "minecraft:white_wool"
 			x: 0.0d
 			y: 0.0d
-			description: ["An empire of islands, still falling.", "Enter the Shattered Sky."]
-			id: "A36D5935F2039320"
+			description: [
+				"An empire of islands, still falling."
+				"Enter the Shattered Sky."
+				"&eHow to get there:&f craft Shattered Sky Portal Frames (8 Quartz Bricks around 1 Block of Gold makes 2). Place 10 of them around an empty space 2 wide and 3 tall (corners not needed), then right-click the frame with the Shard of Water. The key is not used up."
+			]
+			id: "236D5935F2039320"
 			tasks: [
 				{
-					id: "B5419EF921C44C16"
+					id: "3351BA70C5234F0E"
 					type: "dimension"
 					dimension: "crownfall:shattered_sky"
 				}
 			]
 			rewards: [
 				{
-					id: "25ED9452137050EC"
+					id: "39157ADC3DA90B8E"
 					type: "xp"
 					xp: 300
 				}
 				{
-					id: "656172163C77896D"
+					id: "39B0D432BE37C460"
 					type: "item"
-					item: {id: "lightmanscurrency:coin_gold", Count: 1}
-					count: 4
+					item: {id: "minecraft:emerald", Count: 1}
+					count: 16
 				}
 			]
 		}
@@ -41,19 +48,20 @@
 			icon: "minecraft:quartz_pillar"
 			x: 1.5d
 			y: -1.5d
+			subtitle: "Find sky ruins."
 			description: ["Marble bridges between nothing and nothing.", "Find sky ruins."]
-			dependencies: ["A36D5935F2039320"]
+			dependencies: ["236D5935F2039320"]
 			id: "6A1E021D095ECD8B"
 			tasks: [
 				{
-					id: "A628B147AE5740EA"
+					id: "1628B147AE5740EA"
 					type: "structure"
 					structure: "crownfall:storm_citadel"
 				}
 			]
 			rewards: [
 				{
-					id: "A03A8016AB7456E4"
+					id: "203A8016AB7456E4"
 					type: "random"
 					table_id: 1998301533090082370L
 				}
@@ -64,12 +72,13 @@
 			icon: "crownfall:sky_harpy_spawn_egg"
 			x: 1.5d
 			y: 0.0d
+			subtitle: "Slay sky harpies."
 			description: ["Screech, swoop, regret.", "Slay sky harpies."]
-			dependencies: ["A36D5935F2039320"]
+			dependencies: ["236D5935F2039320"]
 			id: "5DED21FE04F0A3F9"
 			tasks: [
 				{
-					id: "D962A65C4CF2AEE4"
+					id: "5962A65C4CF2AEE4"
 					type: "kill"
 					entity: "crownfall:sky_harpy"
 					value: 12L
@@ -88,12 +97,13 @@
 			icon: "crownfall:storm_elemental_spawn_egg"
 			x: 3.0d
 			y: -0.75d
+			subtitle: "Slay storm elementals."
 			description: ["Lightning with a grudge.", "Slay storm elementals."]
 			dependencies: ["5DED21FE04F0A3F9"]
-			id: "CAC4BB5C1F95C49E"
+			id: "4AC4BB5C1F95C49E"
 			tasks: [
 				{
-					id: "45B3E4AE4213535A"
+					id: "2115C4EAD383263E"
 					type: "kill"
 					entity: "crownfall:storm_elemental"
 					value: 10L
@@ -101,7 +111,7 @@
 			]
 			rewards: [
 				{
-					id: "20D9CEE3BCF202EA"
+					id: "74C64AECC25C2A29"
 					type: "xp"
 					xp: 250
 				}
@@ -112,13 +122,14 @@
 			icon: "minecraft:cod_bucket"
 			x: 1.5d
 			y: 1.5d
+			subtitle: "Find a sky whale."
 			description: ["Gentle, huge and lonely. Don't hit them.", "Find a sky whale."]
-			dependencies: ["A36D5935F2039320"]
+			dependencies: ["236D5935F2039320"]
 			optional: true
 			id: "5245BDD8E94D8260"
 			tasks: [
 				{
-					id: "EFE41DBEF184A6EB"
+					id: "6FE41DBEF184A6EB"
 					type: "checkmark"
 				}
 			]
@@ -135,6 +146,7 @@
 			icon: "minecraft:lightning_rod"
 			x: 3.0d
 			y: 0.75d
+			subtitle: "Find the citadel."
 			description: ["Her fortress of thunder.", "Find the citadel."]
 			dependencies: ["6A1E021D095ECD8B"]
 			id: "73190A6072AD56AE"
@@ -158,12 +170,13 @@
 			icon: "crownfall:storm_paladin_spawn_egg"
 			x: 4.5d
 			y: 0.0d
+			subtitle: "Defeat Dame Seraphine."
 			description: ["\"I wanted you to be proud of me.\"", "Defeat Dame Seraphine."]
-			dependencies: ["73190A6072AD56AE", "CAC4BB5C1F95C49E"]
-			id: "903C68BEBD8AA9F8"
+			dependencies: ["73190A6072AD56AE", "4AC4BB5C1F95C49E"]
+			id: "103C68BEBD8AA9F8"
 			tasks: [
 				{
-					id: "35C3ACCC966A17CA"
+					id: "4BF18B3D3150A45E"
 					type: "kill"
 					entity: "crownfall:storm_paladin"
 					value: 1L
@@ -171,12 +184,12 @@
 			]
 			rewards: [
 				{
-					id: "80482B3E68118541"
+					id: "4D1A1827692C83FD"
 					type: "random"
 					table_id: 3846517538521064725L
 				}
 				{
-					id: "7B3FFC9E4D45072E"
+					id: "28AC27403F1B3DC6"
 					type: "xp"
 					xp: 600
 				}

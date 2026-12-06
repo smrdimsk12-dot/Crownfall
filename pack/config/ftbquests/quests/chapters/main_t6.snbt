@@ -1,12 +1,15 @@
 {
 	id: "57CF70DD51A58511"
-	group: "E2258AA71B17E0A3"
-	order_index: 6
+	group: "62258AA71B17E0A3"
+	order_index: 8
 	filename: "main_t6"
 	title: "Chapter VI: Warlord"
 	icon: "crownfall:shard_of_stone"
 	default_quest_shape: ""
 	default_hide_dependency_lines: false
+	subtitle: [
+		"Tier 6, Warlord (level 62-75). Goal: the Storm Paladin, then the Ender Dragon."
+	]
 	quests: [
 		{
 			title: "The Otherside"
@@ -16,27 +19,28 @@
 			description: [
 				"The Deep Dark is quiet in the way a held breath is quiet."
 				"Cross into the Otherside."
+				"&eHow to get there:&f kill a Warden (it always drops the Heart of the Deep), then use the Heart on the Reinforced Deepslate frame in the middle of an Ancient City. Clear any sculk off the frame first. The Heart is used up."
 			]
-			dependencies: ["9ABC790A1186991D"]
+			dependencies: ["1ABC790A1186991D"]
 			id: "66D3B404775A07FB"
 			tasks: [
 				{
-					id: "B14BB7EA0A91BD29"
+					id: "314BB7EA0A91BD29"
 					type: "dimension"
 					dimension: "deeperdarker:otherside"
 				}
 			]
 			rewards: [
 				{
-					id: "C8930CF844B9FED1"
+					id: "48930CF844B9FED1"
 					type: "xp"
 					xp: 250
 				}
 				{
-					id: "AF4A048DC0019460"
+					id: "2F4A048DC0019460"
 					type: "item"
-					item: {id: "lightmanscurrency:coin_gold", Count: 1}
-					count: 3
+					item: {id: "minecraft:emerald", Count: 1}
+					count: 12
 				}
 			]
 		}
@@ -45,27 +49,31 @@
 			icon: "undergarden:depthrock"
 			x: 0.0d
 			y: 0.0d
-			description: ["Fungus, forgotten gods and blind fish.", "Descend to the Undergarden."]
-			dependencies: ["9ABC790A1186991D"]
-			id: "988E15D4F982DC0D"
+			description: [
+				"Fungus, forgotten gods and blind fish."
+				"Descend to the Undergarden."
+				"&eHow to get there:&f build a Nether-style frame (4 wide, 5 tall) of Stone Bricks or Deepslate Bricks and right-click inside it with a Catalyst (check its recipe in JEI)."
+			]
+			dependencies: ["1ABC790A1186991D"]
+			id: "188E15D4F982DC0D"
 			tasks: [
 				{
-					id: "E2A66ED58707DC43"
+					id: "6585B8CC685EF6FE"
 					type: "dimension"
 					dimension: "undergarden:undergarden"
 				}
 			]
 			rewards: [
 				{
-					id: "F3D3EDF5A20C48FE"
+					id: "759BFB62D654E307"
 					type: "xp"
 					xp: 250
 				}
 				{
-					id: "D489D43F11F41A69"
+					id: "294D5F844BDE1BE4"
 					type: "item"
-					item: {id: "lightmanscurrency:coin_gold", Count: 1}
-					count: 3
+					item: {id: "minecraft:emerald", Count: 1}
+					count: 12
 				}
 			]
 		}
@@ -77,27 +85,28 @@
 			description: [
 				"The tomb of all the kings who swore false oaths."
 				"Aldric insists on coming. He doesn't say why."
+				"&eHow to get there:&f craft Necropolis Portal Frames (8 Bone Blocks around 1 Deepslate Tiles makes 2). Place 10 of them around an empty space 2 wide and 3 tall (corners not needed), then right-click the frame with the Shard of Water. The key is not used up."
 			]
-			dependencies: ["9ABC790A1186991D"]
-			id: "E4A2CCF4D624DA4A"
+			dependencies: ["1ABC790A1186991D"]
+			id: "64A2CCF4D624DA4A"
 			tasks: [
 				{
-					id: "D1533D271A67FC16"
+					id: "6468C97BF10A4C88"
 					type: "dimension"
 					dimension: "crownfall:hollow_necropolis"
 				}
 			]
 			rewards: [
 				{
-					id: "B3B8FF13F132B44A"
+					id: "3F8183BF07829997"
 					type: "xp"
 					xp: 260
 				}
 				{
-					id: "286A420FFD3ECA70"
+					id: "6A3A38A183B1164D"
 					type: "item"
-					item: {id: "lightmanscurrency:coin_gold", Count: 1}
-					count: 3
+					item: {id: "minecraft:emerald", Count: 1}
+					count: 12
 				}
 			]
 		}
@@ -106,12 +115,13 @@
 			icon: "crownfall:grave_hound_spawn_egg"
 			x: 1.5d
 			y: -1.5d
+			subtitle: "Put them down."
 			description: ["They smell of old iron and older promises.", "Put them down."]
-			dependencies: ["E4A2CCF4D624DA4A"]
+			dependencies: ["64A2CCF4D624DA4A"]
 			id: "12802B6C4CF7A08D"
 			tasks: [
 				{
-					id: "E47AB708A9E05434"
+					id: "647AB708A9E05434"
 					type: "kill"
 					entity: "crownfall:grave_hound"
 					value: 12L
@@ -121,8 +131,8 @@
 				{
 					id: "5114345FAE010135"
 					type: "item"
-					item: {id: "lightmanscurrency:coin_gold", Count: 1}
-					count: 3
+					item: {id: "minecraft:emerald", Count: 1}
+					count: 12
 				}
 				{
 					id: "23A708F17EA0ABC5"
@@ -136,12 +146,13 @@
 			icon: "crownfall:hollow_cultist_spawn_egg"
 			x: 1.5d
 			y: 0.0d
+			subtitle: "Silence them."
 			description: ["They chant a king's name that nobody else remembers.", "Silence them."]
-			dependencies: ["E4A2CCF4D624DA4A"]
-			id: "A5C432262CE04AB6"
+			dependencies: ["64A2CCF4D624DA4A"]
+			id: "25C432262CE04AB6"
 			tasks: [
 				{
-					id: "B5B5DEB0B034A8C3"
+					id: "6C327B40C593AA3E"
 					type: "kill"
 					entity: "crownfall:hollow_cultist"
 					value: 12L
@@ -149,13 +160,13 @@
 			]
 			rewards: [
 				{
-					id: "D8001126C06C6E29"
+					id: "13EB9AFA8168C43F"
 					type: "item"
-					item: {id: "lightmanscurrency:coin_gold", Count: 1}
-					count: 3
+					item: {id: "minecraft:emerald", Count: 1}
+					count: 12
 				}
 				{
-					id: "62497F4EBB3187DD"
+					id: "728011EE5C509143"
 					type: "xp"
 					xp: 260
 				}
@@ -166,13 +177,14 @@
 			icon: "minecraft:sculk_catalyst"
 			x: 1.5d
 			y: 1.5d
+			subtitle: "Slay the Warden."
 			description: ["You are not supposed to wake this. You will, anyway.", "Slay the Warden."]
 			dependencies: ["66D3B404775A07FB"]
 			optional: true
-			id: "A591AEA9888A1012"
+			id: "1591AEA9888A1012"
 			tasks: [
 				{
-					id: "D0EB304C3F344C15"
+					id: "176C4115DEC151B6"
 					type: "kill"
 					entity: "minecraft:warden"
 					value: 1L
@@ -180,12 +192,12 @@
 			]
 			rewards: [
 				{
-					id: "FA4E5DEFF0AF3C41"
+					id: "425EF027EAD7DFC4"
 					type: "random"
 					table_id: 3846517538521064725L
 				}
 				{
-					id: "70337DAEBD95172D"
+					id: "129CE00919375697"
 					type: "xp"
 					xp: 500
 				}
@@ -196,15 +208,16 @@
 			icon: "crownfall:crypt_lantern_spawn_egg"
 			x: 3.0d
 			y: 0.0d
+			subtitle: "Pop them before they lead you."
 			description: [
 				"Little floating lights that lead the careless downward."
 				"Pop them before they lead you."
 			]
-			dependencies: ["12802B6C4CF7A08D", "A5C432262CE04AB6"]
+			dependencies: ["12802B6C4CF7A08D", "25C432262CE04AB6"]
 			id: "43FF22A3D5E6C443"
 			tasks: [
 				{
-					id: "F3A3AE4A1D56312E"
+					id: "73A3AE4A1D56312E"
 					type: "kill"
 					entity: "crownfall:crypt_lantern"
 					value: 8L
@@ -212,28 +225,87 @@
 			]
 			rewards: [
 				{
-					id: "A57C34CC26FE9661"
+					id: "257C34CC26FE9661"
 					type: "item"
-					item: {id: "lightmanscurrency:coin_gold", Count: 1}
-					count: 3
+					item: {id: "minecraft:emerald", Count: 1}
+					count: 12
+				}
+			]
+		}
+		{
+			title: "Prepare for the Hollow King"
+			icon: "crownfall:abyssal_chestplate"
+			x: 4.5d
+			y: 0.0d
+			subtitle: "Gear check before the Hollow King"
+			description: [
+				"&6Recommended level: &f64-70"
+				"&6Armor: &fFull Abyssal Iron armor."
+				"&6Weapon: &fAbyssal greatsword, poleaxe or waraxe, plus an Abyssal shield."
+				"&6Bring: &fTorches or glowstone, night vision potions, healing potions, golden apples, food."
+				"&6Trinkets: &fAbyssal Signet, Crypt-Lantern Charm (a little light follows you), Hound Tag."
+				"&aTip: Phase 1 is a lit duel: block his sword and shield bash. Light everything."
+				"&aTip: At half health he puts out the lights and hunts by sound. Bring your own light and walk, do not sprint."
+				"&aTip: He calls crypt-lanterns: pop them fast so they do not lead you astray. Control the adds, then hit him."
+			]
+			dependencies: ["43FF22A3D5E6C443"]
+			id: "4AB69C84EEC3EEFF"
+			tasks: [
+				{
+					id: "32476E9F4A933C50"
+					type: "item"
+					item: {id: "crownfall:abyssal_helmet", Count: 1}
+					count: 1L
+				}
+				{
+					id: "77E2BEDC306A051B"
+					type: "item"
+					item: {id: "crownfall:abyssal_chestplate", Count: 1}
+					count: 1L
+				}
+				{
+					id: "4E1AEBD93D608987"
+					type: "item"
+					item: {id: "crownfall:abyssal_leggings", Count: 1}
+					count: 1L
+				}
+				{
+					id: "4ED93260D02FF226"
+					type: "item"
+					item: {id: "crownfall:abyssal_boots", Count: 1}
+					count: 1L
+				}
+				{
+					id: "6F582CCDE79C9C15"
+					type: "item"
+					item: {id: "crownfall:abyssal_shield", Count: 1}
+					count: 1L
+				}
+			]
+			rewards: [
+				{
+					id: "7CA6F7C3ADE707EA"
+					type: "random"
+					table_id: 1998301533090082370L
 				}
 			]
 		}
 		{
 			title: "The Hollow King"
 			icon: "crownfall:hollow_king_spawn_egg"
-			x: 4.5d
+			x: 6.0d
 			y: 0.0d
+			subtitle: "Ser Hollin the Steadfast waited a very long time."
 			description: [
 				"\"Aldric. You came. You always came, in the end.\""
 				"Ser Hollin the Steadfast waited a very long time."
 			]
-			dependencies: ["43FF22A3D5E6C443"]
+			dependencies: ["4AB69C84EEC3EEFF"]
 			size: 1.5d
 			id: "73ACA9332A26E667"
 			tasks: [
 				{
-					id: "D9A26C210F97C8AC"
+					id: "59A26C210F97C8AC"
 					type: "kill"
 					entity: "crownfall:hollow_king"
 					value: 1L
@@ -255,37 +327,38 @@
 		{
 			title: "The Shard of Stone"
 			icon: "crownfall:shard_of_stone"
-			x: 6.0d
+			x: 7.5d
 			y: 0.0d
+			subtitle: "He holds it a long time before he lets you hold the shard."
 			description: [
 				"Aldric's old knight's spur, kept all these years by the friend he abandoned."
 				"He holds it a long time before he lets you hold the shard."
 			]
 			dependencies: ["73ACA9332A26E667"]
 			size: 1.25d
-			id: "F4C35908843DB18F"
+			id: "74C35908843DB18F"
 			tasks: [
 				{
-					id: "A1AA9C3B14D1C84F"
+					id: "57FBC78015567EEE"
 					type: "item"
 					item: {id: "crownfall:shard_of_stone", Count: 1}
 					count: 1L
 				}
 				{
-					id: "81D0CD2658768A52"
+					id: "16E4E93581578962"
 					type: "gamestage"
 					stage: "crownfall:gate_6"
 				}
 			]
 			rewards: [
 				{
-					id: "B3E44591488E31D9"
+					id: "1148EA41D10FFFF8"
 					type: "item"
-					item: {id: "lightmanscurrency:coin_gold", Count: 1}
-					count: 5
+					item: {id: "minecraft:emerald", Count: 1}
+					count: 20
 				}
 				{
-					id: "75C6903FCF5C41E9"
+					id: "2567ACF6C38D49B5"
 					type: "xp"
 					xp: 800
 				}
@@ -294,32 +367,33 @@
 		{
 			title: "The Shattered Sky"
 			icon: "minecraft:elytra"
-			x: 7.5d
+			x: 9.0d
 			y: 0.0d
 			description: [
 				"High above, a sky empire still falls, slowly, forever."
 				"Climb to the Shattered Sky."
+				"&eHow to get there:&f craft Shattered Sky Portal Frames (8 Quartz Bricks around 1 Block of Gold makes 2). Place 10 of them around an empty space 2 wide and 3 tall (corners not needed), then right-click the frame with the Shard of Water. The key is not used up."
 			]
-			dependencies: ["F4C35908843DB18F"]
-			id: "F39CB21DD7F3F693"
+			dependencies: ["74C35908843DB18F"]
+			id: "739CB21DD7F3F693"
 			tasks: [
 				{
-					id: "8784E2DC99F70EC6"
+					id: "7D4828C33E9E2661"
 					type: "dimension"
 					dimension: "crownfall:shattered_sky"
 				}
 			]
 			rewards: [
 				{
-					id: "A5E97F9F5AB59EA4"
+					id: "2672153CE15F5057"
 					type: "xp"
 					xp: 300
 				}
 				{
-					id: "6BFD6B9E090D5E3D"
+					id: "11954E5CDB2DB79F"
 					type: "item"
-					item: {id: "lightmanscurrency:coin_gold", Count: 1}
-					count: 4
+					item: {id: "minecraft:emerald", Count: 1}
+					count: 16
 				}
 			]
 		}

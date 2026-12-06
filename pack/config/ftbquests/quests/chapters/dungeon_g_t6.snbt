@@ -1,28 +1,30 @@
 {
-	id: "CF1A47C4A401728C"
-	group: "DDE5DA8DB94DE964"
-	order_index: 34
+	id: "4F1A47C4A401728C"
+	group: "5DE5DA8DB94DE964"
+	order_index: 36
 	filename: "dungeon_g_t6"
 	title: "Delving VI: Deep and Dark"
 	icon: "minecraft:deepslate_bricks"
 	default_quest_shape: ""
 	default_hide_dependency_lines: false
+	subtitle: ["Ruins, keeps and lairs worth the trip."]
 	quests: [
 		{
 			title: "Ancient Cities"
 			icon: "minecraft:deepslate_bricks"
 			x: 0.0d
 			y: 0.0d
+			subtitle: "Find it, clear it, loot it."
 			description: ["Quiet, quiet, quiet.", "Find it, clear it, loot it."]
-			id: "BA26BD5214DF812D"
+			id: "3A26BD5214DF812D"
 			tasks: [
 				{
-					id: "9AD08EC337E19548"
+					id: "179925F5C6BDDAD0"
 					type: "structure"
 					structure: "minecraft:ancient_city"
 				}
 				{
-					id: "5D790071C157C94F"
+					id: "413E76BF14F7C0DD"
 					type: "kill"
 					entity: "minecraft:warden"
 					value: 1L
@@ -30,12 +32,12 @@
 			]
 			rewards: [
 				{
-					id: "FFE2AFE68F0E074B"
+					id: "3BB53C1A45C5D39B"
 					type: "random"
 					table_id: 1998301533090082370L
 				}
 				{
-					id: "A893CEEF67FE5A58"
+					id: "334E28061C9303D2"
 					type: "xp"
 					xp: 190
 				}
@@ -46,17 +48,18 @@
 			icon: "minecraft:deepslate_bricks"
 			x: 1.5d
 			y: -4.5d
+			subtitle: "Find it, clear it, loot it."
 			description: ["The kings of false oaths.", "Find it, clear it, loot it."]
-			dependencies: ["BA26BD5214DF812D"]
-			id: "A51B23F632E1D47A"
+			dependencies: ["3A26BD5214DF812D"]
+			id: "151B23F632E1D47A"
 			tasks: [
 				{
-					id: "A8755196612B543A"
+					id: "7984261D49C7CEEA"
 					type: "structure"
 					structure: "crownfall:necropolis"
 				}
 				{
-					id: "32A31A009783EEE0"
+					id: "7077DD564921A7F0"
 					type: "kill"
 					entity: "crownfall:hollow_cultist"
 					value: 8L
@@ -64,12 +67,12 @@
 			]
 			rewards: [
 				{
-					id: "51F67AF8BA160474"
+					id: "1CFB0E2BD963165A"
 					type: "random"
 					table_id: 1998301533090082370L
 				}
 				{
-					id: "890ACFFBD519325B"
+					id: "50AA8772D0BB0F14"
 					type: "xp"
 					xp: 190
 				}
@@ -80,24 +83,25 @@
 			icon: "minecraft:deepslate_bricks"
 			x: 1.5d
 			y: -3.0d
+			subtitle: "Find it, clear it, loot it."
 			description: ["Old and soft.", "Find it, clear it, loot it."]
-			dependencies: ["BA26BD5214DF812D"]
-			id: "E2368360CFBD0E4F"
+			dependencies: ["3A26BD5214DF812D"]
+			id: "62368360CFBD0E4F"
 			tasks: [
 				{
-					id: "4F07D6E2AA347FAA"
+					id: "657FC995B3021EDE"
 					type: "structure"
 					structure: "undergarden:catacombs"
 				}
 			]
 			rewards: [
 				{
-					id: "371321157C7AF8A0"
+					id: "36EC81025D8EECB8"
 					type: "random"
 					table_id: 1998301533090082370L
 				}
 				{
-					id: "75016412B8B35219"
+					id: "1907E847B110E135"
 					type: "xp"
 					xp: 190
 				}
@@ -108,17 +112,18 @@
 			icon: "minecraft:deepslate_bricks"
 			x: 1.5d
 			y: -1.5d
+			subtitle: "Find it, clear it, loot it."
 			description: ["Marble over nothing.", "Find it, clear it, loot it."]
-			dependencies: ["BA26BD5214DF812D"]
+			dependencies: ["3A26BD5214DF812D"]
 			id: "1B3640275BF29892"
 			tasks: [
 				{
-					id: "F1BB4308AA24C9C8"
+					id: "71BB4308AA24C9C8"
 					type: "structure"
 					structure: "crownfall:storm_citadel"
 				}
 				{
-					id: "B5E8C3F73C69CEE1"
+					id: "35E8C3F73C69CEE1"
 					type: "kill"
 					entity: "crownfall:sky_harpy"
 					value: 6L
@@ -131,7 +136,7 @@
 					table_id: 1998301533090082370L
 				}
 				{
-					id: "E877BBB0CDDA448B"
+					id: "6877BBB0CDDA448B"
 					type: "xp"
 					xp: 190
 				}
@@ -142,24 +147,25 @@
 			icon: "minecraft:deepslate_bricks"
 			x: 1.5d
 			y: 0.0d
+			subtitle: "Find it, clear it, loot it."
 			description: ["Thunder in the walls.", "Find it, clear it, loot it."]
-			dependencies: ["BA26BD5214DF812D"]
-			id: "9F69647F8579F6FF"
+			dependencies: ["3A26BD5214DF812D"]
+			id: "1F69647F8579F6FF"
 			tasks: [
 				{
-					id: "377DCED9F6B2EF8A"
+					id: "20F8C21F8031D477"
 					type: "structure"
 					structure: "crownfall:storm_citadel"
 				}
 			]
 			rewards: [
 				{
-					id: "9805E2676A884E6E"
+					id: "2401B7E3AD84FE2F"
 					type: "random"
 					table_id: 1998301533090082370L
 				}
 				{
-					id: "527D5EF2C1EA6222"
+					id: "114C140EA849DF68"
 					type: "xp"
 					xp: 190
 				}
@@ -170,17 +176,18 @@
 			icon: "minecraft:deepslate_bricks"
 			x: 1.5d
 			y: 1.5d
+			subtitle: "Find it, clear it, loot it."
 			description: ["Purple, tall, shulked.", "Find it, clear it, loot it."]
-			dependencies: ["BA26BD5214DF812D"]
-			id: "D16F015BDBC58AD9"
+			dependencies: ["3A26BD5214DF812D"]
+			id: "516F015BDBC58AD9"
 			tasks: [
 				{
-					id: "DCDD5C791626E51F"
+					id: "3E8F642C63665138"
 					type: "structure"
 					structure: "minecraft:end_city"
 				}
 				{
-					id: "28818436F546536C"
+					id: "57D6E4C687AC3872"
 					type: "kill"
 					entity: "minecraft:shulker"
 					value: 6L
@@ -188,12 +195,12 @@
 			]
 			rewards: [
 				{
-					id: "BC8F9FA33F80ADDB"
+					id: "68EF087C03D885D4"
 					type: "random"
 					table_id: 1998301533090082370L
 				}
 				{
-					id: "354AB92F1D74D775"
+					id: "11936CF635ADA57E"
 					type: "xp"
 					xp: 190
 				}
@@ -204,17 +211,18 @@
 			icon: "minecraft:deepslate_bricks"
 			x: 1.5d
 			y: 3.0d
+			subtitle: "Find it, clear it, loot it."
 			description: ["Empty thrones in a row.", "Find it, clear it, loot it."]
-			dependencies: ["BA26BD5214DF812D"]
+			dependencies: ["3A26BD5214DF812D"]
 			id: "40CA3BF7582DD97B"
 			tasks: [
 				{
-					id: "98866217BB754906"
+					id: "18866217BB754906"
 					type: "structure"
 					structure: "crownfall:throne_realm"
 				}
 				{
-					id: "86BFEAF3F6098A1A"
+					id: "16BFEAF3F6098A1A"
 					type: "kill"
 					entity: "crownfall:hollow_soldier"
 					value: 10L
@@ -222,12 +230,12 @@
 			]
 			rewards: [
 				{
-					id: "995D2C0393D5B7D2"
+					id: "195D2C0393D5B7D2"
 					type: "random"
 					table_id: 1998301533090082370L
 				}
 				{
-					id: "C0A365972AE3E5CE"
+					id: "40A365972AE3E5CE"
 					type: "xp"
 					xp: 190
 				}
@@ -238,19 +246,20 @@
 			icon: "minecraft:deepslate_bricks"
 			x: 1.5d
 			y: 4.5d
+			subtitle: "Find it, clear it, loot it."
 			description: ["Where the Void Sovereign waits.", "Find it, clear it, loot it."]
-			dependencies: ["BA26BD5214DF812D"]
+			dependencies: ["3A26BD5214DF812D"]
 			id: "3E4D891F76CEC7CA"
 			tasks: [
 				{
-					id: "DF0B7709A75CD947"
+					id: "5F0B7709A75CD947"
 					type: "structure"
 					structure: "medievalend:castle"
 				}
 			]
 			rewards: [
 				{
-					id: "B9BB74C59F7859D3"
+					id: "39BB74C59F7859D3"
 					type: "random"
 					table_id: 1998301533090082370L
 				}

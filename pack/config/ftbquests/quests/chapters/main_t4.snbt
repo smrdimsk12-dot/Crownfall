@@ -1,19 +1,26 @@
 {
-	id: "8CE0A859E5DDA22F"
-	group: "E2258AA71B17E0A3"
-	order_index: 4
+	id: "1CE0A859E5DDA22F"
+	group: "62258AA71B17E0A3"
+	order_index: 6
 	filename: "main_t4"
 	title: "Chapter IV: Champion"
 	icon: "crownfall:shard_of_fire"
 	default_quest_shape: ""
 	default_hide_dependency_lines: false
+	subtitle: [
+		"Tier 4, Champion (level 38-50). Goal: the Drowned King in the Sunken Kingdom."
+	]
 	quests: [
 		{
 			title: "Down Through the Fire"
 			icon: "minecraft:netherrack"
 			x: 0.0d
 			y: 0.0d
-			description: ["The Nether is the kind of place that hates your boots.", "Step through."]
+			description: [
+				"The Nether is the kind of place that hates your boots."
+				"Step through."
+				"&eHow to get there:&f build an obsidian frame (4 wide, 5 tall, corners not needed) and light it with flint and steel."
+			]
 			dependencies: ["1F56D54E8D915A62"]
 			id: "78B24E2A4E5C344E"
 			tasks: [
@@ -30,9 +37,9 @@
 					xp: 150
 				}
 				{
-					id: "E512034C6DEADAEB"
+					id: "6512034C6DEADAEB"
 					type: "item"
-					item: {id: "lightmanscurrency:coin_iron", Count: 1}
+					item: {id: "minecraft:emerald", Count: 1}
 					count: 5
 				}
 			]
@@ -42,24 +49,25 @@
 			icon: "minecraft:nether_bricks"
 			x: 1.5d
 			y: -0.75d
+			subtitle: "Find a fortress."
 			description: [
 				"Blackstone and old oaths. Somebody built this to keep something in."
 				"Find a fortress."
 			]
 			dependencies: ["78B24E2A4E5C344E"]
-			id: "9BE52D31FD9CDA1B"
+			id: "1BE52D31FD9CDA1B"
 			tasks: [
 				{
-					id: "D902430DC79ABCCE"
+					id: "1EAAC68752280447"
 					type: "structure"
 					structure: "minecraft:fortress"
 				}
 			]
 			rewards: [
 				{
-					id: "4EFA739441355ACE"
+					id: "606E4CBF4A8481C5"
 					type: "item"
-					item: {id: "lightmanscurrency:coin_iron", Count: 1}
+					item: {id: "minecraft:emerald", Count: 1}
 					count: 5
 				}
 			]
@@ -69,12 +77,13 @@
 			icon: "minecraft:blaze_rod"
 			x: 3.0d
 			y: -1.5d
+			subtitle: "Slay blazes."
 			description: ["You need rods. They need you gone.", "Slay blazes."]
-			dependencies: ["9BE52D31FD9CDA1B"]
-			id: "EFFEF77B6951C873"
+			dependencies: ["1BE52D31FD9CDA1B"]
+			id: "6FFEF77B6951C873"
 			tasks: [
 				{
-					id: "DD0AC5DA5F574E62"
+					id: "4B7773DF3E846493"
 					type: "kill"
 					entity: "minecraft:blaze"
 					value: 8L
@@ -82,7 +91,7 @@
 			]
 			rewards: [
 				{
-					id: "9E18E236D5758E81"
+					id: "2955B6F530D4AECA"
 					type: "xp"
 					xp: 150
 				}
@@ -96,26 +105,28 @@
 			description: [
 				"A mountain kingdom of dwarves, lost and still ringing with hammers."
 				"Find the Highlands."
+				"&eHow to get there:&f craft Emberforge Portal Frames (8 Polished Blackstone Bricks around 1 Block of Copper makes 2). Place 10 of them around an empty space 2 wide and 3 tall (corners not needed), then right-click the frame with the Shard of Wood. The key is not used up."
 			]
 			dependencies: ["78B24E2A4E5C344E"]
-			id: "F8FC6AAC25AA70B9"
+			id: "78FC6AAC25AA70B9"
 			tasks: [
 				{
-					id: "6BD596CBCF4ED876"
+					id: "146E503037B70402"
 					type: "dimension"
 					dimension: "crownfall:emberforge_highlands"
 				}
 			]
 			rewards: [
 				{
-					id: "EB527194758D80AD"
+					id: "6F55CB44E9535583"
 					type: "xp"
 					xp: 160
 				}
 				{
-					id: "45147A90B32DD43C"
+					id: "1AD459C9088D006A"
 					type: "item"
-					item: {id: "lightmanscurrency:coin_gold", Count: 1}
+					item: {id: "minecraft:emerald", Count: 1}
+					count: 4
 				}
 			]
 		}
@@ -124,15 +135,16 @@
 			icon: "crownfall:dwarven_automaton_spawn_egg"
 			x: 3.0d
 			y: 0.0d
+			subtitle: "Break them for good."
 			description: [
 				"Their automatons still run their old routes, hammering at nothing."
 				"Break them for good."
 			]
-			dependencies: ["F8FC6AAC25AA70B9"]
-			id: "DD0AA3B150A12C25"
+			dependencies: ["78FC6AAC25AA70B9"]
+			id: "5D0AA3B150A12C25"
 			tasks: [
 				{
-					id: "6B78A99F06A42716"
+					id: "671FFF6451C33824"
 					type: "kill"
 					entity: "crownfall:dwarven_automaton"
 					value: 10L
@@ -140,33 +152,35 @@
 			]
 			rewards: [
 				{
-					id: "BCEA3069F81D504A"
+					id: "13094E56D85C1015"
 					type: "item"
-					item: {id: "lightmanscurrency:coin_gold", Count: 1}
+					item: {id: "minecraft:emerald", Count: 1}
+					count: 4
 				}
 				{
-					id: "E4CDAFD180E45492"
+					id: "10BC4EB01B189CC8"
 					type: "xp"
 					xp: 170
 				}
 			]
 		}
 		{
-			title: "Deepforge Dwarves"
-			icon: "crownfall:deepforge_dwarf_spawn_egg"
+			title: "Salamanders in the Forges"
+			icon: "crownfall:ember_salamander_spawn_egg"
 			x: 3.0d
 			y: 1.5d
+			subtitle: "Drive the ember salamanders out of the Highlands."
 			description: [
-				"Aldric: \"They were proud of their craft. They'd have been proud of you, too.\""
-				"Hold off the mad deepforge dwarves."
+				"Aldric: \"The dwarves were proud of their forges. Now the salamanders nest in them.\""
+				"Drive the ember salamanders out of the Highlands."
 			]
-			dependencies: ["F8FC6AAC25AA70B9"]
+			dependencies: ["78FC6AAC25AA70B9"]
 			id: "476B73A1D2BF8641"
 			tasks: [
 				{
 					id: "1F5F001AF3B031FD"
 					type: "kill"
-					entity: "crownfall:deepforge_dwarf"
+					entity: "crownfall:ember_salamander"
 					value: 8L
 				}
 			]
@@ -174,10 +188,11 @@
 				{
 					id: "4C8D06072741A2C7"
 					type: "item"
-					item: {id: "lightmanscurrency:coin_gold", Count: 1}
+					item: {id: "minecraft:emerald", Count: 1}
+					count: 4
 				}
 				{
-					id: "AB79EC379EB6DB5B"
+					id: "1B79EC379EB6DB5B"
 					type: "xp"
 					xp: 170
 				}
@@ -188,16 +203,17 @@
 			icon: "cataclysm:ignis_spawn_egg"
 			x: 4.5d
 			y: -1.5d
+			subtitle: "Either he or the Forgefather will open the way."
 			description: [
 				"A stand-in for the road: Cataclysm's fire-knight also guards the next door."
 				"Either he or the Forgefather will open the way."
 			]
-			dependencies: ["EFFEF77B6951C873"]
+			dependencies: ["6FFEF77B6951C873"]
 			optional: true
-			id: "B9FF55227DAD26D0"
+			id: "39FF55227DAD26D0"
 			tasks: [
 				{
-					id: "53D19C4451C88E9F"
+					id: "31FB45999672F9A5"
 					type: "kill"
 					entity: "cataclysm:ignis"
 					value: 1L
@@ -205,12 +221,12 @@
 			]
 			rewards: [
 				{
-					id: "8276F44C74338EFE"
+					id: "5FA2873AC5A6819F"
 					type: "random"
 					table_id: 1511911973849219147L
 				}
 				{
-					id: "A2F3045C445BD53E"
+					id: "3F9383EADE44F06E"
 					type: "xp"
 					xp: 300
 				}
@@ -221,13 +237,14 @@
 			icon: "minecraft:nether_star"
 			x: 4.5d
 			y: 0.0d
+			subtitle: "Defeat it."
 			description: ["The Wither is a lesson. Many learn it only once.", "Defeat it."]
-			dependencies: ["EFFEF77B6951C873"]
+			dependencies: ["6FFEF77B6951C873"]
 			optional: true
-			id: "CDAD7111C83593BE"
+			id: "4DAD7111C83593BE"
 			tasks: [
 				{
-					id: "19876149A1C56806"
+					id: "41D38F6ACA7475B2"
 					type: "kill"
 					entity: "minecraft:wither"
 					value: 1L
@@ -235,33 +252,92 @@
 			]
 			rewards: [
 				{
-					id: "A9634CB6A480746A"
+					id: "15CD08ED720801FA"
 					type: "item"
-					item: {id: "lightmanscurrency:coin_gold", Count: 1}
-					count: 2
+					item: {id: "minecraft:emerald", Count: 1}
+					count: 8
 				}
 				{
-					id: "16FC86E66924140B"
+					id: "7FB060AA13D2E840"
 					type: "xp"
 					xp: 300
 				}
 			]
 		}
 		{
-			title: "Forgefather"
-			icon: "crownfall:forgefather_spawn_egg"
+			title: "Prepare for the Forgefather"
+			icon: "crownfall:emberforged_chestplate"
 			x: 4.5d
 			y: 1.5d
+			subtitle: "Gear check before the Forgefather"
+			description: [
+				"&6Recommended level: &f40-46"
+				"&6Armor: &fFull Emberforged Steel (netherite scrap allowed)."
+				"&6Weapon: &fEmberforged longsword, mace or warhammer, plus a shield."
+				"&6Bring: &fFire resistance potions, healing potions, golden apples, plenty of food."
+				"&6Trinkets: &fClan Ring, Forgeheart Signet (fire resist), Smith's Apron Belt."
+				"&aTip: Watch the floor: his hammer slams send lava along channels. Step onto safe stone, never stand in a channel."
+				"&aTip: Keep moving between slams. He is slow to wind up; hit him in the recovery."
+				"&aTip: At half health he overheats: vents open and he gets faster. Use fire resistance and keep calm."
+			]
+			dependencies: ["5D0AA3B150A12C25", "476B73A1D2BF8641"]
+			id: "249DEF39D367DCB5"
+			tasks: [
+				{
+					id: "2AD43E40A6F89F04"
+					type: "item"
+					item: {id: "crownfall:emberforged_helmet", Count: 1}
+					count: 1L
+				}
+				{
+					id: "15F8899490BEB8D5"
+					type: "item"
+					item: {id: "crownfall:emberforged_chestplate", Count: 1}
+					count: 1L
+				}
+				{
+					id: "10456F912AE89A84"
+					type: "item"
+					item: {id: "crownfall:emberforged_leggings", Count: 1}
+					count: 1L
+				}
+				{
+					id: "5D612F377E39934D"
+					type: "item"
+					item: {id: "crownfall:emberforged_boots", Count: 1}
+					count: 1L
+				}
+				{
+					id: "15E3E16496419D10"
+					type: "item"
+					item: {id: "crownfall:emberforged_shield", Count: 1}
+					count: 1L
+				}
+			]
+			rewards: [
+				{
+					id: "22433E5759A48B9F"
+					type: "random"
+					table_id: 3229382233231291281L
+				}
+			]
+		}
+		{
+			title: "Forgefather"
+			icon: "crownfall:forgefather_spawn_egg"
+			x: 6.0d
+			y: 0.0d
+			subtitle: "Put Brannoc Deepforge to rest."
 			description: [
 				"\"I made it too well. That was always my problem.\""
 				"Put Brannoc Deepforge to rest."
 			]
-			dependencies: ["DD0AA3B150A12C25", "476B73A1D2BF8641"]
+			dependencies: ["249DEF39D367DCB5"]
 			size: 1.5d
-			id: "CBAEDF879E7581A2"
+			id: "4BAEDF879E7581A2"
 			tasks: [
 				{
-					id: "A256B744E8EC9A7E"
+					id: "5789AD7B526E587C"
 					type: "kill"
 					entity: "crownfall:forgefather"
 					value: 1L
@@ -269,12 +345,12 @@
 			]
 			rewards: [
 				{
-					id: "E771175E1F4690CA"
+					id: "1328C9DC9E1A9291"
 					type: "random"
 					table_id: 1511911973849219147L
 				}
 				{
-					id: "5F63C642C57882CF"
+					id: "3A00C439B2A20B14"
 					type: "xp"
 					xp: 500
 				}
@@ -283,37 +359,38 @@
 		{
 			title: "The Shard of Fire"
 			icon: "crownfall:shard_of_fire"
-			x: 6.0d
+			x: 7.5d
 			y: 0.0d
+			subtitle: "The sky realms open."
 			description: [
 				"A tiny unfinished ring, sized for a child, comes with it. You keep it close."
 				"The sky realms open."
 			]
-			dependencies: ["CBAEDF879E7581A2"]
+			dependencies: ["4BAEDF879E7581A2"]
 			size: 1.25d
 			id: "6D1C8104FEC46E1B"
 			tasks: [
 				{
-					id: "E637EBD39739CC90"
+					id: "6637EBD39739CC90"
 					type: "item"
 					item: {id: "crownfall:shard_of_fire", Count: 1}
 					count: 1L
 				}
 				{
-					id: "B49045E32CC0E6FC"
+					id: "349045E32CC0E6FC"
 					type: "gamestage"
 					stage: "crownfall:gate_4"
 				}
 			]
 			rewards: [
 				{
-					id: "A225849DF5244A22"
+					id: "1225849DF5244A22"
 					type: "item"
-					item: {id: "lightmanscurrency:coin_gold", Count: 1}
-					count: 3
+					item: {id: "minecraft:emerald", Count: 1}
+					count: 12
 				}
 				{
-					id: "DB2B97FD80D1654D"
+					id: "5B2B97FD80D1654D"
 					type: "xp"
 					xp: 450
 				}

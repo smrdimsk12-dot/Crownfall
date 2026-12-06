@@ -1,0 +1,29 @@
+{
+  "name": "Professions",
+  "category": "crownfall:skills",
+  "icon": "minecraft:iron_pickaxe",
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "Everyday activities train their own tracks, each with a bonus:",
+      "title": "Professions"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "- $(bold)Mining$(): mining speed, ore yield.$(br)- $(bold)Woodcutting$(): chop speed, log yield.$(br)- $(bold)Farming$(): crop yield, growth rate.$(br)- $(bold)Fishing$(): bite rate, treasure chance.$(br)- $(bold)Cooking$(): cooking speed, saturation."
+    },
+    {
+      "type": "patchouli:text",
+      "text": "- $(bold)Smithing$(): anvil and smithing-table work, repair quality, gear durability.$(br)- $(bold)Alchemy$(): potion duration and potency.$(br)- $(bold)Bartering$(): villager trade prices, restock speed.$(br)- $(bold)Agility$(): sprinting, swimming and climbing; movement speed, fall damage."
+    },
+    {
+      "type": "patchouli:text",
+      "text": "A banner shows \"<Skill> Lv N\" when one levels, and you get points to spend on that track.$(br2)Your class perks stack with these. A Miner who digs trains Mining and gets the class bonus too."
+    },
+    {
+      "type": "patchouli:text",
+      "text": "The quest chapter $(bold)Skills and Professions$() rewards you for training each one."
+    }
+  ],
+  "sortnum": 3
+}

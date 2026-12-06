@@ -1,0 +1,21 @@
+{
+  "name": "The Pilgrim Merchant",
+  "category": "crownfall:gear",
+  "icon": "minecraft:emerald",
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "A wandering merchant (he turns up like a wandering trader) sells for $(bold)emeralds$(). His stock changes.",
+      "title": "The Pilgrim Merchant"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "He sells:$(br)- Adventurer's Packs (always) and Veteran's Packs$(br)- A Dungeon Atlas$(br)- Recipe Scrolls, Skill Tomes and Respec Scrolls$(br)- Trinkets such as the Copper Band, Lucky Horseshoe and Pilgrim's Pendant$(br)- Bread and arrows"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "Villagers also trade. A $(bold)Merchant$() class and the $(bold)Bartering$() profession lower prices: $(l:crownfall:skills/professions)Professions$(/l).$(br2)$(bold)Ser Aldric$() and the pilgrims will mention places worth a visit."
+    }
+  ],
+  "sortnum": 5
+}

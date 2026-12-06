@@ -8,7 +8,7 @@ def seq(key, title, icon, rows, pre):
     return chapter(pre + key, title, icon, qs)
 
 K = [
- ("banner", "The Banner of the Realm", ["Plant the banner on bare ground, and call it home.", "Aldric: \"Every kingdom starts with a flag and a lie.\""], item("crownfall:banner_of_the_realm_item"), [coins("silver", 1), xpr(60)]),
+ ("banner", "The Banner of the Realm", ["Plant the banner on bare ground, and call it home.", "Aldric: \"Every kingdom starts with a flag and a lie.\"", "&eCraft it:&f a blue banner, a gold ingot and an emerald."], item("crownfall:banner_of_the_realm_item"), [coins("silver", 1), xpr(60)]),
  ("hall", "Raise a Town Hall", ["A hall with a roof is a promise.", "Place a Town Hall."], item("minecolonies:blockhuttownhall"), [coins("silver", 2), xpr(80)]),
  ("builder", "A Builder's Hut", ["Every town needs hammers.", "Place a Builder's Hut."], item("minecolonies:blockhutbuilder"), [xpr(60)]),
  ("citizen", "First Citizens", ["They arrive hungry and hopeful.", "Hire your first citizens."], check(), [coins("silver", 2)]),
@@ -35,7 +35,7 @@ K = [
  ("school", "The School", ["Teach the children the old songs.", "Place a school."], item("minecolonies:blockhutschool"), [coins("silver", 3)]),
  ("mine", "A Miner's Hut", ["Deep seams, deep pride.", "Place a Miner's Hut."], item("minecolonies:blockhutminer"), [coins("silver", 3)]),
  ("smithy", "The Blacksmith", ["Anvils for the town.", "Place a blacksmith."], item("minecolonies:blockhutblacksmith"), [coins("silver", 3)]),
- ("home", "Home at Last", ["You sit on the town hall steps. Somewhere, a kettle is singing.", "Spend a night in your kingdom."], adv("minecraft:adventure/sleep_in_bed"), [crate("crate_t4"), xpr(200)]),
+ ("home", "Home at Last", ["You sit on the town hall steps. Somewhere, a kettle is singing.", "Live in your kingdom for a while (play three hours)."], stat("minecraft:play_time", 216000), [crate("crate_t4"), xpr(200)]),
  ("crown", "A Crown for the Realm", ["The Crown can sit on your head, or on your kingdom's.", "Place the Crown in your throne room."], check(), [crate("crate_t8")]),
 ]
 kingdom = seq("kingdom", "Your Kingdom", "minecraft:white_banner", K, "k_")

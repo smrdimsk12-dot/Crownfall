@@ -1,0 +1,21 @@
+{
+  "name": "T1: The Bandit Lord",
+  "category": "crownfall:bosses",
+  "icon": "crownfall:squires_spurs",
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "$(bold)Where:$() the Bandit Fort (Overworld), Lord's Hall.$(br)$(bold)Level:$() 15. $(bold)Health:$() 500. $(bold)Phases:$() 2.$(br2)He was a knight of the Crown who took to the road to feed his starving village. He teaches you to $(bold)dodge$().",
+      "title": "T1: The Bandit Lord"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "$(bold)Fight$()$(br)- Every attack is slow and big. Watch the wind-up, then roll.$(br)- His overhead slam sticks the cleaver in the ground: the best moment to hit back.$(br)- At half health he throws his buckler away and fights two-handed, faster."
+    },
+    {
+      "type": "patchouli:text",
+      "text": "$(bold)Prepare:$() Squire's Steel armour, a shield or a bow, food.$(br2)$(bold)Drops:$() iron and emeralds, a chance for a Squire's Steel weapon and armour piece, a keepsake, the $(bold)Squire's Spurs$() (gate 1) and a Veteran's Pack.$(br2)Next: $(l:crownfall:bosses/fallen_paladin)The Fallen Paladin$(/l)."
+    }
+  ],
+  "sortnum": 2
+}
