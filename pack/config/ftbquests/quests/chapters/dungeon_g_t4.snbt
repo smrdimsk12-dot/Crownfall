@@ -61,7 +61,7 @@
 				{
 					id: "13C0E51D71CA88C6"
 					type: "kill"
-					entity: "crownfall:deepforge_dwarf"
+					entity: "crownfall:dwarven_automaton"
 					value: 6L
 				}
 			]

@@ -46,7 +46,7 @@ t3 = mk("g_t3", "Delving III: Mega-Dungeons", "minecraft:chiseled_stone_bricks",
 ])
 t4 = mk("g_t4", "Delving IV: Fire and Forge", "minecraft:blackstone", 4, [
  ("rails", "Rail-Cart Dungeons", "Mine carts with grudges.", "crownfall:great_forge", kill("crownfall:dwarven_automaton", 6)),
- ("basalt", "Basalt Cities", "Empty streets, lit windows.", "crownfall:great_forge", kill("crownfall:deepforge_dwarf", 6)),
+ ("basalt", "Basalt Cities", "Empty streets, lit windows.", "crownfall:great_forge", kill("crownfall:dwarven_automaton", 6)),
  ("fortress", "Nether Fortresses", "Bricks and blazes.", "minecraft:fortress", kill("minecraft:blaze", 6)),
  ("bastion", "Bastions", "Gold and piglins.", "minecraft:bastion_remnant", kill("minecraft:piglin_brute", 4)),
  ("ruined_n", "Ruined Nether Portals", "Someone left in a hurry.", "minecraft:ruined_portal_nether", None),

@@ -11,3 +11,8 @@ ServerEvents.recipes(event => {
   frame('shattered_sky_portal_frame', 'minecraft:quartz_bricks', 'minecraft:gold_block')            // Shard of Water (Drowned King)
   frame('throne_gate_frame', 'minecraft:end_stone_bricks', 'minecraft:gold_block')                  // Heart of the End + all five Shards
 })
+
+// The Banner of the Realm had no source, so the whole Kingdom quest chapter (it is the first quest) was stuck.
+ServerEvents.recipes(event => {
+  event.shapeless('crownfall:banner_of_the_realm_item', ['minecraft:blue_banner', 'minecraft:gold_ingot', 'minecraft:emerald']).id('crownfall:banner_of_the_realm')
+})

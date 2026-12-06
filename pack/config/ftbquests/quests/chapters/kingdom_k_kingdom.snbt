@@ -14,10 +14,10 @@
 			icon: "minecraft:white_banner"
 			x: 0.0d
 			y: 0.0d
-			subtitle: "Aldric: \"Every kingdom starts with a flag and a lie.\""
 			description: [
 				"Plant the banner on bare ground, and call it home."
 				"Aldric: \"Every kingdom starts with a flag and a lie.\""
+				"&eCraft it:&f a blue banner, a gold ingot and an emerald."
 			]
 			id: "19F4B32AD3AB51AB"
 			tasks: [

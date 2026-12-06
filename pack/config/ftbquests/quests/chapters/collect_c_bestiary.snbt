@@ -318,41 +318,10 @@
 			]
 		}
 		{
-			title: "Deepforge Dwarf"
-			icon: "crownfall:deepforge_dwarf_spawn_egg"
-			x: 3.0d
-			y: -1.5d
-			subtitle: "Defeat a Deepforge Dwarf to record it."
-			description: ["Proud smiths, gone mad.", "Defeat a Deepforge Dwarf to record it."]
-			dependencies: ["4B2518DEF32BF4C3"]
-			id: "134BA2FF883DA585"
-			tasks: [
-				{
-					id: "3FA090C0AD309FEA"
-					type: "kill"
-					entity: "crownfall:deepforge_dwarf"
-					value: 3L
-				}
-			]
-			rewards: [
-				{
-					id: "224AFC6809E98948"
-					type: "item"
-					item: {id: "minecraft:emerald", Count: 1}
-					count: 7
-				}
-				{
-					id: "6FA72AB9F3E823E2"
-					type: "xp"
-					xp: 80
-				}
-			]
-		}
-		{
 			title: "Dwarven Automaton"
 			icon: "crownfall:dwarven_automaton_spawn_egg"
 			x: 3.0d
-			y: 0.0d
+			y: -1.5d
 			subtitle: "Defeat a Dwarven Automaton to record it."
 			description: ["Running its route forever.", "Defeat a Dwarven Automaton to record it."]
 			dependencies: ["4B2518DEF32BF4C3"]
@@ -383,7 +352,7 @@
 			title: "Ember Salamander"
 			icon: "crownfall:ember_salamander_spawn_egg"
 			x: 3.0d
-			y: 1.5d
+			y: 0.0d
 			subtitle: "Defeat a Ember Salamander to record it."
 			description: ["Lava's favourite pet.", "Defeat a Ember Salamander to record it."]
 			dependencies: ["4B2518DEF32BF4C3"]
@@ -414,7 +383,7 @@
 			title: "Coral Knight"
 			icon: "crownfall:coral_knight_spawn_egg"
 			x: 3.0d
-			y: 3.0d
+			y: 1.5d
 			subtitle: "Defeat a Coral Knight to record it."
 			description: ["An honour guard, overgrown.", "Defeat a Coral Knight to record it."]
 			dependencies: ["4B2518DEF32BF4C3"]
@@ -445,7 +414,7 @@
 			title: "Tide Wraith"
 			icon: "crownfall:tide_wraith_spawn_egg"
 			x: 3.0d
-			y: 4.5d
+			y: 3.0d
 			subtitle: "Defeat a Tide Wraith to record it."
 			description: ["Drowned sailors.", "Defeat a Tide Wraith to record it."]
 			dependencies: ["4B2518DEF32BF4C3"]
@@ -475,8 +444,8 @@
 		{
 			title: "Hollow Cultist"
 			icon: "crownfall:hollow_cultist_spawn_egg"
-			x: 4.5d
-			y: -4.5d
+			x: 3.0d
+			y: 4.5d
 			subtitle: "Defeat a Hollow Cultist to record it."
 			description: ["A name nobody remembers.", "Defeat a Hollow Cultist to record it."]
 			dependencies: ["4B2518DEF32BF4C3"]
@@ -507,7 +476,7 @@
 			title: "Grave Hound"
 			icon: "crownfall:grave_hound_spawn_egg"
 			x: 4.5d
-			y: -3.0d
+			y: -4.5d
 			subtitle: "Defeat a Grave Hound to record it."
 			description: ["Loyal past death.", "Defeat a Grave Hound to record it."]
 			dependencies: ["4B2518DEF32BF4C3"]
@@ -538,7 +507,7 @@
 			title: "Crypt Lantern"
 			icon: "crownfall:crypt_lantern_spawn_egg"
 			x: 4.5d
-			y: -1.5d
+			y: -3.0d
 			subtitle: "Defeat a Crypt Lantern to record it."
 			description: ["A light that leads you down.", "Defeat a Crypt Lantern to record it."]
 			dependencies: ["4B2518DEF32BF4C3"]
@@ -569,7 +538,7 @@
 			title: "Hollow Soldier"
 			icon: "crownfall:hollow_soldier_spawn_egg"
 			x: 4.5d
-			y: 0.0d
+			y: -1.5d
 			subtitle: "Defeat a Hollow Soldier to record it."
 			description: ["A suit of armor, nothing inside.", "Defeat a Hollow Soldier to record it."]
 			dependencies: ["4B2518DEF32BF4C3"]
@@ -600,7 +569,7 @@
 			title: "Sky Harpy"
 			icon: "crownfall:sky_harpy_spawn_egg"
 			x: 4.5d
-			y: 1.5d
+			y: 0.0d
 			subtitle: "Defeat a Sky Harpy to record it."
 			description: ["Screech and swoop.", "Defeat a Sky Harpy to record it."]
 			dependencies: ["4B2518DEF32BF4C3"]
@@ -631,7 +600,7 @@
 			title: "Storm Elemental"
 			icon: "crownfall:storm_elemental_spawn_egg"
 			x: 4.5d
-			y: 3.0d
+			y: 1.5d
 			subtitle: "Defeat a Storm Elemental to record it."
 			description: ["Thunder with a temper.", "Defeat a Storm Elemental to record it."]
 			dependencies: ["4B2518DEF32BF4C3"]
@@ -662,7 +631,7 @@
 			title: "Forest Deer"
 			icon: "crownfall:forest_deer_spawn_egg"
 			x: 4.5d
-			y: 4.5d
+			y: 3.0d
 			subtitle: "Spot one. Observe, do not harm."
 			description: ["Quiet, wide-eyed, rare luck.", "Spot one. Observe, do not harm."]
 			dependencies: ["4B2518DEF32BF4C3"]
@@ -685,8 +654,8 @@
 		{
 			title: "Glowmoth"
 			icon: "crownfall:glowmoth_spawn_egg"
-			x: 6.0d
-			y: -3.75d
+			x: 4.5d
+			y: 4.5d
 			subtitle: "Spot one. Observe, do not harm."
 			description: ["A tiny lamp that follows you.", "Spot one. Observe, do not harm."]
 			dependencies: ["4B2518DEF32BF4C3"]
@@ -710,7 +679,7 @@
 			title: "River Otter"
 			icon: "crownfall:river_otter_spawn_egg"
 			x: 6.0d
-			y: -2.25d
+			y: -3.0d
 			subtitle: "Spot one. Observe, do not harm."
 			description: ["A fish thief and a friend.", "Spot one. Observe, do not harm."]
 			dependencies: ["4B2518DEF32BF4C3"]
@@ -734,7 +703,7 @@
 			title: "Lantern-Fish"
 			icon: "crownfall:lantern_fish_spawn_egg"
 			x: 6.0d
-			y: -0.75d
+			y: -1.5d
 			subtitle: "Spot one. Observe, do not harm."
 			description: ["A lamp in the deep.", "Spot one. Observe, do not harm."]
 			dependencies: ["4B2518DEF32BF4C3"]
@@ -758,7 +727,7 @@
 			title: "Grey Stag"
 			icon: "crownfall:grey_stag_spawn_egg"
 			x: 6.0d
-			y: 0.75d
+			y: 0.0d
 			subtitle: "Spot one. Observe, do not harm."
 			description: ["The forest's spirit; just look.", "Spot one. Observe, do not harm."]
 			dependencies: ["4B2518DEF32BF4C3"]
@@ -782,7 +751,7 @@
 			title: "Sky Whale"
 			icon: "crownfall:sky_whale_spawn_egg"
 			x: 6.0d
-			y: 2.25d
+			y: 1.5d
 			subtitle: "Spot one. Observe, do not harm."
 			description: ["Gentle, huge and lonely.", "Spot one. Observe, do not harm."]
 			dependencies: ["4B2518DEF32BF4C3"]
@@ -806,7 +775,7 @@
 			title: "Cliff Goat"
 			icon: "crownfall:cliff_goat_spawn_egg"
 			x: 6.0d
-			y: 3.75d
+			y: 3.0d
 			subtitle: "Spot one. Observe, do not harm."
 			description: ["Impossible climbs, little care.", "Spot one. Observe, do not harm."]
 			dependencies: ["4B2518DEF32BF4C3"]
@@ -846,7 +815,6 @@
 				"5A98AD103C121A2D"
 				"55EE4F524E9B5B66"
 				"5F73B6B99237983E"
-				"134BA2FF883DA585"
 				"4136ED62B791DB56"
 				"7ABE3005A801EF1F"
 				"1AE7205FB4007BCD"

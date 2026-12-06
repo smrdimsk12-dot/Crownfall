@@ -8,7 +8,7 @@ def seq(key, title, icon, rows, pre):
     return chapter(pre + key, title, icon, qs)
 
 K = [
- ("banner", "The Banner of the Realm", ["Plant the banner on bare ground, and call it home.", "Aldric: \"Every kingdom starts with a flag and a lie.\""], item("crownfall:banner_of_the_realm_item"), [coins("silver", 1), xpr(60)]),
+ ("banner", "The Banner of the Realm", ["Plant the banner on bare ground, and call it home.", "Aldric: \"Every kingdom starts with a flag and a lie.\"", "&eCraft it:&f a blue banner, a gold ingot and an emerald."], item("crownfall:banner_of_the_realm_item"), [coins("silver", 1), xpr(60)]),
  ("hall", "Raise a Town Hall", ["A hall with a roof is a promise.", "Place a Town Hall."], item("minecolonies:blockhuttownhall"), [coins("silver", 2), xpr(80)]),
  ("builder", "A Builder's Hut", ["Every town needs hammers.", "Place a Builder's Hut."], item("minecolonies:blockhutbuilder"), [xpr(60)]),
  ("citizen", "First Citizens", ["They arrive hungry and hopeful.", "Hire your first citizens."], check(), [coins("silver", 2)]),

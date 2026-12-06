@@ -54,7 +54,7 @@ hash = "c9287c81227af38224e7e7e34d511cf530298260ed72f63408cd4774cc2b4305"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/collect_c_bestiary.snbt"
-hash = "f59b656df8103e124fced1bbf47e3c336bbdc9c006f65dea8e7693693b48c9c2"
+hash = "d67591cf584e60f6804c4c387ab88ff482231bec714198999b44044f53494ebf"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/collect_c_oaths.snbt"
@@ -154,7 +154,7 @@ hash = "426ed1d4740a698e8b4fa991f1f750c2475f8ba873c240338c65322b373bc0fa"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/dungeon_g_t4.snbt"
-hash = "e1e7d55811cec5335b312a17a4f3c593f238f48c028893a0cc30eda290b13bb1"
+hash = "823b19d9686d055aa153d5d275605758c822311c01e54f3e1f3302488c19803f"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/dungeon_g_t5.snbt"
@@ -166,7 +166,7 @@ hash = "ad4179f17da77dc950252b009ae1cb1cf39d8a8435f34a17b620e79dd30764d7"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/kingdom_k_kingdom.snbt"
-hash = "5185b1c12f3df65f6ffda0fb2d4be7fd3a74ec566f05d31dd5aa5a5af735f3fb"
+hash = "a57cab21f7bbef390d7eb94fb783c11de4a7407ef98fd22118c0e4d6a8199f17"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/magic_m_magic.snbt"
@@ -190,7 +190,7 @@ hash = "767be00869a3a628f044800ff6a6d901d322ce19a3e5342e9112ba44e86e03fb"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/main_t4.snbt"
-hash = "449b99a35b6c7fa82747bb56f5e156951683a7a3c6f5805496810c54c97fface"
+hash = "fb60ca5046cfe48c597cea673a0b7a2929a572dbe19a47b2e8905ede9c72e00b"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/main_t5.snbt"
@@ -349,6 +349,10 @@ file = "config/jade/plugins.json"
 hash = "01a4da5ea52d0fac907b84a6613c95bbfae5bb69b41f6e3eedf41564f4ff39c0"
 
 [[files]]
+file = "config/lootintegrations.json"
+hash = "43b61400cde1f93785faa1c5ac6049690f7ab6a06dac29b4a9ad0d0a7bec141c"
+
+[[files]]
 file = "config/modernfix-mixins.properties"
 hash = "7b3e2c3e8af60feabf0f7822f3578ba20372ab8bb850271caa260fee068349d0"
 
@@ -453,6 +457,10 @@ file = "kubejs/data/undergarden/leveling_settings/dimensions/undergarden.json"
 hash = "8c1d5b58754ddf6fd22fe601ca333bce9fc7af75dc793e59e12afbaa8e4d133b"
 
 [[files]]
+file = "kubejs/server_scripts/crownfall/apoth_materials.js"
+hash = "dfb1602999041eae418f62ad7fe160c291fde9deb0447d0f00be922049371660"
+
+[[files]]
 file = "kubejs/server_scripts/crownfall/gates.js"
 hash = "a2723276e73e37e6d0b578724b6a291852d611c70c993a53b748dd70c7e30513"
 
@@ -478,7 +486,7 @@ hash = "5ce617a63bfb99ed3fb24c65fc17e41d94a9fbfc764fd32f72d12dba2b28151c"
 
 [[files]]
 file = "kubejs/server_scripts/crownfall/portal_recipes.js"
-hash = "b9ace1b90115772982698d329c33716efd96dc1bf18b8221d40b1378aeee545d"
+hash = "811973dec977d406ef622d6c840cc779832b8ceca81d29f19b890c5f2aac53b4"
 
 [[files]]
 file = "kubejs/server_scripts/no_dragons.js"
@@ -570,6 +578,11 @@ metafile = true
 [[files]]
 file = "mods/apotheosis.pw.toml"
 hash = "c281ef574be46e4df3f7ed04b0a4b5f6d1b2a836b7d1d94c4a30be9c85d3adcb"
+metafile = true
+
+[[files]]
+file = "mods/apotheotic-additions.pw.toml"
+hash = "0fad8186fbeb910463e8b34629543c8d15c68baaa558b1501ccdc3caf15abeed"
 metafile = true
 
 [[files]]

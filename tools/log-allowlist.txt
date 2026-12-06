@@ -67,3 +67,8 @@ compatibility is not enabled for Better Village and
 Error calculating default weights for item unknown_sword
 # 0.5.0-alpha.2: an allay saved in a structure template with the pre-1.20 vibration format (harmless; seen after the spawn moved to a village)
 No key selector in MapLike
+# 0.5.0-alpha.17: Apotheotic Additions ships Alex's Mobs capsid recipes for its own items and two affixes that use
+# Aquamirae effects missing from Aquamirae 7.1 (armor_decrease, strong_armor): only those recipes/affixes are skipped
+Couldn't parse capsid recipe apotheotic_additions:
+Unknown registry key in ResourceKey.*mob_effect.*: aquamirae:(armor_decrease|strong_armor)
+Failed parsing affixes file apotheotic_additions:

@@ -165,14 +165,14 @@
 			]
 		}
 		{
-			title: "Deepforge Dwarves"
-			icon: "crownfall:deepforge_dwarf_spawn_egg"
+			title: "Salamanders in the Forges"
+			icon: "crownfall:ember_salamander_spawn_egg"
 			x: 3.0d
 			y: 1.5d
-			subtitle: "Hold off the mad deepforge dwarves."
+			subtitle: "Drive the ember salamanders out of the Highlands."
 			description: [
-				"Aldric: \"They were proud of their craft. They'd have been proud of you, too.\""
-				"Hold off the mad deepforge dwarves."
+				"Aldric: \"The dwarves were proud of their forges. Now the salamanders nest in them.\""
+				"Drive the ember salamanders out of the Highlands."
 			]
 			dependencies: ["78FC6AAC25AA70B9"]
 			id: "476B73A1D2BF8641"
@@ -180,7 +180,7 @@
 				{
 					id: "1F5F001AF3B031FD"
 					type: "kill"
-					entity: "crownfall:deepforge_dwarf"
+					entity: "crownfall:ember_salamander"
 					value: 8L
 				}
 			]
