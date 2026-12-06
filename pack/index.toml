@@ -10,7 +10,7 @@ hash = "ca4e0ca0ddb7905b5e2e30dee6f4f1f530157b8fd4896c2755a2a29fc9664ed8"
 
 [[files]]
 file = "config/apotheosis/adventure.cfg"
-hash = "7e2bd4000767b2dd1e660b9846719a567697a2790d48a689c7c6e353e7f22945"
+hash = "c1ccc9d0e5209d4f9202a495cd7f8be821a158b6a235a3f572f3956d1d026ba8"
 
 [[files]]
 file = "config/ascend/common.toml"
