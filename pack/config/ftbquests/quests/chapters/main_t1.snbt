@@ -344,19 +344,16 @@
 			icon: "waystones:waystone"
 			x: 9.0d
 			y: 0.75d
-			subtitle: "Find your first waystone and wake it."
 			description: [
 				"Waystones hum as you pass. They know a squire when they feel one."
-				"Find your first waystone and wake it."
+				"Find your first waystone (most villages have one) and right-click it to wake it, then tick this quest."
 			]
 			dependencies: ["4FE14320FDDABF10"]
 			id: "10057D584EE5E1D5"
 			tasks: [
 				{
 					id: "1021F9EB2974A358"
-					type: "advancement"
-					advancement: "minecraft:adventure/adventuring_time"
-					criterion: ""
+					type: "checkmark"
 				}
 			]
 			rewards: [

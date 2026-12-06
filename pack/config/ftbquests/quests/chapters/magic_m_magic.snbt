@@ -45,7 +45,7 @@
 		{
 			title: "Novice Spellbook"
 			x: 1.5d
-			y: -1.5d
+			y: -2.25d
 			subtitle: "Craft a spell book."
 			description: ["Pages that hum.", "Craft a spell book."]
 			dependencies: ["1EEBB77CA9B2D236"]
@@ -93,7 +93,7 @@
 		{
 			title: "Worn Notebook"
 			x: 1.5d
-			y: 0.0d
+			y: -0.75d
 			subtitle: "Craft a worn notebook."
 			description: ["Ars Nouveau begins with a book and a promise.", "Craft a worn notebook."]
 			dependencies: ["1EEBB77CA9B2D236"]
@@ -141,7 +141,7 @@
 		{
 			title: "Novice Caster"
 			x: 4.5d
-			y: -0.75d
+			y: 0.0d
 			subtitle: "Craft a novice spell book."
 			description: ["Ars Nouveau spell, first cast.", "Craft a novice spell book."]
 			dependencies: ["37DE3EB89204CFFF"]
@@ -537,16 +537,16 @@
 		{
 			title: "Hexerei"
 			x: 1.5d
-			y: 1.5d
-			subtitle: "Craft a hexerei broom."
-			description: ["A broom, a book, a cauldron.", "Craft a hexerei broom."]
+			y: 0.75d
+			subtitle: "Craft a willow broom."
+			description: ["A broom, a book, a cauldron.", "Craft a willow broom."]
 			dependencies: ["1EEBB77CA9B2D236"]
 			id: "69411C220E657678"
 			tasks: [
 				{
 					id: "4C51895A2BB1BD54"
 					type: "item"
-					item: {id: "hexerei:broom", Count: 1}
+					item: {id: "hexerei:willow_broom", Count: 1}
 					count: 1L
 				}
 			]
@@ -561,11 +561,11 @@
 		}
 		{
 			title: "Occultism"
-			x: 3.0d
+			x: 1.5d
 			y: 2.25d
 			subtitle: "Craft a ritual dowsing rod."
 			description: ["The deep rites.", "Craft a ritual dowsing rod."]
-			dependencies: ["69411C220E657678"]
+			dependencies: ["1EEBB77CA9B2D236"]
 			id: "1FE949C37CA91115"
 			tasks: [
 				{
@@ -586,8 +586,8 @@
 		}
 		{
 			title: "Forbidden Arcanus"
-			x: 4.5d
-			y: 0.75d
+			x: 3.0d
+			y: 2.25d
 			subtitle: "Craft a hephaestus forge."
 			description: ["Knowledge has a price.", "Craft a hephaestus forge."]
 			dependencies: ["1FE949C37CA91115"]

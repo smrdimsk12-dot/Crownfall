@@ -16,10 +16,10 @@
 			icon: "minecraft:diamond"
 			x: 0.0d
 			y: 0.0d
-			subtitle: "Step through, carefully."
 			description: [
 				"A portal of vines and diamonds, a lightning bolt to light it."
 				"Step through, carefully."
+				"&eHow to get there:&f dig a 2x2 pool of water, plant flowers or grass on every block around it, then throw a diamond into the water."
 			]
 			id: "15B6369C1A679140"
 			tasks: [

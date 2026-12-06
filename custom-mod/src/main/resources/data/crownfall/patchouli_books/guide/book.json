@@ -6,6 +6,7 @@
   "model": "patchouli:book_brown",
   "show_progress": false,
   "show_toasts": false,
+  "use_resource_pack": true,
   "pause_game": false,
   "i18n": false,
   "text_overflow_mode": "resize",

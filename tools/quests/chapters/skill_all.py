@@ -3,7 +3,7 @@ from qdsl import *
 def S(key, title, icon, rows):
     qs = []
     for i, (k, name, flav, goal, tier) in enumerate(rows):
-        qs.append(Q(k, name, flav if isinstance(flav, list) else [flav], goal, [crate("crate_t%d" % tier), xpr(30 + 20 * tier)] if i % 3 == 2 else [coins("copper" if tier < 2 else "silver", 4 + 2 * tier), xpr(30 + 20 * tier)], after=[] if i == 0 else None, icon=icon))
+        qs.append(Q(k, name, flav if isinstance(flav, list) else [flav], goal, [crate("crate_t%d" % tier), xpr(30 + 20 * tier)] if i % 3 == 2 else [coins("copper" if tier < 2 else "silver", 4 + 2 * tier), xpr(30 + 20 * tier)], after=[] if i == 0 else [rows[0][0]], icon=icon))  # side goals: each only needs the first (hard advancements no longer block the rest)
     return chapter("s_" + key, title, icon, qs)
 
 cook = S("cooking", "Cooking and the Hearth", "farmersdelight:cooking_pot", [

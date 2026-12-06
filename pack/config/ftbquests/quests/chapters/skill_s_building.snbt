@@ -48,7 +48,7 @@
 			title: "Beaconator"
 			icon: "minecraft:bricks"
 			x: 1.5d
-			y: 0.0d
+			y: -3.75d
 			subtitle: "Create a beacon."
 			description: ["A pillar of light.", "Create a beacon."]
 			dependencies: ["11585237383D0492"]
@@ -78,11 +78,11 @@
 		{
 			title: "Macaw's Craft"
 			icon: "minecraft:bricks"
-			x: 3.0d
-			y: 0.0d
+			x: 1.5d
+			y: -2.25d
 			subtitle: "Craft a Macaw's door."
 			description: ["Fancy doors and fencing.", "Craft a Macaw's door."]
-			dependencies: ["2656523C2EBA6B13"]
+			dependencies: ["11585237383D0492"]
 			id: "556FD9B398B9EABE"
 			tasks: [
 				{
@@ -108,11 +108,11 @@
 		{
 			title: "Waystone Roads"
 			icon: "minecraft:bricks"
-			x: 4.5d
-			y: 0.0d
+			x: 1.5d
+			y: -0.75d
 			subtitle: "Craft a waystone."
 			description: ["Light the way.", "Craft a waystone."]
-			dependencies: ["556FD9B398B9EABE"]
+			dependencies: ["11585237383D0492"]
 			id: "4160DDC1549FAB30"
 			tasks: [
 				{
@@ -139,11 +139,11 @@
 		{
 			title: "Architect's Hand"
 			icon: "minecraft:bricks"
-			x: 6.0d
-			y: 0.0d
+			x: 1.5d
+			y: 0.75d
 			subtitle: "Craft an architect's cutter."
 			description: ["Domum Ornamentum carves your dreams.", "Craft an architect's cutter."]
-			dependencies: ["4160DDC1549FAB30"]
+			dependencies: ["11585237383D0492"]
 			id: "1A318CADF4DE95B9"
 			tasks: [
 				{
@@ -170,11 +170,11 @@
 		{
 			title: "Blueprint"
 			icon: "minecraft:bricks"
-			x: 7.5d
-			y: 0.0d
+			x: 1.5d
+			y: 2.25d
 			subtitle: "Craft a build tool."
 			description: ["A build tool, a promise.", "Craft a build tool."]
-			dependencies: ["1A318CADF4DE95B9"]
+			dependencies: ["11585237383D0492"]
 			id: "1E4110D32C257DAF"
 			tasks: [
 				{
@@ -200,11 +200,11 @@
 		{
 			title: "Handcrafted Home"
 			icon: "minecraft:bricks"
-			x: 9.0d
-			y: 0.0d
+			x: 1.5d
+			y: 3.75d
 			subtitle: "Craft a handcrafted bench."
 			description: ["Cosy tables, warm lamps.", "Craft a handcrafted bench."]
-			dependencies: ["1E4110D32C257DAF"]
+			dependencies: ["11585237383D0492"]
 			id: "416F32741615D410"
 			tasks: [
 				{

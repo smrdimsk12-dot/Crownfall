@@ -16,8 +16,11 @@
 			icon: "undergarden:catalyst"
 			x: 0.0d
 			y: 0.0d
-			subtitle: "Enter the Undergarden."
-			description: ["No sun, only bright mushrooms.", "Enter the Undergarden."]
+			description: [
+				"No sun, only bright mushrooms."
+				"Enter the Undergarden."
+				"&eHow to get there:&f build a Nether-style frame (4 wide, 5 tall) of Stone Bricks or Deepslate Bricks and right-click inside it with a Catalyst (check its recipe in JEI)."
+			]
 			id: "2A2FEA47667D110D"
 			tasks: [
 				{

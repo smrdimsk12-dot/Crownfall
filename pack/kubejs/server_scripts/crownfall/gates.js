@@ -66,6 +66,17 @@ global.CROWNFALL_GATE_BOSSES = GATE_BOSSES
 
 function gateStage(n) { return 'crownfall:gate_' + n }
 
+// FTB Quests (without FTB XMod Compat) reads quest "stage" tasks from vanilla entity tags (/tag), not from
+// Game Stages. Mirror every gate stage onto the player's entity tags so the gate quests tick off.
+// Runs on login, on every grant and from /crownfall gate, so players who already beat a boss catch up.
+global.crownfallSyncGateTags = player => {
+  for (let i = 1; i <= FINAL_GATE; i++) {
+    let s = gateStage(i)
+    if ($GameStageHelper.hasStage(player, s)) player.addTag(s)
+    else player.removeTag(s)
+  }
+}
+
 // Grants gate n (and only if the player has gate n-1). Returns true if new.
 global.crownfallGrantGate = (player, n, why) => {
   if (n < 1 || n > FINAL_GATE) return false
@@ -76,6 +87,7 @@ global.crownfallGrantGate = (player, n, why) => {
     return false
   }
   $GameStageHelper.addStage(player, stage)
+  global.crownfallSyncGateTags(player)
   if (n == FINAL_GATE) player.tell(Text.gold('The Crown of Dawn is whole. The realm remembers you.').bold())
   else player.tell(Text.gold('A new road opens before you. Tier ' + (n + 1) + ' unlocked.').bold())
   console.info('[crownfall-gates] ' + player.getName().getString() + ' unlocked ' + stage + ' (' + why + ')')
@@ -100,6 +112,7 @@ PlayerEvents.inventoryChanged(event => {
 PlayerEvents.loggedIn(event => {
   // Gates are granted in order, so walk the key items lowest first.
   for (let pass = 0; pass < GATE_COUNT; pass++) global.crownfallCheckKeyItems(event.player)
+  global.crownfallSyncGateTags(event.player)
 })
 
 EntityEvents.death(event => {
@@ -165,6 +178,7 @@ ServerEvents.commandRegistry(event => {
       let players = Arguments.PLAYERS.getResult(ctx, 'targets')
       players.forEach(p => {
         for (let i = 1; i <= n; i++) if (!$GameStageHelper.hasStage(p, gateStage(i))) $GameStageHelper.addStage(p, gateStage(i))
+        global.crownfallSyncGateTags(p)
         p.tell(Text.gold('A new road opens before you. Tier ' + (highest(p) + 1) + ' unlocked.').bold())
         console.info('[crownfall-gates] ' + p.getName().getString() + ' given gates 1-' + n + ' by command')
       })
@@ -174,7 +188,7 @@ ServerEvents.commandRegistry(event => {
     .then(Commands.literal('take').then(targets().then(gateArg().executes(ctx => {
       let n = Math.max(1, Arguments.INTEGER.getResult(ctx, 'gate'))
       let players = Arguments.PLAYERS.getResult(ctx, 'targets')
-      players.forEach(p => { for (let i = n; i <= FINAL_GATE; i++) if ($GameStageHelper.hasStage(p, gateStage(i))) $GameStageHelper.removeStage(p, gateStage(i)) })
+      players.forEach(p => { for (let i = n; i <= FINAL_GATE; i++) if ($GameStageHelper.hasStage(p, gateStage(i))) $GameStageHelper.removeStage(p, gateStage(i)); global.crownfallSyncGateTags(p) })
       ctx.source.sendSuccess(Text.of('Removed gates ' + n + '-' + FINAL_GATE + ' from ' + players.size() + ' player(s).'), true)
       return players.size()
     }))))

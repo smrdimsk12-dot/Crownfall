@@ -16,8 +16,11 @@
 			icon: "deeperdarker:echo_log"
 			x: 0.0d
 			y: -0.75d
-			subtitle: "Enter the Otherside."
-			description: ["It does not echo. It listens.", "Enter the Otherside."]
+			description: [
+				"It does not echo. It listens."
+				"Enter the Otherside."
+				"&eHow to get there:&f kill a Warden (it always drops the Heart of the Deep), then use the Heart on the Reinforced Deepslate frame in the middle of an Ancient City. Clear any sculk off the frame first. The Heart is used up."
+			]
 			id: "199CF6F91E5E1678"
 			tasks: [
 				{

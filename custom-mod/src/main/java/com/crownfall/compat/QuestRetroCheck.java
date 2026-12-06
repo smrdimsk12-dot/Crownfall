@@ -21,6 +21,7 @@ import java.util.List;
  * made while the quest is open, and non-consuming item tasks only look at the inventory when it changes.
  * Every 2 seconds, for each open (startable, unfinished) task of those two kinds, this fills kill tasks from
  * the vanilla "mobs killed" statistic (best online team member) and re-submits item tasks.
+ * Tasks stuck at full progress (finished while their quest was locked) are completed too.
  * FTB Quests is an optional dependency, so everything goes through reflection and switches itself off on error.
  */
 public final class QuestRetroCheck {
@@ -78,11 +79,20 @@ public final class QuestRetroCheck {
         Object team = getOrCreateTeamData.invoke(file, player);
         if (team == null) return;
         for (Object task : (List<?>) getAllTasks.invoke(file)) {
+            if ((boolean) isCompleted.invoke(team, task)) continue;
+            if (!(boolean) canStartTasks.invoke(team, getQuest.invoke(task))) continue;
+            // A task that reached full progress while its quest was still locked is never marked done by FTB Quests
+            // (setProgress only completes it when the dependencies are done, and later updates see no change).
+            // marko 2026-12-06: "The Cursed Order" sat at 10/10 for good. Re-set it so it completes now.
+            long full = (long) getMaxProgress.invoke(task);
+            if (full > 0 && (long) getProgress.invoke(team, task) >= full) {
+                setProgress.invoke(team, task, 0L);
+                setProgress.invoke(team, task, full);
+                continue;
+            }
             boolean kill = killTaskClass.isInstance(task);
             boolean item = !kill && itemTaskClass.isInstance(task) && !(boolean) consumesResources.invoke(task);
             if (!kill && !item) continue;
-            if ((boolean) isCompleted.invoke(team, task)) continue;
-            if (!(boolean) canStartTasks.invoke(team, getQuest.invoke(task))) continue;
             if (item) {
                 submitTask.invoke(task, team, player);
             } else {

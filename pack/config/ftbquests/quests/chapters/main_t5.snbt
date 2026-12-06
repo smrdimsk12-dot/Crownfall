@@ -16,8 +16,11 @@
 			icon: "aether:blue_aercloud"
 			x: 0.0d
 			y: -1.5d
-			subtitle: "Rise to the Aether."
-			description: ["Gold clouds, blue silence. Even Aldric is quiet.", "Rise to the Aether."]
+			description: [
+				"Gold clouds, blue silence. Even Aldric is quiet."
+				"Rise to the Aether."
+				"&eHow to get there:&f build a frame of glowstone blocks (4 wide, 5 tall) and pour a water bucket inside it."
+			]
 			dependencies: ["6D1C8104FEC46E1B"]
 			id: "3A19422D599CF93D"
 			tasks: [
@@ -46,8 +49,11 @@
 			icon: "blue_skies:everbright_diopside_ore"
 			x: 0.0d
 			y: 0.0d
-			subtitle: "Enter Blue Skies' Everbright."
-			description: ["A sky realm of glass and endless noon.", "Enter Blue Skies' Everbright."]
+			description: [
+				"A sky realm of glass and endless noon."
+				"Enter Blue Skies' Everbright."
+				"&eHow to get there:&f find a Gatekeeper's house in the Overworld: it has a ready portal frame of Turquoise Stone Bricks. Buy a Zeal Lighter from the Gatekeeper and right-click inside the frame (flint and steel won't work)."
+			]
 			dependencies: ["6D1C8104FEC46E1B"]
 			id: "7835B5CEC8B09640"
 			tasks: [
@@ -70,10 +76,10 @@
 			icon: "crownfall:coral_knight_spawn_egg"
 			x: 0.0d
 			y: 1.5d
-			subtitle: "Dive into the Sunken Kingdom."
 			description: [
 				"A capital under the waves, its bells still ringing."
 				"Dive into the Sunken Kingdom."
+				"&eHow to get there:&f craft Sunken Portal Frames (8 Prismarine Bricks around 1 Sea Lantern makes 2). Place 10 of them around an empty space 2 wide and 3 tall (corners not needed), then right-click the frame with the Shard of Fire. The key is not used up."
 			]
 			dependencies: ["6D1C8104FEC46E1B"]
 			id: "5735F4A36DF859CC"

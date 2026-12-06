@@ -16,10 +16,10 @@
 			icon: "aether:aether_portal_frame"
 			x: 0.0d
 			y: 0.0d
-			subtitle: "Enter the Aether."
 			description: [
 				"A portal of glowstone leads upward. Do not look down."
 				"Enter the Aether."
+				"&eHow to get there:&f build a frame of glowstone blocks (4 wide, 5 tall) and pour a water bucket inside it."
 			]
 			id: "30E388EE62B88144"
 			tasks: [

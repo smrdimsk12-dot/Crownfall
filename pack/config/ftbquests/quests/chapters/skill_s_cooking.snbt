@@ -45,7 +45,7 @@
 			title: "Hearty Stew"
 			icon: "farmersdelight:cooking_pot"
 			x: 1.5d
-			y: 0.0d
+			y: -3.75d
 			subtitle: "Make a stew or soup."
 			description: ["Aldric: \"Soup first, heroics second.\"", "Make a stew or soup."]
 			dependencies: ["3B47DAB87F5E6649"]
@@ -75,11 +75,11 @@
 		{
 			title: "A Balanced Diet"
 			icon: "farmersdelight:cooking_pot"
-			x: 3.0d
-			y: 0.0d
+			x: 1.5d
+			y: -2.25d
 			subtitle: "Eat everything edible."
 			description: ["Variety is the spice of survival.", "Eat everything edible."]
-			dependencies: ["797A154EE05A497C"]
+			dependencies: ["3B47DAB87F5E6649"]
 			id: "6B1C06EF470F6888"
 			tasks: [
 				{
@@ -105,11 +105,11 @@
 		{
 			title: "Bread and Bakery"
 			icon: "farmersdelight:cooking_pot"
-			x: 4.5d
-			y: 0.0d
+			x: 1.5d
+			y: -0.75d
 			subtitle: "Bake a cake."
 			description: ["Loaves, pastries, a little pride.", "Bake a cake."]
-			dependencies: ["6B1C06EF470F6888"]
+			dependencies: ["3B47DAB87F5E6649"]
 			id: "1A38E997559790F5"
 			tasks: [
 				{
@@ -136,11 +136,11 @@
 		{
 			title: "A Feast Fit for Squires"
 			icon: "farmersdelight:cooking_pot"
-			x: 6.0d
-			y: 0.0d
+			x: 1.5d
+			y: 0.75d
 			subtitle: "Cook a feast."
 			description: ["A table set, a story told.", "Cook a feast."]
-			dependencies: ["1A38E997559790F5"]
+			dependencies: ["3B47DAB87F5E6649"]
 			id: "53492A3D620928DB"
 			tasks: [
 				{
@@ -167,11 +167,11 @@
 		{
 			title: "Brewer's Cheer"
 			icon: "farmersdelight:cooking_pot"
-			x: 7.5d
-			y: 0.0d
+			x: 1.5d
+			y: 2.25d
 			subtitle: "Brew your first potion of anything."
 			description: ["Ale and mead for the weary.", "Brew your first potion of anything."]
-			dependencies: ["53492A3D620928DB"]
+			dependencies: ["3B47DAB87F5E6649"]
 			id: "13769C323ABE9177"
 			tasks: [
 				{
@@ -197,11 +197,11 @@
 		{
 			title: "The Cook's Collection"
 			icon: "farmersdelight:cooking_pot"
-			x: 9.0d
-			y: 0.0d
+			x: 1.5d
+			y: 3.75d
 			subtitle: "Craft a bowl of rabbit stew."
 			description: ["Every dish a memory.", "Craft a bowl of rabbit stew."]
-			dependencies: ["13769C323ABE9177"]
+			dependencies: ["3B47DAB87F5E6649"]
 			id: "1D7F29CEB3E8AD35"
 			tasks: [
 				{

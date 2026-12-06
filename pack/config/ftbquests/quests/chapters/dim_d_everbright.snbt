@@ -16,8 +16,11 @@
 			icon: "blue_skies:everbright_portal"
 			x: 0.0d
 			y: 0.0d
-			subtitle: "Enter Everbright."
-			description: ["A sky of blue and bright. No night, only more light.", "Enter Everbright."]
+			description: [
+				"A sky of blue and bright. No night, only more light."
+				"Enter Everbright."
+				"&eHow to get there:&f find a Gatekeeper's house in the Overworld: it has a ready portal frame of Turquoise Stone Bricks. Buy a Zeal Lighter from the Gatekeeper and right-click inside the frame (flint and steel won't work)."
+			]
 			id: "198DC9A131A7D8D7"
 			tasks: [
 				{

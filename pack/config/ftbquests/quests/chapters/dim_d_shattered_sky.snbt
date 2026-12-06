@@ -16,8 +16,11 @@
 			icon: "minecraft:white_wool"
 			x: 0.0d
 			y: 0.0d
-			subtitle: "Enter the Shattered Sky."
-			description: ["An empire of islands, still falling.", "Enter the Shattered Sky."]
+			description: [
+				"An empire of islands, still falling."
+				"Enter the Shattered Sky."
+				"&eHow to get there:&f craft Shattered Sky Portal Frames (8 Quartz Bricks around 1 Block of Gold makes 2). Place 10 of them around an empty space 2 wide and 3 tall (corners not needed), then right-click the frame with the Shard of Water. The key is not used up."
+			]
 			id: "236D5935F2039320"
 			tasks: [
 				{

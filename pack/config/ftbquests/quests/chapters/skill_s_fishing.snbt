@@ -45,7 +45,7 @@
 			title: "Tactical Fishing"
 			icon: "minecraft:fishing_rod"
 			x: 1.5d
-			y: 0.0d
+			y: -3.0d
 			subtitle: "Catch a fish in a bucket."
 			description: ["A bucket of fish, a plan.", "Catch a fish in a bucket."]
 			dependencies: ["71A42299BB9E71D8"]
@@ -75,11 +75,11 @@
 		{
 			title: "Axolotl in a Bucket"
 			icon: "minecraft:fishing_rod"
-			x: 3.0d
-			y: 0.0d
+			x: 1.5d
+			y: -1.5d
 			subtitle: "Catch an axolotl."
 			description: ["Pink, grinning, a good friend.", "Catch an axolotl."]
-			dependencies: ["637485613C6E4664"]
+			dependencies: ["71A42299BB9E71D8"]
 			id: "11A8880A1079A3C5"
 			tasks: [
 				{
@@ -105,11 +105,11 @@
 		{
 			title: "Lantern Lights"
 			icon: "minecraft:fishing_rod"
-			x: 4.5d
+			x: 1.5d
 			y: 0.0d
 			subtitle: "Catch a lantern-fish."
 			description: ["The deep gives back, if you ask nicely.", "Catch a lantern-fish."]
-			dependencies: ["11A8880A1079A3C5"]
+			dependencies: ["71A42299BB9E71D8"]
 			id: "7865F61E9733A510"
 			tasks: [
 				{
@@ -136,11 +136,11 @@
 		{
 			title: "River Otters"
 			icon: "minecraft:fishing_rod"
-			x: 6.0d
-			y: 0.0d
+			x: 1.5d
+			y: 1.5d
 			subtitle: "Befriend river otters."
 			description: ["They steal your fish. You forgive them.", "Befriend river otters."]
-			dependencies: ["7865F61E9733A510"]
+			dependencies: ["71A42299BB9E71D8"]
 			id: "74603A3066884588"
 			tasks: [
 				{
@@ -167,11 +167,11 @@
 		{
 			title: "Treasure Trawlers"
 			icon: "minecraft:fishing_rod"
-			x: 7.5d
-			y: 0.0d
+			x: 1.5d
+			y: 3.0d
 			subtitle: "Find buried treasure."
 			description: ["A boot and a bad mood, usually.", "Find buried treasure."]
-			dependencies: ["74603A3066884588"]
+			dependencies: ["71A42299BB9E71D8"]
 			id: "7157B52707FB3474"
 			tasks: [
 				{

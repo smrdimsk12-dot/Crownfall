@@ -16,8 +16,11 @@
 			icon: "minecraft:obsidian"
 			x: 0.0d
 			y: 0.0d
-			subtitle: "Enter the Nether."
-			description: ["It smells of sulphur and ancient mistakes.", "Enter the Nether."]
+			description: [
+				"It smells of sulphur and ancient mistakes."
+				"Enter the Nether."
+				"&eHow to get there:&f build an obsidian frame (4 wide, 5 tall, corners not needed) and light it with flint and steel."
+			]
 			id: "68BD38AEC6E6969A"
 			tasks: [
 				{

@@ -16,15 +16,14 @@
 			icon: "minecraft:compass"
 			x: 0.0d
 			y: -3.75d
-			subtitle: "Travel across a new biome."
-			description: ["The world has a name for every corner.", "Travel across a new biome."]
+			subtitle: "Cross a desert."
+			description: ["The world has a name for every corner.", "Cross a desert."]
 			id: "3E9930028D9E8B9B"
 			tasks: [
 				{
 					id: "736C172E682ADA91"
-					type: "advancement"
-					advancement: "minecraft:adventure/adventuring_time"
-					criterion: ""
+					type: "biome"
+					biome: "minecraft:desert"
 				}
 			]
 			rewards: [

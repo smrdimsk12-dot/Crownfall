@@ -45,7 +45,7 @@
 			title: "Local Brewery"
 			icon: "minecraft:brewing_stand"
 			x: 1.5d
-			y: 0.0d
+			y: -3.0d
 			subtitle: "Brew every potion."
 			description: ["Taste each, regret none.", "Brew every potion."]
 			dependencies: ["2C692F08FD31A0B6"]
@@ -75,11 +75,11 @@
 		{
 			title: "How Did We Get Here?"
 			icon: "minecraft:brewing_stand"
-			x: 3.0d
-			y: 0.0d
+			x: 1.5d
+			y: -1.5d
 			subtitle: "Have every effect at once."
 			description: ["A cocktail of every effect.", "Have every effect at once."]
-			dependencies: ["4735A0928C5C2FEC"]
+			dependencies: ["2C692F08FD31A0B6"]
 			id: "2404858B56B92F4A"
 			tasks: [
 				{
@@ -105,11 +105,11 @@
 		{
 			title: "Hexerei"
 			icon: "minecraft:brewing_stand"
-			x: 4.5d
+			x: 1.5d
 			y: 0.0d
 			subtitle: "Brew with a hexerei cauldron."
 			description: ["Witchcraft by moonlight.", "Brew with a hexerei cauldron."]
-			dependencies: ["2404858B56B92F4A"]
+			dependencies: ["2C692F08FD31A0B6"]
 			id: "76E2C4AADD22CBF8"
 			tasks: [
 				{
@@ -136,11 +136,11 @@
 		{
 			title: "Occultism"
 			icon: "minecraft:brewing_stand"
-			x: 6.0d
-			y: 0.0d
+			x: 1.5d
+			y: 1.5d
 			subtitle: "Craft an occultism dimension tool."
 			description: ["Rituals have rules.", "Craft an occultism dimension tool."]
-			dependencies: ["76E2C4AADD22CBF8"]
+			dependencies: ["2C692F08FD31A0B6"]
 			id: "1EC9C1634DAA8F4D"
 			tasks: [
 				{
@@ -167,11 +167,11 @@
 		{
 			title: "Cleanse the Mire"
 			icon: "minecraft:brewing_stand"
-			x: 7.5d
-			y: 0.0d
+			x: 1.5d
+			y: 3.0d
 			subtitle: "Defeat a Mire Hag."
 			description: ["The Witch-Queen's mire is a test of cleansing.", "Defeat a Mire Hag."]
-			dependencies: ["1EC9C1634DAA8F4D"]
+			dependencies: ["2C692F08FD31A0B6"]
 			id: "125E3D6C10C7EA7E"
 			tasks: [
 				{

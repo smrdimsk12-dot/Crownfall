@@ -45,7 +45,7 @@
 			title: "Two by Two"
 			icon: "minecraft:wheat"
 			x: 1.5d
-			y: 0.0d
+			y: -3.75d
 			subtitle: "Breed two animals."
 			description: ["Animals love company.", "Breed two animals."]
 			dependencies: ["1BC027513F937641"]
@@ -75,11 +75,11 @@
 		{
 			title: "A Friend in Fur"
 			icon: "minecraft:wheat"
-			x: 3.0d
-			y: 0.0d
+			x: 1.5d
+			y: -2.25d
 			subtitle: "Tame an animal."
 			description: ["Loyalty can't be bought, only earned.", "Tame an animal."]
-			dependencies: ["398CE613CBA91645"]
+			dependencies: ["1BC027513F937641"]
 			id: "31DB10DC891411DB"
 			tasks: [
 				{
@@ -105,11 +105,11 @@
 		{
 			title: "The Parent Trap"
 			icon: "minecraft:wheat"
-			x: 4.5d
-			y: 0.0d
+			x: 1.5d
+			y: -0.75d
 			subtitle: "Breed every animal."
 			description: ["A busy barn.", "Breed every animal."]
-			dependencies: ["31DB10DC891411DB"]
+			dependencies: ["1BC027513F937641"]
 			id: "106D22CFFE9ED29E"
 			tasks: [
 				{
@@ -136,11 +136,11 @@
 		{
 			title: "Hoe Down"
 			icon: "minecraft:wheat"
-			x: 6.0d
-			y: 0.0d
+			x: 1.5d
+			y: 0.75d
 			subtitle: "Craft a netherite hoe."
 			description: ["The great equalizer.", "Craft a netherite hoe."]
-			dependencies: ["106D22CFFE9ED29E"]
+			dependencies: ["1BC027513F937641"]
 			id: "18CFD7DAA6DDB863"
 			tasks: [
 				{
@@ -167,11 +167,11 @@
 		{
 			title: "Wax On"
 			icon: "minecraft:wheat"
-			x: 7.5d
-			y: 0.0d
+			x: 1.5d
+			y: 2.25d
 			subtitle: "Wax a copper block."
 			description: ["Wax on, wax off.", "Wax a copper block."]
-			dependencies: ["18CFD7DAA6DDB863"]
+			dependencies: ["1BC027513F937641"]
 			id: "3E1D8E7B378B418A"
 			tasks: [
 				{
@@ -197,11 +197,11 @@
 		{
 			title: "A Complete Catalogue"
 			icon: "minecraft:wheat"
-			x: 9.0d
-			y: 0.0d
+			x: 1.5d
+			y: 3.75d
 			subtitle: "Tame all cat variants."
 			description: ["Every cat, every purr.", "Tame all cat variants."]
-			dependencies: ["3E1D8E7B378B418A"]
+			dependencies: ["1BC027513F937641"]
 			id: "288C88C06358A963"
 			tasks: [
 				{

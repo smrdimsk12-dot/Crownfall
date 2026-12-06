@@ -45,7 +45,7 @@
 			title: "Iron Tools"
 			icon: "minecraft:anvil"
 			x: 1.5d
-			y: 0.0d
+			y: -4.5d
 			subtitle: "Craft iron tools."
 			description: ["Aldric: \"A good tool will save a bad day.\"", "Craft iron tools."]
 			dependencies: ["11E66F1451696EC2"]
@@ -75,11 +75,11 @@
 		{
 			title: "Squire's Steel"
 			icon: "minecraft:anvil"
-			x: 3.0d
-			y: 0.0d
+			x: 1.5d
+			y: -3.0d
 			subtitle: "Craft Squire's Steel armor."
 			description: ["Steel is iron that listened.", "Craft Squire's Steel armor."]
-			dependencies: ["43665966B423C09D"]
+			dependencies: ["11E66F1451696EC2"]
 			id: "2DD0F0D6C17727AB"
 			tasks: [
 				{
@@ -105,11 +105,11 @@
 		{
 			title: "Enchanting"
 			icon: "minecraft:anvil"
-			x: 4.5d
-			y: 0.0d
+			x: 1.5d
+			y: -1.5d
 			subtitle: "Enchant an item."
 			description: ["Words in a book that make the blade hum.", "Enchant an item."]
-			dependencies: ["2DD0F0D6C17727AB"]
+			dependencies: ["11E66F1451696EC2"]
 			id: "764578AEC5D96742"
 			tasks: [
 				{
@@ -136,11 +136,11 @@
 		{
 			title: "Diamond Hands"
 			icon: "minecraft:anvil"
-			x: 6.0d
+			x: 1.5d
 			y: 0.0d
 			subtitle: "Mine a diamond."
 			description: ["Sparkle and sharpness.", "Mine a diamond."]
-			dependencies: ["764578AEC5D96742"]
+			dependencies: ["11E66F1451696EC2"]
 			id: "101860ED3F7525A8"
 			tasks: [
 				{
@@ -167,11 +167,11 @@
 		{
 			title: "Cover Me with Diamonds"
 			icon: "minecraft:anvil"
-			x: 7.5d
-			y: 0.0d
+			x: 1.5d
+			y: 1.5d
 			subtitle: "Wear a full diamond set."
 			description: ["A full set, shined.", "Wear a full diamond set."]
-			dependencies: ["101860ED3F7525A8"]
+			dependencies: ["11E66F1451696EC2"]
 			id: "62A1469BB18DACC4"
 			tasks: [
 				{
@@ -197,11 +197,11 @@
 		{
 			title: "Ember Forging"
 			icon: "minecraft:anvil"
-			x: 9.0d
-			y: 0.0d
+			x: 1.5d
+			y: 3.0d
 			subtitle: "Craft an emberforged ingot."
 			description: ["The dwarves' craft, borrowed.", "Craft an emberforged ingot."]
-			dependencies: ["62A1469BB18DACC4"]
+			dependencies: ["11E66F1451696EC2"]
 			id: "7036F788C58B0BA9"
 			tasks: [
 				{
@@ -228,14 +228,14 @@
 		{
 			title: "Netherite Ascendant"
 			icon: "minecraft:anvil"
-			x: 10.5d
-			y: 0.0d
+			x: 1.5d
+			y: 4.5d
 			subtitle: "Obtain a netherite ingot (Tier V)."
 			description: [
 				"It was always going to end in netherite."
 				"Obtain a netherite ingot (Tier V)."
 			]
-			dependencies: ["7036F788C58B0BA9"]
+			dependencies: ["11E66F1451696EC2"]
 			id: "4B47BDDB7997A75D"
 			tasks: [
 				{

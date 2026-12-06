@@ -23,6 +23,7 @@ BOOK = {
     "model": "patchouli:book_brown",
     "show_progress": False,
     "show_toasts": False,
+    "use_resource_pack": True,  # required since Patchouli 1.20 (contents live in assets/)
     "pause_game": False,
     "i18n": False,
     "text_overflow_mode": "resize",
