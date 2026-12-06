@@ -330,7 +330,7 @@ hash = "3b02d5df996a089cfe3a76bb4e7cb17a40dbcda6c0a7ddf263bb4389d9137ae2"
 
 [[files]]
 file = "config/improvedmobs/common.toml"
-hash = "b8bc2b6fcda51efd79d4f4564fab19112df5ccd7424f5a1c5b94397bf00f80a4"
+hash = "19c937d92da48a5f39d490574518eee2982073ee3af80e8904fe6f8d00e8e254"
 
 [[files]]
 file = "config/incontrol/areas.json"
@@ -885,8 +885,8 @@ hash = "6a62d8663df5fe33f18c8a0d3784a3aab183b252c620c45fc98e677a71b06cde"
 metafile = true
 
 [[files]]
-file = "mods/crownfall-0.3.0-alpha.20.jar"
-hash = "e13fe683f12dea51bed7b6e9d61870ee2a1bf94a5f2a4bfa403c551135c83395"
+file = "mods/crownfall-0.3.0-alpha.21.jar"
+hash = "a74128ff6981390ec345cf49e576327e7a489e7e0f559858b6fbab412d62bed8"
 
 [[files]]
 file = "mods/cultural-delights.pw.toml"

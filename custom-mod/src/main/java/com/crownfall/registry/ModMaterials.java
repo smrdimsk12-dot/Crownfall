@@ -27,6 +27,11 @@ public final class ModMaterials {
         @Override public Ingredient getRepairIngredient() { return Ingredient.of(Items.IRON_INGOT); }
     };
 
+    /** marko 2026-12-06: our armor broke too fast (players get hit a lot), so every Crownfall armor lasts 2.5x longer. */
+    public static final double ARMOR_DURABILITY_SCALE = 2.5;
+
+    static int scaled(int durability) { return (int) Math.round(durability * ARMOR_DURABILITY_SCALE); }
+
     public static final ArmorMaterial SQUIRES_STEEL_ARMOR = new ArmorMaterial() {
         // helmet 3, chest 6, legs 5, boots 2 = 16 (iron 15, diamond 20); toughness 1 (iron 0, diamond 2)
         private final EnumMap<ArmorItem.Type, Integer> defense = new EnumMap<>(ArmorItem.Type.class);
@@ -44,7 +49,7 @@ public final class ModMaterials {
             durability.put(ArmorItem.Type.LEGGINGS, 15 * 20);
             durability.put(ArmorItem.Type.BOOTS, 11 * 20);
         }
-        @Override public int getDurabilityForType(ArmorItem.Type type) { return durability.get(type); }
+        @Override public int getDurabilityForType(ArmorItem.Type type) { return scaled(durability.get(type)); }
         @Override public int getDefenseForType(ArmorItem.Type type) { return defense.get(type); }
         @Override public int getEnchantmentValue() { return 12; }
         @Override public SoundEvent getEquipSound() { return SoundEvents.ARMOR_EQUIP_IRON; }
@@ -126,7 +131,7 @@ public final class ModMaterials {
                     case BOOTS -> 3;
                 };
             }
-            @Override public int getDurabilityForType(ArmorItem.Type type) { return base[index(type)] * durabilityMultiplier; }
+            @Override public int getDurabilityForType(ArmorItem.Type type) { return scaled(base[index(type)] * durabilityMultiplier); }
             @Override public int getDefenseForType(ArmorItem.Type type) { return defense[index(type)]; }
             @Override public int getEnchantmentValue() { return enchantability; }
             @Override public SoundEvent getEquipSound() { return equipSound; }

@@ -234,7 +234,7 @@ public final class CrownfallGameTests {
         SwordItem arming = ModItems.SQUIRES_STEEL_ARMING_SWORD.get();
         h.assertTrue(Math.abs(arming.getDamage() - 5.5f) < 1e-4, "arming sword bonus damage 5.5 (6.5 shown)");
         h.assertTrue(((ArmorItem) ModItems.SQUIRES_STEEL_HELMET.get()).getEquipmentSlot() == EquipmentSlot.HEAD, "helmet slot");
-        h.assertTrue(new ItemStack(ModItems.SQUIRES_STEEL_HELMET.get()).getMaxDamage() == 260, "helmet durability 260");
+        h.assertTrue(new ItemStack(ModItems.SQUIRES_STEEL_HELMET.get()).getMaxDamage() == 650, "helmet durability 650 (260 x 2.5)");
         h.succeed();
     }
 
