@@ -1,0 +1,33 @@
+{
+  "name": "Classes",
+  "category": "crownfall:origins",
+  "icon": "minecraft:iron_pickaxe",
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "Your class gives a few perks and a drawback. None of them locks you out of anything: any class can use any gear.",
+      "title": "Classes"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "- $(bold)Warrior$(): stronger attacks, less shield slowdown.$(br)- $(bold)Archer$(): better arrows, no bow slowdown.$(br)- $(bold)Rogue$(): stealth and ambush attacks.$(br)- $(bold)Cleric$(): channels magic, helps with potions.$(br)- $(bold)Beastmaster$(): tamed animals are stronger."
+    },
+    {
+      "type": "patchouli:text",
+      "text": "- $(bold)Blacksmith$(): efficient repairs, and the tools and armour it crafts come out better."
+    },
+    {
+      "type": "patchouli:text",
+      "text": "- $(bold)Miner$(): dig faster, no mining exhaustion.$(br)- $(bold)Lumberjack$(): fells whole trees.$(br)- $(bold)Farmer$(): more crops, better bone meal.$(br)- $(bold)Rancher$(): more from animals, twin breeding.$(br)- $(bold)Cook$(): better food from cooking.$(br)- $(bold)Merchant$(): better trades."
+    },
+    {
+      "type": "patchouli:text",
+      "text": "- $(bold)Explorer$(): finds landmarks and wandering loot.$(br)- $(bold)Nitwit$(): no perks. A joke class. Skip it.$(br2)$(bold)Tabards.$() Each class has a cosmetic $(bold)tabard$(), worn in its own Curios body slot."
+    },
+    {
+      "type": "patchouli:text",
+      "text": "The \"Race and Class\" quest chapter has a line for every race and class."
+    }
+  ],
+  "sortnum": 2
+}

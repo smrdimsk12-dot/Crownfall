@@ -1,0 +1,25 @@
+{
+  "name": "The quest book",
+  "category": "crownfall:start",
+  "icon": "ftbquests:book",
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "Press $(k:key.ftbquests.quests) to open the quest book. It has hundreds of quests in chapter groups:",
+      "title": "The quest book"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "- $(bold)Main Story$(): the path from peasant to legend, one chapter per tier. Begin with \"Start Here\" and \"Your Path\".$(br)- $(bold)Dimensions$(): one chapter per realm.$(br)- $(bold)Boss Bounties$() and $(bold)Dungeon Delving$()$(br)- $(bold)Race and Class$(), $(bold)Skills and Professions$(), $(bold)Magic$()"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "- $(bold)Kingdom$(), $(bold)Collections and Tomes$(), $(bold)Repeatable Bounties$()$(br2)Each tier has a \"Prepare\" quest that tells you what gear and level you should have before the boss.$(br2)Rewards are XP, emeralds and Adventurer's Packs. Money in Crownfall is $(bold)emeralds only$()."
+    },
+    {
+      "type": "patchouli:text",
+      "text": "Quests you already completed before they unlocked finish on their own when they unlock, and give their reward then.$(br2)If a quest will not complete, tell the pack team with what you did. Quest bugs are fixed in new versions."
+    }
+  ],
+  "sortnum": 3
+}

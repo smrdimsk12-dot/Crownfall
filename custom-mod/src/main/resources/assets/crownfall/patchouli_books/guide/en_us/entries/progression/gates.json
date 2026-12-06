@@ -1,0 +1,29 @@
+{
+  "name": "Gates and key items",
+  "category": "crownfall:progression",
+  "icon": "crownfall:knights_seal",
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "Dimensions are locked behind story bosses. Beating a boss gives a $(bold)key item$() to everyone near when it falls (64 blocks) and opens the next gate.",
+      "title": "Gates and key items"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "- $(bold)Bandit Lord$(): Squire's Spurs, gate 1.$(br)- $(bold)Fallen Paladin$(): Knight's Seal, gate 2.$(br)- $(bold)Thornmother$(): Shard of Wood, gate 3.$(br)- $(bold)Forgefather$() (or Cataclysm's Ignis): Shard of Fire, gate 4."
+    },
+    {
+      "type": "patchouli:text",
+      "text": "- $(bold)Drowned King$(): Shard of Water, gate 5.$(br)- $(bold)Hollow King$() or $(bold)Storm Paladin$(): Shard of Stone / Shard of Sky, gate 6.$(br)- $(bold)Ender Dragon$() or $(bold)Void Sovereign$(): Heart of the End, gate 7.$(br)- $(bold)Hollow Emperor$(): gate 8, the story ends."
+    },
+    {
+      "type": "patchouli:text",
+      "text": "$(bold)In order.$() A gate only opens if you already have the one before. Killing a late boss early skips nothing.$(br2)$(bold)Gear is not locked.$() You can carry and use any item. Only dimensions stay sealed. Try to enter early and you see \"The way is sealed. Defeat <boss> first.\""
+    },
+    {
+      "type": "patchouli:text",
+      "text": "The key items also light portals: see $(l:crownfall:dimensions/crownfall_portals)Crownfall portals$(/l).$(br2)Ops can grant gates: $(l:crownfall:admin/commands)Commands$(/l)."
+    }
+  ],
+  "sortnum": 1
+}

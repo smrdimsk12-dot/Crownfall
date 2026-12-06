@@ -1,0 +1,17 @@
+{
+  "name": "Sunken Kingdom",
+  "category": "crownfall:dimensions",
+  "icon": "minecraft:sea_lantern",
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "$(bold)Gate:$() 4 (Forgefather). $(bold)Key:$() Shard of Fire.$(br2)$(bold)Frame recipe:$() 8 prismarine bricks around 1 sea lantern.",
+      "title": "Sunken Kingdom"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "A drowned capital under the sea. You arrive in a sealed marble hall on the sea floor, so the water stays out. The Drowned King rules the flagship.$(br2)Tier: T5. Bring water breathing and a trident or good ranged weapon."
+    }
+  ],
+  "sortnum": 4
+}

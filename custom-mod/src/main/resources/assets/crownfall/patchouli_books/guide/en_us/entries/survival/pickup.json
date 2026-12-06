@@ -1,0 +1,21 @@
+{
+  "name": "Item pickup control",
+  "category": "crownfall:survival",
+  "icon": "minecraft:hopper",
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "With so many mobs and drops, items can flood your bags. Crownfall has a pickup switch.",
+      "title": "Item pickup control"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "- Press $(k:key.crownfall.pickup_toggle) to $(bold)turn auto-pickup on or off$().$(br)- When it is $(bold)off$(), items only top up stacks you already carry. Everything else stays on the ground.$(br)- Hold $(k:key.crownfall.pickup_manual) to pick up anything you look at, whatever the switch says."
+    },
+    {
+      "type": "patchouli:text",
+      "text": "Backpacks are $(bold)not$() topped up while auto-pickup is off.$(br2)Use this in a loot room: switch off, pick only the best by hand."
+    }
+  ],
+  "sortnum": 1
+}

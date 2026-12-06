@@ -1,0 +1,21 @@
+{
+  "name": "About the pack",
+  "category": "crownfall:admin",
+  "icon": "minecraft:book",
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "$(bold)Crownfall$() is made by marko and friends, who built the models, structures and story.",
+      "title": "About the pack"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "The pack uses mods by many authors, all credited in the pack's credits file. Our own mod adds the bosses, gear, dimensions and the systems that tie it together.$(br2)Our code is MIT licensed. Our art is all rights reserved."
+    },
+    {
+      "type": "patchouli:text",
+      "text": "Thank you for playing the alpha. Tell the team what was fun, what was unfair and what broke."
+    }
+  ],
+  "sortnum": 3
+}

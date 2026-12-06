@@ -1,0 +1,33 @@
+{
+  "name": "Our portals: how to build one",
+  "category": "crownfall:dimensions",
+  "icon": "crownfall:squires_spurs",
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "Six of the realms use $(bold)Crownfall portals$(): Verdant Reach, Emberforge Highlands, Sunken Kingdom, Hollow Necropolis, Shattered Sky and the Throne Gate.",
+      "title": "Our portals: how to build one"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "$(bold)1. Craft frame blocks.$() Put 8 $(bold)ring blocks$() around 1 $(bold)core block$() in the crafting grid. You get 2 frames. Each portal has its own recipe: see its entry."
+    },
+    {
+      "type": "patchouli:text",
+      "text": "$(bold)2. Build the frame$() around an empty opening at least 2 wide and 3 tall (up to 21). Corners are not needed: the smallest frame is $(bold)10 blocks$().$(br2)$(bold)3. Light it.$() Right-click any frame block with the portal's $(bold)key item$(). The key is $(bold)not used up$()."
+    },
+    {
+      "type": "patchouli:text",
+      "text": "$(bold)4. Step in.$() You arrive in a small hall in the other realm. The return portal is there too: remember where it is."
+    },
+    {
+      "type": "patchouli:text",
+      "text": "If it will not light:$(br)- The opening must be empty and closed by frame blocks all round.$(br)- You need the gate (the boss) first.$(br)- Right-click a frame with an empty hand: it tells you which key it wants."
+    },
+    {
+      "type": "patchouli:text",
+      "text": "The frame can also be crafted from the realm's own blocks: its stone around a token of it. Both recipes work."
+    }
+  ],
+  "sortnum": 1
+}

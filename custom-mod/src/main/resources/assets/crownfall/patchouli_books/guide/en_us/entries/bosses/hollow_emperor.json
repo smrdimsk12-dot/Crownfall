@@ -1,0 +1,21 @@
+{
+  "name": "T8: The Hollow Emperor",
+  "category": "crownfall:bosses",
+  "icon": "crownfall:crown_of_dawn",
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "$(bold)Where:$() the Eclipse Throne in the Throne Realm. $(bold)Level:$() 95. $(bold)Health:$() 6000. $(bold)Phases:$() 3.$(br2)King Caedmon, hollowed out. The final fight.",
+      "title": "T8: The Hollow Emperor"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "$(bold)Fight$()$(br)- Royal cleave (26), a parryable sweep (20) and thrust (24), a three-part storm (18) and a beam (7 per quarter second).$(br)- In phase 2 he takes only 35% damage outside his open windows, and x1.5 inside. Hit during the windows."
+    },
+    {
+      "type": "patchouli:text",
+      "text": "- The Hollow Host joins: up to 8 soldiers.$(br2)Bring a full party at T7 or T8 gear.$(br2)$(bold)Drops:$() the $(bold)Crown of Dawn$(), netherite ingots, diamonds, emeralds. Grants gate 8: the story is over.$(br2)See $(l:crownfall:progression/endgame)Endgame and Ascension$(/l)."
+    }
+  ],
+  "sortnum": 10
+}

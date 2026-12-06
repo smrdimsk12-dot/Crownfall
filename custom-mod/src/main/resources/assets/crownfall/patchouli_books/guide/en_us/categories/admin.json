@@ -1,0 +1,6 @@
+{
+  "name": "Commands and Help",
+  "description": "Useful commands, performance settings and fixes for common problems.",
+  "icon": "minecraft:command_block",
+  "sortnum": 9
+}

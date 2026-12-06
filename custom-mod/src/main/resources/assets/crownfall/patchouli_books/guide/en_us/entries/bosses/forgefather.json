@@ -1,0 +1,25 @@
+{
+  "name": "T4: The Forgefather",
+  "category": "crownfall:bosses",
+  "icon": "crownfall:shard_of_fire",
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "$(bold)Where:$() the Great Forge. $(bold)Level:$() 45. $(bold)Health:$() 2000. $(bold)Phases:$() 2.$(br2)A smith who welded himself into his own war-golem. The fight teaches $(bold)terrain hazards$().",
+      "title": "T4: The Forgefather"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "$(bold)Fight$()$(br)- Hammer slam (18) leaves $(bold)lava lines$(). Step aside quickly.$(br)- Punch, sweep, a three-part quake and a vent that sets you ablaze."
+    },
+    {
+      "type": "patchouli:text",
+      "text": "- In phase 2 he gives off a heat aura: stay beyond 3.5 blocks or take burn damage.$(br)- He is immune to fire. His $(bold)back is open$(): hits there deal x1.5.$(br)- Bring fire resistance potions."
+    },
+    {
+      "type": "patchouli:text",
+      "text": "$(bold)Drops:$() the $(bold)Shard of Fire$() (gate 4), a keepsake (an unfinished ring), Emberforged ingots, diamonds and emeralds.$(br2)Opens the Aether and the Sunken Kingdom."
+    }
+  ],
+  "sortnum": 5
+}

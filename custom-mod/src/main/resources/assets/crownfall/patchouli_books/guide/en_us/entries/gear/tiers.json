@@ -1,0 +1,37 @@
+{
+  "name": "Gear tiers",
+  "category": "crownfall:gear",
+  "icon": "crownfall:knightsteel_chestplate",
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "Each tier has its own gear line, and it is balanced against its tier's mobs.",
+      "title": "Gear tiers"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "- $(bold)T0$(): wood, stone, copper, leather.$(br)- $(bold)T1 Squire's Steel$(): arming sword, dagger, longsword, mace, spear and shortbow. Plain iron still works.$(br)- $(bold)T2 Knightsteel$(): arming sword, longsword, mace, rondel, spear, crossbow, shield."
+    },
+    {
+      "type": "patchouli:text",
+      "text": "- $(bold)T3 Wildwood-Bound$(): leafblade, longsword, glaive, war axe, fang, longbow. Diamond belongs here too."
+    },
+    {
+      "type": "patchouli:text",
+      "text": "- $(bold)T4 Emberforged Steel$(): longsword, mace, greataxe, warhammer, crossbow, shield.$(br)- $(bold)T5 Sunforged Gold and Skyglass$(): longsword, mace, sabre, spear, bow, shield.$(br)- $(bold)T6 Abyssal Iron$(): dagger, greatsword, poleaxe, war axe, crossbow, shield."
+    },
+    {
+      "type": "patchouli:text",
+      "text": "- $(bold)T7 Crownsteel$(): longsword, mace, rapier, spear, bow, shield. Elytra belongs here.$(br)- $(bold)T8 Eternium$(): sword, greatsword, glaive, hammer, crossbow, shield. The best in the pack.$(br2)Every line has a full armour set: helmet, chestplate, leggings and boots."
+    },
+    {
+      "type": "patchouli:text",
+      "text": "$(bold)Not locked.$() You can wear and use any gear at any time: tiers only guide what is balanced for you.$(br2)$(bold)Budgets.$() Weapons and armour from other mods are re-tiered to fit. Gear far above its tier is capped.$(br2)Crownfall armour has 2.5x durability."
+    },
+    {
+      "type": "patchouli:text",
+      "text": "How to get materials: $(l:crownfall:gear/materials)Materials and ores$(/l)."
+    }
+  ],
+  "sortnum": 0
+}

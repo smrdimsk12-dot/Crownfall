@@ -1,0 +1,29 @@
+{
+  "name": "Controls",
+  "category": "crownfall:start",
+  "icon": "minecraft:lever",
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "Defaults are shown for your current bindings. Change any of them in Options > Controls.",
+      "title": "Controls"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "- Ascend (levels, stats, masteries): $(k:key.ascend.open)$(br)- Passive Skill Tree: $(k:key.display_skill_tree)$(br)- Quest book: $(k:key.ftbquests.quests)$(br)- Combat roll: $(k:keybinds.combatroll.roll)$(br)- Origin power 1: $(k:key.origins.primary_active)$(br)- Origin power 2: $(k:key.origins.secondary_active)$(br)- View your origin: $(k:key.origins.view_origin)$(br2)- Toggle auto-pickup: $(k:key.crownfall.pickup_toggle)$(br)- Pick up manually (hold): $(k:key.crownfall.pickup_manual)"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "- Cast selected spell: $(k:key.irons_spellbooks.spellbook_cast)$(br)- Spell wheel (hold): $(k:key.irons_spellbooks.spell_wheel)"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "$(bold)Key clashes.$() Some mods pick the same default letter. Combat roll and spell casting both start on R. If a key does the wrong thing, open Options > Controls, look for red conflicts and rebind one of them. Casters should move one of the two."
+    },
+    {
+      "type": "patchouli:text",
+      "text": "Dodging and rolling are covered in $(l:crownfall:combat/basics)Combat basics$(/l)."
+    }
+  ],
+  "sortnum": 2
+}

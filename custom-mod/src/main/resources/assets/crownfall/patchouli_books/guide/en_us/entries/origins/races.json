@@ -1,0 +1,37 @@
+{
+  "name": "Races",
+  "category": "crownfall:origins",
+  "icon": "minecraft:player_head",
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "$(bold)Beastfolk and spirits$()$(br)- $(bold)Alfiq$(): cat folk. Bonus when fighting unarmed, quick and agile. Carnivores. Weaker defence.$(br)- $(bold)Arachnae$(): spider folk. Poison, crowd control, wall climbing. Hunger and weak armour.",
+      "title": "Races"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "- $(bold)Banshee$(): flight, support and phasing, but fragile. Read its description first.$(br)- $(bold)Fae$(): tiny winged spirits that hover and cast. Mobs like them. Weak defence.$(br)- $(bold)Pixie$(): tiny, flies uniquely, odd. Very low defence."
+    },
+    {
+      "type": "patchouli:text",
+      "text": "$(bold)Peoples of the realm$()$(br)- $(bold)Dwarf$(): short miners. Strong underground, burn in the sun, cannot swim.$(br)- $(bold)Goblin$(): small. Better gold gear, more luck and speed, less health.$(br)- $(bold)Ogre$(): huge and tough with axe bonuses. Hungry and slow.$(br)- $(bold)Wood Elf$(): fast archers and stealthy. Weak in melee."
+    },
+    {
+      "type": "patchouli:text",
+      "text": "- $(bold)High Elf$(): strong magic and special abilities. Pick an element (arcane, fire or frost). Weak against physical hits.$(br)- $(bold)Moon Elf$(): dagger damage, dextrous, does not need sleep."
+    },
+    {
+      "type": "patchouli:text",
+      "text": "$(bold)Creatures of myth$()$(br)- $(bold)Gorgon$(): poison and crowd control, but fears water.$(br)- $(bold)Siren$(): water-based and a good utility pick. Weak on land and in fire.$(br)- $(bold)Valkyrie$(): winged healer, weak to undead.$(br)- $(bold)Yeti$(): big, tanky and icy. Suffers from heat."
+    },
+    {
+      "type": "patchouli:text",
+      "text": "- $(bold)Incubus$(): strong in the Nether, weak in the Overworld and hurt by water."
+    },
+    {
+      "type": "patchouli:text",
+      "text": "$(bold)Undead (hard modes)$()$(br)- $(bold)Plague Victim$(): withering touch. Difficult.$(br)- $(bold)Revenant$(): summons, illagers are friendly to you. Complex. Some quests that need sleeping do not suit this race.$(br2)The original Origins races (like Human) may also be on the list."
+    }
+  ],
+  "sortnum": 1
+}

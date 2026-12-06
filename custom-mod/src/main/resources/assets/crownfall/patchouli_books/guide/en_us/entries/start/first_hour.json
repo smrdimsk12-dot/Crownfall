@@ -1,0 +1,25 @@
+{
+  "name": "Your first hour",
+  "category": "crownfall:start",
+  "icon": "minecraft:oak_sapling",
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "1. $(bold)Pick your race and class.$() A selection screen opens the first time you join. Choose well: see $(l:crownfall:origins/choosing)Races and classes$(/l).",
+      "title": "Your first hour"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "2. $(bold)Find Ser Aldric.$() The world starts you in the nearest village, and Ser Aldric the Grey stands near the spawn point. Talk to him. He points you at your first goal.$(br2)3. $(bold)Open your starter pack.$() You were given an $(thing)Adventurer's Pack$() at first login. Right-click it for a first kit. See $(l:crownfall:gear/packs)Adventurer's Packs$(/l)."
+    },
+    {
+      "type": "patchouli:text",
+      "text": "4. $(bold)Open the quest book$() with $(k:key.ftbquests.quests) and start the \"Start Here\" chapter. It tells you what to do next, step by step.$(br2)5. $(bold)Survive the first nights.$() Mobs scale with distance and time: see $(l:crownfall:combat/scaling)Mob scaling$(/l). Stay near the village at first."
+    },
+    {
+      "type": "patchouli:text",
+      "text": "6. $(bold)Spend your points.$() Every level gives a skill point. Press $(k:key.ascend.open) to spend them: $(l:crownfall:skills/levels)Levels and points$(/l).$(br2)7. Your first big goal: beat the $(bold)Bandit Lord$(). $(l:crownfall:bosses/bandit_lord)Details here$(/l)."
+    }
+  ],
+  "sortnum": 1
+}

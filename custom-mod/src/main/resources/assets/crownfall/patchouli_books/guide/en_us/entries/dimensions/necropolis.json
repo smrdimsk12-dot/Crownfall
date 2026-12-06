@@ -1,0 +1,17 @@
+{
+  "name": "Hollow Necropolis",
+  "category": "crownfall:dimensions",
+  "icon": "minecraft:bone_block",
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "$(bold)Gate:$() 5 (Drowned King). $(bold)Key:$() Shard of Water.$(br2)$(bold)Frame recipe:$() 8 bone blocks around 1 deepslate tiles.$(br2)The tomb of every king who swore a false oath. It is deep underground, in the dark. The Hollow King sits in his crypt.",
+      "title": "Hollow Necropolis"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "Tier: T6. Bring torches, night vision and flint and steel."
+    }
+  ],
+  "sortnum": 5
+}

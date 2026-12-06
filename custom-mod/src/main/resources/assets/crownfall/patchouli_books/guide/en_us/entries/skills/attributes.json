@@ -1,0 +1,29 @@
+{
+  "name": "The six attributes",
+  "category": "crownfall:skills",
+  "icon": "minecraft:golden_apple",
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "Each attribute holds up to 100 points. One point gives:",
+      "title": "The six attributes"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "- $(bold)Constitution$(): +0.5 max health, +0.25 armour, +0.25 magic protection, longer breath, +0.5% poison resistance.$(br)- $(bold)Strength$(): +2% attack damage, a little knockback resistance, +0.5% melee crit damage, +4% mining speed."
+    },
+    {
+      "type": "patchouli:text",
+      "text": "- $(bold)Dexterity$(): +1% attack speed, +2% draw speed, +2% ranged damage, +0.5% ranged crit damage.$(br2)- $(bold)Intelligence$(): +0.5% EXP gain, +0.5% wither resistance.$(br)- $(bold)Luck$(): +0.5% melee and ranged crit chance, +0.25% evasion (a dodged hit does no damage at all), a little vanilla luck."
+    },
+    {
+      "type": "patchouli:text",
+      "text": "- $(bold)Focus$(): +1% health regeneration, +0.2% heal amplification, +0.2% lifesteal, +0.5% fire, freeze and lightning resistance.$(br2)$(bold)A safe start.$() Put early points in Constitution so you survive, then in your weapon stat: Strength for melee, Dexterity for bows."
+    },
+    {
+      "type": "patchouli:text",
+      "text": "Hover any row to see exactly what the next point buys.$(br2)Spells use their own spell power: see $(l:crownfall:combat/magic)Magic$(/l).$(br2)Ascend raises vanilla caps, so armour and health can go far beyond vanilla limits."
+    }
+  ],
+  "sortnum": 1
+}

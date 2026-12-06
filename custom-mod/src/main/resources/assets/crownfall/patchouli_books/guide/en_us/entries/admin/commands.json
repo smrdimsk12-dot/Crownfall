@@ -1,0 +1,33 @@
+{
+  "name": "Commands",
+  "category": "crownfall:admin",
+  "icon": "minecraft:command_block",
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "$(bold)For everyone$()$(br)- /chronicle: gives you this book if you do not have it. You can also craft it: a book and an emerald.$(br2)$(bold)For ops and the host$() (cheats on, or permission level 2)",
+      "title": "Commands"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "$(bold)Gates$()$(br)- /crownfall gate give <player> <n>: grants gates 1 to n.$(br)- /crownfall gate take <player> <n>: removes gates n to 8.$(br)- /crownfall gate list <player>: shows a player's gate.$(br2)$(bold)Bosses and places$()"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "- /crownfall arena <boss>: builds a test arena and spawns the boss. Example: bandit_lord, fallen_paladin, thornmother, forgefather, drowned_king, hollow_king, storm_paladin, void_sovereign, hollow_emperor, witch_queen, gilded_colossus."
+    },
+    {
+      "type": "patchouli:text",
+      "text": "- /crownfall siege start (or stop): starts or ends a siege on you.$(br)- /crownfall npc <name>: spawns a story character.$(br)- /locate structure crownfall:<name>: finds a structure."
+    },
+    {
+      "type": "patchouli:text",
+      "text": "$(bold)Levels$() (Ascend)$(br)- /ascend level add <player> <n>$(br)- /ascend points add <player> <n>$(br)- /ascend query <player>$(br)- /ascend refund <player>$(br2)$(bold)Origins$()$(br)- /origin set <player> origins:origin <race>$(br)- /origin gui <player>"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "$(bold)Other$()$(br)- /patchouli open <player> crownfall:guide: opens this book.$(br)- Use /gamemode and /give as normal.$(br2)Do not use /gamestage with a Crownfall gate: it cannot read the colon in the name. Use /crownfall gate instead."
+    }
+  ],
+  "sortnum": 0
+}

@@ -1,0 +1,17 @@
+{
+  "name": "Emberforge Highlands",
+  "category": "crownfall:dimensions",
+  "icon": "minecraft:copper_block",
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "$(bold)Gate:$() 3 (Thornmother). $(bold)Key:$() Shard of Wood.$(br2)$(bold)Frame recipe:$() 8 polished blackstone bricks around 1 copper block.",
+      "title": "Emberforge Highlands"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "The dwarves' lost mountain kingdom: basalt cities, rail-cart dungeons and lava. The Forgefather guards the Shard of Fire.$(br2)Tier: T4. Bring fire resistance and plenty of water."
+    }
+  ],
+  "sortnum": 3
+}

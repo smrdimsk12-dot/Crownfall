@@ -1,0 +1,29 @@
+{
+  "name": "Levels and stat points",
+  "category": "crownfall:skills",
+  "icon": "minecraft:experience_bottle",
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "Crownfall uses $(bold)Ascend$() for growth. Press $(k:key.ascend.open) to open it.",
+      "title": "Levels and stat points"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "- Your $(bold)level$() goes from 1 to $(bold)100$().$(br)- Every level gives $(bold)1 skill point$().$(br)- Kills and mining fill an EXP pool and level you up automatically. Vanilla XP is untouched, so enchanting works as normal."
+    },
+    {
+      "type": "patchouli:text",
+      "text": "$(bold)Three pages$() (tabs at the top):$(br)- $(bold)Attributes$(): press + and - to plan points, then $(bold)Confirm$(). $(bold)Clear$() throws the plan away.$(br)- $(bold)Stats$(): every derived stat.$(br)- $(bold)Overview$(): level, cost of the next level, unspent and refundable points, deaths."
+    },
+    {
+      "type": "patchouli:text",
+      "text": "The curve is steep: cheap early, brutal late (about 41,000 EXP for the last level).$(br2)$(bold)Who gets EXP.$() On a shared kill, EXP is split by damage dealt, not by the last hit. Tamed pets credit their owner."
+    },
+    {
+      "type": "patchouli:text",
+      "text": "$(bold)Outlevelled kills pay less.$() Mobs more than about 10 levels below you give tapering EXP. Bosses are exempt.$(br2)$(bold)Death.$() You keep your level and points when you die."
+    }
+  ],
+  "sortnum": 0
+}

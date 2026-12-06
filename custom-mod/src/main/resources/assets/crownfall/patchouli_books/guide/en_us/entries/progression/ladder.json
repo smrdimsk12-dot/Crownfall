@@ -1,0 +1,29 @@
+{
+  "name": "The ladder of tiers",
+  "category": "crownfall:progression",
+  "icon": "crownfall:squires_spurs",
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "Crownfall is a ladder of eight tiers. Each ends with a $(bold)gate boss$(). Beat it and the next realms open.",
+      "title": "The ladder of tiers"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "- $(bold)T0 Peasant$() (level 1-5): village, first nights.$(br)- $(bold)T1 Squire$() (5-15): Bandit Lord.$(br)- $(bold)T2 Knight$() (15-25): Fallen Paladin.$(br)- $(bold)T3 Templar$() (25-38): Thornmother."
+    },
+    {
+      "type": "patchouli:text",
+      "text": "- $(bold)T4 Champion$() (38-50): Forgefather.$(br)- $(bold)T5 Paladin$() (50-62): Drowned King.$(br)- $(bold)T6 Warlord$() (62-75): Hollow King or Storm Paladin.$(br)- $(bold)T7 Crownbearer$() (75-90): the Ender Dragon (or the Void Sovereign).$(br)- $(bold)T8 Legend$() (90-100): the Hollow Emperor, then Ascension."
+    },
+    {
+      "type": "patchouli:text",
+      "text": "$(bold)The rule of the ladder.$() A player at tier N should die to tier N+2 content. Content two tiers below you is easy but not free.$(br2)Each tier takes 6 to 12 hours solo. The main story is about 100 hours; everything is over 300."
+    },
+    {
+      "type": "patchouli:text",
+      "text": "Levels are a guide: your gear and skill matter as much. Compare mob levels with yours: $(l:crownfall:combat/scaling)Mob scaling$(/l)."
+    }
+  ],
+  "sortnum": 0
+}

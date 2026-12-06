@@ -1,0 +1,21 @@
+{
+  "name": "T2: The Fallen Paladin",
+  "category": "crownfall:bosses",
+  "icon": "crownfall:knights_seal",
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "$(bold)Where:$() the Ruined Cathedral (Overworld), the crossing.$(br)$(bold)Level:$() 25. $(bold)Health:$() 900. $(bold)Phases:$() 2.$(br2)A knight cursed to keep watch. His fight teaches $(bold)blocking and parrying$().",
+      "title": "T2: The Fallen Paladin"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "$(bold)Fight$()$(br)- $(bold)Parry:$() raise your shield up to 8 ticks before a hit lands. He is staggered and takes x1.5 damage.$(br)- His leap breaks shields: do not block it, move.$(br)- Light beams (10 magic damage), combos and a shield bash."
+    },
+    {
+      "type": "patchouli:text",
+      "text": "$(bold)Prepare:$() Knightsteel or good iron armour, a shield, level 15+.$(br2)$(bold)Drops:$() the $(bold)Knight's Seal$() (gate 2), a keepsake, gold, emeralds, a chance for diamond and a trinket. Opens Twilight Forest and the Verdant Reach.$(br2)Next: $(l:crownfall:bosses/thornmother)The Thornmother$(/l)."
+    }
+  ],
+  "sortnum": 3
+}

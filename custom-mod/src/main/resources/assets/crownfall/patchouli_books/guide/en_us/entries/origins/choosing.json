@@ -1,0 +1,29 @@
+{
+  "name": "Choosing race and class",
+  "category": "crownfall:origins",
+  "icon": "origins:orb_of_origin",
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "When you first join a world, two choices appear one after the other: your $(bold)race$() and your $(bold)class$().",
+      "title": "Choosing race and class"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "- $(bold)Race$() changes your body: strengths, weaknesses and special powers.$(br)- $(bold)Class$() is your profession: perks for mining, smithing, archery, trading and so on.$(br2)Take your time. Read each description. Click an arrow to see the next option, then confirm."
+    },
+    {
+      "type": "patchouli:text",
+      "text": "$(bold)Seeing your choice again.$() Press $(k:key.origins.view_origin) to open the Origins screen. It lists the powers you have.$(br2)$(bold)Active powers.$() Some races have a power you trigger. Use $(k:key.origins.primary_active) (and $(k:key.origins.secondary_active) if you bind it)."
+    },
+    {
+      "type": "patchouli:text",
+      "text": "$(bold)Changing your mind.$() An Orb of Origin changes the choice, but is not easy to get. Ask an op for help if you made a mistake: ops can use the Origins commands.$(br2)Races: $(l:crownfall:origins/races)all races$(/l). Classes: $(l:crownfall:origins/classes)all classes$(/l)."
+    },
+    {
+      "type": "patchouli:text",
+      "text": "Some quests in the Race and Class chapter reward gear that suits your choice."
+    }
+  ],
+  "sortnum": 0
+}

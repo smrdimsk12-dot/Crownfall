@@ -1,0 +1,21 @@
+{
+  "name": "Surviving a fight",
+  "category": "crownfall:combat",
+  "icon": "minecraft:shield",
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "- $(bold)Read the wind-up.$() Big attacks always telegraph: arms rise, a red marker appears. Roll through or step away.$(br)- $(bold)Heal between fights.$() Eat to refill. Golden apples and potions are for emergencies.$(br)- $(bold)Use the terrain.$() Pillars, doors and water break lines of sight.",
+      "title": "Surviving a fight"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "- $(bold)Do not tank bosses at your own tier.$() Bosses hit for 14-26 damage. Armour only reduces it.$(br)- $(bold)Bring a party$() for tier 4 and up. Boss health scales with players, so it does not become trivial, but it becomes possible."
+    },
+    {
+      "type": "patchouli:text",
+      "text": "- $(bold)Watch your gear.$() Repair before a boss. Bring spares.$(br)- $(bold)Retreat.$() Dying costs time and items: see $(l:crownfall:survival/death)Death and the vessel$(/l)."
+    }
+  ],
+  "sortnum": 3
+}

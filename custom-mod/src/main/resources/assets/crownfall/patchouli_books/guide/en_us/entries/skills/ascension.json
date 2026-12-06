@@ -1,0 +1,21 @@
+{
+  "name": "Beyond level 100",
+  "category": "crownfall:skills",
+  "icon": "minecraft:nether_star",
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "At level 100 your extra EXP is not wasted. It rolls into $(bold)Ascension levels$(), and each one pays an $(bold)Ascension point$().",
+      "title": "Beyond level 100"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "You spend them in the $(bold)Ascend tree$(), a large web of nodes: Might, Precision, Vitality, Insight, Fortune and deeper nodes behind them. A node can be reached from more than one side."
+    },
+    {
+      "type": "patchouli:text",
+      "text": "The first ascension gives an advancement and opens a new tab beside your inventory. It pulses when you can afford a node.$(br2)Ascension is also the endgame goal of the story: see $(l:crownfall:progression/ladder)The ladder$(/l)."
+    }
+  ],
+  "sortnum": 4
+}

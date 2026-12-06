@@ -1,0 +1,25 @@
+{
+  "name": "Magic",
+  "category": "crownfall:combat",
+  "icon": "minecraft:enchanted_book",
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "Magic comes from $(bold)Iron's Spells 'n Spellbooks$() and $(bold)Ars Nouveau$().",
+      "title": "Magic"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "$(bold)Iron's Spells.$() Find spell scrolls and spellbooks in dungeons and loot. A spellbook holds spells for your bar.$(br)- Cast the selected spell: $(k:key.irons_spellbooks.spellbook_cast)$(br)- Open the spell wheel (hold): $(k:key.irons_spellbooks.spell_wheel)"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "- Spells cost mana. Schools include fire, ice, lightning, holy, ender, blood, evocation and nature.$(br2)$(bold)Ars Nouveau$() is a separate magic system: glyphs you combine into your own spells, with a mana bar. Its guide book is the Worn Notebook: look it up in JEI."
+    },
+    {
+      "type": "patchouli:text",
+      "text": "$(bold)High Elves$() pick a spell school at birth: arcane, fire or frost: see $(l:crownfall:origins/races)Races$(/l).$(br2)$(bold)Intelligence$() and spell power gear raise your spell damage: see $(l:crownfall:skills/attributes)Attributes$(/l).$(br2)The Magic quest chapter walks you through the first spells."
+    }
+  ],
+  "sortnum": 2
+}

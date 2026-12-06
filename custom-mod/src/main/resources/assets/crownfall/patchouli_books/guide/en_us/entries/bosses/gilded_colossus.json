@@ -1,0 +1,21 @@
+{
+  "name": "Optional: Gilded Colossus",
+  "category": "crownfall:bosses",
+  "icon": "crownfall:skyglass_shard",
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "$(bold)Where:$() Colossus Court in the Shattered Sky. $(bold)Level:$() 55 (82 Ascended). $(bold)Health:$() 2800.$(br2)A huge golden guardian. The fight teaches $(bold)weak points$().",
+      "title": "Optional: Gilded Colossus"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "- His body takes 10% damage. His $(bold)weak points$() (knee, shoulder, back) take x1.5.$(br)- Each weak point cracks open at 1/6 of his health.$(br)- Palm slam (18), thrust (16, block), stomp (12, jump) and a spin (16, block)."
+    },
+    {
+      "type": "patchouli:text",
+      "text": "$(bold)Drops:$() the Colossus Heartstone, skyglass, Sunforged ingots, gold, diamonds and a chance for a T5 trinket.$(br2)The $(bold)Ascended$() version is a tougher fight at T7."
+    }
+  ],
+  "sortnum": 12
+}

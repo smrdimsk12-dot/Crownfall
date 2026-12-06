@@ -6,3 +6,5 @@ enableVsync:true
 particles:1
 biomeBlendRadius:3
 graphicsMode:0
+key_key.ftbquests.quests:key.keyboard.j
+key_key.display_skill_tree:key.keyboard.p

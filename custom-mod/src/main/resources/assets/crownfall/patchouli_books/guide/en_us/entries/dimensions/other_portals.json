@@ -1,0 +1,33 @@
+{
+  "name": "Other realms and portals",
+  "category": "crownfall:dimensions",
+  "icon": "minecraft:obsidian",
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "These realms use their own mod's portal. Gates still apply.$(br2)$(bold)Nether$() (gate 3): a normal obsidian portal.",
+      "title": "Other realms and portals"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "$(bold)Twilight Forest$() (gate 2): dig a 2x2 pool of still water in dirt or grass. Plant a flower or mushroom on every block around it. Throw a $(bold)diamond$() into the water.$(br2)$(bold)Aether$() (gate 4): build a glowstone frame (4 wide, 5 tall) in the Overworld. Light it with a $(bold)water bucket$()."
+    },
+    {
+      "type": "patchouli:text",
+      "text": "$(bold)Undergarden$() (gate 5): craft a $(bold)Catalyst$(), build a Nether-shaped frame of stone bricks, deepslate bricks or Undergarden bricks, and right-click the inside with it."
+    },
+    {
+      "type": "patchouli:text",
+      "text": "$(bold)Everbright and Everdawn$() (Blue Skies, gates 4 and 5): frame of $(bold)Turquoise Stone Bricks$() (Everbright) or $(bold)Lunar Stone Bricks$() (Everdawn). Light it with a Zeal Lighter from the Gatekeeper."
+    },
+    {
+      "type": "patchouli:text",
+      "text": "$(bold)Otherside$() (gate 5): a reinforced deepslate frame, lit with a $(bold)Heart of the Deep$() from a Warden. Keep your coordinates.$(br2)$(bold)Bumblezone$() (gate 2): throw an Ender Pearl at a beehive or bee nest.$(br2)$(bold)The End$() (gate 6): the vanilla stronghold portal."
+    },
+    {
+      "type": "patchouli:text",
+      "text": "Those mod rituals come from the mods' own docs. If one does not work, search JEI."
+    }
+  ],
+  "sortnum": 8
+}
