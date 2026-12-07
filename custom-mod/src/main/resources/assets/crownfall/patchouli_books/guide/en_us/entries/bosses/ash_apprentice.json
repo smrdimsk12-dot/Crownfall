@@ -1,0 +1,25 @@
+{
+  "name": "Optional: Kell the Ash-Apprentice",
+  "category": "crownfall:bosses",
+  "icon": "crownfall:brannocs_tongs",
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "$(bold)Called with:$() $(bold)Brannoc's Tongs$() (the Forgefather drops them). Use them on the ground in the Nether or the Emberforge Highlands.$(br)$(bold)Tier:$() 4. $(bold)Level:$() 36. $(bold)Health:$() 2000. $(bold)Phases:$() 2.",
+      "title": "Optional: Kell the Ash-Apprentice"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "Brannoc's apprentice waited twenty years outside the sealed forge, keeping the coals lit."
+    },
+    {
+      "type": "patchouli:text",
+      "text": "- Hammer combo (11 + 14), an overhead smash down a line that sets you on fire (18).$(br)- $(bold)Bellows:$() a cone of fire. Get behind or beside him.$(br)- Quench flask: steam that blinds.$(br)- At half health he stokes himself: faster, an ember dash, salamanders."
+    },
+    {
+      "type": "patchouli:text",
+      "text": "$(bold)Drops:$() his Keepsake, an Adventurer's Pack, Emberforged ingots, diamonds, emeralds, a chance for a T4 trinket."
+    }
+  ],
+  "sortnum": 22
+}

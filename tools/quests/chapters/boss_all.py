@@ -19,11 +19,37 @@ t = []
 for k, n, T, a, b, c in CUSTOM:
     extra = [mapr("witch_lair")] if k == "witch_queen" else []
     t.append(Q(k, n, [a, "Defeat " + n + "." + (" Reward: a map to the Witch Lair." if extra else "")], kill("crownfall:" + k), [crate("boss_t%d" % T), xpr(120 * T + 100)] + extra, after=[], icon="crownfall:%s_spawn_egg" % k))
+t.append(Q("echo_candle", "A Candle for the Fallen", ["Some memories refuse to end. A Remembrance Candle lets you face them again.",
+           "Craft a Remembrance Candle (a candle, an amethyst shard and 4 emeralds). Light it on the altar of a boss you have beaten to fight its Echo: Remembered, then Haunting, then Undying."],
+           item("crownfall:remembrance_candle"), [ritem("crownfall:remembrance_candle", 1), xpr(100)], after=["bandit_lord"], icon="minecraft:white_candle", optional=True))
 for k, n, T, a, b, c in CUSTOM:
-    t.append(Q(k + "_asc", n + " (Ascended)", [b, "Return when you are stronger and defeat " + n + " again. (The Ascended variant is a world flag, not a separate mob.)"], kill("crownfall:" + k), [crate("boss_t%d" % min(8, T + 1)), coins("crown", 1), xpr(200 * T)], after=[k], icon="crownfall:%s_spawn_egg" % k, optional=True))
+    how = ("Return when you are stronger: the siege comes back bigger. Defeat " + n + " again.") if k == "siege_warlord" else \
+          ("Light a Remembrance Candle on its altar to call its Echo, and defeat it. Each rank you beat unlocks the next.")
+    t.append(Q(k + "_asc", n + " (Echo)", [b, how], kill("crownfall:" + k), [crate("boss_t%d" % min(8, T + 1)), ritem("crownfall:echo_shard", 2), xpr(200 * T)], after=[k, "echo_candle"] if k != "siege_warlord" else [k], icon="crownfall:%s_spawn_egg" % k, optional=True))
+
+# The 0.6 lore bosses: optional, called with an item. A small hunt quest hands out the item.
+LORE = [
+    ("goblin_king", "Grubnak, the Goblin King", 1, "goblin_war_drum", "crownfall:goblin", 10, "Goblin Drums",
+     "The goblins drum at night. Someone big is listening.", "He became king because nobody else would feed the little ones.",
+     "Beat the War Drum on the ground anywhere in the Overworld."),
+    ("bell_warden", "Brother Osric, the Bell-Warden", 2, "cracked_bell_clapper", "crownfall:cursed_templar", 8, "The Silent Bell",
+     "The cathedral bell is gone. Its clapper is still out there.", "He rang for her every hour. Jump the toll; strike the bell on his back when he kneels.",
+     "Strike the clapper on the ground in the Overworld, at night."),
+    ("ash_apprentice", "Kell the Ash-Apprentice", 4, "brannocs_tongs", "crownfall:forgefather", 1, "Brannoc's Tongs",
+     "The Forgefather's tongs are polished bright. Someone kept them that way.", "He kept the coals lit for twenty years. Fire resistance helps.",
+     "Use the tongs on the ground in the Nether or the Emberforge Highlands."),
+    ("gravewarden", "The Gravewarden", 6, "grave_key", "crownfall:hollow_cultist", 6, "The Grave-Key",
+     "The Hollow priests carry a key that fits every tomb.", "Old Wenn buries the living. If he buries a friend, hit him to dig them out.",
+     "Turn the key in the ground of the Hollow Necropolis."),
+]
+for k, n, T, call, hunt, hn, htitle, hflav, flav, how in LORE:
+    t.append(Q(k + "_call", htitle, [hflav, "Defeat %d of them. Reward: what calls %s." % (hn, n) if hn > 1 else "Defeat it. It drops the tongs; this quest gives you a spare."],
+               kill(hunt, hn), [ritem("crownfall:" + call, 1), xpr(60 * T)], after=[], icon="crownfall:" + call, optional=True))
+    t.append(Q(k, n, [flav, how + " Then defeat " + n + "."], kill("crownfall:" + k), [crate("boss_t%d" % T), xpr(120 * T + 100)],
+               after=[k + "_call"], icon="crownfall:%s_spawn_egg" % k, optional=True))
 t.append(Q("first_blood", "First Blood", ["Every legend starts with a first kill.", "Defeat any story boss."], kill("crownfall:bandit_lord"), [xpr(50)], after=[], icon="minecraft:iron_sword"))
 t.append(Q("master", "Master of Bounties", ["The board is clear. The realm sleeps easier.", "Defeat every custom boss."], [kill("crownfall:" + c[0]) for c in CUSTOM], [crate("crate_t8"), coins("crown", 3)], after=[c[0] for c in CUSTOM], icon="minecraft:wither_skeleton_skull", size=1.5))
-custom = chapter("b_custom", "Boss Bounties: Crownfall's Twelve", "crownfall:hollow_emperor_spawn_egg", t)
+custom = chapter("b_custom", "Boss Bounties: Crownfall's Own", "crownfall:hollow_emperor_spawn_egg", t)
 
 M = []
 def mb(key, title, ent, T, flav, icon, after=None, opt=True):

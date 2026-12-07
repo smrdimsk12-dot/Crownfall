@@ -34,7 +34,7 @@ public class ModItemModels extends ItemModelProvider {
         standIn(ModItems.GOBLIN_WAR_DRUM.getId().getPath(), "item/goat_horn");
         standIn(ModItems.CRACKED_BELL_CLAPPER.getId().getPath(), "item/chain");
         standIn(ModItems.BRANNOCS_TONGS.getId().getPath(), "item/shears");
-        standIn(ModItems.GRAVE_KEY.getId().getPath(), "item/tripwire_hook");
+        standIn(ModItems.GRAVE_KEY.getId().getPath(), "block/tripwire_hook");
         standIn(ModItems.KEEPSAKE_PAPER_CROWN.getId().getPath(), "item/paper");
         standIn(ModItems.KEEPSAKE_BELL_RIBBON.getId().getPath(), "item/string");
         standIn(ModItems.KEEPSAKE_FIRST_NAIL.getId().getPath(), "item/iron_nugget");

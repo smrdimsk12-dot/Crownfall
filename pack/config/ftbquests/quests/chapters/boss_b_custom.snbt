@@ -3,7 +3,7 @@
 	group: "21C699FCF4C25E69"
 	order_index: 29
 	filename: "boss_b_custom"
-	title: "Boss Bounties: Crownfall's Twelve"
+	title: "Boss Bounties: Crownfall's Own"
 	icon: "crownfall:hollow_emperor_spawn_egg"
 	default_quest_shape: ""
 	default_hide_dependency_lines: false
@@ -13,7 +13,7 @@
 			title: "The Bandit Lord"
 			icon: "crownfall:bandit_lord_spawn_egg"
 			x: 0.0d
-			y: -4.5d
+			y: -3.75d
 			subtitle: "Defeat The Bandit Lord."
 			description: ["A knight turned bandit to feed his village.", "Defeat The Bandit Lord."]
 			id: "1FC67E60796E941B"
@@ -42,7 +42,7 @@
 			title: "The Fallen Paladin"
 			icon: "crownfall:fallen_paladin_spawn_egg"
 			x: 0.0d
-			y: -3.0d
+			y: -2.25d
 			subtitle: "Defeat The Fallen Paladin."
 			description: ["He dies thanking you.", "Defeat The Fallen Paladin."]
 			id: "6D4048E3B9D73774"
@@ -71,7 +71,7 @@
 			title: "The Thornmother"
 			icon: "crownfall:thornmother_spawn_egg"
 			x: 0.0d
-			y: -1.5d
+			y: -0.75d
 			subtitle: "Defeat The Thornmother."
 			description: [
 				"Lady Maelis, who taught a girl the names of birds."
@@ -103,7 +103,7 @@
 			title: "The Witch-Queen of the Mire"
 			icon: "crownfall:witch_queen_spawn_egg"
 			x: 0.0d
-			y: 0.0d
+			y: 0.75d
 			description: [
 				"The swamp's own queen, with a cure for every curse and a curse for every cure."
 				"Defeat The Witch-Queen of the Mire. Reward: a map to the Witch Lair."
@@ -140,7 +140,7 @@
 			title: "Forgefather"
 			icon: "crownfall:forgefather_spawn_egg"
 			x: 0.0d
-			y: 1.5d
+			y: 2.25d
 			subtitle: "Defeat Forgefather."
 			description: [
 				"Brannoc, who forged the Crown and blamed himself ever since."
@@ -172,7 +172,7 @@
 			title: "The Drowned King"
 			icon: "crownfall:drowned_king_spawn_egg"
 			x: 0.0d
-			y: 3.0d
+			y: 3.75d
 			subtitle: "Defeat The Drowned King."
 			description: [
 				"Admiral Corwen, who drowned a city to keep a promise."
@@ -203,8 +203,8 @@
 		{
 			title: "The Gilded Colossus"
 			icon: "crownfall:gilded_colossus_spawn_egg"
-			x: 0.0d
-			y: 4.5d
+			x: 1.5d
+			y: -3.75d
 			subtitle: "Defeat The Gilded Colossus."
 			description: [
 				"A giant of gold, with a very specific weak point."
@@ -236,7 +236,7 @@
 			title: "The Storm Paladin"
 			icon: "crownfall:storm_paladin_spawn_egg"
 			x: 1.5d
-			y: -3.75d
+			y: -2.25d
 			subtitle: "Defeat The Storm Paladin."
 			description: ["Aldric's squire, who became the storm.", "Defeat The Storm Paladin."]
 			id: "50647A3AAD5D5E8E"
@@ -265,7 +265,7 @@
 			title: "The Hollow King"
 			icon: "crownfall:hollow_king_spawn_egg"
 			x: 1.5d
-			y: -2.25d
+			y: -0.75d
 			subtitle: "Defeat The Hollow King."
 			description: [
 				"Hollin the Steadfast, who waited for his friend."
@@ -297,7 +297,7 @@
 			title: "The Void Sovereign"
 			icon: "crownfall:void_sovereign_spawn_egg"
 			x: 1.5d
-			y: -0.75d
+			y: 0.75d
 			subtitle: "Defeat The Void Sovereign."
 			description: [
 				"Herald of the Emperor, holding open a door to nowhere."
@@ -329,7 +329,7 @@
 			title: "The Siege Warlord"
 			icon: "crownfall:siege_warlord_spawn_egg"
 			x: 1.5d
-			y: 0.75d
+			y: 2.25d
 			subtitle: "Defeat The Siege Warlord."
 			description: [
 				"He comes for every kingdom that grows too proud."
@@ -361,7 +361,7 @@
 			title: "The Hollow Emperor"
 			icon: "crownfall:hollow_emperor_spawn_egg"
 			x: 1.5d
-			y: 2.25d
+			y: 3.75d
 			subtitle: "Defeat The Hollow Emperor."
 			description: ["A father in an empty suit of armor.", "Defeat The Hollow Emperor."]
 			id: "11377F4A58D007E5"
@@ -387,15 +387,48 @@
 			]
 		}
 		{
-			title: "The Bandit Lord (Ascended)"
-			icon: "crownfall:bandit_lord_spawn_egg"
-			x: 3.0d
+			title: "A Candle for the Fallen"
+			icon: "minecraft:white_candle"
+			x: 4.5d
 			y: -4.5d
 			description: [
-				"He remembers the first fight, and is a little ashamed of it."
-				"Return when you are stronger and defeat The Bandit Lord again. (The Ascended variant is a world flag, not a separate mob.)"
+				"Some memories refuse to end. A Remembrance Candle lets you face them again."
+				"Craft a Remembrance Candle (a candle, an amethyst shard and 4 emeralds). Light it on the altar of a boss you have beaten to fight its Echo: Remembered, then Haunting, then Undying."
 			]
 			dependencies: ["1FC67E60796E941B"]
+			optional: true
+			id: "532E20E916F7B170"
+			tasks: [
+				{
+					id: "69CF8DD51EA748FE"
+					type: "item"
+					item: {id: "crownfall:remembrance_candle", Count: 1}
+					count: 1L
+				}
+			]
+			rewards: [
+				{
+					id: "2CE04DC1F413BEB4"
+					type: "item"
+					item: {id: "crownfall:remembrance_candle", Count: 1}
+				}
+				{
+					id: "21A47FE21949A67E"
+					type: "xp"
+					xp: 100
+				}
+			]
+		}
+		{
+			title: "The Bandit Lord (Echo)"
+			icon: "crownfall:bandit_lord_spawn_egg"
+			x: 6.0d
+			y: -3.75d
+			description: [
+				"He remembers the first fight, and is a little ashamed of it."
+				"Light a Remembrance Candle on its altar to call its Echo, and defeat it. Each rank you beat unlocks the next."
+			]
+			dependencies: ["1FC67E60796E941B", "532E20E916F7B170"]
 			optional: true
 			id: "543374D993BEC9B5"
 			tasks: [
@@ -415,7 +448,8 @@
 				{
 					id: "1AAE5934A2562D54"
 					type: "item"
-					item: {id: "minecraft:emerald_block", Count: 1}
+					item: {id: "crownfall:echo_shard", Count: 1}
+					count: 2
 				}
 				{
 					id: "742F904DC74D8DA4"
@@ -425,15 +459,15 @@
 			]
 		}
 		{
-			title: "The Fallen Paladin (Ascended)"
+			title: "The Fallen Paladin (Echo)"
 			icon: "crownfall:fallen_paladin_spawn_egg"
-			x: 3.0d
-			y: -3.0d
+			x: 6.0d
+			y: -2.25d
 			description: [
 				"Cursed again, and gladder for it. Hit harder this time."
-				"Return when you are stronger and defeat The Fallen Paladin again. (The Ascended variant is a world flag, not a separate mob.)"
+				"Light a Remembrance Candle on its altar to call its Echo, and defeat it. Each rank you beat unlocks the next."
 			]
-			dependencies: ["6D4048E3B9D73774"]
+			dependencies: ["6D4048E3B9D73774", "532E20E916F7B170"]
 			optional: true
 			id: "7937CE2A4FFD1FEF"
 			tasks: [
@@ -453,7 +487,8 @@
 				{
 					id: "55A7D1E7F3A4FF21"
 					type: "item"
-					item: {id: "minecraft:emerald_block", Count: 1}
+					item: {id: "crownfall:echo_shard", Count: 1}
+					count: 2
 				}
 				{
 					id: "58D2B1003530C112"
@@ -463,15 +498,15 @@
 			]
 		}
 		{
-			title: "The Thornmother (Ascended)"
+			title: "The Thornmother (Echo)"
 			icon: "crownfall:thornmother_spawn_egg"
-			x: 3.0d
-			y: -1.5d
+			x: 6.0d
+			y: -0.75d
 			description: [
 				"The forest grew back thorned. It remembers you."
-				"Return when you are stronger and defeat The Thornmother again. (The Ascended variant is a world flag, not a separate mob.)"
+				"Light a Remembrance Candle on its altar to call its Echo, and defeat it. Each rank you beat unlocks the next."
 			]
-			dependencies: ["1F679A90B941AFE7"]
+			dependencies: ["1F679A90B941AFE7", "532E20E916F7B170"]
 			optional: true
 			id: "1D935DDA300729FE"
 			tasks: [
@@ -491,7 +526,8 @@
 				{
 					id: "76B40DC1594F63CD"
 					type: "item"
-					item: {id: "minecraft:emerald_block", Count: 1}
+					item: {id: "crownfall:echo_shard", Count: 1}
+					count: 2
 				}
 				{
 					id: "268897FBA8658B94"
@@ -501,15 +537,15 @@
 			]
 		}
 		{
-			title: "The Witch-Queen of the Mire (Ascended)"
+			title: "The Witch-Queen of the Mire (Echo)"
 			icon: "crownfall:witch_queen_spawn_egg"
-			x: 3.0d
-			y: 0.0d
+			x: 6.0d
+			y: 0.75d
 			description: [
 				"Her mire has deepened. Bring cleansing."
-				"Return when you are stronger and defeat The Witch-Queen of the Mire again. (The Ascended variant is a world flag, not a separate mob.)"
+				"Light a Remembrance Candle on its altar to call its Echo, and defeat it. Each rank you beat unlocks the next."
 			]
-			dependencies: ["1DC57A3FA17C1034"]
+			dependencies: ["1DC57A3FA17C1034", "532E20E916F7B170"]
 			optional: true
 			id: "6613DB75D010ACB7"
 			tasks: [
@@ -529,7 +565,8 @@
 				{
 					id: "1C23D25286B76279"
 					type: "item"
-					item: {id: "minecraft:emerald_block", Count: 1}
+					item: {id: "crownfall:echo_shard", Count: 1}
+					count: 2
 				}
 				{
 					id: "3846D7DA87F17190"
@@ -539,15 +576,15 @@
 			]
 		}
 		{
-			title: "Forgefather (Ascended)"
+			title: "Forgefather (Echo)"
 			icon: "crownfall:forgefather_spawn_egg"
-			x: 3.0d
-			y: 1.5d
+			x: 6.0d
+			y: 2.25d
 			description: [
 				"He welded himself even tighter. Break the new plating."
-				"Return when you are stronger and defeat Forgefather again. (The Ascended variant is a world flag, not a separate mob.)"
+				"Light a Remembrance Candle on its altar to call its Echo, and defeat it. Each rank you beat unlocks the next."
 			]
-			dependencies: ["78BA5A1C613AE6B1"]
+			dependencies: ["78BA5A1C613AE6B1", "532E20E916F7B170"]
 			optional: true
 			id: "77A6F8ABA69F3201"
 			tasks: [
@@ -567,7 +604,8 @@
 				{
 					id: "711D1F085C7C8512"
 					type: "item"
-					item: {id: "minecraft:emerald_block", Count: 1}
+					item: {id: "crownfall:echo_shard", Count: 1}
+					count: 2
 				}
 				{
 					id: "31EFA9D1CB0C8840"
@@ -577,15 +615,15 @@
 			]
 		}
 		{
-			title: "The Drowned King (Ascended)"
+			title: "The Drowned King (Echo)"
 			icon: "crownfall:drowned_king_spawn_egg"
-			x: 3.0d
-			y: 3.0d
+			x: 6.0d
+			y: 3.75d
 			description: [
 				"The tide rises faster. The promise is the same."
-				"Return when you are stronger and defeat The Drowned King again. (The Ascended variant is a world flag, not a separate mob.)"
+				"Light a Remembrance Candle on its altar to call its Echo, and defeat it. Each rank you beat unlocks the next."
 			]
-			dependencies: ["1FB4E2A702C7B5E7"]
+			dependencies: ["1FB4E2A702C7B5E7", "532E20E916F7B170"]
 			optional: true
 			id: "178FE7031610BD0D"
 			tasks: [
@@ -605,7 +643,8 @@
 				{
 					id: "26E6BD33204514B6"
 					type: "item"
-					item: {id: "minecraft:emerald_block", Count: 1}
+					item: {id: "crownfall:echo_shard", Count: 1}
+					count: 2
 				}
 				{
 					id: "3534681509C9DC32"
@@ -615,15 +654,15 @@
 			]
 		}
 		{
-			title: "The Gilded Colossus (Ascended)"
+			title: "The Gilded Colossus (Echo)"
 			icon: "crownfall:gilded_colossus_spawn_egg"
-			x: 3.0d
-			y: 4.5d
+			x: 7.5d
+			y: -3.0d
 			description: [
 				"More gold, less patience. Aim well."
-				"Return when you are stronger and defeat The Gilded Colossus again. (The Ascended variant is a world flag, not a separate mob.)"
+				"Light a Remembrance Candle on its altar to call its Echo, and defeat it. Each rank you beat unlocks the next."
 			]
-			dependencies: ["6D76DCFB1C9369A0"]
+			dependencies: ["6D76DCFB1C9369A0", "532E20E916F7B170"]
 			optional: true
 			id: "6F86E85BD2819171"
 			tasks: [
@@ -643,7 +682,8 @@
 				{
 					id: "296003C9E0F2BE95"
 					type: "item"
-					item: {id: "minecraft:emerald_block", Count: 1}
+					item: {id: "crownfall:echo_shard", Count: 1}
+					count: 2
 				}
 				{
 					id: "76C5B19E527BF485"
@@ -653,15 +693,15 @@
 			]
 		}
 		{
-			title: "The Storm Paladin (Ascended)"
+			title: "The Storm Paladin (Echo)"
 			icon: "crownfall:storm_paladin_spawn_egg"
-			x: 4.5d
-			y: -3.75d
+			x: 7.5d
+			y: -1.5d
 			description: [
 				"She is louder now, and not by choice."
-				"Return when you are stronger and defeat The Storm Paladin again. (The Ascended variant is a world flag, not a separate mob.)"
+				"Light a Remembrance Candle on its altar to call its Echo, and defeat it. Each rank you beat unlocks the next."
 			]
-			dependencies: ["50647A3AAD5D5E8E"]
+			dependencies: ["50647A3AAD5D5E8E", "532E20E916F7B170"]
 			optional: true
 			id: "4D2165A01CCAFB52"
 			tasks: [
@@ -681,7 +721,8 @@
 				{
 					id: "414EAD38D6B31700"
 					type: "item"
-					item: {id: "minecraft:emerald_block", Count: 1}
+					item: {id: "crownfall:echo_shard", Count: 1}
+					count: 2
 				}
 				{
 					id: "15442A35F22A5483"
@@ -691,15 +732,15 @@
 			]
 		}
 		{
-			title: "The Hollow King (Ascended)"
+			title: "The Hollow King (Echo)"
 			icon: "crownfall:hollow_king_spawn_egg"
-			x: 4.5d
-			y: -2.25d
+			x: 7.5d
+			y: 0.0d
 			description: [
 				"He remembers less each time. You remember for him."
-				"Return when you are stronger and defeat The Hollow King again. (The Ascended variant is a world flag, not a separate mob.)"
+				"Light a Remembrance Candle on its altar to call its Echo, and defeat it. Each rank you beat unlocks the next."
 			]
-			dependencies: ["32416D3DD3D8FD25"]
+			dependencies: ["32416D3DD3D8FD25", "532E20E916F7B170"]
 			optional: true
 			id: "1B26B2EF38F42F6E"
 			tasks: [
@@ -719,7 +760,8 @@
 				{
 					id: "59A04FD8F7085147"
 					type: "item"
-					item: {id: "minecraft:emerald_block", Count: 1}
+					item: {id: "crownfall:echo_shard", Count: 1}
+					count: 2
 				}
 				{
 					id: "4EFCE79529186ED7"
@@ -729,15 +771,15 @@
 			]
 		}
 		{
-			title: "The Void Sovereign (Ascended)"
+			title: "The Void Sovereign (Echo)"
 			icon: "crownfall:void_sovereign_spawn_egg"
-			x: 4.5d
-			y: -0.75d
+			x: 7.5d
+			y: 1.5d
 			description: [
 				"The door opens wider. Mind the edge."
-				"Return when you are stronger and defeat The Void Sovereign again. (The Ascended variant is a world flag, not a separate mob.)"
+				"Light a Remembrance Candle on its altar to call its Echo, and defeat it. Each rank you beat unlocks the next."
 			]
-			dependencies: ["5C73CEF1EAD3F3E9"]
+			dependencies: ["5C73CEF1EAD3F3E9", "532E20E916F7B170"]
 			optional: true
 			id: "1FA85EED676B3316"
 			tasks: [
@@ -757,7 +799,8 @@
 				{
 					id: "11008F62D2AE6A3C"
 					type: "item"
-					item: {id: "minecraft:emerald_block", Count: 1}
+					item: {id: "crownfall:echo_shard", Count: 1}
+					count: 2
 				}
 				{
 					id: "1D03E977A86D1271"
@@ -767,13 +810,13 @@
 			]
 		}
 		{
-			title: "The Siege Warlord (Ascended)"
+			title: "The Siege Warlord (Echo)"
 			icon: "crownfall:siege_warlord_spawn_egg"
 			x: 4.5d
-			y: 0.75d
+			y: -3.0d
 			description: [
 				"The siege returns, bigger. Hold the walls."
-				"Return when you are stronger and defeat The Siege Warlord again. (The Ascended variant is a world flag, not a separate mob.)"
+				"Return when you are stronger: the siege comes back bigger. Defeat The Siege Warlord again."
 			]
 			dependencies: ["6D8E207B9F5A83EC"]
 			optional: true
@@ -795,7 +838,8 @@
 				{
 					id: "40A749A80B1E7A29"
 					type: "item"
-					item: {id: "minecraft:emerald_block", Count: 1}
+					item: {id: "crownfall:echo_shard", Count: 1}
+					count: 2
 				}
 				{
 					id: "1BA52A59B103439A"
@@ -805,15 +849,15 @@
 			]
 		}
 		{
-			title: "The Hollow Emperor (Ascended)"
+			title: "The Hollow Emperor (Echo)"
 			icon: "crownfall:hollow_emperor_spawn_egg"
-			x: 4.5d
-			y: 2.25d
+			x: 7.5d
+			y: 3.0d
 			description: [
 				"He hasn't forgotten you. He's learned."
-				"Return when you are stronger and defeat The Hollow Emperor again. (The Ascended variant is a world flag, not a separate mob.)"
+				"Light a Remembrance Candle on its altar to call its Echo, and defeat it. Each rank you beat unlocks the next."
 			]
-			dependencies: ["11377F4A58D007E5"]
+			dependencies: ["11377F4A58D007E5", "532E20E916F7B170"]
 			optional: true
 			id: "1884F8889EC8C4A5"
 			tasks: [
@@ -833,7 +877,8 @@
 				{
 					id: "4C2B7BF6C0D1B119"
 					type: "item"
-					item: {id: "minecraft:emerald_block", Count: 1}
+					item: {id: "crownfall:echo_shard", Count: 1}
+					count: 2
 				}
 				{
 					id: "26BADA64C4029484"
@@ -843,10 +888,272 @@
 			]
 		}
 		{
+			title: "Goblin Drums"
+			icon: "crownfall:goblin_war_drum"
+			x: 3.0d
+			y: -3.0d
+			description: [
+				"The goblins drum at night. Someone big is listening."
+				"Defeat 10 of them. Reward: what calls Grubnak, the Goblin King."
+			]
+			optional: true
+			id: "37C6316D8FED479F"
+			tasks: [
+				{
+					id: "5F49CAEB357233B4"
+					type: "kill"
+					entity: "crownfall:goblin"
+					value: 10L
+				}
+			]
+			rewards: [
+				{
+					id: "2D8F39D5795957BA"
+					type: "item"
+					item: {id: "crownfall:goblin_war_drum", Count: 1}
+				}
+				{
+					id: "7EF3495A29ED5356"
+					type: "xp"
+					xp: 60
+				}
+			]
+		}
+		{
+			title: "Grubnak, the Goblin King"
+			icon: "crownfall:goblin_king_spawn_egg"
+			x: 4.5d
+			y: -1.5d
+			description: [
+				"He became king because nobody else would feed the little ones."
+				"Beat the War Drum on the ground anywhere in the Overworld. Then defeat Grubnak, the Goblin King."
+			]
+			dependencies: ["37C6316D8FED479F"]
+			optional: true
+			id: "459208B178EB0AC1"
+			tasks: [
+				{
+					id: "7CEFCBF210B2671E"
+					type: "kill"
+					entity: "crownfall:goblin_king"
+					value: 1L
+				}
+			]
+			rewards: [
+				{
+					id: "1869EA6934EB80B8"
+					type: "random"
+					table_id: 7910637526448853484L
+				}
+				{
+					id: "7D0ED617BA077C76"
+					type: "xp"
+					xp: 220
+				}
+			]
+		}
+		{
+			title: "The Silent Bell"
+			icon: "crownfall:cracked_bell_clapper"
+			x: 3.0d
+			y: -1.5d
+			description: [
+				"The cathedral bell is gone. Its clapper is still out there."
+				"Defeat 8 of them. Reward: what calls Brother Osric, the Bell-Warden."
+			]
+			optional: true
+			id: "12C4A5BACDD9B401"
+			tasks: [
+				{
+					id: "38D89D7BFCB85B55"
+					type: "kill"
+					entity: "crownfall:cursed_templar"
+					value: 8L
+				}
+			]
+			rewards: [
+				{
+					id: "6A61C9F701E4F8B8"
+					type: "item"
+					item: {id: "crownfall:cracked_bell_clapper", Count: 1}
+				}
+				{
+					id: "5EE6CAD3BB0A2140"
+					type: "xp"
+					xp: 120
+				}
+			]
+		}
+		{
+			title: "Brother Osric, the Bell-Warden"
+			icon: "crownfall:bell_warden_spawn_egg"
+			x: 4.5d
+			y: 0.0d
+			description: [
+				"He rang for her every hour. Jump the toll; strike the bell on his back when he kneels."
+				"Strike the clapper on the ground in the Overworld, at night. Then defeat Brother Osric, the Bell-Warden."
+			]
+			dependencies: ["12C4A5BACDD9B401"]
+			optional: true
+			id: "7A88C6AD9022A9BA"
+			tasks: [
+				{
+					id: "4D24699A50F31875"
+					type: "kill"
+					entity: "crownfall:bell_warden"
+					value: 1L
+				}
+			]
+			rewards: [
+				{
+					id: "5CEABC429BADC495"
+					type: "random"
+					table_id: 1759754806224066938L
+				}
+				{
+					id: "18A88A0E0384CACE"
+					type: "xp"
+					xp: 340
+				}
+			]
+		}
+		{
+			title: "Brannoc's Tongs"
+			icon: "crownfall:brannocs_tongs"
+			x: 3.0d
+			y: 0.0d
+			subtitle: "Defeat it. It drops the tongs; this quest gives you a spare."
+			description: [
+				"The Forgefather's tongs are polished bright. Someone kept them that way."
+				"Defeat it. It drops the tongs; this quest gives you a spare."
+			]
+			optional: true
+			id: "2C91B9FE3F5C256A"
+			tasks: [
+				{
+					id: "660E5B8520C03DAA"
+					type: "kill"
+					entity: "crownfall:forgefather"
+					value: 1L
+				}
+			]
+			rewards: [
+				{
+					id: "6C35F54F59CCA348"
+					type: "item"
+					item: {id: "crownfall:brannocs_tongs", Count: 1}
+				}
+				{
+					id: "7AAB165C8D7631B7"
+					type: "xp"
+					xp: 240
+				}
+			]
+		}
+		{
+			title: "Kell the Ash-Apprentice"
+			icon: "crownfall:ash_apprentice_spawn_egg"
+			x: 4.5d
+			y: 1.5d
+			description: [
+				"He kept the coals lit for twenty years. Fire resistance helps."
+				"Use the tongs on the ground in the Nether or the Emberforge Highlands. Then defeat Kell the Ash-Apprentice."
+			]
+			dependencies: ["2C91B9FE3F5C256A"]
+			optional: true
+			id: "1FA3733AEC723A36"
+			tasks: [
+				{
+					id: "19B43664DC77E41B"
+					type: "kill"
+					entity: "crownfall:ash_apprentice"
+					value: 1L
+				}
+			]
+			rewards: [
+				{
+					id: "1905620F80C1DF95"
+					type: "random"
+					table_id: 1511911973849219147L
+				}
+				{
+					id: "315B9DF38320A691"
+					type: "xp"
+					xp: 580
+				}
+			]
+		}
+		{
+			title: "The Grave-Key"
+			icon: "crownfall:grave_key"
+			x: 3.0d
+			y: 1.5d
+			subtitle: "Defeat 6 of them. Reward: what calls The Gravewarden."
+			description: [
+				"The Hollow priests carry a key that fits every tomb."
+				"Defeat 6 of them. Reward: what calls The Gravewarden."
+			]
+			optional: true
+			id: "387124B634199EB4"
+			tasks: [
+				{
+					id: "4713CC45CCE56542"
+					type: "kill"
+					entity: "crownfall:hollow_cultist"
+					value: 6L
+				}
+			]
+			rewards: [
+				{
+					id: "521CDCB788E60965"
+					type: "item"
+					item: {id: "crownfall:grave_key", Count: 1}
+				}
+				{
+					id: "2C4407604451DD29"
+					type: "xp"
+					xp: 360
+				}
+			]
+		}
+		{
+			title: "The Gravewarden"
+			icon: "crownfall:gravewarden_spawn_egg"
+			x: 4.5d
+			y: 3.0d
+			description: [
+				"Old Wenn buries the living. If he buries a friend, hit him to dig them out."
+				"Turn the key in the ground of the Hollow Necropolis. Then defeat The Gravewarden."
+			]
+			dependencies: ["387124B634199EB4"]
+			optional: true
+			id: "3B0F85CA4C713E8F"
+			tasks: [
+				{
+					id: "7EB1CDC67865CF63"
+					type: "kill"
+					entity: "crownfall:gravewarden"
+					value: 1L
+				}
+			]
+			rewards: [
+				{
+					id: "2A56C03C79DF269A"
+					type: "random"
+					table_id: 3846517538521064725L
+				}
+				{
+					id: "7781256B31F0A42E"
+					type: "xp"
+					xp: 820
+				}
+			]
+		}
+		{
 			title: "First Blood"
 			icon: "minecraft:iron_sword"
-			x: 1.5d
-			y: 3.75d
+			x: 3.0d
+			y: 3.0d
 			subtitle: "Defeat any story boss."
 			description: ["Every legend starts with a first kill.", "Defeat any story boss."]
 			id: "7E9E46548FF18531"
@@ -870,7 +1177,7 @@
 			title: "Master of Bounties"
 			icon: "minecraft:wither_skeleton_skull"
 			x: 4.5d
-			y: 3.75d
+			y: 4.5d
 			subtitle: "Defeat every custom boss."
 			description: ["The board is clear. The realm sleeps easier.", "Defeat every custom boss."]
 			dependencies: [

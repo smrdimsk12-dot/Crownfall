@@ -88,7 +88,7 @@ public final class BossFuryGameTests {
         h.runAfterDelay(2, () -> BossFury.forceHazard(m, BossFury.Pattern.TARGETED, inside.position(), 8));
         h.runAfterDelay(20, () -> {
             h.assertTrue(inside.getHealth() < inside.getMaxHealth(), "the pig in the circle is hit");
-            h.assertTrue(outside.getHealth() == outside.getMaxHealth(), "the pig outside isn't");
+            h.assertTrue(outside.getHealth() == outside.getMaxHealth(), "the pig outside isn't: " + outside.getHealth() + " " + outside.getLastDamageSource() + " at " + outside.position() + " inside " + inside.position());
             h.succeed();
         });
     }
@@ -144,6 +144,62 @@ public final class BossFuryGameTests {
         h.runAfterDelay(50, () -> {
             h.assertTrue(near.getHealth() < near.getMaxHealth(), "a pig on the ground 8 blocks out is hit by the ring");
             h.assertTrue(BossFury.pendingHazards(m) == 0, "the ring is done");
+            h.succeed();
+        });
+    }
+
+    // ------------------------------------------------------------------ the 0.6 lore bosses
+
+    @GameTest(template = PLATFORM, batch = "lore_bosses")
+    public static void loreBossesHaveTheirHealth(GameTestHelper h) {
+        h.assertTrue(h.spawn(ModEntities.GOBLIN_KING.get(), new BlockPos(3, 1, 3)).getAttribute(Attributes.MAX_HEALTH).getBaseValue() == 650, "Grubnak 650");
+        h.assertTrue(h.spawn(ModEntities.BELL_WARDEN.get(), new BlockPos(9, 1, 3)).getAttribute(Attributes.MAX_HEALTH).getBaseValue() == 1100, "Osric 1100");
+        h.assertTrue(h.spawn(ModEntities.ASH_APPRENTICE.get(), new BlockPos(3, 1, 9)).getAttribute(Attributes.MAX_HEALTH).getBaseValue() == 2000, "Kell 2000");
+        h.assertTrue(h.spawn(ModEntities.GRAVEWARDEN.get(), new BlockPos(9, 1, 9)).getAttribute(Attributes.MAX_HEALTH).getBaseValue() == 3600, "Wenn 3600");
+        h.succeed();
+    }
+
+    @GameTest(template = PLATFORM, batch = "lore_bosses")
+    public static void callItemsOnlyWorkInTheirPlace(GameTestHelper h) {
+        var level = h.getLevel();
+        BlockPos at = h.absolutePos(new BlockPos(6, 1, 6));
+        h.assertTrue(com.crownfall.registry.ModItems.BRANNOCS_TONGS.get().call(level, at, null) == null, "no Kell in the Overworld");
+        h.assertTrue(com.crownfall.registry.ModItems.GRAVE_KEY.get().call(level, at, null) == null, "no Gravewarden outside the Necropolis");
+        var king = com.crownfall.registry.ModItems.GOBLIN_WAR_DRUM.get().call(level, at, null);
+        h.assertTrue(king != null && king.getType() == ModEntities.GOBLIN_KING.get(), "the drum calls Grubnak in the Overworld");
+        h.assertTrue(com.crownfall.registry.ModItems.GOBLIN_WAR_DRUM.get().call(level, at, null) == null, "not a second one while he lives");
+        king.discard();
+        h.succeed();
+    }
+
+    @GameTest(template = PLATFORM, timeoutTicks = 60, batch = "lore_bell")
+    public static void strikingTheBellBreaksTheVigil(GameTestHelper h) {
+        var osric = h.spawn(ModEntities.BELL_WARDEN.get(), new BlockPos(12, 1, 12));
+        osric.setHome(h.absolutePos(new BlockPos(12, 1, 12)));
+        osric.setWipeTicksOverride(2000);
+        osric.forceEngage();
+        osric.setYRot(0);
+        osric.yBodyRot = 0;
+        h.assertTrue(osric.fromBehind(osric.position().add(0, 0, -3)), "north of a south-facing Osric is behind him");
+        h.assertFalse(osric.fromBehind(osric.position().add(0, 0, 3)), "south is in front");
+        osric.testStartAction(com.crownfall.entity.lore.BellWardenEntity.Act.VIGIL);
+        h.runAfterDelay(3, () -> {
+            for (int i = 0; i < com.crownfall.entity.lore.BellWardenEntity.VIGIL_STRIKES; i++) osric.strikeBell();
+            h.assertTrue(osric.act() == com.crownfall.entity.lore.BellWardenEntity.Act.STAGGER, "three strikes on the bell stagger him: " + osric.act());
+            h.succeed();
+        });
+    }
+
+    @GameTest(template = PLATFORM, timeoutTicks = 60, batch = "lore_kell")
+    public static void kellsSteamBlinds(GameTestHelper h) {
+        var kell = h.spawn(ModEntities.ASH_APPRENTICE.get(), new BlockPos(12, 1, 12));
+        kell.setNoAi(true);
+        Pig pig = h.spawn(EntityType.PIG, new BlockPos(4, 1, 4));
+        pig.setNoAi(true);
+        h.runAfterDelay(2, () -> {
+            int hits = kell.steam(h.getLevel(), pig.position());
+            h.assertTrue(hits == 1, "the steam hits the pig: " + hits);
+            h.assertTrue(pig.hasEffect(net.minecraft.world.effect.MobEffects.BLINDNESS), "and blinds it");
             h.succeed();
         });
     }

@@ -1,0 +1,25 @@
+{
+  "name": "Boss Fury: how bosses fight back",
+  "category": "crownfall:bosses",
+  "icon": "minecraft:blaze_powder",
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "Every Crownfall boss has three more tricks on top of its own moves.",
+      "title": "Boss Fury: how bosses fight back"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "- $(bold)Ground hazards.$() From phase 2 (from the start for tier 4 and up) the boss marks the ground with coloured dust. The circle $(bold)turns white$() just before it goes off: get out. A circle appears under $(bold)every player$(), so parties face more of them."
+    },
+    {
+      "type": "patchouli:text",
+      "text": "- $(bold)The shockwave.$() A ring of dust rolls out from the boss. $(bold)Jump$() it.$(br2)- $(bold)Last stand.$() At 30% health the boss says something it means, shoves everyone back, shrugs off hits for 2 seconds, then hits 25% harder and moves faster. Some call for help."
+    },
+    {
+      "type": "patchouli:text",
+      "text": "- $(bold)Enrage.$() A fight that drags on too long (5 minutes at tier 1, up to 12 at tier 8) makes the boss hit 40% harder and throw hazards twice as often.$(br)- $(bold)No sniping.$() Standing far back earns you an extra circle aimed where you are going."
+    }
+  ],
+  "sortnum": 1
+}

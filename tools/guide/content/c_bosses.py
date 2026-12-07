@@ -260,3 +260,92 @@ He attacks your **kingdom**, not a structure. Sieges scale with your tier: from 
 
 Ops start one with /crownfall siege start.
 """, sort=13)
+
+entry("bosses", "fury", "Boss Fury: how bosses fight back", "minecraft:blaze_powder", """
+Every Crownfall boss has three more tricks on top of its own moves.
+
+- **Ground hazards.** From phase 2 (from the start for tier 4 and up) the boss marks the ground with coloured dust. The circle **turns white** just before it goes off: get out. A circle appears under **every player**, so parties face more of them.
+- **The shockwave.** A ring of dust rolls out from the boss. **Jump** it.
+
+---
+
+- **Last stand.** At 30% health the boss says something it means, shoves everyone back, shrugs off hits for 2 seconds, then hits 25% harder and moves faster. Some call for help.
+- **Enrage.** A fight that drags on too long (5 minutes at tier 1, up to 12 at tier 8) makes the boss hit 40% harder and throw hazards twice as often.
+- **No sniping.** Standing far back earns you an extra circle aimed where you are going.
+""", sort=1)
+
+entry("bosses", "echoes", "Echoes: fight them again", "minecraft:white_candle", """
+A beaten boss can come back as an **Echo**.
+
+Craft a **Remembrance Candle** (a candle, an amethyst shard and 4 emeralds) and use it on the **altar** where you beat the boss. Its Echo rises, tougher than before.
+
+- **Ranks:** Remembered, Haunting, Undying. Beating one rank unlocks the next, per player.
+- Echoes take less damage (1.6x, 2.4x, 3.5x health), hit harder and use hazards from the first second.
+
+---
+
+**Rewards:** the boss's loot again, the arena chest again, and **Echo Shards** (2 per rank). If the Echo wins, it fades and the altar sleeps until the next candle.
+
+Bosses without an altar (the Siege Warlord and the four called bosses) have no Echo yet.
+""", sort=2)
+
+entry("bosses", "goblin_king", "Optional: Grubnak, the Goblin King", "crownfall:goblin_war_drum", """
+**Called with:** the **Goblin War Drum** (goblin drummers drop it; the quest "Goblin Drums" gives one). Beat it on the ground anywhere in the Overworld.
+**Tier:** 1. **Level:** 12. **Health:** 650. **Phases:** 2.
+
+He became king because nobody else would feed the little goblins.
+
+---
+
+- Club sweep (9) and a **belly slam** (11, a ring round him): hit him while he gets up.
+- Junk throws, and the war drum calls goblins.
+- At half health: a tantrum, then he **rolls** down a marked line (10) and ends up dizzy.
+
+**Drops:** his Keepsake, an Adventurer's Pack, iron, emeralds, a chance for a T1 trinket.
+""", sort=20)
+
+entry("bosses", "bell_warden", "Optional: Brother Osric, the Bell-Warden", "crownfall:cracked_bell_clapper", """
+**Called with:** the **Cracked Bell Clapper** (Cursed Templars drop it; the quest "The Silent Bell" gives one). Strike it on the ground in the Overworld **at night**.
+**Tier:** 2. **Level:** 22. **Health:** 1100. **Phases:** 2.
+
+He rang the cathedral bell for the sick princess every hour, for three years.
+
+---
+
+- Bell slam (13, block it), chain whip (9, drags you to him).
+- **The toll:** a ring rolls out. Jump it. Twice in phase 2.
+- **The vigil** (phase 2): he kneels and rings. Get **behind** him and strike the bell 3 times, or the Great Toll hits everyone (18).
+
+**Drops:** his Keepsake, an Adventurer's Pack, gold, emeralds, a chance for a T2 trinket.
+""", sort=21)
+
+entry("bosses", "ash_apprentice", "Optional: Kell the Ash-Apprentice", "crownfall:brannocs_tongs", """
+**Called with:** **Brannoc's Tongs** (the Forgefather drops them). Use them on the ground in the Nether or the Emberforge Highlands.
+**Tier:** 4. **Level:** 36. **Health:** 2000. **Phases:** 2.
+
+Brannoc's apprentice waited twenty years outside the sealed forge, keeping the coals lit.
+
+---
+
+- Hammer combo (11 + 14), an overhead smash down a line that sets you on fire (18).
+- **Bellows:** a cone of fire. Get behind or beside him.
+- Quench flask: steam that blinds.
+- At half health he stokes himself: faster, an ember dash, salamanders.
+
+**Drops:** his Keepsake, an Adventurer's Pack, Emberforged ingots, diamonds, emeralds, a chance for a T4 trinket.
+""", sort=22)
+
+entry("bosses", "gravewarden", "Optional: The Gravewarden", "crownfall:grave_key", """
+**Called with:** a **Grave-Key** (Hollow priests drop it; the quest "The Grave-Key" gives one). Turn it in the ground of the Hollow Necropolis.
+**Tier:** 6. **Level:** 55. **Health:** 3600. **Phases:** 2.
+
+Old Wenn buried every false king, and was told no one leaves.
+
+---
+
+- Spade sweep (16) and spade slam (22, slows you).
+- **Bury:** he grabs a player and buries them to the shoulders for up to 4 s. A **friend hitting him** digs them out.
+- Coffin throw onto a marked circle (18); two at once in phase 2, plus grave hounds.
+
+**Drops:** his Keepsake, an Adventurer's Pack (a chance for a Legendary one), echo shards, diamonds, emeralds, a chance for a T6 trinket.
+""", sort=23)
