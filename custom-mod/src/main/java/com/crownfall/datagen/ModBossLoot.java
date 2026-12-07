@@ -98,6 +98,7 @@ public class ModBossLoot implements LootTableSubProvider {
         stormPaladin(out);
         endgame(out);
         OptionalBossData.loot(out);
+        loreBosses(out);
     }
 
     /**
@@ -144,7 +145,8 @@ public class ModBossLoot implements LootTableSubProvider {
                         .apply(SetItemCountFunction.setCount(UniformGenerator.between(2, 4)))))
                 .withPool(LootPool.lootPool().setRolls(ConstantValue.exactly(1)).add(LootItem.lootTableItem(Items.EMERALD)
                         .apply(SetItemCountFunction.setCount(UniformGenerator.between(8, 14)))))
-                .withPool(unique(ModItems.FORGEFATHERS_HAMMER.get())));
+                .withPool(unique(ModItems.FORGEFATHERS_HAMMER.get()))
+                .withPool(LootPool.lootPool().setRolls(ConstantValue.exactly(1)).add(LootItem.lootTableItem(ModItems.BRANNOCS_TONGS.get()))));
     }
 
     /** The Drowned King: the Shard of Water (T5 gate) and the ship drawing for everyone who fought, Sunforged gear, the T5 trinkets and Tidebreaker. */
@@ -223,5 +225,38 @@ public class ModBossLoot implements LootTableSubProvider {
         return LootPool.lootPool().setRolls(ConstantValue.exactly(1))
                 .add(EmptyLootItem.emptyItem().setWeight(88))
                 .add(LootItem.lootTableItem(item).setWeight(12));
+    }
+
+    /** The 0.6 lore bosses: their Keepsake for everyone who fought, an Adventurer's Pack, tier valuables and trinkets. */
+    private static void loreBosses(java.util.function.BiConsumer<ResourceLocation, LootTable.Builder> out) {
+        out.accept(com.crownfall.entity.lore.LoreBoss.loot("goblin_king"), lore(ModItems.KEEPSAKE_PAPER_CROWN.get(),
+                com.crownfall.registry.EndgameItems.REWARD_CRATE_RARE.get(), ModItems.t1Trinkets(), Items.IRON_INGOT, 3, 6, 6, 10));
+        out.accept(com.crownfall.entity.lore.LoreBoss.loot("bell_warden"), lore(ModItems.KEEPSAKE_BELL_RIBBON.get(),
+                com.crownfall.registry.EndgameItems.REWARD_CRATE_RARE.get(), ModItems.t2Trinkets(), Items.GOLD_INGOT, 2, 4, 8, 12));
+        out.accept(com.crownfall.entity.lore.LoreBoss.loot("ash_apprentice"), lore(ModItems.KEEPSAKE_FIRST_NAIL.get(),
+                com.crownfall.registry.EndgameItems.REWARD_CRATE_EPIC.get(), ModItems.t4Trinkets(), ModItems.EMBERFORGED_INGOT.get(), 3, 5, 10, 16)
+                .withPool(LootPool.lootPool().setRolls(ConstantValue.exactly(1)).add(LootItem.lootTableItem(Items.DIAMOND)
+                        .apply(SetItemCountFunction.setCount(UniformGenerator.between(2, 3))))));
+        out.accept(com.crownfall.entity.lore.LoreBoss.loot("gravewarden"), lore(ModItems.KEEPSAKE_GRAVEDIGGERS_LEDGER.get(),
+                com.crownfall.registry.EndgameItems.REWARD_CRATE_EPIC.get(), ModItems.t6Trinkets(), Items.ECHO_SHARD, 2, 4, 14, 20)
+                .withPool(LootPool.lootPool().setRolls(ConstantValue.exactly(1)).add(LootItem.lootTableItem(Items.DIAMOND)
+                        .apply(SetItemCountFunction.setCount(UniformGenerator.between(3, 5)))))
+                .withPool(LootPool.lootPool().setRolls(ConstantValue.exactly(1)).add(LootItem.lootTableItem(com.crownfall.registry.EndgameItems.REWARD_CRATE_LEGENDARY.get())
+                        .when(net.minecraft.world.level.storage.loot.predicates.LootItemRandomChanceCondition.randomChance(0.25f)))));
+    }
+
+    private static LootTable.Builder lore(net.minecraft.world.item.Item keepsake, net.minecraft.world.item.Item crate,
+                                          java.util.List<? extends net.minecraftforge.registries.RegistryObject<? extends net.minecraft.world.item.Item>> trinkets,
+                                          net.minecraft.world.item.Item valuable, int vMin, int vMax, int eMin, int eMax) {
+        LootPool.Builder trinket = LootPool.lootPool().setRolls(ConstantValue.exactly(1)).add(EmptyLootItem.emptyItem().setWeight(50));
+        trinkets.forEach(t -> trinket.add(LootItem.lootTableItem(t.get()).setWeight(8)));
+        return LootTable.lootTable()
+                .withPool(LootPool.lootPool().setRolls(ConstantValue.exactly(1)).add(LootItem.lootTableItem(keepsake)))
+                .withPool(LootPool.lootPool().setRolls(ConstantValue.exactly(1)).add(LootItem.lootTableItem(crate)))
+                .withPool(trinket)
+                .withPool(LootPool.lootPool().setRolls(ConstantValue.exactly(1)).add(LootItem.lootTableItem(valuable)
+                        .apply(SetItemCountFunction.setCount(UniformGenerator.between(vMin, vMax)))))
+                .withPool(LootPool.lootPool().setRolls(ConstantValue.exactly(1)).add(LootItem.lootTableItem(Items.EMERALD)
+                        .apply(SetItemCountFunction.setCount(UniformGenerator.between(eMin, eMax)))));
     }
 }

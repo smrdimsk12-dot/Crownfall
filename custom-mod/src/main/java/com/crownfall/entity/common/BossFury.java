@@ -136,6 +136,10 @@ public final class BossFury {
             put(m, ModEntities.SIEGE_WARLORD.get(), 4, Theme.SIEGE, ModEntities.BANDIT, Pattern.RAIN, Pattern.TARGETED);
             put(m, ModEntities.VOID_SOVEREIGN.get(), 7, Theme.VOID, ModEntities.HOLLOW_SOLDIER, Pattern.RAIN, Pattern.RING, Pattern.TARGETED);
             put(m, ModEntities.HOLLOW_EMPEROR.get(), 8, Theme.EMPEROR, ModEntities.HOLLOW_SOLDIER, Pattern.TARGETED, Pattern.CROSS, Pattern.RING, Pattern.RAIN);
+            put(m, ModEntities.GOBLIN_KING.get(), 1, Theme.BANDIT, null, Pattern.RAIN, Pattern.TARGETED);
+            put(m, ModEntities.BELL_WARDEN.get(), 2, Theme.HOLY, null, Pattern.TARGETED, Pattern.CROSS);
+            put(m, ModEntities.ASH_APPRENTICE.get(), 4, Theme.FIRE, null, Pattern.RAIN, Pattern.TARGETED, Pattern.CROSS);
+            put(m, ModEntities.GRAVEWARDEN.get(), 6, Theme.HOLLOW, null, Pattern.TARGETED, Pattern.RAIN, Pattern.CROSS);
             profiles = m;
         }
         return profiles;
