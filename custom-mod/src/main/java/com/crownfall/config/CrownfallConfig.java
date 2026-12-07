@@ -170,6 +170,13 @@ public final class CrownfallConfig {
         public final ForgeConfigSpec.IntValue hollowEmperorLevel;
 
         // ---- the optional bosses and the Kingdom Siege ----
+        public final ForgeConfigSpec.BooleanValue furyEnabled;
+        public final ForgeConfigSpec.DoubleValue furyHazardDamage;
+        public final ForgeConfigSpec.DoubleValue furyLastStandAt;
+        public final ForgeConfigSpec.DoubleValue furyEnrageScale;
+        public final ForgeConfigSpec.DoubleValue furyHazardInterval;
+        public final ForgeConfigSpec.IntValue furyMaxAdds;
+
         public final ForgeConfigSpec.DoubleValue witchQueenBaseHealth;
         public final ForgeConfigSpec.DoubleValue witchQueenArmor;
         public final ForgeConfigSpec.DoubleValue witchQueenHexThrowDamage;
@@ -523,6 +530,15 @@ public final class CrownfallConfig {
             siegeSpawnDistance = b.comment("How far from the base the raiders gather, in blocks.").defineInRange("spawnDistance", 28, 12, 64);
             siegeBaseRange = b.comment("An automatic siege only starts while the player is within this many blocks of their colony centre.").defineInRange("baseRange", 96, 16, 512);
             siegeMaxMinutes = b.comment("A siege nobody defends ends after this many minutes (the raiders withdraw).").defineInRange("maxMinutes", 15, 1, 120);
+            b.pop();
+
+            b.comment("Boss Fury (0.6): a last stand, arena hazards with ground warnings, multiplayer pressure and an enrage timer on every custom boss.").push("bossFury");
+            furyEnabled = b.comment("Master switch. Off = the bosses fight exactly like before 0.6.").define("enabled", true);
+            furyHazardDamage = b.comment("Hazard damage as a fraction of the boss's attack damage.").defineInRange("hazardDamage", 0.6, 0, 10);
+            furyLastStandAt = b.comment("Health fraction where the last stand starts (the Hollow Emperor uses 2/3 of this).").defineInRange("lastStandAt", 0.3, 0, 0.9);
+            furyEnrageScale = b.comment("Multiplies every boss's enrage timer. 0 = never enrage.").defineInRange("enrageScale", 1.0, 0, 10);
+            furyHazardInterval = b.comment("Multiplies the time between hazards (higher = fewer hazards).").defineInRange("hazardInterval", 1.0, 0.25, 10);
+            furyMaxAdds = b.comment("Most helpers a boss calls in its last stand (1 + half the party, up to this).").defineInRange("maxAdds", 4, 0, 12);
             b.pop();
         }
     }

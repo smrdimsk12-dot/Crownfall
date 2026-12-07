@@ -1,5 +1,7 @@
 package com.crownfall.registry;
 
+import com.crownfall.item.FlavourItem;
+
 import com.crownfall.Crownfall;
 import com.crownfall.item.BehaviourTrinketItem;
 import com.crownfall.item.CrownfallShieldItem;
@@ -77,6 +79,12 @@ public final class ModItems {
     public static final RegistryObject<StoryItem> SQUIRES_SPURS = ITEMS.register("squires_spurs",
             () -> new StoryItem(new Item.Properties(), "item.crownfall.squires_spurs", 0));
     /** The Bandit Lord's Keepsake: a hand-carved wooden toy knight. */
+    // ---- Echoes (0.6): Ascension rematches at a beaten boss's altar ----
+    public static final RegistryObject<com.crownfall.item.RemembranceCandleItem> REMEMBRANCE_CANDLE = ITEMS.register("remembrance_candle",
+            () -> new com.crownfall.item.RemembranceCandleItem(new Item.Properties().stacksTo(16).rarity(Rarity.RARE)));
+    public static final RegistryObject<FlavourItem> ECHO_SHARD = ITEMS.register("echo_shard",
+            () -> new FlavourItem(new Item.Properties().rarity(Rarity.RARE), "item.crownfall.echo_shard"));
+
     public static final RegistryObject<StoryItem> KEEPSAKE_BANDIT_LORD = ITEMS.register("keepsake_bandit_lord",
             () -> new StoryItem(new Item.Properties(), "item.crownfall.keepsake_bandit_lord", 4));
 

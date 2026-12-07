@@ -91,7 +91,7 @@ import java.util.UUID;
  * <p>Arena rules match the Bandit Lord: leash to his home point, no damage from outside the
  * arena, party health scaling, wipe reset, invulnerable story beats, loot rolled per player.
  */
-public class FallenPaladinEntity extends Monster implements GeoEntity {
+public class FallenPaladinEntity extends Monster implements GeoEntity, com.crownfall.entity.common.FuryBoss {
     private static final EntityDataAccessor<Integer> DATA_PHASE = SynchedEntityData.defineId(FallenPaladinEntity.class, EntityDataSerializers.INT);
     private static final EntityDataAccessor<Integer> DATA_ACTION = SynchedEntityData.defineId(FallenPaladinEntity.class, EntityDataSerializers.INT);
 

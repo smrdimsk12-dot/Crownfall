@@ -73,7 +73,7 @@ import java.util.UUID;
  *
  * <p>Subclasses list their actions (an enum implementing {@link Action}), choose the next one and run it.
  */
-public abstract class ArenaBoss extends Monster implements GeoEntity {
+public abstract class ArenaBoss extends Monster implements GeoEntity, com.crownfall.entity.common.FuryBoss {
     /** One thing the boss can be doing, timed to its animation (20 ticks = 1 s). */
     public interface Action {
         int ordinal();

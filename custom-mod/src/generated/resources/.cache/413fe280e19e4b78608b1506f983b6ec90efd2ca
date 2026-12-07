@@ -1,4 +1,4 @@
-// 1.20.1	2026-12-03T18:50:49.774628184	Item Models: crownfall
+// 1.20.1	2026-12-07T22:05:48.741899395	Item Models: crownfall
 9b52fd1e86d5960cb7a6346f340cd2db0dc93ca5 assets/crownfall/models/item/abyssal_boots.json
 16ce60e0aa2aad91429dc68274a780ae383e5134 assets/crownfall/models/item/abyssal_chestplate.json
 ac94f7afbad688a07f752a7d31f7612a82c9aead assets/crownfall/models/item/abyssal_crossbow.json
@@ -76,6 +76,7 @@ d45e61c4949a1e7d3d42e764b8339123688278c3 assets/crownfall/models/item/dawn_maul.
 63ec6c618a3a23eab4cab9c52d7d3250de9b516e assets/crownfall/models/item/drowned_king_spawn_egg.json
 8da59c3b497ba87e2eb6d564dd7f2fa333a1f541 assets/crownfall/models/item/dungeon_atlas.json
 63ec6c618a3a23eab4cab9c52d7d3250de9b516e assets/crownfall/models/item/dwarven_automaton_spawn_egg.json
+9f3edc0b0332928e1818bdc4b5d214fe896035fd assets/crownfall/models/item/echo_shard.json
 20db65b6b281be1de4e7909ebf8e367031d5a836 assets/crownfall/models/item/eclipse_pendant.json
 fde2baa9bfc53563620ae3c72e604c2681f1ff08 assets/crownfall/models/item/elowens_ribbon.json
 4e8ab8ad1cdf8981a72a3e81cd4e27cf730aca5f assets/crownfall/models/item/ember_amulet.json
@@ -197,6 +198,7 @@ de0d2055326c4a44343fdd1784c5c63d29744e5b assets/crownfall/models/item/prayer_bea
 ea17a7399b2c505e5c6d66478aaf0002886a1fc9 assets/crownfall/models/item/raw_abyssal_iron.json
 1047dc177ef1f20037454ad5e7630366674d3246 assets/crownfall/models/item/raw_ember_ore.json
 2127ec004945b1968a811dd78ee5748f3cabaf65 assets/crownfall/models/item/recipe_scroll.json
+cbe576a2e07045dfe8743333262e86f166828e70 assets/crownfall/models/item/remembrance_candle.json
 4634442185b93d6706b8c3101446cee6351d595a assets/crownfall/models/item/respec_scroll.json
 2f438f64c210c162cca240d2da8c0b62371a4bb3 assets/crownfall/models/item/reward_crate_common.json
 0bd3571e1a59a5f536a2da7ac03809b28fd79417 assets/crownfall/models/item/reward_crate_epic.json

@@ -87,7 +87,7 @@ import java.util.UUID;
  * party health scaling, wipe reset, and loot rolled per player: everyone who fought gets the Shard of
  * Fire (the T4 gate) and his Keepsake, the unfinished ring.
  */
-public class ForgefatherEntity extends Monster implements GeoEntity {
+public class ForgefatherEntity extends Monster implements GeoEntity, com.crownfall.entity.common.FuryBoss {
     private static final EntityDataAccessor<Integer> DATA_PHASE = SynchedEntityData.defineId(ForgefatherEntity.class, EntityDataSerializers.INT);
     private static final EntityDataAccessor<Integer> DATA_ACTION = SynchedEntityData.defineId(ForgefatherEntity.class, EntityDataSerializers.INT);
     private static final EntityDataAccessor<Boolean> DATA_ENGAGED = SynchedEntityData.defineId(ForgefatherEntity.class, EntityDataSerializers.BOOLEAN);

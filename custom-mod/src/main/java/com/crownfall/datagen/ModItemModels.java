@@ -30,6 +30,9 @@ public class ModItemModels extends ItemModelProvider {
         basicItem(ModItems.SQUIRES_SPURS.getId());
         basicItem(ModItems.KEEPSAKE_BANDIT_LORD.getId());
         basicItem(ModItems.KNIGHTS_SEAL.getId());
+        // Echo items: vanilla stand-in icons until the designer's (docs/art/specs/echoes.md) land
+        withExistingParent(ModItems.REMEMBRANCE_CANDLE.getId().getPath(), mcLoc("item/generated")).texture("layer0", mcLoc("item/white_candle"));
+        withExistingParent(ModItems.ECHO_SHARD.getId().getPath(), mcLoc("item/generated")).texture("layer0", mcLoc("item/echo_shard"));
         basicItem(ModItems.KEEPSAKE_FALLEN_PALADIN.getId());
         shortbow();
         ModItems.knightsteelArmor().forEach(i -> basicItem(i.getId()));

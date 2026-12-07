@@ -86,7 +86,7 @@ import java.util.UUID;
  * back to it, ignores damage from outside it, breaks pillars players build to escape him, scales
  * his health with the number of players and resets if everyone dies or leaves.
  */
-public class BanditLordEntity extends Monster implements GeoEntity {
+public class BanditLordEntity extends Monster implements GeoEntity, com.crownfall.entity.common.FuryBoss {
     private static final EntityDataAccessor<Integer> DATA_PHASE = SynchedEntityData.defineId(BanditLordEntity.class, EntityDataSerializers.INT);
     private static final EntityDataAccessor<Integer> DATA_ACTION = SynchedEntityData.defineId(BanditLordEntity.class, EntityDataSerializers.INT);
 

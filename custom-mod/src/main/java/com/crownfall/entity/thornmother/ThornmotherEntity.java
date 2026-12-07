@@ -88,7 +88,7 @@ import java.util.UUID;
  * health scaling, wipe reset, invulnerable story beats, and loot rolled per player: every player who
  * fought gets the Shard of Wood (the T3 gate) and her Keepsake, the carved wooden bird.
  */
-public class ThornmotherEntity extends Monster implements GeoEntity {
+public class ThornmotherEntity extends Monster implements GeoEntity, com.crownfall.entity.common.FuryBoss {
     private static final EntityDataAccessor<Integer> DATA_PHASE = SynchedEntityData.defineId(ThornmotherEntity.class, EntityDataSerializers.INT);
     private static final EntityDataAccessor<Integer> DATA_ACTION = SynchedEntityData.defineId(ThornmotherEntity.class, EntityDataSerializers.INT);
     private static final EntityDataAccessor<Boolean> DATA_ENGAGED = SynchedEntityData.defineId(ThornmotherEntity.class, EntityDataSerializers.BOOLEAN);

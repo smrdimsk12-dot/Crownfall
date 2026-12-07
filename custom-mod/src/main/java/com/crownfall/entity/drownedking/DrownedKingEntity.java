@@ -91,7 +91,7 @@ import java.util.UUID;
  * arena and drained again on a wipe and when he dies. Everyone who fought gets the Shard of Water (the T5
  * gate) and his Keepsake, the child's drawing of a ship.
  */
-public class DrownedKingEntity extends Monster implements GeoEntity {
+public class DrownedKingEntity extends Monster implements GeoEntity, com.crownfall.entity.common.FuryBoss {
     private static final EntityDataAccessor<Integer> DATA_PHASE = SynchedEntityData.defineId(DrownedKingEntity.class, EntityDataSerializers.INT);
     private static final EntityDataAccessor<Integer> DATA_ACTION = SynchedEntityData.defineId(DrownedKingEntity.class, EntityDataSerializers.INT);
     private static final EntityDataAccessor<Boolean> DATA_ENGAGED = SynchedEntityData.defineId(DrownedKingEntity.class, EntityDataSerializers.BOOLEAN);
