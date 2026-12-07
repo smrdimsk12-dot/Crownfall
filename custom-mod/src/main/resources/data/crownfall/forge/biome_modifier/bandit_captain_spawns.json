@@ -3,7 +3,7 @@
   "biomes": "#crownfall:bandit_spawn_biomes",
   "spawners": {
     "type": "crownfall:bandit_captain",
-    "weight": 1,
+    "weight": 10,
     "minCount": 1,
     "maxCount": 1
   }
