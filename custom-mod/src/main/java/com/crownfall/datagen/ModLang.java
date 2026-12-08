@@ -881,6 +881,9 @@ public class ModLang extends LanguageProvider {
         add("item.crownfall.keepsake_gravediggers_ledger.memory.1", "Old Wenn wrote down every king who swore a false oath, and dug each one a good grave anyway.");
         add("item.crownfall.keepsake_gravediggers_ledger.memory.2", "\"No one leaves,\" the Hollow said. He was a simple man. He thought it meant him too.");
         add("item.crownfall.keepsake_gravediggers_ledger.memory.3", "The blank last page has one word at the top, in his careful hand: \"Wenn.\"");
+        add("message.crownfall.scaling.grace_over", "The quiet days are over. From now on, creatures grow stronger the longer the realm lasts and the farther you roam from spawn.");
+        add("message.crownfall.scaling.far", "The wilds grow fierce here: creatures around you are level %s or more. Turn back if you're not ready.");
+        add("message.crownfall.scaling.grace_far", "You've wandered far. For the first %s days the land is quiet, but creatures this far out will grow strong once those days end.");
         add("boss.crownfall.fury.enraged", "%s has lost all patience. End this, fast!");
         add("boss.crownfall.echo.name", "Echo of %s, %s");
         add("boss.crownfall.echo.rank.1", "Remembered");

@@ -101,7 +101,7 @@ Chests are filled per player (Lootr). Your loot is yours, and a friend can open 
 
 ---
 
-**Dungeons.** Every dungeon has a tier. Higher tier dungeons have better chests. Look for **boss altars** at their ends.
+**Dungeons.** Every dungeon has a tier. Higher tier dungeons have better chests, and the **last chest** of a hard dungeon (the top of the Infested Temple, the bottom of a Dungeon Crawl, a treasure room) holds a big reward: a pack, enchanted gear and valuables. Look for **boss altars** at their ends.
 
 **Apotheosis** adds affixes: random bonuses on gear. Look at tooltip colours: rarer gear has more affixes. Its table and gems reward exploring.
 

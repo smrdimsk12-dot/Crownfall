@@ -41,7 +41,7 @@ import java.util.UUID;
 public class GravewardenEntity extends LoreBoss {
     public static final String ID = "gravewarden";
     /** Stand-in until gravewarden.geo.json lands: the Hollow Knight, 1.8x. Null when the art is in. */
-    public static final String STAND_IN = "hollow_soldier";
+    public static final String STAND_IN = null;
     public static final double SWEEP_RADIUS = 4, SLAM_REACH = 3, SLAM_RADIUS = 2.6, GRAB_RANGE = 4;
     public static final int BURY_TICKS = 80;
     private static final DustParticleOptions MARK = new DustParticleOptions(new Vector3f(0.25f, 0.88f, 0.77f), 1.6f);

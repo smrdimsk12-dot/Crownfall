@@ -18,7 +18,7 @@ hash = "ce241237a3109bc8c680da564c35b789c81636e833d39c36504037ccba783908"
 
 [[files]]
 file = "config/autoleveling-common.toml"
-hash = "efb206546627359c9dfaf7a60bf45035016b90166a0ef5b05a8513824b0b2dc0"
+hash = "325db9f00d843bbbf05ffffcd214b035455524fbcfc6bdbca5a1412ac13d6968"
 
 [[files]]
 file = "config/chunky/config.json"
@@ -458,11 +458,15 @@ hash = "8c1d5b58754ddf6fd22fe601ca333bce9fc7af75dc793e59e12afbaa8e4d133b"
 
 [[files]]
 file = "kubejs/server_scripts/crownfall/apoth_materials.js"
-hash = "dfb1602999041eae418f62ad7fe160c291fde9deb0447d0f00be922049371660"
+hash = "a4daecc4d14cbe6ac5a6318e6934ae9226f9343a7d7d4902e3a645f31cda11cc"
 
 [[files]]
 file = "kubejs/server_scripts/crownfall/echoes.js"
 hash = "d256f4f0a0d77cf45a4c535f12c65690472b53e43c63acfbb98962a948aedaac"
+
+[[files]]
+file = "kubejs/server_scripts/crownfall/finale.js"
+hash = "24b30754e6be22a21d54fb0b37c401a0fce18ee0130ff9464c20b209f0c13e3c"
 
 [[files]]
 file = "kubejs/server_scripts/crownfall/gates.js"
@@ -910,8 +914,8 @@ hash = "6a62d8663df5fe33f18c8a0d3784a3aab183b252c620c45fc98e677a71b06cde"
 metafile = true
 
 [[files]]
-file = "mods/crownfall-0.3.0-alpha.23.jar"
-hash = "5b03197d241e62227602b2e9d5f3a8578310338fa44fc56464ed57f0819c6757"
+file = "mods/crownfall-0.3.0-alpha.24.jar"
+hash = "5f8b045ba730bdf4cf8dfd738bbd53c4f7579e073a7f67102f2010f077e6b883"
 
 [[files]]
 file = "mods/cultural-delights.pw.toml"

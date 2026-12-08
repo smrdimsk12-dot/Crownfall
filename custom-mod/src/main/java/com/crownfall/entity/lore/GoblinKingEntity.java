@@ -39,7 +39,7 @@ import java.util.UUID;
 public class GoblinKingEntity extends LoreBoss {
     public static final String ID = "goblin_king";
     /** The stand-in until goblin_king.geo.json lands: the goblin, 2.2x. Set to null when the art is in. */
-    public static final String STAND_IN = "goblin";
+    public static final String STAND_IN = null;
     public static final double SWEEP_RADIUS = 3.5, SLAM_RADIUS = 3.5, ROLL_LENGTH = 10;
     private static final DustParticleOptions MARK = new DustParticleOptions(new Vector3f(0.55f, 0.75f, 0.2f), 1.5f);
 

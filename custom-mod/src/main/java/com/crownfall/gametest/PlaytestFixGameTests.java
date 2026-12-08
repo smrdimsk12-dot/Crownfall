@@ -149,4 +149,18 @@ public final class PlaytestFixGameTests {
         }
         h.succeed();
     }
+
+    /** marko 2026-12-08: level 1 for the first 5 days everywhere in the overworld, then a slow ramp. */
+    @GameTest(template = "gametest_platform")
+    public static void earlyScalingGraceAndRamp(GameTestHelper h) {
+        h.assertTrue(com.crownfall.world.EarlyScaling.baseLevel(0, 10000) == 1, "day 1, 10k blocks out: level 1");
+        h.assertTrue(com.crownfall.world.EarlyScaling.baseLevel(4, 10000) == 1, "day 5, 10k blocks out: level 1");
+        int d5 = com.crownfall.world.EarlyScaling.baseLevel(5, 10000);
+        h.assertTrue(d5 >= 2 && d5 <= 4, "day 6, 10k blocks: only a few levels, was " + d5);
+        int d10 = com.crownfall.world.EarlyScaling.baseLevel(10, 10000);
+        h.assertTrue(d10 > d5 && d10 < 16, "day 11, 10k blocks: ramping, was " + d10);
+        h.assertTrue(com.crownfall.world.EarlyScaling.baseLevel(30, 10000) == 26, "fully ramped 10k blocks hits the overworld cap");
+        h.assertTrue(com.crownfall.world.EarlyScaling.baseLevel(10, 200) <= 3, "near spawn stays low");
+        h.succeed();
+    }
 }

@@ -29,6 +29,8 @@ const CF_RARE = [
   ['crownfall:hollow_host_banner_pattern', 1, 3, 1]
 ]
 
+global.crownfallRareFind = (r, t) => cfRareFind(r, t)
+
 function cfRareFind(r, t) {
   let pool = CF_RARE.filter(e => e[2] <= t)
   let total = 0

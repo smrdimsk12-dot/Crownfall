@@ -1,5 +1,6 @@
 package com.crownfall.entity.lore;
 
+import javax.annotation.Nullable;
 import com.crownfall.entity.common.ArenaBoss;
 import com.crownfall.entity.salamander.EmberSalamanderEntity;
 import com.crownfall.registry.ModEntities;
@@ -35,7 +36,7 @@ import org.joml.Vector3f;
 public class AshApprenticeEntity extends LoreBoss {
     public static final String ID = "ash_apprentice";
     /** Stand-in until ash_apprentice.geo.json lands: the Deepforge dwarf, 1.7x. Null when the art is in. */
-    public static final String STAND_IN = "deepforge_dwarf";
+    public static final String STAND_IN = null;
     public static final double COMBO_RADIUS = 3.2, SMASH_LENGTH = 6, BELLOWS_RADIUS = 6.5, DASH_LENGTH = 8;
     private static final DustParticleOptions MARK = new DustParticleOptions(new Vector3f(1f, 0.48f, 0.1f), 1.5f);
 
@@ -110,6 +111,21 @@ public class AshApprenticeEntity extends LoreBoss {
 
     public Act act() { return (Act) getAction(); }
     public boolean isStoked() { return getPhase() == 2; }
+
+    /** Client: tick count when the stoke animation was first seen (-1 when not stoking). */
+    private int stokeSeen = -1;
+
+    /** Emissive layer: base glow, the stoked map from 2.00 s into {@code stoke}, faded at 5.00 s of the death clip. */
+    @Nullable
+    public String glowTexture() {
+        if (STAND_IN != null) return null;
+        if (isDeadOrDying()) return deathTime >= 100 ? null : (isStoked() ? ID + "_stoked_glow" : ID + "_glow");
+        if (act() == Act.STOKE) {
+            if (stokeSeen < 0) stokeSeen = tickCount;
+            if (tickCount - stokeSeen < 40) return ID + "_glow";
+        } else stokeSeen = -1;
+        return isStoked() ? ID + "_stoked_glow" : ID + "_glow";
+    }
 
     @Override protected boolean acceptsDamageFrom(Entity attacker) { return false; }
 

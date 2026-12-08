@@ -37,7 +37,7 @@ import org.joml.Vector3f;
 public class BellWardenEntity extends LoreBoss {
     public static final String ID = "bell_warden";
     /** Stand-in until bell_warden.geo.json lands: the Hollow priest, 1.7x. Null when the art is in. */
-    public static final String STAND_IN = "hollow_cultist";
+    public static final String STAND_IN = null;
     public static final double SLAM_REACH = 2.5, SLAM_RADIUS = 2.6, WHIP_LENGTH = 7;
     public static final int VIGIL_STRIKES = 3;
     private static final DustParticleOptions MARK = new DustParticleOptions(new Vector3f(1f, 0.85f, 0.45f), 1.5f);

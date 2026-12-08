@@ -10,7 +10,11 @@
     },
     {
       "type": "patchouli:text",
-      "text": "$(bold)Distance matters.$() The farther from spawn a chest or a mob is, the better its loot. Near spawn it is basic. Far away you find enchanted gear, gems and packs.$(br2)$(bold)Dungeons.$() Every dungeon has a tier. Higher tier dungeons have better chests. Look for $(bold)boss altars$() at their ends."
+      "text": "$(bold)Distance matters.$() The farther from spawn a chest or a mob is, the better its loot. Near spawn it is basic. Far away you find enchanted gear, gems and packs."
+    },
+    {
+      "type": "patchouli:text",
+      "text": "$(bold)Dungeons.$() Every dungeon has a tier. Higher tier dungeons have better chests, and the $(bold)last chest$() of a hard dungeon (the top of the Infested Temple, the bottom of a Dungeon Crawl, a treasure room) holds a big reward: a pack, enchanted gear and valuables. Look for $(bold)boss altars$() at their ends."
     },
     {
       "type": "patchouli:text",

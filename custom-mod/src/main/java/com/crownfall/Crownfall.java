@@ -58,6 +58,7 @@ public final class Crownfall {
         MinecraftForge.EVENT_BUS.register(new com.crownfall.world.PickupControl());
         MinecraftForge.EVENT_BUS.register(new com.crownfall.world.DeathSlotRestore());
         MinecraftForge.EVENT_BUS.register(new com.crownfall.world.KillScaling());
+        MinecraftForge.EVENT_BUS.register(new com.crownfall.world.EarlyScaling());
         MinecraftForge.EVENT_BUS.register(new com.crownfall.item.EndgameEffects());
         MinecraftForge.EVENT_BUS.addListener(CrownfallCommands::register);
         MinecraftForge.EVENT_BUS.addListener(com.crownfall.world.EndgameState::onLogin);

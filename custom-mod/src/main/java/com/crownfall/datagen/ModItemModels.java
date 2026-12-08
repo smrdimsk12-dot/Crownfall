@@ -30,18 +30,10 @@ public class ModItemModels extends ItemModelProvider {
         basicItem(ModItems.SQUIRES_SPURS.getId());
         basicItem(ModItems.KEEPSAKE_BANDIT_LORD.getId());
         basicItem(ModItems.KNIGHTS_SEAL.getId());
-        // 0.6 lore boss items: vanilla stand-in icons until the designer's (docs/art/specs/lore-boss-items.md) land
-        standIn(ModItems.GOBLIN_WAR_DRUM.getId().getPath(), "item/goat_horn");
-        standIn(ModItems.CRACKED_BELL_CLAPPER.getId().getPath(), "item/chain");
-        standIn(ModItems.BRANNOCS_TONGS.getId().getPath(), "item/shears");
-        standIn(ModItems.GRAVE_KEY.getId().getPath(), "block/tripwire_hook");
-        standIn(ModItems.KEEPSAKE_PAPER_CROWN.getId().getPath(), "item/paper");
-        standIn(ModItems.KEEPSAKE_BELL_RIBBON.getId().getPath(), "item/string");
-        standIn(ModItems.KEEPSAKE_FIRST_NAIL.getId().getPath(), "item/iron_nugget");
-        standIn(ModItems.KEEPSAKE_GRAVEDIGGERS_LEDGER.getId().getPath(), "item/writable_book");
-        // Echo items: vanilla stand-in icons until the designer's (docs/art/specs/echoes.md) land
-        withExistingParent(ModItems.REMEMBRANCE_CANDLE.getId().getPath(), mcLoc("item/generated")).texture("layer0", mcLoc("item/white_candle"));
-        withExistingParent(ModItems.ECHO_SHARD.getId().getPath(), mcLoc("item/generated")).texture("layer0", mcLoc("item/echo_shard"));
+        // 0.6 lore boss items and Echo items: designer icons (Pack 10, spec 101)
+        for (var i : java.util.List.of(ModItems.GOBLIN_WAR_DRUM, ModItems.CRACKED_BELL_CLAPPER, ModItems.BRANNOCS_TONGS,
+                ModItems.GRAVE_KEY, ModItems.KEEPSAKE_PAPER_CROWN, ModItems.KEEPSAKE_BELL_RIBBON, ModItems.KEEPSAKE_FIRST_NAIL,
+                ModItems.KEEPSAKE_GRAVEDIGGERS_LEDGER, ModItems.REMEMBRANCE_CANDLE, ModItems.ECHO_SHARD)) basicItem(i.getId());
         basicItem(ModItems.KEEPSAKE_FALLEN_PALADIN.getId());
         shortbow();
         ModItems.knightsteelArmor().forEach(i -> basicItem(i.getId()));

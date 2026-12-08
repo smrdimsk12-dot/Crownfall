@@ -128,12 +128,12 @@ final class MobRenderers {
         event.registerEntityRenderer(ModEntities.BELL_WARDEN.get(), ctx -> new SimpleGeoRenderer<>(ctx,
                 new SimpleGeoModel<com.crownfall.entity.lore.BellWardenEntity>(bw != null ? bw : "bell_warden",
                         com.crownfall.entity.lore.LoreBoss::textureName, "head"),
-                1.0f, b -> bw != null ? 1.7f : 1.0f, b -> bw != null ? "hollow_priest_glow" : null));
+                1.0f, b -> bw != null ? 1.7f : 1.0f, b -> bw != null ? "hollow_priest_glow" : (b.isDeadOrDying() ? null : "bell_warden_glow")));
         String aa = com.crownfall.entity.lore.AshApprenticeEntity.STAND_IN;
         event.registerEntityRenderer(ModEntities.ASH_APPRENTICE.get(), ctx -> new SimpleGeoRenderer<>(ctx,
                 new SimpleGeoModel<com.crownfall.entity.lore.AshApprenticeEntity>(aa != null ? aa : "ash_apprentice",
                         com.crownfall.entity.lore.LoreBoss::textureName, "head"),
-                1.0f, b -> aa != null ? 1.7f : 1.0f, b -> aa != null ? null : "ash_apprentice_glow"));
+                1.0f, b -> aa != null ? 1.7f : 1.0f, com.crownfall.entity.lore.AshApprenticeEntity::glowTexture));
         String gw = com.crownfall.entity.lore.GravewardenEntity.STAND_IN;
         event.registerEntityRenderer(ModEntities.GRAVEWARDEN.get(), ctx -> new SimpleGeoRenderer<>(ctx,
                 new SimpleGeoModel<com.crownfall.entity.lore.GravewardenEntity>(gw != null ? gw : "gravewarden",
