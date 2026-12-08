@@ -1,0 +1,25 @@
+{
+  "name": "Optional: Brother Osric, the Bell-Warden",
+  "category": "crownfall:bosses",
+  "icon": "crownfall:cracked_bell_clapper",
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "$(bold)Called with:$() the $(bold)Cracked Bell Clapper$() (Cursed Templars drop it; the quest \"The Silent Bell\" gives one). Strike it on the ground in the Overworld $(bold)at night$().$(br)$(bold)Tier:$() 2. $(bold)Level:$() 22. $(bold)Health:$() 1100. $(bold)Phases:$() 2.",
+      "title": "Optional: Brother Osric, the Bell-Warden"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "He rang the cathedral bell for the sick princess every hour, for three years."
+    },
+    {
+      "type": "patchouli:text",
+      "text": "- Bell slam (13, block it), chain whip (9, drags you to him).$(br)- $(bold)The toll:$() a ring rolls out. Jump it. Twice in phase 2.$(br)- $(bold)The vigil$() (phase 2): he kneels and rings. Get $(bold)behind$() him and strike the bell 3 times, or the Great Toll hits everyone (18)."
+    },
+    {
+      "type": "patchouli:text",
+      "text": "$(bold)Drops:$() his Keepsake, an Adventurer's Pack, gold, emeralds, a chance for a T2 trinket."
+    }
+  ],
+  "sortnum": 21
+}

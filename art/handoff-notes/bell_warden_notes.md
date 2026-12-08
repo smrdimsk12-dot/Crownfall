@@ -1,0 +1,3 @@
+# Brother Osric
+
+The `toll` clip includes both rings. In phase 1, blend to the unringing pose by 1.85 s and wait until 2.40 s. Use the full motion and the 2.20 s sound and hit in phase 2. The `unchain` snap is at 1.80 s. Hold the bell vulnerable during the 5.50 s vigil state, looping the 1.00 s clip. Keep the monk vulnerable for all 2.50 s of `vigil_broken`. Use the 4.00 s last-line marker in `death`.

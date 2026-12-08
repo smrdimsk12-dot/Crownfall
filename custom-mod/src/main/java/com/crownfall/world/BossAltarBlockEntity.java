@@ -43,6 +43,8 @@ public class BossAltarBlockEntity extends BlockEntity {
     private boolean warned;
     private boolean markersLooked;
     private BlockPos arenaCentre, arenaDoor;
+    /** Rank of the Echo now fighting here (0 = none). */
+    private int echoRank;
 
     public BossAltarBlockEntity(BlockPos pos, BlockState state) {
         super(WorldgenRegistries.BOSS_ALTAR_BE.get(), pos, state);
@@ -72,6 +74,10 @@ public class BossAltarBlockEntity extends BlockEntity {
             if ((missing += 10) >= MISSING_TICKS) { // gone without a death: wipe reset or despawn, re-arm
                 bossId = null;
                 missing = 0;
+                if (echoRank > 0) { // a failed Echo goes back to sleep; the real boss stays beaten
+                    echoRank = 0;
+                    spent = true;
+                }
                 unseal(level);
                 setChanged();
             }
@@ -131,8 +137,66 @@ public class BossAltarBlockEntity extends BlockEntity {
         return mob;
     }
 
+    // ------------------------------------------------------------------ Echoes
+
+    public static final String ECHO_RECORD = "crownfall_echo_ranks";
+
+    public boolean isEchoRunning() { return echoRank > 0 && bossId != null; }
+    public int echoRank() { return echoRank; }
+
+    /** The highest Echo rank this player has beaten for a boss (kept through death). */
+    public static int echoRecord(net.minecraft.world.entity.player.Player p, String boss) {
+        return p.getPersistentData().getCompound(net.minecraft.world.entity.player.Player.PERSISTED_NBT_TAG).getCompound(ECHO_RECORD).getInt(boss);
+    }
+
+    public static void setEchoRecord(net.minecraft.world.entity.player.Player p, String boss, int rank) {
+        CompoundTag persisted = p.getPersistentData().getCompound(net.minecraft.world.entity.player.Player.PERSISTED_NBT_TAG);
+        CompoundTag record = persisted.getCompound(ECHO_RECORD);
+        record.putInt(boss, Math.max(rank, record.getInt(boss)));
+        persisted.put(ECHO_RECORD, record);
+        p.getPersistentData().put(net.minecraft.world.entity.player.Player.PERSISTED_NBT_TAG, persisted);
+    }
+
+    /** A Remembrance Candle lit on this altar: call the beaten boss back as an Echo of the player's next rank. */
+    public net.minecraft.network.chat.Component startEcho(ServerLevel level, net.minecraft.world.entity.player.Player player) {
+        if (!spent) return net.minecraft.network.chat.Component.translatable("boss.crownfall.echo.not_beaten");
+        if (bossId != null) return net.minecraft.network.chat.Component.translatable("boss.crownfall.echo.busy");
+        int rank = Math.min(com.crownfall.entity.common.BossFury.MAX_ECHO_RANK, echoRecord(player, boss) + 1);
+        spent = false;
+        echoRank = rank;
+        Mob mob = trySpawn(level);
+        if (mob == null) {
+            spent = true;
+            echoRank = 0;
+            return net.minecraft.network.chat.Component.translatable("boss.crownfall.echo.busy");
+        }
+        com.crownfall.entity.common.BossFury.makeEcho(mob, rank);
+        level.sendParticles(net.minecraft.core.particles.ParticleTypes.SOUL, worldPosition.getX() + 0.5, worldPosition.getY() + 1.2,
+                worldPosition.getZ() + 0.5, 40, 0.6, 0.8, 0.6, 0.02);
+        level.playSound(null, worldPosition, net.minecraft.sounds.SoundEvents.BELL_RESONATE, net.minecraft.sounds.SoundSource.HOSTILE, 1.5f, 0.6f);
+        setChanged();
+        return net.minecraft.network.chat.Component.translatable("boss.crownfall.echo.called",
+                net.minecraft.network.chat.Component.translatable("boss.crownfall.echo.rank." + rank));
+    }
+
+    /** Echo won: every player near the altar climbs to this rank and gets Echo Shards. */
+    private void rewardEcho(ServerLevel level) {
+        int shards = echoRank * 2;
+        for (var p : level.players()) {
+            if (p.isSpectator() || p.distanceToSqr(worldPosition.getX() + 0.5, worldPosition.getY(), worldPosition.getZ() + 0.5) > 48 * 48) continue;
+            setEchoRecord(p, boss, echoRank);
+            net.minecraftforge.items.ItemHandlerHelper.giveItemToPlayer(p, new net.minecraft.world.item.ItemStack(com.crownfall.registry.ModItems.ECHO_SHARD.get(), shards));
+            p.displayClientMessage(net.minecraft.network.chat.Component.translatable("boss.crownfall.echo.won",
+                    net.minecraft.network.chat.Component.translatable("boss.crownfall.echo.rank." + echoRank)), false);
+        }
+    }
+
     /** Called from the death event of the boss this altar spawned. */
     public void onBossDied(ServerLevel level) {
+        if (echoRank > 0) {
+            rewardEcho(level);
+            echoRank = 0;
+        }
         spent = true;
         bossId = null;
         unseal(level);
@@ -196,6 +260,7 @@ public class BossAltarBlockEntity extends BlockEntity {
         tag.putString("Build", build);
         tag.putFloat("Yaw", yaw);
         tag.putBoolean("Spent", spent);
+        tag.putInt("EchoRank", echoRank);
         if (bossId != null) tag.putUUID("BossId", bossId);
         ListTag l = new ListTag();
         for (BlockPos p : sealed) l.add(LongTag.valueOf(p.asLong()));
@@ -209,6 +274,7 @@ public class BossAltarBlockEntity extends BlockEntity {
         build = tag.getString("Build");
         yaw = tag.getFloat("Yaw");
         spent = tag.getBoolean("Spent");
+        echoRank = tag.getInt("EchoRank");
         bossId = tag.hasUUID("BossId") ? tag.getUUID("BossId") : null;
         sealed.clear();
         for (Tag t : tag.getList("Sealed", Tag.TAG_LONG)) sealed.add(BlockPos.of(((LongTag) t).getAsLong()));

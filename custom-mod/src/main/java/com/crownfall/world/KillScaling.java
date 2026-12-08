@@ -40,7 +40,7 @@ public final class KillScaling {
         LivingEntity dead = event.getEntity();
         if (dead.level().isClientSide || !counts(dead, event.getSource())) return;
         int per = CrownfallConfig.COMMON.killsPerGlobalLevel.get();
-        if (per <= 0 || !ModList.get().isLoaded("autoleveling")) return;
+        if (per <= 0 || !ModList.get().isLoaded("autoleveling") || EarlyScaling.inGrace(dead.level())) return;
         MinecraftServer server = dead.getServer();
         if (server == null) return;
         Data d = data(server);

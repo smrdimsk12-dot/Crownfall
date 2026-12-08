@@ -27,6 +27,11 @@ public class ModRecipes extends RecipeProvider {
 
     @Override
     protected void buildRecipes(Consumer<FinishedRecipe> out) {
+        // Echoes (0.6): a Remembrance Candle = a candle, 4 emeralds and an amethyst shard
+        ShapelessRecipeBuilder.shapeless(RecipeCategory.MISC, com.crownfall.registry.ModItems.REMEMBRANCE_CANDLE.get())
+                .requires(Items.WHITE_CANDLE).requires(Items.AMETHYST_SHARD)
+                .requires(Items.EMERALD).requires(Items.EMERALD).requires(Items.EMERALD).requires(Items.EMERALD)
+                .unlockedBy("has_emerald", has(Items.EMERALD)).save(out);
         armor(out, ModItems.SQUIRES_STEEL_HELMET.get(), "III", "W W");
         armor(out, ModItems.SQUIRES_STEEL_CHESTPLATE.get(), "L L", "IWI", "IWI");
         armor(out, ModItems.SQUIRES_STEEL_LEGGINGS.get(), "LIL", "W W", "I I");

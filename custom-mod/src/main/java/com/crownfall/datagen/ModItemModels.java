@@ -30,6 +30,10 @@ public class ModItemModels extends ItemModelProvider {
         basicItem(ModItems.SQUIRES_SPURS.getId());
         basicItem(ModItems.KEEPSAKE_BANDIT_LORD.getId());
         basicItem(ModItems.KNIGHTS_SEAL.getId());
+        // 0.6 lore boss items and Echo items: designer icons (Pack 10, spec 101)
+        for (var i : java.util.List.of(ModItems.GOBLIN_WAR_DRUM, ModItems.CRACKED_BELL_CLAPPER, ModItems.BRANNOCS_TONGS,
+                ModItems.GRAVE_KEY, ModItems.KEEPSAKE_PAPER_CROWN, ModItems.KEEPSAKE_BELL_RIBBON, ModItems.KEEPSAKE_FIRST_NAIL,
+                ModItems.KEEPSAKE_GRAVEDIGGERS_LEDGER, ModItems.REMEMBRANCE_CANDLE, ModItems.ECHO_SHARD)) basicItem(i.getId());
         basicItem(ModItems.KEEPSAKE_FALLEN_PALADIN.getId());
         shortbow();
         ModItems.knightsteelArmor().forEach(i -> basicItem(i.getId()));
@@ -186,5 +190,10 @@ public class ModItemModels extends ItemModelProvider {
             if (pulls[i] > 0) o.predicate(ResourceLocation.withDefaultNamespace("pull"), pulls[i]);
             o.model(model).end();
         }
+    }
+
+    /** An item drawn with a vanilla texture until its own icon lands; the real icon goes in textures/item/<name>.png. */
+    private void standIn(String name, String vanillaTexture) {
+        withExistingParent(name, mcLoc("item/generated")).texture("layer0", mcLoc(vanillaTexture));
     }
 }

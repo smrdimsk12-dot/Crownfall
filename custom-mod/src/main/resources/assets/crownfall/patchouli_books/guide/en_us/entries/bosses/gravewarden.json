@@ -1,0 +1,21 @@
+{
+  "name": "Optional: The Gravewarden",
+  "category": "crownfall:bosses",
+  "icon": "crownfall:grave_key",
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "$(bold)Called with:$() a $(bold)Grave-Key$() (Hollow priests drop it; the quest \"The Grave-Key\" gives one). Turn it in the ground of the Hollow Necropolis.$(br)$(bold)Tier:$() 6. $(bold)Level:$() 55. $(bold)Health:$() 3600. $(bold)Phases:$() 2.$(br2)Old Wenn buried every false king, and was told no one leaves.",
+      "title": "Optional: The Gravewarden"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "- Spade sweep (16) and spade slam (22, slows you).$(br)- $(bold)Bury:$() he grabs a player and buries them to the shoulders for up to 4 s. A $(bold)friend hitting him$() digs them out.$(br)- Coffin throw onto a marked circle (18); two at once in phase 2, plus grave hounds."
+    },
+    {
+      "type": "patchouli:text",
+      "text": "$(bold)Drops:$() his Keepsake, an Adventurer's Pack (a chance for a Legendary one), echo shards, diamonds, emeralds, a chance for a T6 trinket."
+    }
+  ],
+  "sortnum": 23
+}

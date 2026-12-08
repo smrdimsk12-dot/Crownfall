@@ -73,7 +73,7 @@ import java.util.UUID;
  *
  * <p>Subclasses list their actions (an enum implementing {@link Action}), choose the next one and run it.
  */
-public abstract class ArenaBoss extends Monster implements GeoEntity {
+public abstract class ArenaBoss extends Monster implements GeoEntity, com.crownfall.entity.common.FuryBoss {
     /** One thing the boss can be doing, timed to its animation (20 ticks = 1 s). */
     public interface Action {
         int ordinal();
@@ -134,6 +134,8 @@ public abstract class ArenaBoss extends Monster implements GeoEntity {
     protected abstract RawAnimation deathAnimation();
     /** Extra one-shot animations (not actions) the boss triggers. */
     protected List<String> extraAnimations() { return List.of(); }
+    /** The model whose animation file the actions play ("animation.&lt;this&gt;.&lt;anim&gt;"): a stand-in until the boss's own art lands. */
+    protected String animModel() { return model; }
     /** True for an action animation that loops until the action ends (a held guard). */
     protected boolean loops(String anim) { return false; }
     /** The lowest health fraction allowed in the current phase (the phase change waits for it). */
@@ -744,11 +746,11 @@ public abstract class ArenaBoss extends Monster implements GeoEntity {
         Set<String> seen = new HashSet<>();
         for (Action a : actions()) {
             if (a.anim() != null && seen.add(a.anim())) action.triggerableAnim(a.anim(), loops(a.anim())
-                    ? RawAnimation.begin().thenLoop("animation." + model + "." + a.anim())
-                    : RawAnimation.begin().thenPlay("animation." + model + "." + a.anim()));
+                    ? RawAnimation.begin().thenLoop("animation." + animModel() + "." + a.anim())
+                    : RawAnimation.begin().thenPlay("animation." + animModel() + "." + a.anim()));
         }
         for (String extra : extraAnimations()) {
-            if (seen.add(extra)) action.triggerableAnim(extra, RawAnimation.begin().thenPlay("animation." + model + "." + extra));
+            if (seen.add(extra)) action.triggerableAnim(extra, RawAnimation.begin().thenPlay("animation." + animModel() + "." + extra));
         }
         action.setSoundKeyframeHandler(CrownfallAnimations::playKeyframeSound);
         controllers.add(action);

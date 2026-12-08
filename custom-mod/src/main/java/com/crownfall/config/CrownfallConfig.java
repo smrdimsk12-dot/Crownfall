@@ -36,6 +36,12 @@ public final class CrownfallConfig {
         public final ForgeConfigSpec.ConfigValue<List<? extends String>> levelBands;
         public final ForgeConfigSpec.BooleanValue scaleAllMonsters;
         public final ForgeConfigSpec.IntValue killsPerGlobalLevel;
+        public final ForgeConfigSpec.IntValue graceDays;
+        public final ForgeConfigSpec.IntValue rampDays;
+        public final ForgeConfigSpec.DoubleValue overworldLevelsPerBlock;
+        public final ForgeConfigSpec.DoubleValue overworldLevelsPerDay;
+        public final ForgeConfigSpec.IntValue overworldMaxLevel;
+        public final ForgeConfigSpec.BooleanValue farWarnings;
 
         // ---- Bandits ----
         public final ForgeConfigSpec.DoubleValue banditHealthRaider;
@@ -170,6 +176,13 @@ public final class CrownfallConfig {
         public final ForgeConfigSpec.IntValue hollowEmperorLevel;
 
         // ---- the optional bosses and the Kingdom Siege ----
+        public final ForgeConfigSpec.BooleanValue furyEnabled;
+        public final ForgeConfigSpec.DoubleValue furyHazardDamage;
+        public final ForgeConfigSpec.DoubleValue furyLastStandAt;
+        public final ForgeConfigSpec.DoubleValue furyEnrageScale;
+        public final ForgeConfigSpec.DoubleValue furyHazardInterval;
+        public final ForgeConfigSpec.IntValue furyMaxAdds;
+
         public final ForgeConfigSpec.DoubleValue witchQueenBaseHealth;
         public final ForgeConfigSpec.DoubleValue witchQueenArmor;
         public final ForgeConfigSpec.DoubleValue witchQueenHexThrowDamage;
@@ -252,6 +265,18 @@ public final class CrownfallConfig {
                     .define("scaleAllMonsters", true);
             killsPerGlobalLevel = b.comment("Every this many hostile mobs killed by players (whole server) adds 1 (133 = about 1.5 levels per 200 kills) to Auto Leveling's global level bonus. 0 turns it off.")
                     .defineInRange("killsPerGlobalLevelV2", 133, 0, 1000000);
+            graceDays = b.comment("Overworld mobs stay level 1 for this many in-game days (marko 2026-12-08). Kills in this time don't count toward kill scaling either.")
+                    .defineInRange("graceDays", 5, 0, 1000);
+            rampDays = b.comment("After the grace days, distance scaling fades in over this many days, so going far early doesn't jump mobs to high levels.")
+                    .defineInRange("rampDays", 10, 0, 1000);
+            overworldLevelsPerBlock = b.comment("Overworld levels per block from spawn once fully ramped (Auto Leveling's own setting is overridden in the overworld).")
+                    .defineInRange("overworldLevelsPerBlock", 0.002, 0.0, 1.0);
+            overworldLevelsPerDay = b.comment("Overworld levels per in-game day after the grace days.")
+                    .defineInRange("overworldLevelsPerDay", 0.2, 0.0, 10.0);
+            overworldMaxLevel = b.comment("Highest overworld mob level from distance, days and the random bonus (kill scaling adds on top).")
+                    .defineInRange("overworldMaxLevel", 26, 1, 1000);
+            farWarnings = b.comment("Tell players when they walk into an area where mobs are much stronger.")
+                    .define("farWarnings", true);
             b.pop();
 
             b.comment("The Free Companies (bandits). Base stats at level 0; the scaling engine adds to them.").push("bandit");
@@ -523,6 +548,15 @@ public final class CrownfallConfig {
             siegeSpawnDistance = b.comment("How far from the base the raiders gather, in blocks.").defineInRange("spawnDistance", 28, 12, 64);
             siegeBaseRange = b.comment("An automatic siege only starts while the player is within this many blocks of their colony centre.").defineInRange("baseRange", 96, 16, 512);
             siegeMaxMinutes = b.comment("A siege nobody defends ends after this many minutes (the raiders withdraw).").defineInRange("maxMinutes", 15, 1, 120);
+            b.pop();
+
+            b.comment("Boss Fury (0.6): a last stand, arena hazards with ground warnings, multiplayer pressure and an enrage timer on every custom boss.").push("bossFury");
+            furyEnabled = b.comment("Master switch. Off = the bosses fight exactly like before 0.6.").define("enabled", true);
+            furyHazardDamage = b.comment("Hazard damage as a fraction of the boss's attack damage.").defineInRange("hazardDamage", 0.6, 0, 10);
+            furyLastStandAt = b.comment("Health fraction where the last stand starts (the Hollow Emperor uses 2/3 of this).").defineInRange("lastStandAt", 0.3, 0, 0.9);
+            furyEnrageScale = b.comment("Multiplies every boss's enrage timer. 0 = never enrage.").defineInRange("enrageScale", 1.0, 0, 10);
+            furyHazardInterval = b.comment("Multiplies the time between hazards (higher = fewer hazards).").defineInRange("hazardInterval", 1.0, 0.25, 10);
+            furyMaxAdds = b.comment("Most helpers a boss calls in its last stand (1 + half the party, up to this).").defineInRange("maxAdds", 4, 0, 12);
             b.pop();
         }
     }

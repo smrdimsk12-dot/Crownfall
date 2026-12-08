@@ -103,6 +103,11 @@ Specs for the art team (models, textures, animations). Start with the guide, the
 | [specs/coins-and-kingdom.md](specs/coins-and-kingdom.md) | **Asset 94.** Coins, reward crates, scrolls, Dungeon Atlas, Banner of the Realm, Bounty Board, 6 faction banner patterns |
 | [specs/dimension-portals.md](specs/dimension-portals.md) | **Asset 95.** Five dimension portal frames and animated portals, the eclipse sun |
 | [specs/races-and-classes.md](specs/races-and-classes.md) | **Asset 96.** Race and class icons, 10 class weapons, 10 class tabards |
+| [specs/goblin-king.md](specs/goblin-king.md) | **Asset 97 (Pack 10).** Grubnak, the Goblin King: T1 optional boss, paper crown, belly slam and roll, 9 animations |
+| [specs/bell-warden.md](specs/bell-warden.md) | **Asset 98.** Brother Osric, the Bell-Warden: T2 optional boss, a monk with a bell chained to his back, kneeling vigil, 9 animations |
+| [specs/ash-apprentice.md](specs/ash-apprentice.md) | **Asset 99.** Kell the Ash-Apprentice: T4 optional boss, Brannoc's apprentice turned to ash, bellows and hammer, 9 animations, 2 glow maps |
+| [specs/gravewarden.md](specs/gravewarden.md) | **Asset 100.** The Gravewarden: T6 optional boss, a giant gravedigger with a spade and a coffin, burials, 8 animations |
+| [specs/boss-update-icons.md](specs/boss-update-icons.md) | **Asset 101.** 10 icons: the 4 boss call items, 4 Keepsakes, the Remembrance Candle and the Echo Shard |
 | [templates/](templates/) | UV guide images for the armor layers and the shield (real size + labelled large) |
 
 Source files (`.bbmodel`) go in `art/blockbench/`, concept images in `art/concepts/<name>/`. Exported files go in `custom-mod/src/main/resources/assets/crownfall/` as listed in each spec.

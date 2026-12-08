@@ -94,7 +94,7 @@ import net.minecraft.world.level.block.CampfireBlock;
  * <p>Arena rules match the other Pentarchs. Every brazier is relit on a wipe and when he dies. Everyone
  * who fought gets the Shard of Stone (the T6 gate) and his Keepsake, Aldric's old spur.
  */
-public class HollowKingEntity extends Monster implements GeoEntity {
+public class HollowKingEntity extends Monster implements GeoEntity, com.crownfall.entity.common.FuryBoss {
     private static final EntityDataAccessor<Integer> DATA_PHASE = SynchedEntityData.defineId(HollowKingEntity.class, EntityDataSerializers.INT);
     private static final EntityDataAccessor<Integer> DATA_ACTION = SynchedEntityData.defineId(HollowKingEntity.class, EntityDataSerializers.INT);
     private static final EntityDataAccessor<Boolean> DATA_ENGAGED = SynchedEntityData.defineId(HollowKingEntity.class, EntityDataSerializers.BOOLEAN);

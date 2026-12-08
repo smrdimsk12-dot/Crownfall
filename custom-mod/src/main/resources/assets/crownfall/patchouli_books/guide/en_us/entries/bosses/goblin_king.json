@@ -1,0 +1,21 @@
+{
+  "name": "Optional: Grubnak, the Goblin King",
+  "category": "crownfall:bosses",
+  "icon": "crownfall:goblin_war_drum",
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "$(bold)Called with:$() the $(bold)Goblin War Drum$() (goblin drummers drop it; the quest \"Goblin Drums\" gives one). Beat it on the ground anywhere in the Overworld.$(br)$(bold)Tier:$() 1. $(bold)Level:$() 12. $(bold)Health:$() 650. $(bold)Phases:$() 2.",
+      "title": "Optional: Grubnak, the Goblin King"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "He became king because nobody else would feed the little goblins.$(br2)- Club sweep (9) and a $(bold)belly slam$() (11, a ring round him): hit him while he gets up.$(br)- Junk throws, and the war drum calls goblins.$(br)- At half health: a tantrum, then he $(bold)rolls$() down a marked line (10) and ends up dizzy."
+    },
+    {
+      "type": "patchouli:text",
+      "text": "$(bold)Drops:$() his Keepsake, an Adventurer's Pack, iron, emeralds, a chance for a T1 trinket."
+    }
+  ],
+  "sortnum": 20
+}

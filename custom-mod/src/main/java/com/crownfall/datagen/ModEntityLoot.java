@@ -38,7 +38,8 @@ public class ModEntityLoot extends EntityLootSubProvider {
         add(ModEntities.GOBLIN.get(), LootTable.lootTable()); // unused: each variant has its own table below
         table("goblin/cutter", pool(Items.IRON_NUGGET, 0, 2), pool(Items.GOLD_NUGGET, 0, 1), emerald(0.03f));
         table("goblin/slinger", pool(Items.FLINT, 0, 2), pool(Items.GOLD_NUGGET, 0, 1), emerald(0.03f));
-        table("goblin/drummer", pool(Items.LEATHER, 0, 1), pool(Items.GOLD_NUGGET, 1, 3), pool(Items.FEATHER, 1, 1), emerald(0.10f));
+        table("goblin/drummer", pool(Items.LEATHER, 0, 1), pool(Items.GOLD_NUGGET, 1, 3), pool(Items.FEATHER, 1, 1), emerald(0.10f),
+                chance(ModItems.GOBLIN_WAR_DRUM.get(), 0.05f));
         add(ModEntities.BANDIT_CAPTAIN.get(), LootTable.lootTable()); // unused: see the two tables below
         table("bandit_captain", pool(Items.EMERALD, 1, 3), pool(Items.IRON_NUGGET, 1, 4), pool(Items.LEATHER, 0, 2),
                 chance(ModItems.BANDIT_SIGNET.get(), 0.10f), chance(Items.GOAT_HORN, 0.05f));
@@ -46,7 +47,7 @@ public class ModEntityLoot extends EntityLootSubProvider {
                 chance(ModItems.BANDIT_SIGNET.get(), 0.25f), chance(Items.GOAT_HORN, 0.15f));
         add(ModEntities.CURSED_TEMPLAR.get(), ResourceLocation.fromNamespaceAndPath(Crownfall.MOD_ID, "entities/cursed_templar"),
                 tableOf(pool(Items.IRON_NUGGET, 2, 5), chance(Items.IRON_INGOT, 0.30f), chance(ModItems.PRAYER_BEADS.get(), 0.05f),
-                        chance(ModItems.VIGIL_RING.get(), 0.03f)));
+                        chance(ModItems.VIGIL_RING.get(), 0.03f), chance(ModItems.CRACKED_BELL_CLAPPER.get(), 0.03f)));
         add(ModEntities.FOREST_DEER.get(), tableOf(pool(Items.LEATHER, 0, 2), meat(Items.MUTTON, 1, 2)));
         add(ModEntities.GLOWMOTH.get(), tableOf(pool(Items.GLOWSTONE_DUST, 0, 1)));
         verdant();
@@ -118,7 +119,7 @@ public class ModEntityLoot extends EntityLootSubProvider {
         add(ModEntities.HOLLOW_CULTIST.get(), mob("hollow_cultist/acolyte"), tableOf(pool(Items.GOLD_NUGGET, 1, 4), pool(Items.PAPER, 0, 2),
                 pool(Items.GLOW_INK_SAC, 0, 1), chance(ModItems.KINGS_GRAVE_COIN.get(), 0.02f)));
         add(ModEntities.HOLLOW_CULTIST.get(), mob("hollow_cultist/priest"), tableOf(pool(Items.GOLD_INGOT, 1, 2), pool(Items.ECHO_SHARD, 0, 1),
-                pool(Items.EMERALD, 1, 3), chance(ModItems.KINGS_GRAVE_COIN.get(), 0.06f)));
+                pool(Items.EMERALD, 1, 3), chance(ModItems.KINGS_GRAVE_COIN.get(), 0.06f), chance(ModItems.GRAVE_KEY.get(), 0.05f)));
         add(ModEntities.GRAVE_HOUND.get(), mob("grave_hound"), tableOf(pool(Items.IRON_NUGGET, 2, 6), pool(Items.BONE, 0, 2),
                 pool(Items.ECHO_SHARD, 0, 1)));
         add(ModEntities.CRYPT_LANTERN.get(), mob("crypt_lantern"), tableOf(pool(Items.GLOWSTONE_DUST, 1, 3), pool(Items.SOUL_SAND, 0, 1),
@@ -133,6 +134,10 @@ public class ModEntityLoot extends EntityLootSubProvider {
         add(ModEntities.WITCH_QUEEN.get(), LootTable.lootTable()); // unused: loot is rolled per player (bosses/witch_queen)
         add(ModEntities.GILDED_COLOSSUS.get(), LootTable.lootTable()); // unused: loot is rolled per player (bosses/gilded_colossus)
         add(ModEntities.SIEGE_WARLORD.get(), LootTable.lootTable()); // unused: loot is rolled per player (bosses/siege_warlord)
+        add(ModEntities.GOBLIN_KING.get(), LootTable.lootTable()); // unused: loot is rolled per player (bosses/goblin_king)
+        add(ModEntities.BELL_WARDEN.get(), LootTable.lootTable()); // unused: loot is rolled per player (bosses/bell_warden)
+        add(ModEntities.ASH_APPRENTICE.get(), LootTable.lootTable()); // unused: loot is rolled per player (bosses/ash_apprentice)
+        add(ModEntities.GRAVEWARDEN.get(), LootTable.lootTable()); // unused: loot is rolled per player (bosses/gravewarden)
         add(ModEntities.HOLLOW_SOLDIER.get(), tableOf(pool(Items.IRON_NUGGET, 2, 6), pool(Items.GOLD_NUGGET, 1, 4),
                 pool(Items.AMETHYST_SHARD, 0, 2), chance(Items.EMERALD, 0.1f)));
     }

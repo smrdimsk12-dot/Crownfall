@@ -1,7 +1,7 @@
 
 [Mobs]
 	#Example: ["minecraft:zombie", "minecraft:skeleton"]
-	"List of mobs that shouldn't be able to level up" = ["crownfall:bandit_lord", "crownfall:fallen_paladin", "crownfall:thornmother", "crownfall:forgefather", "crownfall:drowned_king", "crownfall:hollow_king", "crownfall:storm_paladin", "crownfall:void_sovereign", "crownfall:hollow_emperor", "crownfall:witch_queen", "crownfall:gilded_colossus", "crownfall:siege_warlord", "crownfall:ser_aldric", "crownfall:pilgrim_merchant", "crownfall:caedmon", "crownfall:elowen"]
+	"List of mobs that shouldn't be able to level up" = ["crownfall:bandit_lord", "crownfall:fallen_paladin", "crownfall:thornmother", "crownfall:forgefather", "crownfall:drowned_king", "crownfall:hollow_king", "crownfall:storm_paladin", "crownfall:void_sovereign", "crownfall:hollow_emperor", "crownfall:witch_queen", "crownfall:gilded_colossus", "crownfall:siege_warlord", "crownfall:ser_aldric", "crownfall:pilgrim_merchant", "crownfall:caedmon", "crownfall:elowen", "crownfall:goblin_king", "crownfall:bell_warden", "crownfall:ash_apprentice", "crownfall:gravewarden"]
 	#If this list is not empty only these mobs will be able to level up
 	#Example: ["minecraft:zombie", "minecraft:skeleton"]
 	"List of mobs that should be able to level up" = []

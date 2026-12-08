@@ -1,4 +1,4 @@
-// 1.20.1	2026-12-03T18:13:38.964041723	Recipes
+// 1.20.1	2026-12-07T22:05:48.748288572	Recipes
 25eb32a0b7a843a3a0ccc343d3c271a3016e52d7 data/crownfall/advancements/recipes/building_blocks/abyssal_ingot_block.json
 e5cab8c945b5f0b7e8d1f3269c8c3a8aebdaaa47 data/crownfall/advancements/recipes/building_blocks/ancientwood_planks.json
 a8c28d804f51abdca2fc016726573a9243c4101b data/crownfall/advancements/recipes/building_blocks/ancientwood_slab.json
@@ -176,6 +176,7 @@ b48da92a8d88efdd90f7987f378b00f5f4583458 data/crownfall/advancements/recipes/mis
 b1237a51af2efff450ddbea6b194ce0906409686 data/crownfall/advancements/recipes/misc/knights_signet.json
 e64d849fdf1d83530ad60d5dfeb775fe8a27eb5d data/crownfall/advancements/recipes/misc/knights_sword_belt.json
 91474077e3e9756a56187e0f56d259aa7d4e20be data/crownfall/advancements/recipes/misc/rangers_quiver_belt.json
+8d01262aa7acb7c42276dc833c1207ff43263083 data/crownfall/advancements/recipes/misc/remembrance_candle.json
 67c7c345e120f87a2b0ef9421c47be1806319c24 data/crownfall/advancements/recipes/misc/rope_knot_belt.json
 699c0d3365f16037b58cf1b6e71b09f04f1848ba data/crownfall/advancements/recipes/misc/skyglass_shard.json
 9a46448fea46c33a65d5ef7c1ef4e126b67dc154 data/crownfall/advancements/recipes/misc/smiths_apron_belt.json
@@ -321,6 +322,7 @@ d92d29c7bd98ab230749ede4b975de857a62b5d2 data/crownfall/recipes/polished_tomb_sl
 752d219e53cf3d45970541d2066e158a37503e3a data/crownfall/recipes/rangers_quiver_belt.json
 86573692d80a1398043b2ca74d23f9959e52161c data/crownfall/recipes/raw_abyssal_iron_block.json
 9640db7289a3faf3e0f906b9dd45f6d41874119b data/crownfall/recipes/raw_ember_ore_block.json
+44a28c240393ec85fb48403ec9e67e4715a3a0d8 data/crownfall/recipes/remembrance_candle.json
 9a685304a38e24b97d0c259b11f72e835bf19991 data/crownfall/recipes/rope_knot_belt.json
 f6339940dbb908916f00927ac8b1754a39a4a57b data/crownfall/recipes/sea_glass.json
 68de25b057620299bfb7c3a9d62135ebe7931298 data/crownfall/recipes/sea_glass_pane.json

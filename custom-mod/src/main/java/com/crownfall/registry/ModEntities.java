@@ -172,6 +172,15 @@ public final class ModEntities {
     public static final RegistryObject<EntityType<com.crownfall.entity.warlord.SiegeWarlordEntity>> SIEGE_WARLORD = ENTITIES.register("siege_warlord",
             () -> EntityType.Builder.of(com.crownfall.entity.warlord.SiegeWarlordEntity::new, MobCategory.MONSTER)
                     .sized(1.6f, 2.9f).fireImmune().clientTrackingRange(12).build("crownfall:siege_warlord"));
+    // ---------------------------------------------------------------- the 0.6 lore bosses (called with an item)
+    public static final RegistryObject<EntityType<com.crownfall.entity.lore.GoblinKingEntity>> GOBLIN_KING = loreBoss("goblin_king", com.crownfall.entity.lore.GoblinKingEntity::new, 1.4f, 2.6f);
+    public static final RegistryObject<EntityType<com.crownfall.entity.lore.BellWardenEntity>> BELL_WARDEN = loreBoss("bell_warden", com.crownfall.entity.lore.BellWardenEntity::new, 1.1f, 3.2f);
+    public static final RegistryObject<EntityType<com.crownfall.entity.lore.AshApprenticeEntity>> ASH_APPRENTICE = loreBoss("ash_apprentice", com.crownfall.entity.lore.AshApprenticeEntity::new, 1.2f, 2.4f);
+    public static final RegistryObject<EntityType<com.crownfall.entity.lore.GravewardenEntity>> GRAVEWARDEN = loreBoss("gravewarden", com.crownfall.entity.lore.GravewardenEntity::new, 1.2f, 3.6f);
+
+    private static <T extends net.minecraft.world.entity.Entity> RegistryObject<EntityType<T>> loreBoss(String id, EntityType.EntityFactory<T> factory, float w, float h) {
+        return ENTITIES.register(id, () -> EntityType.Builder.of(factory, MobCategory.MONSTER).sized(w, h).fireImmune().clientTrackingRange(12).build("crownfall:" + id));
+    }
     // ---------------------------------------------------------------- NPCs and the cliff goat
     public static final RegistryObject<EntityType<com.crownfall.entity.npc.SerAldricEntity>> SER_ALDRIC = mob("ser_aldric", com.crownfall.entity.npc.SerAldricEntity::new, MobCategory.MISC, 0.6f, 2.0f);
     public static final RegistryObject<EntityType<com.crownfall.entity.npc.PilgrimMerchantEntity>> PILGRIM_MERCHANT = mob("pilgrim_merchant", com.crownfall.entity.npc.PilgrimMerchantEntity::new, MobCategory.CREATURE, 0.6f, 2.0f);

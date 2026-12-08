@@ -87,7 +87,7 @@ import java.util.UUID;
  * wipe reset). The floor mends on a wipe and when she dies. Everyone who fought gets the Shard of Sky and
  * her Keepsake, the squire's ribbon.
  */
-public class StormPaladinEntity extends Monster implements GeoEntity {
+public class StormPaladinEntity extends Monster implements GeoEntity, com.crownfall.entity.common.FuryBoss {
     private static final EntityDataAccessor<Integer> DATA_PHASE = SynchedEntityData.defineId(StormPaladinEntity.class, EntityDataSerializers.INT);
     private static final EntityDataAccessor<Integer> DATA_ACTION = SynchedEntityData.defineId(StormPaladinEntity.class, EntityDataSerializers.INT);
     private static final EntityDataAccessor<Boolean> DATA_ENGAGED = SynchedEntityData.defineId(StormPaladinEntity.class, EntityDataSerializers.BOOLEAN);

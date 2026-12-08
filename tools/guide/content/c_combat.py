@@ -32,9 +32,11 @@ Check a weapon's tooltip for its damage and speed. Gear is balanced by tier: [[g
 entry("combat", "scaling", "Mob scaling", "minecraft:zombie_head", """
 Mobs in Crownfall have **levels**. Look at a mob to see its level and health. Higher level means more health, damage and armour.
 
-**What sets a mob's level**
-- **Distance from spawn.** One level per 500 blocks in the Overworld.
-- **Time.** +1 level every 5 in-game days.
+**The quiet days.** For the first **5 in-game days**, every Overworld mob is level 1, however far you go. Kills don't count toward scaling yet either.
+
+**What sets a mob's level after that**
+- **Distance from spawn.** Up to one level per 500 blocks in the Overworld. This fades in over the next 10 days, so the far lands get dangerous slowly. You get a red warning when you walk into a much harder area.
+- **Time.** +1 level every 5 in-game days after the quiet days.
 - **Kills.** Every 133 hostile mobs players kill (server-wide) adds a level.
 - **Dimension.** Other realms start at a fixed higher level.
 
@@ -52,7 +54,7 @@ Overworld mobs start at level 1 and cap at about 26 (plus a few random levels an
 
 **Other changes**
 - Mobs may carry gear, ride phantoms and rise in power each day.
-- Some mobs roll **elite affixes** (Brutal, Hardened, Swift, Frenzied, Immovable, Hulking), shown over their head.
+- Some mobs spawn as **elite champions** with special affixes (like reflecting, paralysing or burning auras), marked over their head.
 
 **Rule of thumb:** if a mob's level is far above yours, leave.
 """, sort=1)

@@ -58,6 +58,7 @@ public final class Crownfall {
         MinecraftForge.EVENT_BUS.register(new com.crownfall.world.PickupControl());
         MinecraftForge.EVENT_BUS.register(new com.crownfall.world.DeathSlotRestore());
         MinecraftForge.EVENT_BUS.register(new com.crownfall.world.KillScaling());
+        MinecraftForge.EVENT_BUS.register(new com.crownfall.world.EarlyScaling());
         MinecraftForge.EVENT_BUS.register(new com.crownfall.item.EndgameEffects());
         MinecraftForge.EVENT_BUS.addListener(CrownfallCommands::register);
         MinecraftForge.EVENT_BUS.addListener(com.crownfall.world.EndgameState::onLogin);
@@ -114,6 +115,10 @@ public final class Crownfall {
         event.put(ModEntities.WITCH_QUEEN.get(), com.crownfall.entity.witchqueen.WitchQueenEntity.createAttributes().build());
         event.put(ModEntities.GILDED_COLOSSUS.get(), com.crownfall.entity.colossus.GildedColossusEntity.createAttributes().build());
         event.put(ModEntities.SIEGE_WARLORD.get(), com.crownfall.entity.warlord.SiegeWarlordEntity.createAttributes().build());
+        event.put(ModEntities.GOBLIN_KING.get(), com.crownfall.entity.lore.GoblinKingEntity.createAttributes().build());
+        event.put(ModEntities.BELL_WARDEN.get(), com.crownfall.entity.lore.BellWardenEntity.createAttributes().build());
+        event.put(ModEntities.ASH_APPRENTICE.get(), com.crownfall.entity.lore.AshApprenticeEntity.createAttributes().build());
+        event.put(ModEntities.GRAVEWARDEN.get(), com.crownfall.entity.lore.GravewardenEntity.createAttributes().build());
     }
 
     private void registerSpawnPlacements(SpawnPlacementRegisterEvent event) {

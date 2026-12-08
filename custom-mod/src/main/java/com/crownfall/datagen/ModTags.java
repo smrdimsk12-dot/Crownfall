@@ -70,7 +70,7 @@ public final class ModTags {
         @Override
         protected void addTags(HolderLookup.Provider provider) {
             // Bosses keep fixed tier stats (scaling-mods-decision.md): never levelled by the engine.
-            tag(MobLevels.SCALING_EXEMPT).add(ModEntities.BANDIT_LORD.get(), ModEntities.FALLEN_PALADIN.get(), ModEntities.THORNMOTHER.get(), ModEntities.FORGEFATHER.get(), ModEntities.DROWNED_KING.get(), ModEntities.HOLLOW_KING.get(), ModEntities.STORM_PALADIN.get(), ModEntities.VOID_SOVEREIGN.get(), ModEntities.HOLLOW_EMPEROR.get(), ModEntities.WITCH_QUEEN.get(), ModEntities.GILDED_COLOSSUS.get(), ModEntities.SIEGE_WARLORD.get(), EntityType.ENDER_DRAGON, EntityType.WITHER,
+            tag(MobLevels.SCALING_EXEMPT).add(ModEntities.BANDIT_LORD.get(), ModEntities.FALLEN_PALADIN.get(), ModEntities.THORNMOTHER.get(), ModEntities.FORGEFATHER.get(), ModEntities.DROWNED_KING.get(), ModEntities.HOLLOW_KING.get(), ModEntities.STORM_PALADIN.get(), ModEntities.VOID_SOVEREIGN.get(), ModEntities.HOLLOW_EMPEROR.get(), ModEntities.WITCH_QUEEN.get(), ModEntities.GILDED_COLOSSUS.get(), ModEntities.SIEGE_WARLORD.get(), ModEntities.GOBLIN_KING.get(), ModEntities.BELL_WARDEN.get(), ModEntities.ASH_APPRENTICE.get(), ModEntities.GRAVEWARDEN.get(), EntityType.ENDER_DRAGON, EntityType.WITHER,
                     EntityType.WARDEN, EntityType.ELDER_GUARDIAN);
             tag(MobLevels.ELITES).add(ModEntities.BANDIT_CAPTAIN.get(), ModEntities.GREY_STAG.get(), ModEntities.HOLLOW_SOLDIER.get());
         }

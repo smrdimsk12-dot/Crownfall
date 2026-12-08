@@ -1,5 +1,7 @@
 package com.crownfall.registry;
 
+import com.crownfall.item.FlavourItem;
+
 import com.crownfall.Crownfall;
 import com.crownfall.item.BehaviourTrinketItem;
 import com.crownfall.item.CrownfallShieldItem;
@@ -77,6 +79,12 @@ public final class ModItems {
     public static final RegistryObject<StoryItem> SQUIRES_SPURS = ITEMS.register("squires_spurs",
             () -> new StoryItem(new Item.Properties(), "item.crownfall.squires_spurs", 0));
     /** The Bandit Lord's Keepsake: a hand-carved wooden toy knight. */
+    // ---- Echoes (0.6): Ascension rematches at a beaten boss's altar ----
+    public static final RegistryObject<com.crownfall.item.RemembranceCandleItem> REMEMBRANCE_CANDLE = ITEMS.register("remembrance_candle",
+            () -> new com.crownfall.item.RemembranceCandleItem(new Item.Properties().stacksTo(16).rarity(Rarity.RARE)));
+    public static final RegistryObject<FlavourItem> ECHO_SHARD = ITEMS.register("echo_shard",
+            () -> new FlavourItem(new Item.Properties().rarity(Rarity.RARE), "item.crownfall.echo_shard"));
+
     public static final RegistryObject<StoryItem> KEEPSAKE_BANDIT_LORD = ITEMS.register("keepsake_bandit_lord",
             () -> new StoryItem(new Item.Properties(), "item.crownfall.keepsake_bandit_lord", 4));
 
@@ -449,8 +457,40 @@ public final class ModItems {
     public static final RegistryObject<ForgeSpawnEggItem> SIEGE_WARLORD_SPAWN_EGG = ITEMS.register("siege_warlord_spawn_egg",
             () -> new ForgeSpawnEggItem(ModEntities.SIEGE_WARLORD, 0xA8322A, 0xD9A63A, new Item.Properties()));
 
+    public static final RegistryObject<ForgeSpawnEggItem> GOBLIN_KING_SPAWN_EGG = ITEMS.register("goblin_king_spawn_egg",
+            () -> new ForgeSpawnEggItem(ModEntities.GOBLIN_KING, 0x6E8C3A, 0xC8B68A, new Item.Properties()));
+    public static final RegistryObject<ForgeSpawnEggItem> BELL_WARDEN_SPAWN_EGG = ITEMS.register("bell_warden_spawn_egg",
+            () -> new ForgeSpawnEggItem(ModEntities.BELL_WARDEN, 0x5A4632, 0xD8AE5A, new Item.Properties()));
+    public static final RegistryObject<ForgeSpawnEggItem> ASH_APPRENTICE_SPAWN_EGG = ITEMS.register("ash_apprentice_spawn_egg",
+            () -> new ForgeSpawnEggItem(ModEntities.ASH_APPRENTICE, 0x3C3A3A, 0xFF7A1A, new Item.Properties()));
+    public static final RegistryObject<ForgeSpawnEggItem> GRAVEWARDEN_SPAWN_EGG = ITEMS.register("gravewarden_spawn_egg",
+            () -> new ForgeSpawnEggItem(ModEntities.GRAVEWARDEN, 0x4E5660, 0x3FE0C5, new Item.Properties()));
+
+    // ---- the 0.6 lore bosses: the items that call them, and their Keepsakes ----
+    public static final RegistryObject<com.crownfall.item.BossCallItem> GOBLIN_WAR_DRUM = ITEMS.register("goblin_war_drum",
+            () -> new com.crownfall.item.BossCallItem(new Item.Properties().stacksTo(1).rarity(Rarity.UNCOMMON), ModEntities.GOBLIN_KING,
+                    com.crownfall.item.BossCallItem::overworld, "item.crownfall.goblin_war_drum"));
+    public static final RegistryObject<com.crownfall.item.BossCallItem> CRACKED_BELL_CLAPPER = ITEMS.register("cracked_bell_clapper",
+            () -> new com.crownfall.item.BossCallItem(new Item.Properties().stacksTo(1).rarity(Rarity.UNCOMMON), ModEntities.BELL_WARDEN,
+                    com.crownfall.item.BossCallItem::overworldNight, "item.crownfall.cracked_bell_clapper"));
+    public static final RegistryObject<com.crownfall.item.BossCallItem> BRANNOCS_TONGS = ITEMS.register("brannocs_tongs",
+            () -> new com.crownfall.item.BossCallItem(new Item.Properties().stacksTo(1).rarity(Rarity.RARE).fireResistant(), ModEntities.ASH_APPRENTICE,
+                    com.crownfall.item.BossCallItem::hot, "item.crownfall.brannocs_tongs"));
+    public static final RegistryObject<com.crownfall.item.BossCallItem> GRAVE_KEY = ITEMS.register("grave_key",
+            () -> new com.crownfall.item.BossCallItem(new Item.Properties().stacksTo(1).rarity(Rarity.RARE), ModEntities.GRAVEWARDEN,
+                    com.crownfall.item.BossCallItem::necropolis, "item.crownfall.grave_key"));
+    public static final RegistryObject<StoryItem> KEEPSAKE_PAPER_CROWN = ITEMS.register("keepsake_paper_crown",
+            () -> new StoryItem(new Item.Properties(), "item.crownfall.keepsake_paper_crown", 3));
+    public static final RegistryObject<StoryItem> KEEPSAKE_BELL_RIBBON = ITEMS.register("keepsake_bell_ribbon",
+            () -> new StoryItem(new Item.Properties(), "item.crownfall.keepsake_bell_ribbon", 3));
+    public static final RegistryObject<StoryItem> KEEPSAKE_FIRST_NAIL = ITEMS.register("keepsake_first_nail",
+            () -> new StoryItem(new Item.Properties(), "item.crownfall.keepsake_first_nail", 3));
+    public static final RegistryObject<StoryItem> KEEPSAKE_GRAVEDIGGERS_LEDGER = ITEMS.register("keepsake_gravediggers_ledger",
+            () -> new StoryItem(new Item.Properties(), "item.crownfall.keepsake_gravediggers_ledger", 3));
+
     public static List<RegistryObject<ForgeSpawnEggItem>> optionalBossSpawnEggs() {
-        return List.of(WITCH_QUEEN_SPAWN_EGG, GILDED_COLOSSUS_SPAWN_EGG, SIEGE_WARLORD_SPAWN_EGG);
+        return List.of(WITCH_QUEEN_SPAWN_EGG, GILDED_COLOSSUS_SPAWN_EGG, SIEGE_WARLORD_SPAWN_EGG,
+                GOBLIN_KING_SPAWN_EGG, BELL_WARDEN_SPAWN_EGG, ASH_APPRENTICE_SPAWN_EGG, GRAVEWARDEN_SPAWN_EGG);
     }
 
     public static List<RegistryObject<ForgeSpawnEggItem>> endgameSpawnEggs() {

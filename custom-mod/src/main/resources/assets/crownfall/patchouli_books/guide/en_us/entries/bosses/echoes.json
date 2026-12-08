@@ -1,0 +1,21 @@
+{
+  "name": "Echoes: fight them again",
+  "category": "crownfall:bosses",
+  "icon": "minecraft:white_candle",
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "A beaten boss can come back as an $(bold)Echo$().$(br2)Craft a $(bold)Remembrance Candle$() (a candle, an amethyst shard and 4 emeralds) and use it on the $(bold)altar$() where you beat the boss. Its Echo rises, tougher than before.",
+      "title": "Echoes: fight them again"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "- $(bold)Ranks:$() Remembered, Haunting, Undying. Beating one rank unlocks the next, per player.$(br)- Echoes take less damage (1.6x, 2.4x, 3.5x health), hit harder and use hazards from the first second."
+    },
+    {
+      "type": "patchouli:text",
+      "text": "$(bold)Rewards:$() the boss's loot again, the arena chest again, and $(bold)Echo Shards$() (2 per rank). If the Echo wins, it fades and the altar sleeps until the next candle.$(br2)Bosses without an altar (the Siege Warlord and the four called bosses) have no Echo yet."
+    }
+  ],
+  "sortnum": 2
+}
