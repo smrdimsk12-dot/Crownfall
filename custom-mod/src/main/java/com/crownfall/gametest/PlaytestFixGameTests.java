@@ -163,4 +163,49 @@ public final class PlaytestFixGameTests {
         h.assertTrue(com.crownfall.world.EarlyScaling.baseLevel(10, 200) <= 3, "near spawn stays low");
         h.succeed();
     }
+
+    /** marko 2026-12-08: an item meant for a Curios slot that doesn't exist yet stays in the bag, never vanishes. */
+    @GameTest(template = PLATFORM)
+    public static void deathRestoreKeepsItemsForMissingCurioSlots(GameTestHelper h) {
+        var p = h.makeMockPlayer();
+        var inv = p.getInventory();
+        var snap = com.crownfall.world.DeathSlotRestore.snapshot(p);
+        var amulet = new net.minecraft.world.item.ItemStack(net.minecraft.world.item.Items.EMERALD);
+        var entry = amulet.save(new net.minecraft.nbt.CompoundTag());
+        entry.putInt("Slot", 7);
+        var list = new net.minecraft.nbt.ListTag();
+        list.add(entry);
+        snap.getCompound("curios").put("charm", list);
+        var sword = new net.minecraft.world.item.ItemStack(net.minecraft.world.item.Items.IRON_SWORD);
+        var se = sword.save(new net.minecraft.nbt.CompoundTag());
+        se.putInt("Slot", 0);
+        snap.getList("main", 10).add(se);
+        inv.items.set(5, amulet.copy());
+        inv.items.set(6, sword.copy());
+        com.crownfall.world.DeathSlotRestore.restore(p, snap, false);
+        h.assertTrue(inv.countItem(net.minecraft.world.item.Items.EMERALD) == 1, "amulet kept in the bag");
+        h.assertTrue(inv.items.get(0).is(net.minecraft.world.item.Items.IRON_SWORD), "sword back in hotbar 1");
+        h.succeed();
+    }
+
+    /** Items the snapshot had that are nowhere now are given back; Curse of Vanishing items are not. */
+    @GameTest(template = PLATFORM)
+    public static void deathRestoreGivesBackMissingItems(GameTestHelper h) {
+        var p = h.makeMockPlayer();
+        var inv = p.getInventory();
+        inv.items.set(0, new net.minecraft.world.item.ItemStack(net.minecraft.world.item.Items.DIAMOND_SWORD));
+        inv.items.set(1, new net.minecraft.world.item.ItemStack(net.minecraft.world.item.Items.BREAD, 12));
+        var cursed = new net.minecraft.world.item.ItemStack(net.minecraft.world.item.Items.GOLDEN_HELMET);
+        cursed.enchant(net.minecraft.world.item.enchantment.Enchantments.VANISHING_CURSE, 1);
+        inv.armor.set(3, cursed);
+        var snap = com.crownfall.world.DeathSlotRestore.snapshot(p);
+        inv.clearContent();
+        inv.items.set(4, new net.minecraft.world.item.ItemStack(net.minecraft.world.item.Items.BREAD, 5));
+        int given = com.crownfall.world.DeathSlotRestore.recoverMissing(p, snap);
+        h.assertTrue(given == 8, "sword + 7 bread given back, got " + given);
+        h.assertTrue(inv.countItem(net.minecraft.world.item.Items.BREAD) == 12, "bread topped up to 12");
+        h.assertTrue(inv.countItem(net.minecraft.world.item.Items.DIAMOND_SWORD) == 1, "sword back");
+        h.assertTrue(inv.countItem(net.minecraft.world.item.Items.GOLDEN_HELMET) == 0, "vanishing item stays gone");
+        h.succeed();
+    }
 }

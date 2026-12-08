@@ -4,3 +4,9 @@
 	allowRefund = true
 	maxLevel = 100
 	skillPointsPerLevel = 1
+
+# marko 2026-12-08: mob levels come from Auto Leveling + Crownfall's early-days rule (level 1 for the first
+# 5 in-game days, then distance and days). Ascend's own mob leveling copied the nearby players' Ascend level
+# (a level 10 player met level 10 mobs on day 2) and stacked its health/damage on top. Off.
+[mob]
+	enabled = false

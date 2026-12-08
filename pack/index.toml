@@ -14,7 +14,7 @@ hash = "c1ccc9d0e5209d4f9202a495cd7f8be821a158b6a235a3f572f3956d1d026ba8"
 
 [[files]]
 file = "config/ascend/common.toml"
-hash = "ce241237a3109bc8c680da564c35b789c81636e833d39c36504037ccba783908"
+hash = "1c1dd1994354afa12d202d21c1c85e2573f10565e912610320c15c36c2af8179"
 
 [[files]]
 file = "config/autoleveling-common.toml"
@@ -914,8 +914,8 @@ hash = "6a62d8663df5fe33f18c8a0d3784a3aab183b252c620c45fc98e677a71b06cde"
 metafile = true
 
 [[files]]
-file = "mods/crownfall-0.3.0-alpha.24.jar"
-hash = "5f8b045ba730bdf4cf8dfd738bbd53c4f7579e073a7f67102f2010f077e6b883"
+file = "mods/crownfall-0.3.0-alpha.25.jar"
+hash = "27a1ad5691ef603f36f2d59332a22b69bd752800d8edcb9632ab71b8bf8204e0"
 
 [[files]]
 file = "mods/cultural-delights.pw.toml"

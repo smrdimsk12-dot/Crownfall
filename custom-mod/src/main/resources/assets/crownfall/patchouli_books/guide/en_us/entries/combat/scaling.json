@@ -30,7 +30,7 @@
     },
     {
       "type": "patchouli:text",
-      "text": "$(bold)Other changes$()$(br)- Mobs may carry gear, ride phantoms and rise in power each day.$(br)- Some mobs roll $(bold)elite affixes$() (Brutal, Hardened, Swift, Frenzied, Immovable, Hulking), shown over their head.$(br2)$(bold)Rule of thumb:$() if a mob's level is far above yours, leave."
+      "text": "$(bold)Other changes$()$(br)- Mobs may carry gear, ride phantoms and rise in power each day.$(br)- Some mobs spawn as $(bold)elite champions$() with special affixes (like reflecting, paralysing or burning auras), marked over their head.$(br2)$(bold)Rule of thumb:$() if a mob's level is far above yours, leave."
     }
   ],
   "sortnum": 1

@@ -54,7 +54,7 @@ Overworld mobs start at level 1 and cap at about 26 (plus a few random levels an
 
 **Other changes**
 - Mobs may carry gear, ride phantoms and rise in power each day.
-- Some mobs roll **elite affixes** (Brutal, Hardened, Swift, Frenzied, Immovable, Hulking), shown over their head.
+- Some mobs spawn as **elite champions** with special affixes (like reflecting, paralysing or burning auras), marked over their head.
 
 **Rule of thumb:** if a mob's level is far above yours, leave.
 """, sort=1)
