@@ -80,9 +80,10 @@ public final class BossFuryGameTests {
 
     @GameTest(template = PLATFORM, timeoutTicks = 60, batch = "fury_hazard")
     public static void groundHazardHitsInsideTheCircleOnly(GameTestHelper h) {
-        ThornmotherEntity m = mother(h);
-        Pig inside = h.spawn(EntityType.PIG, new BlockPos(3, 1, 2));
-        Pig outside = h.spawn(EntityType.PIG, new BlockPos(9, 1, 2));
+        BanditLordEntity m = lord(h);
+        m.setNoAi(true);
+        Pig inside = h.spawn(EntityType.PIG, new BlockPos(3, 2, 2));
+        Pig outside = h.spawn(EntityType.PIG, new BlockPos(7, 2, 3));
         inside.setNoAi(true);
         outside.setNoAi(true);
         h.runAfterDelay(2, () -> BossFury.forceHazard(m, BossFury.Pattern.TARGETED, inside.position(), 8));

@@ -46,7 +46,7 @@ hash = "440d23b2b1ed0cf56572d2050a9432e16200ffd733f60ef5f6d83c0291703dad"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/boss_b_custom.snbt"
-hash = "38b39597ff1bd20cfa811d7a01bd6255b3945f8e88c7fb6344970dcff1cfc814"
+hash = "8acf76bbbd485a48466978a4e66835a34f0f0a7518b1ded0e2fdd945a2738177"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/boss_b_modded.snbt"
@@ -459,6 +459,10 @@ hash = "8c1d5b58754ddf6fd22fe601ca333bce9fc7af75dc793e59e12afbaa8e4d133b"
 [[files]]
 file = "kubejs/server_scripts/crownfall/apoth_materials.js"
 hash = "dfb1602999041eae418f62ad7fe160c291fde9deb0447d0f00be922049371660"
+
+[[files]]
+file = "kubejs/server_scripts/crownfall/echoes.js"
+hash = "d256f4f0a0d77cf45a4c535f12c65690472b53e43c63acfbb98962a948aedaac"
 
 [[files]]
 file = "kubejs/server_scripts/crownfall/gates.js"
@@ -906,8 +910,8 @@ hash = "6a62d8663df5fe33f18c8a0d3784a3aab183b252c620c45fc98e677a71b06cde"
 metafile = true
 
 [[files]]
-file = "mods/crownfall-0.3.0-alpha.22.jar"
-hash = "11be5ed57a582ca47c74e6588b14626ada4ae6a578649f8bbf9e8a9cd19fcb50"
+file = "mods/crownfall-0.3.0-alpha.23.jar"
+hash = "5b03197d241e62227602b2e9d5f3a8578310338fa44fc56464ed57f0819c6757"
 
 [[files]]
 file = "mods/cultural-delights.pw.toml"

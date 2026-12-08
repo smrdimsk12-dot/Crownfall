@@ -188,6 +188,16 @@
         }
       ],
       "rolls": 1.0
+    },
+    {
+      "bonus_rolls": 0.0,
+      "entries": [
+        {
+          "type": "minecraft:item",
+          "name": "crownfall:brannocs_tongs"
+        }
+      ],
+      "rolls": 1.0
     }
   ],
   "random_sequence": "crownfall:bosses/forgefather"
